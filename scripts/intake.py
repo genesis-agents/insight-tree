@@ -8,7 +8,7 @@ from dedup import audit, canonical_source, compare, normalize, normurl, resolve,
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = {'title','parent','event_key','source_url','source_type','event_date','checked_date','summary','facts','boundaries','verification'}
-OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review'}
+OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review','insight','research'}
 ID = re.compile(r'[a-z0-9][a-z0-9_-]{0,127}\Z')
 
 def string(value, name, maxlen=4000, allow_empty=False):
@@ -41,6 +41,7 @@ def candidate(record, nodes):
     if not isinstance(record,dict) or not REQUIRED<=record.keys() or record.keys()-(REQUIRED|OPTIONAL):
         raise ValueError('unknown or missing record fields')
     n={k:string(record[k],k,4000) for k in REQUIRED}
+    for field in ('insight','research'):n[field]=string(record.get(field,''),field,4000,True)
     n['event_key']=normalize(string(n['event_key'],'event_key',180))
     if not re.fullmatch(r'[a-z0-9][a-z0-9._:/-]{5,179}',n['event_key']):raise ValueError('event_key must be stable ASCII slug, length 6-180')
     u=urlsplit(string(n['source_url'],'source_url',2000))
@@ -123,12 +124,12 @@ def process(payload,rows,entities):
     return {'agent':agent,'results':results,'accepted':accepted}
 
 def write_candidate(root,n,agent,issue,base):
-    facts=n.pop('facts');boundaries=n.pop('boundaries');verification=n.pop('verification')
+    facts=n.pop('facts');boundaries=n.pop('boundaries');verification=n.pop('verification');insight=n.pop('insight','');research=n.pop('research','')
     n['ingestion']={'agent':agent,'issue':issue,'base_sha':base}
     path=root/'nodes'/f"{n['id']}.md"
     if path.exists():raise ValueError(f'node already exists: {path.name}')
     front='---\n'+''.join(f'{k}: {json.dumps(v,ensure_ascii=False)}\n' for k,v in n.items())+'---\n'
-    text=front+'\n## 核实事实\n'+facts+'\n\n## 验证判据与边界\n'+boundaries+'\n\n## 核实记录\n'+verification+'\n\n## 原始来源\n'+n['source_url']+'\n'
+    text=front+('\n## 核心洞察（研究判断）\n'+insight+'\n' if insight else '')+'\n## 核实事实\n'+facts+'\n\n## 验证判据与边界\n'+boundaries+('\n\n## 研究机会与验证问题\n'+research if research else '')+'\n\n## 核实记录\n'+verification+'\n\n## 原始来源\n'+n['source_url']+'\n'
     path.write_text(text,encoding='utf-8')
 
 def main():

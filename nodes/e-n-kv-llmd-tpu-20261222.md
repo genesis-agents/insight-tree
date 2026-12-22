@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # llm-d 在 TPU 上引入三层 KV 缓存
 
+## 核心洞察（研究判断）
+
+KV Cache 正由加速器内部的临时状态演变为分层存储与路由的共同对象，存储位置、命中率与网络代价需要联合决策。
+
 ## 核实事实
 
 llm-d 官方博客（2026-12-22 发布）称：llm-d 1.0 将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存，并配前缀感知路由；在 Google Cloud TPU v7 上处理 256k token 编程轨迹时，中位 TTFT 最多降低 91.4%（11.6 倍）、输入吞吐提升 66%。
@@ -45,3 +49,7 @@ llm-d 官方博客（2026-12-22 发布）称：llm-d 1.0 将 TPU HBM、主机内
 
 - [实例内 Prefix 与 KV 复用](n-kv1.md)
 - [KV 感知路由](n-kv3.md)
+
+## 研究机会与验证问题
+
+复现 256k token 编程轨迹与基线，进一步验证跨节点共享存储压力及缓存冷启动；单独测量不同工作负载的收益。

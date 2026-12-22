@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # Ericsson 披露 3GPP 6G RAN 架构进展
 
+## 核心洞察（研究判断）
+
+6G 的新增能力未必要求系统架构全面推倒重来；AI/ML 数据采集、ISAC 与开放低层分割如何进入现有逻辑框架，是关键的系统工程问题。
+
 ## 核实事实
 
 Ericsson 官方博客（2026-12-21 发布）称：3GPP 6G RAN 研究预计 2027 年第二季度收官；6G 基站 aNB 保持与 5G gNB 相同的逻辑结构，运营商可在现有站点与频谱上渐进引入 6G，并以 multi-RAT spectrum sharing 让 5G/6G 共享载波；原生 AI/ML 数据采集框架、集成感知（ISAC）与 O-RAN 低层分割前传从设计之初纳入。
@@ -45,3 +49,7 @@ Ericsson 官方博客（2026-12-21 发布）称：3GPP 6G RAN 研究预计 2027 
 
 - [AI-RAN 与 RAN 计算融合](w-ai-ran.md)
 - [6G 空口与物理层](w-air.md)
+
+## 研究机会与验证问题
+
+跟踪 3GPP 实际规范冻结节点；验证数据采集开销、通感资源复用和开放前传对实时性的影响。

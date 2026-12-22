@@ -11,7 +11,7 @@
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
           - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
-          - [Hyperlume 光互联线索](nodes/e-o-micro.md) · 待核实
+          - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
@@ -22,7 +22,7 @@
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
         - [物理模型与可微仿真](nodes/o-physics.md) · 待核实
-          - [Flexcompute 物理仿真线索](nodes/e-o-solver.md) · 待核实
+          - [Flexcompute Tidy3D：基于 S 矩阵的可微光子逆向设计](nodes/e-o-solver.md) · 已核实
         - [自治光系统实验闭环](nodes/o-auto.md) · 待核实
       - [高速光传输与相干系统](nodes/o-transport.md) · 结构
         - [C+L 与宽带光系统](nodes/o-cl.md) · 待核实
@@ -42,7 +42,7 @@
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
-          - [AI-RAN 样板与标准线索](nodes/e-w-air.md) · 待核实
+          - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
@@ -58,14 +58,14 @@
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
-          - [层级调度相关专利线索](nodes/e-n-layer.md) · 待核实
+          - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
         - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
           - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究
         - [跨集群 KV 传输](nodes/n-kv4.md) · 待核实
-          - [NVIDIA 跨数据中心 KV 交换专利线索](nodes/e-n-patent.md) · 待核实
+          - [NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露](nodes/e-n-patent.md) · 已核实
         - [集群内共享与迁移](nodes/n-kv2.md) · 待核实
-          - [Dynamo / NIXL 相关实践线索](nodes/e-n-dynamo.md) · 待核实
+          - [NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布](nodes/e-n-dynamo.md) · 已核实
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构

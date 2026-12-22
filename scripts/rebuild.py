@@ -60,7 +60,7 @@ def rebuild():
     hard=audit(rows,ents)
     if hard:raise ValueError('Hard duplicate evidence or entity ID: '+json.dumps(hard,ensure_ascii=False))
     quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
-    registry={'schema_version':2,'root':'root','quality':quality,'nodes':rows}
+    registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows}
     (ROOT/'registry.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     children={}
     for n in rows:children.setdefault(n['parent'],[]).append(n)

@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # NVIDIA 公布硅光 CPO 网络交换机
 
+## 核心洞察（研究判断）
+
+CPO 将光电转换向交换 ASIC 靠拢，改变高速电通道长度与系统热、供电、运维之间的权衡；关键竞争点是系统级共同设计。
+
 ## 核实事实
 
 NVIDIA 于 GTC 发布 Spectrum-X 与 Quantum-X 硅光网络交换机，利用共封装光学集成电子及光互连。
@@ -45,3 +49,7 @@ NVIDIA 于 GTC 发布 Spectrum-X 与 Quantum-X 硅光网络交换机，利用共
 
 - [Scale-out / AI 以太网](n-scaleout.md)
 - [硅光与异质集成](o-sip.md)
+
+## 研究机会与验证问题
+
+在同等端口速率、误码率和环境下比较可插拔与 CPO 的总能效、热管理、故障隔离以及现场维护。

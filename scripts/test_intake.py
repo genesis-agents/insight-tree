@@ -1,6 +1,6 @@
-import copy, json, unittest
+import copy, json, unittest, tempfile
 from pathlib import Path
-from intake import process, plain_json
+from intake import process, plain_json, write_candidate
 ROOT=Path(__file__).resolve().parents[1]
 ROWS=json.loads((ROOT/'registry.json').read_text())['nodes']
 ENTS=json.loads((ROOT/'entities.json').read_text())['entities']
@@ -34,6 +34,17 @@ class TestIntake(unittest.TestCase):
     def test_bad_url(self):
         r=run(record(source_url='javascript:alert(1)'))
         self.assertEqual(r['results'][0]['decision'],'rejected')
+    def test_insight_and_research_sections(self):
+        p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',insight='Research judgement',research='Verification question')
+        result=run(n)
+        self.assertEqual(len(result['accepted']),1)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/'nodes').mkdir()
+            write_candidate(root,result['accepted'][0],'test-agent',1,'0'*40)
+            body=next((root/'nodes').glob('*.md')).read_text()
+            self.assertIn('## 核心洞察（研究判断）\nResearch judgement',body)
+            self.assertIn('## 研究机会与验证问题\nVerification question',body)
     def test_fenced_body(self):
         self.assertEqual(plain_json('```json\n{"version":1}\n```'),{'version':1})
     def test_new_and_batch_repeat(self):

@@ -219,6 +219,16 @@
                 }
               }
             }
+          },
+          "insight": {
+            "type": "string",
+            "maxLength": 4000,
+            "description": "Research interpretation; distinguish analytical judgement from sourced facts."
+          },
+          "research": {
+            "type": "string",
+            "maxLength": 4000,
+            "description": "Research opportunity and falsifiable verification question."
           }
         }
       }
