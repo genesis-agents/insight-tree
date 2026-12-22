@@ -60,6 +60,30 @@
       "path": "nodes/e-n-dynamo.md"
     },
     {
+      "id": "e-n-kv-llmd-tpu-20261222",
+      "parent": "n-kv2",
+      "kind": "evidence",
+      "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+      "status": "已核实",
+      "tags": [
+        "KV缓存",
+        "TPU",
+        "推理"
+      ],
+      "related": [
+        "n-kv1",
+        "n-kv3"
+      ],
+      "source_key": "url:https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+      "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+      "source_type": "项目官方技术博客",
+      "event_date": "2026-12-22",
+      "checked_date": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "summary": "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。",
+      "path": "nodes/e-n-kv-llmd-tpu-20261222.md"
+    },
+    {
       "id": "e-n-layer",
       "parent": "n-kv3",
       "kind": "evidence",
@@ -133,6 +157,53 @@
       "path": "nodes/e-o-cpo-nvidia-20250318.md"
     },
     {
+      "id": "e-o-cpo-senko-jpt-20261221",
+      "parent": "o-cpo",
+      "kind": "evidence",
+      "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+      "status": "已核实",
+      "tags": [
+        "CPO",
+        "PIC",
+        "量产检测"
+      ],
+      "related": [
+        "o-device"
+      ],
+      "source_key": "url:https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+      "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+      "source_type": "厂商官方新闻稿",
+      "event_date": "2026-12-21",
+      "checked_date": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "summary": "SENKO 官方稿称其与杰普特（JPT）合作把光束角度测量引入光纤到光子集成电路（PIC）接口生产流程，提升对准精度、一致性与可重复性，计划 OFC 2027 联合展示。",
+      "path": "nodes/e-o-cpo-senko-jpt-20261221.md"
+    },
+    {
+      "id": "e-o-dci-tejas-20261221",
+      "parent": "o-dci",
+      "kind": "evidence",
+      "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+      "status": "已核实",
+      "tags": [
+        "DCI",
+        "DWDM",
+        "相干传输"
+      ],
+      "related": [
+        "n-wa",
+        "o-coherent"
+      ],
+      "source_key": "url:https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+      "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+      "source_type": "厂商官方新闻稿",
+      "event_date": "2026-12-21",
+      "checked_date": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "summary": "Tejas Networks 官方稿称其在印度两座一级城市间为 PowerTel 开通超过 7 Tbps 相干 DWDM 长途 DCI 链路，部署 100 多套 TJ1600 OTN/DWDM 系统与多条 400G/800G 波长，采用 alien wavelength。",
+      "path": "nodes/e-o-dci-tejas-20261221.md"
+    },
+    {
       "id": "e-o-micro",
       "parent": "o-microled",
       "kind": "evidence",
@@ -165,6 +236,32 @@
       "updated_at": "2026-12-22",
       "summary": "待核对官方求解器、对 AI 设计流程的支持与可复现实验。",
       "path": "nodes/e-o-solver.md"
+    },
+    {
+      "id": "e-w-6g-ran-ericsson-20261221",
+      "parent": "w-arch",
+      "kind": "evidence",
+      "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+      "status": "已核实",
+      "tags": [
+        "6G",
+        "RAN",
+        "3GPP",
+        "ISAC",
+        "O-RAN"
+      ],
+      "related": [
+        "w-ai-ran",
+        "w-air"
+      ],
+      "source_key": "url:https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+      "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+      "source_type": "厂商官方技术博客",
+      "event_date": "2026-12-21",
+      "checked_date": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "summary": "Ericsson 官方博客称 3GPP 6G RAN 研究预计 2027 年第二季度收官，6G 基站 aNB 保持与 5G gNB 相同的逻辑结构，原生引入 AI/ML 数据采集、集成感知（ISAC）与 O-RAN 低层分割前传。",
+      "path": "nodes/e-w-6g-ran-ericsson-20261221.md"
     },
     {
       "id": "e-w-air-alliance",
