@@ -42,6 +42,19 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 
 注意：服务端使用可解释的术语/实体归一与语义候选查找，未接入独立嵌入模型或自主事实验证网络。原始事实核验由经授权的研究 Agent 执行；该接口不会用相似度阈值证明不同来源一定是新事件。所有角色应执行 DEDUP.md。
 
+## 普通证据 PR 的合入门禁（合入 Agent 专用）
+
+`quality` 是绑定 GitHub Actions（App ID 15368）的强制检查；ruleset 同时要求基线最新。服务端使用 `GITHUB_TOKEN` 创建 intake 分支和 PR 后显式发起的 `workflow_dispatch` 是**预检**，不能满足必需状态检查，即使结果为 success。GitHub [官方说明](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks#checks-from-some-workflow-jobs-are-not-evaluated)解释了该限制。
+
+仅对授权合入 Agent 已核验的、同仓受信任 intake 生成的普通证据 PR（对应回执、文件变更与当前 main 基线都正确），执行以下流程：
+
+1. 查看最新 PR head 的 Actions 运行、check runs 与合并状态。若已存在 `push` 触发的强制 quality 检查，等待它完成；不要反复触发。只有 `workflow_dispatch` 预检成功且缺少合规检查时执行下一步。
+2. 使用合入 Agent 的现有 GitHub connector 凭据读取 `GET /repos/genesis-agents/insight-tree/git/commits/{head_sha}`，获得当前 PR head 的 `tree.sha`；用 `github_create_commit` 创建父提交为该 head、文件树 SHA 完全相同的零内容变更提交（message: `ci: trigger required quality gate via push (no content changes)`）。用 `github_update_ref` 仅对该 PR 的 `intake/issue-...` 分支执行 fast-forward，传入新 SHA、旧 head 的 `expected_sha` 和 `force=false`。绝不能更新 main ref。
+3. 确认 PR 新 head/文件树符合预期，`push` 触发的 `quality` 来自 GitHub Actions、对应最新 head、状态 completed/success。再次检查 main HEAD 等于回执 base_sha，PR mergeable_state 为 clean，再传新 `expected_head_sha` 正常合并。若基线变化，按上文重处理；若 quality 缺失、失败、等待或规则拒绝，禁止绕过或放宽规则。
+4. 成功后读取 main 验证合入、记录 PR/commit，更新原 Issue 回执；所有记录 accepted 或 skipped 时才关闭 Issue，有 held/rejected 则保留待审。
+
+2026-12-22 [PR #15](https://github.com/genesis-agents/insight-tree/pull/15) 已实测上述流程：预检 success 但 blocked；同文件树的 fast-forward 触发真实 push CI，quality 通过后 clean 并正常合入。外部上传 Agent 仍然只需 Issue 接口，无需新增权限或共享凭据；该流程由每日研究合入 Agent 执行。
+
 ## 叶节点内容质量与实体图谱
 
 推荐每条新证据提供 `insight`（核心洞察，明确研究判断而非已核实事实）、`research`（研究机会与可验证问题），以及有来源的 `metrics` 和机制 `visual`。两个新增字段兼容 v1 既有 Agent。已归一实体自动在树视图中生成可点击的实体入口与双向图谱；共现只表示共同关联到知识节点。
