@@ -9,6 +9,7 @@
       - [光器件与集成光子](nodes/o-device.md) · 结构
         - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
+          - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
           - [Hyperlume 光互联线索](nodes/e-o-micro.md) · 待核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
@@ -16,6 +17,7 @@
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
+          - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
@@ -43,6 +45,7 @@
           - [AI-RAN 样板与标准线索](nodes/e-w-air.md) · 待核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
+        - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
         - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
@@ -63,6 +66,7 @@
         - [集群内共享与迁移](nodes/n-kv2.md) · 待核实
           - [Dynamo / NIXL 相关实践线索](nodes/e-n-dynamo.md) · 待核实
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
+          - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
         - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
         - [网络世界模型](nodes/n-world.md) · 待核实
