@@ -13,6 +13,7 @@
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
+        - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
@@ -54,6 +55,7 @@
     - [网络通信](nodes/network.md) · 结构
       - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
         - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
+          - [AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联](nodes/e-36a73e7707ac3599d2a0e1fc.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
           - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
