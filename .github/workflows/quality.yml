@@ -1,9 +1,8 @@
 name: Insight Tree quality gate
 on:
-  pull_request:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: ['**']
 permissions:
   contents: read
 jobs:

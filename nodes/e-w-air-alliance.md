@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # AI-RAN Alliance：三类发展方向
 
+## 核心洞察（研究判断）
+
+AI-RAN 不是一个单一算法：无线性能优化、计算基础设施融合与边缘 AI 服务是三种不同的价值路径，应分别定义技术指标和商业闭环。
+
 ## 核实事实
 
 AI-RAN Alliance 官方白皮书将工作方向区分为利用 AI 改善 RAN、共享 AI 与 RAN 基础设施，以及在 RAN 上部署 AI 应用。
@@ -45,3 +49,7 @@ AI-RAN Alliance 官方白皮书将工作方向区分为利用 AI 改善 RAN、�
 
 - [Agentic Core / AI 原生核心网](w-core.md)
 - [端侧、基站与边缘推理](w-edge.md)
+
+## 研究机会与验证问题
+
+AI-for-RAN 测频谱效率/能效，AI-and-RAN 测资源调度与实时保障，AI-on-RAN 测边缘应用时延及业务收益。

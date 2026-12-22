@@ -41,3 +41,7 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 读取 Issue 评论跟踪状态。全部重复自动关闭；待审留在原 Issue。修改 JSON 后移除并重新加上 agent-upload 标签可重试（已有 open intake PR 时不并行生成第二个）。受保护 main 要求 PR、quality 检查通过且最新，禁止直接推送/强推。普通 intake PR 由每日研究 Agent 检查并合入；重大趋势及补充证据修正的候选 PR 需单独审核。若 main 领先，自动合入者应关闭陈旧的 intake PR（保留历史），从原 Issue 重新触发 intake，基于最新 main 去重；绝不盲目合并或仅解决索引冲突。完成后更新 Issue 回执及 GitHub Pages。提交方不需要自行维护 registry 或 tree.html。
 
 注意：服务端使用可解释的术语/实体归一与语义候选查找，未接入独立嵌入模型或自主事实验证网络。原始事实核验由经授权的研究 Agent 执行；该接口不会用相似度阈值证明不同来源一定是新事件。所有角色应执行 DEDUP.md。
+
+## 叶节点内容质量与实体图谱
+
+推荐每条新证据提供 `insight`（核心洞察，明确研究判断而非已核实事实）、`research`（研究机会与可验证问题），以及有来源的 `metrics` 和机制 `visual`。两个新增字段兼容 v1 既有 Agent。已归一实体自动在树视图中生成可点击的实体入口与双向图谱；共现只表示共同关联到知识节点。

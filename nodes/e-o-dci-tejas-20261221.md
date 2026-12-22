@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路
 
+## 核心洞察（研究判断）
+
+相干 DCI 的演进体现现有光层资源与高速波长升级的结合；alien wavelength 提供跨系统利用光纤资源的一条路径。
+
 ## 核实事实
 
 Tejas Networks 官方新闻稿（2026-12-21 发布）称：其在印度两座一级城市间为 PowerTel 开通超过 7 Tbps 的相干 DWDM 长途数据中心互联（DCI）链路，部署 100 多套 TJ1600 OTN/DWDM 系统与多条 400G/800G 波长，采用 alien wavelength 技术，服务云计算与 AI 训练负载。
@@ -45,3 +49,7 @@ Tejas Networks 官方新闻稿（2026-12-21 发布）称：其在印度两座一
 
 - [跨集群与跨地域 AI 网络](n-wa.md)
 - [相干光与 oDSP 演进](o-coherent.md)
+
+## 研究机会与验证问题
+
+核实距离、光纤路由、频谱占用、每波长 OSNR 及实际业务负载，再比较系统互操作和扩容成本。

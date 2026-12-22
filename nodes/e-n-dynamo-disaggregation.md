@@ -23,6 +23,10 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 # NVIDIA Dynamo：分离推理与 NIXL KV 传输
 
+## 核心洞察（研究判断）
+
+推理状态第一次成为调度与传输共同处理的对象：Prefill/Decode 分离只有在 KV 传输与计算代价共同优化时才带来收益。
+
 ## 核实事实
 
 官方 Dynamo 文档描述了 prefill/decode 分离：路由组件选择处理 worker，KV 状态由传输组件在 worker 间搬运，并支持非阻塞传输。
@@ -45,3 +49,7 @@ dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": 
 
 - [KV 感知路由](n-kv3.md)
 - [跨集群 KV 传输](n-kv4.md)
+
+## 研究机会与验证问题
+
+构建 worker 间 KV 迁移开销模型，测量不同上下文长度、并发与链路拥塞下的 TTFT/TPOT；不把集群内能力外推到跨 Region。
