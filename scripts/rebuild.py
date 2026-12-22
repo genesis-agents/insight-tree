@@ -73,7 +73,17 @@ def rebuild():
     walk('root',1)
     (ROOT/'TREE.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     template=(ROOT/'scripts'/'tree-template.html').read_text(encoding='utf-8')
-    embedded=json.dumps({**registry,'details':details},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    # Publish only repository-owned public logs and intake receipts, never credentials
+    # or unmerged upload payloads. Keep the generated view deterministic.
+    logs=[{'date':p.stem,'path':str(p.relative_to(ROOT)),'text':p.read_text(encoding='utf-8')}
+          for p in sorted((ROOT/'daily').glob('*.md'),reverse=True)
+          if re.fullmatch(r'\d{4}-\d{2}-\d{2}',p.stem)]
+    receipts=[json.loads(p.read_text(encoding='utf-8'))
+              for p in sorted((ROOT/'intake').glob('issue-*.json'))]
+    pages={'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
+           'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
+           'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}
+    embedded=json.dumps({**registry,'details':details,'pages':pages},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     (ROOT/'tree.html').write_text(template.replace('__DATA__',embedded),encoding='utf-8')
     print(f'{len(rows)} nodes; {quality["hard_duplicate_issues"]} hard duplicates; {len(ents)} canonical entities; all structural references valid.')
 if __name__=='__main__':rebuild()
