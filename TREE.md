@@ -79,3 +79,4 @@
         - [网络数据与流式计算融合](nodes/n-data.md) · 待核实
         - [自治网络与网络智能体](nodes/n-autonomy.md) · 待核实
           - [闭环自治的安全回退边界](nodes/q-n-agent.md) · 待研究
+          - [Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击](nodes/e-08c72842037ffdc6ddd2e117.md) · 已核实

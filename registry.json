@@ -467,6 +467,51 @@
       "entity_issues": []
     },
     {
+      "checked_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_type": "厂商官方技术博客",
+      "summary": "Cloudflare 官方博客宣布 Autonomous WAF 进入闭测：约每 10 分钟把一个 zone 的近期流量与自身基线对比，经启发式候选、轻量 ML 评分、LLM 确认三段链识别跨请求/跨 IP 的智能体扫描与状态型攻击，发出告警并推荐 WAF 规则，默认不拦截。",
+      "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+      "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
+      "parent": "n-autonomy",
+      "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
+      "source_key": "url:https://blog.cloudflare.com/autonomous-waf",
+      "id": "e-08c72842037ffdc6ddd2e117",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "WAF",
+        "网络安全",
+        "自治网络"
+      ],
+      "related": [
+        "n-intel"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "闭测首个65小时",
+          "value": "17个zone、30次告警",
+          "context": "Cloudflare官方博客闭测自述，告警归组为15次检测、涉及4个zone"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 17,
+        "base_sha": "6660e81c27ca555249b39ed29109088d5dde8e33"
+      },
+      "path": "nodes/e-08c72842037ffdc6ddd2e117.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "source_type": "产业联盟官方标准发布公告",
       "event_key": "ualink-consortium-200g-v1.0-ratification-20250408",
       "parent": "n-scaleup",
