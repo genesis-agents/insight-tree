@@ -13,6 +13,12 @@ event_date: "2025-03-18"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "NVIDIA 于 GTC 发布 Spectrum-X 与 Quantum-X 硅光网络交换机，利用共封装光学集成电子及光互连。"
+event_key: "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+entities: ["org-nvidia", "tech-cpo", "tech-silicon-photonics"]
+visual: {"layout": "flow", "title": "共封装光学交换机原理示意", "items": [{"title": "交换芯片", "description": "处理集群中的网络流量"}, {"title": "共封装光学", "description": "通过集成硅光实现电—光互联"}, {"title": "光纤链路", "description": "承载设备间的高速光连接"}], "caption": "依据官方发布内容整理的机制示意，不是厂商原图，不代表实际内部封装细节。"}
+metrics: []
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # NVIDIA 公布硅光 CPO 网络交换机

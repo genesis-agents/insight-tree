@@ -13,6 +13,12 @@ event_date: "2026-12-22"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。"
+event_key: "llm-d-tpu-three-tier-kv-cache-20261222"
+entities: ["project-llm-d", "org-google", "tech-tpu", "tech-kv-cache", "tech-prefix"]
+visual: {"layout": "layers", "title": "TPU 推理的三级 KV 缓存", "items": [{"title": "L1 · TPU HBM", "description": "加速器本地高带宽内存"}, {"title": "L2 · 主机内存", "description": "保留跨请求可复用状态"}, {"title": "L3 · 共享 POSIX 存储", "description": "进一步扩大 KV 状态共享与留存范围"}], "caption": "依据 llm-d 官方博客归纳存储层次；前缀感知路由与缓存查找联动。示意不表达未披露的内部具体策略。"}
+metrics: [{"label": "中位 TTFT", "value": "最多降低 91.4%", "context": "厂商/项目官方测试；Google Cloud TPU v7、256k token 编程轨迹"}, {"label": "输入吞吐", "value": "提升 66%", "context": "相同官方测试口径，非所有负载的通用结论"}]
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # llm-d 在 TPU 上引入三层 KV 缓存

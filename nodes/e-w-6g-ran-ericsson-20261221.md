@@ -13,6 +13,12 @@ event_date: "2026-12-21"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "Ericsson 官方博客称 3GPP 6G RAN 研究预计 2027 年第二季度收官，6G 基站 aNB 保持与 5G gNB 相同的逻辑结构，原生引入 AI/ML 数据采集、集成感知（ISAC）与 O-RAN 低层分割前传。"
+event_key: "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+entities: ["org-ericsson", "org-3gpp", "tech-ran", "tech-isac"]
+visual: {"layout": "grid", "title": "6G RAN：继承结构与新增能力", "items": [{"title": "结构连续性", "description": "官方博客描述 aNB 沿用与 5G gNB 相同的逻辑结构"}, {"title": "AI/ML 数据采集", "description": "原生引入 AI/ML 数据采集相关能力"}, {"title": "ISAC", "description": "集成感知能力"}, {"title": "低层分割前传", "description": "引入 O-RAN 低层分割前传相关设计"}], "caption": "依据 Ericsson 博客归纳；这是对研究进展及方向的描述，不是冻结标准或最终产品验收。"}
+metrics: [{"label": "研究收官预期", "value": "2027 Q2", "context": "Ericsson 官方博客对 3GPP 6G RAN 研究进度的预期，并非已完成里程碑"}]
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # Ericsson 披露 3GPP 6G RAN 架构进展

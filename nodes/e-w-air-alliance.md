@@ -13,6 +13,12 @@ event_date: "2024-12"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "AI-RAN Alliance 官方白皮书将工作方向区分为利用 AI 改善 RAN、共享 AI 与 RAN 基础设施，以及在 RAN 上部署 AI 应用。"
+event_key: "ai-ran-alliance-three-development-directions-2024-12"
+entities: ["org-ai-ran-alliance", "tech-airan", "tech-ran"]
+visual: {"layout": "grid", "title": "AI 与 RAN 融合的三种路径", "items": [{"title": "AI-for-RAN", "description": "利用 AI 改善无线网络性能"}, {"title": "AI-and-RAN", "description": "AI 与 RAN 共享算力基础设施"}, {"title": "AI-on-RAN", "description": "在 RAN 上承载 AI 应用"}], "caption": "根据联盟白皮书归纳三条并列工作方向；不表示均已商用部署。"}
+metrics: []
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # AI-RAN Alliance：三类发展方向

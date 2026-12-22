@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Regenerate the index and navigable tree from node Markdown files.
-No dependency required: frontmatter uses YAML with JSON-compatible scalar values."""
+"""Regenerate verified node indexes and interactive view.
+Markdown frontmatter uses JSON-compatible YAML values."""
 from pathlib import Path
 import json, re
+from dedup import audit, resolve
 ROOT=Path(__file__).resolve().parents[1]
 NODES=ROOT/'nodes'
 def read_node(p):
@@ -16,13 +17,26 @@ def read_node(p):
         key,value=l.split(':',1);d[key]=json.loads(value.strip())
     if d['id']!=p.stem:raise ValueError(f'ID mismatch: {p}')
     d['path']=str(p.relative_to(ROOT))
-    return d
+    return d,a[2]
+def sections(body):
+    current=None;out=[]
+    for line in body.splitlines():
+        if line.startswith('# '):continue
+        if re.match(r'^#{2,4} ',line):
+            title=line.lstrip('#').strip()
+            current={'title':title,'text':''};out.append(current)
+        elif current is not None:
+            current['text']+=line+'\n'
+    # Related nodes and source already use structured fields in the viewer.
+    return [{'title':x['title'],'text':x['text'].strip()} for x in out if x['text'].strip() and x['title'] not in {'父节点','关联节点','下级节点','原始来源'} and not x['title'].startswith('下级节点')]
 def rebuild():
-    rows=[read_node(p) for p in sorted(NODES.glob('*.md'))]
+    pairs=[read_node(p) for p in sorted(NODES.glob('*.md'))]
+    rows=[n for n,_ in pairs]
     by={n['id']:n for n in rows}
+    details={n['id']:sections(body) for n,body in pairs}
     if len(by)!=len(rows):raise ValueError('Duplicate IDs')
     if 'root' not in by or by['root']['parent'] is not None:raise ValueError('Root missing or malformed')
-    sourcekeys={}
+    ents=json.loads((ROOT/'entities.json').read_text(encoding='utf-8'))['entities']
     for n in rows:
         if not re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,127}',n['id']):raise ValueError(f'Invalid ID: {n["id"]}')
         if n['id']!='root' and n['parent'] not in by:raise ValueError(f'Orphan: {n["id"]}')
@@ -31,14 +45,23 @@ def rebuild():
             if p in seen:raise ValueError(f'Cycle: {n["id"]}')
             seen.add(p);p=by[p]['parent']
         if any(x not in by or x==n['id'] for x in n['related']):raise ValueError(f'Broken related link: {n["id"]}')
-        for k in ('doi','patent','url','other'):
-            val=n.get('source_key','')
-            if val and val.startswith(k+':'):
-                if val in sourcekeys:raise ValueError(f'Duplicate source key: {val}')
-                sourcekeys[val]=n['id'];break
         if n['kind']=='evidence' and n['status']=='已核实' and not n['source_url'].startswith('https://'):
             raise ValueError(f'Verified leaf without HTTPS primary source: {n["id"]}')
-    (ROOT/'registry.json').write_text(json.dumps({'schema_version':1,'root':'root','nodes':rows},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        if n['kind']=='evidence' and n['status']=='已核实':
+            review=n.get('dedup_review',{})
+            if not n.get('event_key') or review.get('decision') not in {'baseline_reviewed','new_event','update_existing'} or not review.get('rationale') or not isinstance(review.get('matched_ids'),list):
+                raise ValueError(f'Verified leaf missing event identity or review record: {n["id"]}')
+        n['resolved_entities'],n['entity_issues']=resolve(n,ents)
+        if n.get('visual'):
+            v=n['visual']
+            if v.get('layout') not in {'flow','grid','layers'} or not v.get('title') or not v.get('caption') or not isinstance(v.get('items'),list) or not v['items'] or any(not x.get('title') or not x.get('description') for x in v['items']):raise ValueError(f'Invalid visual: {n["id"]}')
+        for m in n.get('metrics',[]):
+            if not all(m.get(k) for k in ('label','value','context')):raise ValueError(f'Invalid metric: {n["id"]}')
+    hard=audit(rows,ents)
+    if hard:raise ValueError('Hard duplicate evidence or entity ID: '+json.dumps(hard,ensure_ascii=False))
+    quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
+    registry={'schema_version':2,'root':'root','quality':quality,'nodes':rows}
+    (ROOT/'registry.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     children={}
     for n in rows:children.setdefault(n['parent'],[]).append(n)
     order={'theme':0,'domain':1,'branch':2,'trend':3,'question':4,'evidence':5}
@@ -46,12 +69,11 @@ def rebuild():
         for n in sorted(children.get(id,[]),key=lambda n:(order.get(n['kind'],9),n['title'],n['id'])):
             lines.append('  '*depth+'- ['+n['title'].replace('[','（').replace(']','）')+']('+n['path']+') · '+n['status'])
             walk(n['id'],depth+1)
-    lines=['# 洞察树 Insight Tree','','> GitHub 上可直接展开浏览目录；本文件也可以用 Markmap 渲染为互动树。','> 此文件由节点生成，更新节点后重新构建；趋势节点是研究命题，并不等于已证实的结论。','','- [洞察树根节点](nodes/root.md)']
+    lines=['# 洞察树 Insight Tree','','> GitHub 上可直接浏览目录；本文件也可以用 Markmap 渲染为互动树。','> 此文件由节点生成。趋势节点是研究命题，并不等于已证实的结论。','','- [洞察树根节点](nodes/root.md)']
     walk('root',1)
     (ROOT/'TREE.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-    # Encode JSON without a closing script tag or HTML entity expansion.
     template=(ROOT/'scripts'/'tree-template.html').read_text(encoding='utf-8')
-    embedded=json.dumps({'schema_version':1,'root':'root','nodes':rows},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    embedded=json.dumps({**registry,'details':details},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     (ROOT/'tree.html').write_text(template.replace('__DATA__',embedded),encoding='utf-8')
-    print(f'{len(rows)} nodes; {len(sourcekeys)} source keys; all references valid.')
+    print(f'{len(rows)} nodes; {quality["hard_duplicate_issues"]} hard duplicates; {len(ents)} canonical entities; all structural references valid.')
 if __name__=='__main__':rebuild()

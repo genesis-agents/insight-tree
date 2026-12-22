@@ -13,6 +13,12 @@ event_date: "2026-12-21"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "Tejas Networks 官方稿称其在印度两座一级城市间为 PowerTel 开通超过 7 Tbps 相干 DWDM 长途 DCI 链路，部署 100 多套 TJ1600 OTN/DWDM 系统与多条 400G/800G 波长，采用 alien wavelength。"
+event_key: "tejas-powertel-long-haul-dci-link-20261221"
+entities: ["org-tejas", "org-powertel", "tech-dci", "tech-dwdm"]
+visual: {"layout": "flow", "title": "长途相干 DWDM 数据中心互联", "items": [{"title": "印度城市 A", "description": "数据中心 / 业务端点"}, {"title": "相干 DWDM 长途链路", "description": "TJ1600 OTN/DWDM 系统，多条 400G/800G 波长"}, {"title": "印度城市 B", "description": "异地数据中心 / 业务端点"}], "caption": "根据厂商发布的链路描述绘制示意；不映射未公开城市名、距离、拓扑或利用率。"}
+metrics: [{"label": "链路容量", "value": ">7 Tbps", "context": "厂商公开披露；容量口径非实时吞吐"}, {"label": "系统部署", "value": "100+ 套", "context": "TJ1600 OTN/DWDM 系统，厂商披露"}, {"label": "相关波长", "value": "400G / 800G", "context": "多条业务波长，未推定单链路总利用率"}]
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路

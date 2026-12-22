@@ -1,0 +1,18 @@
+name: Insight Tree quality gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate evidence identity, entity registry and generated tree
+        run: |
+          python3 scripts/test_dedup.py
+          python3 scripts/dedup.py
+          python3 scripts/rebuild.py
+          git diff --exit-code -- registry.json TREE.md tree.html

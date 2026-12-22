@@ -13,9 +13,15 @@ event_date: ""
 checked_date: ""
 updated_at: ""
 summary: "简述证据范围"
+event_key: "stable-organization-event-date"
+entities: []
+additional_sources: []
+dedup_review: {"decision":"new_event","matched_ids":[],"rationale":"说明与最相近既有事件的差别"}
+visual: null
+metrics: []
 ---
 
-# 事实
+## 核实事实
 描述原始资料直接支持的内容，不把发布宣称等同于独立验证。
 
 ## 验证边界

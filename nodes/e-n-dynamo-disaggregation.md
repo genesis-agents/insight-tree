@@ -13,6 +13,12 @@ event_date: ""
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "官方 Dynamo 文档描述了 prefill/decode 分离：路由组件选择处理 worker，KV 状态由传输组件在 worker 间搬运，并支持非阻塞传输。"
+event_key: "nvidia-dynamo-disaggregated-serving-nixl-documentation"
+entities: ["org-nvidia", "project-nvidia-dynamo", "tech-nixl", "tech-kv-cache", "tech-prefill", "tech-decode"]
+visual: {"layout": "flow", "title": "Dynamo 分离式推理：KV 状态传输", "items": [{"title": "Prefill worker", "description": "根据输入 token 计算 KV 状态"}, {"title": "NIXL KV transfer", "description": "在 prefill 与 decode worker 间传输 KV 状态"}, {"title": "Decode worker", "description": "利用传入的 KV 状态继续生成"}], "caption": "依据 NVIDIA Dynamo 技术文档整理；路由器负责选择相应 worker。仅说明 worker 间传输，不推出跨 Region 或跨运营主体能力。"}
+metrics: []
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # NVIDIA Dynamo：分离推理与 NIXL KV 传输

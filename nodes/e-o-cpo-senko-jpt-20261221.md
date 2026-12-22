@@ -13,6 +13,12 @@ event_date: "2026-12-21"
 checked_date: "2026-12-22"
 updated_at: "2026-12-22"
 summary: "SENKO 官方稿称其与杰普特（JPT）合作把光束角度测量引入光纤到光子集成电路（PIC）接口生产流程，提升对准精度、一致性与可重复性，计划 OFC 2027 联合展示。"
+event_key: "senko-jpt-fiber-to-chip-connection-collaboration-20261221"
+entities: ["org-senko", "org-jpt", "tech-cpo", "tech-pic"]
+visual: {"layout": "flow", "title": "光纤到 PIC 接口的量产检测路径", "items": [{"title": "光纤到芯片接口", "description": "形成光纤与光子集成电路的连接界面"}, {"title": "光束角度测量", "description": "将测量能力纳入生产流程"}, {"title": "接口对准与一致性", "description": "目标是提高精度、重复性及生产一致性"}], "caption": "根据合作公告整理其技术目标；实际量产良率与改进数值尚未披露。"}
+metrics: []
+additional_sources: []
+dedup_review: {"decision": "baseline_reviewed", "matched_ids": [], "rationale": "对既有节点检查了规范化信源及事件标识，未发现硬重复；保留原有证据与历史。"}
 ---
 
 # SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测
