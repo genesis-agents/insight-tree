@@ -32,6 +32,7 @@
     - [无线通信](nodes/wireless.md) · 结构
       - [6G 空口与物理层](nodes/w-air.md) · 结构
         - [极致 MIMO 与连续覆盖](nodes/w-mimo.md) · 待核实
+          - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
@@ -49,6 +50,7 @@
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
         - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
+          - [三星 Exynos Modem 2700 量产：支持 3GPP R19 与 NR-NTN 卫星直连](nodes/e-cbc79a76e59a7b23b78caae3.md) · 已核实
     - [网络通信](nodes/network.md) · 结构
       - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
         - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
