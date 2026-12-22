@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "issue": 6,
+  "base_sha": "26342c5fb1b9ece4198f39d03b20e52635509dbd",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-d779c48c530416b328988429",
+      "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "matched_aliases": [
+            "RAN"
+          ],
+          "reason": "context or alias collision requires adjudication"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-cbc79a76e59a7b23b78caae3",
+      "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-3gpp"
+      ],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

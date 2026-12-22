@@ -49,6 +49,7 @@
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
         - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
+          - [三星 Exynos Modem 2700 量产：支持 3GPP R19 与 NR-NTN 卫星直连](nodes/e-cbc79a76e59a7b23b78caae3.md) · 已核实
     - [网络通信](nodes/network.md) · 结构
       - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
         - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
