@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "issue": 19,
+  "base_sha": "ec8b21a15f97ee39bdff38053f773006497f9476",
+  "agent": "daily-research",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-36a73e7707ac3599d2a0e1fc",
+      "event_key": "aws-efav5-nitro-technical-blog-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "score": 0.549,
+          "title_similarity": 0.33,
+          "shared_entities": [
+            "org-nvidia",
+            "project-nvidia-dynamo",
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-nixl",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-v1-ga-20260312"
+        },
+        {
+          "id": "e-n-dynamo-disaggregation",
+          "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+          "score": 0.469,
+          "title_similarity": 0.211,
+          "shared_entities": [
+            "org-nvidia",
+            "project-nvidia-dynamo",
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-nixl",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-disaggregated-serving-nixl-documentation"
+        }
+      ],
+      "resolved_entities": [
+        "org-nvidia",
+        "project-nvidia-dynamo",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-nixl",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-07813a07f4ab38de7d0e085d",
+      "event_key": "sivers-wt-100mw-inp-dfb-laser-order-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-80278e8e5930ecd18c0ef17e",
+      "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221",
+      "identity_matches": [
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "action": "skip_duplicate_source",
+          "reason": "canonical source/URL matches",
+          "keys": [
+            "url:https://ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new"
+          ]
+        }
+      ],
+      "semantic_candidates": [
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.417,
+          "title_similarity": 0.323,
+          "shared_entities": [
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        },
+        {
+          "id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "score": 0.397,
+          "title_similarity": 0.325,
+          "shared_entities": [
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029"
+        },
+        {
+          "id": "e-o-cpo-senko-jpt-20261221",
+          "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+          "score": 0.382,
+          "title_similarity": 0.331,
+          "shared_entities": [],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "senko-jpt-fiber-to-chip-connection-collaboration-20261221"
+        },
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.366,
+          "title_similarity": 0.431,
+          "shared_entities": [],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        }
+      ],
+      "resolved_entities": [
+        "org-3gpp",
+        "org-ericsson",
+        "tech-isac",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "decision": "skipped_duplicate",
+      "reason": "same canonical source/URL"
+    }
+  ]
+}

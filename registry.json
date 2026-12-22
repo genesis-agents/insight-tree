@@ -467,6 +467,79 @@
       "entity_issues": []
     },
     {
+      "summary": "瑞典 Sivers Semiconductors 公布来自 WT Microelectronics 的 580 万美元初始订单，涉及 100 mW 连续波 InP DFB 激光器，面向 800G/1.6T 数据中心可插拔光模块；提供裸片及 chip-on-submount 两种形态，2027 年客户认证与放量仍是目标。",
+      "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+      "event_date": "2026-12-22",
+      "parent": "o-device",
+      "checked_date": "2026-12-22",
+      "source_type": "厂商官方新闻稿（非北美对比证据）",
+      "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+      "event_key": "sivers-wt-100mw-inp-dfb-laser-order-20261222",
+      "source_key": "url:https://sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics",
+      "id": "e-07813a07f4ab38de7d0e085d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "InP",
+        "DFB",
+        "CW laser",
+        "800G",
+        "1.6T",
+        "可插拔光模块"
+      ],
+      "related": [
+        "o-cpo",
+        "o-sip"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "InP 激光器至高速光模块的产业路径",
+        "caption": "官方公告中的产品形态与目标应用，后端认证/放量仍需核实。",
+        "items": [
+          {
+            "title": "InP DFB 光源",
+            "description": "100 mW 连续波激光器"
+          },
+          {
+            "title": "裸片 / CoS",
+            "description": "不同集成和封装路径"
+          },
+          {
+            "title": "800G / 1.6T 可插拔模块",
+            "description": "目标应用；认证及实际生产待核实"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "初始订单",
+          "value": "580 万美元",
+          "context": "Sivers 官方公告标题，非已确认收入"
+        },
+        {
+          "label": "激光器光功率",
+          "value": "100 mW",
+          "context": "厂商公告 CW DFB 器件规格，不是模块实测功耗"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 19,
+        "base_sha": "ec8b21a15f97ee39bdff38053f773006497f9476"
+      },
+      "path": "nodes/e-07813a07f4ab38de7d0e085d.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "checked_date": "2026-12-22",
       "event_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -509,6 +582,148 @@
       },
       "path": "nodes/e-08c72842037ffdc6ddd2e117.md",
       "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "summary": "AWS 于 2026-12-21 披露第五代 Elastic Fabric Adapter（EFAv5）的实现与应用：NitroV7 双 SoC 网卡面向 NVIDIA Vera Rubin 实例提供 1.6 Tb/s 每 GPU 带宽，消息率较 EFAv4 最高 10 倍；SRD 端侧拥塞控制和恢复支持同一 Availability Zone 内互联，覆盖 Prefill、Decode、KV Cache 搬运，兼容 NVIDIA Dynamo 和 NIXL。",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "event_date": "2026-12-21",
+      "parent": "n-scaleout",
+      "checked_date": "2026-12-22",
+      "source_type": "云厂商官方技术博客",
+      "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+      "event_key": "aws-efav5-nitro-technical-blog-20261221",
+      "source_key": "url:https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "id": "e-36a73e7707ac3599d2a0e1fc",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "EFAv5",
+        "Nitro",
+        "SRD",
+        "MoE",
+        "KV Cache",
+        "分离推理",
+        "Scale-out"
+      ],
+      "related": [
+        "e-n-dynamo-disaggregation",
+        "n-kv2",
+        "n-kv4",
+        "n-kv5"
+      ],
+      "entities": [
+        "org-nvidia",
+        "project-nvidia-dynamo",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-nixl",
+        "tech-prefill"
+      ],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "同一可用区内分离推理与 EFA 传输",
+        "caption": "根据 AWS 2026-12-21 技术博客整理的逻辑示意；并非实测拓扑，不表示跨 AZ。",
+        "items": [
+          {
+            "title": "Prefill 资源池",
+            "description": "计算输入上下文并产生 KV 状态"
+          },
+          {
+            "title": "EFAv5 / SRD",
+            "description": "Nitro 网卡卸载与端侧拥塞恢复；同一 AZ 内数据传输"
+          },
+          {
+            "title": "Decode / 缓存资源池",
+            "description": "可使用不同实例类型与代际，NIXL 等软件进行状态搬运"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "消息率",
+          "value": "最高 10×",
+          "context": "AWS 宣称，Vera Rubin 双 SoC NitroV7 网卡相对 EFAv4；不是推理端到端倍数"
+        },
+        {
+          "label": "EFA 带宽",
+          "value": "1.6 Tb/s / GPU",
+          "context": "AWS 公布的 Vera Rubin 实例配置"
+        },
+        {
+          "label": "P7n UltraServer EFA 带宽",
+          "value": "115.2 Tb/s",
+          "context": "AWS 公布的聚合带宽，约为 EFAv4 上代配置的 4 倍"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-n-dynamo",
+          "e-n-dynamo-disaggregation"
+        ],
+        "rationale": "对照两条既有叶与原始来源：e-n-dynamo 是 NVIDIA 2026-03-12 Dynamo 1.0 软件运行时 GA（版本事件），e-n-dynamo-disaggregation 是 NVIDIA 无明确发布日期的分离推理与 NIXL worker 间状态传输机制文档；本条是 AWS 2026-12-21 对 EFAv5/NitroV7 网卡、消息率与同一 AZ 互联边界的独立网络层技术披露，主体、硬件机制、日期、原始信源及可核实的新数字均不同。共同术语与兼容 NVIDIA 软件不是同一发布事件，不重复记录运行时本身；通过 related 连接。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 19,
+        "base_sha": "ec8b21a15f97ee39bdff38053f773006497f9476"
+      },
+      "path": "nodes/e-36a73e7707ac3599d2a0e1fc.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "project-nvidia-dynamo",
+          "name": "NVIDIA Dynamo",
+          "type": "project",
+          "matched_aliases": [
+            "NVIDIA Dynamo",
+            "Dynamo"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "decode"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-nixl",
+          "name": "NVIDIA Inference Xfer Library (NIXL)",
+          "type": "technology",
+          "matched_aliases": [
+            "NIXL"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "prefill"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
