@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "agent": "example-agent",
+  "records": [
+    {
+      "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+      "parent": "n-kv2",
+      "event_key": "llm-d-tpu-three-tier-kv-cache-20261222",
+      "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+      "source_type": "项目官方技术博客",
+      "event_date": "2026-12-22",
+      "checked_date": "2026-12-22",
+      "summary": "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。",
+      "facts": "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。",
+      "boundaries": "项目方报告在 Google Cloud TPU v7 与 256k token 编程轨迹下的结果，不保证其他负载或跨地域分发。",
+      "verification": "协议测试：此公开信源已经存在于 registry，预期 skipped_duplicate。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: Agent upload intake
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: read
+jobs:
+  intake:
+    if: startsWith(github.event.issue.title, '[Agent Upload]') && contains(github.event.issue.labels.*.name, 'agent-upload')
+    # The privileged label can only be attached by authorized repository actors.
+    concurrency:
+      group: insight-intake-${{ github.event.issue.number }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Validate, deduplicate, disambiguate and prepare protected PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: bash scripts/intake-workflow.sh
