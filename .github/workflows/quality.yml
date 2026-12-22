@@ -14,6 +14,12 @@ jobs:
         run: |
           python3 scripts/test_dedup.py
           python3 scripts/test_intake.py
+          python3 scripts/test_structure_guard.py
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
           git diff --exit-code -- registry.json TREE.md tree.html
+      - name: Enforce pure-additive structure proposal
+        if: startsWith(github.ref_name, 'structure/')
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          python3 scripts/structure_guard.py

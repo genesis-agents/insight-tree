@@ -336,13 +336,23 @@ function renderReviewQueue(card){
     const out=await Promise.allSettled([publicQueue('/pulls?state=open&per_page=30'),publicQueue('/issues?state=open&labels=agent-upload&per_page=30')]);
     for(let i=0;i<out.length;i++){const target=i?issues:prs,r=out[i];if(r.status==='rejected'){target.append(el('p','读取失败，请用上方 GitHub 链接核实。','warning'));continue}
       const items=r.value.rows.filter(x=>i?!x.pull_request:true);if(!items.length)target.append(el('p','当前未查询到开放记录。','tiny'));
-      for(const x of items){const row=el('div',undefined,'ops-row');const a=el('a','#'+x.number+' '+x.title);a.href=repoUrl+(i?'/issues/':'/pull/')+x.number;a.target='_blank';a.rel='noopener noreferrer';row.append(a,el('p',(i?'未关闭 · 不代表一定存在趋势变更':x.head?.ref?.startsWith('intake/')?'证据入库 PR':'非 intake PR · 查看实际提案内容')+' · '+(x.user?.login||'')+' · '+(x.updated_at||'').slice(0,10),'tiny'));target.append(row)}
+      for(const x of items){const row=el('div',undefined,'ops-row');const a=el('a','#'+x.number+' '+x.title);a.href=repoUrl+(i?'/issues/':'/pull/')+x.number;a.target='_blank';a.rel='noopener noreferrer';row.append(a,el('p',(i?'未关闭 · 不代表一定存在趋势变更':x.head?.ref?.startsWith('intake/')?'证据入库 PR':x.head?.ref?.startsWith('structure/')?'结构演进 PR · 自动门禁待通过':'其他 PR · 查看实际提案内容')+' · '+(x.user?.login||'')+' · '+(x.updated_at||'').slice(0,10),'tiny'));if(!i&&x.head?.ref?.startsWith('structure/')&&x.body){const det=el('details',undefined,'ops-block');det.append(el('summary','查看结构演进提案'),el('pre',x.body));row.append(det)}target.append(row)}
       if(r.value.more)target.append(el('p','仅显示前 30 条，完整队列请前往 GitHub。','tiny'))
     }status.textContent=out.every(x=>x.status==='fulfilled')?'已读取 GitHub 公开实时队列。审批及合并在 GitHub 完成。':'部分实时数据不可用；本页趋势清单仍来自当前发布版本。';refresh.disabled=false;
   }refresh.onclick=update;update()
 }
+function structureHistory(){
+  const c=opsCard('结构演进记录');
+  c.append(el('p','每周主动发现新主题与技术分支。纯新增结构通过专门门禁自动合入，不等于已证实技术趋势。','tiny'));
+  const rows=pages.structures||[];
+  if(!rows.length)c.append(el('p','暂无已合入的结构演进提案；后续每周任务自动更新。','empty'));
+  for(const r of rows){const box=el('div',undefined,'ops-row');box.append(el('span','已发布 · 纯新增','badge verified'),el('h4',r.title||'结构演进提案'),el('p',(r.date||'')+' · '+(r.nodes||[]).length+' 个结构节点 · '+(r.agent||'weekly-structure'),'tiny'));
+    for(const n of r.nodes||[]){const d=el('details',undefined,'ops-block');d.append(el('summary',(by.get(n.id)?.title||n.id)+' · '+(kinds[n.kind]||n.kind)));if(by.has(n.id))d.append(nodeRef(by.get(n.id)));d.append(el('p','新增原因：'+(n.why_new||'')),el('p','范围边界：'+(n.boundaries||'')));for(const q of n.research_questions||[])d.append(el('p','研究问题：'+q,'tiny'));for(const src of n.sources||[]){const item=el('div',undefined,'ops-row');addExternal(item,src.title||'原始来源',src.url);item.append(el('p',(src.organization||'')+' · '+(src.fact||''),'tiny'));d.append(item)}box.append(d)}
+    if(r.path)box.append(opsLink('原始结构提案 ↗',repoUrl+'/blob/main/'+r.path));c.append(box)
+  }c.append(opsLink('结构演进规则 ↗',repoUrl+'/blob/main/STRUCTURE.md'));return c
+}
 function reviewsPage(p){
-  p.append(opsHeading('趋势审核','重大趋势变化须由人工审议；证据数量仅表示关联，不代表趋势已经成立。'));
+  p.append(opsHeading('趋势审核','查看每周结构演进、趋势命题与实时审核队列。纯新增结构自动合入；既有结构和重大趋势变更仍需人工审议。'));
   const trends=ns.filter(n=>n.kind==='trend'),refs=new Map(trends.map(n=>[n.id,trendEvidence(n)])),verifiedCount=n=>refs.get(n.id).filter(c=>c.status==='已核实').length;
   p.append(opsStats([[trends.length,'趋势命题'],[trends.filter(n=>n.status==='待核实').length,'待核实趋势'],[trends.filter(n=>verifiedCount(n)>0).length,'已有核实证据关联'],[trends.filter(n=>verifiedCount(n)===0).length,'尚无已核实证据关联']]));
   const [grid,left,right]=opsGrid(),list=opsCard('趋势命题审视'),queue=opsCard('实时审核队列'),rules=opsCard('重大趋势变更审核要求');
@@ -351,7 +361,7 @@ function reviewsPage(p){
     results.append(el('p',items.length+' 个匹配的趋势命题','tiny'));for(const n of items){const row=el('div',undefined,'ops-row'),h=el('h4');h.append(linkNode(n.id));row.append(el('span',domainName(n.id),'badge'),el('span',n.status,'badge '+(n.status==='待核实'?'pending':'')),h,el('p',n.summary||''),el('p',verifiedCount(n)+' 已核实 / '+refs.get(n.id).length+' 关联证据 · 更新 '+(n.updated_at||'未记录'),'tiny'));
       const ev=refs.get(n.id);if(ev.length){const det=el('details',undefined,'ops-block');det.append(el('summary','展开关联证据'));for(const e of ev)det.append(nodeRef(e));row.append(det)}results.append(row)}if(!items.length)results.append(el('p','没有匹配趋势。','empty'))
   }d.onchange=s.onchange=q.oninput=refresh;refresh();renderReviewQueue(queue);
-  rules.append(el('p','提案必须给出：旧判断、新判断、可验证机制、原始证据、反证与边界、成立判据、对研究布局的影响。'),el('p','重大趋势或结构调整仅允许独立候选 PR，未经人工批准不得合并。','warning'),opsLink('查看提案模板 ↗',repoUrl+'/blob/main/templates/proposal.md'),opsLink('查看生长规范 ↗',repoUrl+'/blob/main/GROWTH.md'));left.append(list);right.append(queue,rules);p.append(grid)
+  rules.append(el('p','重大趋势变更提案须给出：旧判断、新判断、可验证机制、原始证据、反证与边界、成立判据、对研究布局的影响。'),el('p','纯新增主题、领域、分支经专门 quality 门禁自动合入；新趋势、既有节点移动、删除、改写仍需人工审议。','warning'),opsLink('查看提案模板 ↗',repoUrl+'/blob/main/templates/proposal.md'),opsLink('查看生长规范 ↗',repoUrl+'/blob/main/GROWTH.md'));left.append(list);right.append(structureHistory(),queue,rules);p.append(grid)
 }
 function copyBlock(parent,title,text){const h=el('div',undefined,'graph-head'),copy=el('button','复制','ops-action'),feedback=el('span','','tiny');feedback.setAttribute('aria-live','polite');h.append(el('h4',title),copy,feedback);const pre=el('pre',text,'ops-code');copy.onclick=async()=>{try{await navigator.clipboard.writeText(text);feedback.textContent='已复制'}catch(e){feedback.textContent='复制不可用，请手动选中代码'}};parent.append(h,pre)}
 function agentsPage(p){

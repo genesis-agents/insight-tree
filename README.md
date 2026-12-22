@@ -20,7 +20,7 @@
 - `registry.json` 、`TREE.md` 与 `tree.html` 是派生索引，便于 Agent 去重、机器读取以及交互式树状浏览。
 - 节点具有稳定 ID、父节点、类型、状态及跨节点关联；新增叶子不会更改已有节点 ID。
 - 本地可用 VS Code/Foam 或 Obsidian 编辑。用 Markmap 查看 TREE.md；在 GitHub 页面也可以按 Markdown 链接浏览。
-- 每次增长通过 Git Commit 或 Pull Request 保留历史。新证据自动入库；新趋势、重大判断变化和分类层级重构必须经人工审核。
+- 每次增长通过 Git Commit 或 Pull Request 保留历史。新证据自动入库；每周纯新增主题、领域、技术分支通过 [结构演进门禁](STRUCTURE.md) 自动合入，新趋势、重大判断变化和既有分类层级重构仍须人工审核。
 
 ## 初始范围
 

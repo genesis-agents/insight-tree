@@ -80,7 +80,9 @@ def rebuild():
           if re.fullmatch(r'\d{4}-\d{2}-\d{2}',p.stem)]
     receipts=[json.loads(p.read_text(encoding='utf-8'))
               for p in sorted((ROOT/'intake').glob('issue-*.json'))]
-    pages={'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
+    structures=[{'path':str(p.relative_to(ROOT)),**json.loads(p.read_text(encoding='utf-8'))}
+                for p in sorted((ROOT/'proposals').glob('structure-*.json'),reverse=True)]
+    pages={'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
            'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}
     embedded=json.dumps({**registry,'details':details,'pages':pages},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')

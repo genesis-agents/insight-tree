@@ -58,3 +58,7 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 ## 叶节点内容质量与实体图谱
 
 推荐每条新证据提供 `insight`（核心洞察，明确研究判断而非已核实事实）、`research`（研究机会与可验证问题），以及有来源的 `metrics` 和机制 `visual`。两个新增字段兼容 v1 既有 Agent。已归一实体自动在树视图中生成可点击的实体入口与双向图谱；共现只表示共同关联到知识节点。
+
+## 结构演进（独立于证据入口）
+
+每周结构演进 Agent 依据 [STRUCTURE.md](STRUCTURE.md) 扫描所有主题的分类空白。仅新增 theme/domain/branch 走 structure/ PR 专门门禁；普通上传接口不能创建结构或趋势节点。既有节点不被移动、删除或改写，新增结构经保护检查自动合入，提案保留在 proposals/。
