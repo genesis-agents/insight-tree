@@ -1,0 +1,41 @@
+---
+id: "e-n-dynamo-disaggregation"
+parent: "n-kv2"
+kind: "evidence"
+title: "NVIDIA Dynamo：分离推理与 NIXL KV 传输"
+status: "已核实"
+tags: []
+related: ["n-kv3", "n-kv4"]
+source_key: "url:https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving"
+source_url: "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving"
+source_type: "企业官方技术文档"
+event_date: ""
+checked_date: "2026-12-22"
+updated_at: "2026-12-22"
+summary: "官方 Dynamo 文档描述了 prefill/decode 分离：路由组件选择处理 worker，KV 状态由传输组件在 worker 间搬运，并支持非阻塞传输。"
+---
+
+# NVIDIA Dynamo：分离推理与 NIXL KV 传输
+
+## 核实事实
+
+官方 Dynamo 文档描述了 prefill/decode 分离：路由组件选择处理 worker，KV 状态由传输组件在 worker 间搬运，并支持非阻塞传输。
+
+## 验证判据与边界
+
+文档支持 worker 间 KV 移动；没有据此确认跨区域、跨运营主体或远距离部署。文档未标明本次页面发布日期。
+
+## 原始来源
+
+- [NVIDIA Dynamo：分离推理与 NIXL KV 传输](https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving)
+- 来源日期：未提供
+- 核实日期：2026-12-22
+
+## 父节点
+
+- [集群内共享与迁移](n-kv2.md)
+
+## 关联节点
+
+- [KV 感知路由](n-kv3.md)
+- [跨集群 KV 传输](n-kv4.md)

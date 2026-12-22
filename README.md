@@ -1,2 +1,35 @@
-# insight-tree
-A private, Git-backed evolving research knowledge tree. Initial focus: wireless, optical and network communications.
+# Insight Tree｜洞察演进树
+
+这是一个以 Git 版本管理为基础、用于持续积累研究证据与技术判断的私有知识库。通信技术为首个主题，根节点可增加其他主题。
+
+## 入口
+
+- [浏览洞察树](TREE.md)
+- [互动树快照](tree.html)：下载或克隆仓库后打开本地 HTML，支持搜索、折叠及关联跳转；GitHub 不运行仓库中的 HTML。
+- [节点查询索引](registry.json)
+- [生长与证据规范](GROWTH.md)
+- [每日增量日志](daily/)
+- [待审议趋势](proposals/)
+- [Agent 工作规则](AGENTS.md)
+
+## 数据结构
+
+- `nodes/<id>.md` 是唯一知识源：YAML 前置元数据 + Markdown 正文。
+- `registry.json` 、`TREE.md` 与 `tree.html` 是派生索引，便于 Agent 去重、机器读取以及交互式树状浏览。
+- 节点具有稳定 ID、父节点、类型、状态及跨节点关联；新增叶子不会更改已有节点 ID。
+- 本地可用 VS Code/Foam 或 Obsidian 编辑。用 Markmap 查看 TREE.md；在 GitHub 页面也可以按 Markdown 链接浏览。
+- 每次增长通过 Git Commit 或 Pull Request 保留历史。新证据自动入库；新趋势、重大判断变化和分类层级重构必须经人工审核。
+
+## 初始范围
+
+通信技术 → 无线通信、光通信、网络通信。
+各领域的起始趋势属于可验证研究命题；没有充分证据的节点一律标记待核实。已核实证据仅表示引用的原始资料支持该条记录，不代表相关趋势或厂商性能声明已独立证实。
+
+## 本地验证
+
+```bash
+python3 scripts/rebuild.py
+git diff -- TREE.md registry.json
+```
+
+不在仓库保存 API Key、认证凭证或未经授权的内部文档。

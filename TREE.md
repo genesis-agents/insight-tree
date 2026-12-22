@@ -1,0 +1,74 @@
+# 洞察树 Insight Tree
+
+> GitHub 上可直接展开浏览目录；本文件也可以用 Markmap 渲染为互动树。
+> 此文件由节点生成，更新节点后重新构建；趋势节点是研究命题，并不等于已证实的结论。
+
+- [洞察树根节点](nodes/root.md)
+  - [通信技术](nodes/communication.md) · 结构
+    - [光通信](nodes/optical.md) · 结构
+      - [光器件与集成光子](nodes/o-device.md) · 结构
+        - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
+          - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
+        - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
+          - [Hyperlume 光互联线索](nodes/e-o-micro.md) · 待核实
+        - [硅光与异质集成](nodes/o-sip.md) · 待核实
+      - [光网络与光交换](nodes/o-switch.md) · 结构
+        - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
+        - [全频谱转发 FST](nodes/o-fst.md) · 待核实
+        - [跨数据中心光互联](nodes/o-dci.md) · 待核实
+      - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
+        - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
+          - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
+        - [物理模型与可微仿真](nodes/o-physics.md) · 待核实
+          - [Flexcompute 物理仿真线索](nodes/e-o-solver.md) · 待核实
+        - [自治光系统实验闭环](nodes/o-auto.md) · 待核实
+      - [高速光传输与相干系统](nodes/o-transport.md) · 结构
+        - [C+L 与宽带光系统](nodes/o-cl.md) · 待核实
+        - [多路子载波与 DMB](nodes/o-dmb.md) · 待核实
+        - [相干光与 oDSP 演进](nodes/o-coherent.md) · 待核实
+        - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
+    - [无线通信](nodes/wireless.md) · 结构
+      - [6G 空口与物理层](nodes/w-air.md) · 结构
+        - [极致 MIMO 与连续覆盖](nodes/w-mimo.md) · 待核实
+        - [波形与编码演进](nodes/w-waveform.md) · 待核实
+        - [频谱与新频段](nodes/w-spectrum.md) · 待核实
+      - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
+        - [从参数优化到空口结构发现](nodes/w-design.md) · 待核实
+          - [判定“发现”还是“优化”](nodes/q-w-discover.md) · 待研究
+        - [无线环境/认知模型](nodes/w-world.md) · 待核实
+        - [无线自主测试床与数字孪生](nodes/w-test.md) · 待核实
+      - [无线网络架构](nodes/w-arch.md) · 结构
+        - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
+          - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
+          - [AI-RAN 样板与标准线索](nodes/e-w-air.md) · 待核实
+        - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
+        - [Token 通信与语义传输](nodes/w-token.md) · 待核实
+      - [无线能效与设备智能](nodes/w-energy.md) · 结构
+        - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
+        - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
+    - [网络通信](nodes/network.md) · 结构
+      - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
+        - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
+          - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
+        - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
+        - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
+      - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
+        - [KV 感知路由](nodes/n-kv3.md) · 待核实
+          - [层级调度相关专利线索](nodes/e-n-layer.md) · 待核实
+        - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
+        - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
+          - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究
+        - [跨集群 KV 传输](nodes/n-kv4.md) · 待核实
+          - [NVIDIA 跨数据中心 KV 交换专利线索](nodes/e-n-patent.md) · 待核实
+        - [集群内共享与迁移](nodes/n-kv2.md) · 待核实
+          - [Dynamo / NIXL 相关实践线索](nodes/e-n-dynamo.md) · 待核实
+          - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
+      - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
+        - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
+        - [网络世界模型](nodes/n-world.md) · 待核实
+        - [网络仿真与自主实验闭环](nodes/n-test.md) · 待核实
+      - [网络原生智能与设备软件](nodes/n-intel.md) · 结构
+        - [嵌入式推理数据总线](nodes/n-bus.md) · 待核实
+        - [网络数据与流式计算融合](nodes/n-data.md) · 待核实
+        - [自治网络与网络智能体](nodes/n-autonomy.md) · 待核实
+          - [闭环自治的安全回退边界](nodes/q-n-agent.md) · 待研究
