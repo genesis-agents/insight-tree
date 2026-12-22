@@ -4,6 +4,11 @@
 > 此文件由节点生成。趋势节点是研究命题，并不等于已证实的结论。
 
 - [洞察树根节点](nodes/root.md)
+  - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
+    - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
+      - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
+    - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
+      - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
