@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "issue": 6,
+  "base_sha": "802236dcaffff53155910d17c13daed1a4660791",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-d779c48c530416b328988429",
+      "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-cbc79a76e59a7b23b78caae3",
+      "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-3gpp"
+      ],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
