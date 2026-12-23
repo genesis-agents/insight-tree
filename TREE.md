@@ -47,11 +47,13 @@
           - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
+          - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
         - [从参数优化到空口结构发现](nodes/w-design.md) · 待核实
           - [判定“发现”还是“优化”](nodes/q-w-discover.md) · 待研究
         - [无线环境/认知模型](nodes/w-world.md) · 待核实
         - [无线自主测试床与数字孪生](nodes/w-test.md) · 待核实
+          - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
@@ -60,6 +62,7 @@
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
+        - [加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度](nodes/e-f0c5cf8eec70d71e4d2c0183.md) · 已核实
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
         - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
@@ -81,8 +84,10 @@
         - [跨集群 KV 传输](nodes/n-kv4.md) · 待核实
           - [NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露](nodes/e-n-patent.md) · 已核实
         - [集群内共享与迁移](nodes/n-kv2.md) · 待核实
+          - [Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）](nodes/e-470ae3b79587f43bb8f101c5.md) · 已核实
           - [NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布](nodes/e-n-dynamo.md) · 已核实
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
+          - [UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输](nodes/e-d5e8d0f5f53af1dfb8102226.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
         - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
