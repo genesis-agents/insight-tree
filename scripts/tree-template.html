@@ -402,12 +402,32 @@ function synthesisPage(p){
   }select.onchange=render;render()
 }
 function ontologyPage(p){
-  const ontology=data.ontology||{relations:[],relation_types:{},gaps:{}},relations=ontology.relations||[],types=ontology.relation_types||{},gaps=ontology.gaps||{};
+  const ontology=data.ontology||{relations:[],relation_types:{},gaps:{}},relations=ontology.relations||[],types=ontology.relation_types||{},gaps=ontology.gaps||{},healthData=ontology.health||{},queue=ontology.review_queue||[];
   const name=id=>entityBy.get(id)?.name||by.get(id)?.title||id;
   const itemLink=id=>opsLink(name(id),entityBy.has(id)?'#entity/'+id:'#node/'+id);
   p.append(opsHeading('科研本体 · Research Ontology','用原始证据核实实体与语义关系；知识缺口驱动下一次研究。'));
-  p.append(opsStats([[entities.length,'规范实体'],[relations.length,'已发布语义关系'],[Object.keys(types).length,'关系类型'],[(gaps.evidence_without_entities||[]).length,'证据缺少实体']]));
+  p.append(opsStats([[entities.length,'规范实体'],[relations.length,'已发布语义关系'],[(healthData.entities_with_relations??0)+' / '+entities.length,'实体关系覆盖'],[(healthData.evidence_with_relations??0)+' / '+(healthData.verified_evidence??0),'关系证据覆盖']]));
   const [grid,left,right]=opsGrid();p.append(grid);
+  const traceCard=opsCard('关系溯源'),traceSelect=el('select'),traceOut=el('div'),traceLabel=el('label','选择一个规范实体或研究命题：');
+  traceSelect.setAttribute('aria-label','选择知识溯源起点');
+  for(const [group,values] of [['规范实体',entities],['趋势命题',ns.filter(n=>n.kind==='trend')],['证据',ns.filter(n=>n.kind==='evidence')]]){
+    const opts=el('optgroup');opts.label=group;
+    for(const item of [...values].sort((a,b)=>name(a.id).localeCompare(name(b.id),'zh'))){const opt=el('option',name(item.id));opt.value=item.id;opts.append(opt)}traceSelect.append(opts);
+  }
+  if(entityBy.has('tech-nixl'))traceSelect.value='tech-nixl';
+  traceLabel.append(traceSelect);traceCard.append(traceLabel,el('p','展示最多两跳实际已发布关系；不推导新关系、不将跨节点导航当作支撑。','tiny'),traceOut);left.append(traceCard);
+  function drawTrace(){
+    traceOut.replaceChildren();const start=traceSelect.value,seen=new Set([start]),chosen=new Map();let frontier=[start];
+    for(let hop=0;hop<2;hop++){const next=[];for(const id of frontier){for(const r of relations){if(r.subject!==id&&r.object!==id)continue;if(!chosen.has(r.id)&&chosen.size>=40)continue;chosen.set(r.id,r);const other=r.subject===id?r.object:r.subject;if(!seen.has(other)){seen.add(other);next.push(other)}}}frontier=next;}
+    for(const r of relations)if(r.evidence_ids.includes(start)&&chosen.size<40)chosen.set(r.id,r);
+    const box=el('div',undefined,'history-links');box.append(el('strong','起点：'),itemLink(start));traceOut.append(box);
+    for(const r of chosen.values()){const line=el('div',undefined,'history-links');line.append(itemLink(r.subject),el('span',' → '+(types[r.predicate]?.label||r.predicate)+' → '),itemLink(r.object));traceOut.append(line,el('p',r.statement,'tiny'));}
+    if(!chosen.size)traceOut.append(el('p','暂无显式关系。','empty'));
+    const anchors=new Map();for(const r of chosen.values())for(const a of r.sources||[])anchors.set(a.id,a);
+    if(anchors.size){const aBox=el('div',undefined,'history-links');aBox.append(el('strong','原始证据：'));for(const a of anchors.values())aBox.append(itemLink(a.id),opsLink('来源',a.source_url));traceOut.append(aBox);}
+    const candidate=queue.find(q=>q.id===start);
+    if(candidate?.candidate_evidence?.length){traceOut.append(el('p','以下为结构导航关联的证据候选，未认定为支撑：','history-notice'));for(const a of candidate.candidate_evidence){const line=el('div',undefined,'history-links');line.append(itemLink(a.id),opsLink('原始来源',a.source_url));traceOut.append(line);}}
+  }traceSelect.onchange=drawTrace;drawTrace();
   const rel=opsCard('证据锚定的关系'),filter=el('input'),select=el('select'),holder=el('div');
   filter.placeholder='搜索实体、机制、关系…';filter.setAttribute('aria-label','搜索语义关系');
   const all=el('option','全部关系类型');all.value='';select.append(all);
@@ -419,6 +439,10 @@ function ontologyPage(p){
     const links=el('div',undefined,'history-links');for(const source of r.sources||[]){links.append(itemLink(source.id),opsLink('原始来源',source.source_url));}card.append(links);holder.append(card);}
   }
   filter.oninput=draw;select.onchange=draw;draw();left.append(rel);
+  const queueCard=opsCard('趋势命题待审队列');
+  queueCard.append(el('p',(healthData.trends_with_related_evidence_pending_review??0)+' 个趋势已有直接导航证据待审；'+(healthData.trends_without_direct_evidence_links??0)+' 个待研究趋势尚无直接证据链接。','history-notice'));
+  const qList=el('div');for(const q of queue){const d=el('details'),summary=el('summary',q.title+' · '+q.related_verified_events+' 个关联事件');d.append(summary);d.append(el('p',q.state==='research_gap'?'待补充直接关联证据；不代表命题错误。':'相关证据仅是审核候选；不得据此推断支撑或确认命题。','tiny'));
+    for(const e of q.candidate_evidence){const line=el('div',undefined,'history-links');line.append(itemLink(e.id),opsLink('原始来源',e.source_url));d.append(line)}const open=el('button','查看溯源','ops-action');open.onclick=()=>{traceSelect.value=q.id;drawTrace();traceCard.scrollIntoView({block:'nearest'})};d.append(open);qList.append(d)}queueCard.append(qList);right.append(queueCard);
   const health=opsCard('知识缺口');
   for(const [key,label] of Object.entries({evidence_without_entities:'证据缺少规范实体',trends_without_explicit_support:'趋势缺少显式支撑关系',entities_without_verified_evidence:'实体缺少已核实证据',unresolved_entity_nodes:'待消歧节点'})){
     const ids=gaps[key]||[],d=el('details'),s=el('summary',label+' · '+ids.length);d.append(s);

@@ -39,3 +39,11 @@ python3 scripts/ontology.py --mcp
 Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未加 agent-upload 标签的 `[Ontology Feedback] <简明问题>` Issue，body 为公开可核验问题及 JSON：version=1, agent, kind (gap/conflict/stale/useful), query, referenced_ids, rationale, source_urls（如有）、checked_date。不得上传私有对话、身份、凭据、内容无关的遥测。先查已有反馈 Issue，重复反馈在原 Issue 中追加独立证据，避免刷量。反馈不是验证事实，更不自动修改知识。
 
 每日 Agent 检查未解决的反馈、ontology.gaps 中缺少实体引用的证据，优先补足；周期归纳 Agent 报告关系覆盖、趋势缺少显式支持、缺口处理结果和下一次核实问题。无数据不凑数；未经实际 Agent 调用不统计使用量。结构 Agent 每周比较关系类型能否表达反复出现的真实问题，只有至少两个独立实际例子才提出关系类型候选，明确定义、反例、类型约束、与旧关系差异和迁移/兼容方案，单独 PR 人工审阅，禁止自动改既有语义。UI 的科研本体页展示真实关系及缺口。
+
+## v1.1：证据溯源、检索排序与研究反馈队列
+
+在原有只读接口之上：
+- `python3 scripts/ontology.py --trace tech-nixl --depth 2`（MCP `ontology_trace`）：从实体、证据、关系或趋势 ID 追踪最多三跳实际有向关系，返回原始边、source anchors 及单独的导航证据候选。允许沿逆向探索但保留实际方向；不建立传递关系或因果推断。
+- `python3 scripts/ontology.py --review-queue`（MCP `ontology_review_queue`）：对缺少已发布 supports/validates 的趋势，按真实直接 parent/related 关联的独立事件数优先级排列。没有直接链接者仍是研究缺口；有导航链接不代表这些证据支撑命题，更不是确认趋势。核实后，研究判断仍走独立人工审核。
+- 检索依次按名称/别名精确匹配、名称相关性、来源支撑类别、明确事件日期、稳定 ID 排序，返回可解释 ranking/retrieval 字段；未知日期不以核实日期替代。来源类别仅是相关结果排序信号，不是真实性或权威性的定量分数，更不把厂商声明当独立实验证据。
+- `registry.json.ontology.health` 展示已核实证据/实体有多少锚定显式关系、尚缺显式支持且可审阅的趋势、缺少直接证据链接的待研究趋势；`review_queue` 公开可重建。UI 提供关系溯源与缺口待审队列。每日 Agent 从队列优先补齐缺口、使用实际反馈 Issue，周期 Agent 汇总健康指标与候选状态；不伪造使用遥测。

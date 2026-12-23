@@ -4,7 +4,7 @@ Markdown frontmatter uses JSON-compatible YAML values."""
 from pathlib import Path
 import json, re
 from dedup import audit, resolve
-from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard
+from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard, health as ontology_health, review_queue as ontology_review_queue
 ROOT=Path(__file__).resolve().parents[1]
 NODES=ROOT/'nodes'
 def read_node(p):
@@ -64,6 +64,8 @@ def rebuild():
     quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
     registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows,'ontology':build_ontology(ROOT,rows,ents)}
     registry['ontology']['gaps']=ontology_gaps(registry)
+    registry['ontology']['health']=ontology_health(registry)
+    registry['ontology']['review_queue']=ontology_review_queue(registry)
     (ROOT/'registry.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     children={}
     for n in rows:children.setdefault(n['parent'],[]).append(n)
