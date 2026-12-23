@@ -18,6 +18,7 @@ jobs:
           python3 scripts/test_intake.py
           python3 scripts/test_structure_guard.py
           python3 scripts/test_entity_review.py
+          python3 scripts/test_synthesis_guard.py
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
           git diff --exit-code -- registry.json TREE.md tree.html
@@ -31,3 +32,8 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           python3 scripts/entity_review.py --guard
+      - name: Enforce evidence-anchored immutable synthesis report
+        if: startsWith(github.ref_name, 'synthesis/')
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          python3 scripts/synthesis_guard.py

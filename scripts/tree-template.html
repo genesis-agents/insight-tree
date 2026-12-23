@@ -35,7 +35,7 @@
 .ops-fields{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ops-fields code{border:1px solid var(--line);border-radius:4px;background:#f3f7fa;padding:3px 6px;color:#245f93;font-size:12px}
 @media(max-width:800px){#operationsView{padding:0 10px;margin:12px auto}.ops-grid{grid-template-columns:1fr}.ops-card{padding:14px}.ops-heading h2{font-size:22px}}
 </style></head><body>
-<header><div><h1>Insight Tree · 洞察演进树</h1><p>日积月累的技术认知 · 从公开证据到可追溯判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>趋势命题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
+<header><div><h1>Insight Tree · 洞察演进树</h1><p>日积月累的技术认知 · 从公开证据到可追溯判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>趋势命题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
 <div class="shell" id="mainShell"><section class="panel"><div class="viewbar"><button id="treeMode" aria-pressed="true">树视图</button><button id="graphMode" aria-pressed="false">实体图谱</button><button id="globalMode" aria-pressed="false">全局图谱</button></div><div class="bar" id="sidebarbar"><input id="search" placeholder="搜索技术、实体、信源…" aria-label="搜索洞察"><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>待研究</option></select><button id="expand">展开</button><button id="collapse">收起</button></div><div id="tree"></div></section><section class="panel detail" id="detail"></section></div>
 <section id="globalView" hidden aria-label="全局知识图谱">
   <div class="global-header">
@@ -290,7 +290,7 @@ function renderGlobal(){initGlobalGraph();globalTransform();globalHover(null)}
 // Operations views are read-only projections of main and the public GitHub review queue.
 const repoUrl='https://github.com/genesis-agents/insight-tree', repoApi='https://api.github.com/repos/genesis-agents/insight-tree';
 const pages=data.pages||{},receipts=pages.receipts||[],dailyLogs=pages.logs||[];
-const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#agents':'Agent 接入'};
+const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#synthesis':'周期洞察','#agents':'Agent 接入'};
 function opsLink(label,url,primary=false){const a=el('a',label,'ops-action'+(primary?' primary':''));a.href=url;if(url.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'}return a}
 function opsCard(title){const c=el('section',undefined,'panel ops-card');c.append(el('h3',title));return c}
 function opsHeading(title,desc){const h=el('div',undefined,'ops-heading'),t=el('div');t.append(el('h2',title),el('p',desc));h.append(t,opsLink('返回洞察树','#node/'+selected));return h}
@@ -383,7 +383,25 @@ function agentsPage(p){
   for(const agent of agents){const rs=receipts.filter(r=>r.agent===agent),records=rs.flatMap(r=>(r.results||[]).map(x=>[r,x])),count=new Set(records.map(([r,x])=>intakePublished(r,x)?.id).filter(Boolean)).size,row=el('div',undefined,'ops-row');row.append(el('h4',agent),el('p',rs.length+' 批回执 · '+count+' 已入库 · '+records.filter(([,x])=>x.decision==='skipped_duplicate').length+' 重复跳过','tiny'));for(const r of rs){row.append(opsLink('Issue #'+r.issue+' ↗',repoUrl+'/issues/'+r.issue),document.createTextNode(' '))}history.append(row)}if(!agents.length)history.append(el('p','暂无已发布回执。','empty'));history.append(opsLink('查看每日入库回执','#growth'));
   guide.append(el('p','HTTP 201 仅表示 Issue 已创建，不是入库成功。查看 Issue 评论及每日增长中的正式回执；待审记录保留于 Issue。'),el('p','请勿共享 Token、提交内部资料或试图绕过分支保护。语义近邻需要核对独立事件；未知或歧义实体进入审核。','warning'),opsLink('查看待审队列','#reviews'));left.append(api);right.append(entityHistory,history,guide);p.append(grid)
 }
-function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else agentsPage(p)}
+function synthesisPage(p){
+  p.append(opsHeading('周期洞察','基于已入库证据，定期提炼关键趋势、研究线索和跨分支大颗粒研究机会。研究判断不等于事实。'));
+  const reports=pages.syntheses||[],labels={baseline:'初始基线',weekly:'周度',monthly:'月度',quarterly:'季度'};
+  if(!reports.length){const c=opsCard('周期洞察待发布');c.append(el('p','尚无已合入报告。依据已核实证据生成报告，并经独立 quality 门禁发布。','tiny'),opsLink('周期洞察规则 ↗',repoUrl+'/blob/main/SYNTHESIS.md'));p.append(c);return}
+  const tools=el('div',undefined,'ops-filters'),select=opsSelect('选择报告周期',reports.map((r,i)=>[String(i),(labels[r.cadence]||r.cadence)+' · '+r.period_start+' 至 '+r.period_end])),output=el('div');tools.append(select,opsLink('周期洞察规则 ↗',repoUrl+'/blob/main/SYNTHESIS.md'));p.append(tools,output);
+  function items(title,rows){const c=opsCard(title+' · '+rows.length);if(!rows.length){c.append(el('p','本期没有达到门槛的新增判断。','empty'));return c}
+    for(const x of rows){const row=el('article',undefined,'ops-row');row.append(el('span',x.change,'badge '+(x.change==='待验证'?'pending':'')),el('h4',x.title),el('p',x.assessment),el('p','边界：'+x.boundary,'tiny'),el('p','下一步验证：'+x.next_check));
+      const refs=el('details',undefined,'ops-block');refs.append(el('summary',x.evidence_ids.length+' 项支撑证据'+(x.counter_evidence_ids.length?' · '+x.counter_evidence_ids.length+' 项反证':'')));
+      for(const id of x.evidence_ids){if(by.has(id))refs.append(nodeRef(by.get(id)));else refs.append(el('p',id+'（历史引用）','tiny'))}
+      if(x.counter_evidence_ids.length){refs.append(el('h4','反证或相反结果'));for(const id of x.counter_evidence_ids)if(by.has(id))refs.append(nodeRef(by.get(id)))}
+      if(x.related_ids.length){refs.append(el('h4','关联研究节点'));for(const id of x.related_ids)if(by.has(id))refs.append(nodeRef(by.get(id)))}
+      row.append(refs);c.append(row)
+    }return c
+  }
+  function render(){const r=reports[Number(select.value)||0];output.replaceChildren();const intro=opsCard(r.title);intro.append(el('p',r.summary),el('p','覆盖：'+r.coverage,'tiny'),el('p','对比：'+r.comparison,'tiny'),el('p','审核 '+r.review_date+' · 基于 '+r.base_sha.slice(0,12),'tiny'),opsLink('原始审核报告 ↗',repoUrl+'/blob/main/'+r.path));output.append(intro,opsStats([[r.stats.verified_evidence,'快照已核实证据'],[r.stats.period_events,'本期精确日期事件'],[r.stats.entities,'规范实体'],[r.stats.imprecise_event_dates,'日期不精确（未计本期）']]));
+    const [grid,left,right]=opsGrid();left.append(items('关键趋势',r.key_trends),items('大颗粒研究机会',r.major_topics));right.append(items('重点线索',r.clues));output.append(grid)
+  }select.onchange=render;render()
+}
+function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else agentsPage(p)}
 
 $('globalMode').onclick=()=>route('#global');$('globalTreeMode').onclick=()=>route('#node/'+selected);$('globalEntityMode').onclick=()=>route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected);$('globalModeActive').onclick=()=>globalFit();
 $('search').addEventListener('input',render);$('filter').addEventListener('change',render);$('expand').onclick=()=>{opened=new Set(ns.map(n=>n.id));render()};$('collapse').onclick=()=>{opened=new Set(['root','communication']);render()};$('treeMode').onclick=()=>{$('search').value='';route('#node/'+selected)};$('graphMode').onclick=()=>{$('search').value='';route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected)};window.addEventListener('hashchange',applyRoute);applyRoute();
