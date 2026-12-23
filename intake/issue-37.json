@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "issue": 37,
+  "base_sha": "82eebb4262effc5eba3cca4b4d5d9cc2cf1a188c",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-2067040fec9cdb50683e0733",
+      "event_key": "samsung-intel-ai-vran-xeon6-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-01b1c0fbc69f68fb5e90d0d5",
+      "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.294,
+          "title_similarity": 0.275,
+          "shared_entities": [
+            "org-ericsson"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "org-ericsson"
+      ],
+      "unresolved_entities": [],
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
