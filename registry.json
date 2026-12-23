@@ -763,6 +763,51 @@
       "entity_issues": []
     },
     {
+      "title": "AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍",
+      "checked_date": "2026-12-22",
+      "source_type": "厂商官方技术博客",
+      "parent": "ai-compute-memory",
+      "event_date": "2026-12-21",
+      "event_key": "amd-kernelforge-open-source-20261221",
+      "summary": "AMD 官方博客称 ROCm Hyperloom 的内核智能体 KernelForge 以 MIT 许可开源：智能体只提优化方案，测量、版本控制、记忆与时间预算由框架掌控，防 reward hacking；对 GLM 5.2 推理的 21 个 GEMM/MoE 算子各跑 48 小时 campaign，相对 AITER 生产实现平均加速 1.50 倍。",
+      "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/kernelforge/README.html",
+      "source_key": "url:https://rocm.blogs.amd.com/software-tools-optimization/kernelforge/README.html",
+      "id": "e-2c4e012764d1e285c9a96ef9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "GPU内核",
+        "推理优化",
+        "AMD"
+      ],
+      "related": [
+        "ai-infrastructure"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "21个算子平均加速",
+          "value": "1.50倍",
+          "context": "AMD官方博客口径：各48小时campaign、13种形状等权平均、相对AITER生产实现"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 24,
+        "base_sha": "283e050ec79a94ff6a5c008ac52a6d41d78a346b"
+      },
+      "path": "nodes/e-2c4e012764d1e285c9a96ef9.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "AWS 于 2026-12-21 披露第五代 Elastic Fabric Adapter（EFAv5）的实现与应用：NitroV7 双 SoC 网卡面向 NVIDIA Vera Rubin 实例提供 1.6 Tb/s 每 GPU 带宽，消息率较 EFAv4 最高 10 倍；SRD 端侧拥塞控制和恢复支持同一 Availability Zone 内互联，覆盖 Prefill、Decode、KV Cache 搬运，兼容 NVIDIA Dynamo 和 NIXL。",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
       "event_date": "2026-12-21",
@@ -905,6 +950,63 @@
       "entity_issues": []
     },
     {
+      "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
+      "checked_date": "2026-12-22",
+      "source_type": "开源项目官方发布说明",
+      "parent": "ai-compute-memory",
+      "event_date": "2026-12-22",
+      "event_key": "sglang-1-0-1-release-20261222",
+      "summary": "SGLang 官方发布说明称 1.0.1 汇入 2,256 个 PR：稠密模型可直接在线 NVFP4 量化服务，Qwen3.6-27B 在单张 B300 上解码提速 1.8 倍、占用从 51GB 降至 19GB；免训练推理循环让 gpt-oss-20b 在 AIME 2025 提升 7.6 分；运行基线升级到 PyTorch 2.15 与 CUDA 13.4。",
+      "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "source_key": "url:https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "id": "e-82cf11057499e945d3a85823",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "推理框架",
+        "量化",
+        "SGLang"
+      ],
+      "related": [
+        "ai-infrastructure",
+        "n-kv2"
+      ],
+      "entities": [
+        "tech-decode"
+      ],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "Qwen3.6-27B单B300解码",
+          "value": "提速1.8倍、占用51GB降至19GB",
+          "context": "SGLang官方发布说明口径，在线NVFP4量化"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 24,
+        "base_sha": "283e050ec79a94ff6a5c008ac52a6d41d78a346b"
+      },
+      "path": "nodes/e-82cf11057499e945d3a85823.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "产业联盟官方标准发布公告",
       "event_key": "ualink-consortium-200g-v1.0-ratification-20250408",
       "parent": "n-scaleup",
@@ -984,6 +1086,51 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
+      "checked_date": "2026-12-22",
+      "source_type": "厂商官方技术博客",
+      "parent": "ai-compute-memory",
+      "event_date": "2026-12-21",
+      "event_key": "amd-hyperloom-multi-branch-20261221",
+      "summary": "AMD 官方博客称 Hyperloom Multi-Branch 让多个智能体分支并行探索推理优化、只合并组合复测仍有效的改动；12 小时预算内在 8 卡 MI355X 上把 Qwen3-14B-FP8 每 GPU 输出吞吐相对默认 SGLang 启动提升 65%，通过精度检查，搜索成本 45.5 GPU 小时、LLM 费用低于 100 美元。",
+      "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-multibranch/README.html",
+      "source_key": "url:https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-multibranch/README.html",
+      "id": "e-b91cdd64878bf7f0f5f8a5fe",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "推理优化",
+        "AMD",
+        "MI355X"
+      ],
+      "related": [
+        "ai-infrastructure"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "每GPU输出吞吐",
+          "value": "提升65%",
+          "context": "AMD官方测试：8卡MI355X、Qwen3-14B-FP8、12小时预算、相对默认SGLang启动"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 24,
+        "base_sha": "283e050ec79a94ff6a5c008ac52a6d41d78a346b"
+      },
+      "path": "nodes/e-b91cdd64878bf7f0f5f8a5fe.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
