@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "types": {
+    "develops": {"label": "开发", "from": ["organization"], "to": ["technology", "project", "product", "concept"], "level": "source_documented"},
+    "publishes": {"label": "发布", "from": ["organization"], "to": ["standard", "technology", "concept", "project"], "level": "source_documented"},
+    "uses": {"label": "采用", "from": ["organization", "technology", "project", "product", "concept"], "to": ["technology", "project", "product", "concept", "standard"], "level": "source_documented"},
+    "transfers": {"label": "传输", "from": ["technology", "project", "product"], "to": ["technology", "concept"], "level": "source_documented"},
+    "implements": {"label": "实现", "from": ["technology", "project", "product"], "to": ["technology", "standard", "concept"], "level": "source_documented"},
+    "depends_on": {"label": "依赖", "from": ["technology", "project", "product", "concept"], "to": ["technology", "project", "product", "concept", "standard"], "level": "source_documented"},
+    "evolves_from": {"label": "演进自", "from": ["technology", "project", "product", "concept", "standard"], "to": ["technology", "project", "product", "concept", "standard"], "level": "source_documented"},
+    "enables": {"label": "使能", "from": ["technology", "project", "product", "concept"], "to": ["technology", "concept", "project", "product"], "level": "research_judgment"},
+    "supports": {"label": "支撑命题", "from": ["evidence"], "to": ["trend", "question"], "level": "research_judgment"},
+    "contradicts": {"label": "反证命题", "from": ["evidence"], "to": ["trend", "question"], "level": "research_judgment"},
+    "validates": {"label": "验证判据", "from": ["evidence"], "to": ["trend", "question"], "level": "research_judgment"}
+  }
+}

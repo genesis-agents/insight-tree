@@ -35,7 +35,7 @@
 .ops-fields{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ops-fields code{border:1px solid var(--line);border-radius:4px;background:#f3f7fa;padding:3px 6px;color:#245f93;font-size:12px}
 @media(max-width:800px){#operationsView{padding:0 10px;margin:12px auto}.ops-grid{grid-template-columns:1fr}.ops-card{padding:14px}.ops-heading h2{font-size:22px}}
 </style></head><body>
-<header><div><h1>Insight Tree · 洞察演进树</h1><p>日积月累的技术认知 · 从公开证据到可追溯判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>趋势命题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
+<header><div><h1>Insight Tree · 洞察演进树</h1><p>日积月累的技术认知 · 从公开证据到可追溯判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#ontology" data-ops="#ontology">科研本体</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>趋势命题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
 <div class="shell" id="mainShell"><section class="panel"><div class="viewbar"><button id="treeMode" aria-pressed="true">树视图</button><button id="graphMode" aria-pressed="false">实体图谱</button><button id="globalMode" aria-pressed="false">全局图谱</button></div><div class="bar" id="sidebarbar"><input id="search" placeholder="搜索技术、实体、信源…" aria-label="搜索洞察"><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>待研究</option></select><button id="expand">展开</button><button id="collapse">收起</button></div><div id="tree"></div></section><section class="panel detail" id="detail"></section></div>
 <section id="globalView" hidden aria-label="全局知识图谱">
   <div class="global-header">
@@ -290,7 +290,7 @@ function renderGlobal(){initGlobalGraph();globalTransform();globalHover(null)}
 // Operations views are read-only projections of main and the public GitHub review queue.
 const repoUrl='https://github.com/genesis-agents/insight-tree', repoApi='https://api.github.com/repos/genesis-agents/insight-tree';
 const pages=data.pages||{},receipts=pages.receipts||[],dailyLogs=pages.logs||[];
-const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#synthesis':'周期洞察','#agents':'Agent 接入'};
+const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#synthesis':'周期洞察','#agents':'Agent 接入','#ontology':'科研本体'};
 function opsLink(label,url,primary=false){const a=el('a',label,'ops-action'+(primary?' primary':''));a.href=url;if(url.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'}return a}
 function opsCard(title){const c=el('section',undefined,'panel ops-card');c.append(el('h3',title));return c}
 function opsHeading(title,desc){const h=el('div',undefined,'ops-heading'),t=el('div');t.append(el('h2',title),el('p',desc));h.append(t,opsLink('返回洞察树','#node/'+selected));return h}
@@ -401,7 +401,33 @@ function synthesisPage(p){
     const [grid,left,right]=opsGrid();left.append(items('关键趋势',r.key_trends),items('大颗粒研究机会',r.major_topics));right.append(items('重点线索',r.clues));output.append(grid)
   }select.onchange=render;render()
 }
-function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else agentsPage(p)}
+function ontologyPage(p){
+  const ontology=data.ontology||{relations:[],relation_types:{},gaps:{}},relations=ontology.relations||[],types=ontology.relation_types||{},gaps=ontology.gaps||{};
+  const name=id=>entityBy.get(id)?.name||by.get(id)?.title||id;
+  const itemLink=id=>opsLink(name(id),entityBy.has(id)?'#entity/'+id:'#node/'+id);
+  p.append(opsHeading('科研本体 · Research Ontology','用原始证据核实实体与语义关系；知识缺口驱动下一次研究。'));
+  p.append(opsStats([[entities.length,'规范实体'],[relations.length,'已发布语义关系'],[Object.keys(types).length,'关系类型'],[(gaps.evidence_without_entities||[]).length,'证据缺少实体']]));
+  const [grid,left,right]=opsGrid();p.append(grid);
+  const rel=opsCard('证据锚定的关系'),filter=el('input'),select=el('select'),holder=el('div');
+  filter.placeholder='搜索实体、机制、关系…';filter.setAttribute('aria-label','搜索语义关系');
+  const all=el('option','全部关系类型');all.value='';select.append(all);
+  for(const [id,t] of Object.entries(types)){const o=el('option',t.label+' · '+id);o.value=id;select.append(o)}
+  const tools=el('div',undefined,'history-tools');tools.append(filter,select);rel.append(tools,holder);
+  function draw(){holder.replaceChildren();const q=filter.value.toLowerCase().trim();const rows=relations.filter(r=>(!select.value||r.predicate===select.value)&&(!q||[name(r.subject),name(r.object),r.predicate,types[r.predicate]?.label,r.statement].join(' ').toLowerCase().includes(q)));
+    if(!rows.length){holder.append(el('p','没有符合条件的已发布关系。','empty'));return}
+    for(const r of rows){const card=el('article',undefined,'history-card'),head=el('div',undefined,'history-links');head.append(itemLink(r.subject),el('span',' → '+(types[r.predicate]?.label||r.predicate)+' → '),itemLink(r.object));card.append(head,el('p',r.statement),el('p','核实边界：'+r.boundary,'history-notice'),el('p',(r.claim_level==='research_judgment'?'研究判断，非独立事实':'原始来源明确描述')+' · 核实 '+r.checked_date,'tiny'));
+    const links=el('div',undefined,'history-links');for(const source of r.sources||[]){links.append(itemLink(source.id),opsLink('原始来源',source.source_url));}card.append(links);holder.append(card);}
+  }
+  filter.oninput=draw;select.onchange=draw;draw();left.append(rel);
+  const health=opsCard('知识缺口');
+  for(const [key,label] of Object.entries({evidence_without_entities:'证据缺少规范实体',trends_without_explicit_support:'趋势缺少显式支撑关系',entities_without_verified_evidence:'实体缺少已核实证据',unresolved_entity_nodes:'待消歧节点'})){
+    const ids=gaps[key]||[],d=el('details'),s=el('summary',label+' · '+ids.length);d.append(s);
+    for(const id of ids){const line=el('div');line.append(itemLink(id));d.append(line)}health.append(d);
+  }
+  health.append(el('p','缺少显式关系不等于缺少所有证据，也不等于命题错误。','tiny'));right.append(health);
+  const access=opsCard('Agent 读写与反馈');access.append(el('p','统一 JSON 索引与本地只读 MCP；新关系须经独立保护 PR 审核。'),opsLink('读取知识索引','registry.json'),opsLink('本体与接口规范','https://github.com/genesis-agents/insight-tree/blob/main/ONTOLOGY.md'),opsLink('提交知识缺口反馈','https://github.com/genesis-agents/insight-tree/issues/new?title=%5BOntology%20Feedback%5D%20'));right.append(access);
+}
+function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else if(hash==='#ontology')ontologyPage(p);else agentsPage(p)}
 
 $('globalMode').onclick=()=>route('#global');$('globalTreeMode').onclick=()=>route('#node/'+selected);$('globalEntityMode').onclick=()=>route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected);$('globalModeActive').onclick=()=>globalFit();
 $('search').addEventListener('input',render);$('filter').addEventListener('change',render);$('expand').onclick=()=>{opened=new Set(ns.map(n=>n.id));render()};$('collapse').onclick=()=>{opened=new Set(['root','communication']);render()};$('treeMode').onclick=()=>{$('search').value='';route('#node/'+selected)};$('graphMode').onclick=()=>{$('search').value='';route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected)};window.addEventListener('hashchange',applyRoute);applyRoute();

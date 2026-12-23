@@ -36,3 +36,9 @@ git diff -- TREE.md registry.json
 ```
 
 不在仓库保存 API Key、认证凭证或未经授权的内部文档。
+
+## 科研本体 · Genesis Research Ontology
+
+- [语义关系、Agent 接口与自演进规则](ONTOLOGY.md)
+- [科研本体交互页](https://genesis-agents.github.io/insight-tree/tree.html#ontology)
+- 公开 `registry.json` 中的 `ontology` 字段提供关系类型、证据锚定关系与知识缺口；本地只读查询和 stdio MCP 由 `scripts/ontology.py` 提供。新关系只走独立受保护 PR。
