@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "agent": "daily-relation-review",
+  "base_sha": "855e8a3185ec2cb4e065c30bce700cea41a101c3",
+  "records": [
+    {
+      "id": "r-867d18e212bb54057d8a38c1",
+      "subject": "project-llm-d",
+      "predicate": "uses",
+      "object": "tech-tpu",
+      "evidence_ids": [
+        "e-n-kv-llmd-tpu-20261222"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "llm-d 1.0 的分层缓存方案在 Google Cloud TPU v7 上运行并给出测试数据。",
+      "boundary": "限于该公开 TPU 推理方案及 256k coding trace；不代表所有 TPU 或其他硬件环境。",
+      "verification": "重新查阅 2026-12-22 llm-d 官方博客开篇及 TPU architecture、benchmark 段落，确认实际 TPU 配置。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-f33ba34335738d61154ef4f3",
+      "subject": "project-llm-d",
+      "predicate": "implements",
+      "object": "tech-kv-cache",
+      "evidence_ids": [
+        "e-n-kv-llmd-tpu-20261222"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "llm-d 1.0 相关社区实现 TPU HBM、主机内存和共享 POSIX 存储三级 KV 缓存卸载。",
+      "boundary": "是公开方案与指定配置的实现描述；没有独立复测，也不证明跨区域互通。",
+      "verification": "核查原文 three-tier TPU offloading 与 Multi-tier offloading 章节；区分存储层级与通用数据分发。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-196878a5860d616eb4e935ea",
+      "subject": "project-llm-d",
+      "predicate": "uses",
+      "object": "tech-prefix",
+      "evidence_ids": [
+        "e-n-kv-llmd-tpu-20261222"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "该 llm-d TPU 分层缓存方案将前缀感知路由与跨副本共享缓存结合，避免冷副本完整重算。",
+      "boundary": "限于文中路由与缓存配置；并非所有请求均命中或无需重算。",
+      "verification": "查阅原文 End-to-end tiered KV-cache architecture 及 Layer 表，确认路由和前缀缓存均实际用于方案。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-60904164d7b6952bffca516b",
+      "subject": "org-nvidia",
+      "predicate": "uses",
+      "object": "tech-cpo",
+      "evidence_ids": [
+        "e-o-cpo-nvidia-20250318"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "NVIDIA 于 2025-03-18 发布采用共封装光学的 Spectrum-X Photonics 和 Quantum-X Photonics 网络交换机方向。",
+      "boundary": "仅为发布与技术描述，不代表全部产品部署或性能已独立验证。",
+      "verification": "复核 NVIDIA 新闻稿标题、发布时间、首段对 photonics switches 的说明；未将公告中的性能预测作为实测。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-d950620fd27942896285a074",
+      "subject": "org-nvidia",
+      "predicate": "uses",
+      "object": "tech-silicon-photonics",
+      "evidence_ids": [
+        "e-o-cpo-nvidia-20250318"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "上述 NVIDIA Photonics 交换平台将硅光技术集成到网络交换机中。",
+      "boundary": "仅限公告中所述平台；不推断所有 NVIDIA 交换机都采用硅光。",
+      "verification": "复核公告描述 Spectrum-X/Quantum-X silicon photonics networking switches 的具体对象和集成方式。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-82e2daaa7d989d614c0b6ae8",
+      "subject": "org-tejas",
+      "predicate": "uses",
+      "object": "tech-dwdm",
+      "evidence_ids": [
+        "e-o-dci-tejas-20261221"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Tejas 在为 PowerTel 建设的长途 DCI 链路上部署 OTN/DWDM 系统，采用相干 DWDM 和多波长技术。",
+      "boundary": "按 Tejas 官方项目披露；7 Tbps 等指标未独立复测，不外推其他场景。",
+      "verification": "重新查阅 Tejas 新闻稿中已开通链路、TJ1600 系统与 400G/800G 波长的描述。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-b7ac7b5b4c3a2f72acd7f761",
+      "subject": "org-softbank",
+      "predicate": "uses",
+      "object": "tech-airan",
+      "evidence_ids": [
+        "e-w-air"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "SoftBank 在其 AITRAS AI-RAN 产品室外试验中使用 GPU 软件化 PHY 处理。",
+      "boundary": "限于 2025-10-29 公布的室外验证；不能推断普遍商用部署或所有性能。",
+      "verification": "复核 SoftBank 原始公告的产品名称、试验场景和 GPU 软件 PHY 实现描述。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-37af7af5aea0c21b5720aa3c",
+      "subject": "org-hyperlume",
+      "predicate": "uses",
+      "object": "tech-microled",
+      "evidence_ids": [
+        "e-o-micro"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Hyperlume 的芯片间光互连技术采用专用高速 microLED 与低功耗电路。",
+      "boundary": "依据 Credo 收购公告对 Hyperlume 技术的描述；不意味着其发明 microLED 或已广泛量产。",
+      "verification": "复核 2025-09-29 Credo 新闻稿的收购完成与 Hyperlume 技术段落，未将营销性能声明当独立测量。",
+      "claim_level": "source_documented"
+    }
+  ]
+}
