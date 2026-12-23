@@ -825,6 +825,50 @@
       "entity_issues": []
     },
     {
+      "id": "ai-operator-compiler",
+      "parent": "ai-compute-memory",
+      "kind": "branch",
+      "title": "AI 推理算子与编译优化",
+      "status": "结构",
+      "tags": [
+        "GPU",
+        "TPU",
+        "Kernel",
+        "Compiler",
+        "GEMM",
+        "MoE",
+        "算子优化"
+      ],
+      "related": [
+        "e-003cde232f3e597d3fdf6a3f",
+        "e-71a08b8dccf8bfe2a3da4ac9",
+        "e-2c4e012764d1e285c9a96ef9",
+        "e-82cf11057499e945d3a85823",
+        "n-kvdn",
+        "n-fabric"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "summary": "研究 GPU/TPU 推理的核心算子、数据布局、低层编译与调度、稀疏/量化计算路径，以及性能与正确性约束下的自动优化；聚焦加速器内部算存数据流和软件硬件协同。",
+      "entities": [],
+      "path": "nodes/ai-operator-compiler.md",
+      "resolved_entities": [
+        {
+          "id": "tech-tpu",
+          "name": "Tensor Processing Unit",
+          "type": "concept",
+          "matched_aliases": [
+            "TPU"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "id": "communication",
       "parent": "root",
       "kind": "theme",
