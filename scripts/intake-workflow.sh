@@ -8,6 +8,10 @@ gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" > "$work/issue.json"
 if ! jq -e '.state == "open" and (.title|startswith("[Agent Upload]")) and any(.labels[]; .name=="agent-upload") and (has("pull_request")|not)' "$work/issue.json" >/dev/null; then
   echo 'Not an authorized open intake issue'; exit 0
 fi
+if jq -e '.title|startswith("[Agent Upload] entity-review ")' "$work/issue.json" >/dev/null; then
+  bash scripts/entity-workflow.sh
+  exit $?
+fi
 prefix="intake/issue-$ISSUE_NUMBER-"
 existing=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json headRefName,url | jq -r --arg prefix "$prefix" '.[] | select(.headRefName|startswith($prefix)) | .url' | head -n1)
 if [[ -n "$existing" ]]; then
