@@ -61,9 +61,14 @@ class OntologyTest(unittest.TestCase):
         self.assertIn("not a factual confidence score",result["ranking"])
     def test_review_queue_is_candidate_not_support(self):
         queues=review_queue(REG)
-        self.assertTrue(queues)
-        self.assertTrue(any(q["state"]=="research_gap" for q in queues))
-        self.assertTrue(any(q["state"]=="review_existing" for q in queues))
+        # Synthetic coverage cases remain valid even as the real review queue shrinks to zero.
+        fixture={"nodes":[{"id":"test-linked","kind":"trend","title":"Linked candidate"},
+                          {"id":"test-gap","kind":"trend","title":"Unlinked candidate"},
+                          {"id":"test-evidence","kind":"evidence","title":"Public record","status":"已核实","parent":"test-linked","source_url":"https://example.org/test","event_key":"test-event"}],
+                 "entities":[],"ontology":{"relations":[]}}
+        sample=review_queue(fixture)
+        self.assertEqual([q["state"] for q in sample],["review_existing","research_gap"])
+        self.assertEqual(sample[0]["related_verified_events"],1)
         published={r["object"] for r in REG["ontology"]["relations"] if r["predicate"] in ("supports","validates")}
         for q in queues:self.assertNotIn(q["id"],published)
         self.assertEqual(health(REG)["trends_with_related_evidence_pending_review"]+health(REG)["trends_without_direct_evidence_links"],len(queues))
