@@ -62,3 +62,7 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 ## 结构演进（独立于证据入口）
 
 每周结构演进 Agent 依据 [STRUCTURE.md](STRUCTURE.md) 扫描所有主题的分类空白。仅新增 theme/domain/branch 走 structure/ PR 专门门禁；普通上传接口不能创建结构或趋势节点。既有节点不被移动、删除或改写，新增结构经保护检查自动合入，提案保留在 proposals/。
+
+### 实体自主审核接口
+
+Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIEW.md) 自主核验并提交独立实体审核 Issue。不得在普通证据 PR 修改字典。可信工作流生成纯新增实体 PR，由 Agent 再核查来源并通过 required quality 后自主合入；碰撞和不确定性留待 Agent 复核。

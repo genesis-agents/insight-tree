@@ -13,3 +13,5 @@
 - 多 Agent 并发遵循 DEDUP.md：唯一暂存分支、记录 Agent/基线 SHA、统一索引与事件键、合入前重新读取 HEAD；基线失效必须重新去重和生成，不盲目合并。
 
 - 自动 Agent 统一使用 AGENT_API.md 的 Issue/API 入口；不得直接推 main。每日合入仅限服务端生成的普通证据 PR，检查 base SHA、对应 Issue 回执、差异与强制检查；若基线改变，关闭陈旧 PR 后重触发原 Issue。
+
+- 每日 Agent 自主发现、复核并维护规范实体，遵循 [ENTITY_REVIEW.md](ENTITY_REVIEW.md)；此独立纯新增通道可自动合入，不涉及证据、结构、趋势或既有字典修改。仅发布核实的公开非个人实体，歧义保持待审。Quality 必须重放回执、验证纯新增与最新 main。

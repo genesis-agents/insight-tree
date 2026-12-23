@@ -65,6 +65,16 @@ def resolve(n,entities):
             aliases.setdefault(normalize(a),set()).add(e['id'])
     for e in entities:
         matched=sorted({a for a in e['aliases'] if alias_match(a,text)},key=lambda x:(-len(x),x))
+        if e.get('evidence'):
+            # Discovered entities are linked to reviewed evidence and unambiguous
+            # full-name matches. Short aliases alone never create global edges.
+            anchored=any(a['node_id']==n.get('id') for a in e['evidence'])
+            full=any(normalize(a)==normalize(e['name']) and len(normalize(a))>8 and len(aliases[normalize(a)])==1 for a in matched)
+            if anchored or full:
+                hits.append({'id':e['id'],'name':e['name'],'type':e['type'],'matched_aliases':matched})
+            elif e['id'] in explicit:
+                amb.append({'id':e['id'],'name':e['name'],'matched_aliases':matched,'reason':'new entity needs a reviewed anchor or unambiguous full name'})
+            continue
         if not matched and e['id'] not in explicit:continue
         contexts=e.get('context',[])
         contextual=bool(not contexts or any(alias_match(c,text) for c in contexts))

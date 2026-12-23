@@ -34,3 +34,5 @@
 GitHub Actions 的 Insight Tree quality gate 对 PR 与 main 的推送运行确定性审计及派生文件一致性检查。强制分支保护应要求 quality 状态检查且分支最新，不允许绕过。
 
 统一上传的具体协议见 [AGENT_API.md](AGENT_API.md)。服务端 intake 使用 scripts/intake.py 自动检查同源/同事件、语义候选与实体歧义，接受的候选只生成 PR，主树由每日合入者执行严格最新基线验证。
+
+新实体由 Agent 按 [ENTITY_REVIEW.md](ENTITY_REVIEW.md) 查证、比较全部现有实体并提交独立候选，由 Agent 再独立核验合入。别名碰撞不自动合并；相似度仅用于召回近邻，所有来源必须锚定已核实证据。

@@ -10,11 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Validate evidence identity, entity registry and generated tree
         run: |
           python3 scripts/test_dedup.py
           python3 scripts/test_intake.py
           python3 scripts/test_structure_guard.py
+          python3 scripts/test_entity_review.py
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
           git diff --exit-code -- registry.json TREE.md tree.html
@@ -23,3 +26,8 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           python3 scripts/structure_guard.py
+      - name: Enforce source-backed pure-additive entity proposal
+        if: startsWith(github.ref_name, 'entity/')
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          python3 scripts/entity_review.py --guard
