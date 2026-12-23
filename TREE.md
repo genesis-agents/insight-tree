@@ -10,12 +10,14 @@
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
       - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
+      - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
         - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
+          - [Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性](nodes/e-e854e30e4ae76d51d9ef653b.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
           - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
@@ -41,6 +43,7 @@
     - [无线通信](nodes/wireless.md) · 结构
       - [6G 空口与物理层](nodes/w-air.md) · 结构
         - [极致 MIMO 与连续覆盖](nodes/w-mimo.md) · 待核实
+          - [Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波](nodes/e-85f3e7bc5ced21cf21b4c4b3.md) · 已核实
           - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
@@ -55,6 +58,7 @@
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
+        - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实

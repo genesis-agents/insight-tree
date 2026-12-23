@@ -950,6 +950,63 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源项目官方技术博客（vLLM）",
+      "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
+      "checked_date": "2026-12-22",
+      "parent": "ai-compute-memory",
+      "event_date": "2026-12-22",
+      "event_key": "vllm-ergo-activation-sparsity-kernels-20261222",
+      "summary": "vLLM 2026-12-22 公布实验性稀疏内核：利用 Ergo 的 ReLU² 激活使路由专家下投影输入 84%–97% 精确为零，跳过对应权重行加载；B200 上 AgentX 4–32 个并发编码智能体会话单用户解码提速 7%–10%，随机提示词最高 16%，稀疏路径默认关闭。",
+      "source_key": "url:https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "id": "e-71a08b8dccf8bfe2a3da4ac9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "激活稀疏",
+        "MoE 推理",
+        "vLLM",
+        "Ergo"
+      ],
+      "related": [],
+      "entities": [
+        "tech-decode"
+      ],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "AgentX 单用户解码提速",
+          "value": "7%–10%",
+          "context": "vLLM 自测：两台 8×B200 节点、4–32 并发编码智能体会话、实验性稀疏内核；随机提示词最高 16%，大 batch 切回稠密路径"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-82cf11057499e945d3a85823"
+        ],
+        "rationale": "近邻分别为 AMD KernelForge 内核优化、AMD Hyperloom 推理优化与 SGLang NVFP4 量化；本条机制是利用 ReLU² 精确零激活跳过 MoE 专家权重行，主体、模型与实验条件均独立。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 26,
+        "base_sha": "53cb73063628b7b246cedb774d1ec2083db0e080"
+      },
+      "path": "nodes/e-71a08b8dccf8bfe2a3da4ac9.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
       "checked_date": "2026-12-22",
       "source_type": "开源项目官方发布说明",
@@ -1004,6 +1061,101 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿（Ericsson）",
+      "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+      "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+      "checked_date": "2026-12-22",
+      "parent": "w-mimo",
+      "event_date": "2026-12-21",
+      "event_key": "ericsson-air-3267-kddi-delivery-20261221",
+      "summary": "Ericsson 开始向日本 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频，支持最高 600 MHz 瞬时带宽，单台 13 kg 设备同时支持 KDDI 的 3.5/3.7/4.0 GHz 三个 5G 载波（合计 240 MHz），商用部署计划 2027 年一季度开始。",
+      "source_key": "url:https://ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+      "id": "e-85f3e7bc5ced21cf21b4c4b3",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Massive MIMO",
+        "宽带射频",
+        "AIR 3267",
+        "KDDI"
+      ],
+      "related": [],
+      "entities": [
+        "org-ericsson"
+      ],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "瞬时带宽",
+          "value": "最高 600 MHz",
+          "context": "Ericsson 官方稿对 AIR 3267 的规格宣称；KDDI 三载波合计利用 240 MHz，商用部署计划 2027 年 Q1"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d779c48c530416b328988429"
+        ],
+        "rationale": "近邻分别为 Nokia/Airtel Africa 赞比亚双频 FDD Massive MIMO 现网试验与 Ericsson 3GPP 6G 架构进展披露；本条是 Ericsson AIR 3267 向 KDDI 的交付与三载波单机整合，主体、产品、机制与事件均独立。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 26,
+        "base_sha": "53cb73063628b7b246cedb774d1ec2083db0e080"
+      },
+      "path": "nodes/e-85f3e7bc5ced21cf21b4c4b3.md",
+      "resolved_entities": [
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "运营商官方新闻稿（AT&T）",
+      "source_url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+      "title": "AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴",
+      "checked_date": "2026-12-22",
+      "parent": "w-arch",
+      "event_date": "2026-12-21",
+      "event_key": "att-tmobile-verizon-jv-ast-spacemobile-d2d-20261221",
+      "summary": "美国三家运营商的合资企业选定 AST SpaceMobile 为首个战略性卫星直连设备（D2D）伙伴，计划用运营商地面频谱的一部分、经卫星为现有手机在地面覆盖之外提供补充连接；合作尚待 definitive agreements 签署，AST 预计 2027 年在发射与监管批准条件下开始商用服务。",
+      "source_key": "url:https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+      "id": "e-8978553a8ccbe4bd38c91713",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "卫星直连",
+        "direct-to-device",
+        "地面频谱复用",
+        "美国运营商"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "近邻为三星 Exynos Modem 2700 量产（终端芯片支持 NR-NTN）；本条主体是美国三运营商合资企业与 AST SpaceMobile 的 D2D 伙伴选定，机制是地面频谱复用加卫星补充覆盖与核心网直连，事件与来源均独立。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 26,
+        "base_sha": "53cb73063628b7b246cedb774d1ec2083db0e080"
+      },
+      "path": "nodes/e-8978553a8ccbe4bd38c91713.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -1226,6 +1378,72 @@
       },
       "path": "nodes/e-d779c48c530416b328988429.md",
       "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方技术博客（Coherent）",
+      "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+      "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+      "checked_date": "2026-12-22",
+      "parent": "o-cpo",
+      "event_date": "2026-12-22",
+      "event_key": "coherent-npo-architecture-position-20261222",
+      "summary": "Coherent 2026-12-22 发布 NPO 架构说明：当前实际定义为系统 PCB 上、优选可插座化、距主芯片远于 CPO 的光学引擎；其与 CPO 共享硅光、VCSEL、光纤耦合、外置光源 ELSFP 等构建块，Open CPX MSA 定义可插拔 CPO 与 NPO 的通用形态与接口。",
+      "source_key": "url:https://coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+      "id": "e-e854e30e4ae76d51d9ef653b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "近封装光学",
+        "NPO",
+        "光互连架构",
+        "Open CPX"
+      ],
+      "related": [],
+      "entities": [
+        "tech-cpo",
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-22",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "NPO 演示容量",
+          "value": "6.4T",
+          "context": "Coherent ECOC 2026 演示，硅光加光纤耦合加 ELSFP 外置光源组合；厂商演示口径，非独立实测"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "近邻分别为 NVIDIA 硅光 CPO 交换机公布与 SENKO/杰普特 CPO 光纤到芯片量产检测合作；本条主体是 Coherent 对 NPO 独立架构定位与共享构建块的官方说明，机制与事件均不同，来源独立。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 26,
+        "base_sha": "53cb73063628b7b246cedb774d1ec2083db0e080"
+      },
+      "path": "nodes/e-e854e30e4ae76d51d9ef653b.md",
+      "resolved_entities": [
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
+          ]
+        },
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "硅光"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
