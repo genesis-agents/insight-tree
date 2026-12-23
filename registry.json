@@ -5748,6 +5748,33 @@
         ]
       }
     ],
+    "batches": [
+      {
+        "path": "ontology/relations/2026-12-23-baseline.json",
+        "agent": "ontology-bootstrap",
+        "checked_date": "2026-12-23",
+        "relation_ids": [
+          "r-0be17c8ae90f8460e93772a9",
+          "r-f24fc3127a19199981a19d13",
+          "r-78a17115ffce046c8c414977"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-23-mechanisms.json",
+        "agent": "daily-relation-review",
+        "checked_date": "2026-12-23",
+        "relation_ids": [
+          "r-867d18e212bb54057d8a38c1",
+          "r-f33ba34335738d61154ef4f3",
+          "r-196878a5860d616eb4e935ea",
+          "r-60904164d7b6952bffca516b",
+          "r-d950620fd27942896285a074",
+          "r-82e2daaa7d989d614c0b6ae8",
+          "r-b7ac7b5b4c3a2f72acd7f761",
+          "r-37af7af5aea0c21b5720aa3c"
+        ]
+      }
+    ],
     "gaps": {
       "evidence_without_entities": [
         "e-003cde232f3e597d3fdf6a3f",

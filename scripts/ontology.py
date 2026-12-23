@@ -69,12 +69,14 @@ def build(root, nodes, entities):
     require(source.get("version")==1 and isinstance(source.get("types"),dict), "invalid ontology types")
     types = source["types"]
     records = []
+    batches = []
     for path in sorted((root/"ontology/relations").glob("*.json")):
         batch = load(path)
         require(set(batch) in ({"version","agent","records"},{"version","agent","base_sha","records"}) and batch["version"]==1 and isinstance(batch["agent"],str) and bool(batch["agent"].strip()) and isinstance(batch["records"],list) and 1<=len(batch["records"])<=15, f"invalid relation batch {path.name}")
         if "base_sha" in batch:require(isinstance(batch["base_sha"],str) and re.fullmatch(r"[a-f0-9]{40}",batch["base_sha"]), "invalid relation base SHA")
         records.extend(batch["records"])
-    return {"version":1,"relation_types":types,"relations":validate(types,records,nodes,entities)}
+        batches.append({"path":str(path.relative_to(root)),"agent":batch["agent"],"checked_date":max(r["checked_date"] for r in batch["records"]),"relation_ids":[r["id"] for r in batch["records"]]})
+    return {"version":1,"relation_types":types,"relations":validate(types,records,nodes,entities),"batches":batches}
 
 def additive_paths(changes):
     added = []
