@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "agent": "weekly-structure",
+  "base_sha": "6364384f570dfbb206088ead277d5df64e7eef87",
+  "date": "2026-12-22",
+  "title": "AI 算力基础设施：从计算与内存到供电与冷却",
+  "search_window": {
+    "primary": "2026-12-16 至 2026-12-22",
+    "backfill": "回溯至 2026-10-19 以核查持续性",
+    "checked_date": "2026-12-22"
+  },
+  "nodes": [
+    {
+      "id": "ai-infrastructure",
+      "parent": "root",
+      "kind": "theme",
+      "definition": "围绕 AI 训练与推理的有效算力供给，研究加速器与存储体系、机架及数据中心电力、冷却与部署约束；与通信技术形成并列而互相关联的研究主题。",
+      "why_new": "既有根节点只有通信技术。通信的 AI 集群网络与互联（n-fabric）关注链路与协议，KVDN（n-kvdn）关注推理状态的跨位置共享；光器件集成（o-device）关注光电器件。这些不能完整容纳加速器内部算存设计及物理算力设施。11月 TPU 系统设计和本周 HBM 封装、模块化设施的独立原始披露支持新增两个不同三级领域。",
+      "boundaries": "不重复新建 Scale-up/Scale-out、CPO、跨数据中心互联、跨节点 KV 分发等通信分支；算力网络侧按 related 跨域关联。此主题是长期研究范围而非对产业演进速度的定论。",
+      "research_questions": [
+        "计算、片上存储、封装与供电冷却如何共同限制可用吞吐、能效及运维能力？",
+        "在同等工作负载、精度与故障约束下，如何量化有效算力和物理设施匹配程度？"
+      ],
+      "sources": [
+        {
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+          "organization": "Micron Technology",
+          "published_date": "2026-12-17",
+          "fact": "Micron 宣布拟在纽约 Marcy 投资 250 亿美元建设先进封装基地用于未来 HBM，目标 2031 年开始生产；另计划 2028 年建立试验线。属于投资与建设计划，不是已量产证据。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max",
+          "title": "Our newest TPUs: 8tx and 8i Max, built for the agentic era",
+          "organization": "Google Cloud",
+          "published_date": "2026-11-09",
+          "fact": "Google 宣布 TPU 8i Max 将两颗 TPU 8i 芯片集成于单个封装，称相对 TPU 8i 算力、SRAM 容量和 HBM 带宽分别翻倍。为厂商系统设计与规格披露，不是所有应用的实测加速倍数。"
+        },
+        {
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "title": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform",
+          "organization": "Digi Power X",
+          "published_date": "2026-12-18",
+          "fact": "公司宣布签订五年推理算力合同，拟采用 ARMS VR 工厂预制液冷模块、现有电力场址和 Vera Rubin NVL72，IT 负载 1.6 MW，目标 2027 年 6 月开始服务；并非已经投产。"
+        },
+        {
+          "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
+          "title": "Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster",
+          "organization": "Meta Engineering",
+          "published_date": "2026-10-19",
+          "fact": "Meta 工程博客描述 Prometheus 高功率 GPU 集群使用模块化风助液冷与设施级液冷，结合机架备电、电容托盘、设施储能及功率上限控制；属于运营方工程披露，不代表所有场址的通用效率。"
+        }
+      ],
+      "dedup_review": {
+        "decision": "distinct_additive_structure",
+        "identity_matches": [],
+        "semantic_candidates": [],
+        "resolved_entities": [],
+        "unresolved_entities": [],
+        "cross_scope_rationale": "既有根节点只有通信技术。通信的 AI 集群网络与互联（n-fabric）关注链路与协议，KVDN（n-kvdn）关注推理状态的跨位置共享；光器件集成（o-device）关注光电器件。这些不能完整容纳加速器内部算存设计及物理算力设施。11月 TPU 系统设计和本周 HBM 封装、模块化设施的独立原始披露支持新增两个不同三级领域。"
+      }
+    },
+    {
+      "id": "ai-compute-memory",
+      "parent": "ai-infrastructure",
+      "kind": "domain",
+      "definition": "研究 AI 计算芯片（GPU/TPU 等）、计算数据流、片上 SRAM、封装内 HBM、主机内存与计算资源配比；重点是算存体系的物理容量、带宽、延迟及单位工作负载能耗。",
+      "why_new": "对比 n-scaleup 的加速器之间互联，以及 n-kv1/n-kv2/n-kvdn 的前缀缓存和跨位置状态复用，本领域解决加速器内部算存容量带宽和封装约束；与光通信 o-sip/o-cpo 的光电集成目的不同。本周 Micron HBM 封装计划及 Google TPU 双芯系统提供两条独立的技术与供应侧依据。",
+      "boundaries": "通信互联协议、KV 语义复用和跨位置迁移仍属于既有网络主题；关联既有 TPU 分层缓存证据仅用于说明研究接口，不证明本领域全部机制。",
+      "research_questions": [
+        "在固定上下文长度、批大小和精度下，计算利用率对 HBM 带宽、容量、SRAM 和主机内存的敏感度如何？",
+        "不同封装和内存配置的热约束、良率及成本如何影响有效 token 吞吐？"
+      ],
+      "sources": [
+        {
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+          "organization": "Micron Technology",
+          "published_date": "2026-12-17",
+          "fact": "Micron 宣布拟在纽约 Marcy 投资 250 亿美元建设先进封装基地用于未来 HBM，目标 2031 年开始生产；另计划 2028 年建立试验线。属于投资与建设计划，不是已量产证据。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max",
+          "title": "Our newest TPUs: 8tx and 8i Max, built for the agentic era",
+          "organization": "Google Cloud",
+          "published_date": "2026-11-09",
+          "fact": "Google 宣布 TPU 8i Max 将两颗 TPU 8i 芯片集成于单个封装，称相对 TPU 8i 算力、SRAM 容量和 HBM 带宽分别翻倍。为厂商系统设计与规格披露，不是所有应用的实测加速倍数。"
+        }
+      ],
+      "dedup_review": {
+        "decision": "distinct_additive_structure",
+        "identity_matches": [],
+        "semantic_candidates": [],
+        "resolved_entities": [
+          {
+            "id": "org-google",
+            "name": "Google",
+            "type": "organization",
+            "matched_aliases": [
+              "Google Cloud",
+              "Google"
+            ]
+          },
+          {
+            "id": "tech-tpu",
+            "name": "Tensor Processing Unit",
+            "type": "concept",
+            "matched_aliases": [
+              "TPU"
+            ]
+          }
+        ],
+        "unresolved_entities": [],
+        "cross_scope_rationale": "对比 n-scaleup 的加速器之间互联，以及 n-kv1/n-kv2/n-kvdn 的前缀缓存和跨位置状态复用，本领域解决加速器内部算存容量带宽和封装约束；与光通信 o-sip/o-cpo 的光电集成目的不同。本周 Micron HBM 封装计划及 Google TPU 双芯系统提供两条独立的技术与供应侧依据。"
+      }
+    },
+    {
+      "id": "ai-hbm-packaging",
+      "parent": "ai-compute-memory",
+      "kind": "branch",
+      "definition": "研究面向 AI 加速器的高带宽存储器堆叠、封装内存储带宽与容量、双芯/多芯封装、热与电气约束、先进封装生产能力及可制造性。",
+      "why_new": "o-cpo/o-sip 关注光 I/O 与硅光异质集成，而本分支是逻辑芯片与存储芯片的物理集成；n-kv2 的 KV 状态分层与迁移是运行时和网络问题，不能替代 HBM 带宽、封装良率和制造工艺研究。Google 11月 TPU 8i Max 系统规格与 Micron 12月 HBM 封装计划相互独立，说明存在持续技术演进和产能研究问题。",
+      "boundaries": "不将 HBM4/HBM4E 等厂商规格当作独立实测；Micron 公告明确是未来建设计划。光电共封装及跨芯片网络协议不在此分支重复记录。",
+      "research_questions": [
+        "同等计算量下，增加 HBM 带宽/容量和多芯封装对长上下文推理的性能提升能否独立复现？",
+        "热耦合、封装面积和良率怎样影响 HBM 供应与系统配置上限？"
+      ],
+      "sources": [
+        {
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+          "organization": "Micron Technology",
+          "published_date": "2026-12-17",
+          "fact": "Micron 宣布拟在纽约 Marcy 投资 250 亿美元建设先进封装基地用于未来 HBM，目标 2031 年开始生产；另计划 2028 年建立试验线。属于投资与建设计划，不是已量产证据。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max",
+          "title": "Our newest TPUs: 8tx and 8i Max, built for the agentic era",
+          "organization": "Google Cloud",
+          "published_date": "2026-11-09",
+          "fact": "Google 宣布 TPU 8i Max 将两颗 TPU 8i 芯片集成于单个封装，称相对 TPU 8i 算力、SRAM 容量和 HBM 带宽分别翻倍。为厂商系统设计与规格披露，不是所有应用的实测加速倍数。"
+        }
+      ],
+      "dedup_review": {
+        "decision": "distinct_additive_structure",
+        "identity_matches": [],
+        "semantic_candidates": [],
+        "resolved_entities": [
+          {
+            "id": "tech-tpu",
+            "name": "Tensor Processing Unit",
+            "type": "concept",
+            "matched_aliases": [
+              "TPU"
+            ]
+          }
+        ],
+        "unresolved_entities": [],
+        "cross_scope_rationale": "o-cpo/o-sip 关注光 I/O 与硅光异质集成，而本分支是逻辑芯片与存储芯片的物理集成；n-kv2 的 KV 状态分层与迁移是运行时和网络问题，不能替代 HBM 带宽、封装良率和制造工艺研究。Google 11月 TPU 8i Max 系统规格与 Micron 12月 HBM 封装计划相互独立，说明存在持续技术演进和产能研究问题。"
+      }
+    },
+    {
+      "id": "ai-facility-energy",
+      "parent": "ai-infrastructure",
+      "kind": "domain",
+      "definition": "研究 AI 算力从电网与场址到机架的供配电、瞬态功率、散热、制冷、能源管理、安全可靠性与容量部署。",
+      "why_new": "w-energy 是无线设备节能；o-transport 是光传输系统；n-fabric 是集群数据网络，均不研究兆瓦级算力设施的供配电及热交换。Meta 10月设施运营披露和本周 Digi Power X 模块化拟部署、Nautilus 液冷技术商业化披露形成不同厂商的持续证据。",
+      "boundaries": "不重复通信设备低功耗、光模块功耗和网络调度研究；设备/链路能效只作设施负载输入。企业设计、合同及运营方披露不等同独立复现实验或实际全部投产。",
+      "research_questions": [
+        "机架功率瞬态与冷却动态怎样耦合，影响设施可用算力和可靠性？",
+        "基于实际 IT 负载、PUE/WUE、冗余和折损，怎样比较不同电力与热管理方案？"
+      ],
+      "sources": [
+        {
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "title": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform",
+          "organization": "Digi Power X",
+          "published_date": "2026-12-18",
+          "fact": "公司宣布签订五年推理算力合同，拟采用 ARMS VR 工厂预制液冷模块、现有电力场址和 Vera Rubin NVL72，IT 负载 1.6 MW，目标 2027 年 6 月开始服务；并非已经投产。"
+        },
+        {
+          "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
+          "title": "Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster",
+          "organization": "Meta Engineering",
+          "published_date": "2026-10-19",
+          "fact": "Meta 工程博客描述 Prometheus 高功率 GPU 集群使用模块化风助液冷与设施级液冷，结合机架备电、电容托盘、设施储能及功率上限控制；属于运营方工程披露，不代表所有场址的通用效率。"
+        },
+        {
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-nvidia-stulz-develop-holistic-100mw-blueprint-scale-ai-data-centers",
+          "title": "Siemens, NVIDIA, STULZ collaborate on holistic 100MW blueprint to scale AI data centers",
+          "organization": "Siemens",
+          "published_date": "2026-12-01",
+          "fact": "Siemens 公布面向 IEC 市场的 100 MW AI 数据中心参考蓝图，集成模块化配电、空气与液体冷却、监测和安全控制，使用工厂测试电力单元。蓝图为设计方案，不等于已经部署 100 MW 生产设施。"
+        },
+        {
+          "url": "https://nautilusdt.com/nautilus-data-technologies-sells-its-stockton-data-center/",
+          "title": "Nautilus Data Technologies Sells Its Stockton Data Center",
+          "organization": "Nautilus Data Technologies",
+          "published_date": "2026-12-17",
+          "fact": "Nautilus 宣布出售装有其 EcoCore 冷却设备的 Stockton 数据中心，报道该设施此前由其运营，并将重心转向液冷技术商业化；不据此推算节能比例或未来部署规模。"
+        }
+      ],
+      "dedup_review": {
+        "decision": "distinct_additive_structure",
+        "identity_matches": [],
+        "semantic_candidates": [],
+        "resolved_entities": [],
+        "unresolved_entities": [],
+        "cross_scope_rationale": "w-energy 是无线设备节能；o-transport 是光传输系统；n-fabric 是集群数据网络，均不研究兆瓦级算力设施的供配电及热交换。Meta 10月设施运营披露和本周 Digi Power X 模块化拟部署、Nautilus 液冷技术商业化披露形成不同厂商的持续证据。"
+      }
+    },
+    {
+      "id": "ai-modular-power-cooling",
+      "parent": "ai-facility-energy",
+      "kind": "branch",
+      "definition": "研究工厂预制的配电与液冷单元、冷板与冷却液分配、设施管路、供电和冷却联动监控，以及按需增加 IT 容量的工程方式。",
+      "why_new": "既有 n-scaleout/n-fabric 的模块化网络拓扑不涉及配送电能和移除热量；o-cpo 的功耗问题位于光链路/器件层。Digi Power X 12月18日披露现有电力场址与模块化液冷拟部署，Siemens 12月1日公布模块化供电和冷却联动蓝图，Meta 10月运营方描述多代液冷设施；是独立供配电与热管理的收敛研究问题，而非单一公司新闻。",
+      "boundaries": "合同 1.6 MW 是拟部署 IT 负载；100 MW 为参考设计口径；两者不是可直接比较的运行实测容量。通信拓扑保持在原节点，不新增互联重复分支。",
+      "research_questions": [
+        "模块化冷却液分配与冗余电力单元能否缩短端到端部署时间，同时保持泄漏检测、热稳定性与可维护性？",
+        "高功率机架不同负载曲线下，液冷与配电的容量利用率、PUE、WUE 和故障隔离需怎样量化？"
+      ],
+      "sources": [
+        {
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "title": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform",
+          "organization": "Digi Power X",
+          "published_date": "2026-12-18",
+          "fact": "公司宣布签订五年推理算力合同，拟采用 ARMS VR 工厂预制液冷模块、现有电力场址和 Vera Rubin NVL72，IT 负载 1.6 MW，目标 2027 年 6 月开始服务；并非已经投产。"
+        },
+        {
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-nvidia-stulz-develop-holistic-100mw-blueprint-scale-ai-data-centers",
+          "title": "Siemens, NVIDIA, STULZ collaborate on holistic 100MW blueprint to scale AI data centers",
+          "organization": "Siemens",
+          "published_date": "2026-12-01",
+          "fact": "Siemens 公布面向 IEC 市场的 100 MW AI 数据中心参考蓝图，集成模块化配电、空气与液体冷却、监测和安全控制，使用工厂测试电力单元。蓝图为设计方案，不等于已经部署 100 MW 生产设施。"
+        },
+        {
+          "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
+          "title": "Inside Prometheus: Meta’s Journey to a Gigawatt-Scale Supercluster",
+          "organization": "Meta Engineering",
+          "published_date": "2026-10-19",
+          "fact": "Meta 工程博客描述 Prometheus 高功率 GPU 集群使用模块化风助液冷与设施级液冷，结合机架备电、电容托盘、设施储能及功率上限控制；属于运营方工程披露，不代表所有场址的通用效率。"
+        },
+        {
+          "url": "https://nautilusdt.com/nautilus-data-technologies-sells-its-stockton-data-center/",
+          "title": "Nautilus Data Technologies Sells Its Stockton Data Center",
+          "organization": "Nautilus Data Technologies",
+          "published_date": "2026-12-17",
+          "fact": "Nautilus 宣布出售装有其 EcoCore 冷却设备的 Stockton 数据中心，报道该设施此前由其运营，并将重心转向液冷技术商业化；不据此推算节能比例或未来部署规模。"
+        }
+      ],
+      "dedup_review": {
+        "decision": "distinct_additive_structure",
+        "identity_matches": [],
+        "semantic_candidates": [],
+        "resolved_entities": [],
+        "unresolved_entities": [],
+        "cross_scope_rationale": "既有 n-scaleout/n-fabric 的模块化网络拓扑不涉及配送电能和移除热量；o-cpo 的功耗问题位于光链路/器件层。Digi Power X 12月18日披露现有电力场址与模块化液冷拟部署，Siemens 12月1日公布模块化供电和冷却联动蓝图，Meta 10月运营方描述多代液冷设施；是独立供配电与热管理的收敛研究问题，而非单一公司新闻。"
+      }
+    }
+  ]
+}
