@@ -897,6 +897,59 @@
       "entity_issues": []
     },
     {
+      "summary": "Ericsson 2026-12-21 官方稿称其与 Telefónica Germany 在运营商实验室完成 5G 漫游后量子密码 PoC（试验日 11 月 17 日）：在保护 N32 漫游接口的 SEPP 中引入混合后量子 TLS 密钥交换，两个启用 PQC 的 SEPP 之间、以及 PQC 与传统加密 SEPP 之间均成功完成 TLS 握手并保持互通。",
+      "parent": "w-arch",
+      "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+      "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+      "event_date": "2026-12-21",
+      "source_type": "厂商官方新闻稿",
+      "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+      "checked_date": "2026-12-23",
+      "source_key": "url:https://ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+      "id": "e-01b1c0fbc69f68fb5e90d0d5",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "后量子密码",
+        "5G核心网",
+        "漫游安全",
+        "SEPP"
+      ],
+      "related": [
+        "w-core"
+      ],
+      "entities": [
+        "org-ericsson"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-w-6g-ran-ericsson-20261221"
+        ],
+        "rationale": "既有节点为 Ericsson 披露 3GPP 6G 无线接入架构进展；本条为核心网 SEPP 漫游接口的后量子 TLS 实验室 PoC，技术层（核心网安全对空口架构）、合作方与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 37,
+        "base_sha": "82eebb4262effc5eba3cca4b4d5d9cc2cf1a188c"
+      },
+      "path": "nodes/e-01b1c0fbc69f68fb5e90d0d5.md",
+      "resolved_entities": [
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "summary": "瑞典 Sivers Semiconductors 公布来自 WT Microelectronics 的 580 万美元初始订单，涉及 100 mW 连续波 InP DFB 激光器，面向 800G/1.6T 数据中心可插拔光模块；提供裸片及 chip-on-submount 两种形态，2027 年客户认证与放量仍是目标。",
       "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
       "event_date": "2026-12-22",
@@ -1012,6 +1065,82 @@
       },
       "path": "nodes/e-08c72842037ffdc6ddd2e117.md",
       "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "summary": "Intel 2026-12-22 官方页称 Samsung 商用就绪的 AI vRAN 运行于 Intel Xeon 6 SoC，AI 与无线接入加速集成于同一 CPU，运营商可在承载网络负载的同一服务器上运行 AI 推理与训练，无需另加 AI 硬件；Samsung 与 Intel 现场试验中 CPU 型 AI 无线功能带来平均约 20% 下行吞吐提升，视距小区上行覆盖平均改善 69%。",
+      "parent": "w-ai-ran",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+      "event_key": "samsung-intel-ai-vran-xeon6-20261222",
+      "event_date": "2026-12-22",
+      "source_type": "厂商官方技术新闻稿",
+      "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+      "checked_date": "2026-12-23",
+      "source_key": "url:https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+      "id": "e-2067040fec9cdb50683e0733",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "AI-RAN",
+        "vRAN",
+        "Xeon 6",
+        "CPU原生AI"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "下行吞吐平均提升",
+          "value": "约20%",
+          "context": "Samsung与Intel现场试验，Samsung 2026年内部分析口径，Intel官方页披露"
+        },
+        {
+          "label": "上行覆盖平均改善",
+          "value": "69%",
+          "context": "仅视距小区平均值，Samsung内部分析口径"
+        },
+        {
+          "label": "无线接入容量",
+          "value": "2.4倍",
+          "context": "Xeon 6 SoC相对上一代，Intel官方配置口径"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 SoftBank/NVIDIA GPU 软件 PHY 室外试验与 AI-RAN Alliance 方向文件；本条为 Samsung/Intel CPU 原生 AI vRAN 商用与现场试验，主体、算力架构（通用 CPU 对 GPU）、事件与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 37,
+        "base_sha": "82eebb4262effc5eba3cca4b4d5d9cc2cf1a188c"
+      },
+      "path": "nodes/e-2067040fec9cdb50683e0733.md",
+      "resolved_entities": [
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
