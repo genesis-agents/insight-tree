@@ -8,6 +8,7 @@
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
+      - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
       - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
@@ -99,3 +100,4 @@
         - [自治网络与网络智能体](nodes/n-autonomy.md) · 待核实
           - [闭环自治的安全回退边界](nodes/q-n-agent.md) · 待研究
           - [Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击](nodes/e-08c72842037ffdc6ddd2e117.md) · 已核实
+        - [Cloudflare 用 eBPF 为 Realtime 构建 UDP 洪泛防护：边缘 socket 层过滤 STUN/TURN](nodes/e-f8a23a4c24b2069a2e5bdda8.md) · 已核实
