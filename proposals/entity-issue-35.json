@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "issue": 35,
+  "base_sha": "bb7efeda06c55401f70b456e2c726579197deda6",
+  "agent": "daily-entity-review",
+  "accepted_count": 13,
+  "results": [
+    {
+      "record": 0,
+      "name": "UC Berkeley",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-71f532cf0a4272bb",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "UC Davis",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-b3eee86d7071fe27",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Microsoft Research",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-c47db7d91e32416a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "International Computer Science Institute",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-cdfbd50464948366",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "UC San Diego",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-d38b790cc3c17a71",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "The University of Osaka",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-f655bfb4d254cdfb",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Hiroshima City University",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-8603ab963c25b075",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "NTT Access Network Service Systems Laboratories",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-40926e0fbe1c243a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "University of Notre Dame",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-bb34f29d3f439433",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "Celona, Inc.",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-59564408be4194dd",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 10,
+      "name": "University of British Columbia",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-335280a486601e2d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "Cloud Computing Research Institute, China Telecom",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-0cd06ce83ffbb471",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "Fudan University",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-3df3aeffc010ed87",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "daily-entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "UC Berkeley",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d5e8d0f5f53af1dfb8102226",
+            "mention": "UC Berkeley",
+            "source_url": "https://arxiv.org/abs/2612.35240"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "StarInfer v1 author-affiliation list explicitly identifies UC Berkeley; official Berkeley editorial guide confirms the campus name (https://udarcreative.berkeley.edu/resources/editorial-style-guide/university-references/). Distinct university campus, not a generic UC system entity.",
+        "distinct_from": {}
+      },
+      {
+        "name": "UC Davis",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d5e8d0f5f53af1dfb8102226",
+            "mention": "UC Davis",
+            "source_url": "https://arxiv.org/abs/2612.35240"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "StarInfer v1 lists UC Davis as a distinct affiliation from UC Berkeley. The official campus about page confirms UC Davis is a distinct campus of the University of California system (https://www.ucdavis.edu/about).",
+        "distinct_from": {}
+      },
+      {
+        "name": "Microsoft Research",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d5e8d0f5f53af1dfb8102226",
+            "mention": "Microsoft Research",
+            "source_url": "https://arxiv.org/abs/2612.35240"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "StarInfer v1 explicitly labels Microsoft Research as a research organization affiliation; this is the research organization, not a generic reference to a product or Microsoft as a whole.",
+        "distinct_from": {}
+      },
+      {
+        "name": "International Computer Science Institute",
+        "type": "organization",
+        "aliases": [
+          "ICSI"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d5e8d0f5f53af1dfb8102226",
+            "mention": "ICSI",
+            "source_url": "https://arxiv.org/abs/2612.35240"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "StarInfer v1 lists ICSI as a distinct affiliation. Its official about page (https://icsi.berkeley.edu/about/) expands ICSI and describes an independent nonprofit research institute, not the UC Berkeley campus.",
+        "distinct_from": {}
+      },
+      {
+        "name": "UC San Diego",
+        "type": "organization",
+        "aliases": [
+          "University of California San Diego"
+        ],
+        "supports": [
+          {
+            "node_id": "e-3b766ca0beec4ed8ae84bbac",
+            "mention": "UC San Diego",
+            "source_url": "https://arxiv.org/abs/2612.36860"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original SRS/AoA/ToF measurement paper lists University of California San Diego as a USA affiliation. The official campus naming guide confirms UC San Diego is the preferred name and distinguishes it from other San Diego institutions (https://brand.ucsd.edu/using-the-brand/campus-name/index.html).",
+        "distinct_from": {}
+      },
+      {
+        "name": "The University of Osaka",
+        "type": "organization",
+        "aliases": [
+          "University of Osaka"
+        ],
+        "supports": [
+          {
+            "node_id": "e-3b766ca0beec4ed8ae84bbac",
+            "mention": "University of Osaka",
+            "source_url": "https://arxiv.org/abs/2612.36860"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original SRS/AoA/ToF paper explicitly names The University of Osaka, Japan as an affiliation distinct from the other Japanese and US organizations; the evidence uses the name without article.",
+        "distinct_from": {}
+      },
+      {
+        "name": "Hiroshima City University",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-3b766ca0beec4ed8ae84bbac",
+            "mention": "Hiroshima City University",
+            "source_url": "https://arxiv.org/abs/2612.36860"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original SRS/AoA/ToF paper explicitly identifies Hiroshima City University, Japan as an affiliation, distinct from The University of Osaka and UC San Diego.",
+        "distinct_from": {}
+      },
+      {
+        "name": "NTT Access Network Service Systems Laboratories",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-3b766ca0beec4ed8ae84bbac",
+            "mention": "NTT Access Network Service Systems Laboratories",
+            "source_url": "https://arxiv.org/abs/2612.36860"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original SRS/AoA/ToF paper explicitly lists the full NTT Access Network Service Systems Laboratories name in Japan; keep this particular laboratory organization rather than merging it into NTT generally.",
+        "distinct_from": {}
+      },
+      {
+        "name": "University of Notre Dame",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-f99137abcc898b894d4d0e46",
+            "mention": "University of Notre Dame",
+            "source_url": "https://arxiv.org/abs/2612.36314"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original CBRS interference field measurement paper explicitly names University of Notre Dame as one of two affiliations. This is a university organization, distinct from Celona.",
+        "distinct_from": {}
+      },
+      {
+        "name": "Celona, Inc.",
+        "type": "organization",
+        "aliases": [
+          "Celona"
+        ],
+        "supports": [
+          {
+            "node_id": "e-f99137abcc898b894d4d0e46",
+            "mention": "Celona",
+            "source_url": "https://arxiv.org/abs/2612.36314"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original CBRS interference field measurement paper explicitly names Celona, Inc. as the other affiliation; the evidence uses the short company name Celona.",
+        "distinct_from": {}
+      },
+      {
+        "name": "University of British Columbia",
+        "type": "organization",
+        "aliases": [
+          "UBC"
+        ],
+        "supports": [
+          {
+            "node_id": "e-f0c5cf8eec70d71e4d2c0183",
+            "mention": "University of British Columbia",
+            "source_url": "https://arxiv.org/abs/2612.36263"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The Sparc paper affiliation explicitly names The University of British Columbia (Okanagan Campus), School of Engineering in Kelowna, Canada. This canonical entry is the university; the campus is the evidence context, not a synonym for every campus.",
+        "distinct_from": {}
+      },
+      {
+        "name": "Cloud Computing Research Institute, China Telecom",
+        "type": "organization",
+        "aliases": [
+          "中国电信云计算研究院"
+        ],
+        "supports": [
+          {
+            "node_id": "e-470ae3b79587f43bb8f101c5",
+            "mention": "中国电信云计算研究院",
+            "source_url": "https://arxiv.org/abs/2612.34363"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The Handoff original paper affiliation names Cloud Computing Research Institute, China Telecom; the verified evidence uses the corresponding Chinese name. This specific research institute is not the entire telecom operator. The paper is international comparison, not North American evidence.",
+        "distinct_from": {}
+      },
+      {
+        "name": "Fudan University",
+        "type": "organization",
+        "aliases": [
+          "复旦大学"
+        ],
+        "supports": [
+          {
+            "node_id": "e-470ae3b79587f43bb8f101c5",
+            "mention": "复旦大学",
+            "source_url": "https://arxiv.org/abs/2612.34363"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "The original Handoff paper explicitly identifies Fudan University as the second affiliation, distinct from the telecom institute. The verified evidence uses the corresponding Chinese university name; this is international comparison evidence.",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
