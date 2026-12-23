@@ -645,6 +645,56 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-22",
+      "parent": "ai-compute-memory",
+      "source_type": "厂商官方技术文章",
+      "event_key": "amd-tlx-mi350-21-operators-20261222",
+      "title": "AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型",
+      "summary": "AMD 官方技术文章称 Triton 低层扩展 TLX 在 CDNA4/MI350 上从流水线注意力内核扩展到 21 类算子，Meta 一批生产模型已在 MI350 级 GPU 上以 TLX 运行；单卡 GEMM 最高 619 TFLOPS、原生 MXFP6 GEMM 达 1,285 TFLOPS。",
+      "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+      "checked_date": "2026-12-23",
+      "source_key": "url:https://amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+      "id": "e-003cde232f3e597d3fdf6a3f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "GPU内核",
+        "AMD",
+        "Triton"
+      ],
+      "related": [
+        "ai-infrastructure"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "单卡GEMM峰值",
+          "value": "619 TFLOPS",
+          "context": "AMD官方口径：MI350X addmm+GLU内核"
+        },
+        {
+          "label": "原生MXFP6 GEMM",
+          "value": "1,285 TFLOPS",
+          "context": "AMD官方口径：MI350X headline shape"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 32,
+        "base_sha": "29cb9d71b7b22bb3a1974f19c0c93e6eae55eefe"
+      },
+      "path": "nodes/e-003cde232f3e597d3fdf6a3f.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "瑞典 Sivers Semiconductors 公布来自 WT Microelectronics 的 580 万美元初始订单，涉及 100 mW 连续波 InP DFB 激光器，面向 800G/1.6T 数据中心可插拔光模块；提供裸片及 chip-on-submount 两种形态，2027 年客户认证与放量仍是目标。",
       "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
       "event_date": "2026-12-22",
@@ -1871,6 +1921,51 @@
         "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
       },
       "path": "nodes/e-f0c5cf8eec70d71e4d2c0183.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-22",
+      "parent": "n-intel",
+      "source_type": "厂商官方技术博客",
+      "event_key": "cloudflare-ebpf-udp-flood-realtime-20261222",
+      "title": "Cloudflare 用 eBPF 为 Realtime 构建 UDP 洪泛防护：边缘 socket 层过滤 STUN/TURN",
+      "summary": "Cloudflare 官方博客称其为 Realtime 的 STUN/TURN 服务构建 eBPF UDP 洪泛防护：用路由后、进用户态前的 socket filter BPF hook 校验 STUN/TURN 报文结构并按源限速，TURN allocation 状态经 eBPF map 与用户态同步；边缘覆盖 335+ 城市，Realtime 平均首字节 4.2 毫秒。",
+      "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "checked_date": "2026-12-23",
+      "source_key": "url:https://blog.cloudflare.com/dos-protection-stun-turn",
+      "id": "e-f8a23a4c24b2069a2e5bdda8",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "eBPF",
+        "边缘网络",
+        "WebRTC"
+      ],
+      "related": [
+        "network"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "Realtime平均首字节",
+          "value": "4.2毫秒",
+          "context": "Cloudflare官方博客引用iceperf口径"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 32,
+        "base_sha": "29cb9d71b7b22bb3a1974f19c0c93e6eae55eefe"
+      },
+      "path": "nodes/e-f8a23a4c24b2069a2e5bdda8.md",
       "resolved_entities": [],
       "entity_issues": []
     },
