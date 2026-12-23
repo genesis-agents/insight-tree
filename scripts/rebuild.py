@@ -4,6 +4,7 @@ Markdown frontmatter uses JSON-compatible YAML values."""
 from pathlib import Path
 import json, re
 from dedup import audit, resolve
+from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard
 ROOT=Path(__file__).resolve().parents[1]
 NODES=ROOT/'nodes'
 def read_node(p):
@@ -30,6 +31,7 @@ def sections(body):
     # Related nodes and source already use structured fields in the viewer.
     return [{'title':x['title'],'text':x['text'].strip()} for x in out if x['text'].strip() and x['title'] not in {'父节点','关联节点','下级节点','原始来源'} and not x['title'].startswith('下级节点')]
 def rebuild():
+    ontology_guard(ROOT)
     pairs=[read_node(p) for p in sorted(NODES.glob('*.md'))]
     rows=[n for n,_ in pairs]
     by={n['id']:n for n in rows}
@@ -60,7 +62,8 @@ def rebuild():
     hard=audit(rows,ents)
     if hard:raise ValueError('Hard duplicate evidence or entity ID: '+json.dumps(hard,ensure_ascii=False))
     quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
-    registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows}
+    registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows,'ontology':build_ontology(ROOT,rows,ents)}
+    registry['ontology']['gaps']=ontology_gaps(registry)
     (ROOT/'registry.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     children={}
     for n in rows:children.setdefault(n['parent'],[]).append(n)

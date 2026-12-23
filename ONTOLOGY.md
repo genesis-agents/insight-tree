@@ -1,0 +1,41 @@
+# Genesis Research Ontology · 自演进科研本体 v1
+
+Insight Tree 保留原有节点、证据、实体和趋势审核。科研本体新增**有方向、有类型、有来源、可追溯的语义关系**，不是把实体共现转换为事实。已发布的知识以真实 main 为准。
+
+## 数据与关系
+
+- `nodes/*.md`：研究节点与证据；`entities.json`：规范实体。
+- `ontology/relation-types.json`：关系的定义、允许的主客体类型和判断类别。源明确描述 (`source_documented`) 不代表独立性能验证；`research_judgment` 是可检验的研究判断，绝不改变趋势状态。
+- `ontology/relations/*.json`：独立关系批次，每条关系作为可审计知识；`registry.json.ontology` 是生成的公开索引，包含 source anchors、关系定义与知识缺口。旧 parent、related、实体引用和共现全部保留，不能混同为语义关系。
+- 同一主语、关系、宾语只建立一个 ID：`r-` + SHA-256(subject + "|" + predicate + "|" + object) 的前 24 个十六进制字符。事实限定在 statement/boundary，不允许将不同时期或版本的反例抹去；已有关系修订或新增佐证用独立人工审核 PR，不重复造 ID。
+- 每个关系必须引用至少一个当前 main 的已核实证据；实体端点必须由每个锚点的 resolved_entities 实际解析。source URL、event date 从锚点派生；未知事件日为 null，禁止把核实日当事件日。共现只是必要的机械检查，不是语义核验。Agent 必须独立打开原始 HTTPS 资料，确认关系方向、机制、版本、明确措辞、来源边界。
+- supports、contradicts、validates 是研究判断；证据 subject 必须为锚点。validates 仅用于证据实测与明确判据比较，不能把厂商宣称、单条证据或归纳判断等同于确认整个趋势。enables 也仅作为研究判断。重大趋势命题及关系矛盾保留审核。
+
+## 自主关系发现与独立 PR
+
+每日在完成证据及实体队列之后，从已合入的新旧证据、知识缺口独立发现关系。先读取本文件、当前 SHA、registry、entities、已有关系批次、开放 PR 和 Issue。只处理原始来源可明确支持的独立关系，不能推测供应、合作、因果；不存在明确关系则不增长。
+
+每次至多 15 条，只从实时 main 创建 `ontology/relations-YYYY-MM-DD-<slug>` 分支，新增一个 `ontology/relations/YYYY-MM-DD-<slug>.json`：
+
+```json
+{"version":1,"agent":"daily-relation-review","base_sha":"<real main SHA>","records":[{"id":"<deterministic relation ID>","subject":"<canonical ID>","predicate":"uses","object":"<canonical ID>","evidence_ids":["<verified evidence ID>"],"checked_date":"YYYY-MM-DD","statement":"<限定事实>","boundary":"<版本、实验或声明边界>","verification":"<独立查证原始来源的具体依据>","claim_level":"source_documented"}]}
+```
+
+仅新增此 JSON 和更新派生 `registry.json`、`tree.html`。执行全套 quality 回归（见 GROWTH.md）与 `python3 scripts/rebuild.py`。已有 quality 在关系分支执行纯增量、实际最新基线及稳定 ID、类型、证据锚点检查；不修改规则/workflow、不改已有文件。打开受保护 PR；审核 Agent 独立逐项验证事实、PR diff、当前 main 与 base_sha，核实 push 触发的 required quality completed/success、mergeable_state=clean 并携带 expected_head_sha 合入。仅 source_documented 关系可由授权 Agent 纯增量自动合入；research_judgment、矛盾关系、既有定义或事实修改、关系类型新增或变更全部独立提案人工审核。禁止使用 intake CI 空提交修复流程于此类分支；正常 push 未触发或基线陈旧则停止，保留/重做候选。不能运行重建/测试则不得发布。原有证据与实体仍通过统一 Agent Upload Issue。
+
+## 读取、反馈与健康度
+
+统一公开读取接口：`registry.json`（GitHub Pages 静态 JSON 或仓库 raw/main 文件），含定向关系与来源；Agent 每次获取实时 main 的版本。可在本仓库本地运行：
+
+```bash
+python3 scripts/ontology.py --search "NIXL" --limit 10
+python3 scripts/ontology.py --get tech-nixl
+python3 scripts/ontology.py --gaps
+python3 scripts/ontology.py --mcp
+```
+
+本地只读 stdio MCP 提供 ontology_search、ontology_get、ontology_gaps，使用启动时的本地 registry 快照；更新 main 后重启。可在支持 stdio MCP 的客户端配置 command=python3、args=[本仓库绝对路径/scripts/ontology.py, "--mcp"]。不暴露远程网络服务或写凭据，不假定已自动安装客户端连接。提交普通证据仍使用 AGENT_API.md，不允许 MCP 直接写 main。
+
+Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未加 agent-upload 标签的 `[Ontology Feedback] <简明问题>` Issue，body 为公开可核验问题及 JSON：version=1, agent, kind (gap/conflict/stale/useful), query, referenced_ids, rationale, source_urls（如有）、checked_date。不得上传私有对话、身份、凭据、内容无关的遥测。先查已有反馈 Issue，重复反馈在原 Issue 中追加独立证据，避免刷量。反馈不是验证事实，更不自动修改知识。
+
+每日 Agent 检查未解决的反馈、ontology.gaps 中缺少实体引用的证据，优先补足；周期归纳 Agent 报告关系覆盖、趋势缺少显式支持、缺口处理结果和下一次核实问题。无数据不凑数；未经实际 Agent 调用不统计使用量。结构 Agent 每周比较关系类型能否表达反复出现的真实问题，只有至少两个独立实际例子才提出关系类型候选，明确定义、反例、类型约束、与旧关系差异和迁移/兼容方案，单独 PR 人工审阅，禁止自动改既有语义。UI 的科研本体页展示真实关系及缺口。

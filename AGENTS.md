@@ -17,3 +17,5 @@
 - 每日 Agent 自主发现、复核并维护规范实体，遵循 [ENTITY_REVIEW.md](ENTITY_REVIEW.md)；此独立纯新增通道可自动合入，不涉及证据、结构、趋势或既有字典修改。仅发布核实的公开非个人实体，歧义保持待审。Quality 必须重放回执、验证纯新增与最新 main。
 
 - 每周结构 Agent 遵循 STRUCTURE.md v2 的分级实证、时间跨度、同类比较与批次门禁；每天覆盖已合入的新主干及分支，不制造空壳。周期洞察 Agent 按 [SYNTHESIS.md](SYNTHESIS.md) 自主发布独立只增报告，以验证证据锚定关键趋势、重点线索和跨分支大颗粒研究机会，反哺下一期增长。报告不变更任何正式命题、证据、结构或字典。
+
+- 科研本体按 [ONTOLOGY.md](ONTOLOGY.md) 运行：每日独立发现原始证据明确支持的语义关系，检查知识缺口与公开反馈；纯新增 source_documented 关系单独走 ontology/relations- 分支、最新基线及 required quality，授权 Agent 逐条核查后正常合入。研究判断、矛盾、关系修订和类型演进需人工审核。每周结构 Agent 扫描本体类型缺口，周期 Agent 归纳关系覆盖和研究缺口，不伪造使用反馈。不得从共现推导事实。
