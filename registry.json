@@ -950,6 +950,226 @@
       "entity_issues": []
     },
     {
+      "summary": "UC San Diego、University of Osaka、Hiroshima City University、NTT Access Network Service Systems Laboratories 在 O-RAN Split 7.2 测试床上将商用手机上行 SRS 导出的 CSI 用于 ISAC 传播参数估计；校准 O-RU 接收 RF 链相位偏差。",
+      "source_url": "https://arxiv.org/abs/2612.36860",
+      "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+      "source_type": "原始研究论文预印本（arXiv v1）",
+      "parent": "w-test",
+      "checked_date": "2026-12-23",
+      "event_key": "oran-srs-aoa-tof-cots-arxiv-2612.36860-20261222",
+      "event_date": "2026-12-22",
+      "source_key": "doi:10.48550/arxiv.2612.36860",
+      "id": "e-3b766ca0beec4ed8ae84bbac",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ISAC",
+        "O-RAN",
+        "5G",
+        "SRS",
+        "CSI",
+        "AoA",
+        "ToF"
+      ],
+      "related": [
+        "e-w-6g-ran-ericsson-20261221",
+        "w-ai-ran",
+        "w-world"
+      ],
+      "entities": [
+        "tech-isac",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "商用 5G 上行通感测量链",
+        "caption": "依据论文实验设计；相对 ToF 不等于绝对位置。",
+        "items": [
+          {
+            "title": "商用手机",
+            "description": "发射 n77 上行 SRS。"
+          },
+          {
+            "title": "O-RU 与 Split 7.2",
+            "description": "接收多天线信号，O-DU/CU 导出 CSI。"
+          },
+          {
+            "title": "有线校准",
+            "description": "补偿不同天线、频率的相位差。"
+          },
+          {
+            "title": "传播参数估计",
+            "description": "用 2D MUSIC/FFT 估计 AoA、相对 ToF，比较参考测量。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "AoA MAE（2D MUSIC）",
+          "value": "39.03° → 11.29°",
+          "context": "作者室内、-30° 至 30°，校准前后比较"
+        },
+        {
+          "label": "AoA MAE（2D FFT）",
+          "value": "46.75° → 11.66°",
+          "context": "同条件校准前后"
+        },
+        {
+          "label": "相对 ToF 距离 MAE",
+          "value": "2.04 m / 1.58 m",
+          "context": "2D MUSIC / 2D FFT，校准后且距离偏移对齐"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 28,
+        "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
+      },
+      "path": "nodes/e-3b766ca0beec4ed8ae84bbac.md",
+      "resolved_entities": [
+        {
+          "id": "tech-isac",
+          "name": "Integrated Sensing and Communication",
+          "type": "concept",
+          "matched_aliases": [
+            "ISAC"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "summary": "中国电信云计算研究院与复旦大学的 Handoff 将 KV Cache 跨模型迁移分解为逐层复用、发送端/接收端投影或重算，通过实测代价和任务质量门限离线规划。这是北美跨模型状态网络研究的必要国际比较，而非北美成果。",
+      "source_url": "https://arxiv.org/abs/2612.34363",
+      "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+      "source_type": "原始研究论文预印本（arXiv v1）",
+      "parent": "n-kv2",
+      "checked_date": "2026-12-23",
+      "event_key": "handoff-cross-model-kv-migration-arxiv-2612.34363-20261221",
+      "event_date": "2026-12-21",
+      "source_key": "doi:10.48550/arxiv.2612.34363",
+      "id": "e-470ae3b79587f43bb8f101c5",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "KV Cache",
+        "Prefill",
+        "Decode",
+        "跨模型复用",
+        "国际对比"
+      ],
+      "related": [
+        "e-n-layer",
+        "n-kv3",
+        "n-kv4",
+        "q-n-kv"
+      ],
+      "entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "跨模型逐层 KV 规划",
+        "caption": "依据 Handoff/CROSS 论文；仅表示作者测试机制。",
+        "items": [
+          {
+            "title": "发送端",
+            "description": "直接保留可复用状态，或从隐藏状态投影目标 KV。"
+          },
+          {
+            "title": "网络",
+            "description": "根据计划传输 KV 或接收侧所需的中间状态。"
+          },
+          {
+            "title": "接收端",
+            "description": "选择直接复用、投影或逐层重算。"
+          },
+          {
+            "title": "质量门限",
+            "description": "离线筛选并验证完整计划，再以实测代价选取可行低时延方案。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "TTFT 降幅",
+          "value": "最高 80.7%",
+          "context": "作者实验，100 Gbps，相对所比较先进迁移方法"
+        },
+        {
+          "label": "任务得分绝对损失",
+          "value": "最多 2.1 个百分点",
+          "context": "相对全量重算，7模型对×3数据集共21案例"
+        },
+        {
+          "label": "实验规模",
+          "value": "2节点 / 16×A100 80GB",
+          "context": "模型对0.5B–70B，链路10–400 Gbps"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-n-dynamo-disaggregation"
+        ],
+        "rationale": "Dynamo 文档和 1.0 GA 是同模型 prefill/decode worker 状态搬运与运行时版本；NVIDIA 2026-07-30 跨模型中间状态转换公开申请不提供本论文的实验；llm-d 的 12-22 TPU 三层缓存是同模型前缀状态存储；StarInfer 12-21 为美国团队同模型机架内池化及传输分块。Handoff 为中国电信/复旦 12-21 的独立跨模型逐层迁移论文，核心是发送/接收计算与链路联合规划、质量约束和 A100 双节点测试，既不是上述事件的重复报道，也不把专利本身当实验验证。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 28,
+        "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
+      },
+      "path": "nodes/e-470ae3b79587f43bb8f101c5.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "decode"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "prefill"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "开源项目官方技术博客（vLLM）",
       "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
       "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
@@ -1342,6 +1562,142 @@
       "entity_issues": []
     },
     {
+      "summary": "UC Berkeley、UC Davis、Microsoft Research 与 ICSI 的 StarInfer 研究利用 NVIDIA NVLink 规模化互联，在同一机架的模型副本之间池化 KV Cache 与权重；按传输截止时间分块以减少并发流阻塞。",
+      "source_url": "https://arxiv.org/abs/2612.35240",
+      "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+      "source_type": "原始研究论文预印本（arXiv v1）",
+      "parent": "n-kv2",
+      "checked_date": "2026-12-23",
+      "event_key": "starinfer-rack-scale-memory-pooling-arxiv-2612.35240-20261221",
+      "event_date": "2026-12-21",
+      "source_key": "doi:10.48550/arxiv.2612.35240",
+      "id": "e-d5e8d0f5f53af1dfb8102226",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "KV Cache",
+        "Prefix Caching",
+        "Prefill",
+        "Decode",
+        "NVIDIA",
+        "Scale-up",
+        "NVLink"
+      ],
+      "related": [
+        "n-kv1",
+        "n-kv3",
+        "n-scaleup"
+      ],
+      "entities": [
+        "org-nvidia",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill",
+        "tech-prefix"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "机架级推理内存与传输调度",
+        "caption": "根据论文 §3 概括；仅表示同一高速互联域中的软件机制。",
+        "items": [
+          {
+            "title": "请求及前缀查询",
+            "description": "请求路由找到跨副本可用状态；计算分布式复用边界。"
+          },
+          {
+            "title": "传输调度",
+            "description": "依据就绪及截止时间交错分块，减少流之间的队头阻塞。"
+          },
+          {
+            "title": "副本池化",
+            "description": "在 GPU 与主机内存间复用状态，部分副本逐层取回缺失权重。"
+          },
+          {
+            "title": "推理计算",
+            "description": "运行 Prefill 或 Decode；短前缀尾部可转向完整权重副本。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "峰值吞吐（长文问答）",
+          "value": "最高 6.5×",
+          "context": "作者实验；相对最佳主机内存基线；机架内多副本长文问答负载"
+        },
+        {
+          "label": "峰值吞吐（智能体编码）",
+          "value": "最高 3.5×",
+          "context": "作者实验；相对最佳主机内存基线；编码轨迹负载"
+        },
+        {
+          "label": "比较用主机内存",
+          "value": "125 GB / Prefill GPU",
+          "context": "§5.2 各方案相同分配；并非网络容量"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-n-dynamo",
+          "e-n-dynamo-disaggregation"
+        ],
+        "rationale": "Dynamo 文档（日期未标）描述 NIXL 在分离 worker 搬运状态，Dynamo 1.0（2026-03-12）为运行时发布；AWS EFAv5（12-21）为同 AZ Nitro/SRD 网络硬件与消息率披露；llm-d TPU（12-22）为 HBM/主机/POSIX 分层缓存。StarInfer 为 UC Berkeley 等 12-21 独立论文，核心机制是同机架跨副本 GPU 状态与权重池化、截止时间分块传输及实际 NVL16/NVL72 实测；主体、原始源、机制、评估均独立，不是运行时版本或网卡发布，也不是 TPU 三层缓存。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 28,
+        "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
+      },
+      "path": "nodes/e-d5e8d0f5f53af1dfb8102226.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "decode"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "prefill"
+          ]
+        },
+        {
+          "id": "tech-prefix",
+          "name": "Prefix Caching",
+          "type": "concept",
+          "matched_aliases": [
+            "Prefix Caching"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-21",
       "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
       "summary": "Nokia 官方稿称其与 Airtel Africa 在 Airtel Zambia 位于 Ndola 的商用现网开通全球首个双频 FDD Massive MIMO 现场部署，进入真实网络性能测试与优化阶段，目标是在不新增频谱下提升容量与频谱效率。",
@@ -1444,6 +1800,160 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "summary": "University of British Columbia Okanagan 工学院提出 Sparc 控制框架，对稀疏高纬度 LEO 星座联合规划受激光终端预算约束的连通拓扑、网关多样路径、分级流量及联邦容量预订。",
+      "source_url": "https://arxiv.org/abs/2612.36263",
+      "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+      "source_type": "原始研究论文预印本（arXiv v1）",
+      "parent": "w-arch",
+      "checked_date": "2026-12-23",
+      "event_key": "ubc-sparc-sparse-leo-arxiv-2612.36263-20261222",
+      "event_date": "2026-12-22",
+      "source_key": "doi:10.48550/arxiv.2612.36263",
+      "id": "e-f0c5cf8eec70d71e4d2c0183",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "LEO",
+        "星间光链路",
+        "流量工程",
+        "容量预订",
+        "联邦学习"
+      ],
+      "related": [
+        "n-autonomy",
+        "n-test"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "visual": {
+        "layout": "layers",
+        "title": "Sparc 三平面分工",
+        "caption": "按论文图1与方法概括，非商用星座部署图。",
+        "items": [
+          {
+            "title": "知识平面",
+            "description": "预测链路持续风险，联邦估计容量预订水平。"
+          },
+          {
+            "title": "控制平面",
+            "description": "计算拓扑、接入、候选路径与按业务等级分配速率。"
+          },
+          {
+            "title": "数据平面",
+            "description": "执行决策并每分钟返回遥测。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "交付比例",
+          "value": "99.7%",
+          "context": "作者仿真，198 星、30 匹配种子、最难情形3倍计划负载；对照2.7%、31.3%、62.3%"
+        },
+        {
+          "label": "容量预订交付增益",
+          "value": "1.8–3.2 个百分点",
+          "context": "作者仿真；notice-aware 联邦预订相对近期流量规则，相同未用分配容量"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 28,
+        "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
+      },
+      "path": "nodes/e-f0c5cf8eec70d71e4d2c0183.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "summary": "University of Notre Dame 与 Celona 的美国现场测量研究比较私有 5G SA CBRS 与相邻商用 C-band / 3.45 GHz 网络在不同 TDD 配置下的干扰。",
+      "source_url": "https://arxiv.org/abs/2612.36314",
+      "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+      "source_type": "原始研究论文预印本（arXiv v1）",
+      "parent": "w-spectrum",
+      "checked_date": "2026-12-23",
+      "event_key": "notre-dame-celona-cbrs-adjacent-channel-arxiv-2612.36314-20261222",
+      "event_date": "2026-12-22",
+      "source_key": "doi:10.48550/arxiv.2612.36314",
+      "id": "e-f99137abcc898b894d4d0e46",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "CBRS",
+        "5G",
+        "TDD",
+        "频谱共享",
+        "邻频干扰"
+      ],
+      "related": [
+        "w-air",
+        "w-test"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "visual": {
+        "layout": "grid",
+        "title": "两类相邻频段干扰与时序选择",
+        "caption": "论文现场测量机制概括；不同场景不能直接拼成同一指标。",
+        "items": [
+          {
+            "title": "TDD 错位",
+            "description": "相邻手机的上下行重叠，端间干扰可能放大吞吐损失。"
+          },
+          {
+            "title": "TDD 对齐",
+            "description": "减少端间冲突，但商网手机上行可影响邻频基站接收。"
+          },
+          {
+            "title": "频带边缘",
+            "description": "保护间隔及接收选择性影响覆盖和邻频干扰。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "错位 TDD 下行吞吐",
+          "value": "105 → 9 Mbps",
+          "context": "作者现场测量，两手机接触，29% 下行符号重叠"
+        },
+        {
+          "label": "对齐后两网吞吐",
+          "value": "至少 95% 基线",
+          "context": "前述端间干扰条件"
+        },
+        {
+          "label": "对齐 TDD 边缘上行",
+          "value": "16% 基线",
+          "context": "另一场景，C-band 手机距 CBRS 基站 20 m"
+        },
+        {
+          "label": "3550 MHz 边缘覆盖差",
+          "value": "约 10 dB",
+          "context": "作者现场比较边缘与非边缘载波"
+        }
+      ],
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 28,
+        "base_sha": "6f0982334feea61b63397d0a3e93919bcecb5fc3"
+      },
+      "path": "nodes/e-f99137abcc898b894d4d0e46.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
