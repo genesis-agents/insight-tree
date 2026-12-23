@@ -7,6 +7,9 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
+      - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
+      - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
+      - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
   - [通信技术](nodes/communication.md) · 结构
