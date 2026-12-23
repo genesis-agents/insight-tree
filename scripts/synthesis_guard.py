@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Validate a source-anchored, immutable periodic research synthesis."""
+import calendar
+import json
+import re
+import subprocess
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+from dedup import normurl, normalize
+from structure_guard import git, require, text_field, normalized
+
+ROOT=Path(__file__).resolve().parents[1]
+REPORT=re.compile(r'synthesis/(baseline|weekly|monthly|quarterly)-(\d{4}-\d{2}-\d{2})\.json')
+SECTIONS={'key_trends':(2,6),'clues':(1,8),'major_topics':(3,4)}
+CHANGES={'新兴','增强','减弱','延续','待验证'}
+FIELDS={'version','agent','cadence','period_start','period_end','review_date','base_sha','title','coverage','comparison','summary','stats',*SECTIONS}
+ITEM={'title','change','assessment','boundary','next_check','evidence_ids','counter_evidence_ids','related_ids'}
+
+def exact_date(value):
+    require(isinstance(value,str) and bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}',value)),'Full YYYY-MM-DD required')
+    return date.fromisoformat(value)
+
+def full_event_date(n):
+    try:return exact_date(n.get('event_date',''))
+    except (ValueError,TypeError):return None
+
+def snapshot_stats(reg,start,end):
+    rows=reg['nodes']
+    evidence=[n for n in rows if n['kind']=='evidence' and n['status']=='已核实']
+    dated=[full_event_date(n) for n in evidence]
+    return {'nodes':len(rows),'verified_evidence':len(evidence),'entities':len(reg['entities']),
+            'themes':sum(n['kind']=='theme' for n in rows),'domains':sum(n['kind']=='domain' for n in rows),
+            'branches':sum(n['kind']=='branch' for n in rows),'period_events':sum(d is not None and start<=d<=end for d in dated),
+            'imprecise_event_dates':sum(d is None for d in dated)}
+
+def period(cadence,start,end,review):
+    require(start<=end<=review,'Invalid report date range')
+    if cadence=='weekly':
+        require(start.weekday()==0 and end-start==timedelta(days=6),'Week must cover Monday through Sunday')
+    elif cadence=='monthly':
+        require(start.day==1 and (start.year,start.month)==(end.year,end.month)
+                and end.day==calendar.monthrange(end.year,end.month)[1],'Month must cover one full calendar month')
+    elif cadence=='quarterly':
+        require(start.month in (1,4,7,10) and start.day==1 and end.year==start.year
+                and end.month==start.month+2 and end.day==calendar.monthrange(end.year,end.month)[1],
+                'Quarter must cover one full calendar quarter')
+    else:
+        require(cadence=='baseline','Unknown cadence')
+
+def id_list(item,key,by,allowed):
+    ids=item[key]
+    require(isinstance(ids,list) and all(isinstance(i,str) for i in ids) and len(ids)==len(set(ids)),
+            f'Invalid {key}')
+    require(all(i in by and allowed(by[i]) for i in ids),f'{key} references unknown or ineligible node')
+    return ids
+
+def bucket(n,by):
+    p=n.get('parent');domain=None
+    while p in by:
+        node=by[p]
+        if node['kind']=='branch':return p
+        if node['kind']=='domain':domain=p
+        p=node.get('parent')
+    return domain
+
+def validate(reg,report,base_sha,path):
+    require(isinstance(report,dict) and set(report)==FIELDS,'Invalid synthesis fields')
+    require(report['version']==1 and report['agent']=='periodic-synthesis','Invalid synthesis author/version')
+    require(report['base_sha']==base_sha,'Stale synthesis base')
+    m=REPORT.fullmatch(path)
+    require(m and m.group(1)==report['cadence'] and m.group(2)==report['period_end'],'Report path/cadence mismatch')
+    start,end,review=(exact_date(report[x]) for x in ('period_start','period_end','review_date'))
+    period(report['cadence'],start,end,review)
+    for field in ('title','coverage','comparison','summary'):text_field(report,field)
+    require(report['stats']==snapshot_stats(reg,start,end),'Snapshot statistics must be recomputed from base registry')
+    by={n['id']:n for n in reg['nodes']}
+    verified=lambda n:n['kind']=='evidence' and n['status']=='已核实' and bool(n.get('event_key')) and n.get('source_url','').startswith('https://')
+    names=set()
+    for section,(minimum,limit) in SECTIONS.items():
+        items=report[section]
+        require(isinstance(items,list) and len(items)<=limit,f'Too many {section}')
+        for item in items:
+            require(isinstance(item,dict) and set(item)==ITEM,'Invalid synthesis item fields')
+            for f in ('title','assessment','boundary','next_check'):text_field(item,f)
+            title=normalized(item['title'])
+            require(title and title not in names,'Duplicate synthesis title');names.add(title)
+            require(item['change'] in CHANGES,'Invalid research judgment status')
+            refs=id_list(item,'evidence_ids',by,verified)
+            counters=id_list(item,'counter_evidence_ids',by,verified)
+            id_list(item,'related_ids',by,lambda n:n['kind']!='evidence')
+            require(not set(refs)&set(counters),'Support and counter-evidence must not be the same node')
+            events={normalize(by[i]['event_key']) for i in refs}
+            urls={normurl(by[i]['source_url']) for i in refs}
+            require(min(len(events),len(urls))>=minimum,f'{section} needs {minimum} distinct verified evidence events')
+            if section=='major_topics':
+                require(len({bucket(by[i],by) for i in refs}-{None})>=2,
+                        'Major topic must connect at least two structural buckets')
+    return sum(len(report[s]) for s in SECTIONS)
+
+def changed_paths(changes):
+    added=[p for status,p in changes if status=='A' and REPORT.fullmatch(p)]
+    require(len(added)==1 and set(map(tuple,changes))=={('A',added[0]),('M','tree.html')},
+            'Synthesis PR must add exactly one report and update only the generated tree')
+    return added[0]
+
+def main():
+    base=git('rev-parse','refs/remotes/origin/main')
+    require(git('merge-base',base,'HEAD')==base,'Main is not ancestor of synthesis branch')
+    changes=[line.split('\t',1) for line in git('diff','--name-status','--no-renames',base,'HEAD').splitlines()]
+    path=changed_paths(changes)
+    if path.startswith('synthesis/baseline-'):
+        old=git('ls-tree','-r','--name-only',base,'synthesis')
+        require(not any(line.startswith('synthesis/baseline-') for line in old.splitlines()),'Baseline already exists')
+    registry=json.loads(git('show',f'{base}:registry.json'))
+    report=json.loads((ROOT/path).read_text(encoding='utf-8'))
+    count=validate(registry,report,base,path)
+    print(f'Synthesis gate: {count} evidence-anchored research items, exact base {base}; no knowledge nodes edited.')
+
+if __name__=='__main__':
+    try:main()
+    except (ValueError,TypeError,KeyError,OSError,subprocess.CalledProcessError) as e:
+        sys.exit(f'Synthesis gate failed: {e}')

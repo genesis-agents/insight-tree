@@ -8,9 +8,9 @@ BASE = [
     {"id":"network","kind":"domain","title":"网络通信","parent":"communication"},
 ]
 NODE = {"id":"new-branch","parent":"network","kind":"branch","title":"新分支","status":"结构","summary":"研究范围"}
-PROP = {"version":1,"agent":"weekly-structure","base_sha":"base","date":"2026-12-22","title":"结构提案","nodes":[
-    {"id":"new-branch","parent":"network","kind":"branch","definition":"定义","why_new":"区别","boundaries":"边界","research_questions":["问题"],
-     "sources":[{"url":"https://example.org/a","organization":"Org A","title":"A","fact":"事实 A"},{"url":"https://example.net/b","organization":"Org B","title":"B","fact":"事实 B"}]}
+PROP = {"version":2,"agent":"weekly-structure","base_sha":"base","date":"2026-12-22","title":"结构提案","nodes":[
+    {"id":"new-branch","parent":"network","kind":"branch","definition":"定义","why_new":"区别","boundaries":"边界","research_questions":["问题"],"compared":{},
+     "sources":[{"url":"https://example.org/a","organization":"Org A","title":"A","fact":"事实 A","event_key":"event-a","event_date":"2026-12-01"},{"url":"https://example.net/b","organization":"Org B","title":"B","fact":"事实 B","event_key":"event-b","event_date":"2026-12-08"}]}
 ]}
 class GuardTest(unittest.TestCase):
     def test_pass(self):
@@ -30,6 +30,20 @@ class GuardTest(unittest.TestCase):
     def test_not_independent_sources(self):
         p=deepcopy(PROP);p["nodes"][0]["sources"][1]["organization"]="Org A"
         with self.assertRaises(ValueError):validate(BASE,[NODE],p,"base")
+    def test_missing_sibling_review(self):
+        other={"id":"old-branch","kind":"branch","title":"旧分支","parent":"network"}
+        with self.assertRaises(ValueError):validate(BASE+[other],[NODE],PROP,"base")
+        p=deepcopy(PROP);p["nodes"][0]["compared"]={"old-branch":"旧分支研究机制与本候选不同，核验边界"}
+        self.assertEqual(validate(BASE+[other],[NODE],p,"base"),1)
+    def test_same_event_rejected(self):
+        p=deepcopy(PROP);p["nodes"][0]["sources"][1]["event_key"]="event-a"
+        with self.assertRaises(ValueError):validate(BASE,[NODE],p,"base")
+    def test_source_future_rejected(self):
+        p=deepcopy(PROP);p["nodes"][0]["sources"][1]["event_date"]="2026-12-25"
+        with self.assertRaises(ValueError):validate(BASE,[NODE],p,"base")
+    def test_new_domain_needs_branch(self):
+        domain={**NODE,"kind":"domain","parent":"communication"}
+        with self.assertRaises(ValueError):validate(BASE,[domain],PROP,"base")
     def test_new_theme_needs_domains(self):
         theme={**NODE,"kind":"theme","parent":"root"}
         with self.assertRaises(ValueError):validate(BASE,[theme],PROP,"base")

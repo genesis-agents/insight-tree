@@ -15,3 +15,5 @@
 - 自动 Agent 统一使用 AGENT_API.md 的 Issue/API 入口；不得直接推 main。每日合入仅限服务端生成的普通证据 PR，检查 base SHA、对应 Issue 回执、差异与强制检查；若基线改变，关闭陈旧 PR 后重触发原 Issue。
 
 - 每日 Agent 自主发现、复核并维护规范实体，遵循 [ENTITY_REVIEW.md](ENTITY_REVIEW.md)；此独立纯新增通道可自动合入，不涉及证据、结构、趋势或既有字典修改。仅发布核实的公开非个人实体，歧义保持待审。Quality 必须重放回执、验证纯新增与最新 main。
+
+- 每周结构 Agent 遵循 STRUCTURE.md v2 的分级实证、时间跨度、同类比较与批次门禁；每天覆盖已合入的新主干及分支，不制造空壳。周期洞察 Agent 按 [SYNTHESIS.md](SYNTHESIS.md) 自主发布独立只增报告，以验证证据锚定关键趋势、重点线索和跨分支大颗粒研究机会，反哺下一期增长。报告不变更任何正式命题、证据、结构或字典。
