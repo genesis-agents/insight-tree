@@ -5748,6 +5748,33 @@
         ]
       }
     ],
+    "batches": [
+      {
+        "path": "ontology/relations/2026-12-23-baseline.json",
+        "agent": "ontology-bootstrap",
+        "checked_date": "2026-12-23",
+        "relation_ids": [
+          "r-0be17c8ae90f8460e93772a9",
+          "r-f24fc3127a19199981a19d13",
+          "r-78a17115ffce046c8c414977"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-23-mechanisms.json",
+        "agent": "daily-relation-review",
+        "checked_date": "2026-12-23",
+        "relation_ids": [
+          "r-867d18e212bb54057d8a38c1",
+          "r-f33ba34335738d61154ef4f3",
+          "r-196878a5860d616eb4e935ea",
+          "r-60904164d7b6952bffca516b",
+          "r-d950620fd27942896285a074",
+          "r-82e2daaa7d989d614c0b6ae8",
+          "r-b7ac7b5b4c3a2f72acd7f761",
+          "r-37af7af5aea0c21b5720aa3c"
+        ]
+      }
+    ],
     "gaps": {
       "evidence_without_entities": [
         "e-003cde232f3e597d3fdf6a3f",
@@ -5801,6 +5828,905 @@
       ],
       "entities_without_verified_evidence": [],
       "unresolved_entity_nodes": []
-    }
+    },
+    "health": {
+      "verified_evidence": 36,
+      "evidence_with_relations": 7,
+      "entities_with_relations": 17,
+      "trends_with_related_evidence_pending_review": 23,
+      "trends_without_direct_evidence_links": 15
+    },
+    "review_queue": [
+      {
+        "id": "n-kv2",
+        "title": "集群内共享与迁移",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-82cf11057499e945d3a85823",
+            "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
+            "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+            "source_type": "开源项目官方发布说明",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-470ae3b79587f43bb8f101c5",
+            "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+            "source_url": "https://arxiv.org/abs/2612.34363",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-dynamo",
+            "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+            "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+            "source_type": "NVIDIA 官方版本说明",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-dynamo-disaggregation",
+            "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+            "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+            "source_type": "企业官方技术文档",
+            "event_date": null,
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv3",
+        "title": "KV 感知路由",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-470ae3b79587f43bb8f101c5",
+            "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+            "source_url": "https://arxiv.org/abs/2612.34363",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-patent",
+            "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+            "source_url": "https://patents.google.com/patent/US20260228135A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-08-06",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-dynamo",
+            "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+            "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+            "source_type": "NVIDIA 官方版本说明",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-dynamo-disaggregation",
+            "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+            "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+            "source_type": "企业官方技术文档",
+            "event_date": null,
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv4",
+        "title": "跨集群 KV 传输",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-470ae3b79587f43bb8f101c5",
+            "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+            "source_url": "https://arxiv.org/abs/2612.34363",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-patent",
+            "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+            "source_url": "https://patents.google.com/patent/US20260228135A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-08-06",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-dynamo-disaggregation",
+            "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+            "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+            "source_type": "企业官方技术文档",
+            "event_date": null,
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2067040fec9cdb50683e0733",
+            "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+            "source_type": "厂商官方技术新闻稿",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-6g-ran-ericsson-20261221",
+            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-air",
+            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "source_type": "运营商官方试验公告",
+            "event_date": "2025-10-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "related_verified_events": 4,
+        "candidate_evidence": [
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "related_verified_events": 4,
+        "candidate_evidence": [
+          {
+            "id": "e-e854e30e4ae76d51d9ef653b",
+            "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+            "source_type": "厂商官方技术博客（Coherent）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-senko-jpt-20261221",
+            "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+            "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-autonomy",
+        "title": "自治网络与网络智能体",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-f0c5cf8eec70d71e4d2c0183",
+            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+            "source_url": "https://arxiv.org/abs/2612.36263",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-08c72842037ffdc6ddd2e117",
+            "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
+            "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv5",
+        "title": "跨地域 / 跨云 KV 分发",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-patent",
+            "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+            "source_url": "https://patents.google.com/patent/US20260228135A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-08-06",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-core",
+        "title": "Agentic Core / AI 原生核心网",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-01b1c0fbc69f68fb5e90d0d5",
+            "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-edge",
+        "title": "端侧、基站与边缘推理",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-cbc79a76e59a7b23b78caae3",
+            "title": "三星 Exynos Modem 2700 量产：支持 3GPP R19 与 NR-NTN 卫星直连",
+            "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/",
+            "source_type": "厂商官方产品页",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-mimo",
+        "title": "极致 MIMO 与连续覆盖",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-d779c48c530416b328988429",
+            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
+            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+            "source_type": "厂商官方新闻稿（Ericsson）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-test",
+        "title": "网络仿真与自主实验闭环",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-f0c5cf8eec70d71e4d2c0183",
+            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+            "source_url": "https://arxiv.org/abs/2612.36263",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-wa",
+        "title": "跨集群与跨地域 AI 网络",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-microled",
+        "title": "短距 microLED 光互联",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-o-micro",
+            "title": "Hyperlume / Credo：宽并行 microLED 光互联",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
+            "source_type": "企业官方公告及技术博客",
+            "event_date": "2025-09-29",
+            "reasons": [
+              "parent",
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-physics",
+        "title": "物理模型与可微仿真",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-o-solver",
+            "title": "Flexcompute Tidy3D：基于 S 矩阵的可微光子逆向设计",
+            "source_url": "https://www.flexcompute.com/tidy3d/examples/notebooks/Autograd27Smatrix/",
+            "source_type": "官方可复现仿真 notebook",
+            "event_date": null,
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-world",
+        "title": "无线环境/认知模型",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-bus",
+        "title": "嵌入式推理数据总线",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "n-data",
+        "title": "网络数据与流式计算融合",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "n-protocol",
+        "title": "从网络优化到协议机制发现",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "n-world",
+        "title": "网络世界模型",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-auto",
+        "title": "自治光系统实验闭环",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-cl",
+        "title": "C+L 与宽带光系统",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-dmb",
+        "title": "多路子载波与 DMB",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-fst",
+        "title": "全频谱转发 FST",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-hcf",
+        "title": "空芯光纤与低时延光链路",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-inverse",
+        "title": "光子结构逆向设计",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "o-ocs",
+        "title": "光路交换与 AI 集群",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "w-design",
+        "title": "从参数优化到空口结构发现",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "w-lowpower",
+        "title": "低功耗无线与节能",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "w-token",
+        "title": "Token 通信与语义传输",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      },
+      {
+        "id": "w-waveform",
+        "title": "波形与编码演进",
+        "related_verified_events": 0,
+        "candidate_evidence": [],
+        "state": "research_gap"
+      }
+    ]
   }
 }

@@ -69,12 +69,14 @@ def build(root, nodes, entities):
     require(source.get("version")==1 and isinstance(source.get("types"),dict), "invalid ontology types")
     types = source["types"]
     records = []
+    batches = []
     for path in sorted((root/"ontology/relations").glob("*.json")):
         batch = load(path)
         require(set(batch) in ({"version","agent","records"},{"version","agent","base_sha","records"}) and batch["version"]==1 and isinstance(batch["agent"],str) and bool(batch["agent"].strip()) and isinstance(batch["records"],list) and 1<=len(batch["records"])<=15, f"invalid relation batch {path.name}")
         if "base_sha" in batch:require(isinstance(batch["base_sha"],str) and re.fullmatch(r"[a-f0-9]{40}",batch["base_sha"]), "invalid relation base SHA")
         records.extend(batch["records"])
-    return {"version":1,"relation_types":types,"relations":validate(types,records,nodes,entities)}
+        batches.append({"path":str(path.relative_to(root)),"agent":batch["agent"],"checked_date":max(r["checked_date"] for r in batch["records"]),"relation_ids":[r["id"] for r in batch["records"]]})
+    return {"version":1,"relation_types":types,"relations":validate(types,records,nodes,entities),"batches":batches}
 
 def additive_paths(changes):
     added = []
@@ -114,32 +116,143 @@ def gaps(registry):
         "unresolved_entity_nodes":[n["id"] for n in nodes if n.get("entity_issues")],
     }
 
+def evidence_links(registry, identifier):
+    """Find navigational evidence links. These are NOT assertions that evidence supports a claim."""
+    by={n["id"]:n for n in registry["nodes"]}
+    target=by.get(identifier,{})
+    found=[]
+    for n in registry["nodes"]:
+        if n.get("kind")!="evidence" or n.get("status")!="已核实":continue
+        reasons=[]
+        if n["id"]==identifier:reasons.append("self")
+        if n.get("parent")==identifier:reasons.append("parent")
+        if identifier in n.get("related",[]) or n["id"] in target.get("related",[]):reasons.append("related")
+        if identifier in {e["id"] for e in n.get("resolved_entities",[])}:reasons.append("entity_reference")
+        if reasons:
+            found.append({"id":n["id"],"title":n["title"],"source_url":n["source_url"],"source_type":n.get("source_type"),"event_date":n.get("event_date") or None,"reasons":reasons})
+    return sorted(found,key=lambda n:(n["event_date"] or "",n["id"]),reverse=True)
+
+def review_queue(registry):
+    """Prioritize actual related evidence for pending trend review, never infer new support."""
+    supported={r["object"] for r in registry.get("ontology",{}).get("relations",[]) if r["predicate"] in ("supports","validates")}
+    queue=[]
+    for n in registry["nodes"]:
+        if n["kind"]!="trend" or n["id"] in supported:continue
+        links=evidence_links(registry,n["id"])
+        # Distinct event keys, not counts of URLs or navigation edges.
+        by={e["id"]:e for e in registry["nodes"]}
+        events={by[e["id"]].get("event_key") for e in links}
+        events.discard(None);events.discard("")
+        queue.append({"id":n["id"],"title":n["title"],"related_verified_events":len(events),
+                      "candidate_evidence":links,"state":"review_existing" if links else "research_gap"})
+    return sorted(queue,key=lambda x:(-x["related_verified_events"],x["id"]))
+
+def health(registry):
+    relations=registry.get("ontology",{}).get("relations",[])
+    verified=[n for n in registry["nodes"] if n["kind"]=="evidence" and n.get("status")=="已核实"]
+    anchored={i for r in relations for i in r["evidence_ids"]}
+    endpoints={i for r in relations for i in (r["subject"],r["object"])}
+    queues=review_queue(registry)
+    return {"verified_evidence":len(verified),"evidence_with_relations":len(anchored),
+            "entities_with_relations":sum(e["id"] in endpoints for e in registry["entities"]),
+            "trends_with_related_evidence_pending_review":sum(bool(q["candidate_evidence"]) for q in queues),
+            "trends_without_direct_evidence_links":sum(not q["candidate_evidence"] for q in queues)}
+
+def trace(registry, identifier, depth=2, limit=40):
+    """Bounded exploration of published directed relation paths; no transitive inference."""
+    require(type(depth) is int and 1<=depth<=3,"depth must be 1–3")
+    require(type(limit) is int and 1<=limit<=100,"limit must be 1–100")
+    require(isinstance(identifier,str),"invalid ID")
+    items={n["id"]:n for n in registry["nodes"]}
+    items.update({e["id"]:e for e in registry["entities"]})
+    relations=registry.get("ontology",{}).get("relations",[])
+    rel_by={r["id"]:r for r in relations}
+    if identifier not in items and identifier not in rel_by:return {"item":None,"paths":[],"relations":[],"candidate_evidence":[],"anchors":[]}
+    root=rel_by.get(identifier,items.get(identifier))
+    selected={}
+    frontier=[(identifier,[identifier],[])]
+    seen={identifier}
+    paths=[]
+    if identifier in rel_by:
+        r=rel_by[identifier];selected[identifier]=r
+        frontier=[(i,[i],[]) for i in (r["subject"],r["object"])]
+        seen.update((r["subject"],r["object"]))
+    # Reachable neighborhood across actual relation edges. Traversal may go against
+    # direction, but each edge retains its original subject/predicate/object.
+    for hop in range(depth):
+        nxt=[]
+        for current,path,edge_ids in frontier:
+            for r in sorted(relations,key=lambda x:x["id"]):
+                if current not in (r["subject"],r["object"]):continue
+                if len(selected)>=limit and r["id"] not in selected:continue
+                selected[r["id"]]=r
+                other=r["object"] if r["subject"]==current else r["subject"]
+                if other in seen:continue
+                seen.add(other)
+                new_path=path+[other];new_edges=edge_ids+[r["id"]]
+                paths.append({"ids":new_path,"relation_ids":new_edges})
+                nxt.append((other,new_path,new_edges))
+        frontier=nxt
+        if not frontier:break
+    # Evidence node may anchor entity-to-entity relations without being an endpoint.
+    for r in relations:
+        if identifier in r["evidence_ids"] and len(selected)<limit:selected[r["id"]]=r
+    anchors={a["id"]:a for r in selected.values() for a in r["sources"]}
+    return {"item":root,"paths":paths,"relations":list(selected.values()),"anchors":list(anchors.values()),
+            "candidate_evidence":evidence_links(registry,identifier)[:limit],
+            "notice":"Paths show explicit relations only; navigation links are candidates for review, not proof of support. No inferred edges."}
+
 def retrieve(registry, query="", id=None, limit=20):
-    require(isinstance(limit,int) and 1<=limit<=100,"limit must be 1–100")
+    require(type(limit) is int and 1<=limit<=100,"limit must be 1–100")
     require(isinstance(query,str) and len(query)<=500,"invalid query")
-    all_items = [{"category":"node",**n} for n in registry["nodes"]] + [{"category":"entity",**e} for e in registry["entities"]]
-    labels = {x["id"]:x.get("name",x.get("title","")) for x in all_items}
-    relations = registry.get("ontology",{}).get("relations",[])
+    all_items=[{"category":"node",**n} for n in registry["nodes"]]+[{"category":"entity",**e} for e in registry["entities"]]
+    labels={x["id"]:x.get("name",x.get("title","")) for x in all_items}
+    relations=registry.get("ontology",{}).get("relations",[])
     all_items += [{"category":"relation",**r,"subject_name":labels.get(r["subject"],""),"object_name":labels.get(r["object"],"")} for r in relations]
     if id is not None:
         require(isinstance(id,str),"invalid ID")
         matches=[x for x in all_items if x["id"]==id]
         if not matches:return {"item":None,"relations":[]}
         return {"item":matches[0],"relations":[r for r in relations if id in (r["subject"],r["object"],*r["evidence_ids"])]}
-    tokens=query.casefold().split()
+    query=query.casefold().strip()
+    tokens=query.split()
     ranked=[]
     for item in all_items:
-        hay=json.dumps(item,ensure_ascii=False).casefold()
-        if all(t in hay for t in tokens):
-            head=" ".join(str(item.get(k,"")) for k in ("id","title","name","subject_name","object_name")).casefold()
-            ranked.append((sum(t in head for t in tokens),item))
-    ranked.sort(key=lambda pair:(-pair[0],pair[1]["id"]))
-    return {"total":len(ranked),"items":[x for _,x in ranked[:limit]]}
+        names=[str(item.get(k,"")) for k in ("id","title","name","subject_name","object_name")]+item.get("aliases",[])
+        head=" ".join(names).casefold()
+        hay=" ".join([head]+[str(item.get(k,"")) for k in ("summary","tags","source_url","source_type","statement","predicate","boundary","verification","resolved_entities")]).casefold()
+        if not all(t in hay for t in tokens):continue
+        exact=int(bool(query) and query in {n.casefold() for n in names})
+        title_hits=sum(t in head for t in tokens)
+        kind=item.get("kind")
+        if item["category"]=="relation":
+            provenance="explicit_source_relation" if item["claim_level"]=="source_documented" else "research_judgment"
+            anchor_ids=item["evidence_ids"]
+            event_dates=[x.get("event_date") for x in item["sources"]]
+        elif kind=="evidence" and item.get("status")=="已核实":
+            provenance="verified_source_record";anchor_ids=[item["id"]];event_dates=[item.get("event_date")]
+        elif item["category"]=="entity":
+            provenance="canonical_entity";links=evidence_links(registry,item["id"]);anchor_ids=[e["id"] for e in links];event_dates=[e["event_date"] for e in links]
+        else:
+            provenance="research_or_structure";anchor_ids=[];event_dates=[]
+        # Source/date are tie breakers after textual relevance; they are not truth scores.
+        dates=[d for d in event_dates if isinstance(d,str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}",d)]
+        latest=max(dates,default=None)
+        priority={"verified_source_record":3,"explicit_source_relation":3,"canonical_entity":2,"research_judgment":1,"research_or_structure":0}[provenance]
+        date_rank=int(latest.replace("-","")) if latest else 0
+        explanation={"exact_name_match":bool(exact),"name_token_matches":title_hits,"provenance":provenance,
+                     "anchor_ids":anchor_ids,"latest_precise_event_date":latest}
+        ranked.append(((-exact,-title_hits,-priority,-date_rank,item["id"]),{**item,"retrieval":explanation}))
+    ranked.sort(key=lambda x:x[0])
+    return {"total":len(ranked),"items":[x for _,x in ranked[:limit]],
+            "ranking":"exact name/alias, name-token relevance, source-backed record class, precise event-date tie-breaker, stable ID; not a factual confidence score"}
 
 TOOLS = [
     {"name":"ontology_search","description":"Search published public knowledge nodes, entities and evidence-backed relations.","inputSchema":{"type":"object","properties":{"query":{"type":"string"},"limit":{"type":"integer","minimum":1,"maximum":100}},"required":["query"],"additionalProperties":False}},
     {"name":"ontology_get","description":"Retrieve a canonical ID and associated semantic relations with source anchors.","inputSchema":{"type":"object","properties":{"id":{"type":"string"}},"required":["id"],"additionalProperties":False}},
     {"name":"ontology_gaps","description":"Identify deterministic knowledge gaps; absence does not prove a claim false.","inputSchema":{"type":"object","properties":{},"additionalProperties":False}},
+    {"name":"ontology_trace","description":"Explore at most three hops of published relationships and their sources; navigational evidence is not support.","inputSchema":{"type":"object","properties":{"id":{"type":"string"},"depth":{"type":"integer","minimum":1,"maximum":3},"limit":{"type":"integer","minimum":1,"maximum":100}},"required":["id"],"additionalProperties":False}},
+    {"name":"ontology_review_queue","description":"Prioritize unreviewed trends using real distinct events linked by navigation; no inferred support.","inputSchema":{"type":"object","properties":{},"additionalProperties":False}},
 ]
 
 def call_tool(registry,name,args):
@@ -152,6 +265,12 @@ def call_tool(registry,name,args):
     if name=="ontology_gaps":
         require(not args,"invalid gaps args")
         return gaps(registry)
+    if name=="ontology_trace":
+        require(set(args)<= {"id","depth","limit"} and "id" in args,"invalid trace args")
+        return trace(registry,args["id"],args.get("depth",2),args.get("limit",40))
+    if name=="ontology_review_queue":
+        require(not args,"invalid review queue args")
+        return {"queue":review_queue(registry),"health":health(registry)}
     raise ValueError("unknown tool")
 
 def mcp(registry):
@@ -163,7 +282,7 @@ def mcp(registry):
             if "id" not in request:continue
             method=request["method"];params=request.get("params",{})
             if method=="initialize":
-                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"insight-tree-ontology","version":"1.0.0"}}
+                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"insight-tree-ontology","version":"1.1.0"}}
             elif method=="ping":result={}
             elif method=="tools/list":result={"tools":TOOLS}
             elif method=="tools/call":
@@ -183,12 +302,13 @@ def mcp(registry):
 def main():
     parser=argparse.ArgumentParser()
     mode=parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--search");mode.add_argument("--get");mode.add_argument("--gaps",action="store_true");mode.add_argument("--mcp",action="store_true")
+    mode.add_argument("--search");mode.add_argument("--get");mode.add_argument("--trace");mode.add_argument("--review-queue",action="store_true");mode.add_argument("--gaps",action="store_true");mode.add_argument("--mcp",action="store_true")
     parser.add_argument("--limit",type=int,default=20)
+    parser.add_argument("--depth",type=int,default=2)
     args=parser.parse_args()
     registry=load(ROOT/"registry.json")
     if args.mcp:mcp(registry);return
-    result=gaps(registry) if args.gaps else retrieve(registry,query=args.search or "",id=args.get,limit=args.limit)
+    result=gaps(registry) if args.gaps else ({"queue":review_queue(registry),"health":health(registry)} if args.review_queue else (trace(registry,args.trace,args.depth,args.limit) if args.trace else retrieve(registry,query=args.search or "",id=args.get,limit=args.limit)))
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":main()
