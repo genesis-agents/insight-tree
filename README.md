@@ -1,4 +1,4 @@
-# Insight Tree｜洞察演进树
+# Research Ontology｜Insight Tree 洞察演进树
 
 这是一个以 Git 版本管理为基础、用于持续积累研究证据与技术判断的公开知识库。通信技术为首个主题，根节点可增加其他主题。
 
@@ -38,6 +38,9 @@ git diff -- TREE.md registry.json
 不在仓库保存 API Key、认证凭证或未经授权的内部文档。
 
 ## 科研本体 · Genesis Research Ontology
+
+- [Research Ontology v1：事件、断言、知识缺口、反馈及自进化协议](RESEARCH_ONTOLOGY.md)
+- 本地分页：`python3 scripts/research.py tasks --limit 20`（MCP: ontology_research_query）。数据为静态小规模快照；尚未部署亿级查询服务。
 
 - [语义关系、Agent 接口与自演进规则](ONTOLOGY.md)
 - [科研本体交互页](https://genesis-agents.github.io/insight-tree/tree.html#ontology)

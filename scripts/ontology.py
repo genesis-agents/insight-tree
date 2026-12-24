@@ -9,6 +9,7 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from research import page as research_page
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = {"id", "subject", "predicate", "object", "evidence_ids", "checked_date",
@@ -372,6 +373,7 @@ def retrieve(registry, query="", id=None, limit=20):
             "ranking":"exact name/alias, name-token relevance, source-backed record class, precise event-date tie-breaker, stable ID; not a factual confidence score"}
 
 TOOLS = [
+    {"name":"ontology_research_query","description":"Page through research events, source assertion anchors, evidence gaps and reviewed public feedback. Not a factual confidence score.","inputSchema":{"type":"object","properties":{"kind":{"enum":["events","assertions","tasks","feedback"]},"target":{"type":"string"},"state":{"type":"string"},"cursor":{"type":"string"},"limit":{"type":"integer","minimum":1,"maximum":50}},"required":["kind"],"additionalProperties":False}},
     {"name":"ontology_search","description":"Search published public knowledge nodes, entities and evidence-backed relations.","inputSchema":{"type":"object","properties":{"query":{"type":"string"},"limit":{"type":"integer","minimum":1,"maximum":100}},"required":["query"],"additionalProperties":False}},
     {"name":"ontology_get","description":"Retrieve a canonical ID and associated semantic relations with source anchors.","inputSchema":{"type":"object","properties":{"id":{"type":"string"}},"required":["id"],"additionalProperties":False}},
     {"name":"ontology_gaps","description":"Identify deterministic knowledge gaps; absence does not prove a claim false.","inputSchema":{"type":"object","properties":{},"additionalProperties":False}},
@@ -380,6 +382,9 @@ TOOLS = [
 ]
 
 def call_tool(registry,name,args):
+    if name=="ontology_research_query":
+        require(set(args)<={"kind","target","state","cursor","limit"} and "kind" in args,"invalid research query args")
+        return research_page(registry["ontology"]["research"],**args)
     if name=="ontology_search":
         require(set(args)<= {"query","limit"} and "query" in args,"invalid search args")
         return retrieve(registry,query=args["query"],limit=args.get("limit",20))
@@ -406,7 +411,7 @@ def mcp(registry):
             if "id" not in request:continue
             method=request["method"];params=request.get("params",{})
             if method=="initialize":
-                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"insight-tree-ontology","version":"1.1.0"}}
+                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"insight-tree-ontology","version":"1.2.0"}}
             elif method=="ping":result={}
             elif method=="tools/list":result={"tools":TOOLS}
             elif method=="tools/call":

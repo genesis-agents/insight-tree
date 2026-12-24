@@ -40,3 +40,5 @@ GitHub Actions 的 Insight Tree quality gate 对 PR 与 main 的推送运行确�
 ## 语义清单与去重边界
 
 新增记录的已知实体必须在语义清单中逐项声明规范 ID；源内精确唯一的已登记别名加核验记录可建立该叶的本地锚点，不改变全局别名匹配，不把短别名扩展成全局边。新候选实体的规范化名字与别名碰撞先 held，独立实体工作流复核近邻及来源。关系去重使用 subject|predicate|object 稳定 ID；另一来源重复同一关系只列独立佐证复核，不新增重复关系。硬重复/同事件/语义近邻判断仍先于发布，不能利用语义清单绕过去重。
+
+Research Ontology 中 evt-* 按已发布 event_key 确定性生成；ast-* 是关系 ID 与证据 ID 的锚点，不是独立事件或新事实。去重仍先执行本文件来源、事件、实体及实际语义判断，不能把投影 ID 或断言数量当作独立来源数量。见 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md)。

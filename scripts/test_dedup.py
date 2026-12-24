@@ -39,4 +39,5 @@ class DedupTest(unittest.TestCase):
  def test_doi(self):self.assertEqual(canonical_source('doi:HTTPS://doi.org/10.1000/ABC'),'doi:10.1000/abc')
 from test_ontology import OntologyTest
 from test_ui_scaling import UIScalingTest
+from test_research import ResearchTest
 if __name__=='__main__':unittest.main(verbosity=2)

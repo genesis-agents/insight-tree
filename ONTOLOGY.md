@@ -76,3 +76,6 @@ Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未�
 示例：软件 runs_on 计算平台只能是已描述运行、实验或生产；uses 不允许把 compute_platform/evaluation_target 当作 object_role；develops 要求直接开发者 developer，作者所属研究团队的贡献用 research_contributor / participates_in_development。类型或角色不符合时拒绝；新类型未批准可作为 type_review 候选，不会成为已发布关系。普通关系 quality 强制语义契约；历史清单无语义字段仅保留原审计，未发布的候选进入 precision_review，需重新读源补齐。
 
 **历史精审闭环：** registry.ontology.precision_queue 列出尚无结构化契约的每一条正式历史关系，图谱以虚线区分；不是新增候选，也不表示已确认精准。若原谓词、主体、客体、事实、边界和锚点确实准确，独立 Agent 可通过 `ontology/confirm-...` 分支新增 `ontology/confirmations/<batch>.json`（每批最多15条），格式 `{version:1,agent,base_sha,checked_date,records:[{relation_id,semantics,verification}]}`，只加确认记录与派生索引。仅限 source_documented、当前 main 中有效且 legacy_unreviewed 的关系；不改旧断言、不新增正式关系、不计增长。quality 校验最新 base、纯新增、合法角色和事实状态、每个 evidence_id 的 locator、独立复核说明，无重复确认。若谓词或事实不准确，严禁以确认来关闭任务，另立 precision 待人工审核。Agent 阅源时必须逐项比对角色、原文定位、事实状态与谓词判据；源不可读或证据不明确继续保留待审。审核者的声明和代码检查都不是独立事实的证明，不能承诺 100% 无误。
+
+## Research Ontology v1
+[RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 规定事件、证据断言锚点、优先任务、反馈与结案的统一读写边界。每次 rebuild 从已审验数据投影，保留原关系 ID 与历史修订；有效期未知保持 null。新结构化关系仍严格执行上文角色/模式、原文定位与谓词契约；新的本体层不自动产生或确认事实。Agent 以快照分页接口消费知识，使用后经独立 Issue/PR 回馈；原有关系保护和所有人工审核要求保持不变。

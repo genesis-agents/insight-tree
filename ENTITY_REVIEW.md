@@ -40,3 +40,5 @@ UI 顶部展示当前规范实体总数，Agent 接入页展示分类、已发�
 ## 与新增语料联动
 
 优先消费 registry.ontology.enrichment.items[*].entities。候选必须有对应已经合入的证据 ID、原始 source_url、实际 mention；使用当前字典再计算近邻及 distinct_from。按独立 entity-review Issue 走既有流程；只有源锚、纯新增、最新基线及必需 quality 全部通过才合入。合入后重算显式关系候选状态；候选不等于已登记。既有规范实体的唯一别名通过来源局部清单建立叶引用，不修改字典或全局别名；歧义、既有 ID 合并、别名修改另立待审。
+
+Research Ontology 的 entity_resolution / semantic_enrichment 任务按 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 作为优先核验线索；仍执行本文件独立身份核验与纯新增门禁，不从事件共现推断身份相同、合作或因果。

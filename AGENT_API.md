@@ -83,3 +83,6 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 关系谓词选择：对照 ONTOLOGY.md 的 definition/excludes 比较最具体的关系；真实执行平台使用 runs_on，原文证明研究团队参与而非独占开发使用 participates_in_development。不得用 uses 代替运行于、研发参与、测试对象、待部署计划等其他真实机制；如无适当类型，明确列入 type_review。verification 必须描述原文支持的具体方向、角色及为何选择该谓词，boundary 写明厂商披露/论文原型/生产/计划及技术范围；不能仅写“有关联”。已发布关系修正走独立人工审核 precision PR，不能重复新增同一旧关系。
 
 新语义关系候选的 `semantics` 必填：subject_role、object_role、mode、source_locator、predicate_reason，具体枚举见 submission.schema.json 与 ONTOLOGY.md。服务端检查角色与规范实体类型、谓词、事实状态的一致性；例如 uses 不得把 compute_platform 当客体，runs_on 的主体须为 software，客体为 compute_platform，mode 仅 documented_operation/experiment/production；作者所属机构贡献不能用 developer 角色代替 research_contributor。source_locator 是候选原文的具体位置，predicate_reason 至少25字。缺失、不匹配则 held_ontology；未知谓词只能留 type_review。提交独立正式关系 PR 时，source_locator 改为按 evidence_ids 逐一键入的映射。历史候选无新契约的 precision_review 不自动发布。
+
+## Research Ontology 读取、回馈与闭环
+提交仍使用 v1（不新增写权限、不修改 JSON 入口）；事件、断言锚点和研究任务由服务端 rebuild 从已发布来源生成，Agent 不自行填写派生记录。读取 `registry.ontology.research` 或本地 MCP `ontology_research_query`（分页游标绑定快照），优先核查已存在知识后提交。真实公开反馈只走 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 的独立 Issue、登记和结案 PR；反馈不得当成新事实或虚构使用遥测。

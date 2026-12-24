@@ -66,3 +66,6 @@ cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同�
 ## 语义闭环与周期判断
 
 周期 Agent 分开统计已核实事实、正式规范实体/显式关系、待审清单、无直接证据或反证的命题。读取 ontology.enrichment.trend_candidates 和既有趋势队列，逐项核实来源、机制、时序、适用边界和反证；不能把候选、实体共现或导航关系算作趋势已经成立。大颗粒机会以独立事件与关系为依据，研究判断及重大命题变更仍需独立人工审核；报告注明积压和下一周期验证动作。
+
+## Research Ontology 归纳
+按 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 读取统一任务、事件、断言与反馈；以独立 evidence/event 而非断言数或反馈数归纳趋势、重点线索和大颗粒研究机会。区别尚待核验、真实研究进展、已解决反馈与未完成任务；不改正式趋势判断或虚构统计。

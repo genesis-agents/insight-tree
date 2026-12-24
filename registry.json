@@ -10224,6 +10224,2415 @@
         "candidate_evidence": [],
         "state": "research_gap"
       }
-    ]
+    ],
+    "research": {
+      "version": 1,
+      "events": [
+        {
+          "id": "evt-17e4ed0ae9583e0ff909c261056e4074",
+          "event_key": "flexcompute-tidy3d-smatrix-autograd-notebook",
+          "evidence_id": "e-o-solver",
+          "title": "Flexcompute Tidy3D：基于 S 矩阵的可微光子逆向设计",
+          "event_date": null,
+          "date_precision": "unspecified_or_partial",
+          "source_url": "https://www.flexcompute.com/tidy3d/examples/notebooks/Autograd27Smatrix/",
+          "source_type": "官方可复现仿真 notebook",
+          "checked_date": "2026-12-22",
+          "parent": "o-physics"
+        },
+        {
+          "id": "evt-1b30d694c54de60053f3744b4dd75f0f",
+          "event_key": "llm-d-tpu-three-tier-kv-cache-20261222",
+          "evidence_id": "e-n-kv-llmd-tpu-20261222",
+          "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+          "source_type": "项目官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "n-kv2"
+        },
+        {
+          "id": "evt-1be61b727f35d3d1afa7e5ab6b4da791",
+          "event_key": "nvidia-us20260220434a1-20260730",
+          "evidence_id": "e-n-layer",
+          "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+          "event_date": "2026-07-30",
+          "date_precision": "day",
+          "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+          "source_type": "公开专利申请文本",
+          "checked_date": "2026-12-22",
+          "parent": "n-kv3"
+        },
+        {
+          "id": "evt-29f2ef31ec4af166ca5ca6dea9c4fb0a",
+          "event_key": "credo-hyperlume-acquisition-20250929",
+          "evidence_id": "e-o-micro",
+          "title": "Hyperlume / Credo：宽并行 microLED 光互联",
+          "event_date": "2025-09-29",
+          "date_precision": "day",
+          "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
+          "source_type": "企业官方公告及技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "o-microled"
+        },
+        {
+          "id": "evt-2a04786c456d6a0be1126cacfe69fdd1",
+          "event_key": "ericsson-air-3267-kddi-delivery-20261221",
+          "evidence_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+          "source_type": "厂商官方新闻稿（Ericsson）",
+          "checked_date": "2026-12-22",
+          "parent": "w-mimo"
+        },
+        {
+          "id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "event_key": "starinfer-rack-scale-memory-pooling-arxiv-2612.35240-20261221",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_type": "原始研究论文预印本（arXiv v1）",
+          "checked_date": "2026-12-23",
+          "parent": "n-kv2"
+        },
+        {
+          "id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
+          "event_key": "nvidia-dynamo-disaggregated-serving-nixl-documentation",
+          "evidence_id": "e-n-dynamo-disaggregation",
+          "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+          "event_date": null,
+          "date_precision": "unspecified_or_partial",
+          "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+          "source_type": "企业官方技术文档",
+          "checked_date": "2026-12-22",
+          "parent": "n-kv2"
+        },
+        {
+          "id": "evt-4190491bbe54769c0db24b349e98db45",
+          "event_key": "vllm-ergo-activation-sparsity-kernels-20261222",
+          "evidence_id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+          "source_type": "开源项目官方技术博客（vLLM）",
+          "checked_date": "2026-12-22",
+          "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-5091f8003a1ac0d05bcab44b51a4236e",
+          "event_key": "tejas-powertel-long-haul-dci-link-20261221",
+          "evidence_id": "e-o-dci-tejas-20261221",
+          "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-22",
+          "parent": "o-dci"
+        },
+        {
+          "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
+          "event_key": "amd-kernelforge-open-source-20261221",
+          "evidence_id": "e-2c4e012764d1e285c9a96ef9",
+          "title": "AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/kernelforge/README.html",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318",
+          "evidence_id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "event_date": "2025-03-18",
+          "date_precision": "day",
+          "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+          "source_type": "企业官方公告",
+          "checked_date": "2026-12-22",
+          "parent": "o-cpo"
+        },
+        {
+          "id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
+          "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
+          "evidence_id": "e-d779c48c530416b328988429",
+          "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-22",
+          "parent": "w-mimo"
+        },
+        {
+          "id": "evt-8e7f3acd4eef6cad3bb71567abce0149",
+          "event_key": "senko-jpt-fiber-to-chip-connection-collaboration-20261221",
+          "evidence_id": "e-o-cpo-senko-jpt-20261221",
+          "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-22",
+          "parent": "o-cpo"
+        },
+        {
+          "id": "evt-93d70c74d2e604bd91432a795be17d73",
+          "event_key": "oran-srs-aoa-tof-cots-arxiv-2612.36860-20261222",
+          "evidence_id": "e-3b766ca0beec4ed8ae84bbac",
+          "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.36860",
+          "source_type": "原始研究论文预印本（arXiv v1）",
+          "checked_date": "2026-12-23",
+          "parent": "w-test"
+        },
+        {
+          "id": "evt-9dbd0b20283b236da20b207fc5001c9d",
+          "event_key": "nvidia-dynamo-v1-ga-20260312",
+          "evidence_id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "event_date": "2026-03-12",
+          "date_precision": "day",
+          "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+          "source_type": "NVIDIA 官方版本说明",
+          "checked_date": "2026-12-22",
+          "parent": "n-kv2"
+        },
+        {
+          "id": "evt-9f872290b3185a9c314ed05a21c9629e",
+          "event_key": "sivers-wt-100mw-inp-dfb-laser-order-20261222",
+          "evidence_id": "e-07813a07f4ab38de7d0e085d",
+          "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+          "source_type": "厂商官方新闻稿（非北美对比证据）",
+          "checked_date": "2026-12-22",
+          "parent": "o-device"
+        },
+        {
+          "id": "evt-9fd3f0019dac572c7f971602de0bf6fa",
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12",
+          "evidence_id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "event_date": "2024-12",
+          "date_precision": "unspecified_or_partial",
+          "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+          "source_type": "联盟白皮书",
+          "checked_date": "2026-12-22",
+          "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-a2ea4241f1aa33afbc55cb3a7830a634",
+          "event_key": "notre-dame-celona-cbrs-adjacent-channel-arxiv-2612.36314-20261222",
+          "evidence_id": "e-f99137abcc898b894d4d0e46",
+          "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.36314",
+          "source_type": "原始研究论文预印本（arXiv v1）",
+          "checked_date": "2026-12-23",
+          "parent": "w-spectrum"
+        },
+        {
+          "id": "evt-a7f09f7b93011d86ee537b1932e9b658",
+          "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
+          "evidence_id": "e-cbc79a76e59a7b23b78caae3",
+          "title": "三星 Exynos Modem 2700 量产：支持 3GPP R19 与 NR-NTN 卫星直连",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/",
+          "source_type": "厂商官方产品页",
+          "checked_date": "2026-12-22",
+          "parent": "w-edge"
+        },
+        {
+          "id": "evt-a965789fa9b7e72ec1858ef2932834ec",
+          "event_key": "coherent-npo-architecture-position-20261222",
+          "evidence_id": "e-e854e30e4ae76d51d9ef653b",
+          "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+          "source_type": "厂商官方技术博客（Coherent）",
+          "checked_date": "2026-12-22",
+          "parent": "o-cpo"
+        },
+        {
+          "id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029",
+          "evidence_id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "event_date": "2025-10-29",
+          "date_precision": "day",
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+          "source_type": "运营商官方试验公告",
+          "checked_date": "2026-12-22",
+          "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-c43da6bcab5922b77bb365761097c450",
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+          "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-23",
+          "parent": "w-arch"
+        },
+        {
+          "id": "evt-d206384c03f448c1d76d2e424654ff98",
+          "event_key": "att-tmobile-verizon-jv-ast-spacemobile-d2d-20261221",
+          "evidence_id": "e-8978553a8ccbe4bd38c91713",
+          "title": "AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html",
+          "source_type": "运营商官方新闻稿（AT&T）",
+          "checked_date": "2026-12-22",
+          "parent": "w-arch"
+        },
+        {
+          "id": "evt-d9eed7d24f186f31fe1639074ed4401c",
+          "event_key": "samsung-intel-ai-vran-xeon6-20261222",
+          "evidence_id": "e-2067040fec9cdb50683e0733",
+          "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+          "source_type": "厂商官方技术新闻稿",
+          "checked_date": "2026-12-23",
+          "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-ddb4e6997f4859d8e0d6f55f0c96486e",
+          "event_key": "ualink-consortium-200g-v1.0-ratification-20250408",
+          "evidence_id": "e-8bff4427c697046b8f0d201b",
+          "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+          "event_date": "2025-04-08",
+          "date_precision": "day",
+          "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+          "source_type": "产业联盟官方标准发布公告",
+          "checked_date": "2026-12-22",
+          "parent": "n-scaleup"
+        },
+        {
+          "id": "evt-ddeedd34225ffe086cdd426260ddcf8e",
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221",
+          "evidence_id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "w-arch"
+        },
+        {
+          "id": "evt-ddf66eef5eab7dc141b2c8508feb0005",
+          "event_key": "amd-hyperloom-multi-branch-20261221",
+          "evidence_id": "e-b91cdd64878bf7f0f5f8a5fe",
+          "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-multibranch/README.html",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-def2db349548b6def96391cfda0ee2fe",
+          "event_key": "uec-specification-v1-1-release-20261012",
+          "evidence_id": "e-n-uec-11-20261012",
+          "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+          "event_date": "2026-10-12",
+          "date_precision": "day",
+          "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+          "source_type": "标准组织公告",
+          "checked_date": "2026-12-22",
+          "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-dfc009a160cb326ff0858355db6b7929",
+          "event_key": "ubc-sparc-sparse-leo-arxiv-2612.36263-20261222",
+          "evidence_id": "e-f0c5cf8eec70d71e4d2c0183",
+          "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.36263",
+          "source_type": "原始研究论文预印本（arXiv v1）",
+          "checked_date": "2026-12-23",
+          "parent": "w-arch"
+        },
+        {
+          "id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
+          "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
+          "evidence_id": "e-08c72842037ffdc6ddd2e117",
+          "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "n-autonomy"
+        },
+        {
+          "id": "evt-e38483b300a511b599de7beeba71f44c",
+          "event_key": "cloudflare-ebpf-udp-flood-realtime-20261222",
+          "evidence_id": "e-f8a23a4c24b2069a2e5bdda8",
+          "title": "Cloudflare 用 eBPF 为 Realtime 构建 UDP 洪泛防护：边缘 socket 层过滤 STUN/TURN",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-23",
+          "parent": "n-intel"
+        },
+        {
+          "id": "evt-ea2c9ad3e3ea3f449f272e35bc8bf6c4",
+          "event_key": "nvidia-us20260228135a1-20260806",
+          "evidence_id": "e-n-patent",
+          "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+          "event_date": "2026-08-06",
+          "date_precision": "day",
+          "source_url": "https://patents.google.com/patent/US20260228135A1/en",
+          "source_type": "公开专利申请文本",
+          "checked_date": "2026-12-22",
+          "parent": "n-kv4"
+        },
+        {
+          "id": "evt-eae1d9b2321e799da85c8d1f00300c04",
+          "event_key": "amd-tlx-mi350-21-operators-20261222",
+          "evidence_id": "e-003cde232f3e597d3fdf6a3f",
+          "title": "AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+          "source_type": "厂商官方技术文章",
+          "checked_date": "2026-12-23",
+          "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-ef65f996f81b358ae519d6710de896d1",
+          "event_key": "sglang-1-0-1-release-20261222",
+          "evidence_id": "e-82cf11057499e945d3a85823",
+          "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+          "source_type": "开源项目官方发布说明",
+          "checked_date": "2026-12-22",
+          "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "event_key": "handoff-cross-model-kv-migration-arxiv-2612.34363-20261221",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_type": "原始研究论文预印本（arXiv v1）",
+          "checked_date": "2026-12-23",
+          "parent": "n-kv2"
+        },
+        {
+          "id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
+          "event_key": "aws-efav5-nitro-technical-blog-20261221",
+          "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+          "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "source_type": "云厂商官方技术博客",
+          "checked_date": "2026-12-22",
+          "parent": "n-scaleout"
+        }
+      ],
+      "assertions": [
+        {
+          "id": "ast-0f745599e4bf5cc2b3b8699f7af6634c",
+          "relation_id": "r-0d0f62ac2f621838d6bc95e5",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-b3eee86d7071fe27",
+          "predicate": "participates_in_development",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-10c94061454afe2c47ab5df21e926be6",
+          "relation_id": "r-a1f22bb94d764aab0aa89ee2",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-71f532cf0a4272bb",
+          "predicate": "participates_in_development",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-1a4a548f375797db0f97265412bc94a9",
+          "relation_id": "r-b7ac7b5b4c3a2f72acd7f761",
+          "event_id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
+          "evidence_id": "e-w-air",
+          "subject": "org-softbank",
+          "predicate": "uses",
+          "object": "tech-airan",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+          "source_event_date": "2025-10-29",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-1ecad64d7030a3ad945e02878d8c6851",
+          "relation_id": "r-a832b1357d21b161f8b96f3c",
+          "event_id": "evt-a965789fa9b7e72ec1858ef2932834ec",
+          "evidence_id": "e-e854e30e4ae76d51d9ef653b",
+          "subject": "tech-cpo",
+          "predicate": "uses",
+          "object": "tech-silicon-photonics",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-21df1a3dbb29fcb1f57c308233e98d24",
+          "relation_id": "r-0f93dcfb324c34fc39c6a6e5",
+          "event_id": "evt-c43da6bcab5922b77bb365761097c450",
+          "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "subject": "tech-49fcb268ee7041c8",
+          "predicate": "uses",
+          "object": "tech-786b8dee6cdbe805",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-23d29dd29558c4dea6fe7a8fdb67934c",
+          "relation_id": "r-8f812dd2df11083eb66d055e",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-cdfbd50464948366",
+          "predicate": "participates_in_development",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-2d141ac53bf961152fe9686c1d813a7e",
+          "relation_id": "r-196878a5860d616eb4e935ea",
+          "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
+          "evidence_id": "e-n-kv-llmd-tpu-20261222",
+          "subject": "project-llm-d",
+          "predicate": "uses",
+          "object": "tech-prefix",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-2e91735f6b7c9b626580e4b732633287",
+          "relation_id": "r-77ef8c7dd5cc3706940d75a7",
+          "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
+          "evidence_id": "e-n-kv-llmd-tpu-20261222",
+          "subject": "project-llm-d",
+          "predicate": "runs_on",
+          "object": "tech-tpu",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "llm-d 原文 Multi-tier offloading、Compute 测试平台配置",
+          "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-344b330305687dd4e0a60e0d59cce4e9",
+          "relation_id": "r-88bb1a5cb30f52fd6d4d574d",
+          "event_id": "evt-c43da6bcab5922b77bb365761097c450",
+          "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "subject": "org-27c348ea4f724d9a",
+          "predicate": "uses",
+          "object": "tech-49fcb268ee7041c8",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-3e4fb18ff04d88f734225a561db80377",
+          "relation_id": "r-229bda9e930cb17f174a38d2",
+          "event_id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
+          "evidence_id": "e-08c72842037ffdc6ddd2e117",
+          "subject": "org-738e22f0acab814c",
+          "predicate": "publishes",
+          "object": "tech-4774a711d6f45042",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-401815f4e61fd31dffdfa925f8bb3a54",
+          "relation_id": "r-7bf36bb8732e24dc093c1138",
+          "event_id": "evt-1be61b727f35d3d1afa7e5ab6b4da791",
+          "evidence_id": "e-n-layer",
+          "subject": "tech-prefill",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+          "source_event_date": "2026-07-30",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-4187aa45772e11d0ea18218a0f1a9323",
+          "relation_id": "r-e1ca6eedb422899bb2eec24a",
+          "event_id": "evt-eae1d9b2321e799da85c8d1f00300c04",
+          "evidence_id": "e-003cde232f3e597d3fdf6a3f",
+          "subject": "org-240389f4b730bad4",
+          "predicate": "uses",
+          "object": "tech-fe0db7f674504b69",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-6cbacf3a47745611282f984a"
+        },
+        {
+          "id": "ast-426955544b5ab7fbb288ec4af33eb92f",
+          "relation_id": "r-80e31c15d0add3b34e4dc7ca",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-71f532cf0a4272bb",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-a1f22bb94d764aab0aa89ee2"
+        },
+        {
+          "id": "ast-4c4489bf5b2278bfd095693e30b79ce3",
+          "relation_id": "r-24fffb267dc2d4550d9c9553",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-c47db7d91e32416a",
+          "predicate": "participates_in_development",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-4ec863dfc19b545ff198dcdcec598e76",
+          "relation_id": "r-5881f3d7c43c48fe23dd13d6",
+          "event_id": "evt-eae1d9b2321e799da85c8d1f00300c04",
+          "evidence_id": "e-003cde232f3e597d3fdf6a3f",
+          "subject": "tech-fe0db7f674504b69",
+          "predicate": "uses",
+          "object": "product-b44b0fdeea656059",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-6b6d37238e8d71a866b33f32"
+        },
+        {
+          "id": "ast-59b0e05b39c50cb99835f9373055fcbe",
+          "relation_id": "r-d2e20f1011977ff9117a23c3",
+          "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "subject": "org-3df3aeffc010ed87",
+          "predicate": "participates_in_development",
+          "object": "project-249215fed826e1cf",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-5e4097421dd623c4dea4a76723b31072",
+          "relation_id": "r-a784ec25de9db75aa3de7927",
+          "event_id": "evt-93d70c74d2e604bd91432a795be17d73",
+          "evidence_id": "e-3b766ca0beec4ed8ae84bbac",
+          "subject": "tech-isac",
+          "predicate": "uses",
+          "object": "tech-ran",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.36860",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-65800230636260120d19d1c2dccbb4bf",
+          "relation_id": "r-7863691ae0b1e52bba19b2e2",
+          "event_id": "evt-2a04786c456d6a0be1126cacfe69fdd1",
+          "evidence_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "subject": "org-ericsson",
+          "predicate": "develops",
+          "object": "product-6db41525e10de5b8",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-6e40457518fe5b440115c457cce6ce50",
+          "relation_id": "r-f33ba34335738d61154ef4f3",
+          "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
+          "evidence_id": "e-n-kv-llmd-tpu-20261222",
+          "subject": "project-llm-d",
+          "predicate": "implements",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-6eb5183c2a8d302f3e14a0ba5baf3209",
+          "relation_id": "r-6cbacf3a47745611282f984a",
+          "event_id": "evt-eae1d9b2321e799da85c8d1f00300c04",
+          "evidence_id": "e-003cde232f3e597d3fdf6a3f",
+          "subject": "org-240389f4b730bad4",
+          "predicate": "participates_in_development",
+          "object": "tech-fe0db7f674504b69",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "AMD 原文 Motivation、Conclusion、Acknowledgements",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-6fbe7998577cd013a18ce0ea4c9e5548",
+          "relation_id": "r-531f5f7de6b6323940a36c53",
+          "event_id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
+          "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+          "subject": "tech-decode",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-73cad06ada4523ad827252d0f7de9d0d",
+          "relation_id": "r-d950620fd27942896285a074",
+          "event_id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
+          "evidence_id": "e-o-cpo-nvidia-20250318",
+          "subject": "org-nvidia",
+          "predicate": "uses",
+          "object": "tech-silicon-photonics",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+          "source_event_date": "2025-03-18",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-743092688fe2b895ba65296b8609546f",
+          "relation_id": "r-d25bab91c383588bf2f1fa49",
+          "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "subject": "org-3df3aeffc010ed87",
+          "predicate": "develops",
+          "object": "project-249215fed826e1cf",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-d2e20f1011977ff9117a23c3"
+        },
+        {
+          "id": "ast-7ab55417c3f8c5f4879fd8e17ce327d6",
+          "relation_id": "r-14a9ce9826c6dba55111b019",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "project-2c5bb507fcd72e2d",
+          "predicate": "uses",
+          "object": "tech-prefix",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-7b9e4591411d3960b0fb0406f702faf9",
+          "relation_id": "r-eeffacd9824a1fd612929bee",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-cdfbd50464948366",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-8f812dd2df11083eb66d055e"
+        },
+        {
+          "id": "ast-7cff739411f1022c77d2f4664149c1f1",
+          "relation_id": "r-5ddc8431d4a21321f91632fe",
+          "event_id": "evt-e38483b300a511b599de7beeba71f44c",
+          "evidence_id": "e-f8a23a4c24b2069a2e5bdda8",
+          "subject": "org-738e22f0acab814c",
+          "predicate": "uses",
+          "object": "tech-942d8abc75dd8476",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-834180329d0c7559d9459849a9913c82",
+          "relation_id": "r-0a8bc54862587c80df14e3c6",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "project-2c5bb507fcd72e2d",
+          "predicate": "transfers",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-8def74f1dc4dc84f86a1c33c80a554f4",
+          "relation_id": "r-78a17115ffce046c8c414977",
+          "event_id": "evt-def2db349548b6def96391cfda0ee2fe",
+          "evidence_id": "e-n-uec-11-20261012",
+          "subject": "org-uec",
+          "predicate": "publishes",
+          "object": "tech-ue",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+          "source_event_date": "2026-10-12",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-8e28a1309752fdc9d4f3f0bac99a6eed",
+          "relation_id": "r-39f5fce4c8050b876d97b5f7",
+          "event_id": "evt-17e4ed0ae9583e0ff909c261056e4074",
+          "evidence_id": "e-o-solver",
+          "subject": "org-flexcompute",
+          "predicate": "develops",
+          "object": "project-tidy3d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.flexcompute.com/tidy3d/examples/notebooks/Autograd27Smatrix/",
+          "source_event_date": null,
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-8ef05224f042bf9b8ef6f7d041c0033b",
+          "relation_id": "r-f6b3dc70d046ce90aa4d2c36",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-b3eee86d7071fe27",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-0d0f62ac2f621838d6bc95e5"
+        },
+        {
+          "id": "ast-933739220aef73628e02cc2d9803ac5b",
+          "relation_id": "r-bdbdbe66d260ec7701b0d3b2",
+          "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "subject": "project-249215fed826e1cf",
+          "predicate": "transfers",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-9aa3a422baaf2aeca7f0772156391eae",
+          "relation_id": "r-f24fc3127a19199981a19d13",
+          "event_id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
+          "evidence_id": "e-n-dynamo-disaggregation",
+          "subject": "tech-nixl",
+          "predicate": "transfers",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+          "source_event_date": null,
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-9bb9a941d34897fe9f89c736a615f405",
+          "relation_id": "r-37af7af5aea0c21b5720aa3c",
+          "event_id": "evt-29f2ef31ec4af166ca5ca6dea9c4fb0a",
+          "evidence_id": "e-o-micro",
+          "subject": "org-hyperlume",
+          "predicate": "uses",
+          "object": "tech-microled",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
+          "source_event_date": "2025-09-29",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-a5f735376b6e3af2d69eb217d520f0b7",
+          "relation_id": "r-6b3b7ced1e75961ad226db49",
+          "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "subject": "org-0cd06ce83ffbb471",
+          "predicate": "participates_in_development",
+          "object": "project-249215fed826e1cf",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原始 arXiv 论文标题、作者机构与 Abstract",
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-b765bd8b9b2b21be3808d5ca194aeef9",
+          "relation_id": "r-867d18e212bb54057d8a38c1",
+          "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
+          "evidence_id": "e-n-kv-llmd-tpu-20261222",
+          "subject": "project-llm-d",
+          "predicate": "uses",
+          "object": "tech-tpu",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-77ef8c7dd5cc3706940d75a7"
+        },
+        {
+          "id": "ast-bfb8a3dbdae82b8505dbff9235897c61",
+          "relation_id": "r-bc3588142210bc99a52448a3",
+          "event_id": "evt-4190491bbe54769c0db24b349e98db45",
+          "evidence_id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "uses",
+          "object": "product-cafe6b4e424e7347",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-c90bcf26e694355e93492e0dcfef43cd",
+          "relation_id": "r-45c9a32ebd44c241afe452d2",
+          "event_id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
+          "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+          "subject": "org-88a1a75812a05316",
+          "predicate": "develops",
+          "object": "tech-53bec2428f290ed2",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-cc32ae7be9a5c8290fce6aef2c6f4efe",
+          "relation_id": "r-6993d5c1fa936fa8121374aa",
+          "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
+          "evidence_id": "e-470ae3b79587f43bb8f101c5",
+          "subject": "org-0cd06ce83ffbb471",
+          "predicate": "develops",
+          "object": "project-249215fed826e1cf",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.34363",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-6b3b7ced1e75961ad226db49"
+        },
+        {
+          "id": "ast-d47deb182ed242c03591dc1d1f811dca",
+          "relation_id": "r-0151a034a2e5d97a500be80c",
+          "event_id": "evt-9dbd0b20283b236da20b207fc5001c9d",
+          "evidence_id": "e-n-dynamo",
+          "subject": "project-nvidia-dynamo",
+          "predicate": "implements",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+          "source_event_date": "2026-03-12",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-dd5baa2ea123ba1b5847558b0578c525",
+          "relation_id": "r-82e2daaa7d989d614c0b6ae8",
+          "event_id": "evt-5091f8003a1ac0d05bcab44b51a4236e",
+          "evidence_id": "e-o-dci-tejas-20261221",
+          "subject": "org-tejas",
+          "predicate": "uses",
+          "object": "tech-dwdm",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-e0ff1046800881802b31b79d613a261d",
+          "relation_id": "r-5426ad088e60be7f7cf2e6b8",
+          "event_id": "evt-ddeedd34225ffe086cdd426260ddcf8e",
+          "evidence_id": "e-w-6g-ran-ericsson-20261221",
+          "subject": "org-3gpp",
+          "predicate": "develops",
+          "object": "tech-ran",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-e26703273f816b2b0be3ad7485cd3412",
+          "relation_id": "r-4ce38a20646634f232d90499",
+          "event_id": "evt-9dbd0b20283b236da20b207fc5001c9d",
+          "evidence_id": "e-n-dynamo",
+          "subject": "org-nvidia",
+          "predicate": "publishes",
+          "object": "project-nvidia-dynamo",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+          "source_event_date": "2026-03-12",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-e4abc65315d63c507492c3d4aef3e9b2",
+          "relation_id": "r-fec623575f9d3ca793a32807",
+          "event_id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
+          "evidence_id": "e-d779c48c530416b328988429",
+          "subject": "org-2ab6d53e717a0e0d",
+          "predicate": "develops",
+          "object": "tech-4bb790d2f8b20aed",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-ed5da2590aa633f0350487738c20622d",
+          "relation_id": "r-1a28087132f3375647132d3b",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "org-c47db7d91e32416a",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "claim_level": "source_documented",
+          "state": "superseded",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": "r-24fffb267dc2d4550d9c9553"
+        },
+        {
+          "id": "ast-f24707714244d8b0317fb49fdb784834",
+          "relation_id": "r-88d81fd979afdbd42fd544cd",
+          "event_id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
+          "evidence_id": "e-d779c48c530416b328988429",
+          "subject": "org-27b8bd373dace457",
+          "predicate": "uses",
+          "object": "tech-4bb790d2f8b20aed",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-f32cd5717f9a4a864bbb8a94aee75111",
+          "relation_id": "r-0be17c8ae90f8460e93772a9",
+          "event_id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
+          "evidence_id": "e-n-dynamo-disaggregation",
+          "subject": "project-nvidia-dynamo",
+          "predicate": "uses",
+          "object": "tech-nixl",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+          "source_event_date": null,
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-f7de75b266c7e5786ea021621130c547",
+          "relation_id": "r-9d87b609e00440460ea4508c",
+          "event_id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
+          "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+          "subject": "tech-53bec2428f290ed2",
+          "predicate": "transfers",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-fbe23cb6f75c7f4e2ad03c611b6089de",
+          "relation_id": "r-60904164d7b6952bffca516b",
+          "event_id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
+          "evidence_id": "e-o-cpo-nvidia-20250318",
+          "subject": "org-nvidia",
+          "predicate": "uses",
+          "object": "tech-cpo",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "legacy_unreviewed",
+          "mode": null,
+          "source_locator": null,
+          "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+          "source_event_date": "2025-03-18",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-ffdc4edb076d709b38d660b99cefa037",
+          "relation_id": "r-6b6d37238e8d71a866b33f32",
+          "event_id": "evt-eae1d9b2321e799da85c8d1f00300c04",
+          "evidence_id": "e-003cde232f3e597d3fdf6a3f",
+          "subject": "tech-fe0db7f674504b69",
+          "predicate": "runs_on",
+          "object": "product-b44b0fdeea656059",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "AMD 原文 Getting Started、Conclusion、测试配置",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-05fe1057374dfa61732b5e7ba0354db3",
+          "kind": "relation_precision",
+          "target_id": "r-0be17c8ae90f8460e93772a9",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-dynamo-disaggregation"
+          ]
+        },
+        {
+          "id": "task-0a3a17ca7874f31cee8fbb4ea37121bd",
+          "kind": "relation_precision",
+          "target_id": "r-0f93dcfb324c34fc39c6a6e5",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-01b1c0fbc69f68fb5e90d0d5"
+          ]
+        },
+        {
+          "id": "task-1825e90bda10ee3d66aa6bd2166bb76b",
+          "kind": "relation_precision",
+          "target_id": "r-88d81fd979afdbd42fd544cd",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-d779c48c530416b328988429"
+          ]
+        },
+        {
+          "id": "task-1c981ec33a33487d2a9f2b784667e77e",
+          "kind": "relation_precision",
+          "target_id": "r-d950620fd27942896285a074",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-2980f6802ece6cc1c4de062487dbab70",
+          "kind": "relation_precision",
+          "target_id": "r-4ce38a20646634f232d90499",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-dynamo"
+          ]
+        },
+        {
+          "id": "task-40da6f4b7ec3b0c21780dc3ec0e71415",
+          "kind": "relation_precision",
+          "target_id": "r-82e2daaa7d989d614c0b6ae8",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-o-dci-tejas-20261221"
+          ]
+        },
+        {
+          "id": "task-56f9c6a8d6c507786fe289e3549b9d2f",
+          "kind": "relation_precision",
+          "target_id": "r-60904164d7b6952bffca516b",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-8739c683d41253ee6b164d05d4801809",
+          "kind": "relation_precision",
+          "target_id": "r-5426ad088e60be7f7cf2e6b8",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-w-6g-ran-ericsson-20261221"
+          ]
+        },
+        {
+          "id": "task-8d55baa68d0ad5c47ebda3b33fef469c",
+          "kind": "relation_precision",
+          "target_id": "r-88bb1a5cb30f52fd6d4d574d",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-01b1c0fbc69f68fb5e90d0d5"
+          ]
+        },
+        {
+          "id": "task-92361569b12825646e583904a521516b",
+          "kind": "relation_precision",
+          "target_id": "r-196878a5860d616eb4e935ea",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-kv-llmd-tpu-20261222"
+          ]
+        },
+        {
+          "id": "task-925e96c37ea412479424050318aa97e1",
+          "kind": "relation_precision",
+          "target_id": "r-45c9a32ebd44c241afe452d2",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-36a73e7707ac3599d2a0e1fc"
+          ]
+        },
+        {
+          "id": "task-9bfdd61bc4d4a207ba05dfaf6d55042b",
+          "kind": "relation_precision",
+          "target_id": "r-14a9ce9826c6dba55111b019",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ]
+        },
+        {
+          "id": "task-9edff447d305911fd2e379dae34e04cf",
+          "kind": "relation_precision",
+          "target_id": "r-37af7af5aea0c21b5720aa3c",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-o-micro"
+          ]
+        },
+        {
+          "id": "task-a166c31d3a1996a19c7f829a1c5326ae",
+          "kind": "relation_precision",
+          "target_id": "r-39f5fce4c8050b876d97b5f7",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-o-solver"
+          ]
+        },
+        {
+          "id": "task-a391c3c8b575435d91571840f94a9ebb",
+          "kind": "relation_precision",
+          "target_id": "r-5ddc8431d4a21321f91632fe",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-f8a23a4c24b2069a2e5bdda8"
+          ]
+        },
+        {
+          "id": "task-a516ae1fe712763b272cb7f11f1edd49",
+          "kind": "relation_precision",
+          "target_id": "r-f24fc3127a19199981a19d13",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-dynamo-disaggregation"
+          ]
+        },
+        {
+          "id": "task-b3dd923025f38829ba6c3e4dd91123f3",
+          "kind": "relation_precision",
+          "target_id": "r-9d87b609e00440460ea4508c",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-36a73e7707ac3599d2a0e1fc"
+          ]
+        },
+        {
+          "id": "task-b943b45e1459dc46e60ed99c5e93b03e",
+          "kind": "relation_precision",
+          "target_id": "r-0151a034a2e5d97a500be80c",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-dynamo"
+          ]
+        },
+        {
+          "id": "task-bbc25d1b949d0318b06f76b5d330901a",
+          "kind": "relation_precision",
+          "target_id": "r-7bf36bb8732e24dc093c1138",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-layer"
+          ]
+        },
+        {
+          "id": "task-be7e8ddefe8fecb0e0519a78af1e6921",
+          "kind": "relation_precision",
+          "target_id": "r-f33ba34335738d61154ef4f3",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-kv-llmd-tpu-20261222"
+          ]
+        },
+        {
+          "id": "task-ca0e02abaa06334669bb1183b928dfa2",
+          "kind": "relation_precision",
+          "target_id": "r-bdbdbe66d260ec7701b0d3b2",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-470ae3b79587f43bb8f101c5"
+          ]
+        },
+        {
+          "id": "task-d2c67e67c7ffbd9e51e0b4afd08ef49c",
+          "kind": "relation_precision",
+          "target_id": "r-fec623575f9d3ca793a32807",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-d779c48c530416b328988429"
+          ]
+        },
+        {
+          "id": "task-d34ddfd49f5b40baf4ad8bba14187d76",
+          "kind": "relation_precision",
+          "target_id": "r-229bda9e930cb17f174a38d2",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-08c72842037ffdc6ddd2e117"
+          ]
+        },
+        {
+          "id": "task-e32c504e264091739c298e6bac20e518",
+          "kind": "relation_precision",
+          "target_id": "r-bc3588142210bc99a52448a3",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-71a08b8dccf8bfe2a3da4ac9"
+          ]
+        },
+        {
+          "id": "task-eb5c35290538ef47196045a8ca7eea6c",
+          "kind": "relation_precision",
+          "target_id": "r-7863691ae0b1e52bba19b2e2",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-85f3e7bc5ced21cf21b4c4b3"
+          ]
+        },
+        {
+          "id": "task-f0a3199f7dbd1a4204bc07b87aee8843",
+          "kind": "relation_precision",
+          "target_id": "r-b7ac7b5b4c3a2f72acd7f761",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-w-air"
+          ]
+        },
+        {
+          "id": "task-f575200ce43169d3ec31e3e0a2627685",
+          "kind": "relation_precision",
+          "target_id": "r-a784ec25de9db75aa3de7927",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-3b766ca0beec4ed8ae84bbac"
+          ]
+        },
+        {
+          "id": "task-f886d08bb7387c60137c3aec0b141138",
+          "kind": "relation_precision",
+          "target_id": "r-a832b1357d21b161f8b96f3c",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-e854e30e4ae76d51d9ef653b"
+          ]
+        },
+        {
+          "id": "task-fb3f714bbc9e702c11f81baede7fdb16",
+          "kind": "relation_precision",
+          "target_id": "r-78a17115ffce046c8c414977",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-n-uec-11-20261012"
+          ]
+        },
+        {
+          "id": "task-fbd8d00ad06d5ef723b6ec6417e2873d",
+          "kind": "relation_precision",
+          "target_id": "r-0a8bc54862587c80df14e3c6",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ]
+        },
+        {
+          "id": "task-fbe07d593ebf277d04ca2d2657833f92",
+          "kind": "relation_precision",
+          "target_id": "r-531f5f7de6b6323940a36c53",
+          "priority": 10,
+          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
+          "referenced_ids": [
+            "e-36a73e7707ac3599d2a0e1fc"
+          ]
+        },
+        {
+          "id": "task-1cffd72f88b5d9b985c110b967f135bd",
+          "kind": "semantic_enrichment",
+          "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-3170afd1d394cc5477dd1465d00ff322",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d5e8d0f5f53af1dfb8102226",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-80a28bc6d9d4402e3fbd1d20f35f656c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8bff4427c697046b8f0d201b",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-b87b6cafee6937a8df114497ace8a985",
+          "kind": "semantic_enrichment",
+          "target_id": "e-f99137abcc898b894d4d0e46",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c432a2a1ec872d2d5b499987919f91e1",
+          "kind": "semantic_enrichment",
+          "target_id": "e-f0c5cf8eec70d71e4d2c0183",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-ce76c2febaeed4b4996f69631ca93532",
+          "kind": "semantic_enrichment",
+          "target_id": "e-cbc79a76e59a7b23b78caae3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f4e35fcf083ba5821a8b44e507436890",
+          "kind": "semantic_enrichment",
+          "target_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-fae5cfcbc0e4389f9663dc85f82550ca",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8978553a8ccbe4bd38c91713",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-00d006ef0ffe3af3cb9091f3ad28eb6f",
+          "kind": "source_review",
+          "target_id": "e-36a73e7707ac3599d2a0e1fc",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-019c58023dd4efd376946a6321fd221b",
+          "kind": "source_review",
+          "target_id": "e-f8a23a4c24b2069a2e5bdda8",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-03d3e3c622fdaa173dcfd54fd7fa2a1e",
+          "kind": "source_review",
+          "target_id": "e-o-solver",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-0bc7d76a5ecbe870c8a5c58a41c87f2e",
+          "kind": "source_review",
+          "target_id": "e-2067040fec9cdb50683e0733",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-0c98664af65900bd7404f50b5966ee97",
+          "kind": "source_review",
+          "target_id": "e-b91cdd64878bf7f0f5f8a5fe",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-1e4cdc0ccffb3f2b10b0041c816ffe23",
+          "kind": "source_review",
+          "target_id": "e-3b766ca0beec4ed8ae84bbac",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-212ad36964e94b332c51c5cc8c77dc7a",
+          "kind": "source_review",
+          "target_id": "e-w-6g-ran-ericsson-20261221",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-29313f37e9664d0667e4ad910f191919",
+          "kind": "source_review",
+          "target_id": "e-n-patent",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-2f26f3a46d8661654b54e2149162e1bb",
+          "kind": "source_review",
+          "target_id": "e-n-kv-llmd-tpu-20261222",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-3c710dede0635b94c0424e28c00e7c97",
+          "kind": "source_review",
+          "target_id": "e-w-air-alliance",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-3eec70f9e9407f1fca508828b716aafb",
+          "kind": "source_review",
+          "target_id": "e-n-uec-11-20261012",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-50dd27b4c21f128c948ba12522769595",
+          "kind": "source_review",
+          "target_id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-61104be76130d59236687989b1e9291c",
+          "kind": "source_review",
+          "target_id": "e-n-dynamo",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-6904ab492b98045ae580a625f4c9bac9",
+          "kind": "source_review",
+          "target_id": "e-w-air",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-712fb2c4f8587331332bd9028192d9a0",
+          "kind": "source_review",
+          "target_id": "e-e854e30e4ae76d51d9ef653b",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-768842a14a8a60cd6a070144bc30ba88",
+          "kind": "source_review",
+          "target_id": "e-o-cpo-nvidia-20250318",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-93563c5f331b02e502dbbfa2abdbdfcb",
+          "kind": "source_review",
+          "target_id": "e-82cf11057499e945d3a85823",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-b9ccdadb805b528d314cb53e4e280672",
+          "kind": "source_review",
+          "target_id": "e-n-dynamo-disaggregation",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-ba4543c909e06b7dcf711ea80f874f29",
+          "kind": "source_review",
+          "target_id": "e-o-micro",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c59cebc55bc5381d83f6d4d56d4d97a2",
+          "kind": "source_review",
+          "target_id": "e-o-dci-tejas-20261221",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c7081afa4efbbc99040997c969377850",
+          "kind": "source_review",
+          "target_id": "e-07813a07f4ab38de7d0e085d",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-dea75e6b3018b84417b31c1a7a5c73f8",
+          "kind": "source_review",
+          "target_id": "e-o-cpo-senko-jpt-20261221",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e475412f2801ef90b42e8122fc636b02",
+          "kind": "source_review",
+          "target_id": "e-003cde232f3e597d3fdf6a3f",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-eccdbefb8751c54a9e07a41ee4681367",
+          "kind": "source_review",
+          "target_id": "e-d779c48c530416b328988429",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f19ed0bd7efff353d4b8237e403a33ef",
+          "kind": "source_review",
+          "target_id": "e-2c4e012764d1e285c9a96ef9",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f3191c5e775f8916c40a6984073393d7",
+          "kind": "source_review",
+          "target_id": "e-n-layer",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-fa9e19ad802aceaafa8894a588279ec2",
+          "kind": "source_review",
+          "target_id": "e-08c72842037ffdc6ddd2e117",
+          "priority": 20,
+          "reason": "历史证据缺少完整语义审查清单。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-0e7550a3c299d2ad5e66dec35aa3091f",
+          "kind": "trend_review",
+          "target_id": "w-test",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-f99137abcc898b894d4d0e46",
+            "e-3b766ca0beec4ed8ae84bbac"
+          ]
+        },
+        {
+          "id": "task-1685c7dbb699db3d2fb080ce3779e062",
+          "kind": "trend_review",
+          "target_id": "n-autonomy",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-f0c5cf8eec70d71e4d2c0183",
+            "e-08c72842037ffdc6ddd2e117"
+          ]
+        },
+        {
+          "id": "task-16c8e710338fe6cf71fe279b9829fdb5",
+          "kind": "trend_review",
+          "target_id": "n-scaleup",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-d5e8d0f5f53af1dfb8102226",
+            "e-n-uec-11-20261012",
+            "e-8bff4427c697046b8f0d201b"
+          ]
+        },
+        {
+          "id": "task-1b67b953eb08915ec1b8878ae759c984",
+          "kind": "trend_review",
+          "target_id": "o-cpo",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-e854e30e4ae76d51d9ef653b",
+            "e-07813a07f4ab38de7d0e085d",
+            "e-o-cpo-senko-jpt-20261221",
+            "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-1cc1c5ddc593014c741e61d189c4d8eb",
+          "kind": "trend_review",
+          "target_id": "w-ai-ran",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-3b766ca0beec4ed8ae84bbac",
+            "e-2067040fec9cdb50683e0733",
+            "e-w-6g-ran-ericsson-20261221",
+            "e-w-air",
+            "e-w-air-alliance"
+          ]
+        },
+        {
+          "id": "task-2de417082fef303b816ea93c11ce2c99",
+          "kind": "trend_review",
+          "target_id": "o-microled",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-o-micro"
+          ]
+        },
+        {
+          "id": "task-366a826349893850a69a3dd5345bbc5b",
+          "kind": "trend_review",
+          "target_id": "o-dci",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-o-dci-tejas-20261221"
+          ]
+        },
+        {
+          "id": "task-595befed70f7179c33ef3e501b1e1454",
+          "kind": "trend_review",
+          "target_id": "n-test",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-f0c5cf8eec70d71e4d2c0183"
+          ]
+        },
+        {
+          "id": "task-5fa2ba0de2925e11593038d6474da918",
+          "kind": "trend_review",
+          "target_id": "w-spectrum",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-f99137abcc898b894d4d0e46"
+          ]
+        },
+        {
+          "id": "task-6ce596f174e33349246df64781a891a2",
+          "kind": "trend_review",
+          "target_id": "w-core",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-01b1c0fbc69f68fb5e90d0d5",
+            "e-w-air-alliance"
+          ]
+        },
+        {
+          "id": "task-6f9ed4e9b4a5fb59d74bb3f8a9186210",
+          "kind": "trend_review",
+          "target_id": "w-world",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-3b766ca0beec4ed8ae84bbac"
+          ]
+        },
+        {
+          "id": "task-7b1291c3ed5b0ca7efb64e00e444f67a",
+          "kind": "trend_review",
+          "target_id": "n-wa",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-o-dci-tejas-20261221"
+          ]
+        },
+        {
+          "id": "task-8c80998bbf1121245d29d7eb5b13cfcd",
+          "kind": "trend_review",
+          "target_id": "n-scaleout",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-n-uec-11-20261012",
+            "e-8bff4427c697046b8f0d201b",
+            "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-a8e5fbd5d40b6ac9b3c67ac547b0509c",
+          "kind": "trend_review",
+          "target_id": "n-kv4",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-470ae3b79587f43bb8f101c5",
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-n-patent",
+            "e-n-layer",
+            "e-n-dynamo-disaggregation"
+          ]
+        },
+        {
+          "id": "task-b9a8e4fd9f992522f942b410b3b10af3",
+          "kind": "trend_review",
+          "target_id": "n-kv1",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-n-kv-llmd-tpu-20261222",
+            "e-d5e8d0f5f53af1dfb8102226",
+            "e-n-layer"
+          ]
+        },
+        {
+          "id": "task-cd42774244f7c5e07024feae38ae806f",
+          "kind": "trend_review",
+          "target_id": "o-coherent",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-o-dci-tejas-20261221"
+          ]
+        },
+        {
+          "id": "task-d03d48c2ba093c86f6ace1847ad4c263",
+          "kind": "trend_review",
+          "target_id": "w-mimo",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-d779c48c530416b328988429",
+            "e-85f3e7bc5ced21cf21b4c4b3"
+          ]
+        },
+        {
+          "id": "task-d25063578eb43277260027ddb7565628",
+          "kind": "trend_review",
+          "target_id": "n-kv5",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-n-patent"
+          ]
+        },
+        {
+          "id": "task-d2f928f2869f3dc92718779b22bff4b4",
+          "kind": "trend_review",
+          "target_id": "n-kv3",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-n-kv-llmd-tpu-20261222",
+            "e-d5e8d0f5f53af1dfb8102226",
+            "e-470ae3b79587f43bb8f101c5",
+            "e-n-patent",
+            "e-n-layer",
+            "e-n-dynamo",
+            "e-n-dynamo-disaggregation"
+          ]
+        },
+        {
+          "id": "task-d7036c57ba5f63d8f6ff34c18748cc36",
+          "kind": "trend_review",
+          "target_id": "o-sip",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-07813a07f4ab38de7d0e085d",
+            "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-edfba58526937da896c1466f19085be7",
+          "kind": "trend_review",
+          "target_id": "w-edge",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-cbc79a76e59a7b23b78caae3",
+            "e-w-air-alliance"
+          ]
+        },
+        {
+          "id": "task-eedf5f2ef043fda3197dd5ef2b60644c",
+          "kind": "trend_review",
+          "target_id": "o-physics",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-o-solver"
+          ]
+        },
+        {
+          "id": "task-f023b5c9a2fd1ae29bf3b7c4a1fa0943",
+          "kind": "trend_review",
+          "target_id": "n-kv2",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-n-kv-llmd-tpu-20261222",
+            "e-82cf11057499e945d3a85823",
+            "e-d5e8d0f5f53af1dfb8102226",
+            "e-470ae3b79587f43bb8f101c5",
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-n-dynamo",
+            "e-n-dynamo-disaggregation"
+          ]
+        },
+        {
+          "id": "task-080204cbeee888ced3eba904811aeb5d",
+          "kind": "research_gap",
+          "target_id": "o-fst",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-16284a9d60f4c758c66bb5ab0f5e9b5a",
+          "kind": "research_gap",
+          "target_id": "n-bus",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-1e0d2c3c6d5b0c0322c63960fcddda7c",
+          "kind": "research_gap",
+          "target_id": "w-design",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-23fb407a0a8cda365a9c998aa68be9ed",
+          "kind": "research_gap",
+          "target_id": "o-hcf",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-322f76a9b9d0be8068c241d95a7fb174",
+          "kind": "research_gap",
+          "target_id": "w-waveform",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-349f594771dc573b221e84f156205732",
+          "kind": "research_gap",
+          "target_id": "n-data",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-3a95927331ba003fbfbc719de41d1cda",
+          "kind": "research_gap",
+          "target_id": "o-dmb",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-408e16c802a441780d1dd86d00cf82b3",
+          "kind": "research_gap",
+          "target_id": "w-lowpower",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-4ca63cf066fcabf043e78f004baa8f54",
+          "kind": "research_gap",
+          "target_id": "w-token",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-501d9cca08b0b843eeaaf79d1ba60c70",
+          "kind": "research_gap",
+          "target_id": "n-protocol",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-5594e1727afa4465c6795b63d9ae7ebe",
+          "kind": "research_gap",
+          "target_id": "o-inverse",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-768a15eb499d8a0796b085728eb922fe",
+          "kind": "research_gap",
+          "target_id": "o-auto",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-bc4dc3c4ca2eb6f871d973a45dafebfe",
+          "kind": "research_gap",
+          "target_id": "n-world",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f4b672006a4125a0c9c126fd79794b60",
+          "kind": "research_gap",
+          "target_id": "o-ocs",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f8cd678ba89f3802220b0983f49ae4ad",
+          "kind": "research_gap",
+          "target_id": "o-cl",
+          "priority": 40,
+          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
+          "referenced_ids": []
+        }
+      ],
+      "feedback": [],
+      "metrics": {
+        "events": 36,
+        "active_assertion_anchors": 40,
+        "superseded_assertion_anchors": 9,
+        "structured_active_anchors": 9,
+        "tasks": 104,
+        "feedback_receipts": 0,
+        "feedback_closed": 0
+      },
+      "snapshot": "500848361a496e0ee2c8539f5735978ff118a4a2e4bf482c00da0538192fb1fe"
+    }
   }
 }
