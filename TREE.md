@@ -21,6 +21,11 @@
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实
       - [NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排](nodes/e-c1af66c1f7bd0b4860e67fb8.md) · 已核实
+  - [网络安全](nodes/security.md) · 结构
+    - [AI 原生与应用网络安全](nodes/sec-ai-native.md) · 结构
+      - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
+    - [通信与连接安全](nodes/sec-connectivity.md) · 结构
+      - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构

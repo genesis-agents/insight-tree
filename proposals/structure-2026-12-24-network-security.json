@@ -1,0 +1,249 @@
+{
+  "version": 2,
+  "agent": "weekly-structure",
+  "base_sha": "6cdcf0d3cbcefe85f47cd7461501a6c69b709716",
+  "date": "2026-12-24",
+  "title": "新增网络安全独立主干、通信与连接安全、AI原生与应用网络安全",
+  "nodes": [
+    {
+      "id": "security",
+      "parent": "root",
+      "kind": "theme",
+      "definition": "以可信连接、可验证的身份权限、密码与运行时隔离、网络攻击面防护及安全自治为核心的长期研究主题，覆盖通信、云和 AI 基础设施的交叉安全。",
+      "why_new": "现有通信研究把安全证据分别归在无线架构与网络自治等节点，缺少以威胁、信任和安全策略有效性为统一研究对象的独立分类。密码迁移和运行时防护的多个独立原始事件表明两个可持续跟踪的不同领域。",
+      "boundaries": "不重复无线、光和网络通信的吞吐、物理传输、状态分发及算力供给研究；旧证据仅跨域关联。业务风险、漏洞披露、厂商能力和可复现实验分开，不将安全技术发布直接视为有效性结论。",
+      "research_questions": [
+        "后量子迁移与访问控制如何在跨域连接中量化互操作、开销及风险？",
+        "AI Agent 的执行控制和网络主动防御如何同时实现可验证授权、低误报与运行时隔离？"
+      ],
+      "compared": {
+        "communication": "通信主题关注连接、承载性能与通信技术架构；安全主题独立跟踪密码、攻击面、信任和策略验证。",
+        "ai-infrastructure": "算力主题关注有效算力供给、存储与设施；安全主题关注访问授权、可信隔离、威胁检测和防御有效性。",
+        "network": "网络通信研究状态分发、设备智能及网络自治；安全主题研究威胁模型和安全策略，二者交叉但不合并。"
+      },
+      "sources": [
+        {
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+          "title": "Cloudflare Becomes the First and Only SASE Platform to Support Modern Post-Quantum Encryption",
+          "organization": "Cloudflare",
+          "event_date": "2026-02-23",
+          "event_key": "cloudflare-sase-pqc-wan-ipsec-20260223",
+          "fact": "Cloudflare 宣布为 IPsec WAN 及 Cloudflare One Appliance 增加后量子加密，使 SASE 涉及的主要网络连接配置覆盖 PQC；厂商公开披露，不是所有部署的独立验证。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap",
+          "title": "PQC in Plaintext: Google Cloud’s post-quantum cryptography roadmap",
+          "organization": "Google Cloud",
+          "event_date": "2026-08-11",
+          "event_key": "google-cloud-pqc-roadmap-20260811",
+          "fact": "Google Cloud 更新 2029 年 PQC 就绪目标；官方披露公开 API 端点已实施混合 ML-KEM，应用与代理负载均衡可选择开启 TLS 1.3 X25519MLKEM768。路线图目标不等于已完成迁移。"
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "title": "Ericsson and Telefónica Germany achieve interoperable quantum-safe 5G roaming",
+          "organization": "Ericsson / Telefónica Germany",
+          "event_date": "2026-11-17",
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+          "fact": "2026-12-21 公告披露 11-17 的德国实验室 5G 漫游 SEPP PoC，在 N32 接口实现混合后量子 TLS 并验证与传统加密互通。非北美对照；非现网商用。"
+        },
+        {
+          "url": "https://www.paloaltonetworks.com/blog/2026/10/advancing-agentic-ai-security-with-palo-alto-networks-and-nvidia/",
+          "title": "Advancing Agentic AI Security with Palo Alto Networks and NVIDIA",
+          "organization": "Palo Alto Networks",
+          "event_date": "2026-10-21",
+          "event_key": "palo-alto-nvidia-bluefield-ai-runtime-security-20261021",
+          "fact": "官方披露 NVIDIA BlueField DPU 上 AI Runtime Security 已正式可用，以专用基础设施信任域独立于主机实施运行时安全；与 NVIDIA Sentry 集成 Agent 身份及委托授权仍在推进，非已上线功能。厂商自述。"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/global-secure-access-private-access-and-internet-access-in-one-offering/4569098",
+          "title": "Global Secure Access: Private Access and Internet Access in one offering",
+          "organization": "Microsoft",
+          "event_date": "2026-11-02",
+          "event_key": "microsoft-entra-global-secure-access-offering-20261102",
+          "fact": "Microsoft 披露统一采购私有与互联网访问能力（并非新产品），并说明现有身份感知控制、持续访问重评估及网络层对人和 Agent 流量的数据保护；部分 TCP/UDP 云防火墙能力为公开预览。"
+        },
+        {
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "title": "Introducing Autonomous WAF: the attack is in the pattern",
+          "organization": "Cloudflare",
+          "event_date": "2026-12-22",
+          "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
+          "fact": "Cloudflare 披露 Autonomous WAF 闭测，按流量时间序列识别跨请求状态型攻击与智能体扫描，发出告警并推荐防护规则；默认不主动阻断，自动执行为计划。"
+        }
+      ]
+    },
+    {
+      "id": "sec-connectivity",
+      "parent": "security",
+      "kind": "domain",
+      "definition": "研究无线、光、IP/云网及跨组织/跨域通信连接中的密码迁移、协议安全、可信接入和互操作验证。",
+      "why_new": "SASE WAN、云端 TLS 以及跨运营商漫游接口均出现实际 PQC 迁移或验证线索，体现跨通信领域的长期机制研究，而不仅是单一网络性能指标。",
+      "boundaries": "重点是协议、连接、密钥及跨域互信；AI Agent 运行时、应用攻击面检测和执行权限归另一领域。现有通信控制面、物理层节点不迁移。",
+      "research_questions": [
+        "如何量化混合密钥协商的时延、密钥和证书开销并维持逐步迁移互通？",
+        "在跨运营商与跨云接入中如何验证密码敏捷、密钥生命周期和可信边界？"
+      ],
+      "compared": {
+        "sec-ai-native": "连接安全聚焦密码、协议和跨域可信连接；AI 原生与应用网络安全聚焦应用交互行为、访问控制和运行时安全。",
+        "wireless": "无线通信关注空口和 RAN/核心网架构；本领域关注其安全接口、密码迁移和互通验证。",
+        "network": "网络通信关注互联与状态路由；本领域关注协议可靠防护、接入及跨域互信。",
+        "w-arch": "无线网络架构关注功能部署与融合，本领域关注跨网漫游安全接口和密码迁移。"
+      },
+      "sources": [
+        {
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+          "title": "Cloudflare Becomes the First and Only SASE Platform to Support Modern Post-Quantum Encryption",
+          "organization": "Cloudflare",
+          "event_date": "2026-02-23",
+          "event_key": "cloudflare-sase-pqc-wan-ipsec-20260223",
+          "fact": "Cloudflare 宣布为 IPsec WAN 及 Cloudflare One Appliance 增加后量子加密，使 SASE 涉及的主要网络连接配置覆盖 PQC；厂商公开披露，不是所有部署的独立验证。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap",
+          "title": "PQC in Plaintext: Google Cloud’s post-quantum cryptography roadmap",
+          "organization": "Google Cloud",
+          "event_date": "2026-08-11",
+          "event_key": "google-cloud-pqc-roadmap-20260811",
+          "fact": "Google Cloud 更新 2029 年 PQC 就绪目标；官方披露公开 API 端点已实施混合 ML-KEM，应用与代理负载均衡可选择开启 TLS 1.3 X25519MLKEM768。路线图目标不等于已完成迁移。"
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "title": "Ericsson and Telefónica Germany achieve interoperable quantum-safe 5G roaming",
+          "organization": "Ericsson / Telefónica Germany",
+          "event_date": "2026-11-17",
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+          "fact": "2026-12-21 公告披露 11-17 的德国实验室 5G 漫游 SEPP PoC，在 N32 接口实现混合后量子 TLS 并验证与传统加密互通。非北美对照；非现网商用。"
+        }
+      ]
+    },
+    {
+      "id": "sec-pqc",
+      "parent": "sec-connectivity",
+      "kind": "branch",
+      "definition": "研究 PQC 混合密钥交换、密码敏捷、TLS/IPsec 等协议演进及通信网络跨组织链路迁移。",
+      "why_new": "云、SASE WAN 与运营商漫游出现不同的 PQC 协议切入点，需专门比较标准符合性、渐进式迁移与互通机制。",
+      "boundaries": "不将量子计算、量子密钥分发、加密路线图与真实 PQC 互通试验混为一谈；不等同于一般身份管理或转发性能。",
+      "research_questions": [
+        "PQC 与传统加密如何实现不同迁移阶段的跨域互通？",
+        "不同链路上的混合密钥交换给时延、报文尺寸、计算成本带来什么可测变化？"
+      ],
+      "compared": {
+        "w-arch": "无线架构研究RAN及核心网结构；本分支以密码算法协商与跨网接口互通为验证对象，而非架构优化。",
+        "n-intel": "设备智能侧重点是数据计算与控制面；本分支是标准化密码与安全协议。"
+      },
+      "sources": [
+        {
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+          "title": "Cloudflare Becomes the First and Only SASE Platform to Support Modern Post-Quantum Encryption",
+          "organization": "Cloudflare",
+          "event_date": "2026-02-23",
+          "event_key": "cloudflare-sase-pqc-wan-ipsec-20260223",
+          "fact": "Cloudflare 宣布为 IPsec WAN 及 Cloudflare One Appliance 增加后量子加密，使 SASE 涉及的主要网络连接配置覆盖 PQC；厂商公开披露，不是所有部署的独立验证。"
+        },
+        {
+          "url": "https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap",
+          "title": "PQC in Plaintext: Google Cloud’s post-quantum cryptography roadmap",
+          "organization": "Google Cloud",
+          "event_date": "2026-08-11",
+          "event_key": "google-cloud-pqc-roadmap-20260811",
+          "fact": "Google Cloud 更新 2029 年 PQC 就绪目标；官方披露公开 API 端点已实施混合 ML-KEM，应用与代理负载均衡可选择开启 TLS 1.3 X25519MLKEM768。路线图目标不等于已完成迁移。"
+        },
+        {
+          "url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "title": "Ericsson and Telefónica Germany achieve interoperable quantum-safe 5G roaming",
+          "organization": "Ericsson / Telefónica Germany",
+          "event_date": "2026-11-17",
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
+          "fact": "2026-12-21 公告披露 11-17 的德国实验室 5G 漫游 SEPP PoC，在 N32 接口实现混合后量子 TLS 并验证与传统加密互通。非北美对照；非现网商用。"
+        }
+      ]
+    },
+    {
+      "id": "sec-ai-native",
+      "parent": "security",
+      "kind": "domain",
+      "definition": "研究对 AI Agent、云应用及网络交互的持续身份与权限控制、独立运行时安全、流量行为检测和安全自治。",
+      "why_new": "DPU 独立安全域、身份感知网络控制与跨请求 WAF 检测来自三个机构独立披露，支撑从应用连接到实际执行权限与行为的长期研究。",
+      "boundaries": "区别于连接协议密码演进，也不重复计算芯片性能、网络控制面优化或一般业务数据治理；必须区分试验、正式发布及未来计划。",
+      "research_questions": [
+        "如何识别跨请求、跨身份攻击而保障正常应用流量，验证检测指标与响应时延？",
+        "如何在独立信任域约束 Agent 访问、权限委托与运行时行为，验证端到端审计？"
+      ],
+      "compared": {
+        "sec-connectivity": "后者关注密码、可信连接和协议迁移；本领域关注 AI 应用和 Agent 行为、授权、攻击面及运行时控制。",
+        "network": "网络通信研究互联、路由和状态分发；本领域关注暴露的攻击面、上下文和安全策略有效性。",
+        "ai-compute-memory": "算存架构研究计算与存储性能；本领域研究独立安全域与运行时隔离，不衡量加速器供给。",
+        "n-intel": "网络原生智能研究计算与控制面，本领域把安全信号、威胁模型、权限隔离和防御有效性作为主体。"
+      },
+      "sources": [
+        {
+          "url": "https://www.paloaltonetworks.com/blog/2026/10/advancing-agentic-ai-security-with-palo-alto-networks-and-nvidia/",
+          "title": "Advancing Agentic AI Security with Palo Alto Networks and NVIDIA",
+          "organization": "Palo Alto Networks",
+          "event_date": "2026-10-21",
+          "event_key": "palo-alto-nvidia-bluefield-ai-runtime-security-20261021",
+          "fact": "官方披露 NVIDIA BlueField DPU 上 AI Runtime Security 已正式可用，以专用基础设施信任域独立于主机实施运行时安全；与 NVIDIA Sentry 集成 Agent 身份及委托授权仍在推进，非已上线功能。厂商自述。"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/global-secure-access-private-access-and-internet-access-in-one-offering/4569098",
+          "title": "Global Secure Access: Private Access and Internet Access in one offering",
+          "organization": "Microsoft",
+          "event_date": "2026-11-02",
+          "event_key": "microsoft-entra-global-secure-access-offering-20261102",
+          "fact": "Microsoft 披露统一采购私有与互联网访问能力（并非新产品），并说明现有身份感知控制、持续访问重评估及网络层对人和 Agent 流量的数据保护；部分 TCP/UDP 云防火墙能力为公开预览。"
+        },
+        {
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "title": "Introducing Autonomous WAF: the attack is in the pattern",
+          "organization": "Cloudflare",
+          "event_date": "2026-12-22",
+          "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
+          "fact": "Cloudflare 披露 Autonomous WAF 闭测，按流量时间序列识别跨请求状态型攻击与智能体扫描，发出告警并推荐防护规则；默认不主动阻断，自动执行为计划。"
+        }
+      ]
+    },
+    {
+      "id": "sec-runtime-defense",
+      "parent": "sec-ai-native",
+      "kind": "branch",
+      "definition": "研究运行时独立安全域、持续身份/风险控制、跨请求攻击面检测以及从告警到经过验证的主动防御闭环。",
+      "why_new": "来自 Palo Alto Networks、Microsoft、Cloudflare 的公开技术事实体现了相互独立且互补的运行时防护、身份控制和攻击检测机制，可跟踪检测、授权、策略验证的可量化演进。",
+      "boundaries": "不把 WAF 闭测与自动阻断商用混为一谈；不将 DPU 正式可用等同于计划中的 Agent 身份集成；不替代一般算力、网络调度。",
+      "research_questions": [
+        "独立安全域如何在宿主受损条件下验证数据路径与安全控制隔离？",
+        "连续访问重评估与跨请求检测能否以可验证方式减少暴露时间和误报，并约束性能成本？"
+      ],
+      "compared": {
+        "n-intel": "网络原生智能关注设备与控制面软件通用能力；本分支聚焦与威胁及权限相关的运行时控制和主动防御。",
+        "n-fabric": "集群网络研究互联与集合通信性能；本分支关注网络路径中的持续安全控制与隔离。",
+        "ai-operator-compiler": "算子优化研究执行效率和编译，本分支研究运行时安全策略和可审计防护。"
+      },
+      "sources": [
+        {
+          "url": "https://www.paloaltonetworks.com/blog/2026/10/advancing-agentic-ai-security-with-palo-alto-networks-and-nvidia/",
+          "title": "Advancing Agentic AI Security with Palo Alto Networks and NVIDIA",
+          "organization": "Palo Alto Networks",
+          "event_date": "2026-10-21",
+          "event_key": "palo-alto-nvidia-bluefield-ai-runtime-security-20261021",
+          "fact": "官方披露 NVIDIA BlueField DPU 上 AI Runtime Security 已正式可用，以专用基础设施信任域独立于主机实施运行时安全；与 NVIDIA Sentry 集成 Agent 身份及委托授权仍在推进，非已上线功能。厂商自述。"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/global-secure-access-private-access-and-internet-access-in-one-offering/4569098",
+          "title": "Global Secure Access: Private Access and Internet Access in one offering",
+          "organization": "Microsoft",
+          "event_date": "2026-11-02",
+          "event_key": "microsoft-entra-global-secure-access-offering-20261102",
+          "fact": "Microsoft 披露统一采购私有与互联网访问能力（并非新产品），并说明现有身份感知控制、持续访问重评估及网络层对人和 Agent 流量的数据保护；部分 TCP/UDP 云防火墙能力为公开预览。"
+        },
+        {
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "title": "Introducing Autonomous WAF: the attack is in the pattern",
+          "organization": "Cloudflare",
+          "event_date": "2026-12-22",
+          "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
+          "fact": "Cloudflare 披露 Autonomous WAF 闭测，按流量时间序列识别跨请求状态型攻击与智能体扫描，发出告警并推荐防护规则；默认不主动阻断，自动执行为计划。"
+        }
+      ]
+    }
+  ]
+}
