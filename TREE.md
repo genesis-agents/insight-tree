@@ -11,6 +11,7 @@
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
+      - [Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s](nodes/e-d541cd30592eaed7e483cabd.md) · 已核实
       - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
@@ -93,6 +94,7 @@
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
           - [UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输](nodes/e-d5e8d0f5f53af1dfb8102226.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
+        - [Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒](nodes/e-9a5685a750a3733ac422f1a5.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
         - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
         - [网络世界模型](nodes/n-world.md) · 待核实
