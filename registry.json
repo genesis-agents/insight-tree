@@ -6766,7 +6766,9 @@
           "concept",
           "standard"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "definition": "主体在已明确限定的场景中采用客体作为手段、机制或资源；不得以此代替可精确表达的运行平台、研发参与、测试对象、产出或标准制定关系。",
+        "excludes": "软件运行于硬件、作者所属机构、单纯共现、待验证的因果、未落实的部署计划。"
       },
       "transfers": {
         "label": "传输",
@@ -6878,6 +6880,36 @@
           "question"
         ],
         "level": "research_judgment"
+      },
+      "runs_on": {
+        "label": "运行于",
+        "from": [
+          "technology",
+          "project",
+          "product"
+        ],
+        "to": [
+          "product",
+          "technology",
+          "concept"
+        ],
+        "level": "source_documented",
+        "definition": "软件、编译器、内核或系统在明确的计算硬件或平台配置中实际运行；客体必须是原文的执行平台，而非任意工具或研究对象。",
+        "excludes": "仅计划支持、兼容性未核实、软件采用算法、硬件供应关系；仅声称可运行不得推导实际生产部署。"
+      },
+      "participates_in_development": {
+        "label": "参与研发",
+        "from": [
+          "organization"
+        ],
+        "to": [
+          "technology",
+          "project",
+          "product"
+        ],
+        "level": "source_documented",
+        "definition": "原文明确组织的团队参与开发或研究原型；若依据论文署名机构，断言仅限该机构所属研究人员的贡献。",
+        "excludes": "独立发明、独占权属、合作合同、产品所有权、机构共现。"
       }
     },
     "relations": [
@@ -6945,6 +6977,32 @@
         ]
       },
       {
+        "id": "r-0d0f62ac2f621838d6bc95e5",
+        "subject": "org-b3eee86d7071fe27",
+        "predicate": "participates_in_development",
+        "object": "project-2c5bb507fcd72e2d",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "UC Davis 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-f6b3dc70d046ce90aa4d2c36",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
+      },
+      {
         "id": "r-0f93dcfb324c34fc39c6a6e5",
         "subject": "tech-49fcb268ee7041c8",
         "predicate": "uses",
@@ -7008,27 +7066,6 @@
         ]
       },
       {
-        "id": "r-1a28087132f3375647132d3b",
-        "subject": "org-c47db7d91e32416a",
-        "predicate": "develops",
-        "object": "project-2c5bb507fcd72e2d",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "Microsoft Research 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
-        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
-        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "event_date": "2026-12-21"
-          }
-        ]
-      },
-      {
         "id": "r-229bda9e930cb17f174a38d2",
         "subject": "org-738e22f0acab814c",
         "predicate": "publishes",
@@ -7048,6 +7085,32 @@
             "event_date": "2026-12-22"
           }
         ]
+      },
+      {
+        "id": "r-24fffb267dc2d4550d9c9553",
+        "subject": "org-c47db7d91e32416a",
+        "predicate": "participates_in_development",
+        "object": "project-2c5bb507fcd72e2d",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "Microsoft Research 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-1a28087132f3375647132d3b",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
       },
       {
         "id": "r-37af7af5aea0c21b5720aa3c",
@@ -7176,27 +7239,6 @@
         ]
       },
       {
-        "id": "r-5881f3d7c43c48fe23dd13d6",
-        "subject": "tech-fe0db7f674504b69",
-        "predicate": "uses",
-        "object": "product-b44b0fdeea656059",
-        "evidence_ids": [
-          "e-003cde232f3e597d3fdf6a3f"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "TLX 在 MI350/CDNA4 上通过 direct-to-LDS、wave 调度及低级硬件控制实现特定 GPU 算子。",
-        "boundary": "仅为对应硬件架构和作者公开案例；不证明每个算子或其他硬件的性能。",
-        "verification": "复核原文 Getting Started 对 MI350 支持及 CDNA4 硬件控制，结论明确 MI350 上支持 21 类算子。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-003cde232f3e597d3fdf6a3f",
-            "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
-            "event_date": "2026-12-22"
-          }
-        ]
-      },
-      {
         "id": "r-5ddc8431d4a21321f91632fe",
         "subject": "org-738e22f0acab814c",
         "predicate": "uses",
@@ -7239,9 +7281,9 @@
         ]
       },
       {
-        "id": "r-6993d5c1fa936fa8121374aa",
+        "id": "r-6b3b7ced1e75961ad226db49",
         "subject": "org-0cd06ce83ffbb471",
-        "predicate": "develops",
+        "predicate": "participates_in_development",
         "object": "project-249215fed826e1cf",
         "evidence_ids": [
           "e-470ae3b79587f43bb8f101c5"
@@ -7249,7 +7291,7 @@
         "checked_date": "2026-12-23",
         "statement": "中国电信云计算研究院所属研究人员与复旦大学研究人员共同提出 Handoff。",
         "boundary": "依据论文署名机构及共同提出的原型；不表示独占产权、机构合同或生产部署。",
-        "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文提出的系统名称。",
+        "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文提出的系统名称。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
         "sources": [
           {
@@ -7257,7 +7299,90 @@
             "source_url": "https://arxiv.org/abs/2612.34363",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "revision": {
+          "previous_id": "r-6993d5c1fa936fa8121374aa",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
+      },
+      {
+        "id": "r-6b6d37238e8d71a866b33f32",
+        "subject": "tech-fe0db7f674504b69",
+        "predicate": "runs_on",
+        "object": "product-b44b0fdeea656059",
+        "evidence_ids": [
+          "e-003cde232f3e597d3fdf6a3f"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "TLX 内核在 AMD Instinct MI350/CDNA4 GPU 上运行，原文披露特定硬件控制、算子和性能测试。",
+        "boundary": "仅限原文支持的 GPU 与实现案例；不推断所有算子性能、普遍生产部署或独立实测。",
+        "verification": "直接对照 AMD 官方文档 Getting Started、Conclusion 与测试配置；明确 TLX 的 GPU 运行平台。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-003cde232f3e597d3fdf6a3f",
+            "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-5881f3d7c43c48fe23dd13d6",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
+      },
+      {
+        "id": "r-6cbacf3a47745611282f984a",
+        "subject": "org-240389f4b730bad4",
+        "predicate": "participates_in_development",
+        "object": "tech-fe0db7f674504b69",
+        "evidence_ids": [
+          "e-003cde232f3e597d3fdf6a3f"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "AMD 的团队参与 TLX 针对 CDNA4 的语言、编译器与内核适配优化。",
+        "boundary": "仅限 AMD 官方文章披露的共同研发工作；感谢 Meta Triton/TLX 团队协作，不主张 AMD 独立发明或独占 TLX。",
+        "verification": "原文 Motivation、Conclusion、Acknowledgements 明确 CDNA4 语言和编译器扩展、内核工作以及 Meta 团队协作。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-003cde232f3e597d3fdf6a3f",
+            "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-e1ca6eedb422899bb2eec24a",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
+      },
+      {
+        "id": "r-77ef8c7dd5cc3706940d75a7",
+        "subject": "project-llm-d",
+        "predicate": "runs_on",
+        "object": "tech-tpu",
+        "evidence_ids": [
+          "e-n-kv-llmd-tpu-20261222"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "llm-d 公开测试中的分层 KV 缓存推理栈在 Google Cloud TPU v7 上运行。",
+        "boundary": "限 llm-d 1.0 相关软件栈、GKE TPU v7 与文章特定 256k coding trace 配置；不泛化到所有 TPU 或部署。",
+        "verification": "独立复核 llm-d 官方博客 Multi-tier offloading 与 Compute 测试配置，有实际 TPU v7 运行与 benchmark，不是单纯计划。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-867d18e212bb54057d8a38c1",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
       },
       {
         "id": "r-7863691ae0b1e52bba19b2e2",
@@ -7323,27 +7448,6 @@
         ]
       },
       {
-        "id": "r-80e31c15d0add3b34e4dc7ca",
-        "subject": "org-71f532cf0a4272bb",
-        "predicate": "develops",
-        "object": "project-2c5bb507fcd72e2d",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "UC Berkeley 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
-        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
-        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "event_date": "2026-12-21"
-          }
-        ]
-      },
-      {
         "id": "r-82e2daaa7d989d614c0b6ae8",
         "subject": "org-tejas",
         "predicate": "uses",
@@ -7361,27 +7465,6 @@
             "id": "e-o-dci-tejas-20261221",
             "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
             "event_date": "2026-12-21"
-          }
-        ]
-      },
-      {
-        "id": "r-867d18e212bb54057d8a38c1",
-        "subject": "project-llm-d",
-        "predicate": "uses",
-        "object": "tech-tpu",
-        "evidence_ids": [
-          "e-n-kv-llmd-tpu-20261222"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "llm-d 1.0 的分层缓存方案在 Google Cloud TPU v7 上运行并给出测试数据。",
-        "boundary": "限于该公开 TPU 推理方案及 256k coding trace；不代表所有 TPU 或其他硬件环境。",
-        "verification": "重新查阅 2026-12-22 llm-d 官方博客开篇及 TPU architecture、benchmark 段落，确认实际 TPU 配置。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "event_date": "2026-12-22"
           }
         ]
       },
@@ -7428,6 +7511,32 @@
         ]
       },
       {
+        "id": "r-8f812dd2df11083eb66d055e",
+        "subject": "org-cdfbd50464948366",
+        "predicate": "participates_in_development",
+        "object": "project-2c5bb507fcd72e2d",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "International Computer Science Institute 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-eeffacd9824a1fd612929bee",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
+      },
+      {
         "id": "r-9d87b609e00440460ea4508c",
         "subject": "tech-53bec2428f290ed2",
         "predicate": "transfers",
@@ -7447,6 +7556,32 @@
             "event_date": "2026-12-21"
           }
         ]
+      },
+      {
+        "id": "r-a1f22bb94d764aab0aa89ee2",
+        "subject": "org-71f532cf0a4272bb",
+        "predicate": "participates_in_development",
+        "object": "project-2c5bb507fcd72e2d",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ],
+        "checked_date": "2026-12-23",
+        "statement": "UC Berkeley 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "revision": {
+          "previous_id": "r-80e31c15d0add3b34e4dc7ca",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
       },
       {
         "id": "r-a784ec25de9db75aa3de7927",
@@ -7554,9 +7689,9 @@
         ]
       },
       {
-        "id": "r-d25bab91c383588bf2f1fa49",
+        "id": "r-d2e20f1011977ff9117a23c3",
         "subject": "org-3df3aeffc010ed87",
-        "predicate": "develops",
+        "predicate": "participates_in_development",
         "object": "project-249215fed826e1cf",
         "evidence_ids": [
           "e-470ae3b79587f43bb8f101c5"
@@ -7564,7 +7699,7 @@
         "checked_date": "2026-12-23",
         "statement": "复旦大学所属研究人员与中国电信云计算研究院研究人员共同提出 Handoff。",
         "boundary": "依据论文署名机构及共同提出的原型；非机构合作合同或生产产品声明。",
-        "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文共同提出 Handoff。",
+        "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文共同提出 Handoff。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
         "sources": [
           {
@@ -7572,7 +7707,12 @@
             "source_url": "https://arxiv.org/abs/2612.34363",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "revision": {
+          "previous_id": "r-d25bab91c383588bf2f1fa49",
+          "initial_checked_date": "2026-12-23",
+          "path": "ontology/revisions/2026-12-23-precision-review-01.json"
+        }
       },
       {
         "id": "r-d950620fd27942896285a074",
@@ -7592,48 +7732,6 @@
             "id": "e-o-cpo-nvidia-20250318",
             "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
             "event_date": "2025-03-18"
-          }
-        ]
-      },
-      {
-        "id": "r-e1ca6eedb422899bb2eec24a",
-        "subject": "org-240389f4b730bad4",
-        "predicate": "uses",
-        "object": "tech-fe0db7f674504b69",
-        "evidence_ids": [
-          "e-003cde232f3e597d3fdf6a3f"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "AMD 官方技术文章披露在 CDNA4 Instinct MI350 上为 GEMM、attention、MoE 等算子采用 TLX 编程控制。",
-        "boundary": "限于该文章记录的内核与编译器工作；不声称 AMD 独立发明 TLX 或所有 AMD GPU 都采用 TLX。",
-        "verification": "复核 AMD 2026-12-22 TLX on AMD Instinct MI350 GPUs 的 Motivation、Conclusion 和实际算子描述。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-003cde232f3e597d3fdf6a3f",
-            "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
-            "event_date": "2026-12-22"
-          }
-        ]
-      },
-      {
-        "id": "r-eeffacd9824a1fd612929bee",
-        "subject": "org-cdfbd50464948366",
-        "predicate": "develops",
-        "object": "project-2c5bb507fcd72e2d",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "International Computer Science Institute 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
-        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
-        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "event_date": "2026-12-21"
           }
         ]
       },
@@ -7680,27 +7778,6 @@
         ]
       },
       {
-        "id": "r-f6b3dc70d046ce90aa4d2c36",
-        "subject": "org-b3eee86d7071fe27",
-        "predicate": "develops",
-        "object": "project-2c5bb507fcd72e2d",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ],
-        "checked_date": "2026-12-23",
-        "statement": "UC Davis 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
-        "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
-        "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
-        "claim_level": "source_documented",
-        "sources": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "event_date": "2026-12-21"
-          }
-        ]
-      },
-      {
         "id": "r-fec623575f9d3ca793a32807",
         "subject": "org-2ab6d53e717a0e0d",
         "predicate": "develops",
@@ -7738,8 +7815,8 @@
         "agent": "historical-relation-review",
         "checked_date": "2026-12-23",
         "relation_ids": [
-          "r-e1ca6eedb422899bb2eec24a",
-          "r-5881f3d7c43c48fe23dd13d6",
+          "r-6cbacf3a47745611282f984a",
+          "r-6b6d37238e8d71a866b33f32",
           "r-229bda9e930cb17f174a38d2",
           "r-5ddc8431d4a21321f91632fe",
           "r-fec623575f9d3ca793a32807",
@@ -7758,14 +7835,14 @@
           "r-7863691ae0b1e52bba19b2e2",
           "r-bc3588142210bc99a52448a3",
           "r-bdbdbe66d260ec7701b0d3b2",
-          "r-6993d5c1fa936fa8121374aa",
-          "r-d25bab91c383588bf2f1fa49",
+          "r-6b3b7ced1e75961ad226db49",
+          "r-d2e20f1011977ff9117a23c3",
           "r-0a8bc54862587c80df14e3c6",
           "r-14a9ce9826c6dba55111b019",
-          "r-80e31c15d0add3b34e4dc7ca",
-          "r-f6b3dc70d046ce90aa4d2c36",
-          "r-1a28087132f3375647132d3b",
-          "r-eeffacd9824a1fd612929bee"
+          "r-a1f22bb94d764aab0aa89ee2",
+          "r-0d0f62ac2f621838d6bc95e5",
+          "r-24fffb267dc2d4550d9c9553",
+          "r-8f812dd2df11083eb66d055e"
         ]
       },
       {
@@ -7788,7 +7865,7 @@
         "agent": "daily-relation-review",
         "checked_date": "2026-12-23",
         "relation_ids": [
-          "r-867d18e212bb54057d8a38c1",
+          "r-77ef8c7dd5cc3706940d75a7",
           "r-f33ba34335738d61154ef4f3",
           "r-196878a5860d616eb4e935ea",
           "r-60904164d7b6952bffca516b",
@@ -7797,6 +7874,260 @@
           "r-b7ac7b5b4c3a2f72acd7f761",
           "r-37af7af5aea0c21b5720aa3c"
         ]
+      }
+    ],
+    "superseded": [
+      {
+        "previous_id": "r-e1ca6eedb422899bb2eec24a",
+        "replacement_id": "r-6cbacf3a47745611282f984a",
+        "reason": "“采用”遗漏了本文核心研发参与角色，不应把共同研发等同于采用或独立开发。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-e1ca6eedb422899bb2eec24a",
+          "subject": "org-240389f4b730bad4",
+          "predicate": "uses",
+          "object": "tech-fe0db7f674504b69",
+          "evidence_ids": [
+            "e-003cde232f3e597d3fdf6a3f"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "AMD 官方技术文章披露在 CDNA4 Instinct MI350 上为 GEMM、attention、MoE 等算子采用 TLX 编程控制。",
+          "boundary": "限于该文章记录的内核与编译器工作；不声称 AMD 独立发明 TLX 或所有 AMD GPU 都采用 TLX。",
+          "verification": "复核 AMD 2026-12-22 TLX on AMD Instinct MI350 GPUs 的 Motivation、Conclusion 和实际算子描述。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-003cde232f3e597d3fdf6a3f",
+              "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+              "event_date": "2026-12-22"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-5881f3d7c43c48fe23dd13d6",
+        "replacement_id": "r-6b6d37238e8d71a866b33f32",
+        "reason": "原始谓词“采用”错误混淆执行软件与硬件平台；运行环境是另一类关系。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-5881f3d7c43c48fe23dd13d6",
+          "subject": "tech-fe0db7f674504b69",
+          "predicate": "uses",
+          "object": "product-b44b0fdeea656059",
+          "evidence_ids": [
+            "e-003cde232f3e597d3fdf6a3f"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "TLX 在 MI350/CDNA4 上通过 direct-to-LDS、wave 调度及低级硬件控制实现特定 GPU 算子。",
+          "boundary": "仅为对应硬件架构和作者公开案例；不证明每个算子或其他硬件的性能。",
+          "verification": "复核原文 Getting Started 对 MI350 支持及 CDNA4 硬件控制，结论明确 MI350 上支持 21 类算子。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-003cde232f3e597d3fdf6a3f",
+              "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
+              "event_date": "2026-12-22"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-867d18e212bb54057d8a38c1",
+        "replacement_id": "r-77ef8c7dd5cc3706940d75a7",
+        "reason": "相同错误：计算平台应为运行于，而不是通用采用。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-867d18e212bb54057d8a38c1",
+          "subject": "project-llm-d",
+          "predicate": "uses",
+          "object": "tech-tpu",
+          "evidence_ids": [
+            "e-n-kv-llmd-tpu-20261222"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "llm-d 1.0 的分层缓存方案在 Google Cloud TPU v7 上运行并给出测试数据。",
+          "boundary": "限于该公开 TPU 推理方案及 256k coding trace；不代表所有 TPU 或其他硬件环境。",
+          "verification": "重新查阅 2026-12-22 llm-d 官方博客开篇及 TPU architecture、benchmark 段落，确认实际 TPU 配置。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-n-kv-llmd-tpu-20261222",
+              "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+              "event_date": "2026-12-22"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-6993d5c1fa936fa8121374aa",
+        "replacement_id": "r-6b3b7ced1e75961ad226db49",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-6993d5c1fa936fa8121374aa",
+          "subject": "org-0cd06ce83ffbb471",
+          "predicate": "develops",
+          "object": "project-249215fed826e1cf",
+          "evidence_ids": [
+            "e-470ae3b79587f43bb8f101c5"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "中国电信云计算研究院所属研究人员与复旦大学研究人员共同提出 Handoff。",
+          "boundary": "依据论文署名机构及共同提出的原型；不表示独占产权、机构合同或生产部署。",
+          "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文提出的系统名称。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-470ae3b79587f43bb8f101c5",
+              "source_url": "https://arxiv.org/abs/2612.34363",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-d25bab91c383588bf2f1fa49",
+        "replacement_id": "r-d2e20f1011977ff9117a23c3",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-d25bab91c383588bf2f1fa49",
+          "subject": "org-3df3aeffc010ed87",
+          "predicate": "develops",
+          "object": "project-249215fed826e1cf",
+          "evidence_ids": [
+            "e-470ae3b79587f43bb8f101c5"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "复旦大学所属研究人员与中国电信云计算研究院研究人员共同提出 Handoff。",
+          "boundary": "依据论文署名机构及共同提出的原型；非机构合作合同或生产产品声明。",
+          "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文共同提出 Handoff。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-470ae3b79587f43bb8f101c5",
+              "source_url": "https://arxiv.org/abs/2612.34363",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-80e31c15d0add3b34e4dc7ca",
+        "replacement_id": "r-a1f22bb94d764aab0aa89ee2",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-80e31c15d0add3b34e4dc7ca",
+          "subject": "org-71f532cf0a4272bb",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "evidence_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "UC Berkeley 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+          "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+          "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-d5e8d0f5f53af1dfb8102226",
+              "source_url": "https://arxiv.org/abs/2612.35240",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-f6b3dc70d046ce90aa4d2c36",
+        "replacement_id": "r-0d0f62ac2f621838d6bc95e5",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-f6b3dc70d046ce90aa4d2c36",
+          "subject": "org-b3eee86d7071fe27",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "evidence_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "UC Davis 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+          "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+          "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-d5e8d0f5f53af1dfb8102226",
+              "source_url": "https://arxiv.org/abs/2612.35240",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-1a28087132f3375647132d3b",
+        "replacement_id": "r-24fffb267dc2d4550d9c9553",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-1a28087132f3375647132d3b",
+          "subject": "org-c47db7d91e32416a",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "evidence_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "Microsoft Research 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+          "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+          "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-d5e8d0f5f53af1dfb8102226",
+              "source_url": "https://arxiv.org/abs/2612.35240",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "r-eeffacd9824a1fd612929bee",
+        "replacement_id": "r-8f812dd2df11083eb66d055e",
+        "reason": "原始“开发”在图上会被误读为机构独自开发、权属或正式合作，原文仅证明所属研究人员共同提出原型。",
+        "checked_date": "2026-12-23",
+        "path": "ontology/revisions/2026-12-23-precision-review-01.json",
+        "original": {
+          "id": "r-eeffacd9824a1fd612929bee",
+          "subject": "org-cdfbd50464948366",
+          "predicate": "develops",
+          "object": "project-2c5bb507fcd72e2d",
+          "evidence_ids": [
+            "e-d5e8d0f5f53af1dfb8102226"
+          ],
+          "checked_date": "2026-12-23",
+          "statement": "International Computer Science Institute 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
+          "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
+          "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。",
+          "claim_level": "source_documented",
+          "sources": [
+            {
+              "id": "e-d5e8d0f5f53af1dfb8102226",
+              "source_url": "https://arxiv.org/abs/2612.35240",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
       }
     ],
     "enrichment": {

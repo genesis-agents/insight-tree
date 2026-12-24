@@ -2,7 +2,7 @@ import json
 import unittest
 from copy import deepcopy
 from pathlib import Path
-from ontology import validate, relation_id, gaps, retrieve, additive_paths, call_tool, trace, review_queue, health
+from ontology import validate, relation_id, gaps, retrieve, additive_paths, call_tool, trace, review_queue, health, apply_revisions, current_relation_id
 
 ROOT=Path(__file__).resolve().parents[1]
 REG=json.loads((ROOT/"registry.json").read_text())
@@ -81,5 +81,32 @@ class OntologyTest(unittest.TestCase):
         self.assertEqual(additive_paths([("A","ontology/relations/new.json"),("M","registry.json"),("M","tree.html")]),"ontology/relations/new.json")
         for bad in [("M","ontology/relations/old.json"),("M","entities.json"),("M","scripts/rebuild.py"),("A","nodes/new.md")]:
             with self.assertRaises(ValueError):additive_paths([("A","ontology/relations/new.json"),bad])
+
+    def test_precision_revision_retains_history(self):
+        ont=REG["ontology"];old="r-5881f3d7c43c48fe23dd13d6"
+        corrected=current_relation_id(old,ont)
+        self.assertNotEqual(corrected,old)
+        active={r["id"]:r for r in ont["relations"]}
+        self.assertNotIn(old,active)
+        self.assertEqual(active[corrected]["predicate"],"runs_on")
+        revision=next(r for r in ont["superseded"] if r["previous_id"]==old)
+        self.assertEqual(revision["original"]["predicate"],"uses")
+        self.assertEqual(retrieve(REG,id=old)["item"]["id"],corrected)
+        self.assertEqual(trace(REG,old)["superseded_from"],old)
+        self.assertEqual(sum(corrected in b["relation_ids"] for b in ont["batches"]),1)
+        for r in ont["superseded"]:
+            self.assertNotIn(r["previous_id"],active)
+            self.assertIn(current_relation_id(r["previous_id"],ont),active)
+    def test_revision_rejects_endpoint_and_replay_changes(self):
+        raw=next(r for r in json.loads((ROOT/"ontology/relations/2026-12-23-entity-backfill-relations.json").read_text())["records"] if r["id"]=="r-5881f3d7c43c48fe23dd13d6")
+        batch=json.loads((ROOT/"ontology/revisions/2026-12-23-precision-review-01.json").read_text())
+        item=next(r for r in batch["records"] if r["previous_id"]==raw["id"])
+        good=dict(batch,records=[item])
+        out,history=apply_revisions(TYPES,[raw],N,E,[("test",good)])
+        self.assertEqual(len(out),1);self.assertEqual(len(history),1)
+        with self.assertRaises(ValueError):apply_revisions(TYPES,[raw],N,E,[("test",good),("repeat",good)])
+        wrong=deepcopy(good)
+        wrong["records"][0]["replacement"]["subject"]="org-240389f4b730bad4"
+        with self.assertRaises(ValueError):apply_revisions(TYPES,[raw],N,E,[("bad",wrong)])
 
 if __name__=="__main__":unittest.main(verbosity=2)

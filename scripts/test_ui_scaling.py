@@ -24,6 +24,43 @@ class UIScalingTest(unittest.TestCase):
         d=TEMPLATE[TEMPLATE.index('function growthPage('):TEMPLATE.index('function trendEvidence(')]
         self.assertLess(d.index('本期证据 · 技术发生了什么'),d.index('入库审计与原始日志（溯源）'))
         self.assertIn("const audit=el('details'",d)
+    def test_relation_graph_type_and_inspection(self):
+        g=TEMPLATE[TEMPLATE.index('function relationNodeText('):TEMPLATE.index('function semanticDisclosure(')]
+        for token in ('graph-node-type','graph-inspection','label.onclick=inspect','r.statement','r.boundary','aria-label', 'relationNodeText(x)'):
+            self.assertIn(token,g)
+        self.assertNotIn("chars.slice(0,18)",g)
+        self.assertIn("r.revision?.initial_checked_date||r.checked_date",TEMPLATE)
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_relation_graph_renders_specific_types_and_click(self):
+        start=TEMPLATE.index('function relationNodeText(')
+        end=TEMPLATE.index('function semanticDisclosure(',start)
+        graph=TEMPLATE[start:end]
+        fixture="""
+const registry={DATA};
+const entityBy=new Map(registry.entities.map(e=>[e.id,e])),by=new Map(registry.nodes.map(n=>[n.id,n])),semanticTypes=registry.ontology.relation_types,kinds={};
+function semanticName(id){return entityBy.get(id)?.name||by.get(id)?.title||id}
+function semanticRows(id){return registry.ontology.relations.filter(r=>r.subject===id||r.object===id)}
+function el(tag,text,cls){return {tag,textContent:text,className:cls,children:[],attrs:{},append(...xs){this.children.push(...xs)},replaceChildren(...xs){this.children=[...xs]},setAttribute(k,v){this.attrs[k]=v}}}
+function svgEl(tag,attrs,parent){const x=el(tag,undefined,attrs.class);x.attrs=attrs;parent.append(x);return x}
+function opsLink(label,url){return {tag:'a',textContent:label,url}}
+function selectEntity(){} function route(){}
+function all(el,cls){return (el.className===cls?[el]:[]).concat((el.children||[]).flatMap(x=>all(x,cls)))}
+"""
+        import json
+        data=json.loads((ROOT/'registry.json').read_text())
+        fixture=fixture.replace('{DATA}',json.dumps(data,ensure_ascii=False))
+        js=fixture+graph+"""
+const parent=el('div'),id='tech-fe0db7f674504b69';
+if(!semanticDiagram(parent,id))throw Error('no graph');
+const labels=all(parent,'graph-edge-label');
+if(labels.length!==2||!labels.some(e=>e.textContent==='运行于')||!labels.some(e=>e.textContent==='参与研发'))throw Error('wrong labels');
+if(!relationNodeText(id).lines.includes('TLX'))throw Error('registered acronym not shown');
+labels.find(e=>e.textContent==='运行于').onclick();
+const inspection=all(parent,'graph-inspection')[0];
+if(!inspection.children.some(x=>x.textContent?.includes('CDNA4')))throw Error('no source scope');
+if(!inspection.children.some(x=>x.children?.some(a=>a.url?.includes('amd.com'))))throw Error('source not available');
+"""
+        subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
     @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
     def test_million_records_only_render_current_page(self):
         start=TEMPLATE.index('function pagedList(')

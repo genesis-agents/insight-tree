@@ -64,6 +64,34 @@ def validate(types, relations, nodes, entities):
         enriched.append({**r,"sources":anchors})
     return sorted(enriched,key=lambda r:r["id"])
 
+def apply_revisions(types, records, nodes, entities, batches):
+    """Apply append-only, predicate-only corrections; retain retired IDs for provenance."""
+    active={r["id"]:r for r in validate(types,records,nodes,entities)}
+    superseded={}
+    for path,batch in batches:
+        require(set(batch)=={"version","agent","base_sha","checked_date","records"} and batch["version"]==1 and isinstance(batch["agent"],str) and bool(batch["agent"].strip()) and isinstance(batch["base_sha"],str) and re.fullmatch(r"[a-f0-9]{40}",batch["base_sha"]) and isinstance(batch["records"],list) and 1<=len(batch["records"])<=15,"invalid revision batch")
+        checked=date.fromisoformat(batch["checked_date"])
+        require(checked.isoformat()==batch["checked_date"],"invalid revision check date")
+        for item in batch["records"]:
+            require(isinstance(item,dict) and set(item)=={"previous_id","reason","replacement"},"invalid revision item")
+            prev=item["previous_id"];replacement=item["replacement"]
+            require(isinstance(prev,str) and prev in active and prev not in superseded,"revision must target a currently active relation")
+            reason=item["reason"];require(isinstance(reason,str) and 20<=len(reason.strip())<=2000,"revision reason required")
+            prior=active[prev]
+            r=validate(types,[replacement],nodes,entities)[0]
+            require(r["subject"]==prior["subject"] and r["object"]==prior["object"] and set(r["evidence_ids"])==set(prior["evidence_ids"]),"predicate correction cannot change endpoints or source anchors")
+            require(r["predicate"]!=prior["predicate"] and r["claim_level"]==prior["claim_level"] and r["id"] not in active and r["id"] not in superseded,"revision must replace predicate with a distinct valid claim of unchanged level")
+            require(r["checked_date"]==batch["checked_date"] and checked>=date.fromisoformat(prior["checked_date"]),"revision date mismatch")
+            r["revision"]={"previous_id":prev,"initial_checked_date":prior.get("revision",{}).get("initial_checked_date",prior["checked_date"]),"path":path}
+            superseded[prev]={"previous_id":prev,"replacement_id":r["id"],"reason":reason,"checked_date":batch["checked_date"],"path":path,"original":prior}
+            del active[prev];active[r["id"]]=r
+    return sorted(active.values(),key=lambda r:r["id"]), list(superseded.values())
+
+def current_relation_id(identifier, ontology):
+    mapping={r["previous_id"]:r["replacement_id"] for r in ontology.get("superseded",[])}
+    while identifier in mapping:identifier=mapping[identifier]
+    return identifier
+
 def build(root, nodes, entities):
     source = load(root/"ontology/relation-types.json")
     require(source.get("version")==1 and isinstance(source.get("types"),dict), "invalid ontology types")
@@ -76,7 +104,13 @@ def build(root, nodes, entities):
         if "base_sha" in batch:require(isinstance(batch["base_sha"],str) and re.fullmatch(r"[a-f0-9]{40}",batch["base_sha"]), "invalid relation base SHA")
         records.extend(batch["records"])
         batches.append({"path":str(path.relative_to(root)),"agent":batch["agent"],"checked_date":max(r["checked_date"] for r in batch["records"]),"relation_ids":[r["id"] for r in batch["records"]]})
-    return {"version":1,"relation_types":types,"relations":validate(types,records,nodes,entities),"batches":batches}
+    revisions=[(str(path.relative_to(root)),load(path)) for path in sorted((root/"ontology/revisions").glob("*.json"))]
+    relations,superseded=apply_revisions(types,records,nodes,entities,revisions)
+    out={"version":1,"relation_types":types,"relations":relations,"batches":batches}
+    if superseded:
+        out["superseded"]=superseded
+        for b in batches:b["relation_ids"]=[current_relation_id(i,out) for i in b["relation_ids"]]
+    return out
 
 def additive_paths(changes):
     added = []
@@ -91,14 +125,20 @@ def additive_paths(changes):
 
 def guard_ci(root):
     """Existing required quality calls rebuild; relation PRs additionally enforce a fresh, additive diff."""
-    if os.environ.get("GITHUB_ACTIONS")!="true" or not os.environ.get("GITHUB_REF_NAME","").startswith("ontology/relations-"):
-        return
+    if os.environ.get("GITHUB_ACTIONS")!="true":return
+    branch=os.environ.get("GITHUB_REF_NAME","")
+    if not branch.startswith(("ontology/relations-","ontology/precision-")):return
     def git(*args):
         return subprocess.check_output(["git","-C",str(root),*args],text=True).strip()
     subprocess.run(["git","-C",str(root),"fetch","--no-tags","origin","main:refs/remotes/origin/main"],check=True)
     base=git("rev-parse","origin/main")
     require(git("merge-base","HEAD","origin/main")==base,"stale relation PR")
     changes=[tuple(line.split("\t")) for line in git("diff","--no-renames","--name-status","origin/main","HEAD").splitlines()]
+    if branch.startswith("ontology/precision-"):
+        paths=[p for st,p in changes if st=="A" and re.fullmatch(r"ontology/revisions/[a-z0-9_-]+\.json",p)]
+        require(len(paths)==1 and load(root/paths[0]).get("base_sha")==base,"precision review requires fresh revision batch")
+        # This is a manual-review branch, never the pure-additive auto-merge channel.
+        return
     path=additive_paths(changes)
     batch=load(root/path)
     require(batch.get("base_sha")==base,"relation batch base SHA mismatch")
@@ -167,6 +207,8 @@ def trace(registry, identifier, depth=2, limit=40):
     items.update({e["id"]:e for e in registry["entities"]})
     relations=registry.get("ontology",{}).get("relations",[])
     rel_by={r["id"]:r for r in relations}
+    requested=identifier
+    identifier=current_relation_id(identifier,registry.get("ontology",{}))
     if identifier not in items and identifier not in rel_by:return {"item":None,"paths":[],"relations":[],"candidate_evidence":[],"anchors":[]}
     root=rel_by.get(identifier,items.get(identifier))
     selected={}
@@ -198,7 +240,7 @@ def trace(registry, identifier, depth=2, limit=40):
     for r in relations:
         if identifier in r["evidence_ids"] and len(selected)<limit:selected[r["id"]]=r
     anchors={a["id"]:a for r in selected.values() for a in r["sources"]}
-    return {"item":root,"paths":paths,"relations":list(selected.values()),"anchors":list(anchors.values()),
+    return {"item":root,"superseded_from":requested if requested!=identifier else None,"paths":paths,"relations":list(selected.values()),"anchors":list(anchors.values()),
             "candidate_evidence":evidence_links(registry,identifier)[:limit],
             "notice":"Paths show explicit relations only; navigation links are candidates for review, not proof of support. No inferred edges."}
 
@@ -211,9 +253,11 @@ def retrieve(registry, query="", id=None, limit=20):
     all_items += [{"category":"relation",**r,"subject_name":labels.get(r["subject"],""),"object_name":labels.get(r["object"],"")} for r in relations]
     if id is not None:
         require(isinstance(id,str),"invalid ID")
+        requested=id
+        id=current_relation_id(id,registry.get("ontology",{}))
         matches=[x for x in all_items if x["id"]==id]
         if not matches:return {"item":None,"relations":[]}
-        return {"item":matches[0],"relations":[r for r in relations if id in (r["subject"],r["object"],*r["evidence_ids"])]}
+        return {"item":matches[0],"superseded_from":requested if requested!=id else None,"relations":[r for r in relations if id in (r["id"],r["subject"],r["object"],*r["evidence_ids"])]}
     query=query.casefold().strip()
     tokens=query.split()
     ranked=[]

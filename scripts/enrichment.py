@@ -6,7 +6,7 @@ source. An independent Agent must read the primary source before approval.
 import hashlib, json, re
 from pathlib import Path
 from dedup import alias_match, normalize, compact
-from ontology import relation_id
+from ontology import relation_id, current_relation_id
 
 TYPES={'organization':'org','technology':'tech','concept':'concept','product':'product','project':'project','standard':'standard'}
 KEY=re.compile(r'[a-z][a-z0-9_-]{0,79}\Z')
@@ -123,7 +123,7 @@ def queue(nodes, entities, ontology):
         rels=[]
         for r in m['relations']:
             s,o=mapped.get(r['subject']),mapped.get(r['object']); p=r['predicate']
-            i=relation_id(s,p,o) if s and o else None
+            i=current_relation_id(relation_id(s,p,o),ontology) if s and o else None
             if i in relations and n['id'] in relations[i]['evidence_ids']:continue
             state=('entity_pending' if not s or not o else 'type_review' if p not in types else 'existing_relation_review' if i in relations else 'manual_review' if types[p]['level']!='source_documented' else 'ready')
             rels.append({**r,'state':state,'subject_id':s,'object_id':o})
