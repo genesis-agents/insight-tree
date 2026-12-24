@@ -20,6 +20,8 @@ jobs:
           python3 scripts/test_entity_review.py
           python3 scripts/test_synthesis_guard.py
           python3 scripts/test_discovery_guard.py
+          python3 scripts/test_source_guard.py
+          python3 scripts/source_guard.py
           python3 scripts/discovery_guard.py
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
@@ -45,3 +47,9 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           python3 scripts/discovery_guard.py --append-guard
+
+      - name: Enforce independent source admissions
+        if: startsWith(github.ref_name, 'source-admission/')
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          python3 scripts/source_guard.py --guard

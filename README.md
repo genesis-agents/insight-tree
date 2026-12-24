@@ -47,3 +47,7 @@ git diff -- TREE.md registry.json
 - [语义关系、Agent 接口与自演进规则](ONTOLOGY.md)
 - [科研本体交互页](https://genesis-agents.github.io/insight-tree/tree.html#ontology)
 - 公开 `registry.json` 中的 `ontology` 字段提供关系类型、证据锚定关系与知识缺口；本地只读查询和 stdio MCP 由 `scripts/ontology.py` 提供。新关系只走独立受保护 PR。
+
+
+## 动态信源独立审核
+遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。

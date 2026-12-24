@@ -41,3 +41,7 @@
 daily/manual 必须记录四条路径（不能调用时如实记 blocked），历史路径须使用 30/90/365 日桶。audit 至少记录 open 和 industry 两条独立路径。每条候选必须被至少一条 query 引用；无候选时 notes 说明结果/限制。published 要求准确 node_id、event_key、源 URL 和日期匹配 verified registry，上传 Issue/PR 与对应 accepted_candidate 回执真实；duplicate 要求已核实 node_id；submitted 要有 upload_issue；held 要有 next_check；gap_issue 如有必须真实。记录发布状态是当时快照，后续通过新的 run 以同源/事件追踪，不能重写旧日志。数字由 guard CLI 按实际记录计算。门禁只验证结构、引用及纯新增，不能证明已真实尝试、来源正确或完全召回；Agent 仍须逐项查证。
 
 `python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD` 输出真实日志样本覆盖、未覆盖（含未曾实际打开的种子域）、历史桶、处置计数及仍未有后续结案候选。首次空日志是零覆盖，不产生虚假历史。单次 pilot 必须用非 MOFN 样本核实全链，并保留实际不能关闭的缺口；MOFN 仅为历史回归测试案例，不是主搜索词。
+
+
+## 动态信源独立审核
+遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。
