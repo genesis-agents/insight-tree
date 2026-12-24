@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 167,
+    "canonical_entity_count": 173,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2509,6 +2509,100 @@
           "node_id": "e-d7ffd49f5b17128dce3445b5",
           "mention": "Qualcomm",
           "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+        }
+      ]
+    },
+    {
+      "id": "product-b0f77a86f9d918f3",
+      "name": "Lightmatter Passage",
+      "type": "product",
+      "aliases": [
+        "Lightmatter Passage",
+        "Passage"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d7ffd49f5b17128dce3445b5",
+          "mention": "Passage",
+          "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+        }
+      ]
+    },
+    {
+      "id": "org-40759d4d4e4e3fe9",
+      "name": "Northeastern University",
+      "type": "organization",
+      "aliases": [
+        "Northeastern University",
+        "Northeastern"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-acde3a753a27125fd5da21cc",
+          "mention": "Northeastern",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+        }
+      ]
+    },
+    {
+      "id": "org-71a87c3cd36db8d4",
+      "name": "Open6G OTIC",
+      "type": "organization",
+      "aliases": [
+        "Open6G OTIC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-acde3a753a27125fd5da21cc",
+          "mention": "Open6G OTIC",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+        }
+      ]
+    },
+    {
+      "id": "product-49b4afa39d63d770",
+      "name": "NVIDIA AI Aerial",
+      "type": "product",
+      "aliases": [
+        "NVIDIA AI Aerial",
+        "AI Aerial"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-acde3a753a27125fd5da21cc",
+          "mention": "AI Aerial",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+        }
+      ]
+    },
+    {
+      "id": "project-36b0a04e5b1915f7",
+      "name": "OpenAirInterface",
+      "type": "project",
+      "aliases": [
+        "OpenAirInterface"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-acde3a753a27125fd5da21cc",
+          "mention": "OpenAirInterface",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+        }
+      ]
+    },
+    {
+      "id": "org-2bb670f67d63ea4f",
+      "name": "AmpliTech Group",
+      "type": "organization",
+      "aliases": [
+        "AmpliTech Group",
+        "AmpliTech"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-acde3a753a27125fd5da21cc",
+          "mention": "AmpliTech",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
         }
       ]
     }
@@ -7895,11 +7989,52 @@
       "path": "nodes/e-acde3a753a27125fd5da21cc.md",
       "resolved_entities": [
         {
+          "id": "org-2bb670f67d63ea4f",
+          "name": "AmpliTech Group",
+          "type": "organization",
+          "matched_aliases": [
+            "AmpliTech"
+          ]
+        },
+        {
+          "id": "org-40759d4d4e4e3fe9",
+          "name": "Northeastern University",
+          "type": "organization",
+          "matched_aliases": [
+            "Northeastern"
+          ]
+        },
+        {
+          "id": "org-71a87c3cd36db8d4",
+          "name": "Open6G OTIC",
+          "type": "organization",
+          "matched_aliases": [
+            "Open6G OTIC"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        },
+        {
+          "id": "product-49b4afa39d63d770",
+          "name": "NVIDIA AI Aerial",
+          "type": "product",
+          "matched_aliases": [
+            "NVIDIA AI Aerial",
+            "AI Aerial"
+          ]
+        },
+        {
+          "id": "project-36b0a04e5b1915f7",
+          "name": "OpenAirInterface",
+          "type": "project",
+          "matched_aliases": [
+            "OpenAirInterface"
           ]
         },
         {
@@ -9099,6 +9234,14 @@
           "type": "organization",
           "matched_aliases": [
             "Qualcomm"
+          ]
+        },
+        {
+          "id": "product-b0f77a86f9d918f3",
+          "name": "Lightmatter Passage",
+          "type": "product",
+          "matched_aliases": [
+            "Passage"
           ]
         },
         {
@@ -16601,7 +16744,7 @@
         "legacy_unreviewed": 23,
         "pending": 34,
         "closed": 7,
-        "entity_candidates": 6,
+        "entity_candidates": 0,
         "relation_candidates": 45,
         "trend_candidates": 4
       },
@@ -17395,74 +17538,7 @@
         {
           "id": "e-acde3a753a27125fd5da21cc",
           "state": "pending",
-          "entities": [
-            {
-              "key": "ne",
-              "mention": "Northeastern",
-              "verification": "机构署名公告明确该大学所属 INSI Open6G 研究测试中心完成开放原型系统。",
-              "candidate": {
-                "name": "Northeastern University",
-                "type": "organization",
-                "aliases": [
-                  "Northeastern"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "otic",
-              "mention": "Open6G OTIC",
-              "verification": "官方发布明确是研究人员进行下一代开放无线技术原型集成验证的测试中心。",
-              "candidate": {
-                "name": "Open6G OTIC",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "aerial",
-              "mention": "AI Aerial",
-              "verification": "原文明确 NVIDIA AI Aerial 软件用于 L1、L2 与四层 CSI 反馈预编码 GPU 加速。",
-              "candidate": {
-                "name": "NVIDIA AI Aerial",
-                "type": "product",
-                "aliases": [
-                  "AI Aerial"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "oai",
-              "mention": "OpenAirInterface",
-              "verification": "公告明确 OpenAirInterface 提供开源 L2+ RAN 栈与系统集成软件。",
-              "candidate": {
-                "name": "OpenAirInterface",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "amp",
-              "mention": "AmpliTech",
-              "verification": "公告与原始厂商新闻共同确认其 Category B 射频设备提供方。",
-              "candidate": {
-                "name": "AmpliTech Group",
-                "type": "organization",
-                "aliases": [
-                  "AmpliTech"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "otic",
@@ -17478,9 +17554,9 @@
                 "source_locator": "研究机构原始公告 Two-stage precoding 与 integration of NVIDIA AI Aerial 段",
                 "predicate_reason": "原文明确测试中心在原型中采用 Aerial 软件作为物理层处理机制，不是单纯企业共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-71a87c3cd36db8d4",
+              "object_id": "product-49b4afa39d63d770"
             }
           ],
           "trend_candidates": [],
@@ -17595,22 +17671,7 @@
         {
           "id": "e-d7ffd49f5b17128dce3445b5",
           "state": "pending",
-          "entities": [
-            {
-              "key": "passage",
-              "mention": "Passage",
-              "verification": "原文明确 Passage 为 CPO 光子引擎及评估模块产品。",
-              "candidate": {
-                "name": "Lightmatter Passage",
-                "type": "product",
-                "aliases": [
-                  "Passage"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "passage",
@@ -17626,8 +17687,8 @@
                 "source_locator": "Lightmatter 官方新闻稿导语、16波长 DWDM 架构技术说明及样品评价套件段落",
                 "predicate_reason": "原文明确记载 Passage 样片使用16波长 DWDM 架构；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-b0f77a86f9d918f3",
               "object_id": "tech-dwdm"
             }
           ],

@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "issue": 124,
+  "base_sha": "7a1de7921a96b468837820f7dbcc336102963ac6",
+  "agent": "entity-review",
+  "accepted_count": 6,
+  "results": [
+    {
+      "record": 0,
+      "name": "Lightmatter Passage",
+      "matched_ids": [],
+      "near_ids": [
+        "org-832e91e5a273d861"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-b0f77a86f9d918f3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Northeastern University",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-40759d4d4e4e3fe9",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Open6G OTIC",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-71a87c3cd36db8d4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "NVIDIA AI Aerial",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-49b4afa39d63d770",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "OpenAirInterface",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-36b0a04e5b1915f7",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "AmpliTech Group",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-2bb670f67d63ea4f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Lightmatter Passage",
+        "type": "product",
+        "aliases": [
+          "Passage"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d7ffd49f5b17128dce3445b5",
+            "mention": "Passage",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 Passage 为 CPO 光子引擎及评估模块产品。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {
+          "org-832e91e5a273d861": "Lightmatter 是光子互联公司，Passage 是其 CPO 光子引擎/评估模块产品，证据中厂商与产品角色独立。"
+        }
+      },
+      {
+        "name": "Northeastern University",
+        "type": "organization",
+        "aliases": [
+          "Northeastern"
+        ],
+        "supports": [
+          {
+            "node_id": "e-acde3a753a27125fd5da21cc",
+            "mention": "Northeastern",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "机构署名公告明确该大学所属 INSI Open6G 研究测试中心完成开放原型系统。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Open6G OTIC",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-acde3a753a27125fd5da21cc",
+            "mention": "Open6G OTIC",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "官方发布明确是研究人员进行下一代开放无线技术原型集成验证的测试中心。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "NVIDIA AI Aerial",
+        "type": "product",
+        "aliases": [
+          "AI Aerial"
+        ],
+        "supports": [
+          {
+            "node_id": "e-acde3a753a27125fd5da21cc",
+            "mention": "AI Aerial",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 NVIDIA AI Aerial 软件用于 L1、L2 与四层 CSI 反馈预编码 GPU 加速。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "OpenAirInterface",
+        "type": "project",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-acde3a753a27125fd5da21cc",
+            "mention": "OpenAirInterface",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告明确 OpenAirInterface 提供开源 L2+ RAN 栈与系统集成软件。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "AmpliTech Group",
+        "type": "organization",
+        "aliases": [
+          "AmpliTech"
+        ],
+        "supports": [
+          {
+            "node_id": "e-acde3a753a27125fd5da21cc",
+            "mention": "AmpliTech",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告与原始厂商新闻共同确认其 Category B 射频设备提供方。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
