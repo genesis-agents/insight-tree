@@ -38,4 +38,5 @@ class DedupTest(unittest.TestCase):
   self.assertIn('duplicate_source',[a['type'] for a in errors]);self.assertIn('duplicate_event_key',[a['type'] for a in errors])
  def test_doi(self):self.assertEqual(canonical_source('doi:HTTPS://doi.org/10.1000/ABC'),'doi:10.1000/abc')
 from test_ontology import OntologyTest
+from test_ui_scaling import UIScalingTest
 if __name__=='__main__':unittest.main(verbosity=2)

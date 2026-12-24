@@ -25,3 +25,6 @@
 新增证据必须通过 [AGENT_API.md](AGENT_API.md) 的 `ontology_review` 服务端校验；缺失清单、已识别实体遗漏、无解释的零关系、空 insight/research 均不得作为新证据入库。硬重复仍跳过。Agent 逐条打开原始公开来源，独立核实实体身份、事件、方向性关系及边界；自动检查是结构检查，不是事实证明。禁止把共现、导航、相似性当成真实关系。
 
 每日先处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供人工审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。
+
+## UI 生长与数据规模
+遵照 [SCALING.md](SCALING.md)：禁止按数据规模增长的全量下拉框、列表 DOM 和本体关系追溯图；必须检索/过滤、分页、按需展开及限制关系扇出。生成页面当前是小型静态快照，不宣称支持 1 亿条；达到迁移检查点前先压测，规划授权后的独立索引查询服务，保持现有受保护数据入库控制面。
