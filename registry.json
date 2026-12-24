@@ -4040,6 +4040,226 @@
       "entity_issues": []
     },
     {
+      "event_key": "atrium-oracle-kv-cache-management-20261223",
+      "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+      "source_type": "arXiv 预印本论文",
+      "summary": "2026-12-23 提交的 arXiv 论文提出 Atrium：利用分离式推理已有的预填充到解码 KV 搬运，把解码收到的副本定为每个 KV 块的唯一主副本，存一轮不搬字节、运行中请求的 KV 只计一次；单一目录在两阶段的 HBM 与主机内存间放置、降级与驱逐，任一预填充 GPU 以单边传输读取。两引擎与两套 NVL72 系统上实测命中率达 oracle 命中率的 99.1%–100.0%，解码饱和时解码步时变化小于 1%；GB300 NVL72 上 TensorRT-LLM 最大吞吐为无 Atrium 的 1.48 倍，Vera Rubin NVL72 上 SGLang 为 1.68 倍。",
+      "event_date": "2026-12-23",
+      "parent": "n-kv2",
+      "source_url": "https://arxiv.org/abs/2612.38356v1",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://arxiv.org/abs/2612.38356v1",
+      "id": "e-962bd363a12fcfc2238487d9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Atrium",
+        "KV 缓存",
+        "分离推理",
+        "NVL72",
+        "SGLang",
+        "TensorRT-LLM"
+      ],
+      "related": [
+        "n-kv1",
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-6c87e5496f592f3c",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "实测命中率相对 oracle 界",
+          "value": "99.1%–100.0%",
+          "context": "两引擎与两套 NVL72 系统，作者自报"
+        },
+        {
+          "label": "TensorRT-LLM 最大吞吐",
+          "value": "无 Atrium 的 1.48 倍",
+          "context": "GB300 NVL72，作者自报"
+        },
+        {
+          "label": "SGLang 最大吞吐",
+          "value": "无 Atrium 的 1.68 倍",
+          "context": "Vera Rubin NVL72，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "atrium",
+            "mention": "Atrium",
+            "verification": "原文标题与摘要明确 Atrium 为把解码副本定为唯一主副本的 KV 缓存管理系统名称。",
+            "candidate": {
+              "name": "Atrium",
+              "type": "project",
+              "aliases": [
+                "Atrium KV cache management"
+              ],
+              "distinct_from": {
+                "project-nvidia-dynamo": "NVIDIA Dynamo 是分离式推理运行时，Atrium 是其上可叠加的 KV 主副本缓存管理层，机制不同。",
+                "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享存储项目，Atrium 以排他主副本避免共享存储的多份计数，设计相反。",
+                "tech-kv-cache": "KV Cache 是键值缓存概念，Atrium 是管理其副本放置的具体系统。"
+              }
+            }
+          },
+          {
+            "key": "kv",
+            "mention": "KV 缓存",
+            "verification": "原文 key-value (KV) state 与 KV blocks 即已登记的 KV Cache 概念，中文以 KV 缓存指代。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "原文 Vera Rubin NVL72 上 SGLang 加 Atrium 的吞吐对比，即已登记的开源推理项目 SGLang。",
+            "canonical_id": "project-6c87e5496f592f3c"
+          },
+          {
+            "key": "tensorrt",
+            "mention": "TensorRT-LLM",
+            "verification": "原文明确 GB300 NVL72 上 TensorRT-LLM with Atrium 的最大吞吐对比，为具体推理引擎。",
+            "candidate": {
+              "name": "TensorRT-LLM",
+              "type": "project",
+              "aliases": [
+                "TensorRT LLM"
+              ],
+              "distinct_from": {
+                "project-ec8207a3dde607f7": "vLLM 是独立开源推理框架，TensorRT-LLM 是 NVIDIA 的推理引擎，两者不同。",
+                "project-6c87e5496f592f3c": "SGLang 与 TensorRT-LLM 为两个不同的推理引擎，原文分别给出两者的吞吐对比。"
+              }
+            }
+          },
+          {
+            "key": "prefill",
+            "mention": "预填充",
+            "verification": "原文 prefill 阶段重算未缓存输入 token，中文以预填充指代同一阶段。",
+            "canonical_id": "tech-prefill"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "原文 decode 阶段接收 KV 副本，中文以解码指代同一阶段。",
+            "canonical_id": "tech-decode"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "atrium",
+            "predicate": "uses",
+            "object": "kv",
+            "statement": "Atrium 以解码收到的 KV 副本为唯一主副本并统一目录管理放置与驱逐。",
+            "boundary": "限原文分离推理与 NVL72 评估。",
+            "verification": "摘要明确 Atrium makes the copy that decode receives the single main copy of each block。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要主副本句",
+              "predicate_reason": "原文证明该系统以 KV 缓存状态为直接管理对象并改变其副本计数，属于机制采用信息状态的实验关系，故用 uses。"
+            }
+          },
+          {
+            "subject": "atrium",
+            "predicate": "uses",
+            "object": "sglang",
+            "statement": "Atrium 与 SGLang 组合在 Vera Rubin NVL72 上实测最大吞吐 1.68 倍。",
+            "boundary": "限原文系统与负载，作者自报。",
+            "verification": "摘要明确 maximum throughput of SGLang with Atrium 为无 Atrium 的 1.68 倍。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 SGLang 吞吐句",
+              "predicate_reason": "原文把 Atrium 作为 SGLang 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
+            }
+          },
+          {
+            "subject": "atrium",
+            "predicate": "uses",
+            "object": "tensorrt",
+            "statement": "Atrium 与 TensorRT-LLM 组合在 GB300 NVL72 上实测最大吞吐 1.48 倍。",
+            "boundary": "限原文系统与负载，作者自报。",
+            "verification": "摘要明确 maximum throughput of TensorRT-LLM with Atrium 为无 Atrium 的 1.48 倍。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 TensorRT-LLM 吞吐句",
+              "predicate_reason": "原文把 Atrium 作为 TensorRT-LLM 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [
+          {
+            "trend_id": "n-kv2",
+            "predicate": "supports",
+            "statement": "Atrium 实测支持集群内 KV 共享以排他主副本逼近 oracle 命中率的方向。",
+            "boundary": "单篇预印本、NVL72 系统，未独立复现。",
+            "verification": "原文报告命中率达 oracle 界 99.1%–100.0% 且解码步时变化小于 1%。"
+          }
+        ],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-e40d5f24784852c4c2cc85d4",
+          "e-n-dynamo",
+          "e-n-dynamo-disaggregation"
+        ],
+        "rationale": "既有节点为 Dynamo 分离推理与 1.0 发布、AWS EFAv5 互联、同批 SluiceKV 分层读取控制、llm-d 三层 KV、Cloudflare TEPD 与 StarInfer；本条为 Atrium 以解码副本为唯一主副本的排他缓存层级及 NVL72 实测，主体、机制、硬件与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 85,
+        "base_sha": "5c653eaf78e9dc31024c166c4065d32e35e04013"
+      },
+      "path": "nodes/e-962bd363a12fcfc2238487d9.md",
+      "resolved_entities": [
+        {
+          "id": "project-6c87e5496f592f3c",
+          "name": "SGLang",
+          "type": "project",
+          "matched_aliases": [
+            "SGLang"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV 缓存"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "预填充"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
       "source_type": "厂商官方技术博客",
       "summary": "Cloudflare 2026-12-23 官方博客称，其 Workers AI 把分词、视觉编码、预填充与解码拆为独立可扩缩服务（TEPD 分离），先在 DeepSeek-V4.1-Flash-1214 部署上线：生产流量切换后 p95 首 token 延迟下降 51.9%（10.31 秒降至 4.96 秒），提示词吞吐提升 24.2%，预填充队列 p99 等待减半；分词服务纯 CPU 运行，四个单 GPU 编码副本支撑整个生产部署，分词与编码服务基于 vLLM 入口，KV 缓存经 Mooncake 跨 pod 共享，并以 KV 缓存感知路由跳过已缓存前缀的重复图像编码。",
@@ -5137,6 +5357,155 @@
           "type": "technology",
           "matched_aliases": [
             "Massive MIMO"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
+      "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+      "source_type": "arXiv 预印本论文",
+      "summary": "2026-12-23 提交的 arXiv 论文提出 SluiceKV 控制面，协调分层 KV 缓存的存储 I/O 与 GPU 请求准入：Page Lifecycle Ledger 区分传输丢弃与 DRAM 驱逐，StreamRelease 在读取威胁截止时间且重算更快时跨张量并行 rank 提前终止读取并保留共同确认的最长连续前缀，背景写入被拆分以让读取穿插。Llama 3.1 8B 在 SATA SSD 上，平均 TTFT 目标达成率从 SGLang 原生 write-through 策略的 91.46% 升至 94.38%，磁盘读取量下降 37.4%。",
+      "event_date": "2026-12-23",
+      "parent": "n-kv1",
+      "source_url": "https://arxiv.org/abs/2612.39579",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://arxiv.org/abs/2612.39579",
+      "id": "e-e40d5f24784852c4c2cc85d4",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "SluiceKV",
+        "KV 缓存",
+        "分层缓存",
+        "SGLang",
+        "TTFT",
+        "GPU 准入"
+      ],
+      "related": [
+        "n-kv2",
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "平均 TTFT 目标达成率",
+          "value": "91.46% 升至 94.38%",
+          "context": "Llama 3.1 8B、SATA SSD，对比 SGLang 原生 write-through 策略，作者自报"
+        },
+        {
+          "label": "磁盘读取量",
+          "value": "下降 37.4%",
+          "context": "同上条件，作者自报；写量同时上升"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "sluicekv",
+            "mention": "SluiceKV",
+            "verification": "原文标题与摘要明确 SluiceKV 为协调存储 I/O 与 GPU 准入的控制面名称，并给出其三个机制组件。",
+            "candidate": {
+              "name": "SluiceKV",
+              "type": "project",
+              "aliases": [
+                "SluiceKV control plane"
+              ],
+              "distinct_from": {
+                "project-6c87e5496f592f3c": "SGLang 是推理服务框架，SluiceKV 是协调其分层 KV 读取与准入的控制面，层级不同。",
+                "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享项目，SluiceKV 是单系统分层缓存 I/O 与准入控制面，机制不同。",
+                "tech-kv-cache": "KV Cache 是键值缓存概念本身，SluiceKV 是管理其分层读取生命周期的具体系统。"
+              }
+            }
+          },
+          {
+            "key": "kv",
+            "mention": "KV 缓存",
+            "verification": "原文 tiered key-value (KV) caches 即已登记的 KV Cache 概念，中文以 KV 缓存指代。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "原文以 SGLang 的预取超时与原生 write-through 策略为基线，即已登记的开源推理项目 SGLang。",
+            "canonical_id": "project-6c87e5496f592f3c"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "sluicekv",
+            "predicate": "uses",
+            "object": "kv",
+            "statement": "SluiceKV 管理分层 KV 缓存页的读取、丢弃与驱逐生命周期。",
+            "boundary": "限原文三模型评估与分层缓存设置。",
+            "verification": "摘要明确 SluiceKV 的 Page Lifecycle Ledger 区分 KV 页的传输丢弃与使用前驱逐。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 Page Lifecycle Ledger 句",
+              "predicate_reason": "原文证明该控制面以 KV 缓存状态为直接管理对象并据此调度，属于机制采用信息状态的实验关系，故用 uses。"
+            }
+          },
+          {
+            "subject": "sluicekv",
+            "predicate": "uses",
+            "object": "sglang",
+            "statement": "SluiceKV 在 SGLang 服务路径上协调预取超时后的读取取消与准入。",
+            "boundary": "限原文评估配置，未声称上游合并。",
+            "verification": "摘要称预取超时让 SGLang 重算缺失 KV，并以 SGLang 原生策略为对比基线。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 SGLang prefetch timeout 句",
+              "predicate_reason": "原文把 SluiceKV 放在 SGLang 的预取与重算路径中评估，是软件组件采用推理框架的实验关系，故用 uses 而非 runs_on 硬件平台。"
+            }
+          }
+        ],
+        "trend_candidates": [
+          {
+            "trend_id": "n-kv1",
+            "predicate": "supports",
+            "statement": "SluiceKV 实验支持实例内分层 KV 复用需要 I/O 与准入联合调度的方向。",
+            "boundary": "单篇预印本、SATA SSD 与文中负载，未独立复现。",
+            "verification": "原文报告达成率 91.46% 升至 94.38% 且磁盘读取降 37.4%，同时披露写量代价。"
+          }
+        ],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 llm-d 三层 KV 缓存、StarInfer 机架内 KV 共享与 Cloudflare TEPD 分离；本条为 SluiceKV 以页生命周期区分传输丢弃/驱逐并协调 SSD 读取取消与 GPU 准入，主体、机制与事件日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 85,
+        "base_sha": "5c653eaf78e9dc31024c166c4065d32e35e04013"
+      },
+      "path": "nodes/e-e40d5f24784852c4c2cc85d4.md",
+      "resolved_entities": [
+        {
+          "id": "project-6c87e5496f592f3c",
+          "name": "SGLang",
+          "type": "project",
+          "matched_aliases": [
+            "SGLang"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV 缓存"
           ]
         }
       ],
@@ -11867,11 +12236,11 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 9,
+        "pending": 11,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 11,
-        "trend_candidates": 1
+        "entity_candidates": 3,
+        "relation_candidates": 16,
+        "trend_candidates": 3
       },
       "items": [
         {
@@ -12050,6 +12419,114 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-962bd363a12fcfc2238487d9",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "atrium",
+              "mention": "Atrium",
+              "verification": "原文标题与摘要明确 Atrium 为把解码副本定为唯一主副本的 KV 缓存管理系统名称。",
+              "candidate": {
+                "name": "Atrium",
+                "type": "project",
+                "aliases": [
+                  "Atrium KV cache management"
+                ],
+                "distinct_from": {
+                  "project-nvidia-dynamo": "NVIDIA Dynamo 是分离式推理运行时，Atrium 是其上可叠加的 KV 主副本缓存管理层，机制不同。",
+                  "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享存储项目，Atrium 以排他主副本避免共享存储的多份计数，设计相反。",
+                  "tech-kv-cache": "KV Cache 是键值缓存概念，Atrium 是管理其副本放置的具体系统。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "tensorrt",
+              "mention": "TensorRT-LLM",
+              "verification": "原文明确 GB300 NVL72 上 TensorRT-LLM with Atrium 的最大吞吐对比，为具体推理引擎。",
+              "candidate": {
+                "name": "TensorRT-LLM",
+                "type": "project",
+                "aliases": [
+                  "TensorRT LLM"
+                ],
+                "distinct_from": {
+                  "project-ec8207a3dde607f7": "vLLM 是独立开源推理框架，TensorRT-LLM 是 NVIDIA 的推理引擎，两者不同。",
+                  "project-6c87e5496f592f3c": "SGLang 与 TensorRT-LLM 为两个不同的推理引擎，原文分别给出两者的吞吐对比。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "atrium",
+              "predicate": "uses",
+              "object": "kv",
+              "statement": "Atrium 以解码收到的 KV 副本为唯一主副本并统一目录管理放置与驱逐。",
+              "boundary": "限原文分离推理与 NVL72 评估。",
+              "verification": "摘要明确 Atrium makes the copy that decode receives the single main copy of each block。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要主副本句",
+                "predicate_reason": "原文证明该系统以 KV 缓存状态为直接管理对象并改变其副本计数，属于机制采用信息状态的实验关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            },
+            {
+              "subject": "atrium",
+              "predicate": "uses",
+              "object": "sglang",
+              "statement": "Atrium 与 SGLang 组合在 Vera Rubin NVL72 上实测最大吞吐 1.68 倍。",
+              "boundary": "限原文系统与负载，作者自报。",
+              "verification": "摘要明确 maximum throughput of SGLang with Atrium 为无 Atrium 的 1.68 倍。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 SGLang 吞吐句",
+                "predicate_reason": "原文把 Atrium 作为 SGLang 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "project-6c87e5496f592f3c"
+            },
+            {
+              "subject": "atrium",
+              "predicate": "uses",
+              "object": "tensorrt",
+              "statement": "Atrium 与 TensorRT-LLM 组合在 GB300 NVL72 上实测最大吞吐 1.48 倍。",
+              "boundary": "限原文系统与负载，作者自报。",
+              "verification": "摘要明确 maximum throughput of TensorRT-LLM with Atrium 为无 Atrium 的 1.48 倍。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 TensorRT-LLM 吞吐句",
+                "predicate_reason": "原文把 Atrium 作为 TensorRT-LLM 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [
+            {
+              "trend_id": "n-kv2",
+              "predicate": "supports",
+              "statement": "Atrium 实测支持集群内 KV 共享以排他主副本逼近 oracle 命中率的方向。",
+              "boundary": "单篇预印本、NVL72 系统，未独立复现。",
+              "verification": "原文报告命中率达 oracle 界 99.1%–100.0% 且解码步时变化小于 1%。",
+              "state": "manual_review"
+            }
+          ],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-9a5685a750a3733ac422f1a5",
           "state": "pending",
           "entities": [],
@@ -12126,6 +12603,79 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-e40d5f24784852c4c2cc85d4",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "sluicekv",
+              "mention": "SluiceKV",
+              "verification": "原文标题与摘要明确 SluiceKV 为协调存储 I/O 与 GPU 准入的控制面名称，并给出其三个机制组件。",
+              "candidate": {
+                "name": "SluiceKV",
+                "type": "project",
+                "aliases": [
+                  "SluiceKV control plane"
+                ],
+                "distinct_from": {
+                  "project-6c87e5496f592f3c": "SGLang 是推理服务框架，SluiceKV 是协调其分层 KV 读取与准入的控制面，层级不同。",
+                  "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享项目，SluiceKV 是单系统分层缓存 I/O 与准入控制面，机制不同。",
+                  "tech-kv-cache": "KV Cache 是键值缓存概念本身，SluiceKV 是管理其分层读取生命周期的具体系统。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "sluicekv",
+              "predicate": "uses",
+              "object": "kv",
+              "statement": "SluiceKV 管理分层 KV 缓存页的读取、丢弃与驱逐生命周期。",
+              "boundary": "限原文三模型评估与分层缓存设置。",
+              "verification": "摘要明确 SluiceKV 的 Page Lifecycle Ledger 区分 KV 页的传输丢弃与使用前驱逐。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 Page Lifecycle Ledger 句",
+                "predicate_reason": "原文证明该控制面以 KV 缓存状态为直接管理对象并据此调度，属于机制采用信息状态的实验关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            },
+            {
+              "subject": "sluicekv",
+              "predicate": "uses",
+              "object": "sglang",
+              "statement": "SluiceKV 在 SGLang 服务路径上协调预取超时后的读取取消与准入。",
+              "boundary": "限原文评估配置，未声称上游合并。",
+              "verification": "摘要称预取超时让 SGLang 重算缺失 KV，并以 SGLang 原生策略为对比基线。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 SGLang prefetch timeout 句",
+                "predicate_reason": "原文把 SluiceKV 放在 SGLang 的预取与重算路径中评估，是软件组件采用推理框架的实验关系，故用 uses 而非 runs_on 硬件平台。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "project-6c87e5496f592f3c"
+            }
+          ],
+          "trend_candidates": [
+            {
+              "trend_id": "n-kv1",
+              "predicate": "supports",
+              "statement": "SluiceKV 实验支持实例内分层 KV 复用需要 I/O 与准入联合调度的方向。",
+              "boundary": "单篇预印本、SATA SSD 与文中负载，未独立复现。",
+              "verification": "原文报告达成率 91.46% 升至 94.38% 且磁盘读取降 37.4%，同时披露写量代价。",
+              "state": "manual_review"
+            }
+          ],
+          "no_relation_reason": ""
         },
         {
           "id": "e-e854e30e4ae76d51d9ef653b",
@@ -12373,7 +12923,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 39,
+      "verified_evidence": 41,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
@@ -12383,8 +12933,18 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "related_verified_events": 8,
+        "related_verified_events": 10,
         "candidate_evidence": [
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
           {
             "id": "e-9a5685a750a3733ac422f1a5",
             "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
@@ -12393,6 +12953,16 @@
             "event_date": "2026-12-23",
             "reasons": [
               "related"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
             ]
           },
           {
@@ -12539,6 +13109,64 @@
             "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
             "source_type": "企业官方技术文档",
             "event_date": null,
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
             "reasons": [
               "related"
             ]
@@ -12753,44 +13381,6 @@
             "event_date": "2025-03-18",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv1",
-        "title": "实例内 Prefix 与 KV 复用",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-layer",
-            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
-            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-07-30",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -13473,6 +14063,18 @@
           "parent": "w-mimo"
         },
         {
+          "id": "evt-8a32f9c5eb6ad9bdef468d7f2f250491",
+          "event_key": "atrium-oracle-kv-cache-management-20261223",
+          "evidence_id": "e-962bd363a12fcfc2238487d9",
+          "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.38356v1",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-24",
+          "parent": "n-kv2"
+        },
+        {
           "id": "evt-8e7f3acd4eef6cad3bb71567abce0149",
           "event_key": "senko-jpt-fiber-to-chip-connection-collaboration-20261221",
           "evidence_id": "e-o-cpo-senko-jpt-20261221",
@@ -13687,6 +14289,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-dfc35dc681c8456a3d73ea98be3b6683",
+          "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
+          "evidence_id": "e-e40d5f24784852c4c2cc85d4",
+          "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.39579",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-24",
+          "parent": "n-kv1"
         },
         {
           "id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
@@ -15277,6 +15891,14 @@
           ]
         },
         {
+          "id": "task-0032fdd28a1f02baaeb95b9dd6564739",
+          "kind": "semantic_enrichment",
+          "target_id": "e-962bd363a12fcfc2238487d9",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -15328,6 +15950,14 @@
           "id": "task-ce76c2febaeed4b4996f69631ca93532",
           "kind": "semantic_enrichment",
           "target_id": "e-cbc79a76e59a7b23b78caae3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e40d5f24784852c4c2cc85d4",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -15700,6 +16330,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-e40d5f24784852c4c2cc85d4",
+            "e-962bd363a12fcfc2238487d9",
             "e-n-kv-llmd-tpu-20261222",
             "e-d5e8d0f5f53af1dfb8102226",
             "e-n-layer"
@@ -15792,7 +16424,9 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-e40d5f24784852c4c2cc85d4",
             "e-9a5685a750a3733ac422f1a5",
+            "e-962bd363a12fcfc2238487d9",
             "e-n-kv-llmd-tpu-20261222",
             "e-82cf11057499e945d3a85823",
             "e-d5e8d0f5f53af1dfb8102226",
@@ -15925,15 +16559,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 39,
+        "events": 41,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 80,
+        "tasks": 82,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "2482bdc7b0142db04629b01b510334d8e892fc1ea5a251e2635f7bb5b33792df"
+      "snapshot": "2d7f18cc4a9a73374a147c116e61f25ede3ef08577d9c368ed74901b9a4d22c7"
     }
   }
 }
