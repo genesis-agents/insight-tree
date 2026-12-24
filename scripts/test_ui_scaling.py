@@ -78,3 +78,45 @@ next.onclick();if(body.children.length!==8||body.children[0]!==8||rendered!==16)
 prev.onclick();if(body.children[0]!==0||rendered!==24)throw Error('previous page wrong');
 """
         subprocess.run(['node','-e',js],check=True,timeout=15)
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_research_first_synthesis_and_trend_review_runtime(self):
+        # Exercise the actual UI renderers against a growing archive and explicit
+        # research-judgment/legacy-topic distinction with a minimal DOM fixture.
+        source=TEMPLATE
+        def block(start,end):
+            return source[source.index(start):source.index(end,source.index(start))]
+        funcs=block('function pagedList(','function domainName(')+block('function reviewsPage(','function copyBlock(')+block('function synthesisItem(','function ontologyPage(')
+        js=r"""
+class Element{
+  constructor(tag,text,cls){this.tag=tag;this.textContent=text??'';this.className=cls||'';this.children=[];this.attrs={};this.events={};this.value='';this.open=false;this.classList={add:x=>this.className+=' '+x}}
+  append(...xs){this.children.push(...xs)} replaceChildren(...xs){this.children=[...xs]}
+  setAttribute(k,v){this.attrs[k]=v} addEventListener(k,f){this.events[k]=f} focus(){this.focused=true}
+  get childElementCount(){return this.children.length}
+}
+const el=(tag,text,cls)=>new Element(tag,text,cls),all=(e,cls)=>(e.className?.split(' ').includes(cls)?[e]:[]).concat((e.children||[]).flatMap(x=>all(x,cls)));
+const strings=e=>[e.textContent,...(e.children||[]).map(strings)].join(' ');
+const item={title:'From isolated state to tiered state',change:'新兴',assessment:'Mechanism',boundary:'Limit',next_check:'Experiment',evidence_ids:['e1','e2'],counter_evidence_ids:[],related_ids:[]};
+const base={cadence:'weekly',title:'Current report',period_start:'2026-12-21',period_end:'2026-12-27',review_date:'2026-12-28',base_sha:'abc',path:'synthesis/current.json',summary:'Main judgment',coverage:'Coverage',comparison:'Comparison',stats:{period_events:2,verified_evidence:4,entities:2,imprecise_event_dates:0},key_trends:[item],major_topics:[],clues:[]};
+const archive=Array.from({length:10000},(_,i)=>({...base,title:'Archive '+i,path:'old'+i,key_trends:[],clues:[item],stats:{...base.stats,period_events:0}}));
+const pages={syntheses:[base,...archive]},repoUrl='https://example.org',selected='root';
+const ns=[{id:'a',kind:'trend',status:'待核实',title:'Technology label',summary:'Scope',tags:[]},{id:'b',kind:'trend',status:'待核实',title:'Other topic',summary:'Scope',tags:[]},{id:'c',kind:'trend',status:'待核实',title:'Unlinked topic',summary:'Scope',tags:[]}];
+const by=new Map(ns.map(n=>[n.id,n]));by.set('e1',{id:'e1',title:'Source A'});by.set('e2',{id:'e2',title:'Source B'});
+const semanticAdj=new Map(),data={ontology:{review_queue:[{id:'a',state:'review_existing',related_verified_events:2,candidate_evidence:[{id:'e1'}]},{id:'b',state:'review_existing',related_verified_events:7,candidate_evidence:[{id:'e2'}]},{id:'c',state:'research_gap',related_verified_events:0,candidate_evidence:[]}]}};
+const domainName=()=> 'Network',nodeRef=n=>el('a',n.title),linkNode=id=>nodeRef(by.get(id)),opsLink=(t)=>el('a',t),semanticTraceLink=()=>el('a','trace');
+let queueCalls=0;function renderReviewQueue(){queueCalls++}function structureHistory(){return el('section','Structure')}
+""" + funcs + r"""
+const s=el('div');synthesisPage(s);
+if(all(s,'query-hit').length!==0||all(s,'insight-item').length!==1||!strings(all(s,'insight-hero')[0]).includes('Current report'))throw Error('default must show selected research, not archive');
+const arc=all(s,'insight-archive')[0];arc.open=true;arc.events.toggle();
+if(all(s,'query-hit').length!==5)throw Error('archive is not bounded');
+all(s,'query-hit')[1].onclick();
+if(arc.open||!strings(all(s,'insight-hero')[0]).includes('Archive 0')||!all(s,'insight-notice').length)throw Error('archive selection failed');
+const audit=all(s,'insight-audit')[0];if(audit.childElementCount!==1)throw Error('audit eagerly rendered');
+audit.open=true;audit.events.toggle();if(!strings(audit).includes('原始报告'))throw Error('audit not available');
+const r=el('div');reviewsPage(r);
+if(queueCalls!==0||all(r,'insight-item').length!==1||!strings(all(r,'review-judgments')[0]).includes('0 项正式核实趋势'))throw Error('review confuses formal trends and research judgments');
+const topics=all(r,'review-topic');if(topics.length!==2||!strings(topics[0]).includes('Other topic'))throw Error('evidence priority or filtering failed');
+const ref=all(topics[0],'insight-ref')[0];if(ref.childElementCount!==1)throw Error('evidence eagerly rendered');
+ref.open=true;ref.events.toggle();if(!strings(ref).includes('Source B'))throw Error('evidence links not available');
+"""
+        subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
