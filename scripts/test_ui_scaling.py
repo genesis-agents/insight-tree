@@ -29,7 +29,7 @@ class UIScalingTest(unittest.TestCase):
         for token in ('graph-node-type','graph-inspection','label.onclick=inspect','r.statement','r.boundary','aria-label', 'relationNodeText(x)'):
             self.assertIn(token,g)
         self.assertNotIn("chars.slice(0,18)",g)
-        self.assertIn("r.revision?.initial_checked_date||r.checked_date",TEMPLATE)
+        self.assertIn("if(r&&!rel.has(id))rel.set(id,stamp({r,agent:b.agent},b.path))",TEMPLATE)
     @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
     def test_relation_graph_renders_specific_types_and_click(self):
         start=TEMPLATE.index('function relationNodeText(')
@@ -105,6 +105,7 @@ by.set('e3',{id:'e3',title:'Duplicate event',kind:'evidence',status:'已核实',
 by.set('network',{id:'network',kind:'domain',title:'Network'});by.set('optical',{id:'optical',kind:'domain',title:'Optical'});const globalDomainOf=new Map([['a','network'],['b','network'],['c','optical'],['e1','network'],['e2','optical'],['e3','network'],['e4','optical'],['e5','network']]);
 const semanticAdj=new Map(),data={ontology:{review_queue:[{id:'a',state:'review_existing',related_verified_events:2,candidate_evidence:[{id:'e1'}]},{id:'b',state:'review_existing',related_verified_events:7,candidate_evidence:[{id:'e2'}]},{id:'c',state:'research_gap',related_verified_events:0,candidate_evidence:[]}]}};
 const domainName=()=> 'Network',nodeRef=n=>el('a',n.title),linkNode=id=>nodeRef(by.get(id)),opsLink=(t)=>el('a',t),semanticTraceLink=()=>el('a','trace');
+let publicationRefresh=null;function publicationRows(){return {structures:[],evidence:[]}}function structureGrowthCard(){return el('section','Structure growth')}
 let queueCalls=0;function renderReviewQueue(){queueCalls++}function structureHistory(){return el('section','Structure')}
 """ + funcs + r"""
 const s=el('div');synthesisPage(s);
@@ -132,3 +133,52 @@ domainBars.find(x=>String(x.attrs['aria-label']).includes('Optical')).onclick();
 if(all(r,'review-topic').length!==1||!strings(all(r,'review-topic')[0]).includes('Unlinked topic'))throw Error('clicking chart did not filter exact domain and stage');
 """
         subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_publication_growth_projection(self):
+        import json
+        embedded=(ROOT/'tree.html').read_text().split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0]
+        data=json.loads(embedded)
+        source=TEMPLATE
+        def block(a,b):return source[source.index(a):source.index(b,source.index(a))]
+        helpers=block('const publicationIndex=','function growthPage(')
+        paginator=block('function pagedList(','function opsCard(')
+        intake=block('function intakePublished(','function decisionText(')
+        env=r"""
+const data=DATA,ns=data.nodes,by=new Map(ns.map(n=>[n.id,n])),entities=data.entities,entityBy=new Map(entities.map(e=>[e.id,e])),semanticRelations=data.ontology.relations,relationBatches=data.ontology.batches,pages=data.pages,receipts=pages.receipts,repoUrl='https://github.com/genesis-agents/insight-tree';
+const kinds={theme:'主干',domain:'领域',branch:'分支'};
+class E{constructor(tag,text,cls){this.tag=tag;this.textContent=text||'';this.className=cls||'';this.children=[];this.attrs={};this.style={};this.disabled=false}append(...xs){this.children.push(...xs)}replaceChildren(...xs){this.children=xs}setAttribute(k,v){this.attrs[k]=v}get childElementCount(){return this.children.length}}
+const el=(tag,text,cls)=>new E(tag,text,cls),opsCard=t=>el('section',t),opsLink=(t,u)=>{const a=el('a',t);a.href=u;return a},linkNode=id=>opsLink(by.get(id)?.title||id,'#node/'+id);
+const all=(e,cls)=>(e.className?.split(' ').includes(cls)?[e]:[]).concat((e.children||[]).flatMap(x=>all(x,cls)));
+let mocked=[],mockResponses=[];async function publicQueue(path){mocked.push(path);return {rows:mockResponses.shift()||[]}}
+""".replace('DATA,ns=',json.dumps(data,ensure_ascii=False)+',ns=',1)
+        test=r"""
+(async()=>{
+if(torontoDay('2026-12-23T00:00:22Z')!=='2026-12-22'||torontoDay('2026-07-02T03:59:00Z')!=='2026-07-01')throw Error('Toronto day boundary or DST');
+const projection=publicationRows(),first=projection.structures.find(x=>x.n.id==='ai-infrastructure'),later=projection.structures.find(x=>x.n.id==='ai-operator-compiler');
+if(!first||first.date!=='2026-12-22'||first.publication.pr!==23)throw Error('main PR #23 provenance');
+if(!later||later.date!=='2026-12-23'||later.publication.pr!==41)throw Error('main PR #41 provenance');
+if(projection.structures.some(x=>x.n.id==='communication'))throw Error('initial structure falsely counted as new');
+if(projection.structures.length<6||new Set(projection.structures.map(x=>x.n.id)).size!==projection.structures.length)throw Error('structure deduplication');
+if(!projection.evidence.some(x=>x.publication?.pr===1))throw Error('historical direct evidence PR not counted');
+if(new Set(projection.relations.map(x=>x.r.id)).size!==projection.relations.length)throw Error('revision duplicate');
+const orig=projection.relations.find(x=>x.r.id==='r-6cbacf3a47745611282f984a');
+if(!orig||orig.publication?.pr!==49)throw Error('revision must stay tied to original batch');
+const recent=recentStructureTree('2026-12-24');
+if(!recent.recent.has(later.n.id)||recent.counts.get('root')<6||!recent.counts.has('ai-infrastructure')||recentStructureTree('2027-01-10').recent.has(later.n.id))throw Error('NEW expiry or ancestor count');
+const card=structureGrowthCard(projection.structures,projection.evidence);
+if(!all(card,'structure-group').length||!all(card,'structure-child').some(x=>x.children[0].children.some(y=>y.href==='#node/ai-operator-compiler'))||!all(card,'structure-track').length)throw Error('missing actual growth graph / branch link');
+const id='future-branch',path='proposals/structure-2026-12-25-fixture.json',n={id,kind:'branch',parent:'ai-compute-memory',title:'Future fixture',checked_date:'2026-12-24',updated_at:'2026-12-24'};
+by.set(id,n);ns.push(n);pages.structures.push({path,agent:'weekly-structure',date:'2026-12-24',nodes:[n]});structurePaths.set(id,path);
+if(publicationRows().structures.find(x=>x.n.id===id).date||recentStructureIds('2026-12-25').has(id)||!pendingPublications().includes(path))throw Error('candidate or authored date counted as publication');
+const real={number:123,merged_at:'2026-12-26T01:00:00Z',merge_commit_sha:'b'.repeat(40),base:{ref:'main',repo:{full_name:'genesis-agents/insight-tree'}},head:{repo:{full_name:'genesis-agents/insight-tree'}}};
+mockResponses=[[{sha:'a'.repeat(40)}],[{...real,merged_at:null},real],[{filename:path,status:'added'}]];
+const pub=await lookupPublication(path);if(pub?.pr!==123||mocked.length!==3)throw Error('future append-only publication lookup');
+publicationIndex.set(path,pub);
+if(!recentStructureIds('2026-12-25').has(id)||publicationRows().structures.find(x=>x.n.id===id).date!=='2026-12-25')throw Error('future automatic badge');
+mockResponses=[[{sha:'a'.repeat(40)}],[real],[{filename:path,status:'modified'}]];
+if(await lookupPublication(path))throw Error('modified file falsely counted as new');
+mockResponses=[[{sha:'a'.repeat(40)}],[{...real,base:{ref:'dev',repo:{full_name:'genesis-agents/insight-tree'}}}]];
+if(await lookupPublication(path))throw Error('non-main PR counted');
+})().catch(e=>{console.error(e);process.exitCode=1});
+"""
+        subprocess.run(['node','-'],input=env+paginator+intake+helpers+test,text=True,check=True,timeout=15)

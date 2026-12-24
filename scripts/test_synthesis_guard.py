@@ -93,6 +93,9 @@ class ResearchFirstPresentationTests(unittest.TestCase):
     def test_research_first_runtime(self):
         from test_ui_scaling import UIScalingTest
         UIScalingTest('test_research_first_synthesis_and_trend_review_runtime').test_research_first_synthesis_and_trend_review_runtime()
+    def test_actual_publication_growth(self):
+        from test_ui_scaling import UIScalingTest
+        UIScalingTest('test_publication_growth_projection').test_publication_growth_projection()
     def test_presentation_contract(self):
         template=(Path(__file__).resolve().parents[1]/'scripts/tree-template.html').read_text()
         synthesis=template.split('function synthesisPage(p){',1)[1].split('function ontologyPage',1)[0]

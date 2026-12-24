@@ -103,7 +103,7 @@ def rebuild():
     syntheses=[{'path':str(p.relative_to(ROOT)),**json.loads(p.read_text(encoding='utf-8'))}
                for p in sorted((ROOT/'synthesis').glob('*.json'))
                if re.fullmatch(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}',p.stem)]
-    pages={'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
+    pages={'publications':json.loads((ROOT/'scripts'/'publication-history.json').read_text(encoding='utf-8')),'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
            'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}
     embedded=json.dumps({**registry,'details':details,'pages':pages},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
