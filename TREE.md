@@ -32,7 +32,10 @@
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
+          - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
+          - [Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离](nodes/e-a98e5b510cb88f397b3170cb.md) · 已核实
           - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
+          - [Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交](nodes/e-21aa1cbcea3487ebf8063488.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究

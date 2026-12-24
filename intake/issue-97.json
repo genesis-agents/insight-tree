@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "issue": 97,
+  "base_sha": "f02c75ae0a3d3b05b4799ecde8d5283057b3fa4c",
+  "agent": "daily-research",
+  "accepted_count": 3,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-21aa1cbcea3487ebf8063488",
+      "event_key": "zayo-flexible-mofn-launch-20261204",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-071a7ad4a0538da550b9400c",
+      "event_key": "ciena-mofn-architecture-technical-note-20260514",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 7,
+        "new_entity_candidates": 6,
+        "relations": 3,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-a98e5b510cb88f397b3170cb",
+      "event_key": "lumen-mofn-managed-backbone-document-20251017",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-21aa1cbcea3487ebf8063488",
+          "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+          "score": 0.467,
+          "title_similarity": 0.377,
+          "shared_entities": [
+            "tech-dci"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "zayo-flexible-mofn-launch-20261204"
+        },
+        {
+          "id": "e-071a7ad4a0538da550b9400c",
+          "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+          "score": 0.365,
+          "title_similarity": 0.304,
+          "shared_entities": [
+            "tech-dci"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ciena-mofn-architecture-technical-note-20260514"
+        }
+      ],
+      "resolved_entities": [
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
