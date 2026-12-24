@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "issue": 122,
+  "base_sha": "e6ee9c36d351903d0bc5564765f528158fa7dbc8",
+  "agent": "entity-review",
+  "accepted_count": 15,
+  "results": [
+    {
+      "record": 0,
+      "name": "Hollow Core Fiber",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-51deb08e9dcc846f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Astera Labs",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-6f41ae374e276746",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Astera Labs Orion",
+      "matched_ids": [],
+      "near_ids": [
+        "org-6f41ae374e276746"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-d569cef4f436fabe",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Digital Realty",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-cd59dba60b48f106",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Digital Realty ServiceFabric MCP",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-8d0983948278c9ba",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Model Context Protocol",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-4e9d1c3edd7305ea",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "AI Private Exchange",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-94b6a23a9112fa86",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Eaton",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-28236bb68000cb95",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Eaton Beam Rubin DSX",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-dccc0118304b5ff0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "O-RAN Alliance",
+      "matched_ids": [],
+      "near_ids": [
+        "org-ai-ran-alliance"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-b652e109ac0596b1",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 10,
+      "name": "O-RAN Release 5",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-3eb75c4cb7d84ed5",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "Akamai Technologies",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-f41035a907b4e131",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "NVIDIA AI Grid",
+      "matched_ids": [],
+      "near_ids": [
+        "org-nvidia"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-35d1ad7b3b05abc0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 13,
+      "name": "Lightmatter",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-832e91e5a273d861",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 14,
+      "name": "Qualcomm Technologies",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-96aee8d677e77aa4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Hollow Core Fiber",
+        "type": "technology",
+        "aliases": [
+          "空芯光纤",
+          "HCF"
+        ],
+        "supports": [
+          {
+            "node_id": "e-88e6d2430e56e5470bc9bb2a",
+            "mention": "空芯光纤",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "文章明确 HCF 空芯光纤技术用于 Azure 实际生产网络。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Astera Labs",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "mention": "Astera Labs",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "官方投资人公告明确 Astera Labs 为半导体互联方案厂商和 Orion 发布者。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Astera Labs Orion",
+        "type": "product",
+        "aliases": [
+          "Orion"
+        ],
+        "supports": [
+          {
+            "node_id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "mention": "Orion",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 Orion 为 compute-agnostic 机架级参考设计。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {
+          "org-6f41ae374e276746": "Astera Labs 是发布厂商，Orion 是该厂商推出的计算无关机架级参考架构产品；不同实体类型，不合并公司与产品。"
+        }
+      },
+      {
+        "name": "Digital Realty",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-fbbb5d399a2eb00eed14edc8",
+            "mention": "Digital Realty",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "官方投资人公告明确其数据中心运营商和 ServiceFabric 发布者身份。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Digital Realty ServiceFabric MCP",
+        "type": "product",
+        "aliases": [
+          "ServiceFabric MCP"
+        ],
+        "supports": [
+          {
+            "node_id": "e-fbbb5d399a2eb00eed14edc8",
+            "mention": "ServiceFabric MCP",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告明确该控制接口产品提供 AI-native programmable controls。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Model Context Protocol",
+        "type": "standard",
+        "aliases": [
+          "MCP"
+        ],
+        "supports": [
+          {
+            "node_id": "e-fbbb5d399a2eb00eed14edc8",
+            "mention": "MCP",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告说明 Model Context Protocol 作为 Agent 与基础设施的标准化接口。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "AI Private Exchange",
+        "type": "technology",
+        "aliases": [
+          "AIPx"
+        ],
+        "supports": [
+          {
+            "node_id": "e-fbbb5d399a2eb00eed14edc8",
+            "mention": "AIPx",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 AIPx 是该控制面的底层架构与私有互联机制。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Eaton",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-57e1be1d2632667eb37ac04b",
+            "mention": "Eaton",
+            "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Eaton 官方公告明确其电力管理企业和 Beam 方案发布主体。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Eaton Beam Rubin DSX",
+        "type": "product",
+        "aliases": [
+          "Beam Rubin DSX"
+        ],
+        "supports": [
+          {
+            "node_id": "e-57e1be1d2632667eb37ac04b",
+            "mention": "Beam Rubin DSX",
+            "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "官方发布定义为从网侧供电到芯片冷却的模块化解决方案。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "O-RAN Alliance",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-09dca9f505e9507929cb97cd",
+            "mention": "O-RAN Alliance",
+            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文为 O-RAN Alliance 官方公告，明确其规范发布及R005工作。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {
+          "org-ai-ran-alliance": "O-RAN Alliance 发布 O-RAN-R005 等开放无线接入网规范；AI-RAN Alliance 是独立产业组织，名称相似但发布主体和规范职责不同。"
+        }
+      },
+      {
+        "name": "O-RAN Release 5",
+        "type": "standard",
+        "aliases": [
+          "R005",
+          "O-RAN-R005"
+        ],
+        "supports": [
+          {
+            "node_id": "e-09dca9f505e9507929cb97cd",
+            "mention": "R005",
+            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原标题明确 Specification Release 5 (O-RAN-R005) 已完成。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Akamai Technologies",
+        "type": "organization",
+        "aliases": [
+          "Akamai"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5a5396b544689ba3370a0018",
+            "mention": "Akamai",
+            "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Akamai 官方发布明确自身全球边缘和推理云平台运营方。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "NVIDIA AI Grid",
+        "type": "technology",
+        "aliases": [
+          "AI Grid"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5a5396b544689ba3370a0018",
+            "mention": "AI Grid",
+            "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 NVIDIA AI Grid 是分布式推理部署参考设计。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {
+          "org-nvidia": "NVIDIA 是半导体及系统厂商；此处 NVIDIA AI Grid 是由该公司提出的分布式推理参考设计，Akamai 采用该参考设计而非等同 NVIDIA 法人。"
+        }
+      },
+      {
+        "name": "Lightmatter",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d7ffd49f5b17128dce3445b5",
+            "mention": "Lightmatter",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "其原始公告明确 Lightmatter 提供 Passage 光子引擎及样片验证。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Qualcomm Technologies",
+        "type": "organization",
+        "aliases": [
+          "Qualcomm"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d7ffd49f5b17128dce3445b5",
+            "mention": "Qualcomm",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确其112G PAM4 SerDes 参与样片集成。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
