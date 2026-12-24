@@ -11,6 +11,7 @@
 - [节点查询索引](registry.json)
 - [生长与证据规范](GROWTH.md)
 - [每日增量日志](daily/)
+- [双循环发现与历史补全](DISCOVERY.md) · [信源雷达](discovery/radar.json) · [发现审计记录](discovery/runs/)；实际覆盖查询 `python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD`。
 - [周期洞察](https://genesis-agents.github.io/insight-tree/tree.html#synthesis) · [规则](SYNTHESIS.md)：每周、每月、每季度动态梳理关键趋势、重点线索与大颗粒机会。
 - [待审议趋势](proposals/)
 - [Agent 工作规则](AGENTS.md)

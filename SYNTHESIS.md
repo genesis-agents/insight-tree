@@ -71,3 +71,6 @@ cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同�
 
 ## Research Ontology 归纳
 按 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 读取统一任务、事件、断言与反馈；以独立 evidence/event 而非断言数或反馈数归纳趋势、重点线索和大颗粒研究机会。区别尚待核验、真实研究进展、已解决反馈与未完成任务；不改正式趋势判断或虚构统计。
+
+## 独立漏检审计（强制，不改变报告契约）
+先按 [DISCOVERY.md](DISCOVERY.md) 做树外独立抽样和历史缺口复核，发布独立 discovery audit run。coverage 字段须区分真实查询样本、漏检样本、未关闭缺口及已入库事实；将未核实线索通过受保护 Agent Upload / Ontology Feedback 入口交给每日或结构 Agent。正式周期判断仍仅锚定 main 已核实证据；不把样本遗漏率或未入库候选当行业总体统计。
