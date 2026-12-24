@@ -85,10 +85,10 @@ prev.onclick();if(body.children[0]!==0||rendered!==24)throw Error('previous page
         source=TEMPLATE
         def block(start,end):
             return source[source.index(start):source.index(end,source.index(start))]
-        funcs=block('function pagedList(','function domainName(')+block('function reviewsPage(','function copyBlock(')+block('function synthesisItem(','function ontologyPage(')
+        funcs=block('function pagedList(','function domainName(')+block('function reviewsPage(','function copyBlock(')+block('function evidenceEventRows(','function ontologyPage(')+block('function mechanism(','function metrics(')
         js=r"""
 class Element{
-  constructor(tag,text,cls){this.tag=tag;this.textContent=text??'';this.className=cls||'';this.children=[];this.attrs={};this.events={};this.value='';this.open=false;this.classList={add:x=>this.className+=' '+x}}
+  constructor(tag,text,cls){this.tag=tag;this.textContent=text??'';this.className=cls||'';this.children=[];this.attrs={};this.events={};this.value='';this.open=false;this.style={setProperty(k,v){this[k]=v}};this.classList={add:x=>this.className+=' '+x}}
   append(...xs){this.children.push(...xs)} replaceChildren(...xs){this.children=[...xs]}
   setAttribute(k,v){this.attrs[k]=v} addEventListener(k,f){this.events[k]=f} focus(){this.focused=true}
   get childElementCount(){return this.children.length}
@@ -96,17 +96,26 @@ class Element{
 const el=(tag,text,cls)=>new Element(tag,text,cls),all=(e,cls)=>(e.className?.split(' ').includes(cls)?[e]:[]).concat((e.children||[]).flatMap(x=>all(x,cls)));
 const strings=e=>[e.textContent,...(e.children||[]).map(strings)].join(' ');
 const item={title:'From isolated state to tiered state',change:'新兴',assessment:'Mechanism',boundary:'Limit',next_check:'Experiment',evidence_ids:['e1','e2'],counter_evidence_ids:[],related_ids:[]};
-const base={cadence:'weekly',title:'Current report',period_start:'2026-12-21',period_end:'2026-12-27',review_date:'2026-12-28',base_sha:'abc',path:'synthesis/current.json',summary:'Main judgment',coverage:'Coverage',comparison:'Comparison',stats:{period_events:2,verified_evidence:4,entities:2,imprecise_event_dates:0},key_trends:[item],major_topics:[],clues:[]};
-const archive=Array.from({length:10000},(_,i)=>({...base,title:'Archive '+i,path:'old'+i,key_trends:[],clues:[item],stats:{...base.stats,period_events:0}}));
+const base={cadence:'weekly',title:'Current report',period_start:'2026-12-21',period_end:'2026-12-27',review_date:'2026-12-28',base_sha:'abc',path:'synthesis/current.json',summary:'Main judgment',coverage:'Coverage',comparison:'Comparison',stats:{period_events:2,verified_evidence:4,entities:2,imprecise_event_dates:0},key_trends:[item],major_topics:[{...item,title:'Cross-domain opportunity'}],clues:[]};
+const archive=Array.from({length:10000},(_,i)=>({...base,title:'Archive '+i,path:'old'+i,key_trends:[],major_topics:[],clues:[item],stats:{...base.stats,period_events:0}}));
 const pages={syntheses:[base,...archive]},repoUrl='https://example.org',selected='root';
 const ns=[{id:'a',kind:'trend',status:'待核实',title:'Technology label',summary:'Scope',tags:[]},{id:'b',kind:'trend',status:'待核实',title:'Other topic',summary:'Scope',tags:[]},{id:'c',kind:'trend',status:'待核实',title:'Unlinked topic',summary:'Scope',tags:[]}];
-const by=new Map(ns.map(n=>[n.id,n]));by.set('e1',{id:'e1',title:'Source A'});by.set('e2',{id:'e2',title:'Source B'});
+const by=new Map(ns.map(n=>[n.id,n]));by.set('e1',{id:'e1',title:'Source A',kind:'evidence',status:'已核实',event_key:'event-a',event_date:'2026-12-22',source_url:'https://example.org/a',visual:{title:'Verified source mechanism',layout:'flow',items:[{title:'Input',description:'Source-supported'},{title:'Output',description:'Source-supported'}],caption:'Bounded source mechanism'}});by.set('e2',{id:'e2',title:'Source B',kind:'evidence',status:'已核实',event_key:'event-b',event_date:'2026-10-01',source_url:'https://example.org/b'});
+by.set('e3',{id:'e3',title:'Duplicate event',kind:'evidence',status:'已核实',event_key:'event-a',event_date:'2026-12-22',source_url:'https://example.org/duplicate'});by.set('e4',{id:'e4',title:'Unknown date',kind:'evidence',status:'已核实',event_key:'event-c',event_date:'2026-02-30',source_url:'https://example.org/c'});by.set('e5',{id:'e5',title:'Later event',kind:'evidence',status:'已核实',event_key:'event-d',event_date:'2026-12-29',source_url:'https://example.org/d'});
+by.set('network',{id:'network',kind:'domain',title:'Network'});by.set('optical',{id:'optical',kind:'domain',title:'Optical'});const globalDomainOf=new Map([['a','network'],['b','network'],['c','optical'],['e1','network'],['e2','optical'],['e3','network'],['e4','optical'],['e5','network']]);
 const semanticAdj=new Map(),data={ontology:{review_queue:[{id:'a',state:'review_existing',related_verified_events:2,candidate_evidence:[{id:'e1'}]},{id:'b',state:'review_existing',related_verified_events:7,candidate_evidence:[{id:'e2'}]},{id:'c',state:'research_gap',related_verified_events:0,candidate_evidence:[]}]}};
 const domainName=()=> 'Network',nodeRef=n=>el('a',n.title),linkNode=id=>nodeRef(by.get(id)),opsLink=(t)=>el('a',t),semanticTraceLink=()=>el('a','trace');
 let queueCalls=0;function renderReviewQueue(){queueCalls++}function structureHistory(){return el('section','Structure')}
 """ + funcs + r"""
 const s=el('div');synthesisPage(s);
-if(all(s,'query-hit').length!==0||all(s,'insight-item').length!==1||!strings(all(s,'insight-hero')[0]).includes('Current report'))throw Error('default must show selected research, not archive');
+if(all(s,'query-hit').length!==0||all(s,'insight-item').length!==2||!strings(all(s,'insight-hero')[0]).includes('Current report'))throw Error('default must show selected research, not archive');
+const matrices=all(s,'evidence-chart');if(matrices.length!==2)throw Error('selected report must render both evidence matrices');
+const cells=all(matrices[0],'matrix-cell');if(cells.map(x=>x.textContent).join(',')!=='1,1,0,0,0')throw Error('historical vs current period counts incorrect');
+cells[1].onclick();const detail=all(matrices[0],'matrix-detail')[0];if(detail.hidden||!strings(detail).includes('Source A')||strings(detail).includes('Source B'))throw Error('matrix drilldown does not match selected event');
+if(!all(s,'source-mechanism').length||!strings(all(s,'source-mechanism')[0]).includes('Verified source mechanism'))throw Error('source-backed visual not reused');
+if(all(matrices[1],'matrix-cell').map(x=>x.textContent).join(',')!=='1,1')throw Error('cross-domain counts incorrect');
+const special=periodEvidenceChart(base,[{...item,evidence_ids:['e1','e2','e3','e4','e5'],counter_evidence_ids:[]}],'Edge dates');
+if(all(special,'matrix-cell').map(x=>x.textContent).join(',')!=='1,1,1,1,0')throw Error('duplicates or invalid/late dates counted incorrectly');
 const arc=all(s,'insight-archive')[0];arc.open=true;arc.events.toggle();
 if(all(s,'query-hit').length!==5)throw Error('archive is not bounded');
 all(s,'query-hit')[1].onclick();
@@ -116,7 +125,10 @@ audit.open=true;audit.events.toggle();if(!strings(audit).includes('原始报告'
 const r=el('div');reviewsPage(r);
 if(queueCalls!==0||all(r,'insight-item').length!==1||!strings(all(r,'review-judgments')[0]).includes('0 项正式核实趋势'))throw Error('review confuses formal trends and research judgments');
 const topics=all(r,'review-topic');if(topics.length!==2||!strings(topics[0]).includes('Other topic'))throw Error('evidence priority or filtering failed');
+const domainBars=all(r,'review-domain-segment');if(domainBars.length!==2||!domainBars.some(x=>String(x.attrs['aria-label']).includes('Optical：缺直接证据 1')))throw Error('domain-stage chart has wrong distribution');
 const ref=all(topics[0],'insight-ref')[0];if(ref.childElementCount!==1)throw Error('evidence eagerly rendered');
 ref.open=true;ref.events.toggle();if(!strings(ref).includes('Source B'))throw Error('evidence links not available');
+domainBars.find(x=>String(x.attrs['aria-label']).includes('Optical')).onclick();
+if(all(r,'review-topic').length!==1||!strings(all(r,'review-topic')[0]).includes('Unlinked topic'))throw Error('clicking chart did not filter exact domain and stage');
 """
         subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
