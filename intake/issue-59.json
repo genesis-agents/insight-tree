@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "issue": 59,
+  "base_sha": "960d59773ace2fa7c86d53f5bb8c0078fe20fad2",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-9a5685a750a3733ac422f1a5",
+      "event_key": "cloudflare-tepd-disaggregation-production-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-738e22f0acab814c",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-kvdn",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-d541cd30592eaed7e483cabd",
+      "event_key": "intel-gpu-d270-qwen4-inference-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 4,
+        "relations": 3,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
