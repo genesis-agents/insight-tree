@@ -44,6 +44,12 @@
 /* Researcher-first synthesis and trend review: the conclusion, not the catalog. */
 .insight-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 12px}.insight-toolbar h2,.insight-toolbar h3{margin:0}.insight-toolbar h2{font-size:24px;line-height:1.3}.insight-archive{position:relative;z-index:4}.insight-archive>summary{list-style:none;cursor:pointer;border:1px solid #c5d8e7;border-radius:7px;background:#fff;color:var(--blue);padding:7px 12px;font-weight:650;font-size:13px}.insight-archive>summary::-webkit-details-marker{display:none}.insight-archive>summary::after{content:' ▾';margin-left:6px}.insight-archive[open]>summary::after{content:' ▴'}.insight-archive-panel{position:absolute;right:0;top:calc(100% + 6px);width:min(540px,calc(100vw - 40px));background:#fff;border:1px solid #c5d8e7;border-radius:9px;padding:12px;box-shadow:0 10px 28px #18304724}.insight-archive-title{display:flex;flex-direction:column;gap:3px;min-width:0}.insight-archive-title small{font-size:12px;color:var(--muted)}.insight-archive .query-hit[aria-pressed=true]{background:#e5f0fa}.insight-hero{background:#fff;border:1px solid var(--line);border-left:4px solid #3476af;border-radius:8px;padding:14px 20px;margin:0 0 15px}.insight-meta{display:flex;gap:9px;flex-wrap:wrap;font-size:12px;color:#516b7d;align-items:center}.insight-meta span+span::before{content:'·';margin-right:8px;color:#9aacb9}.insight-hero h3{font-size:21px;line-height:1.4;margin:5px 0 7px;overflow-wrap:anywhere}.insight-summary{margin:0;font-size:15px;line-height:1.65;overflow-wrap:anywhere}.insight-grid{grid-template-columns:minmax(0,1.23fr) minmax(0,1fr);gap:14px}.insight-grid-single{grid-template-columns:1fr}.insight-grid-single>div:empty{display:none}.insight-notice{background:#fff9ec;border:1px solid #e8dabc;border-radius:6px;padding:8px 12px;color:#775522;margin:8px 0 14px}.insight-item{padding:11px 0;border-top:1px solid var(--line);min-width:0;overflow-wrap:anywhere}.insight-item:first-child{border-top:0;padding-top:0}.insight-item-head{display:flex;align-items:start;justify-content:space-between;gap:8px}.insight-item-head h4{margin:0;font-size:16px;line-height:1.45;color:#194e7e}.insight-item-head .badge{flex:none}.insight-item p{margin:7px 0}.insight-item .insight-boundary{color:#657889;font-size:12px;border-left:2px solid #d8cbb1;padding-left:8px}.insight-item .insight-next{font-weight:550;font-size:13px}.insight-ref{margin:7px 0 0;color:var(--blue);font-size:12px}.insight-ref summary{cursor:pointer;font-weight:600}.insight-audit{margin:8px 0 14px}.insight-audit .ops-stats{margin-top:12px}.insight-audit .ops-action{margin:0 7px 7px 0}.review-judgment-grid,.review-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.review-judgment-grid .insight-item,.review-topic{border:1px solid var(--line);border-radius:7px;padding:12px 14px;background:#fff;min-width:0}.review-judgment-grid .insight-item:first-child{padding-top:12px;border-top:1px solid var(--line)}.review-judgments .ops-actions{margin-top:12px}.review-counts{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 12px}.review-counts span{background:#edf4fa;border-radius:5px;padding:5px 9px;color:#41637b;font-size:12px}.review-topic h4{font-size:15px;margin:4px 0;color:var(--blue)}.review-topic p{margin:4px 0}.review-topic .link{display:inline}.review-topic .insight-ref{border-top:1px solid #edf1f5;padding-top:5px}
 @media(max-width:800px){.insight-grid,.review-topic-grid,.review-judgment-grid{grid-template-columns:1fr}.insight-toolbar h2{font-size:21px}.insight-hero{padding:12px 14px}.insight-hero h3{font-size:18px}.insight-summary{font-size:14px}.insight-archive-panel{width:min(430px,calc(100vw - 22px))}.insight-archive{position:static}.insight-toolbar{position:relative}.insight-archive-panel{top:100%;right:0}}
+
+.insight-chart-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}.insight-chart-single{grid-template-columns:1fr}.evidence-chart{padding:12px 14px;margin-bottom:14px;min-width:0}.evidence-chart h3{margin:0 0 4px;font-size:15px}.evidence-chart>.tiny{margin:0 0 8px;font-size:11px;line-height:1.45}.matrix-holder{min-width:0}.matrix-row{--cols:5;display:grid;grid-template-columns:minmax(0,1.9fr) repeat(var(--cols),minmax(0,1fr));align-items:stretch;gap:4px;margin:4px 0;font-size:12px}.matrix-row .matrix-label{align-self:center;font-size:12px;line-height:1.4;font-weight:600;overflow-wrap:anywhere}.matrix-header{align-items:end;color:#526d80;font-size:11px;font-weight:650;text-align:center;line-height:1.3}.matrix-header span:first-child{text-align:left}.matrix-header span{overflow-wrap:anywhere}.matrix-cell{--viz-fill:#bdd8ea;--strength:0%;border:1px solid #d9e5ec;border-radius:5px;min-height:33px;min-width:0;padding:4px 2px;background:linear-gradient(90deg,var(--viz-fill) 0 var(--strength),#f6f9fb var(--strength) 100%);color:#183047;font:700 14px/1.2 system-ui,sans-serif;cursor:pointer;font-variant-numeric:tabular-nums}.matrix-green{--viz-fill:#9fd9c0}.matrix-warm{--viz-fill:#edc98c}.matrix-neutral{--viz-fill:#cbd4dd}.matrix-purple{--viz-fill:#d4c7ea}.matrix-teal{--viz-fill:#a7d6d2}.matrix-cell:disabled{color:#a4b4c0;cursor:default;background:#f7f9fa}.matrix-cell[aria-pressed=true],.matrix-cell:focus-visible{outline:2px solid #245f93;outline-offset:1px}.matrix-cell:not(:disabled):hover{border-color:#5083aa}.matrix-detail{padding:10px;margin:9px 0 0;background:#f4f8fb;border:1px solid #d1e0ea;border-radius:7px}.matrix-detail h4{margin:0;overflow-wrap:anywhere}.chart-source{padding:5px 0;border-bottom:1px solid #dce6ec}.chart-source .ops-action{margin-left:7px}.review-judgments>.evidence-chart{margin:10px 0 12px;background:#f8fbfc;box-shadow:none}.review-domain-chart{background:#f7fafc;border:1px solid var(--line);border-radius:8px;margin:8px 0 12px;padding:12px 14px}.review-domain-chart h4{margin:0 0 8px}.review-domain-legend{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}.review-domain-legend span{padding:3px 6px;border-radius:4px;font-size:11px;font-weight:650}.review-domain-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.8fr) 26px;align-items:center;gap:8px;margin:6px 0;font-size:12px}.review-domain-row .matrix-label{font-weight:600;overflow-wrap:anywhere;line-height:1.35}.review-domain-row strong{text-align:right}.review-domain-track{display:flex;background:#e8eef2;min-height:26px;border-radius:4px;overflow:hidden;align-items:stretch}.review-domain-segment{min-width:0;flex-grow:0;flex-shrink:0;overflow:hidden;padding:0;cursor:pointer;border:0;color:#183047;font:700 12px/1 system-ui,sans-serif;border-radius:0}.review-domain-segment:focus-visible{outline:2px solid #245f93;outline-offset:-3px}.review-bar-candidate{background:#b8dbef;color:#174975}.review-bar-gap{background:#eed0a0;color:#765218}.review-bar-supported{background:#dacbed;color:#5b407d}.review-bar-approved{background:#b2dfc3;color:#24623c}
+@media(max-width:800px){.insight-chart-grid{grid-template-columns:1fr}.evidence-chart{padding:10px}.matrix-row{grid-template-columns:minmax(0,1.65fr) repeat(var(--cols),minmax(0,1fr));gap:3px}.matrix-label{font-size:11px}.matrix-header{font-size:10px}.review-domain-chart{padding:10px}.review-domain-row{grid-template-columns:minmax(0,1fr) minmax(0,2fr) 20px}}
+
+.source-mechanisms{padding:12px 14px}.source-mechanisms h3{font-size:16px;margin:0 0 10px}.source-mechanism-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.source-mechanism{padding:10px 12px;border:1px solid var(--line);border-radius:7px;min-width:0;overflow-wrap:anywhere}.source-mechanism .insight-meta{font-size:11px;margin-bottom:4px}.source-mechanism>.link{font-weight:650;line-height:1.4;margin:5px 0}.source-mechanism .visual{margin:8px 0;padding:10px}.source-mechanism .visual h3{font-size:14px;margin:0 0 7px}.source-mechanism .visualitems.flow{gap:0;align-items:stretch}.source-mechanism .visualitem{padding:8px}.source-mechanism .visualitem h4{font-size:12px;line-height:1.35}.source-mechanism .visualitem p{font-size:11px;line-height:1.5}.source-mechanism .visual .caption{margin:7px 0 0}.source-mechanism .arrow{min-width:16px;font-size:16px}
+@media(max-width:1000px){.source-mechanism-grid{grid-template-columns:1fr}.source-mechanism .visualitems.flow{gap:6px}}
 </style></head><body>
 <header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#ontology" data-ops="#ontology">科研本体</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
 <div class="shell" id="mainShell"><section class="panel"><div class="viewbar"><button id="treeMode" aria-pressed="true">树视图</button><button id="graphMode" aria-pressed="false">实体图谱</button><button id="globalMode" aria-pressed="false">全局图谱</button></div><div class="bar" id="sidebarbar"><input id="search" placeholder="搜索技术、实体、信源…" aria-label="搜索洞察"><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>待研究</option></select><button id="expand">展开</button><button id="collapse">收起</button></div><div id="tree"></div></section><section class="panel detail" id="detail"></section></div>
@@ -499,21 +505,23 @@ function reviewsPage(p){
   const head=el('div',undefined,'insight-toolbar');head.append(el('h3','关键趋势研判'),el('span',approved.length+' 项正式核实趋势 · '+(latest?.key_trends.length||0)+' 项周期研究判断','insight-meta'));judgments.append(head);
   if(latest){
     judgments.append(el('p','来源：'+latest.period_start+' — '+latest.period_end+' 的'+({baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报'}[latest.cadence]||latest.cadence)+' · 研究判断，非已核实趋势。','tiny'));
+    judgments.append(periodEvidenceChart(latest,latest.key_trends,'关键趋势 · 证据时间分布'));
     const body=el('div');judgments.append(body);const rows=pagedList(body,latest.key_trends,synthesisItem,{size:6});rows.className='review-judgment-grid';
     const links=el('div',undefined,'ops-actions');links.append(opsLink('查看对应报告 ↗',repoUrl+'/blob/main/'+latest.path),opsLink('浏览周期洞察','#synthesis'));judgments.append(links)
   }else judgments.append(el('p','尚无达到周期归纳门槛的趋势判断。','insight-notice'));
   if(approved.length){const approvedBox=el('section');approvedBox.append(el('h4','正式核实趋势'));pagedList(approvedBox,approved,nodeRef,{size:6});judgments.append(approvedBox)}
   p.append(judgments);
-  const agenda=opsCard('研究议题库 · '+trends.length),bar=el('div',undefined,'review-counts');bar.append(el('span',existing.length+' 项有候选证据待核查'),el('span',gaps.length+' 项缺少直接证据'),el('span',reviewed.length+' 项有显式支撑待审议'));
-  agenda.append(bar);
+  const agenda=opsCard('研究议题库 · '+trends.length);
   const filters=el('div',undefined,'ops-filters'),stage=opsSelect('按证据审核阶段筛选',[['all','全部研究议题'],['review_existing','有候选证据待核查'],['research_gap','缺少直接证据'],['supported','有显式支撑待审议'],['approved','已核实趋势']]),d=el('input'),q=el('input'),results=el('div');
-  stage.value=existing.length?'review_existing':'all';d.type=q.type='search';d.placeholder='搜索领域';d.setAttribute('aria-label','按研究领域筛选');q.placeholder='搜索议题或技术';q.setAttribute('aria-label','搜索研究议题');filters.append(stage,d,q);agenda.append(filters,results);
+  let exactDomain=null;stage.value=existing.length?'review_existing':'all';d.type=q.type='search';d.placeholder='搜索领域';d.setAttribute('aria-label','按研究领域筛选');q.placeholder='搜索议题或技术';q.setAttribute('aria-label','搜索研究议题');filters.append(stage,d,q);
   const supportedIds=new Set(reviewed.map(n=>n.id));
   const state=n=>approvedIds.has(n.id)?'approved':supportedIds.has(n.id)?'supported':queueBy.get(n.id)?.state||'research_gap';
   const labels={review_existing:'候选证据待核查',research_gap:'待补直接证据',supported:'支撑待审议',approved:'已核实趋势'};
+  const chart=reviewDomainChart(trends,state,(domain,selectedStage)=>{exactDomain=domain.id;d.value=domain.label;stage.value=selectedStage;q.value='';refresh();results.scrollIntoView?.({block:'nearest'})});
+  agenda.append(chart,filters,results);
   function refresh(){
     results.replaceChildren();const query=q.value.trim().toLowerCase(),dom=d.value.trim().toLowerCase();
-    const items=trends.filter(n=>(stage.value==='all'||state(n)===stage.value)&&(!dom||domainName(n.id).toLowerCase().includes(dom))&&(!query||[n.title,n.summary,...(n.tags||[])].join(' ').toLowerCase().includes(query))).sort((a,b)=>(queueBy.get(b.id)?.related_verified_events||0)-(queueBy.get(a.id)?.related_verified_events||0)||domainName(a.id).localeCompare(domainName(b.id),'zh')||a.id.localeCompare(b.id));
+    const items=trends.filter(n=>(stage.value==='all'||state(n)===stage.value)&&(exactDomain?researchDomain(n).id===exactDomain:!dom||domainName(n.id).toLowerCase().includes(dom))&&(!query||[n.title,n.summary,...(n.tags||[])].join(' ').toLowerCase().includes(query))).sort((a,b)=>(queueBy.get(b.id)?.related_verified_events||0)-(queueBy.get(a.id)?.related_verified_events||0)||domainName(a.id).localeCompare(domainName(b.id),'zh')||a.id.localeCompare(b.id));
     results.append(el('p',items.length+' 项匹配 · 按候选独立事件数优先核查','tiny'));
     const body=pagedList(results,items,n=>{
       const row=el('article',undefined,'review-topic'),h=el('h4'),qr=queueBy.get(n.id),current=state(n),meta=el('div',undefined,'insight-meta');
@@ -523,7 +531,7 @@ function reviewsPage(p){
       details.addEventListener('toggle',()=>{if(!details.open||details.childElementCount>1)return;const ev=qr?.candidate_evidence||[];if(ev.length)pagedList(details,ev,e=>by.has(e.id)?nodeRef(by.get(e.id)):el('p',e.title||e.id),{size:6});else details.append(el('p','无待核查导航证据记录。','tiny'));details.append(semanticTraceLink(n.id))});row.append(details);return row
     },{size:8,empty:'没有符合筛选条件的研究议题。'});body.className='review-topic-grid'
   }
-  d.oninput=stage.onchange=q.oninput=refresh;refresh();p.append(agenda);
+  d.oninput=()=>{exactDomain=null;refresh()};stage.onchange=q.oninput=refresh;refresh();p.append(agenda);
   const audit=el('details',undefined,'panel ops-block insight-audit'),auditSummary=el('summary','结构演进、实时审核队列与规则');audit.append(auditSummary);
   audit.addEventListener('toggle',()=>{if(!audit.open||audit.childElementCount>1)return;
     const [grid,left,right]=opsGrid(),pending=opsCard('实时审核队列'),rules=opsCard('趋势与结构变更规则');
@@ -549,6 +557,111 @@ function agentsPage(p){
   const actions=el('div',undefined,'ops-actions');actions.append(opsLink('打开 GitHub 提交入口 ↗',repoUrl+'/issues/new',true),opsLink('完整 API 文档 ↗',repoUrl+'/blob/main/AGENT_API.md'),opsLink('JSON Schema ↗',repoUrl+'/blob/main/api/submission.schema.json'),opsLink('去重规范 ↗',repoUrl+'/blob/main/DEDUP.md'));api.append(actions);
   const grouped=new Map();for(const r of receipts){if(!grouped.has(r.agent))grouped.set(r.agent,[]);grouped.get(r.agent).push(r)}const agentSearch=el('input'),agentResults=el('div');agentSearch.type='search';agentSearch.placeholder='搜索 Agent';agentSearch.setAttribute('aria-label','搜索 Agent 入库历史');history.append(agentSearch,agentResults);function drawAgents(){agentResults.replaceChildren();pagedList(agentResults,agents.filter(a=>a.toLowerCase().includes(agentSearch.value.trim().toLowerCase())),agent=>{const rs=grouped.get(agent)||[],records=rs.flatMap(r=>(r.results||[]).map(x=>[r,x])),count=new Set(records.map(([r,x])=>intakePublished(r,x)?.id).filter(Boolean)).size,row=el('details',undefined,'queue-row');row.append(el('summary',agent+' · '+rs.length+' 批 · '+count+' 已入库'));row.addEventListener('toggle',()=>{if(row.open&&row.childElementCount===1)pagedList(row,rs,r=>opsLink('Issue #'+r.issue+' ↗',repoUrl+'/issues/'+r.issue),{size:8})});return row;},{size:8});}agentSearch.oninput=drawAgents;drawAgents();history.append(opsLink('查看每日入库回执','#growth'));
   guide.append(el('p','HTTP 201 仅表示 Issue 已创建，不是入库成功。查看 Issue 评论及每日增长中的正式回执；待审记录保留于 Issue。'),el('p','请勿共享 Token、提交内部资料或试图绕过分支保护。语义近邻需要核对独立事件；未知或歧义实体进入审核。','warning'),opsLink('查看待审队列','#reviews'));const ont=opsCard('科研本体 · Agent 知识接口');ont.append(opsStats([[semanticRelations.length,'显式语义关系'],[Object.keys(semanticTypes).length,'关系类型']]));ont.append(el('p','本地只读 MCP 支持检索、获取、缺口、关系溯源、研究事件、断言和任务分页查询。普通证据/实体入队保持独立；新语义关系只走受保护 PR。'));copyBlock(ont,'CLI · 关系溯源','python3 scripts/ontology.py --trace tech-nixl --depth 2');copyBlock(ont,'CLI · 待审队列','python3 scripts/ontology.py --review-queue');copyBlock(ont,'CLI · 研究任务','python3 scripts/research.py tasks --limit 20');ont.append(el('h4','本地索引查询'),el('p','可在最新 main 的本地副本生成 SQLite 只读索引，按页检索、查询关系与任务；可用本地 stdio MCP。此网页仍使用静态快照，不连接数据库服务。','tiny'));copyBlock(ont,'索引构建与检索','python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build\npython3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite search 缓存 --limit 20');ont.append(opsLink('索引、查询限制与迁移规范 ↗',repoUrl+'/blob/main/SCALING.md'));ont.append(opsLink('本体协议 ↗',repoUrl+'/blob/main/ONTOLOGY.md'),opsLink('科研本体','#ontology'));left.append(api,ont);right.append(enrichmentPanel(),entityHistory,history,guide);p.append(grid)
+}
+// Graphical evidence projections: count distinct verified event keys per row,
+// never infer truth, causality or independent replications from anchor counts.
+function evidenceEventRows(ids){
+  const seen=new Map(),unresolved=[];
+  for(const id of ids||[]){
+    const n=by.get(id);
+    if(!n||n.kind!=='evidence'||n.status!=='已核实'||!n.event_key||!n.source_url?.startsWith('https://')){unresolved.push(id);continue}
+    const key=String(n.event_key).normalize('NFKC').trim().toLowerCase();
+    if(!seen.has(key))seen.set(key,n);
+  }
+  return {events:[...seen.values()],unresolved}
+}
+function exactEventDate(s){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return '';
+  const d=new Date(s+'T00:00:00Z');return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===s?s:''
+}
+function periodEvidenceBin(n,report){
+  const day=exactEventDate(n.event_date);
+  return !day?'unknown':day<report.period_start?'before':day>report.period_end?'after':'within'
+}
+function researchDomain(n){
+  const id=globalDomainOf.get(n.id);
+  return {id:id||'unclassified',label:by.get(id)?.title||'其他领域'}
+}
+function chartSource(n){
+  const row=el('div',undefined,'chart-source');
+  row.append(nodeRef(n),el('span','事件日期：'+(n.event_date||'未知'),'tiny'),opsLink('原始来源 ↗',n.source_url));
+  if(n.visual?.items?.length){const d=el('details',undefined,'insight-ref');d.append(el('summary','查看源内技术机制图'));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)mechanism(d,n.visual)});row.append(d)}
+  return row
+}
+function evidenceMatrix(title,entries,columns,note){
+  const card=opsCard(title),holder=el('div',undefined,'matrix-holder'),detail=el('section',undefined,'matrix-detail'),pager=el('div',undefined,'pagebar');
+  card.classList.add('evidence-chart');card.append(el('p',note,'tiny'),holder,pager,detail);detail.hidden=true;detail.setAttribute('aria-live','polite');
+  let colPage=0,active=null,max=1;const colSize=5;for(const r of entries)for(const events of r.groups.values())max=Math.max(max,events.length);
+  const prev=el('button','上一组领域','ops-action'),next=el('button','下一组领域','ops-action'),pageText=el('span');pager.append(prev,pageText,next);pager.hidden=columns.length<=colSize;
+  function draw(){
+    const visible=columns.slice(colPage*colSize,(colPage+1)*colSize);holder.replaceChildren();
+    const names=el('div',undefined,'matrix-row matrix-header');names.style.setProperty('--cols',String(visible.length));names.append(el('span','研究判断'));
+    visible.forEach(c=>names.append(el('span',c.label)));holder.append(names);
+    pagedList(holder,entries,r=>{
+      const row=el('div',undefined,'matrix-row');row.style.setProperty('--cols',String(visible.length));row.append(el('span',r.title,'matrix-label'));
+      visible.forEach(c=>{
+        const events=r.groups.get(c.key)||[],key=r.title+'|'+c.key,b=el('button',String(events.length),'matrix-cell '+(c.tone||'matrix-blue'));
+        b.style.setProperty('--strength',String(events.length/max*100)+'%');b.disabled=!events.length;
+        b.setAttribute('aria-label',r.title+'，'+c.label+'：'+events.length+' 个事件');b.setAttribute('aria-pressed',String(active===key));b.title=r.title+' · '+c.label+' · '+events.length+' 个事件';
+        b.onclick=()=>{
+          if(!events.length)return;active=key;detail.hidden=false;detail.replaceChildren();
+          const h=el('div',undefined,'insight-toolbar'),close=el('button','关闭','ops-action');h.append(el('h4',r.title+' · '+c.label+'（'+events.length+'）'),close);
+          detail.append(h);pagedList(detail,events,chartSource,{size:6});
+          close.onclick=()=>{detail.hidden=true;detail.replaceChildren();active=null;b.setAttribute('aria-pressed','false');b.focus()};
+          holder.querySelectorAll?.('button.matrix-cell[aria-pressed=true]').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true')
+        };row.append(b)
+      });return row
+    },{size:6});
+    prev.disabled=colPage===0;next.disabled=(colPage+1)*colSize>=columns.length;pageText.textContent=(colPage*colSize+1)+'–'+Math.min((colPage+1)*colSize,columns.length)+' / '+columns.length+' 列'
+  }
+  prev.onclick=()=>{if(colPage>0){colPage--;draw()}};next.onclick=()=>{if((colPage+1)*colSize<columns.length){colPage++;draw()}};
+  draw();return card
+}
+function periodEvidenceChart(report,items,title){
+  const columns=[{key:'before',label:'历史',tone:'matrix-blue'},{key:'within',label:'期内',tone:'matrix-green'},{key:'after',label:'期后',tone:'matrix-warm'},{key:'unknown',label:'日期未知',tone:'matrix-neutral'},{key:'counter',label:'已列反证',tone:'matrix-purple'}];
+  let unresolved=0;
+  const rows=items.map(x=>{
+    const groups=new Map(),support=evidenceEventRows(x.evidence_ids),counter=evidenceEventRows(x.counter_evidence_ids);unresolved+=support.unresolved.length+counter.unresolved.length;
+    for(const n of support.events){const bin=periodEvidenceBin(n,report);if(!groups.has(bin))groups.set(bin,[]);groups.get(bin).push(n)}
+    groups.set('counter',counter.events);return {title:x.title,groups}
+  });
+  return evidenceMatrix(title,rows,columns,'每行按不同已核实事件计数；点击有值单元查看原始资料。事件日期来自当前规范节点；期后不计本期，未列反证不代表无反证。'+(unresolved?' 有 '+unresolved+' 项历史引用暂无法解析。':''))
+}
+function opportunityDomainChart(report){
+  const domains=new Map();let unresolved=0;
+  const rows=report.major_topics.map(x=>{
+    const groups=new Map(),support=evidenceEventRows(x.evidence_ids);unresolved+=support.unresolved.length;
+    for(const n of support.events){const d=researchDomain(n);domains.set(d.id,d.label);if(!groups.has(d.id))groups.set(d.id,[]);groups.get(d.id).push(n)}
+    return {title:x.title,groups}
+  });
+  const columns=[...domains].sort((a,b)=>a[1].localeCompare(b[1],'zh')||a[0].localeCompare(b[0])).map(([key,label])=>({key,label,tone:'matrix-teal'}));
+  if(!columns.length)return null;
+  return evidenceMatrix('跨领域研究机会 · 证据矩阵',rows,columns,'按原始证据所属领域、不同事件计数。交叉覆盖仅用于研究机会溯源，不代表因果或合作。'+(unresolved?' 有 '+unresolved+' 项历史引用暂无法解析。':''))
+}
+function reviewDomainChart(trends,state,choose){
+  const groups=new Map(),stages=[['review_existing','有候选证据','review-bar-candidate'],['research_gap','缺直接证据','review-bar-gap'],['supported','有显式支撑待审议','review-bar-supported'],['approved','正式核实','review-bar-approved']];
+  for(const n of trends){
+    const d=researchDomain(n);if(!groups.has(d.id))groups.set(d.id,{...d,total:0,counts:new Map()});const row=groups.get(d.id),s=state(n);row.total++;row.counts.set(s,(row.counts.get(s)||0)+1)
+  }
+  const rows=[...groups.values()].sort((a,b)=>b.total-a.total||a.id.localeCompare(b.id)),max=rows.reduce((m,r)=>Math.max(m,r.total),1),card=el('section',undefined,'review-domain-chart'),legend=el('div',undefined,'review-domain-legend');
+  card.append(el('h4','各领域研究议题 · 审核分布'));
+  for(const [key,label,cls] of stages){const value=rows.reduce((sum,r)=>sum+(r.counts.get(key)||0),0);if(value)legend.append(el('span',label+' '+value,cls))}
+  card.append(legend);
+  pagedList(card,rows,r=>{
+    const row=el('div',undefined,'review-domain-row'),track=el('div',undefined,'review-domain-track');row.append(el('span',r.label,'matrix-label'),track,el('strong',String(r.total)));
+    for(const [key,label,cls] of stages){const count=r.counts.get(key)||0;if(!count)continue;const bar=el('button',count/max>=.08?String(count):'','review-domain-segment '+cls);bar.style.flexBasis=String(count/max*100)+'%';bar.setAttribute('aria-label',r.label+'：'+label+' '+count+' 项，筛选议题');bar.title=r.label+' · '+label+' '+count;bar.onclick=()=>choose(r,key);track.append(bar)}
+    return row
+  },{size:6});return card
+}
+function sourceMechanismGallery(items){
+  const primary=[],rest=[],seen=new Set();
+  for(const item of items){let first=true;for(const n of evidenceEventRows(item.evidence_ids).events){if(!n.visual?.items?.length||seen.has(n.id))continue;seen.add(n.id);(first?primary:rest).push({n,judgment:item.title});first=false}}
+  const entries=[...primary,...rest];if(!entries.length)return null;
+  const c=opsCard('技术机制 · 原始证据图');c.classList.add('source-mechanisms');
+  const list=pagedList(c,entries,({n,judgment})=>{
+    const row=el('article',undefined,'source-mechanism'),context=el('div',undefined,'insight-meta');
+    context.append(el('span',judgment),el('span',n.event_date||'日期未知'));row.append(context,linkNode(n.id));mechanism(row,n.visual);row.append(opsLink('原始来源 ↗',n.source_url));return row
+  },{size:2});list.className='source-mechanism-grid';return c
 }
 function synthesisItem(x){
   const row=el('article',undefined,'insight-item'),head=el('div',undefined,'insight-item-head');
@@ -591,6 +704,13 @@ function synthesisPage(p){
     // The selected report's research conclusions lead. History and audit never precede them.
     const hasTrends=r.key_trends.length,hasMajor=r.major_topics.length,hasClues=r.clues.length;
     if(!hasTrends&&!hasMajor)output.append(el('p','本期没有达到门槛的关键趋势或大颗粒研究机会。'+(hasClues?'以下为待验证研究线索。':''),'insight-notice'));
+    const charts=el('div',undefined,'insight-chart-grid');
+    if(hasTrends||hasClues)charts.append(periodEvidenceChart(r,hasTrends?r.key_trends:r.clues,hasTrends?'关键趋势 · 证据时间分布':'研究线索 · 证据时间分布'));
+    if(hasMajor){const chart=opportunityDomainChart(r);if(chart)charts.append(chart)}
+    if(charts.childElementCount===1)charts.classList.add('insight-chart-single');
+    if(charts.childElementCount)output.append(charts);
+    const mechanisms=sourceMechanismGallery([...r.key_trends,...r.major_topics,...r.clues]);if(mechanisms)output.append(mechanisms);
+    
     const [grid,left,right]=opsGrid();grid.classList.add('insight-grid');
     if(hasTrends)left.append(items('关键趋势 · 研究判断',r.key_trends));
     if(hasMajor)right.append(items('大颗粒研究机会',r.major_topics));
