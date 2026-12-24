@@ -366,7 +366,8 @@
                     "object",
                     "statement",
                     "boundary",
-                    "verification"
+                    "verification",
+                    "semantics"
                   ],
                   "additionalProperties": false,
                   "properties": {
@@ -396,6 +397,79 @@
                       "type": "string",
                       "minLength": 25,
                       "maxLength": 2000
+                    },
+                    "semantics": {
+                      "type": "object",
+                      "required": [
+                        "subject_role",
+                        "object_role",
+                        "mode",
+                        "source_locator",
+                        "predicate_reason"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "subject_role": {
+                          "enum": [
+                            "organization",
+                            "developer",
+                            "research_contributor",
+                            "software",
+                            "compute_platform",
+                            "hardware",
+                            "technical_mechanism",
+                            "information_state",
+                            "standard",
+                            "product",
+                            "research_artifact",
+                            "evaluation_target",
+                            "evidence",
+                            "claim"
+                          ]
+                        },
+                        "object_role": {
+                          "enum": [
+                            "organization",
+                            "developer",
+                            "research_contributor",
+                            "software",
+                            "compute_platform",
+                            "hardware",
+                            "technical_mechanism",
+                            "information_state",
+                            "standard",
+                            "product",
+                            "research_artifact",
+                            "evaluation_target",
+                            "evidence",
+                            "claim"
+                          ]
+                        },
+                        "mode": {
+                          "enum": [
+                            "development",
+                            "research_prototype",
+                            "documented_operation",
+                            "experiment",
+                            "production",
+                            "publication",
+                            "standardization",
+                            "planned",
+                            "patent",
+                            "research_judgment"
+                          ]
+                        },
+                        "source_locator": {
+                          "type": "string",
+                          "minLength": 8,
+                          "maxLength": 350
+                        },
+                        "predicate_reason": {
+                          "type": "string",
+                          "minLength": 25,
+                          "maxLength": 1200
+                        }
+                      }
                     }
                   }
                 }

@@ -6,7 +6,7 @@ source. An independent Agent must read the primary source before approval.
 import hashlib, json, re
 from pathlib import Path
 from dedup import alias_match, normalize, compact
-from ontology import relation_id, current_relation_id
+from ontology import relation_id, current_relation_id, validate_semantics
 
 TYPES={'organization':'org','technology':'tech','concept':'concept','product':'product','project':'project','standard':'standard'}
 KEY=re.compile(r'[a-z][a-z0-9_-]{0,79}\Z')
@@ -80,11 +80,13 @@ def validate(n, entities, rows, types, *, fresh=True):
                 require(not conflicts,'candidate collides with registered entity/alias; canonical ID or identity review required')
     seen=set()
     for r in rs:
-        require(isinstance(r,dict) and set(r)=={'subject','predicate','object','statement','boundary','verification'},'invalid relation candidate fields')
+        fields={'subject','predicate','object','statement','boundary','verification'}
+        require(isinstance(r,dict) and set(r) in ((fields|{'semantics'},) if fresh else (fields,fields|{'semantics'})),'new relation candidate requires semantic contract')
         s,p,o=(r[k] for k in ('subject','predicate','object'))
         require(all(isinstance(x,str) for x in (s,p,o)) and s in keys and o in keys and s!=o and KEY.fullmatch(p) and (s,p,o) not in seen,'unknown/self/duplicate relation candidate')
         seen.add((s,p,o))
         if p in types:require(kinds[s] in types[p]['from'] and kinds[o] in types[p]['to'],'candidate relation domain/range mismatch')
+        if 'semantics' in r:validate_semantics(r['semantics'],p,types,kinds[s],kinds[o])
         for k in ('statement','boundary','verification'):prose(r[k],k,8 if k!='verification' else 25)
     seen=set()
     for r in ts:
@@ -125,7 +127,7 @@ def queue(nodes, entities, ontology):
             s,o=mapped.get(r['subject']),mapped.get(r['object']); p=r['predicate']
             i=current_relation_id(relation_id(s,p,o),ontology) if s and o else None
             if i in relations and n['id'] in relations[i]['evidence_ids']:continue
-            state=('entity_pending' if not s or not o else 'type_review' if p not in types else 'existing_relation_review' if i in relations else 'manual_review' if types[p]['level']!='source_documented' else 'ready')
+            state=('entity_pending' if not s or not o else 'type_review' if p not in types else 'existing_relation_review' if i in relations else 'manual_review' if types[p]['level']!='source_documented' else 'ready' if 'semantics' in r else 'precision_review')
             rels.append({**r,'state':state,'subject_id':s,'object_id':o})
         trends=[]
         for r in m['trend_candidates']:

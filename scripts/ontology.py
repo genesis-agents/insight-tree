@@ -24,6 +24,42 @@ def require(condition, message):
 def relation_id(subject, predicate, obj):
     return "r-" + hashlib.sha256(f"{subject}|{predicate}|{obj}".encode()).hexdigest()[:24]
 
+# Contextual endpoint roles are not inferred from names. They are source-specific
+# and must also be compatible with the canonical endpoint's declared entity type.
+ROLES={
+    "organization":{"organization"}, "developer":{"organization"}, "research_contributor":{"organization"},
+    "software":{"technology","project","product"}, "compute_platform":{"technology","product","concept"},
+    "hardware":{"technology","product","concept"}, "technical_mechanism":{"technology","concept","project","product"},
+    "information_state":{"technology","concept"}, "standard":{"standard","concept","technology"},
+    "product":{"product"}, "research_artifact":{"project","technology","product","concept"},
+    "evaluation_target":{"project","technology","product","concept"}, "evidence":{"evidence"}, "claim":{"trend","question"},
+}
+MODES={"development","research_prototype","documented_operation","experiment","production","publication","standardization","planned","patent","research_judgment"}
+SEMANTICS_FIELDS={"subject_role","object_role","mode","source_locator","predicate_reason"}
+
+def validate_semantics(semantics,predicate,types,subject_type,object_type,evidence_ids=None):
+    """Validate declared roles, modality, source locators and predicate fit.
+    No structural validator independently proves the meaning of an original source.
+    """
+    require(isinstance(semantics,dict) and set(semantics)==SEMANTICS_FIELDS,"missing/invalid semantic contract")
+    sr,orr,mode=(semantics[k] for k in ("subject_role","object_role","mode"))
+    require(all(isinstance(x,str) for x in (sr,orr,mode)) and sr in ROLES and orr in ROLES and mode in MODES,"unknown semantic role or assertion mode")
+    require(subject_type in ROLES[sr] and object_type in ROLES[orr],"semantic role incompatible with canonical entity type")
+    if predicate in types:
+        t=types[predicate]
+        require(sr in t.get("subject_roles",[]) and orr in t.get("object_roles",[]) and mode in t.get("modes",[]),"predicate-role/mode mismatch: use precise predicate or type_review")
+    # A candidate identifies a section of its own source. A published relation
+    # must identify the section of each of its evidence anchors separately.
+    locator=semantics["source_locator"]
+    def located(v):return isinstance(v,str) and 8<=len(v.strip())<=350
+    if evidence_ids is None:
+        require(located(locator),"source locator requires section/page/figure")
+    else:
+        require(isinstance(locator,dict) and set(locator)==set(evidence_ids) and all(located(v) for v in locator.values()),"one source locator required for every evidence anchor")
+    reason=semantics["predicate_reason"]
+    require(isinstance(reason,str) and 25<=len(reason.strip())<=1200,"predicate selection reason required (compare narrower roles)")
+    return True
+
 def validate(types, relations, nodes, entities):
     """Deterministic structural validation; source meaning requires independent Agent review."""
     by = {n["id"]: n for n in nodes}
@@ -33,7 +69,7 @@ def validate(types, relations, nodes, entities):
     seen = set()
     enriched = []
     for r in relations:
-        require(isinstance(r, dict) and set(r) == FIELDS, "invalid relation fields")
+        require(isinstance(r, dict) and set(r) in (FIELDS,FIELDS|{"semantics"}), "invalid relation fields")
         s, p, o = (r[k] for k in ("subject", "predicate", "object"))
         require(all(isinstance(x, str) for x in (s,p,o)), "invalid relation endpoints")
         require(s in scope and o in scope and s != o and p in types, "unknown/self relation endpoint or predicate")
@@ -48,6 +84,9 @@ def validate(types, relations, nodes, entities):
         require(checked.isoformat() == r["checked_date"], "invalid checked_date")
         ids = r["evidence_ids"]
         require(isinstance(ids,list) and 1 <= len(ids) <= 12 and all(isinstance(x,str) for x in ids) and len(set(ids)) == len(ids), "invalid evidence_ids")
+        if "semantics" in r:
+            validate_semantics(r["semantics"],p,types,scope[s],scope[o],ids)
+            require(len(r["verification"].strip())>=25,"structured relation requires detailed independent verification")
         anchors = []
         for i in ids:
             n = by.get(i,{})
@@ -61,7 +100,7 @@ def validate(types, relations, nodes, entities):
             anchors.append({"id":i,"source_url":n["source_url"],"event_date":n.get("event_date") or None})
         if scope[s] == "evidence":
             require(s in ids, "evidence subject must be an anchor")
-        enriched.append({**r,"sources":anchors})
+        enriched.append({**r,"sources":anchors,"semantic_contract":"structured" if "semantics" in r else "legacy_unreviewed"})
     return sorted(enriched,key=lambda r:r["id"])
 
 def apply_revisions(types, records, nodes, entities, batches):
@@ -78,6 +117,7 @@ def apply_revisions(types, records, nodes, entities, batches):
             require(isinstance(prev,str) and prev in active and prev not in superseded,"revision must target a currently active relation")
             reason=item["reason"];require(isinstance(reason,str) and 20<=len(reason.strip())<=2000,"revision reason required")
             prior=active[prev]
+            require("semantics" in replacement,"revision requires structured semantic contract")
             r=validate(types,[replacement],nodes,entities)[0]
             require(r["subject"]==prior["subject"] and r["object"]==prior["object"] and set(r["evidence_ids"])==set(prior["evidence_ids"]),"predicate correction cannot change endpoints or source anchors")
             require(r["predicate"]!=prior["predicate"] and r["claim_level"]==prior["claim_level"] and r["id"] not in active and r["id"] not in superseded,"revision must replace predicate with a distinct valid claim of unchanged level")
@@ -92,10 +132,36 @@ def current_relation_id(identifier, ontology):
     while identifier in mapping:identifier=mapping[identifier]
     return identifier
 
+def apply_confirmations(types,relations,superseded,nodes,entities,batches):
+    """Append a source-level precision attestation without rewriting any fact."""
+    active={r["id"]:r for r in relations}
+    archived={r["previous_id"]:r["original"] for r in superseded}
+    scope={**{n["id"]:n["kind"] for n in nodes},**{e["id"]:e["type"] for e in entities}}
+    seen=set();audit=[]
+    for path,batch in batches:
+        require(set(batch)=={"version","agent","base_sha","checked_date","records"} and batch["version"]==1 and isinstance(batch["agent"],str) and batch["agent"].strip() and isinstance(batch["base_sha"],str) and re.fullmatch(r"[a-f0-9]{40}",batch["base_sha"]) and isinstance(batch["records"],list) and 1<=len(batch["records"])<=15,"invalid precision confirmation batch")
+        checked=date.fromisoformat(batch["checked_date"])
+        require(checked.isoformat()==batch["checked_date"],"invalid confirmation check date")
+        for item in batch["records"]:
+            require(isinstance(item,dict) and set(item)=={"relation_id","semantics","verification"},"invalid confirmation item")
+            i=item["relation_id"];r=active.get(i) or archived.get(i)
+            require(isinstance(i,str) and i not in seen and r and r.get("semantic_contract")=="legacy_unreviewed" and r["claim_level"]=="source_documented","confirmation requires unreviewed source-documented relation")
+            require(checked>=date.fromisoformat(r["checked_date"]),"confirmation predates relation")
+            require(isinstance(item["verification"],str) and 25<=len(item["verification"].strip())<=2000,"confirmation requires independent source verification")
+            validate_semantics(item["semantics"],r["predicate"],types,scope[r["subject"]],scope[r["object"]],r["evidence_ids"])
+            record={**item,"checked_date":batch["checked_date"],"agent":batch["agent"],"path":path}
+            seen.add(i);audit.append(record)
+            if i in active:
+                active[i]={**r,"semantics":item["semantics"],"semantic_contract":"structured","precision_confirmation":{"checked_date":batch["checked_date"],"verification":item["verification"],"path":path,"agent":batch["agent"]}}
+    return sorted(active.values(),key=lambda r:r["id"]),audit
+
 def build(root, nodes, entities):
     source = load(root/"ontology/relation-types.json")
     require(source.get("version")==1 and isinstance(source.get("types"),dict), "invalid ontology types")
     types = source["types"]
+    for name,t in types.items():
+        require(all(isinstance(t.get(k),list) and t[k] for k in ("subject_roles","object_roles","modes")) and set(t["subject_roles"])<=ROLES.keys() and set(t["object_roles"])<=ROLES.keys() and set(t["modes"])<=MODES,"incomplete predicate semantic contract "+name)
+        require(all(isinstance(t.get(k),str) and t[k].strip() for k in ("definition","excludes")),"missing predicate definition/exclusions "+name)
     records = []
     batches = []
     for path in sorted((root/"ontology/relations").glob("*.json")):
@@ -106,10 +172,13 @@ def build(root, nodes, entities):
         batches.append({"path":str(path.relative_to(root)),"agent":batch["agent"],"checked_date":max(r["checked_date"] for r in batch["records"]),"relation_ids":[r["id"] for r in batch["records"]]})
     revisions=[(str(path.relative_to(root)),load(path)) for path in sorted((root/"ontology/revisions").glob("*.json"))]
     relations,superseded=apply_revisions(types,records,nodes,entities,revisions)
-    out={"version":1,"relation_types":types,"relations":relations,"batches":batches}
+    confirmations=[(str(path.relative_to(root)),load(path)) for path in sorted((root/"ontology/confirmations").glob("*.json"))]
+    relations,confirmed=apply_confirmations(types,relations,superseded,nodes,entities,confirmations)
+    out={"version":1,"relation_types":types,"relations":relations,"batches":batches,"precision_confirmations":confirmed}
     if superseded:
         out["superseded"]=superseded
         for b in batches:b["relation_ids"]=[current_relation_id(i,out) for i in b["relation_ids"]]
+    out["precision_queue"]=[{"id":r["id"],"state":"legacy_unreviewed","predicate":r["predicate"],"evidence_ids":r["evidence_ids"]} for r in relations if r["semantic_contract"]=="legacy_unreviewed"]
     return out
 
 def additive_paths(changes):
@@ -127,13 +196,23 @@ def guard_ci(root):
     """Existing required quality calls rebuild; relation PRs additionally enforce a fresh, additive diff."""
     if os.environ.get("GITHUB_ACTIONS")!="true":return
     branch=os.environ.get("GITHUB_REF_NAME","")
-    if not branch.startswith(("ontology/relations-","ontology/precision-")):return
+    if not branch.startswith(("ontology/relations-","ontology/precision-","ontology/confirm-")):return
     def git(*args):
         return subprocess.check_output(["git","-C",str(root),*args],text=True).strip()
     subprocess.run(["git","-C",str(root),"fetch","--no-tags","origin","main:refs/remotes/origin/main"],check=True)
     base=git("rev-parse","origin/main")
     require(git("merge-base","HEAD","origin/main")==base,"stale relation PR")
     changes=[tuple(line.split("\t")) for line in git("diff","--no-renames","--name-status","origin/main","HEAD").splitlines()]
+    if branch.startswith("ontology/confirm-"):
+        added=[p for st,p in changes if st=="A" and re.fullmatch(r"ontology/confirmations/[a-z0-9_-]+\.json",p)]
+        require(len(added)==1 and all((st=="A" and p==added[0]) or (st=="M" and p in {"registry.json","tree.html"}) for st,p in changes),"confirmation PR must be pure additive")
+        batch=load(root/added[0])
+        require(batch.get("base_sha")==base,"stale confirmation base")
+        # New confirmations must target active legacy relations on main, not retired IDs.
+        prior=json.loads(git("show",base+":registry.json"))["ontology"]
+        active={r["id"] for r in prior["relations"] if r.get("semantic_contract")=="legacy_unreviewed" and r["claim_level"]=="source_documented"}
+        require(all(r.get("relation_id") in active for r in batch["records"]),"confirmation needs active legacy source-documented relation")
+        return
     if branch.startswith("ontology/precision-"):
         paths=[p for st,p in changes if st=="A" and re.fullmatch(r"ontology/revisions/[a-z0-9_-]+\.json",p)]
         require(len(paths)==1 and load(root/paths[0]).get("base_sha")==base,"precision review requires fresh revision batch")
@@ -143,6 +222,7 @@ def guard_ci(root):
     batch=load(root/path)
     require(batch.get("base_sha")==base,"relation batch base SHA mismatch")
     require(all(r.get("claim_level")=="source_documented" for r in batch.get("records",[])),"research judgment requires separate manual-review PR")
+    require(all("semantics" in r for r in batch.get("records",[])),"new relations require structured semantic contracts")
 
 def gaps(registry):
     nodes, entities = registry["nodes"],registry["entities"]

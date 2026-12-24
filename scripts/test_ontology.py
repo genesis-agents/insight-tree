@@ -2,7 +2,7 @@ import json
 import unittest
 from copy import deepcopy
 from pathlib import Path
-from ontology import validate, relation_id, gaps, retrieve, additive_paths, call_tool, trace, review_queue, health, apply_revisions, current_relation_id
+from ontology import validate, relation_id, gaps, retrieve, additive_paths, call_tool, trace, review_queue, health, apply_revisions, current_relation_id, validate_semantics, apply_confirmations
 
 ROOT=Path(__file__).resolve().parents[1]
 REG=json.loads((ROOT/"registry.json").read_text())
@@ -108,5 +108,30 @@ class OntologyTest(unittest.TestCase):
         wrong=deepcopy(good)
         wrong["records"][0]["replacement"]["subject"]="org-240389f4b730bad4"
         with self.assertRaises(ValueError):apply_revisions(TYPES,[raw],N,E,[("bad",wrong)])
+
+    def test_role_and_modality_gate(self):
+        r=next(x for x in REG["ontology"]["relations"] if x["predicate"]=="runs_on" and x["subject"]=="tech-fe0db7f674504b69")
+        m=r["semantics"]
+        self.assertTrue(validate_semantics(m,"runs_on",TYPES,"technology","product",r["evidence_ids"]))
+        with self.assertRaises(ValueError):validate_semantics(m,"uses",TYPES,"technology","product",r["evidence_ids"])
+        with self.assertRaises(ValueError):validate_semantics(dict(m,mode="planned"),"runs_on",TYPES,"technology","product",r["evidence_ids"])
+        with self.assertRaises(ValueError):validate_semantics(dict(m,object_role="organization"),"runs_on",TYPES,"technology","product",r["evidence_ids"])
+        with self.assertRaises(ValueError):validate_semantics(dict(m,source_locator={}),"runs_on",TYPES,"technology","product",r["evidence_ids"])
+        with self.assertRaises(ValueError):validate_semantics(dict(m,source_locator={"other":"Incorrect original location"}),"runs_on",TYPES,"technology","product",r["evidence_ids"])
+        p=next(x for x in REG["ontology"]["relations"] if x["predicate"]=="participates_in_development")
+        with self.assertRaises(ValueError):validate_semantics(p["semantics"],"develops",TYPES,"organization","project" if p["object"].startswith("project") else "technology",p["evidence_ids"])
+        self.assertEqual(len(REG["ontology"]["precision_queue"]),sum(x["semantic_contract"]=="legacy_unreviewed" for x in REG["ontology"]["relations"]))
+    def test_confirmation_does_not_change_relation_or_count(self):
+        raw=R[0];r=validate(TYPES,[raw],N,E)[0]
+        sem={"subject_role":"software","object_role":"software","mode":"documented_operation","source_locator":{raw["evidence_ids"][0]:"Fixture: Efficient KV Transfer section"},"predicate_reason":"Fixture: explicitly uses a transfer library rather than a compute hardware platform."}
+        item={"relation_id":r["id"],"semantics":sem,"verification":"Synthetic test of confirming the pre-existing source statement with role details."}
+        batch={"version":1,"agent":"test-agent","base_sha":"0"*40,"checked_date":raw["checked_date"],"records":[item]}
+        active,audit=apply_confirmations(TYPES,[r],[],N,E,[("fixture",batch)])
+        self.assertEqual(len(active),1);self.assertEqual(len(audit),1)
+        self.assertEqual(active[0]["id"],r["id"]);self.assertEqual(active[0]["statement"],r["statement"]);self.assertEqual(active[0]["semantic_contract"],"structured")
+        self.assertEqual(r["semantic_contract"],"legacy_unreviewed")
+        with self.assertRaises(ValueError):apply_confirmations(TYPES,[r],[],N,E,[("fixture",batch),("duplicate",batch)])
+        wrong=deepcopy(batch);wrong["records"][0]["semantics"]["object_role"]="compute_platform"
+        with self.assertRaises(ValueError):apply_confirmations(TYPES,[r],[],N,E,[("wrong",wrong)])
 
 if __name__=="__main__":unittest.main(verbosity=2)

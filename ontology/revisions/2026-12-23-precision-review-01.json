@@ -19,7 +19,16 @@
         "statement": "AMD 的团队参与 TLX 针对 CDNA4 的语言、编译器与内核适配优化。",
         "boundary": "仅限 AMD 官方文章披露的共同研发工作；感谢 Meta Triton/TLX 团队协作，不主张 AMD 独立发明或独占 TLX。",
         "verification": "原文 Motivation、Conclusion、Acknowledgements 明确 CDNA4 语言和编译器扩展、内核工作以及 Meta 团队协作。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-003cde232f3e597d3fdf6a3f": "AMD 原文 Motivation、Conclusion、Acknowledgements"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -37,7 +46,16 @@
         "statement": "TLX 内核在 AMD Instinct MI350/CDNA4 GPU 上运行，原文披露特定硬件控制、算子和性能测试。",
         "boundary": "仅限原文支持的 GPU 与实现案例；不推断所有算子性能、普遍生产部署或独立实测。",
         "verification": "直接对照 AMD 官方文档 Getting Started、Conclusion 与测试配置；明确 TLX 的 GPU 运行平台。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-003cde232f3e597d3fdf6a3f": "AMD 原文 Getting Started、Conclusion、测试配置"
+          },
+          "predicate_reason": "主体是可执行的软件或内核，客体是明确的 GPU/TPU 计算平台，原文记录实际运行和测试，而非泛化采用、仅计划支持或硬件供应。"
+        }
       }
     },
     {
@@ -55,7 +73,16 @@
         "statement": "llm-d 公开测试中的分层 KV 缓存推理栈在 Google Cloud TPU v7 上运行。",
         "boundary": "限 llm-d 1.0 相关软件栈、GKE TPU v7 与文章特定 256k coding trace 配置；不泛化到所有 TPU 或部署。",
         "verification": "独立复核 llm-d 官方博客 Multi-tier offloading 与 Compute 测试配置，有实际 TPU v7 运行与 benchmark，不是单纯计划。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "llm-d 原文 Multi-tier offloading、Compute 测试平台配置"
+          },
+          "predicate_reason": "主体是可执行的软件或内核，客体是明确的 GPU/TPU 计算平台，原文记录实际运行和测试，而非泛化采用、仅计划支持或硬件供应。"
+        }
       }
     },
     {
@@ -73,7 +100,16 @@
         "statement": "中国电信云计算研究院所属研究人员与复旦大学研究人员共同提出 Handoff。",
         "boundary": "依据论文署名机构及共同提出的原型；不表示独占产权、机构合同或生产部署。",
         "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文提出的系统名称。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -91,7 +127,16 @@
         "statement": "复旦大学所属研究人员与中国电信云计算研究院研究人员共同提出 Handoff。",
         "boundary": "依据论文署名机构及共同提出的原型；非机构合作合同或生产产品声明。",
         "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文共同提出 Handoff。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -109,7 +154,16 @@
         "statement": "UC Berkeley 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -127,7 +181,16 @@
         "statement": "UC Davis 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -145,7 +208,16 @@
         "statement": "Microsoft Research 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     },
     {
@@ -163,7 +235,16 @@
         "statement": "International Computer Science Institute 所属论文研究人员参与共同提出 StarInfer 机架级推理系统。",
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
-        "claim_level": "source_documented"
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        }
       }
     }
   ]

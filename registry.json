@@ -6735,7 +6735,23 @@
           "product",
           "concept"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "developer"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact"
+        ],
+        "modes": [
+          "development",
+          "research_prototype"
+        ],
+        "definition": "原文明确主体研发相应技术、软件、硬件或产品。",
+        "excludes": "只有作者所属机构、共同参与但角色不明或仅使用。"
       },
       "publishes": {
         "label": "发布",
@@ -6748,7 +6764,22 @@
           "concept",
           "project"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "organization",
+          "developer"
+        ],
+        "object_roles": [
+          "standard",
+          "software",
+          "technical_mechanism",
+          "research_artifact"
+        ],
+        "modes": [
+          "publication"
+        ],
+        "definition": "明确发布作品、规范或技术。",
+        "excludes": "计划发布、商业部署、标准草案等同正式规范。"
       },
       "uses": {
         "label": "采用",
@@ -6768,7 +6799,28 @@
         ],
         "level": "source_documented",
         "definition": "主体在已明确限定的场景中采用客体作为手段、机制或资源；不得以此代替可精确表达的运行平台、研发参与、测试对象、产出或标准制定关系。",
-        "excludes": "软件运行于硬件、作者所属机构、单纯共现、待验证的因果、未落实的部署计划。"
+        "excludes": "软件运行于硬件、作者所属机构、单纯共现、待验证的因果、未落实的部署计划。",
+        "subject_roles": [
+          "organization",
+          "software",
+          "hardware",
+          "technical_mechanism",
+          "research_artifact",
+          "product"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "information_state",
+          "standard"
+        ],
+        "modes": [
+          "documented_operation",
+          "experiment",
+          "production",
+          "research_prototype",
+          "patent"
+        ]
       },
       "transfers": {
         "label": "传输",
@@ -6781,7 +6833,25 @@
           "technology",
           "concept"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "software",
+          "hardware",
+          "technical_mechanism",
+          "research_artifact"
+        ],
+        "object_roles": [
+          "information_state"
+        ],
+        "modes": [
+          "documented_operation",
+          "experiment",
+          "production",
+          "research_prototype",
+          "patent"
+        ],
+        "definition": "传输信息状态的机制。",
+        "excludes": "共现、存储等同传输或计划等同实际运行。"
       },
       "implements": {
         "label": "实现",
@@ -6795,7 +6865,29 @@
           "standard",
           "concept"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "software",
+          "hardware",
+          "technical_mechanism",
+          "product",
+          "research_artifact"
+        ],
+        "object_roles": [
+          "technical_mechanism",
+          "standard",
+          "information_state"
+        ],
+        "modes": [
+          "development",
+          "research_prototype",
+          "documented_operation",
+          "experiment",
+          "production",
+          "patent"
+        ],
+        "definition": "实际实现具体机制或规范，在专利中仅为披露实施例。",
+        "excludes": "仅宣布支持或计划、与标准的泛化关联。"
       },
       "depends_on": {
         "label": "依赖",
@@ -6812,7 +6904,32 @@
           "concept",
           "standard"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "compute_platform",
+          "information_state",
+          "standard"
+        ],
+        "modes": [
+          "development",
+          "research_prototype",
+          "documented_operation",
+          "experiment",
+          "production",
+          "patent"
+        ],
+        "definition": "实质依赖，缺失客体将影响主体实现。",
+        "excludes": "单次采用、仅在某硬件运行、共现。"
       },
       "evolves_from": {
         "label": "演进自",
@@ -6830,7 +6947,30 @@
           "concept",
           "standard"
         ],
-        "level": "source_documented"
+        "level": "source_documented",
+        "subject_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact",
+          "standard"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact",
+          "standard"
+        ],
+        "modes": [
+          "development",
+          "standardization",
+          "publication"
+        ],
+        "definition": "原文明确技术或规范谱系的演进关系。",
+        "excludes": "时间先后、相似概念、独立竞争方案。"
       },
       "enables": {
         "label": "使能",
@@ -6846,7 +6986,27 @@
           "project",
           "product"
         ],
-        "level": "research_judgment"
+        "level": "research_judgment",
+        "subject_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact",
+          "information_state"
+        ],
+        "modes": [
+          "research_judgment"
+        ],
+        "definition": "有证据支持的可检验使能判断。",
+        "excludes": "把共现或单一厂商声明视为既定因果。"
       },
       "supports": {
         "label": "支撑命题",
@@ -6857,7 +7017,18 @@
           "trend",
           "question"
         ],
-        "level": "research_judgment"
+        "level": "research_judgment",
+        "subject_roles": [
+          "evidence"
+        ],
+        "object_roles": [
+          "claim"
+        ],
+        "modes": [
+          "research_judgment"
+        ],
+        "definition": "依据证据与明确趋势命题或判据开展研究判断。",
+        "excludes": "仅导航关联、共现或自动确认整个趋势。"
       },
       "contradicts": {
         "label": "反证命题",
@@ -6868,7 +7039,18 @@
           "trend",
           "question"
         ],
-        "level": "research_judgment"
+        "level": "research_judgment",
+        "subject_roles": [
+          "evidence"
+        ],
+        "object_roles": [
+          "claim"
+        ],
+        "modes": [
+          "research_judgment"
+        ],
+        "definition": "依据证据与明确趋势命题或判据开展研究判断。",
+        "excludes": "仅导航关联、共现或自动确认整个趋势。"
       },
       "validates": {
         "label": "验证判据",
@@ -6879,7 +7061,18 @@
           "trend",
           "question"
         ],
-        "level": "research_judgment"
+        "level": "research_judgment",
+        "subject_roles": [
+          "evidence"
+        ],
+        "object_roles": [
+          "claim"
+        ],
+        "modes": [
+          "research_judgment"
+        ],
+        "definition": "依据证据与明确趋势命题或判据开展研究判断。",
+        "excludes": "仅导航关联、共现或自动确认整个趋势。"
       },
       "runs_on": {
         "label": "运行于",
@@ -6895,7 +7088,18 @@
         ],
         "level": "source_documented",
         "definition": "软件、编译器、内核或系统在明确的计算硬件或平台配置中实际运行；客体必须是原文的执行平台，而非任意工具或研究对象。",
-        "excludes": "仅计划支持、兼容性未核实、软件采用算法、硬件供应关系；仅声称可运行不得推导实际生产部署。"
+        "excludes": "仅计划支持、兼容性未核实、软件采用算法、硬件供应关系；仅声称可运行不得推导实际生产部署。",
+        "subject_roles": [
+          "software"
+        ],
+        "object_roles": [
+          "compute_platform"
+        ],
+        "modes": [
+          "documented_operation",
+          "experiment",
+          "production"
+        ]
       },
       "participates_in_development": {
         "label": "参与研发",
@@ -6909,7 +7113,21 @@
         ],
         "level": "source_documented",
         "definition": "原文明确组织的团队参与开发或研究原型；若依据论文署名机构，断言仅限该机构所属研究人员的贡献。",
-        "excludes": "独立发明、独占权属、合作合同、产品所有权、机构共现。"
+        "excludes": "独立发明、独占权属、合作合同、产品所有权、机构共现。",
+        "subject_roles": [
+          "research_contributor"
+        ],
+        "object_roles": [
+          "software",
+          "technical_mechanism",
+          "hardware",
+          "product",
+          "research_artifact"
+        ],
+        "modes": [
+          "development",
+          "research_prototype"
+        ]
       }
     },
     "relations": [
@@ -6932,7 +7150,8 @@
             "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
             "event_date": "2026-03-12"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-0a8bc54862587c80df14e3c6",
@@ -6953,7 +7172,8 @@
             "source_url": "https://arxiv.org/abs/2612.35240",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-0be17c8ae90f8460e93772a9",
@@ -6974,7 +7194,8 @@
             "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
             "event_date": null
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-0d0f62ac2f621838d6bc95e5",
@@ -6989,6 +7210,15 @@
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-d5e8d0f5f53af1dfb8102226",
@@ -6996,6 +7226,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-f6b3dc70d046ce90aa4d2c36",
           "initial_checked_date": "2026-12-23",
@@ -7021,7 +7252,8 @@
             "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-14a9ce9826c6dba55111b019",
@@ -7042,7 +7274,8 @@
             "source_url": "https://arxiv.org/abs/2612.35240",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-196878a5860d616eb4e935ea",
@@ -7063,7 +7296,8 @@
             "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-229bda9e930cb17f174a38d2",
@@ -7084,7 +7318,8 @@
             "source_url": "https://blog.cloudflare.com/autonomous-waf/",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-24fffb267dc2d4550d9c9553",
@@ -7099,6 +7334,15 @@
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-d5e8d0f5f53af1dfb8102226",
@@ -7106,6 +7350,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-1a28087132f3375647132d3b",
           "initial_checked_date": "2026-12-23",
@@ -7131,7 +7376,8 @@
             "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
             "event_date": "2025-09-29"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-39f5fce4c8050b876d97b5f7",
@@ -7152,7 +7398,8 @@
             "source_url": "https://www.flexcompute.com/tidy3d/examples/notebooks/Autograd27Smatrix/",
             "event_date": null
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-45c9a32ebd44c241afe452d2",
@@ -7173,7 +7420,8 @@
             "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-4ce38a20646634f232d90499",
@@ -7194,7 +7442,8 @@
             "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
             "event_date": "2026-03-12"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-531f5f7de6b6323940a36c53",
@@ -7215,7 +7464,8 @@
             "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-5426ad088e60be7f7cf2e6b8",
@@ -7236,7 +7486,8 @@
             "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-5ddc8431d4a21321f91632fe",
@@ -7257,7 +7508,8 @@
             "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-60904164d7b6952bffca516b",
@@ -7278,7 +7530,8 @@
             "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
             "event_date": "2025-03-18"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-6b3b7ced1e75961ad226db49",
@@ -7293,6 +7546,15 @@
         "boundary": "依据论文署名机构及共同提出的原型；不表示独占产权、机构合同或生产部署。",
         "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文提出的系统名称。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-470ae3b79587f43bb8f101c5",
@@ -7300,6 +7562,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-6993d5c1fa936fa8121374aa",
           "initial_checked_date": "2026-12-23",
@@ -7319,6 +7582,15 @@
         "boundary": "仅限原文支持的 GPU 与实现案例；不推断所有算子性能、普遍生产部署或独立实测。",
         "verification": "直接对照 AMD 官方文档 Getting Started、Conclusion 与测试配置；明确 TLX 的 GPU 运行平台。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-003cde232f3e597d3fdf6a3f": "AMD 原文 Getting Started、Conclusion、测试配置"
+          },
+          "predicate_reason": "主体是可执行的软件或内核，客体是明确的 GPU/TPU 计算平台，原文记录实际运行和测试，而非泛化采用、仅计划支持或硬件供应。"
+        },
         "sources": [
           {
             "id": "e-003cde232f3e597d3fdf6a3f",
@@ -7326,6 +7598,7 @@
             "event_date": "2026-12-22"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-5881f3d7c43c48fe23dd13d6",
           "initial_checked_date": "2026-12-23",
@@ -7345,6 +7618,15 @@
         "boundary": "仅限 AMD 官方文章披露的共同研发工作；感谢 Meta Triton/TLX 团队协作，不主张 AMD 独立发明或独占 TLX。",
         "verification": "原文 Motivation、Conclusion、Acknowledgements 明确 CDNA4 语言和编译器扩展、内核工作以及 Meta 团队协作。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-003cde232f3e597d3fdf6a3f": "AMD 原文 Motivation、Conclusion、Acknowledgements"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-003cde232f3e597d3fdf6a3f",
@@ -7352,6 +7634,7 @@
             "event_date": "2026-12-22"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-e1ca6eedb422899bb2eec24a",
           "initial_checked_date": "2026-12-23",
@@ -7371,6 +7654,15 @@
         "boundary": "限 llm-d 1.0 相关软件栈、GKE TPU v7 与文章特定 256k coding trace 配置；不泛化到所有 TPU 或部署。",
         "verification": "独立复核 llm-d 官方博客 Multi-tier offloading 与 Compute 测试配置，有实际 TPU v7 运行与 benchmark，不是单纯计划。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "llm-d 原文 Multi-tier offloading、Compute 测试平台配置"
+          },
+          "predicate_reason": "主体是可执行的软件或内核，客体是明确的 GPU/TPU 计算平台，原文记录实际运行和测试，而非泛化采用、仅计划支持或硬件供应。"
+        },
         "sources": [
           {
             "id": "e-n-kv-llmd-tpu-20261222",
@@ -7378,6 +7670,7 @@
             "event_date": "2026-12-22"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-867d18e212bb54057d8a38c1",
           "initial_checked_date": "2026-12-23",
@@ -7403,7 +7696,8 @@
             "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-78a17115ffce046c8c414977",
@@ -7424,7 +7718,8 @@
             "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
             "event_date": "2026-10-12"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-7bf36bb8732e24dc093c1138",
@@ -7445,7 +7740,8 @@
             "source_url": "https://patents.google.com/patent/US20260220434A1/en",
             "event_date": "2026-07-30"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-82e2daaa7d989d614c0b6ae8",
@@ -7466,7 +7762,8 @@
             "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-88bb1a5cb30f52fd6d4d574d",
@@ -7487,7 +7784,8 @@
             "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-88d81fd979afdbd42fd544cd",
@@ -7508,7 +7806,8 @@
             "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-8f812dd2df11083eb66d055e",
@@ -7523,6 +7822,15 @@
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-d5e8d0f5f53af1dfb8102226",
@@ -7530,6 +7838,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-eeffacd9824a1fd612929bee",
           "initial_checked_date": "2026-12-23",
@@ -7555,7 +7864,8 @@
             "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-a1f22bb94d764aab0aa89ee2",
@@ -7570,6 +7880,15 @@
         "boundary": "仅依据论文署名机构及共同提出的研究原型；不表示正式合作合同、独占产权或产品承诺。",
         "verification": "复读 arXiv:2612.35240v1 HTML 署名机构及摘要，确认该机构作者与 StarInfer 原型，未推断机构合同。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-d5e8d0f5f53af1dfb8102226",
@@ -7577,6 +7896,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-80e31c15d0add3b34e4dc7ca",
           "initial_checked_date": "2026-12-23",
@@ -7602,7 +7922,8 @@
             "source_url": "https://arxiv.org/abs/2612.36860",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-a832b1357d21b161f8b96f3c",
@@ -7623,7 +7944,8 @@
             "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-b7ac7b5b4c3a2f72acd7f761",
@@ -7644,7 +7966,8 @@
             "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
             "event_date": "2025-10-29"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-bc3588142210bc99a52448a3",
@@ -7665,7 +7988,8 @@
             "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-bdbdbe66d260ec7701b0d3b2",
@@ -7686,7 +8010,8 @@
             "source_url": "https://arxiv.org/abs/2612.34363",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-d2e20f1011977ff9117a23c3",
@@ -7701,6 +8026,15 @@
         "boundary": "依据论文署名机构及共同提出的原型；非机构合作合同或生产产品声明。",
         "verification": "复读 arXiv:2612.34363v2 HTML 署名机构与摘要，核对论文共同提出 Handoff。；本关系仅按所属作者贡献表达参与研发。",
         "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "原始 arXiv 论文标题、作者机构与 Abstract"
+          },
+          "predicate_reason": "原文支持团队参与共同研发或所属研究人员共同提出原型，仅证明研发贡献，不能推出机构独自开发、独占产权、正式合作合同或仅使用技术。"
+        },
         "sources": [
           {
             "id": "e-470ae3b79587f43bb8f101c5",
@@ -7708,6 +8042,7 @@
             "event_date": "2026-12-21"
           }
         ],
+        "semantic_contract": "structured",
         "revision": {
           "previous_id": "r-d25bab91c383588bf2f1fa49",
           "initial_checked_date": "2026-12-23",
@@ -7733,7 +8068,8 @@
             "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
             "event_date": "2025-03-18"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-f24fc3127a19199981a19d13",
@@ -7754,7 +8090,8 @@
             "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
             "event_date": null
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-f33ba34335738d61154ef4f3",
@@ -7775,7 +8112,8 @@
             "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
             "event_date": "2026-12-22"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       },
       {
         "id": "r-fec623575f9d3ca793a32807",
@@ -7796,7 +8134,8 @@
             "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
             "event_date": "2026-12-21"
           }
-        ]
+        ],
+        "semantic_contract": "legacy_unreviewed"
       }
     ],
     "batches": [
@@ -7876,6 +8215,7 @@
         ]
       }
     ],
+    "precision_confirmations": [],
     "superseded": [
       {
         "previous_id": "r-e1ca6eedb422899bb2eec24a",
@@ -7902,7 +8242,8 @@
               "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
               "event_date": "2026-12-22"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -7930,7 +8271,8 @@
               "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html",
               "event_date": "2026-12-22"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -7958,7 +8300,8 @@
               "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
               "event_date": "2026-12-22"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -7986,7 +8329,8 @@
               "source_url": "https://arxiv.org/abs/2612.34363",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -8014,7 +8358,8 @@
               "source_url": "https://arxiv.org/abs/2612.34363",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -8042,7 +8387,8 @@
               "source_url": "https://arxiv.org/abs/2612.35240",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -8070,7 +8416,8 @@
               "source_url": "https://arxiv.org/abs/2612.35240",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -8098,7 +8445,8 @@
               "source_url": "https://arxiv.org/abs/2612.35240",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
       },
       {
@@ -8126,8 +8474,259 @@
               "source_url": "https://arxiv.org/abs/2612.35240",
               "event_date": "2026-12-21"
             }
-          ]
+          ],
+          "semantic_contract": "legacy_unreviewed"
         }
+      }
+    ],
+    "precision_queue": [
+      {
+        "id": "r-0151a034a2e5d97a500be80c",
+        "state": "legacy_unreviewed",
+        "predicate": "implements",
+        "evidence_ids": [
+          "e-n-dynamo"
+        ]
+      },
+      {
+        "id": "r-0a8bc54862587c80df14e3c6",
+        "state": "legacy_unreviewed",
+        "predicate": "transfers",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ]
+      },
+      {
+        "id": "r-0be17c8ae90f8460e93772a9",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-n-dynamo-disaggregation"
+        ]
+      },
+      {
+        "id": "r-0f93dcfb324c34fc39c6a6e5",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5"
+        ]
+      },
+      {
+        "id": "r-14a9ce9826c6dba55111b019",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ]
+      },
+      {
+        "id": "r-196878a5860d616eb4e935ea",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-n-kv-llmd-tpu-20261222"
+        ]
+      },
+      {
+        "id": "r-229bda9e930cb17f174a38d2",
+        "state": "legacy_unreviewed",
+        "predicate": "publishes",
+        "evidence_ids": [
+          "e-08c72842037ffdc6ddd2e117"
+        ]
+      },
+      {
+        "id": "r-37af7af5aea0c21b5720aa3c",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-o-micro"
+        ]
+      },
+      {
+        "id": "r-39f5fce4c8050b876d97b5f7",
+        "state": "legacy_unreviewed",
+        "predicate": "develops",
+        "evidence_ids": [
+          "e-o-solver"
+        ]
+      },
+      {
+        "id": "r-45c9a32ebd44c241afe452d2",
+        "state": "legacy_unreviewed",
+        "predicate": "develops",
+        "evidence_ids": [
+          "e-36a73e7707ac3599d2a0e1fc"
+        ]
+      },
+      {
+        "id": "r-4ce38a20646634f232d90499",
+        "state": "legacy_unreviewed",
+        "predicate": "publishes",
+        "evidence_ids": [
+          "e-n-dynamo"
+        ]
+      },
+      {
+        "id": "r-531f5f7de6b6323940a36c53",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-36a73e7707ac3599d2a0e1fc"
+        ]
+      },
+      {
+        "id": "r-5426ad088e60be7f7cf2e6b8",
+        "state": "legacy_unreviewed",
+        "predicate": "develops",
+        "evidence_ids": [
+          "e-w-6g-ran-ericsson-20261221"
+        ]
+      },
+      {
+        "id": "r-5ddc8431d4a21321f91632fe",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-f8a23a4c24b2069a2e5bdda8"
+        ]
+      },
+      {
+        "id": "r-60904164d7b6952bffca516b",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ]
+      },
+      {
+        "id": "r-7863691ae0b1e52bba19b2e2",
+        "state": "legacy_unreviewed",
+        "predicate": "develops",
+        "evidence_ids": [
+          "e-85f3e7bc5ced21cf21b4c4b3"
+        ]
+      },
+      {
+        "id": "r-78a17115ffce046c8c414977",
+        "state": "legacy_unreviewed",
+        "predicate": "publishes",
+        "evidence_ids": [
+          "e-n-uec-11-20261012"
+        ]
+      },
+      {
+        "id": "r-7bf36bb8732e24dc093c1138",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-n-layer"
+        ]
+      },
+      {
+        "id": "r-82e2daaa7d989d614c0b6ae8",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-o-dci-tejas-20261221"
+        ]
+      },
+      {
+        "id": "r-88bb1a5cb30f52fd6d4d574d",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5"
+        ]
+      },
+      {
+        "id": "r-88d81fd979afdbd42fd544cd",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-d779c48c530416b328988429"
+        ]
+      },
+      {
+        "id": "r-9d87b609e00440460ea4508c",
+        "state": "legacy_unreviewed",
+        "predicate": "transfers",
+        "evidence_ids": [
+          "e-36a73e7707ac3599d2a0e1fc"
+        ]
+      },
+      {
+        "id": "r-a784ec25de9db75aa3de7927",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-3b766ca0beec4ed8ae84bbac"
+        ]
+      },
+      {
+        "id": "r-a832b1357d21b161f8b96f3c",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-e854e30e4ae76d51d9ef653b"
+        ]
+      },
+      {
+        "id": "r-b7ac7b5b4c3a2f72acd7f761",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-w-air"
+        ]
+      },
+      {
+        "id": "r-bc3588142210bc99a52448a3",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-71a08b8dccf8bfe2a3da4ac9"
+        ]
+      },
+      {
+        "id": "r-bdbdbe66d260ec7701b0d3b2",
+        "state": "legacy_unreviewed",
+        "predicate": "transfers",
+        "evidence_ids": [
+          "e-470ae3b79587f43bb8f101c5"
+        ]
+      },
+      {
+        "id": "r-d950620fd27942896285a074",
+        "state": "legacy_unreviewed",
+        "predicate": "uses",
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ]
+      },
+      {
+        "id": "r-f24fc3127a19199981a19d13",
+        "state": "legacy_unreviewed",
+        "predicate": "transfers",
+        "evidence_ids": [
+          "e-n-dynamo-disaggregation"
+        ]
+      },
+      {
+        "id": "r-f33ba34335738d61154ef4f3",
+        "state": "legacy_unreviewed",
+        "predicate": "implements",
+        "evidence_ids": [
+          "e-n-kv-llmd-tpu-20261222"
+        ]
+      },
+      {
+        "id": "r-fec623575f9d3ca793a32807",
+        "state": "legacy_unreviewed",
+        "predicate": "develops",
+        "evidence_ids": [
+          "e-d779c48c530416b328988429"
+        ]
       }
     ],
     "enrichment": {
@@ -8522,7 +9121,7 @@
               "statement": "UBC Okanagan 研究团队提出 Sparc 控制框架。",
               "boundary": "论文原型研究，不代表商用部署。",
               "verification": "复核 arXiv 原始论文作者机构、摘要与 Sparc 控制框架的定义。",
-              "state": "ready",
+              "state": "precision_review",
               "subject_id": "org-335280a486601e2d",
               "object_id": "project-3b46ca2159fe7472"
             },

@@ -73,6 +73,21 @@ class TestIntake(unittest.TestCase):
         self.assertIn(i,{e['id'] for e in accepted['resolved_entities']})
         self.assertEqual(queue([accepted],d,ont)['counts']['closed'],1)
         self.assertFalse(resolve({'title':'zqxw','id':'unrelated-other'},d)[0])
+    def test_semantic_contract_required_for_new_candidates(self):
+        from enrichment import validate
+        types=json.loads((ROOT/'ontology/relation-types.json').read_text())['types']
+        e1={'key':'software','mention':'llm-d','canonical_id':'project-llm-d','verification':'Synthetic fixture local anchor for the llm-d software project.'}
+        e2={'key':'platform','mention':'TPU','canonical_id':'tech-tpu','verification':'Synthetic fixture local anchor for TPU compute platform.'}
+        rel={'subject':'software','predicate':'runs_on','object':'platform','statement':'Synthetic fixture models actual runtime.','boundary':'Only a synthetic fixture; no publication.','verification':'Synthetic test checks the predicate contract, not the truth of a source.'}
+        m={'entities':[e1,e2],'relations':[rel],'trend_candidates':[],'no_relation_reason':''}
+        node={'title':'llm-d TPU','summary':'Synthetic case','ontology_review':m}
+        with self.assertRaises(ValueError):validate(node,ENTS,ROWS,types)
+        rel['semantics']={'subject_role':'software','object_role':'compute_platform','mode':'experiment','source_locator':'Fixture page 4 section A','predicate_reason':'Fixture distinguishes actual software execution from generic adoption.'}
+        self.assertEqual(validate(node,ENTS,ROWS,types),{'project-llm-d','tech-tpu'})
+        rel['predicate']='uses'
+        with self.assertRaises(ValueError):validate(node,ENTS,ROWS,types)
+        rel['predicate']='runs_on';rel['semantics']['mode']='planned'
+        with self.assertRaises(ValueError):validate(node,ENTS,ROWS,types)
     def test_registered_short_alias_only(self):
         from enrichment import validate, approved_ids
         entity=next(e for e in ENTS if e['id']=='tech-decode')
