@@ -84,11 +84,13 @@
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
+          - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实
         - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
           - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究
         - [跨集群 KV 传输](nodes/n-kv4.md) · 待核实
           - [NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露](nodes/e-n-patent.md) · 已核实
         - [集群内共享与迁移](nodes/n-kv2.md) · 待核实
+          - [Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍](nodes/e-962bd363a12fcfc2238487d9.md) · 已核实
           - [Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）](nodes/e-470ae3b79587f43bb8f101c5.md) · 已核实
           - [NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布](nodes/e-n-dynamo.md) · 已核实
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
