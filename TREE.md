@@ -17,6 +17,7 @@
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
+      - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实
       - [NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排](nodes/e-c1af66c1f7bd0b4860e67fb8.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构
