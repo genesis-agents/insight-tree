@@ -79,3 +79,6 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 - `no_relation_reason`：非空关系可留空；空关系必须具体解释。原文无法访问、身份不明、日期不明的材料留待审，不得通过写泛化理由伪造完整。
 
 接受回执记录语义清单计数；正式叶的前置元数据永久保存清单。registry.ontology.enrichment 为可重算持续队列，实际实体/显式关系合入并锚定该证据后才自动关闭对应任务。新实体与关系不在 intake PR 中直接入库。每天提交新的实体候选 Issue、逐项复核普通关系候选并提交只新增事实关系的 PR；相同关系已有不同证据时留独立佐证待审，禁止重复造边。旧资料按 ONTOLOGY.md 的历史清单协议补齐。
+
+## Research Ontology 读取、回馈与闭环
+提交仍使用 v1（不新增写权限、不修改 JSON 入口）；事件、断言锚点和研究任务由服务端 rebuild 从已发布来源生成，Agent 不自行填写派生记录。读取 `registry.ontology.research` 或本地 MCP `ontology_research_query`（分页游标绑定快照），优先核查已存在知识后提交。真实公开反馈只走 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 的独立 Issue、登记和结案 PR；反馈不得当成新事实或虚构使用遥测。
