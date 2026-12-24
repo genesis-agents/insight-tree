@@ -13,7 +13,55 @@
       "summary": "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。",
       "facts": "llm-d 官方博客称其 1.0 版将 TPU HBM、主机内存与共享 POSIX 存储组成三层 KV 缓存并配前缀感知路由，在 Google Cloud TPU v7 上处理 256k token 编程轨迹时中位 TTFT 最多降低 91.4%、输入吞吐提升 66%。",
       "boundaries": "项目方报告在 Google Cloud TPU v7 与 256k token 编程轨迹下的结果，不保证其他负载或跨地域分发。",
-      "verification": "协议测试：此公开信源已经存在于 registry，预期 skipped_duplicate。"
+      "verification": "协议测试：此公开信源已经存在于 registry，预期 skipped_duplicate。",
+      "insight": "研究判断：分级存储与前缀路由联动，值得验证复用半径和缓存成本。",
+      "research": "比较固定负载下共享层访问延时、命中率和吞吐的边界。",
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "google",
+            "mention": "Google Cloud",
+            "canonical_id": "org-google",
+            "verification": "示例：原始项目博客明确讨论此对象；实际使用时逐项核验身份、角色与来源边界。"
+          },
+          {
+            "key": "llmd",
+            "mention": "llm-d",
+            "canonical_id": "project-llm-d",
+            "verification": "示例：原始项目博客明确讨论此对象；实际使用时逐项核验身份、角色与来源边界。"
+          },
+          {
+            "key": "kv",
+            "mention": "KV 缓存",
+            "canonical_id": "tech-kv-cache",
+            "verification": "示例：原始项目博客明确讨论此对象；实际使用时逐项核验身份、角色与来源边界。"
+          },
+          {
+            "key": "prefix",
+            "mention": "前缀感知",
+            "canonical_id": "tech-prefix",
+            "verification": "示例：原始项目博客明确讨论此对象；实际使用时逐项核验身份、角色与来源边界。"
+          },
+          {
+            "key": "tpu",
+            "mention": "TPU",
+            "canonical_id": "tech-tpu",
+            "verification": "示例：原始项目博客明确讨论此对象；实际使用时逐项核验身份、角色与来源边界。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "llmd",
+            "predicate": "uses",
+            "object": "tpu",
+            "statement": "llm-d 实验使用 TPU v7。",
+            "boundary": "仅为官方博客的特定实验条件。",
+            "verification": "示例：原文实验平台为 Google Cloud TPU v7，须独立核对。"
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      }
     }
   ]
 }

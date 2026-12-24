@@ -8,7 +8,7 @@ from dedup import audit, canonical_source, compare, normalize, normurl, resolve,
 
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = {'title','parent','event_key','source_url','source_type','event_date','checked_date','summary','facts','boundaries','verification'}
-OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review','insight','research'}
+OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review','insight','research','ontology_review'}
 ID = re.compile(r'[a-z0-9][a-z0-9_-]{0,127}\Z')
 
 def string(value, name, maxlen=4000, allow_empty=False):
@@ -79,6 +79,7 @@ def candidate(record, nodes):
         n['metrics'].append({k:string(m[k],k,1000) for k in ('label','value','context')})
     review=record.get('semantic_review',{})
     if not isinstance(review,dict) or set(review)-{'matched_ids','rationale'}:raise ValueError('invalid semantic_review')
+    if 'ontology_review' in record:n['ontology_review']=record['ontology_review']
     n['semantic_review']={'matched_ids':ids(review.get('matched_ids',[]),'semantic_review.matched_ids'),'rationale':string(review.get('rationale',''),'semantic_review.rationale',2000,True)}
     return n
 
@@ -95,6 +96,16 @@ def process(payload,rows,entities):
         except (ValueError,TypeError,KeyError) as e:
             results.append({'record':i,'decision':'rejected','reason':str(e)});continue
         hints=set(n['entities']);n['entities']=[]
+        from enrichment import validate
+        types=json.loads((ROOT/'ontology/relation-types.json').read_text())['types']
+        manifest=n.pop('ontology_review',None)
+        error=None; declared=set()
+        if manifest is not None:
+            n['ontology_review']=manifest
+            try:declared=validate(n,entities,seen,types)
+            except (ValueError,TypeError,KeyError) as e:
+                error=str(e);n.pop('ontology_review',None)
+        else:error='missing required ontology_review manifest'
         review=compare(n,seen,entities,limit=20)
         inferred={e['id'] for e in review['resolved_entities']}
         for hint in sorted(hints-inferred):
@@ -114,7 +125,10 @@ def process(payload,rows,entities):
             # Reviewed near-neighbors must match the latest registry; require an explicit independent-event explanation.
             if matched and (not matched<=recorded or len(rationale)<35):
                 entry.update(decision='held_semantic',reason='semantic neighbors need Agent review, matched IDs and distinct-event rationale')
+            elif error or inferred-declared or not n['insight'] or not n['research']:
+                entry.update(decision='held_ontology',reason=error or ('declare all resolved canonical IDs: '+','.join(sorted(inferred-declared)) if inferred-declared else 'insight and research are required'))
             else:
+                entry['ontology_review']={'entities':len(manifest['entities']),'new_entity_candidates':sum('candidate' in e for e in manifest['entities']),'relations':len(manifest['relations']),'trend_candidates':len(manifest['trend_candidates'])}
                 n['entities']=sorted(set(entry['resolved_entities']))
                 n['dedup_review']={'decision':'new_event','matched_ids':sorted(matched),'rationale':rationale or 'Canonical source/event unique; no semantic candidates or unresolved aliases in current registry.'}
                 n.pop('semantic_review')

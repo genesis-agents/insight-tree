@@ -48,3 +48,11 @@ Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未�
 - 检索依次按名称/别名精确匹配、名称相关性、来源支撑类别、明确事件日期、稳定 ID 排序，返回可解释 ranking/retrieval 字段；未知日期不以核实日期替代。来源类别仅是相关结果排序信号，不是真实性或权威性的定量分数，更不把厂商声明当独立实验证据。
 - `registry.json.ontology.health` 展示已核实证据/实体有多少锚定显式关系、尚缺显式支持且可审阅的趋势、缺少直接证据链接的待研究趋势；`review_queue` 公开可重建。UI 提供关系溯源与缺口待审队列。每日 Agent 从队列优先补齐缺口、使用实际反馈 Issue，周期 Agent 汇总健康指标与候选状态；不伪造使用遥测。
 - 所有 UI 统一从已合入的 `registry.ontology` 派生：顶部语义关系统计、证据/趋势/实体详情与双向溯源、全局图谱绿色有向语义边及单独开关、每日增长按关系批次核实日/Agent 过滤、趋势审核区分导航证据与显式支撑、Agent 接入展示 MCP；周期报告保留旧快照，实时本体统计明确单列。关系批次元数据只从已提交的批次 JSON 派生，不把核实日解释为事件发生日。
+
+## 增量语料语义审查与历史补全
+
+来源逐段审阅 → 语义清单（AGENT_API.md） → deterministic intake → 证据叶（含候选和回执）→ 新实体独立复核 → 关系独立复核 → 重新生成 registry/UI。每个语料的候选状态由最新已合入规范实体与显式关系动态计算：legacy_unreviewed（历史无清单）、pending（尚有任务）、closed（清单内任务已结案或原文无关系并有明确理由）。closed 不代表语义召回 100% 或真理。关系候选状态 entity_pending、ready、type_review、existing_relation_review、manual_review；只有 source_documented 且端点真实锚定、独立读源验证、未发表相同三元组的 ready 候选可走普通关系保护 PR。日期使用复核日期；来源事件时间从证据读取。研究命题候选始终人工审核。
+
+历史补全格式：新建 `ontology/reviews/<batch>.json`（branch `ontology/review-...`），JSON 为 `{version:1,agent,base_sha,checked_date,records:[{node_id,source_url,ontology_review}]}`。每批 1–15 个既有已核实、尚未有清单的证据，source_url 必须等于原始 HTTPS 信源；由 Agent 重新读原文、逐项核验后，仅新增此文件并重新生成 registry.json/tree.html。质量检查要求最新 main、纯新增、同一节点不得重复审查；不改原叶，不自动增加实体或断言关系，不自动合并新谓词/研究判断。后续修改清单或既有关系需另立候选人工审核。
+
+来源公开可核验性、事件边界、实体类型、谓词方向及独立来源阅读为 Agent 实质责任；代码只验证可判定的约束。候选数、待审数和正式覆盖必须单列。不存在可核验关系并非错误，不能为了覆盖率编造。

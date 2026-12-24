@@ -10,6 +10,9 @@ def record(**overrides):
     v.update(facts='从项目原始资料提取的核实事实。',boundaries='仅为特定条件下的项目自测。',verification='测试数据，不写入主树。')
     v.update(overrides)
     return v
+def ontology_manifest():
+    return {'entities':[{'key':'zqxw','mention':'zqxw','candidate':{'name':'zqxw','type':'project','aliases':[],'distinct_from':{}},'verification':'Synthetic fixture explicitly names this test project.'}],'relations':[],'trend_candidates':[],'no_relation_reason':'Synthetic test has no second entity or explicit relation.'}
+
 def run(*records):
     return process({'version':1,'agent':'test-agent','records':list(records)},ROWS,ENTS)
 class TestIntake(unittest.TestCase):
@@ -36,7 +39,7 @@ class TestIntake(unittest.TestCase):
         self.assertEqual(r['results'][0]['decision'],'rejected')
     def test_insight_and_research_sections(self):
         p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
-        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',insight='Research judgement',research='Verification question')
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',ontology_review=ontology_manifest(),insight='Research judgement',research='Verification question')
         result=run(n)
         self.assertEqual(len(result['accepted']),1)
         with tempfile.TemporaryDirectory() as tmp:
@@ -45,11 +48,36 @@ class TestIntake(unittest.TestCase):
             body=next((root/'nodes').glob('*.md')).read_text()
             self.assertIn('## 核心洞察（研究判断）\nResearch judgement',body)
             self.assertIn('## 研究机会与验证问题\nVerification question',body)
+    def test_missing_manifest_is_held(self):
+        p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic')
+        self.assertEqual(run(n)['results'][0]['decision'],'held_ontology')
+    def test_invalid_relation_is_held(self):
+        p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
+        m=ontology_manifest();m['relations']=[{'subject':'zqxw','predicate':'uses','object':'not-real','statement':'Synthetic relation','boundary':'Synthetic simulation','verification':'Synthetic fixture only; no real fact.'}]
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',ontology_review=m,insight='Research judgement',research='Verification question')
+        self.assertEqual(run(n)['results'][0]['decision'],'held_ontology')
+    def test_pending_candidate_and_source_local_resolution(self):
+        from enrichment import candidate_id, queue
+        from dedup import resolve
+        p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
+        m=ontology_manifest()
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',ontology_review=m,insight='Research judgement',research='Verification question')
+        accepted=run(n)['accepted'][0]
+        ont={'relations':[],'relation_types':{}}
+        accepted['resolved_entities']=[]
+        self.assertEqual(queue([accepted],ENTS,ont)['counts']['pending'],1)
+        c=m['entities'][0]['candidate'];i=candidate_id(c)
+        d=ENTS+[{'id':i,'name':'zqxw','type':'project','aliases':['zqxw'],'evidence':[{'node_id':'unrelated-evidence'}]}]
+        accepted['resolved_entities'],_=resolve(accepted,d)
+        self.assertIn(i,{e['id'] for e in accepted['resolved_entities']})
+        self.assertEqual(queue([accepted],d,ont)['counts']['closed'],1)
+        self.assertFalse(resolve({'title':'zqxw','id':'unrelated-other'},d)[0])
     def test_fenced_body(self):
         self.assertEqual(plain_json('```json\n{"version":1}\n```'),{'version':1})
     def test_new_and_batch_repeat(self):
         p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
-        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic')
+        n=record(title='synthetic zqxw experimental prototype',summary='zqxw calibration example',parent=p,event_key='synthetic-zqxw-20261222',source_url='https://example.org/synthetic',ontology_review=ontology_manifest(),insight='Research judgement',research='Verification question')
         r=run(n,n)
         self.assertEqual([x['decision'] for x in r['results']],['accepted_candidate','skipped_duplicate'])
         self.assertEqual(len(r['accepted']),1)

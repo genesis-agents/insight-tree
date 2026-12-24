@@ -4,6 +4,7 @@ Markdown frontmatter uses JSON-compatible YAML values."""
 from pathlib import Path
 import json, re
 from dedup import audit, resolve
+from enrichment import validate as validate_enrichment, queue as enrichment_queue, guard_intake, load_historical
 from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard, health as ontology_health, review_queue as ontology_review_queue
 ROOT=Path(__file__).resolve().parents[1]
 NODES=ROOT/'nodes'
@@ -39,6 +40,8 @@ def rebuild():
     if len(by)!=len(rows):raise ValueError('Duplicate IDs')
     if 'root' not in by or by['root']['parent'] is not None:raise ValueError('Root missing or malformed')
     ents=json.loads((ROOT/'entities.json').read_text(encoding='utf-8'))['entities']
+    types=json.loads((ROOT/'ontology/relation-types.json').read_text())['types']
+    load_historical(ROOT,rows,ents,types)
     for n in rows:
         if not re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,127}',n['id']):raise ValueError(f'Invalid ID: {n["id"]}')
         if n['id']!='root' and n['parent'] not in by:raise ValueError(f'Orphan: {n["id"]}')
@@ -53,16 +56,19 @@ def rebuild():
             review=n.get('dedup_review',{})
             if not n.get('event_key') or review.get('decision') not in {'baseline_reviewed','new_event','update_existing'} or not review.get('rationale') or not isinstance(review.get('matched_ids'),list):
                 raise ValueError(f'Verified leaf missing event identity or review record: {n["id"]}')
+        if 'ontology_review' in n:validate_enrichment(n,ents,rows,types,fresh=False)
         n['resolved_entities'],n['entity_issues']=resolve(n,ents)
         if n.get('visual'):
             v=n['visual']
             if v.get('layout') not in {'flow','grid','layers'} or not v.get('title') or not v.get('caption') or not isinstance(v.get('items'),list) or not v['items'] or any(not x.get('title') or not x.get('description') for x in v['items']):raise ValueError(f'Invalid visual: {n["id"]}')
         for m in n.get('metrics',[]):
             if not all(m.get(k) for k in ('label','value','context')):raise ValueError(f'Invalid metric: {n["id"]}')
+    guard_intake(ROOT,rows,ents,types)
     hard=audit(rows,ents)
     if hard:raise ValueError('Hard duplicate evidence or entity ID: '+json.dumps(hard,ensure_ascii=False))
     quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
     registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows,'ontology':build_ontology(ROOT,rows,ents)}
+    registry['ontology']['enrichment']=enrichment_queue(rows,ents,registry['ontology'])
     registry['ontology']['gaps']=ontology_gaps(registry)
     registry['ontology']['health']=ontology_health(registry)
     registry['ontology']['review_queue']=ontology_review_queue(registry)
