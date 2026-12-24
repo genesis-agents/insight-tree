@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "issue": 120,
+  "base_sha": "7fc19db4817e86f2d22adc619b211414edaf16e6",
+  "agent": "entity-review",
+  "accepted_count": 15,
+  "results": [
+    {
+      "record": 0,
+      "name": "Hotwire Communications",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-c968f48cbb51436e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Nokia 7750 Service Router",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-d99d32334b44c84d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Aureon",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-7aca73158761626c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "t3 Broadband",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-586f97c232f64629",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Nokia ICE7 coherent optics",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-6e805e4d0388174a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Multi-rail in-line amplifier",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-2d23e708c795dcaa",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Internet2",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-8533f7b52fecc8de",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Ciena WaveLogic 6 Nano",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-e4f2cf70c8466764",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Optical Internetworking Forum",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-515be83ca6902753",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "OIF 1600ZR",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-2e1df43ce3fca2a2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 10,
+      "name": "Credo ZeroFlap optical transceivers",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-f29eeb4910cecf99",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "Credo PILOT diagnostic platform",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-ee5f526aa100c146",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "Marvell Technology",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-b9a87b6de6ee1b7f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 13,
+      "name": "Polariton Technologies",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ef05ef74122c50e1",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 14,
+      "name": "Microsoft",
+      "matched_ids": [],
+      "near_ids": [
+        "org-c47db7d91e32416a"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-9fbf261b62c1d7c0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Hotwire Communications",
+        "type": "organization",
+        "aliases": [
+          "Hotwire"
+        ],
+        "supports": [
+          {
+            "node_id": "e-4ada081877438011cdbc4ee5",
+            "mention": "Hotwire",
+            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "客户官网明确自身选择 Nokia 建设区域网络，且经营光纤接入服务。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Nokia 7750 Service Router",
+        "type": "product",
+        "aliases": [
+          "7750 Service Router"
+        ],
+        "supports": [
+          {
+            "node_id": "e-4ada081877438011cdbc4ee5",
+            "mention": "7750 Service Router",
+            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "官方明确该路由器平台集中 IP 路由与光能力，项目拟采用。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Aureon",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "mention": "Aureon",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告的 About Aureon 确认其美国中西部连接及数据中心服务商身份。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "t3 Broadband",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "mention": "t3 Broadband",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "新闻稿 About t3 Broadband 明确其网络基础设施设计和交付角色。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Nokia ICE7 coherent optics",
+        "type": "product",
+        "aliases": [
+          "ICE7"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "mention": "ICE7",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 1.2T ICE7 是此次部署的相干光学器件。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Multi-rail in-line amplifier",
+        "type": "technology",
+        "aliases": [
+          "多轨光放大器"
+        ],
+        "supports": [
+          {
+            "node_id": "e-42ad5697a6e501960ecf7d7a",
+            "mention": "多轨光放大器",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Nokia 公告的 multi-rail in-line amplifier 小节定义按多纤部署的线放密度和机架结构。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Internet2",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-3fca8079600546da742aff41",
+            "mention": "Internet2",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确是美国科研教育网络和非营利组织，提供生产骨干试验路径。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Ciena WaveLogic 6 Nano",
+        "type": "product",
+        "aliases": [
+          "WaveLogic 6 Nano"
+        ],
+        "supports": [
+          {
+            "node_id": "e-3fca8079600546da742aff41",
+            "mention": "WaveLogic 6 Nano",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确为执行800G 2104公里演示的相干可插拔模块。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Optical Internetworking Forum",
+        "type": "organization",
+        "aliases": [
+          "OIF"
+        ],
+        "supports": [
+          {
+            "node_id": "e-abcb0b2df097f7d13c7d4444",
+            "mention": "OIF",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告由 OIF 官方发布，说明其组织负责跨厂光网络互操作规范。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "OIF 1600ZR",
+        "type": "standard",
+        "aliases": [
+          "1600ZR"
+        ],
+        "supports": [
+          {
+            "node_id": "e-abcb0b2df097f7d13c7d4444",
+            "mention": "1600ZR",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确发布 1600ZR Coherent Interfaces Implementation Agreement，定义1.6T单波链路。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Credo ZeroFlap optical transceivers",
+        "type": "product",
+        "aliases": [
+          "ZeroFlap"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d843efc125f297447c3db377",
+            "mention": "ZeroFlap",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "发布明确224G-based ZeroFlap 1.6T 光模块产品系列，含实时诊断。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Credo PILOT diagnostic platform",
+        "type": "product",
+        "aliases": [
+          "PILOT"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d843efc125f297447c3db377",
+            "mention": "PILOT",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告明确 PILOT 为实时链路诊断与分析平台。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Marvell Technology",
+        "type": "organization",
+        "aliases": [
+          "Marvell"
+        ],
+        "supports": [
+          {
+            "node_id": "e-71636bdf3605352a4ea33ebc",
+            "mention": "Marvell",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Marvell 官方投资及新闻稿明确为收购方和数据基础设施半导体厂商。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Polariton Technologies",
+        "type": "organization",
+        "aliases": [
+          "Polariton"
+        ],
+        "supports": [
+          {
+            "node_id": "e-71636bdf3605352a4ea33ebc",
+            "mention": "Polariton",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告明确瑞士等离激元硅光器件研发企业，是该次收购目标。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Microsoft",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-88e6d2430e56e5470bc9bb2a",
+            "mention": "Microsoft",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Azure 官方网络博客明确 Microsoft 为云网络建设和运营主体。 2026-12-24 重新核对当前已核实证据的原始出处，确认名称指向明确的实体类型与本事件角色。",
+        "distinct_from": {
+          "org-c47db7d91e32416a": "Microsoft 为公司整体和 Azure 光网络运营方；Microsoft Research 是其独立研究组织，本文证据来自 Azure 网络工程而非研究部门。"
+        }
+      }
+    ]
+  }
+}
