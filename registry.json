@@ -5512,6 +5512,118 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://arxiv.org/abs/2612.38845",
+      "event_key": "symboliclight-v3-activation-sparse-20261223",
+      "event_date": "2026-12-23",
+      "parent": "ai-operator-compiler",
+      "checked_date": "2026-12-24",
+      "summary": "2026-12-23 提交的 arXiv 论文提出 SymbolicLight V3（197.45M 参数），原生预训练的三站点激活稀疏双路径架构以 UnitRMSNorm 配连续 2 倍 FirmShrink 建立高斯稀疏固定点，每块并行运行局部注意力与因果 Conv1d 加 Griffin RG-LRU。500 亿 token 预训练后跳过 59.94% 骨干权重读取（64.26 MB/token 激活 INT8 读取），11 域困惑度 35.53 优于同配方稠密 GPT-2 194M 基线 37.82，协同设计内核在 RTX 5090 上达最高 1,400.7 token/s。",
+      "source_type": "arXiv 预印本论文",
+      "title": "SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82",
+      "source_key": "url:https://arxiv.org/abs/2612.38845",
+      "id": "e-e69b0cf5471056e2980f6b7c",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "SymbolicLight V3",
+        "激活稀疏",
+        "RTX 5090",
+        "推理内核",
+        "原生稀疏"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "骨干权重读取跳过率",
+          "value": "59.94%",
+          "context": "500 亿 token 预训练后，64.26 MB/token 激活 INT8 读取，作者自报"
+        },
+        {
+          "label": "11 域困惑度",
+          "value": "35.53 对稠密基线 37.82",
+          "context": "同配方 500 亿 token 稠密 GPT-2 194M 基线，作者自报"
+        },
+        {
+          "label": "RTX 5090 吞吐",
+          "value": "最高 1,400.7 token/s",
+          "context": "协同设计内核，4K 条件下 9.26 倍，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "symboliclight",
+            "mention": "SymbolicLight V3",
+            "verification": "原文标题与摘要明确 SymbolicLight V3 为 197.45M 参数的原生激活稀疏双路径架构，SymbolicLight V3 名称与角色明确。",
+            "candidate": {
+              "name": "SymbolicLight V3",
+              "type": "project",
+              "aliases": [
+                "SymbolicLight"
+              ],
+              "distinct_from": {
+                "product-cafe6b4e424e7347": "Amazon Ergo 是 Amazon 产品，SymbolicLight V3 是论文提出的原生稀疏模型架构，主体完全不同。",
+                "project-ec8207a3dde607f7": "vLLM 是推理服务框架，SymbolicLight V3 是模型架构与协同内核的研究项目，层级不同。"
+              }
+            }
+          },
+          {
+            "key": "rtx5090",
+            "mention": "RTX 5090",
+            "verification": "原文摘要明确协同设计内核在 RTX 5090 上达到 1,400.7 tok/s，RTX 5090 为具体硬件型号而非泛称。",
+            "candidate": {
+              "name": "NVIDIA GeForce RTX 5090",
+              "type": "product",
+              "aliases": [
+                "RTX 5090"
+              ],
+              "distinct_from": {
+                "product-79204ed9e3ad0eb3": "Intel GPU D270 是 Intel 预生产推理 GPU，RTX 5090 是 NVIDIA 消费级 GPU，厂商与产品不同。",
+                "org-nvidia": "NVIDIA 是机构，RTX 5090 是其具体 GPU 产品型号，两者层级不同。"
+              }
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "symboliclight",
+            "predicate": "runs_on",
+            "object": "rtx5090",
+            "statement": "SymbolicLight V3 协同设计内核在 RTX 5090 上运行并达最高 1,400.7 token/s。",
+            "boundary": "限原文内核与 4K 条件，作者自报。",
+            "verification": "摘要明确 co-designed kernels 在 RTX 5090 上给出吞吐与带宽数字。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 RTX 5090 内核句",
+              "predicate_reason": "原文证明内核软件实际运行于 RTX 5090 计算平台完成测量，属于软件运行于硬件平台的精确关系，故用 runs_on。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 vLLM 为 Amazon Ergo 引入激活稀疏内核的事后稀疏执行优化；本条为 SymbolicLight V3 原生预训练稀疏架构加协同内核，主体、训练方式与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 85,
+        "base_sha": "a14959adeab729f366c87d3e7fa351baab339950"
+      },
+      "path": "nodes/e-e69b0cf5471056e2980f6b7c.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "source_type": "厂商官方技术博客（Coherent）",
       "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
       "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
@@ -12236,10 +12348,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 11,
+        "pending": 12,
         "closed": 7,
-        "entity_candidates": 3,
-        "relation_candidates": 16,
+        "entity_candidates": 5,
+        "relation_candidates": 17,
         "trend_candidates": 3
       },
       "items": [
@@ -12678,6 +12790,68 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-e69b0cf5471056e2980f6b7c",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "symboliclight",
+              "mention": "SymbolicLight V3",
+              "verification": "原文标题与摘要明确 SymbolicLight V3 为 197.45M 参数的原生激活稀疏双路径架构，SymbolicLight V3 名称与角色明确。",
+              "candidate": {
+                "name": "SymbolicLight V3",
+                "type": "project",
+                "aliases": [
+                  "SymbolicLight"
+                ],
+                "distinct_from": {
+                  "product-cafe6b4e424e7347": "Amazon Ergo 是 Amazon 产品，SymbolicLight V3 是论文提出的原生稀疏模型架构，主体完全不同。",
+                  "project-ec8207a3dde607f7": "vLLM 是推理服务框架，SymbolicLight V3 是模型架构与协同内核的研究项目，层级不同。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "rtx5090",
+              "mention": "RTX 5090",
+              "verification": "原文摘要明确协同设计内核在 RTX 5090 上达到 1,400.7 tok/s，RTX 5090 为具体硬件型号而非泛称。",
+              "candidate": {
+                "name": "NVIDIA GeForce RTX 5090",
+                "type": "product",
+                "aliases": [
+                  "RTX 5090"
+                ],
+                "distinct_from": {
+                  "product-79204ed9e3ad0eb3": "Intel GPU D270 是 Intel 预生产推理 GPU，RTX 5090 是 NVIDIA 消费级 GPU，厂商与产品不同。",
+                  "org-nvidia": "NVIDIA 是机构，RTX 5090 是其具体 GPU 产品型号，两者层级不同。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "symboliclight",
+              "predicate": "runs_on",
+              "object": "rtx5090",
+              "statement": "SymbolicLight V3 协同设计内核在 RTX 5090 上运行并达最高 1,400.7 token/s。",
+              "boundary": "限原文内核与 4K 条件，作者自报。",
+              "verification": "摘要明确 co-designed kernels 在 RTX 5090 上给出吞吐与带宽数字。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 RTX 5090 内核句",
+                "predicate_reason": "原文证明内核软件实际运行于 RTX 5090 计算平台完成测量，属于软件运行于硬件平台的精确关系，故用 runs_on。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-e854e30e4ae76d51d9ef653b",
           "state": "pending",
           "entities": [],
@@ -12877,7 +13051,8 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
-        "e-b91cdd64878bf7f0f5f8a5fe"
+        "e-b91cdd64878bf7f0f5f8a5fe",
+        "e-e69b0cf5471056e2980f6b7c"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -12923,7 +13098,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 41,
+      "verified_evidence": 42,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
@@ -13941,6 +14116,18 @@
           "source_type": "公开专利申请文本",
           "checked_date": "2026-12-22",
           "parent": "n-kv3"
+        },
+        {
+          "id": "evt-22c84260c5b3590deeee3eef94952ea4",
+          "event_key": "symboliclight-v3-activation-sparse-20261223",
+          "evidence_id": "e-e69b0cf5471056e2980f6b7c",
+          "title": "SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.38845",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-24",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-29f2ef31ec4af166ca5ca6dea9c4fb0a",
@@ -15931,6 +16118,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-791ec11ee138c57c35a63acb55cff00f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e69b0cf5471056e2980f6b7c",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
@@ -16559,15 +16754,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 41,
+        "events": 42,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 82,
+        "tasks": 83,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "2d7f18cc4a9a73374a147c116e61f25ede3ef08577d9c368ed74901b9a4d22c7"
+      "snapshot": "fdd2083018d615d8336fc414f7a9642fc16d6d33240dfeb612d98d19a20e5052"
     }
   }
 }

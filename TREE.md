@@ -7,6 +7,7 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
+        - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
