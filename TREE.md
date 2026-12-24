@@ -84,6 +84,7 @@
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
+          - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实
         - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
           - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究
         - [跨集群 KV 传输](nodes/n-kv4.md) · 待核实

@@ -5143,6 +5143,155 @@
       "entity_issues": []
     },
     {
+      "summary": "2026-12-23 提交的 arXiv 论文提出 SluiceKV 控制面，协调分层 KV 缓存的存储 I/O 与 GPU 请求准入：Page Lifecycle Ledger 区分传输丢弃与 DRAM 驱逐，StreamRelease 在读取威胁截止时间且重算更快时跨张量并行 rank 提前终止读取并保留共同确认的最长连续前缀，背景写入被拆分以让读取穿插。Llama 3.1 8B 在 SATA SSD 上，平均 TTFT 目标达成率从 SGLang 原生 write-through 策略的 91.46% 升至 94.38%，磁盘读取量下降 37.4%。",
+      "source_type": "arXiv 预印本论文",
+      "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
+      "parent": "n-kv1",
+      "checked_date": "2026-12-24",
+      "event_date": "2026-12-23",
+      "source_url": "https://arxiv.org/abs/2612.39579",
+      "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+      "source_key": "url:https://arxiv.org/abs/2612.39579",
+      "id": "e-e40d5f24784852c4c2cc85d4",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "SluiceKV",
+        "KV 缓存",
+        "分层缓存",
+        "SGLang",
+        "TTFT",
+        "GPU 准入"
+      ],
+      "related": [
+        "n-kv2",
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "平均 TTFT 目标达成率",
+          "value": "91.46% 升至 94.38%",
+          "context": "Llama 3.1 8B、SATA SSD，对比 SGLang 原生 write-through 策略，作者自报"
+        },
+        {
+          "label": "磁盘读取量",
+          "value": "下降 37.4%",
+          "context": "同上条件，作者自报；写量同时上升"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "sluicekv",
+            "mention": "SluiceKV",
+            "verification": "原文标题与摘要明确 SluiceKV 为协调存储 I/O 与 GPU 准入的控制面名称，并给出其三个机制组件。",
+            "candidate": {
+              "name": "SluiceKV",
+              "type": "project",
+              "aliases": [
+                "SluiceKV control plane"
+              ],
+              "distinct_from": {
+                "project-6c87e5496f592f3c": "SGLang 是推理服务框架，SluiceKV 是协调其分层 KV 读取与准入的控制面，层级不同。",
+                "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享项目，SluiceKV 是单系统分层缓存 I/O 与准入控制面，机制不同。",
+                "tech-kv-cache": "KV Cache 是键值缓存概念本身，SluiceKV 是管理其分层读取生命周期的具体系统。"
+              }
+            }
+          },
+          {
+            "key": "kv",
+            "mention": "KV 缓存",
+            "verification": "原文 tiered key-value (KV) caches 即已登记的 KV Cache 概念，中文以 KV 缓存指代。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "原文以 SGLang 的预取超时与原生 write-through 策略为基线，即已登记的开源推理项目 SGLang。",
+            "canonical_id": "project-6c87e5496f592f3c"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "sluicekv",
+            "predicate": "uses",
+            "object": "kv",
+            "statement": "SluiceKV 管理分层 KV 缓存页的读取、丢弃与驱逐生命周期。",
+            "boundary": "限原文三模型评估与分层缓存设置。",
+            "verification": "摘要明确 SluiceKV 的 Page Lifecycle Ledger 区分 KV 页的传输丢弃与使用前驱逐。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 Page Lifecycle Ledger 句",
+              "predicate_reason": "原文证明该控制面以 KV 缓存状态为直接管理对象并据此调度，属于机制采用信息状态的实验关系，故用 uses。"
+            }
+          },
+          {
+            "subject": "sluicekv",
+            "predicate": "uses",
+            "object": "sglang",
+            "statement": "SluiceKV 在 SGLang 服务路径上协调预取超时后的读取取消与准入。",
+            "boundary": "限原文评估配置，未声称上游合并。",
+            "verification": "摘要称预取超时让 SGLang 重算缺失 KV，并以 SGLang 原生策略为对比基线。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要 SGLang prefetch timeout 句",
+              "predicate_reason": "原文把 SluiceKV 放在 SGLang 的预取与重算路径中评估，是软件组件采用推理框架的实验关系，故用 uses 而非 runs_on 硬件平台。"
+            }
+          }
+        ],
+        "trend_candidates": [
+          {
+            "trend_id": "n-kv1",
+            "predicate": "supports",
+            "statement": "SluiceKV 实验支持实例内分层 KV 复用需要 I/O 与准入联合调度的方向。",
+            "boundary": "单篇预印本、SATA SSD 与文中负载，未独立复现。",
+            "verification": "原文报告达成率 91.46% 升至 94.38% 且磁盘读取降 37.4%，同时披露写量代价。"
+          }
+        ],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 llm-d 三层 KV 缓存、StarInfer 机架内 KV 共享与 Cloudflare TEPD 分离；本条为 SluiceKV 以页生命周期区分传输丢弃/驱逐并协调 SSD 读取取消与 GPU 准入，主体、机制与事件日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 85,
+        "base_sha": "48db8c4a984cd8b987211b4a1094e1a50ce32e6d"
+      },
+      "path": "nodes/e-e40d5f24784852c4c2cc85d4.md",
+      "resolved_entities": [
+        {
+          "id": "project-6c87e5496f592f3c",
+          "name": "SGLang",
+          "type": "project",
+          "matched_aliases": [
+            "SGLang"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV 缓存"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "厂商官方技术博客（Coherent）",
       "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
       "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
@@ -11867,11 +12016,11 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 9,
+        "pending": 10,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 11,
-        "trend_candidates": 1
+        "entity_candidates": 1,
+        "relation_candidates": 13,
+        "trend_candidates": 2
       },
       "items": [
         {
@@ -12128,6 +12277,79 @@
           "trend_candidates": []
         },
         {
+          "id": "e-e40d5f24784852c4c2cc85d4",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "sluicekv",
+              "mention": "SluiceKV",
+              "verification": "原文标题与摘要明确 SluiceKV 为协调存储 I/O 与 GPU 准入的控制面名称，并给出其三个机制组件。",
+              "candidate": {
+                "name": "SluiceKV",
+                "type": "project",
+                "aliases": [
+                  "SluiceKV control plane"
+                ],
+                "distinct_from": {
+                  "project-6c87e5496f592f3c": "SGLang 是推理服务框架，SluiceKV 是协调其分层 KV 读取与准入的控制面，层级不同。",
+                  "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享项目，SluiceKV 是单系统分层缓存 I/O 与准入控制面，机制不同。",
+                  "tech-kv-cache": "KV Cache 是键值缓存概念本身，SluiceKV 是管理其分层读取生命周期的具体系统。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "sluicekv",
+              "predicate": "uses",
+              "object": "kv",
+              "statement": "SluiceKV 管理分层 KV 缓存页的读取、丢弃与驱逐生命周期。",
+              "boundary": "限原文三模型评估与分层缓存设置。",
+              "verification": "摘要明确 SluiceKV 的 Page Lifecycle Ledger 区分 KV 页的传输丢弃与使用前驱逐。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 Page Lifecycle Ledger 句",
+                "predicate_reason": "原文证明该控制面以 KV 缓存状态为直接管理对象并据此调度，属于机制采用信息状态的实验关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            },
+            {
+              "subject": "sluicekv",
+              "predicate": "uses",
+              "object": "sglang",
+              "statement": "SluiceKV 在 SGLang 服务路径上协调预取超时后的读取取消与准入。",
+              "boundary": "限原文评估配置，未声称上游合并。",
+              "verification": "摘要称预取超时让 SGLang 重算缺失 KV，并以 SGLang 原生策略为对比基线。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要 SGLang prefetch timeout 句",
+                "predicate_reason": "原文把 SluiceKV 放在 SGLang 的预取与重算路径中评估，是软件组件采用推理框架的实验关系，故用 uses 而非 runs_on 硬件平台。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "project-6c87e5496f592f3c"
+            }
+          ],
+          "trend_candidates": [
+            {
+              "trend_id": "n-kv1",
+              "predicate": "supports",
+              "statement": "SluiceKV 实验支持实例内分层 KV 复用需要 I/O 与准入联合调度的方向。",
+              "boundary": "单篇预印本、SATA SSD 与文中负载，未独立复现。",
+              "verification": "原文报告达成率 91.46% 升至 94.38% 且磁盘读取降 37.4%，同时披露写量代价。",
+              "state": "manual_review"
+            }
+          ],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-e854e30e4ae76d51d9ef653b",
           "state": "pending",
           "entities": [],
@@ -12373,7 +12595,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 39,
+      "verified_evidence": 40,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
@@ -12383,8 +12605,18 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "related_verified_events": 8,
+        "related_verified_events": 9,
         "candidate_evidence": [
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
           {
             "id": "e-9a5685a750a3733ac422f1a5",
             "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
@@ -12663,6 +12895,54 @@
         "state": "review_existing"
       },
       {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 4,
+        "candidate_evidence": [
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
         "related_verified_events": 4,
@@ -12753,44 +13033,6 @@
             "event_date": "2025-03-18",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv1",
-        "title": "实例内 Prefix 与 KV 复用",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-layer",
-            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
-            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-07-30",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -13687,6 +13929,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-dfc35dc681c8456a3d73ea98be3b6683",
+          "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
+          "evidence_id": "e-e40d5f24784852c4c2cc85d4",
+          "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.39579",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-24",
+          "parent": "n-kv1"
         },
         {
           "id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
@@ -15333,6 +15587,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e40d5f24784852c4c2cc85d4",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f9f812a8f269b88634d4b38f0a40a38d",
           "kind": "semantic_enrichment",
           "target_id": "e-e854e30e4ae76d51d9ef653b",
@@ -15700,6 +15962,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-e40d5f24784852c4c2cc85d4",
             "e-n-kv-llmd-tpu-20261222",
             "e-d5e8d0f5f53af1dfb8102226",
             "e-n-layer"
@@ -15792,6 +16055,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-e40d5f24784852c4c2cc85d4",
             "e-9a5685a750a3733ac422f1a5",
             "e-n-kv-llmd-tpu-20261222",
             "e-82cf11057499e945d3a85823",
@@ -15925,15 +16189,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 39,
+        "events": 40,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 80,
+        "tasks": 81,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "2482bdc7b0142db04629b01b510334d8e892fc1ea5a251e2635f7bb5b33792df"
+      "snapshot": "4ea53e9d2e1628d2b28ce580867519c034ae1702480962711a32e1590e7d4ae3"
     }
   }
 }

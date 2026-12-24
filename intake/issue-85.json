@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "issue": 85,
+  "base_sha": "48db8c4a984cd8b987211b4a1094e1a50ce32e6d",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-e40d5f24784852c4c2cc85d4",
+      "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 2,
+        "trend_candidates": 1
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e69b0cf5471056e2980f6b7c",
+      "event_key": "symboliclight-v3-activation-sparse-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid ontology verification"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-962bd363a12fcfc2238487d9",
+      "event_key": "atrium-oracle-kv-cache-management-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-dynamo-disaggregation",
+          "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+          "score": 0.438,
+          "title_similarity": 0.297,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-disaggregated-serving-nixl-documentation"
+        },
+        {
+          "id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "score": 0.379,
+          "title_similarity": 0.226,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-v1-ga-20260312"
+        },
+        {
+          "id": "e-36a73e7707ac3599d2a0e1fc",
+          "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+          "score": 0.361,
+          "title_similarity": 0.226,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "aws-efav5-nitro-technical-blog-20261221"
+        },
+        {
+          "id": "e-e40d5f24784852c4c2cc85d4",
+          "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+          "score": 0.334,
+          "title_similarity": 0.086,
+          "shared_entities": [
+            "project-6c87e5496f592f3c",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "project-6c87e5496f592f3c",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-e18fd34e3b49d769b93a2363",
+      "event_key": "rampmeter-kv-metastability-agentic-serving-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [
+        {
+          "id": "tech-decode",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    }
+  ]
+}
