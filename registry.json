@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 49,
+    "canonical_entity_count": 64,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -643,6 +643,242 @@
           "source_url": "https://arxiv.org/abs/2612.34363"
         }
       ]
+    },
+    {
+      "id": "org-240389f4b730bad4",
+      "name": "AMD",
+      "type": "organization",
+      "aliases": [
+        "AMD"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-003cde232f3e597d3fdf6a3f",
+          "mention": "AMD",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-fe0db7f674504b69",
+      "name": "Triton Low-level Language Extensions",
+      "type": "technology",
+      "aliases": [
+        "Triton Low-level Language Extensions",
+        "TLX"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-003cde232f3e597d3fdf6a3f",
+          "mention": "TLX",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html"
+        }
+      ]
+    },
+    {
+      "id": "product-b44b0fdeea656059",
+      "name": "AMD Instinct MI350",
+      "type": "product",
+      "aliases": [
+        "AMD Instinct MI350",
+        "MI350"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-003cde232f3e597d3fdf6a3f",
+          "mention": "MI350",
+          "source_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/tlx-on-amd-instinct-gpus.html"
+        }
+      ]
+    },
+    {
+      "id": "org-738e22f0acab814c",
+      "name": "Cloudflare",
+      "type": "organization",
+      "aliases": [
+        "Cloudflare"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-08c72842037ffdc6ddd2e117",
+          "mention": "Cloudflare",
+          "source_url": "https://blog.cloudflare.com/autonomous-waf/"
+        },
+        {
+          "node_id": "e-f8a23a4c24b2069a2e5bdda8",
+          "mention": "Cloudflare",
+          "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+        }
+      ]
+    },
+    {
+      "id": "tech-4774a711d6f45042",
+      "name": "Autonomous WAF",
+      "type": "technology",
+      "aliases": [
+        "Autonomous WAF"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-08c72842037ffdc6ddd2e117",
+          "mention": "Autonomous WAF",
+          "source_url": "https://blog.cloudflare.com/autonomous-waf/"
+        }
+      ]
+    },
+    {
+      "id": "tech-942d8abc75dd8476",
+      "name": "eBPF",
+      "type": "technology",
+      "aliases": [
+        "eBPF"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-f8a23a4c24b2069a2e5bdda8",
+          "mention": "eBPF",
+          "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+        }
+      ]
+    },
+    {
+      "id": "org-6fb6377695c740ad",
+      "name": "Sivers Semiconductors",
+      "type": "organization",
+      "aliases": [
+        "Sivers Semiconductors",
+        "Sivers"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-07813a07f4ab38de7d0e085d",
+          "mention": "Sivers Semiconductors",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/"
+        }
+      ]
+    },
+    {
+      "id": "org-f1990afe0ecb10c7",
+      "name": "WT Microelectronics",
+      "type": "organization",
+      "aliases": [
+        "WT Microelectronics"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-07813a07f4ab38de7d0e085d",
+          "mention": "WT Microelectronics",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/"
+        }
+      ]
+    },
+    {
+      "id": "tech-175b05811bd3094b",
+      "name": "InP DFB laser",
+      "type": "technology",
+      "aliases": [
+        "InP DFB laser",
+        "InP DFB"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-07813a07f4ab38de7d0e085d",
+          "mention": "InP DFB",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/"
+        }
+      ]
+    },
+    {
+      "id": "org-d78c885f62110165",
+      "name": "AST SpaceMobile",
+      "type": "organization",
+      "aliases": [
+        "AST SpaceMobile"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8978553a8ccbe4bd38c91713",
+          "mention": "AST SpaceMobile",
+          "source_url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        }
+      ]
+    },
+    {
+      "id": "org-2ab6d53e717a0e0d",
+      "name": "Nokia",
+      "type": "organization",
+      "aliases": [
+        "Nokia"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d779c48c530416b328988429",
+          "mention": "Nokia",
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/"
+        }
+      ]
+    },
+    {
+      "id": "org-27b8bd373dace457",
+      "name": "Airtel Africa",
+      "type": "organization",
+      "aliases": [
+        "Airtel Africa"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d779c48c530416b328988429",
+          "mention": "Airtel Africa",
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/"
+        }
+      ]
+    },
+    {
+      "id": "tech-4bb790d2f8b20aed",
+      "name": "FDD Massive MIMO",
+      "type": "technology",
+      "aliases": [
+        "FDD Massive MIMO"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d779c48c530416b328988429",
+          "mention": "FDD Massive MIMO",
+          "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/"
+        }
+      ]
+    },
+    {
+      "id": "org-88a1a75812a05316",
+      "name": "Amazon Web Services",
+      "type": "organization",
+      "aliases": [
+        "Amazon Web Services",
+        "AWS"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-36a73e7707ac3599d2a0e1fc",
+          "mention": "AWS",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        }
+      ]
+    },
+    {
+      "id": "tech-53bec2428f290ed2",
+      "name": "Elastic Fabric Adapter v5",
+      "type": "technology",
+      "aliases": [
+        "Elastic Fabric Adapter v5",
+        "EFAv5"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-36a73e7707ac3599d2a0e1fc",
+          "mention": "EFAv5",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -937,7 +1173,32 @@
         "base_sha": "29cb9d71b7b22bb3a1974f19c0c93e6eae55eefe"
       },
       "path": "nodes/e-003cde232f3e597d3fdf6a3f.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-240389f4b730bad4",
+          "name": "AMD",
+          "type": "organization",
+          "matched_aliases": [
+            "AMD"
+          ]
+        },
+        {
+          "id": "product-b44b0fdeea656059",
+          "name": "AMD Instinct MI350",
+          "type": "product",
+          "matched_aliases": [
+            "MI350"
+          ]
+        },
+        {
+          "id": "tech-fe0db7f674504b69",
+          "name": "Triton Low-level Language Extensions",
+          "type": "technology",
+          "matched_aliases": [
+            "TLX"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -1063,7 +1324,33 @@
         "base_sha": "ec8b21a15f97ee39bdff38053f773006497f9476"
       },
       "path": "nodes/e-07813a07f4ab38de7d0e085d.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-6fb6377695c740ad",
+          "name": "Sivers Semiconductors",
+          "type": "organization",
+          "matched_aliases": [
+            "Sivers Semiconductors",
+            "Sivers"
+          ]
+        },
+        {
+          "id": "org-f1990afe0ecb10c7",
+          "name": "WT Microelectronics",
+          "type": "organization",
+          "matched_aliases": [
+            "WT Microelectronics"
+          ]
+        },
+        {
+          "id": "tech-175b05811bd3094b",
+          "name": "InP DFB laser",
+          "type": "technology",
+          "matched_aliases": [
+            "InP DFB"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -1108,7 +1395,24 @@
         "base_sha": "6660e81c27ca555249b39ed29109088d5dde8e33"
       },
       "path": "nodes/e-08c72842037ffdc6ddd2e117.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-738e22f0acab814c",
+          "name": "Cloudflare",
+          "type": "organization",
+          "matched_aliases": [
+            "Cloudflare"
+          ]
+        },
+        {
+          "id": "tech-4774a711d6f45042",
+          "name": "Autonomous WAF",
+          "type": "technology",
+          "matched_aliases": [
+            "Autonomous WAF"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -1322,6 +1626,14 @@
       "path": "nodes/e-36a73e7707ac3599d2a0e1fc.md",
       "resolved_entities": [
         {
+          "id": "org-88a1a75812a05316",
+          "name": "Amazon Web Services",
+          "type": "organization",
+          "matched_aliases": [
+            "AWS"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
@@ -1336,6 +1648,14 @@
           "matched_aliases": [
             "NVIDIA Dynamo",
             "Dynamo"
+          ]
+        },
+        {
+          "id": "tech-53bec2428f290ed2",
+          "name": "Elastic Fabric Adapter v5",
+          "type": "technology",
+          "matched_aliases": [
+            "EFAv5"
           ]
         },
         {
@@ -1848,7 +2168,16 @@
         "base_sha": "53cb73063628b7b246cedb774d1ec2083db0e080"
       },
       "path": "nodes/e-8978553a8ccbe4bd38c91713.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-d78c885f62110165",
+          "name": "AST SpaceMobile",
+          "type": "organization",
+          "matched_aliases": [
+            "AST SpaceMobile"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -2238,7 +2567,32 @@
         "base_sha": "802236dcaffff53155910d17c13daed1a4660791"
       },
       "path": "nodes/e-d779c48c530416b328988429.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-27b8bd373dace457",
+          "name": "Airtel Africa",
+          "type": "organization",
+          "matched_aliases": [
+            "Airtel Africa"
+          ]
+        },
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "tech-4bb790d2f8b20aed",
+          "name": "FDD Massive MIMO",
+          "type": "technology",
+          "matched_aliases": [
+            "FDD Massive MIMO"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -2431,7 +2785,24 @@
         "base_sha": "29cb9d71b7b22bb3a1974f19c0c93e6eae55eefe"
       },
       "path": "nodes/e-f8a23a4c24b2069a2e5bdda8.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-738e22f0acab814c",
+          "name": "Cloudflare",
+          "type": "organization",
+          "matched_aliases": [
+            "Cloudflare"
+          ]
+        },
+        {
+          "id": "tech-942d8abc75dd8476",
+          "name": "eBPF",
+          "type": "technology",
+          "matched_aliases": [
+            "eBPF"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -5960,14 +6331,8 @@
     ],
     "gaps": {
       "evidence_without_entities": [
-        "e-003cde232f3e597d3fdf6a3f",
-        "e-07813a07f4ab38de7d0e085d",
-        "e-08c72842037ffdc6ddd2e117",
         "e-2c4e012764d1e285c9a96ef9",
-        "e-8978553a8ccbe4bd38c91713",
-        "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-d779c48c530416b328988429",
-        "e-f8a23a4c24b2069a2e5bdda8"
+        "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
