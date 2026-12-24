@@ -4,6 +4,40 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 TEMPLATE=(ROOT/'scripts/tree-template.html').read_text()
 class UIScalingTest(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_source_management_projection_and_render(self):
+        self.assertIn('data-ops="#sources">信源管理',TEMPLATE)
+        self.assertIn("else if(hash==='#sources')sourcesPage(p)",TEMPLATE)
+        prefix=TEMPLATE[TEMPLATE.index('function opsLink('):TEMPLATE.index('function domainName(')]
+        source=TEMPLATE[TEMPLATE.index('const sourceCatalog='):TEMPLATE.index('function renderOperations(')]
+        fixture=r'''
+class Element{
+  constructor(tag,text,cls){this.tag=tag;this.textContent=text??'';this.className=cls||'';this.children=[];this.attrs={};this.value='';this.style={};this.hidden=false;this.disabled=false}
+  append(...xs){this.children.push(...xs)} replaceChildren(...xs){this.children=[...xs]}
+  setAttribute(k,v){this.attrs[k]=v} scrollIntoView(){}
+}
+const el=(tag,t,c)=>new Element(tag,t,c),repoUrl='https://github.com/genesis-agents/insight-tree',repoApi='https://api.github.com/repos/genesis-agents/insight-tree',selected='root';
+const torontoDay=()=> '2026-12-24';
+const all=(e,cls)=>(e.className?.split(' ').includes(cls)?[e]:[]).concat((e.children||[]).flatMap(x=>all(x,cls)));
+const strings=e=>[e.textContent,...(e.children||[]).map(strings)].join(' ');
+'''
+        js=fixture+prefix+source+r'''
+const radar={version:1,groups:[{id:'network',title:'网络',seeds:['example.com','overdue.com']},{id:'research',title:'科研',seeds:['example.com','unseen.com']}]};
+const audits=[{path:'discovery/sources/2026-12-22-sources.json',data:{date:'2026-12-22',candidates:[{domain:'example.com',group:'network',status:'admitted',role:'官方技术研究',checked_date:'2026-12-22',source_url:'https://example.com/tech'},{domain:'held.com',group:'research',status:'held',verification:'待确认',next_check:'读官网'}]}}];
+const runs=[{path:'discovery/runs/2026-12-10-scan.json',data:{date:'2026-12-10',candidates:[],queries:[{lane:'historical',group:'network',window_days:90,status:'completed',opened_urls:['https://overdue.com/a']}]}},{path:'discovery/runs/2026-12-23-scan.json',data:{date:'2026-12-23',candidates:[],queries:[{lane:'historical',group:'network',window_days:30,status:'partial',opened_urls:['https://sub.example.com/a']},{lane:'historical',group:'research',window_days:365,status:'blocked',opened_urls:[]}]}}];
+const v=sourceProjection(radar,audits,runs,'2026-12-24');
+if(v.unique!==3||v.fresh!==1||v.ever!==2||v.reviewed!==1||v.candidates.length!==1)throw Error('wrong unique/visit/audit counts');
+if(v.groups[0].history[0].completed||v.groups[0].history[1].completed!=='2026-12-10'||v.groups[1].history[2].completed)throw Error('partial or blocked history treated as complete');
+if(sourceSafeUrl('javascript:alert(1)')||sourceSafeUrl('https://user:pw@example.com'))throw Error('unsafe source link');
+if(sourcePathList([{type:'file',name:'2026-12-24-ok.json',path:'discovery/runs/2026-12-24-ok.json'},{type:'file',name:'2026-12-24-bad.json',path:'../2026-12-24-bad.json'}],'discovery/runs').length!==1)throw Error('unsafe manifest path');
+Object.assign(sourceCatalog,{radar,audits,runs,loaded:true,loading:false,offset:{audits:1,runs:2},paths:{audits:audits.map(a=>a.path),runs:runs.map(r=>r.path)}});
+const page=el('div');sourcesPage(page);const rows=all(page,'source-list-row');
+if(rows.length!==3||!strings(page).includes('held.com')||!strings(page).includes('未见访问')||!strings(page).includes('部分'))throw Error('missing real catalog or audit display');
+const inputs=all(page,'ops-filters')[0].children;
+inputs[0].value='example.com';inputs[0].oninput();
+if(all(page,'source-list-row').length!==1)throw Error('search does not filter');
+'''
+        subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
     def test_no_all_record_selectors(self):
         for forbidden in ('traceSelect','reports.map((r,i)=>','...dates.map(d=>','...globalDomains.map(n=>[n.id,n.title])'):
             self.assertNotIn(forbidden,TEMPLATE)
