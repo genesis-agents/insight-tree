@@ -8179,6 +8179,37 @@
         }
       },
       {
+        "id": "r-1dcfe160490471b61547b231",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "runs_on",
+        "object": "product-79204ed9e3ad0eb3",
+        "evidence_ids": [
+          "e-d541cd30592eaed7e483cabd"
+        ],
+        "statement": "vLLM（Intel XPU 支持版）在单卡 Intel GPU D270 上运行 Qwen4-35B-A3B 推理实测。",
+        "boundary": "预生产硬件与原文测试版本（vllm-openai v0.34.0 容器、XPU 分支），2026-12-12 Intel 自测。",
+        "verification": "2026-12-24 独立打开 Intel 官方页：Frameworks 列 SGLang and vLLM，GPU SW stack 脚注列 vLLM 容器与 XPU 分支，硬件为单卡 D270。",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-d541cd30592eaed7e483cabd": "GPU SW stack 脚注 vLLM 行与 Hardware 行"
+          },
+          "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非泛化 uses。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d541cd30592eaed7e483cabd",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-229bda9e930cb17f174a38d2",
         "subject": "org-738e22f0acab814c",
         "predicate": "publishes",
@@ -8252,6 +8283,37 @@
         }
       },
       {
+        "id": "r-26836a3885a9b8a33f6f63b2",
+        "subject": "tech-49fcb268ee7041c8",
+        "predicate": "uses",
+        "object": "tech-96dffd307f7b4bcc",
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5"
+        ],
+        "statement": "Ericsson SEPP 在量子安全 5G 漫游 PoC 中以混合后量子 TLS 密钥交换保护 N32 接口，并完成 TLS 握手互通。",
+        "boundary": "限 2026-11-17 Telefónica Germany 实验室 PoC，未证明生产网络全面部署。",
+        "verification": "2026-12-24 独立打开 Ericsson 官方新闻稿：PoC introduced hybrid post-quantum TLS key exchange into Ericsson SEPP functionality，trial achieved successful TLS handshakes。",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-01b1c0fbc69f68fb5e90d0d5": "A practical path toward quantum-safe networks 节 SEPP/TLS 段"
+          },
+          "predicate_reason": "原文明确 SEPP 功能内引入混合后量子 TLS 并完成握手互通，是网元机制在试验中采用 TLS 机制的已落实关系，故用 uses。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-01b1c0fbc69f68fb5e90d0d5",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-37af7af5aea0c21b5720aa3c",
         "subject": "org-hyperlume",
         "predicate": "uses",
@@ -8309,6 +8371,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-42abbcec16f2b8a48b57a4ce",
+        "subject": "org-738e22f0acab814c",
+        "predicate": "develops",
+        "object": "tech-1d045a810a8151ee",
+        "evidence_ids": [
+          "e-9a5685a750a3733ac422f1a5"
+        ],
+        "statement": "Cloudflare 开发 TEPD 分离架构，把分词与视觉编码拆为独立可扩缩服务，先用于 DeepSeek-V4.1-Flash-1214 生产部署。",
+        "boundary": "仅限原文所述 Workers AI 部署与该模型，其他模型为后续计划。",
+        "verification": "2026-12-24 独立打开 Cloudflare 官方博客原文，开头称 we separated tokenization and vision encoding into independently scalable services, a serving architecture we call TEPD，并报告生产 p95 TTFT 下降 51.9%。",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-9a5685a750a3733ac422f1a5": "博客开头 TEPD 定义段（we separated tokenization and vision encoding...）"
+          },
+          "predicate_reason": "原文以第一人称描述 Cloudflare 自行拆分四阶段服务并命名该架构，研发主体与技术机制客体明确，属于 develops 而非单纯采用。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-45c9a32ebd44c241afe452d2",
@@ -8471,6 +8564,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-6aa43a98ef0ad14a2eef68f5",
+        "subject": "tech-1d045a810a8151ee",
+        "predicate": "uses",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-9a5685a750a3733ac422f1a5"
+        ],
+        "statement": "TEPD 以 KV 缓存感知路由判定缓存命中，跳过已缓存前缀覆盖图像的重复编码。",
+        "boundary": "命中判定基于最终一致的 KV Lookup 索引，误判时快速失败重试。",
+        "verification": "原文 KV cache-aware routing 节与 Improving disaggregated vision encoding 节明确描述以最长缓存前缀判定并 skip re-encoding。",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "information_state",
+          "mode": "production",
+          "source_locator": {
+            "e-9a5685a750a3733ac422f1a5": "KV cache-aware routing 节与 skip re-encoding 段"
+          },
+          "predicate_reason": "原文明确 TEPD 路由以 KV 缓存命中状态决定是否调用编码器，是机制在生产中采用信息状态的已落实关系，故用 uses。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-6b3b7ced1e75961ad226db49",
@@ -8910,6 +9034,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-a7f8ee66421fff59c07d8eaa",
+        "subject": "tech-1d045a810a8151ee",
+        "predicate": "uses",
+        "object": "project-ec8207a3dde607f7",
+        "evidence_ids": [
+          "e-9a5685a750a3733ac422f1a5"
+        ],
+        "statement": "TEPD 的分词服务运行 vLLM launch render 入口，编码服务运行 vLLM mm-encoder-only 模式。",
+        "boundary": "仅限原文实现；分词服务不加载模型权重。",
+        "verification": "原文 Enabling disaggregated tokenization and encoding 节写明 tokenizer service runs vLLM launch render，编码节写明 encoder service runs vLLM in --mm-encoder-only mode。",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "software",
+          "mode": "production",
+          "source_locator": {
+            "e-9a5685a750a3733ac422f1a5": "Enabling disaggregated tokenization and encoding 节与 vision encoding 节"
+          },
+          "predicate_reason": "原文两个服务分别运行 vLLM 的具体入口与模式，是架构机制采用软件组件的生产关系，故用 uses 而非开发关系。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-a832b1357d21b161f8b96f3c",
         "subject": "tech-cpo",
         "predicate": "uses",
@@ -9011,6 +9166,68 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-c447fec2918804dd3479e36c",
+        "subject": "org-738e22f0acab814c",
+        "predicate": "uses",
+        "object": "project-2bdf5932925584b9",
+        "evidence_ids": [
+          "e-9a5685a750a3733ac422f1a5"
+        ],
+        "statement": "Cloudflare 以 Mooncake 在预填充 pod 间共享 KV 缓存（L3 分布式 KV 缓存）。",
+        "boundary": "仅限原文所述 Workers AI 推理部署。",
+        "verification": "原文 Caching opportunities 节直述 At Cloudflare, we use Mooncake to share KV cache across prefill pods。",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "production",
+          "source_locator": {
+            "e-9a5685a750a3733ac422f1a5": "Caching opportunities 节 Mooncake 段"
+          },
+          "predicate_reason": "原文直述 Cloudflare 使用 Mooncake 跨 pod 共享 KV 缓存，为机构在生产中采用软件的已落实关系，故用 uses。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-cfa9a5e6ec49b49755cb78c7",
+        "subject": "project-6c87e5496f592f3c",
+        "predicate": "runs_on",
+        "object": "product-79204ed9e3ad0eb3",
+        "evidence_ids": [
+          "e-d541cd30592eaed7e483cabd"
+        ],
+        "statement": "SGLang（Intel XPU 支持版）在单卡 Intel GPU D270 上运行 Qwen4-35B-A3B 推理实测。",
+        "boundary": "预生产硬件与原文测试版本（sglang v0.5.23 容器、XPU 分支），2026-12-12 Intel 自测。",
+        "verification": "Intel 官方页 Frameworks 列 SGLang and vLLM，GPU SW stack 脚注列 SGLang 容器与 qwen4_xpu_support 分支，硬件为单卡 D270。",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-d541cd30592eaed7e483cabd": "GPU SW stack 脚注 SGLang 行与 Hardware 行"
+          },
+          "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非泛化 uses。"
+        },
+        "checked_date": "2026-12-24",
+        "claim_level": "source_documented",
+        "sources": [
+          {
+            "id": "e-d541cd30592eaed7e483cabd",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-d2e20f1011977ff9117a23c3",
@@ -9241,6 +9458,20 @@
           "r-82e2daaa7d989d614c0b6ae8",
           "r-b7ac7b5b4c3a2f72acd7f761",
           "r-37af7af5aea0c21b5720aa3c"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-24-daily-evidence.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-24",
+        "relation_ids": [
+          "r-42abbcec16f2b8a48b57a4ce",
+          "r-6aa43a98ef0ad14a2eef68f5",
+          "r-c447fec2918804dd3479e36c",
+          "r-a7f8ee66421fff59c07d8eaa",
+          "r-1dcfe160490471b61547b231",
+          "r-cfa9a5e6ec49b49755cb78c7",
+          "r-26836a3885a9b8a33f6f63b2"
         ]
       }
     ],
@@ -9882,10 +10113,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 27,
-        "pending": 10,
-        "closed": 1,
+        "pending": 9,
+        "closed": 2,
         "entity_candidates": 1,
-        "relation_candidates": 19,
+        "relation_candidates": 12,
         "trend_candidates": 1
       },
       "items": [
@@ -9898,21 +10129,9 @@
         },
         {
           "id": "e-01b1c0fbc69f68fb5e90d0d5",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "e3",
-              "predicate": "uses",
-              "object": "e5",
-              "statement": "SEPP 通过 TLS 握手实现本次 N32 漫游接口安全互通测试。",
-              "boundary": "限官方 PoC，未证明生产网络全面部署。",
-              "verification": "核对 Ericsson 官方新闻稿中的 hybrid post-quantum TLS 与两类 SEPP 握手互通描述。",
-              "state": "precision_review",
-              "subject_id": "tech-49fcb268ee7041c8",
-              "object_id": "tech-96dffd307f7b4bcc"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -10055,80 +10274,7 @@
           "id": "e-9a5685a750a3733ac422f1a5",
           "state": "pending",
           "entities": [],
-          "relations": [
-            {
-              "boundary": "仅限原文所述 Workers AI 部署与该模型，其他模型为后续计划。",
-              "object": "tepd",
-              "predicate": "develops",
-              "statement": "Cloudflare 开发并上线 TEPD 分离架构，先用于 DeepSeek-V4.1-Flash-1214 生产部署。",
-              "subject": "cloudflare",
-              "verification": "原文称 we separated tokenization and vision encoding into independently scalable services 并报告生产切换结果。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "博客开头 TEPD 定义段",
-                "predicate_reason": "原文以第一人称描述 Cloudflare 自行拆分四阶段服务并上线生产，属于明确的研发主体与技术机制关系，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-738e22f0acab814c",
-              "object_id": "tech-1d045a810a8151ee"
-            },
-            {
-              "boundary": "命中判定基于最终一致的 KV Lookup 索引，误判时快速失败重试。",
-              "object": "kv",
-              "predicate": "uses",
-              "statement": "TEPD 以 KV 缓存感知路由判定缓存命中，跳过已缓存前缀的重复图像编码。",
-              "subject": "tepd",
-              "verification": "原文 KV cache-aware routing 与 skip re-encoding 两节明确描述该机制。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "information_state",
-                "mode": "production",
-                "source_locator": "KV cache-aware routing 节",
-                "predicate_reason": "原文明确 TEPD 路由以 KV 缓存命中判定决定是否编码，是机制采用信息状态的已落实生产关系，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "tech-1d045a810a8151ee",
-              "object_id": "tech-kv-cache"
-            },
-            {
-              "boundary": "仅限原文所述 Workers AI 推理部署。",
-              "object": "mooncake",
-              "predicate": "uses",
-              "statement": "Cloudflare 以 Mooncake 在预填充 pod 间共享 KV 缓存。",
-              "subject": "cloudflare",
-              "verification": "原文称 At Cloudflare, we use Mooncake to share KV cache across prefill pods。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "software",
-                "mode": "production",
-                "source_locator": "Caching opportunities 节",
-                "predicate_reason": "原文直述 Cloudflare 使用 Mooncake 跨 pod 共享 KV 缓存，为机构采用软件的已落实关系，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "org-738e22f0acab814c",
-              "object_id": "project-2bdf5932925584b9"
-            },
-            {
-              "boundary": "仅限原文实现，SGLang 上游支持为计划中事项。",
-              "object": "vllm",
-              "predicate": "uses",
-              "statement": "TEPD 的分词服务与编码服务分别运行 vLLM 的 render 入口与 mm-encoder-only 模式。",
-              "subject": "tepd",
-              "verification": "原文 Enabling disaggregated tokenization and encoding 两节明确写明 vLLM 入口与模式。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "software",
-                "mode": "production",
-                "source_locator": "Enabling disaggregated tokenization 节",
-                "predicate_reason": "原文分词与编码服务分别运行 vLLM 的 render 与 mm-encoder-only 入口，是架构机制采用软件组件的关系，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "tech-1d045a810a8151ee",
-              "object_id": "project-ec8207a3dde607f7"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [
             {
               "boundary": "单厂商自报生产数据，流量构成两窗口不同，未经独立复现。",
@@ -10219,42 +10365,6 @@
               },
               "state": "entity_pending",
               "subject_id": null,
-              "object_id": "product-79204ed9e3ad0eb3"
-            },
-            {
-              "subject": "vllm",
-              "predicate": "runs_on",
-              "object": "d270",
-              "statement": "vLLM（Intel XPU 支持版）在单卡 D270 上运行 Qwen4-35B-A3B 实测。",
-              "boundary": "仅限原文预生产硬件与测试版本。",
-              "verification": "原文脚注列出 vLLM 容器与 XPU 分支，64 并发结果标注为 vLLM 单卡运行。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "experiment",
-                "source_locator": "GPU SW stack 脚注 vLLM 行",
-                "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "product-79204ed9e3ad0eb3"
-            },
-            {
-              "subject": "sglang",
-              "predicate": "runs_on",
-              "object": "d270",
-              "statement": "SGLang（Intel XPU 支持版）在单卡 D270 上运行同一模型实测。",
-              "boundary": "仅限原文预生产硬件与测试版本。",
-              "verification": "原文脚注列出 SGLang 容器与 XPU 分支，框架栏并列 SGLang 与 vLLM 双栈。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "experiment",
-                "source_locator": "GPU SW stack 脚注 SGLang 行",
-                "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-6c87e5496f592f3c",
               "object_id": "product-79204ed9e3ad0eb3"
             }
           ],
@@ -10514,8 +10624,8 @@
     },
     "health": {
       "verified_evidence": 38,
-      "evidence_with_relations": 23,
-      "entities_with_relations": 50,
+      "evidence_with_relations": 25,
+      "entities_with_relations": 55,
       "trends_with_related_evidence_pending_review": 23,
       "trends_without_direct_evidence_links": 15
     },
@@ -11883,6 +11993,26 @@
       ],
       "assertions": [
         {
+          "id": "ast-094def947622bb182d5142331f1394b8",
+          "relation_id": "r-cfa9a5e6ec49b49755cb78c7",
+          "event_id": "evt-0fd90f0129de183705381858c6a40807",
+          "evidence_id": "e-d541cd30592eaed7e483cabd",
+          "subject": "project-6c87e5496f592f3c",
+          "predicate": "runs_on",
+          "object": "product-79204ed9e3ad0eb3",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "GPU SW stack 脚注 SGLang 行与 Hardware 行",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-0f745599e4bf5cc2b3b8699f7af6634c",
           "relation_id": "r-0d0f62ac2f621838d6bc95e5",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -12183,6 +12313,26 @@
           "replacement_relation_id": "r-6b6d37238e8d71a866b33f32"
         },
         {
+          "id": "ast-51d82253aa535610e98232ea95329894",
+          "relation_id": "r-c447fec2918804dd3479e36c",
+          "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
+          "evidence_id": "e-9a5685a750a3733ac422f1a5",
+          "subject": "org-738e22f0acab814c",
+          "predicate": "uses",
+          "object": "project-2bdf5932925584b9",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "Caching opportunities 节 Mooncake 段",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-59b0e05b39c50cb99835f9373055fcbe",
           "relation_id": "r-d2e20f1011977ff9117a23c3",
           "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
@@ -12238,6 +12388,26 @@
           "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-6864a2c436d1dc55c766fa6c2bca9ab3",
+          "relation_id": "r-26836a3885a9b8a33f6f63b2",
+          "event_id": "evt-c43da6bcab5922b77bb365761097c450",
+          "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "subject": "tech-49fcb268ee7041c8",
+          "predicate": "uses",
+          "object": "tech-96dffd307f7b4bcc",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "A practical path toward quantum-safe networks 节 SEPP/TLS 段",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -12503,6 +12673,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-94494947126e70c4beaaf043f201fa77",
+          "relation_id": "r-a7f8ee66421fff59c07d8eaa",
+          "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
+          "evidence_id": "e-9a5685a750a3733ac422f1a5",
+          "subject": "tech-1d045a810a8151ee",
+          "predicate": "uses",
+          "object": "project-ec8207a3dde607f7",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "Enabling disaggregated tokenization and encoding 节与 vision encoding 节",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-9aa3a422baaf2aeca7f0772156391eae",
           "relation_id": "r-f24fc3127a19199981a19d13",
           "event_id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
@@ -12558,6 +12748,26 @@
           "source_url": "https://arxiv.org/abs/2612.34363",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-af10be5209364c2c773ecd7ea63ac8d3",
+          "relation_id": "r-6aa43a98ef0ad14a2eef68f5",
+          "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
+          "evidence_id": "e-9a5685a750a3733ac422f1a5",
+          "subject": "tech-1d045a810a8151ee",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "KV cache-aware routing 节与 skip re-encoding 段",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -12658,6 +12868,26 @@
           "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
           "source_event_date": "2026-03-12",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-dd51274af924481e71a445e3fc3a9a3d",
+          "relation_id": "r-42abbcec16f2b8a48b57a4ce",
+          "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
+          "evidence_id": "e-9a5685a750a3733ac422f1a5",
+          "subject": "org-738e22f0acab814c",
+          "predicate": "develops",
+          "object": "tech-1d045a810a8151ee",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "博客开头 TEPD 定义段（we separated tokenization and vision encoding...）",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -12778,6 +13008,26 @@
           "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-f2fc02e2ded16817b93c3f1b70bbedff",
+          "relation_id": "r-1dcfe160490471b61547b231",
+          "event_id": "evt-0fd90f0129de183705381858c6a40807",
+          "evidence_id": "e-d541cd30592eaed7e483cabd",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "runs_on",
+          "object": "product-79204ed9e3ad0eb3",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "GPU SW stack 脚注 vLLM 行与 Hardware 行",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13084,14 +13334,6 @@
           "id": "task-ce76c2febaeed4b4996f69631ca93532",
           "kind": "semantic_enrichment",
           "target_id": "e-cbc79a76e59a7b23b78caae3",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-f4e35fcf083ba5821a8b44e507436890",
-          "kind": "semantic_enrichment",
-          "target_id": "e-01b1c0fbc69f68fb5e90d0d5",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -13712,14 +13954,14 @@
       "feedback": [],
       "metrics": {
         "events": 38,
-        "active_assertion_anchors": 40,
+        "active_assertion_anchors": 47,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 24,
-        "tasks": 91,
+        "structured_active_anchors": 31,
+        "tasks": 90,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "7d58663d237bc1c3adc6f69d43493bc44be8f858b5ba2eaa5bf682f8629fc221"
+      "snapshot": "41b8cff1125ac3df9de3eb647f1a430a59d1449af3b19ccb3ececc5cbb8abb6a"
     }
   }
 }
