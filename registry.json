@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 152,
+    "canonical_entity_count": 167,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2274,6 +2274,243 @@
           "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365"
         }
       ]
+    },
+    {
+      "id": "tech-51deb08e9dcc846f",
+      "name": "Hollow Core Fiber",
+      "type": "technology",
+      "aliases": [
+        "Hollow Core Fiber",
+        "空芯光纤",
+        "HCF"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-88e6d2430e56e5470bc9bb2a",
+          "mention": "空芯光纤",
+          "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365"
+        }
+      ]
+    },
+    {
+      "id": "org-6f41ae374e276746",
+      "name": "Astera Labs",
+      "type": "organization",
+      "aliases": [
+        "Astera Labs"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "mention": "Astera Labs",
+          "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
+        }
+      ]
+    },
+    {
+      "id": "product-d569cef4f436fabe",
+      "name": "Astera Labs Orion",
+      "type": "product",
+      "aliases": [
+        "Astera Labs Orion",
+        "Orion"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "mention": "Orion",
+          "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
+        }
+      ]
+    },
+    {
+      "id": "org-cd59dba60b48f106",
+      "name": "Digital Realty",
+      "type": "organization",
+      "aliases": [
+        "Digital Realty"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fbbb5d399a2eb00eed14edc8",
+          "mention": "Digital Realty",
+          "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+        }
+      ]
+    },
+    {
+      "id": "product-8d0983948278c9ba",
+      "name": "Digital Realty ServiceFabric MCP",
+      "type": "product",
+      "aliases": [
+        "Digital Realty ServiceFabric MCP",
+        "ServiceFabric MCP"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fbbb5d399a2eb00eed14edc8",
+          "mention": "ServiceFabric MCP",
+          "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+        }
+      ]
+    },
+    {
+      "id": "standard-4e9d1c3edd7305ea",
+      "name": "Model Context Protocol",
+      "type": "standard",
+      "aliases": [
+        "Model Context Protocol",
+        "MCP"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fbbb5d399a2eb00eed14edc8",
+          "mention": "MCP",
+          "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+        }
+      ]
+    },
+    {
+      "id": "tech-94b6a23a9112fa86",
+      "name": "AI Private Exchange",
+      "type": "technology",
+      "aliases": [
+        "AI Private Exchange",
+        "AIPx"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fbbb5d399a2eb00eed14edc8",
+          "mention": "AIPx",
+          "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+        }
+      ]
+    },
+    {
+      "id": "org-28236bb68000cb95",
+      "name": "Eaton",
+      "type": "organization",
+      "aliases": [
+        "Eaton"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-57e1be1d2632667eb37ac04b",
+          "mention": "Eaton",
+          "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html"
+        }
+      ]
+    },
+    {
+      "id": "product-dccc0118304b5ff0",
+      "name": "Eaton Beam Rubin DSX",
+      "type": "product",
+      "aliases": [
+        "Eaton Beam Rubin DSX",
+        "Beam Rubin DSX"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-57e1be1d2632667eb37ac04b",
+          "mention": "Beam Rubin DSX",
+          "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html"
+        }
+      ]
+    },
+    {
+      "id": "org-b652e109ac0596b1",
+      "name": "O-RAN Alliance",
+      "type": "organization",
+      "aliases": [
+        "O-RAN Alliance"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-09dca9f505e9507929cb97cd",
+          "mention": "O-RAN Alliance",
+          "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005"
+        }
+      ]
+    },
+    {
+      "id": "standard-3eb75c4cb7d84ed5",
+      "name": "O-RAN Release 5",
+      "type": "standard",
+      "aliases": [
+        "O-RAN Release 5",
+        "R005",
+        "O-RAN-R005"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-09dca9f505e9507929cb97cd",
+          "mention": "R005",
+          "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005"
+        }
+      ]
+    },
+    {
+      "id": "org-f41035a907b4e131",
+      "name": "Akamai Technologies",
+      "type": "organization",
+      "aliases": [
+        "Akamai Technologies",
+        "Akamai"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5a5396b544689ba3370a0018",
+          "mention": "Akamai",
+          "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+        }
+      ]
+    },
+    {
+      "id": "tech-35d1ad7b3b05abc0",
+      "name": "NVIDIA AI Grid",
+      "type": "technology",
+      "aliases": [
+        "NVIDIA AI Grid",
+        "AI Grid"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5a5396b544689ba3370a0018",
+          "mention": "AI Grid",
+          "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+        }
+      ]
+    },
+    {
+      "id": "org-832e91e5a273d861",
+      "name": "Lightmatter",
+      "type": "organization",
+      "aliases": [
+        "Lightmatter"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d7ffd49f5b17128dce3445b5",
+          "mention": "Lightmatter",
+          "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+        }
+      ]
+    },
+    {
+      "id": "org-96aee8d677e77aa4",
+      "name": "Qualcomm Technologies",
+      "type": "organization",
+      "aliases": [
+        "Qualcomm Technologies",
+        "Qualcomm"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d7ffd49f5b17128dce3445b5",
+          "mention": "Qualcomm",
+          "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -3369,6 +3606,22 @@
       "path": "nodes/e-09dca9f505e9507929cb97cd.md",
       "resolved_entities": [
         {
+          "id": "org-b652e109ac0596b1",
+          "name": "O-RAN Alliance",
+          "type": "organization",
+          "matched_aliases": [
+            "O-RAN Alliance"
+          ]
+        },
+        {
+          "id": "standard-3eb75c4cb7d84ed5",
+          "name": "O-RAN Release 5",
+          "type": "standard",
+          "matched_aliases": [
+            "R005"
+          ]
+        },
+        {
           "id": "tech-airan",
           "name": "AI-RAN",
           "type": "concept",
@@ -3470,7 +3723,25 @@
         "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
       },
       "path": "nodes/e-0f1b24afbbae4bd95e5fc1a3.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-6f41ae374e276746",
+          "name": "Astera Labs",
+          "type": "organization",
+          "matched_aliases": [
+            "Astera Labs"
+          ]
+        },
+        {
+          "id": "product-d569cef4f436fabe",
+          "name": "Astera Labs Orion",
+          "type": "product",
+          "matched_aliases": [
+            "Astera Labs Orion",
+            "Orion"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -5137,11 +5408,27 @@
       "path": "nodes/e-57e1be1d2632667eb37ac04b.md",
       "resolved_entities": [
         {
+          "id": "org-28236bb68000cb95",
+          "name": "Eaton",
+          "type": "organization",
+          "matched_aliases": [
+            "Eaton"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        },
+        {
+          "id": "product-dccc0118304b5ff0",
+          "name": "Eaton Beam Rubin DSX",
+          "type": "product",
+          "matched_aliases": [
+            "Beam Rubin DSX"
           ]
         }
       ],
@@ -5243,11 +5530,28 @@
       "path": "nodes/e-5a5396b544689ba3370a0018.md",
       "resolved_entities": [
         {
+          "id": "org-f41035a907b4e131",
+          "name": "Akamai Technologies",
+          "type": "organization",
+          "matched_aliases": [
+            "Akamai"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-35d1ad7b3b05abc0",
+          "name": "NVIDIA AI Grid",
+          "type": "technology",
+          "matched_aliases": [
+            "NVIDIA AI Grid",
+            "AI Grid"
           ]
         }
       ],
@@ -5929,6 +6233,15 @@
           "type": "organization",
           "matched_aliases": [
             "Microsoft"
+          ]
+        },
+        {
+          "id": "tech-51deb08e9dcc846f",
+          "name": "Hollow Core Fiber",
+          "type": "technology",
+          "matched_aliases": [
+            "空芯光纤",
+            "HCF"
           ]
         }
       ],
@@ -8773,6 +9086,22 @@
       "path": "nodes/e-d7ffd49f5b17128dce3445b5.md",
       "resolved_entities": [
         {
+          "id": "org-832e91e5a273d861",
+          "name": "Lightmatter",
+          "type": "organization",
+          "matched_aliases": [
+            "Lightmatter"
+          ]
+        },
+        {
+          "id": "org-96aee8d677e77aa4",
+          "name": "Qualcomm Technologies",
+          "type": "organization",
+          "matched_aliases": [
+            "Qualcomm"
+          ]
+        },
+        {
           "id": "tech-cpo",
           "name": "Co-Packaged Optics (CPO)",
           "type": "concept",
@@ -10121,7 +10450,41 @@
         "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
       },
       "path": "nodes/e-fbbb5d399a2eb00eed14edc8.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-cd59dba60b48f106",
+          "name": "Digital Realty",
+          "type": "organization",
+          "matched_aliases": [
+            "Digital Realty"
+          ]
+        },
+        {
+          "id": "product-8d0983948278c9ba",
+          "name": "Digital Realty ServiceFabric MCP",
+          "type": "product",
+          "matched_aliases": [
+            "Digital Realty ServiceFabric MCP",
+            "ServiceFabric MCP"
+          ]
+        },
+        {
+          "id": "standard-4e9d1c3edd7305ea",
+          "name": "Model Context Protocol",
+          "type": "standard",
+          "matched_aliases": [
+            "MCP"
+          ]
+        },
+        {
+          "id": "tech-94b6a23a9112fa86",
+          "name": "AI Private Exchange",
+          "type": "technology",
+          "matched_aliases": [
+            "AIPx"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -16238,7 +16601,7 @@
         "legacy_unreviewed": 23,
         "pending": 34,
         "closed": 7,
-        "entity_candidates": 21,
+        "entity_candidates": 6,
         "relation_candidates": 45,
         "trend_candidates": 4
       },
@@ -16358,35 +16721,7 @@
         {
           "id": "e-09dca9f505e9507929cb97cd",
           "state": "pending",
-          "entities": [
-            {
-              "key": "oran",
-              "mention": "O-RAN Alliance",
-              "verification": "原文为 O-RAN Alliance 官方公告，明确其规范发布及R005工作。",
-              "candidate": {
-                "name": "O-RAN Alliance",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "r005",
-              "mention": "R005",
-              "verification": "原标题明确 Specification Release 5 (O-RAN-R005) 已完成。",
-              "candidate": {
-                "name": "O-RAN Release 5",
-                "type": "standard",
-                "aliases": [
-                  "R005",
-                  "O-RAN-R005"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "oran",
@@ -16402,9 +16737,9 @@
                 "source_locator": "公告完成时间与 release notes 段",
                 "predicate_reason": "原文明确记载 O-RAN Alliance 公开 R005 规范完成公告；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-b652e109ac0596b1",
+              "object_id": "standard-3eb75c4cb7d84ed5"
             }
           ],
           "trend_candidates": [],
@@ -16413,34 +16748,7 @@
         {
           "id": "e-0f1b24afbbae4bd95e5fc1a3",
           "state": "pending",
-          "entities": [
-            {
-              "key": "astera",
-              "mention": "Astera Labs",
-              "verification": "官方投资人公告明确 Astera Labs 为半导体互联方案厂商和 Orion 发布者。",
-              "candidate": {
-                "name": "Astera Labs",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "orion",
-              "mention": "Orion",
-              "verification": "原文明确 Orion 为 compute-agnostic 机架级参考设计。",
-              "candidate": {
-                "name": "Astera Labs Orion",
-                "type": "product",
-                "aliases": [
-                  "Orion"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "astera",
@@ -16456,9 +16764,9 @@
                 "source_locator": "公告首段及 modular rack scale 部分",
                 "predicate_reason": "原文明确记载 Astera Labs 公布自身 Orion 模块化参考架构；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-6f41ae374e276746",
+              "object_id": "product-d569cef4f436fabe"
             }
           ],
           "trend_candidates": [],
@@ -16684,34 +16992,7 @@
         {
           "id": "e-57e1be1d2632667eb37ac04b",
           "state": "pending",
-          "entities": [
-            {
-              "key": "eaton",
-              "mention": "Eaton",
-              "verification": "Eaton 官方公告明确其电力管理企业和 Beam 方案发布主体。",
-              "candidate": {
-                "name": "Eaton",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "beam",
-              "mention": "Beam Rubin DSX",
-              "verification": "官方发布定义为从网侧供电到芯片冷却的模块化解决方案。",
-              "candidate": {
-                "name": "Eaton Beam Rubin DSX",
-                "type": "product",
-                "aliases": [
-                  "Beam Rubin DSX"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "eaton",
@@ -16727,9 +17008,9 @@
                 "source_locator": "官方公告导语及 platform 段",
                 "predicate_reason": "原文明确记载 Eaton 发布自有 Beam Rubin DSX 供电与冷却方案；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-28236bb68000cb95",
+              "object_id": "product-dccc0118304b5ff0"
             }
           ],
           "trend_candidates": [],
@@ -16738,36 +17019,7 @@
         {
           "id": "e-5a5396b544689ba3370a0018",
           "state": "pending",
-          "entities": [
-            {
-              "key": "akamai",
-              "mention": "Akamai",
-              "verification": "Akamai 官方发布明确自身全球边缘和推理云平台运营方。",
-              "candidate": {
-                "name": "Akamai Technologies",
-                "type": "organization",
-                "aliases": [
-                  "Akamai"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "grid",
-              "mention": "AI Grid",
-              "verification": "原文明确 NVIDIA AI Grid 是分布式推理部署参考设计。",
-              "candidate": {
-                "name": "NVIDIA AI Grid",
-                "type": "technology",
-                "aliases": [
-                  "AI Grid"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "akamai",
@@ -16783,9 +17035,9 @@
                 "source_locator": "Architecture of Tokenomics 及公告导语",
                 "predicate_reason": "原文明确记载 Akamai 宣布实施 NVIDIA AI Grid 架构；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-f41035a907b4e131",
+              "object_id": "tech-35d1ad7b3b05abc0"
             }
           ],
           "trend_candidates": [],
@@ -16900,23 +17152,7 @@
         {
           "id": "e-88e6d2430e56e5470bc9bb2a",
           "state": "pending",
-          "entities": [
-            {
-              "key": "hcf",
-              "mention": "空芯光纤",
-              "verification": "文章明确 HCF 空芯光纤技术用于 Azure 实际生产网络。",
-              "candidate": {
-                "name": "Hollow Core Fiber",
-                "type": "technology",
-                "aliases": [
-                  "空芯光纤",
-                  "HCF"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ms",
@@ -16932,9 +17168,9 @@
                 "source_locator": "Delivering at scale 段",
                 "predicate_reason": "原文明确记载 Microsoft Azure 生产网络采用空芯光纤；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-9fbf261b62c1d7c0",
-              "object_id": null
+              "object_id": "tech-51deb08e9dcc846f"
             }
           ],
           "trend_candidates": [],
@@ -17361,32 +17597,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "lm",
-              "mention": "Lightmatter",
-              "verification": "其原始公告明确 Lightmatter 提供 Passage 光子引擎及样片验证。",
-              "candidate": {
-                "name": "Lightmatter",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "qc",
-              "mention": "Qualcomm",
-              "verification": "原文明确其112G PAM4 SerDes 参与样片集成。",
-              "candidate": {
-                "name": "Qualcomm Technologies",
-                "type": "organization",
-                "aliases": [
-                  "Qualcomm"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "passage",
               "mention": "Passage",
               "verification": "原文明确 Passage 为 CPO 光子引擎及评估模块产品。",
@@ -17667,62 +17877,7 @@
         {
           "id": "e-fbbb5d399a2eb00eed14edc8",
           "state": "pending",
-          "entities": [
-            {
-              "key": "dr",
-              "mention": "Digital Realty",
-              "verification": "官方投资人公告明确其数据中心运营商和 ServiceFabric 发布者身份。",
-              "candidate": {
-                "name": "Digital Realty",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "sf",
-              "mention": "ServiceFabric MCP",
-              "verification": "公告明确该控制接口产品提供 AI-native programmable controls。",
-              "candidate": {
-                "name": "Digital Realty ServiceFabric MCP",
-                "type": "product",
-                "aliases": [
-                  "ServiceFabric MCP"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "mcp",
-              "mention": "MCP",
-              "verification": "公告说明 Model Context Protocol 作为 Agent 与基础设施的标准化接口。",
-              "candidate": {
-                "name": "Model Context Protocol",
-                "type": "standard",
-                "aliases": [
-                  "MCP"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "aipx",
-              "mention": "AIPx",
-              "verification": "原文明确 AIPx 是该控制面的底层架构与私有互联机制。",
-              "candidate": {
-                "name": "AI Private Exchange",
-                "type": "technology",
-                "aliases": [
-                  "AIPx"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "sf",
@@ -17738,9 +17893,9 @@
                 "source_locator": "公告导语及 four capability areas",
                 "predicate_reason": "原文明确记载 ServiceFabric MCP 使用 Model Context Protocol 提供 Agent 访问控制面；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "product-8d0983948278c9ba",
+              "object_id": "standard-4e9d1c3edd7305ea"
             }
           ],
           "trend_candidates": [],
@@ -17849,10 +18004,8 @@
     },
     "gaps": {
       "evidence_without_entities": [
-        "e-0f1b24afbbae4bd95e5fc1a3",
         "e-2c4e012764d1e285c9a96ef9",
-        "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-fbbb5d399a2eb00eed14edc8"
+        "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
