@@ -1107,6 +1107,231 @@
           "source_url": "https://arxiv.org/abs/2612.36314"
         }
       ]
+    },
+    {
+      "id": "tech-96dffd307f7b4bcc",
+      "name": "Transport Layer Security",
+      "type": "technology",
+      "aliases": [
+        "Transport Layer Security",
+        "TLS"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "mention": "TLS",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming"
+        }
+      ]
+    },
+    {
+      "id": "tech-6ae6315ef818c054",
+      "name": "Massive MIMO",
+      "type": "technology",
+      "aliases": [
+        "Massive MIMO"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "mention": "Massive MIMO",
+          "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio"
+        }
+      ]
+    },
+    {
+      "id": "tech-523964194daadaf3",
+      "name": "Direct-to-device satellite connectivity",
+      "type": "technology",
+      "aliases": [
+        "Direct-to-device satellite connectivity",
+        "direct-to-device",
+        "卫星直连"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8978553a8ccbe4bd38c91713",
+          "mention": "direct-to-device",
+          "source_url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        }
+      ]
+    },
+    {
+      "id": "org-dfea28ea0ac3566c",
+      "name": "UALink Consortium",
+      "type": "organization",
+      "aliases": [
+        "UALink Consortium",
+        "UALink 联盟"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8bff4427c697046b8f0d201b",
+          "mention": "UALink 联盟",
+          "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tech-1d045a810a8151ee",
+      "name": "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+      "type": "technology",
+      "aliases": [
+        "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+        "TEPD",
+        "TEPD disaggregation",
+        "TEPD 分离"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-9a5685a750a3733ac422f1a5",
+          "mention": "TEPD",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/"
+        }
+      ]
+    },
+    {
+      "id": "project-2bdf5932925584b9",
+      "name": "Mooncake",
+      "type": "project",
+      "aliases": [
+        "Mooncake",
+        "Mooncake distributed KV cache"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-9a5685a750a3733ac422f1a5",
+          "mention": "Mooncake",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/"
+        }
+      ]
+    },
+    {
+      "id": "org-551302f940070ad1",
+      "name": "Samsung Semiconductor",
+      "type": "organization",
+      "aliases": [
+        "Samsung Semiconductor"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cbc79a76e59a7b23b78caae3",
+          "mention": "Samsung Semiconductor",
+          "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+        }
+      ]
+    },
+    {
+      "id": "product-2d1a0e5000e137a6",
+      "name": "Exynos Modem 2700",
+      "type": "product",
+      "aliases": [
+        "Exynos Modem 2700"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cbc79a76e59a7b23b78caae3",
+          "mention": "Exynos Modem 2700",
+          "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+        }
+      ]
+    },
+    {
+      "id": "standard-6f465e76c3f6e50b",
+      "name": "3GPP Release 19",
+      "type": "standard",
+      "aliases": [
+        "3GPP Release 19",
+        "3GPP R19"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cbc79a76e59a7b23b78caae3",
+          "mention": "3GPP Release 19",
+          "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+        }
+      ]
+    },
+    {
+      "id": "product-79204ed9e3ad0eb3",
+      "name": "Intel GPU D270",
+      "type": "product",
+      "aliases": [
+        "Intel GPU D270",
+        "GPU D270",
+        "D270"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d541cd30592eaed7e483cabd",
+          "mention": "Intel GPU D270",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": "project-6c87e5496f592f3c",
+      "name": "SGLang",
+      "type": "project",
+      "aliases": [
+        "SGLang",
+        "SGLang inference framework"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d541cd30592eaed7e483cabd",
+          "mention": "SGLang",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": "product-bb2b6dba483447da",
+      "name": "Qwen4-35B-A3B",
+      "type": "product",
+      "aliases": [
+        "Qwen4-35B-A3B",
+        "Qwen4 35B A3B"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d541cd30592eaed7e483cabd",
+          "mention": "Qwen4-35B-A3B",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-ac43aeebbc1e0d62",
+      "name": "NVIDIA NVLink",
+      "type": "technology",
+      "aliases": [
+        "NVIDIA NVLink",
+        "NVLink"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d5e8d0f5f53af1dfb8102226",
+          "mention": "NVLink",
+          "source_url": "https://arxiv.org/abs/2612.35240"
+        }
+      ]
+    },
+    {
+      "id": "concept-703edac1f043ea06",
+      "name": "Low Earth Orbit",
+      "type": "concept",
+      "aliases": [
+        "Low Earth Orbit",
+        "LEO"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-f0c5cf8eec70d71e4d2c0183",
+          "mention": "LEO",
+          "source_url": "https://arxiv.org/abs/2612.36263"
+        }
+      ]
     }
   ]
 }
