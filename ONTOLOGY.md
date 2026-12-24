@@ -56,3 +56,6 @@ Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未�
 历史补全格式：新建 `ontology/reviews/<batch>.json`（branch `ontology/review-...`），JSON 为 `{version:1,agent,base_sha,checked_date,records:[{node_id,source_url,ontology_review}]}`。每批 1–15 个既有已核实、尚未有清单的证据，source_url 必须等于原始 HTTPS 信源；由 Agent 重新读原文、逐项核验后，仅新增此文件并重新生成 registry.json/tree.html。质量检查要求最新 main、纯新增、同一节点不得重复审查；不改原叶，不自动增加实体或断言关系，不自动合并新谓词/研究判断。后续修改清单或既有关系需另立候选人工审核。
 
 来源公开可核验性、事件边界、实体类型、谓词方向及独立来源阅读为 Agent 实质责任；代码只验证可判定的约束。候选数、待审数和正式覆盖必须单列。不存在可核验关系并非错误，不能为了覆盖率编造。
+
+## 查询与规模
+本体 UI 以名称/别名/ID 检索、类型过滤、固定页长、局部关系和按需待审详情作为入口，而非全量对象下拉框。遵循 SCALING.md 的查询契约与迁移检查点；目前为静态快照，不宣称亿级在线服务。
