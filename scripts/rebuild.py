@@ -5,6 +5,7 @@ from pathlib import Path
 import json, re
 from dedup import audit, resolve
 from research import build as build_research, guard_feedback
+from trend_guard import validate_trend_claims
 from enrichment import validate as validate_enrichment, queue as enrichment_queue, guard_intake, load_historical
 from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard, health as ontology_health, review_queue as ontology_review_queue
 ROOT=Path(__file__).resolve().parents[1]
@@ -70,6 +71,7 @@ def rebuild():
     if hard:raise ValueError('Hard duplicate evidence or entity ID: '+json.dumps(hard,ensure_ascii=False))
     quality={'hard_duplicate_issues':len(hard),'canonical_entity_count':len(ents),'nodes_with_unresolved_entity_aliases':sum(bool(n['entity_issues']) for n in rows)}
     registry={'schema_version':3,'root':'root','quality':quality,'entities':ents,'nodes':rows,'ontology':build_ontology(ROOT,rows,ents)}
+    validate_trend_claims(registry)
     registry['ontology']['enrichment']=enrichment_queue(rows,ents,registry['ontology'])
     registry['ontology']['gaps']=ontology_gaps(registry)
     registry['ontology']['health']=ontology_health(registry)

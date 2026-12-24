@@ -1,4 +1,6 @@
 import unittest
+from pathlib import Path
+from trend_guard import validate_trend_claims
 from copy import deepcopy
 from datetime import date
 from synthesis_guard import validate, changed_paths, snapshot_stats
@@ -48,4 +50,62 @@ class SynthesisTests(unittest.TestCase):
     def test_empty_allowed(self):
         p=deepcopy(REPORT);p['key_trends']=[]
         self.assertEqual(validate(R,p,'base',PATH),0)
+class FormalTrendTests(unittest.TestCase):
+    def setUp(self):
+        self.r=deepcopy(R)
+        self.n={'id':'claim','kind':'trend','title':'Directional claim','status':'待核实'}
+        self.r['nodes'].append(self.n)
+        self.r['ontology']={'relations':[]}
+        self.claim={'direction':'增强','period_start':'2026-12-21','period_end':'2026-12-27',
+                    'reviewed_date':'2026-12-28','baseline':'Comparison','mechanism':'Mechanism',
+                    'boundary':'Boundary including counterevidence search','falsifier':'Test',
+                    'evidence_ids':['e-1','e-2'],'counter_evidence_ids':[]}
+    def promote(self):
+        self.n.update(status='已核实',trend_assessment=deepcopy(self.claim))
+        self.r['ontology']['relations']=[
+            {'subject':i,'object':'claim','predicate':'supports','claim_level':'research_judgment',
+             'semantic_contract':'structured','evidence_ids':[i]} for i in ['e-1','e-2']]
+    def test_legacy_topic_not_promoted(self):
+        validate_trend_claims(self.r)
+        self.n['status']='已核实'
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+    def test_contract_with_two_explicit_events(self):
+        self.promote();validate_trend_claims(self.r)
+    def test_navigation_is_not_support(self):
+        self.promote();self.r['ontology']['relations'].pop()
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+    def test_duplicate_event_not_independent(self):
+        self.promote()
+        next(n for n in self.r['nodes'] if n['id']=='e-2')['event_key']='event-1'
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+    def test_post_period_event_is_rejected(self):
+        self.promote()
+        next(n for n in self.r['nodes'] if n['id']=='e-2')['event_date']='2026-12-28'
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+    def test_counter_needs_explicit_contradiction(self):
+        self.promote();self.n['trend_assessment']['counter_evidence_ids']=['e-3']
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+    def test_legacy_relation_not_precision_reviewed(self):
+        self.promote();self.r['ontology']['relations'][0]['semantic_contract']='legacy_unreviewed'
+        with self.assertRaises(ValueError):validate_trend_claims(self.r)
+
+class ResearchFirstPresentationTests(unittest.TestCase):
+    def test_research_first_runtime(self):
+        from test_ui_scaling import UIScalingTest
+        UIScalingTest('test_research_first_synthesis_and_trend_review_runtime').test_research_first_synthesis_and_trend_review_runtime()
+    def test_presentation_contract(self):
+        template=(Path(__file__).resolve().parents[1]/'scripts/tree-template.html').read_text()
+        synthesis=template.split('function synthesisPage(p){',1)[1].split('function ontologyPage',1)[0]
+        review=template.split('function reviewsPage(p){',1)[1].split('function copyBlock',1)[0]
+        self.assertIn('if(!archive.open)return',synthesis)
+        self.assertIn("archive.open=false;render()",synthesis)
+        self.assertLess(synthesis.index('output.append(intro)'),synthesis.index('output.append(grid)'))
+        self.assertLess(synthesis.index('output.append(grid)'),synthesis.index('output.append(audit)'))
+        self.assertIn('if(!audit.open||audit.childElementCount>1)return',synthesis)
+        self.assertLess(review.index('p.append(judgments)'),review.index('p.append(agenda)'))
+        self.assertLess(review.index('p.append(agenda)'),review.index('p.append(audit)'))
+        self.assertIn("n.status==='已核实'&&n.trend_assessment",review)
+        self.assertIn('related_verified_events',review)
+        self.assertIn('非支撑结论',review)
+        self.assertIn('结构演进、实时审核队列与规则',review)
 if __name__=='__main__':unittest.main(verbosity=2)
