@@ -19,3 +19,9 @@
 - 每周结构 Agent 遵循 STRUCTURE.md v2 的分级实证、时间跨度、同类比较与批次门禁；每天覆盖已合入的新主干及分支，不制造空壳。周期洞察 Agent 按 [SYNTHESIS.md](SYNTHESIS.md) 自主发布独立只增报告，以验证证据锚定关键趋势、重点线索和跨分支大颗粒研究机会，反哺下一期增长。报告不变更任何正式命题、证据、结构或字典。
 
 - 科研本体按 [ONTOLOGY.md](ONTOLOGY.md) 运行：每日独立发现原始证据明确支持的语义关系，检查知识缺口与公开反馈；纯新增 source_documented 关系单独走 ontology/relations- 分支、最新基线及 required quality，授权 Agent 逐条核查后正常合入。研究判断、矛盾、关系修订和类型演进需人工审核。每周结构 Agent 扫描本体类型缺口，周期 Agent 归纳关系覆盖和研究缺口，不伪造使用反馈。不得从共现推导事实。
+
+## 每次生长的语义闭环（强制）
+
+新增证据必须通过 [AGENT_API.md](AGENT_API.md) 的 `ontology_review` 服务端校验；缺失清单、已识别实体遗漏、无解释的零关系、空 insight/research 均不得作为新证据入库。硬重复仍跳过。Agent 逐条打开原始公开来源，独立核实实体身份、事件、方向性关系及边界；自动检查是结构检查，不是事实证明。禁止把共现、导航、相似性当成真实关系。
+
+每日先处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供人工审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。

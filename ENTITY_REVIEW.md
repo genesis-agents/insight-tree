@@ -36,3 +36,7 @@
 - `scripts/entity_review.py --guard` 对 latest main 重放实体审核并验证纯新增差异，quality 同时校验派生索引。Agent 执行联网事实与语义审核，服务端规则不伪称独立事实验证模型。没有新核实实体不制造增长。
 
 UI 顶部展示当前规范实体总数，Agent 接入页展示分类、已发布实体审核批次和新增数量。仅以 main 已合入的字典与回执计算，不将待审候选计入总数。
+
+## 与新增语料联动
+
+优先消费 registry.ontology.enrichment.items[*].entities。候选必须有对应已经合入的证据 ID、原始 source_url、实际 mention；使用当前字典再计算近邻及 distinct_from。按独立 entity-review Issue 走既有流程；只有源锚、纯新增、最新基线及必需 quality 全部通过才合入。合入后重算显式关系候选状态；候选不等于已登记。既有规范实体的唯一别名通过来源局部清单建立叶引用，不修改字典或全局别名；歧义、既有 ID 合并、别名修改另立待审。

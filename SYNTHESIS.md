@@ -62,3 +62,7 @@ cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同�
 4. 逐项独立复核报告全文，确认同仓库分支、最新 main 等于 report.base_sha、PR head 实际 SHA、完整差异，仅允许报告与生成网页；核实同一 head 的 **push** 事件 quality 通过（GitHub Actions integration 15368），mergeable_state=clean 后使用 expected_head_sha 正常 merge。检查失败、拒绝或等待则不绕过；基线陈旧关闭本 Agent 的陈旧 PR 保存历史，从最新 main 重新审视并构建/提交。不得更新 main ref、强推或改变保护规则。不对其他分支添加 CI 空提交。
 5. 回读 main 的报告、树网页及质量，核对 Pages 部署（若不能直接打开，诚实说明）。周期洞察页展示真实历史报告、证据链接及 snapshot 数据。报告已入库只是研究判断归纳，不属于新证据或正式趋势状态变更。重要新趋势、已有命题改写和结构迁移仍独立候选人工审议。
 6. 每次回报实际时间区间、关键趋势/线索/大颗粒数量、代表判断、证据范围和缺失、后续检索方向、PR/commit/Pages URL。每日 Agent 和每周结构 Agent 读取最新 reports，把可验证问题作为候选检索/分类任务，不重复造叶或部门信息。
+
+## 语义闭环与周期判断
+
+周期 Agent 分开统计已核实事实、正式规范实体/显式关系、待审清单、无直接证据或反证的命题。读取 ontology.enrichment.trend_candidates 和既有趋势队列，逐项核实来源、机制、时序、适用边界和反证；不能把候选、实体共现或导航关系算作趋势已经成立。大颗粒机会以独立事件与关系为依据，研究判断及重大命题变更仍需独立人工审核；报告注明积压和下一周期验证动作。

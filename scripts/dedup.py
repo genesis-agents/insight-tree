@@ -57,6 +57,8 @@ def entity_text(n):
     return normalize(' '.join(str(x or '') for x in [n.get('title'),n.get('summary'),n.get('parent'),*n.get('tags',[])]))
 def resolve(n,entities):
     text=entity_text(n);hits=[];amb=[]
+    from enrichment import approved_ids
+    reviewed=approved_ids(n,entities)
     explicit=set(n.get('entities',[]));ids={e['id'] for e in entities}
     unknown=explicit-ids
     aliases={}
@@ -65,6 +67,9 @@ def resolve(n,entities):
             aliases.setdefault(normalize(a),set()).add(e['id'])
     for e in entities:
         matched=sorted({a for a in e['aliases'] if alias_match(a,text)},key=lambda x:(-len(x),x))
+        if e['id'] in reviewed:
+            hits.append({'id':e['id'],'name':e['name'],'type':e['type'],'matched_aliases':matched})
+            continue
         if e.get('evidence'):
             # Discovered entities are linked to reviewed evidence and unambiguous
             # full-name matches. Short aliases alone never create global edges.
