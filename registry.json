@@ -3075,6 +3075,195 @@
       "entity_issues": []
     },
     {
+      "source_type": "厂商官方技术新闻稿",
+      "checked_date": "2026-12-23",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "event_date": "2026-12-23",
+      "title": "Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s",
+      "event_key": "intel-gpu-d270-qwen4-inference-20261223",
+      "parent": "ai-compute-memory",
+      "summary": "Intel 2026-12-23 官方页公布预生产 GPU D270 的软件就绪与推理实测：单卡 160GiB LPDDR5X、PCIe Gen5 x16、350W 功耗上限，vLLM 与 SGLang 双栈支持；MXFP4 量化 Qwen4-35B-A3B 在 8K 输入、1K 输出下，高吞吐场景聚合输出超过 2,000 token/s，交互场景接近 1,000 token/s 且平均每输出 token 时间低于 8 毫秒。",
+      "source_key": "url:https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "id": "e-d541cd30592eaed7e483cabd",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Intel GPU D270",
+        "推理加速器",
+        "LPDDR5X",
+        "MXFP4"
+      ],
+      "related": [
+        "ai-operator-compiler"
+      ],
+      "entities": [
+        "project-ec8207a3dde607f7"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "高吞吐场景聚合输出",
+          "value": "超过 2,000 token/s",
+          "context": "单卡预生产 D270，Qwen4-35B-A3B MXFP4，8K 输入 1K 输出，多 token 预测开启，Intel 自测"
+        },
+        {
+          "label": "64 并发 vLLM 输出",
+          "value": "2,119.5 token/s",
+          "context": "同上条件，平均首 token 时间 2,137 毫秒，Intel 自测"
+        },
+        {
+          "label": "单卡显存与功耗上限",
+          "value": "160GiB LPDDR5X，350W",
+          "context": "预生产卡规格，PCIe Gen5 x16，原文脚注"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "candidate": {
+              "aliases": [
+                "Intel Corporation",
+                "英特尔"
+              ],
+              "distinct_from": {
+                "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
+                "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
+              },
+              "name": "Intel",
+              "type": "organization"
+            },
+            "key": "intel",
+            "mention": "Intel",
+            "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "GPU D270",
+                "D270"
+              ],
+              "distinct_from": {
+                "product-b44b0fdeea656059": "AMD Instinct MI350 为 AMD 的加速器产品，D270 为 Intel 的预生产推理 GPU，厂商与产品均不同。",
+                "product-cafe6b4e424e7347": "Amazon Ergo 为 Amazon 的产品，D270 为 Intel 的 GPU 硬件，两者无关。"
+              },
+              "name": "Intel GPU D270",
+              "type": "product"
+            },
+            "key": "d270",
+            "mention": "Intel GPU D270",
+            "verification": "原文标题与脚注明确 Intel GPU D270 为预生产单卡硬件，给出显存、接口与功耗规格。"
+          },
+          {
+            "canonical_id": "project-ec8207a3dde607f7",
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "原文脚注列出 vLLM 容器版本与 Intel XPU 支持分支，即已登记的开源推理项目 vLLM。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "SGLang inference framework"
+              ],
+              "distinct_from": {
+                "project-ec8207a3dde607f7": "SGLang 与 vLLM 为两个不同的开源推理框架，原文分别给出两者的容器与分支。",
+                "project-llm-d": "llm-d 为 Kubernetes 原生推理编排项目，SGLang 为单机推理服务框架，层级不同。"
+              },
+              "name": "SGLang",
+              "type": "project"
+            },
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "原文称 SGLang 与 vLLM 双栈同步支持，并列出 SGLang 容器版本与 Intel XPU 分支。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "Qwen4 35B A3B"
+              ],
+              "distinct_from": {},
+              "name": "Qwen4-35B-A3B",
+              "type": "product"
+            },
+            "key": "qwen4",
+            "mention": "Qwen4-35B-A3B",
+            "verification": "原文以 Qwen4-35B-A3B 为实测模型，MXFP4 量化、8K 输入 1K 输出，模型身份与测试角色明确。"
+          }
+        ],
+        "no_relation_reason": "",
+        "relations": [
+          {
+            "boundary": "预生产硬件，上市时间与价格未披露。",
+            "object": "d270",
+            "predicate": "develops",
+            "statement": "Intel 开发预生产 GPU D270 并公布其软件就绪状态与推理实测。",
+            "subject": "intel",
+            "verification": "原文为 Intel 官方页，标题与脚注均以 Intel GPU D270 为主体。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "标题与 GPU 脚注",
+              "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
+            }
+          },
+          {
+            "subject": "vllm",
+            "predicate": "runs_on",
+            "object": "d270",
+            "statement": "vLLM（Intel XPU 支持版）在单卡 D270 上运行 Qwen4-35B-A3B 实测。",
+            "boundary": "仅限原文预生产硬件与测试版本。",
+            "verification": "原文脚注列出 vLLM 容器与 XPU 分支，64 并发结果标注为 vLLM 单卡运行。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "GPU SW stack 脚注 vLLM 行",
+              "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+            }
+          },
+          {
+            "subject": "sglang",
+            "predicate": "runs_on",
+            "object": "d270",
+            "statement": "SGLang（Intel XPU 支持版）在单卡 D270 上运行同一模型实测。",
+            "boundary": "仅限原文预生产硬件与测试版本。",
+            "verification": "原文脚注列出 SGLang 容器与 XPU 分支，框架栏并列 SGLang 与 vLLM 双栈。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "GPU SW stack 脚注 SGLang 行",
+              "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+            }
+          }
+        ],
+        "trend_candidates": []
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 AMD TLX 算子扩展至 MI350 与 vLLM 为 Amazon Ergo 引入激活稀疏内核；本条为 Intel 预生产 GPU D270 的硬件规格与单卡推理实测，主体、硬件与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 64,
+        "base_sha": "90f201a2ba2a29ec2b0aff89b1a49cb0588e41c0"
+      },
+      "path": "nodes/e-d541cd30592eaed7e483cabd.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "summary": "UC Berkeley、UC Davis、Microsoft Research 与 ICSI 的 StarInfer 研究利用 NVIDIA NVLink 规模化互联，在同一机架的模型副本之间池化 KV Cache 与权重；按传输截止时间分块以减少并发流阻塞。",
       "source_url": "https://arxiv.org/abs/2612.35240",
       "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
@@ -9078,10 +9267,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 27,
-        "pending": 8,
+        "pending": 9,
         "closed": 1,
-        "entity_candidates": 9,
-        "relation_candidates": 12,
+        "entity_candidates": 13,
+        "relation_candidates": 15,
         "trend_candidates": 0
       },
       "items": [
@@ -9390,6 +9579,137 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-d541cd30592eaed7e483cabd",
+          "state": "pending",
+          "entities": [
+            {
+              "candidate": {
+                "aliases": [
+                  "Intel Corporation",
+                  "英特尔"
+                ],
+                "distinct_from": {
+                  "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
+                  "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
+                },
+                "name": "Intel",
+                "type": "organization"
+              },
+              "key": "intel",
+              "mention": "Intel",
+              "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "GPU D270",
+                  "D270"
+                ],
+                "distinct_from": {
+                  "product-b44b0fdeea656059": "AMD Instinct MI350 为 AMD 的加速器产品，D270 为 Intel 的预生产推理 GPU，厂商与产品均不同。",
+                  "product-cafe6b4e424e7347": "Amazon Ergo 为 Amazon 的产品，D270 为 Intel 的 GPU 硬件，两者无关。"
+                },
+                "name": "Intel GPU D270",
+                "type": "product"
+              },
+              "key": "d270",
+              "mention": "Intel GPU D270",
+              "verification": "原文标题与脚注明确 Intel GPU D270 为预生产单卡硬件，给出显存、接口与功耗规格。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "SGLang inference framework"
+                ],
+                "distinct_from": {
+                  "project-ec8207a3dde607f7": "SGLang 与 vLLM 为两个不同的开源推理框架，原文分别给出两者的容器与分支。",
+                  "project-llm-d": "llm-d 为 Kubernetes 原生推理编排项目，SGLang 为单机推理服务框架，层级不同。"
+                },
+                "name": "SGLang",
+                "type": "project"
+              },
+              "key": "sglang",
+              "mention": "SGLang",
+              "verification": "原文称 SGLang 与 vLLM 双栈同步支持，并列出 SGLang 容器版本与 Intel XPU 分支。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "Qwen4 35B A3B"
+                ],
+                "distinct_from": {},
+                "name": "Qwen4-35B-A3B",
+                "type": "product"
+              },
+              "key": "qwen4",
+              "mention": "Qwen4-35B-A3B",
+              "verification": "原文以 Qwen4-35B-A3B 为实测模型，MXFP4 量化、8K 输入 1K 输出，模型身份与测试角色明确。",
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "boundary": "预生产硬件，上市时间与价格未披露。",
+              "object": "d270",
+              "predicate": "develops",
+              "statement": "Intel 开发预生产 GPU D270 并公布其软件就绪状态与推理实测。",
+              "subject": "intel",
+              "verification": "原文为 Intel 官方页，标题与脚注均以 Intel GPU D270 为主体。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "标题与 GPU 脚注",
+                "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "vllm",
+              "predicate": "runs_on",
+              "object": "d270",
+              "statement": "vLLM（Intel XPU 支持版）在单卡 D270 上运行 Qwen4-35B-A3B 实测。",
+              "boundary": "仅限原文预生产硬件与测试版本。",
+              "verification": "原文脚注列出 vLLM 容器与 XPU 分支，64 并发结果标注为 vLLM 单卡运行。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "GPU SW stack 脚注 vLLM 行",
+                "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": "project-ec8207a3dde607f7",
+              "object_id": null
+            },
+            {
+              "subject": "sglang",
+              "predicate": "runs_on",
+              "object": "d270",
+              "statement": "SGLang（Intel XPU 支持版）在单卡 D270 上运行同一模型实测。",
+              "boundary": "仅限原文预生产硬件与测试版本。",
+              "verification": "原文脚注列出 SGLang 容器与 XPU 分支，框架栏并列 SGLang 与 vLLM 双栈。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "GPU SW stack 脚注 SGLang 行",
+                "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-d5e8d0f5f53af1dfb8102226",
           "state": "pending",
           "entities": [
@@ -9673,7 +9993,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 36,
+      "verified_evidence": 37,
       "evidence_with_relations": 23,
       "entities_with_relations": 50,
       "trends_with_related_evidence_pending_review": 23,
@@ -10574,6 +10894,18 @@
     "research": {
       "version": 1,
       "events": [
+        {
+          "id": "evt-0fd90f0129de183705381858c6a40807",
+          "event_key": "intel-gpu-d270-qwen4-inference-20261223",
+          "evidence_id": "e-d541cd30592eaed7e483cabd",
+          "title": "Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source_type": "厂商官方技术新闻稿",
+          "checked_date": "2026-12-23",
+          "parent": "ai-compute-memory"
+        },
         {
           "id": "evt-17e4ed0ae9583e0ff909c261056e4074",
           "event_key": "flexcompute-tidy3d-smatrix-autograd-notebook",
@@ -12175,6 +12507,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-98a11c62747f2aa1ecde85cd75dc7e30",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d541cd30592eaed7e483cabd",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
@@ -12820,15 +13160,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 36,
+        "events": 37,
         "active_assertion_anchors": 40,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 24,
-        "tasks": 89,
+        "tasks": 90,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "12bcc4983a34754c19c86cce9898cc3f0402dc998c81a3da7e09e09c0e91a2af"
+      "snapshot": "b996009b40f76b3bc56582368b378aed953deebdcfc8147daaab55637f1f515a"
     }
   }
 }
