@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 108,
+    "canonical_entity_count": 113,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -1571,6 +1571,82 @@
           "source_url": "https://arxiv.org/abs/2612.38957"
         }
       ]
+    },
+    {
+      "id": "tech-06f5812e58c9ed63",
+      "name": "Virtualized Radio Access Network",
+      "type": "technology",
+      "aliases": [
+        "Virtualized Radio Access Network",
+        "vRAN"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "vRAN",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-d8e9cc6cd06afaa2",
+      "name": "Samsung AI vRAN",
+      "type": "technology",
+      "aliases": [
+        "Samsung AI vRAN"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "Samsung AI vRAN",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-5ea15de60af693aa",
+      "name": "ELSFP",
+      "type": "technology",
+      "aliases": [
+        "ELSFP"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "ELSFP",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "org-3b2cd13bc3dc957e",
+      "name": "Open CPX MSA",
+      "type": "organization",
+      "aliases": [
+        "Open CPX MSA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "Open CPX MSA",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "product-7aafe6db14783285",
+      "name": "AITRAS",
+      "type": "product",
+      "aliases": [
+        "AITRAS"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-w-air",
+          "mention": "AITRAS",
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -2430,11 +2506,27 @@
           ]
         },
         {
+          "id": "tech-06f5812e58c9ed63",
+          "name": "Virtualized Radio Access Network",
+          "type": "technology",
+          "matched_aliases": [
+            "vRAN"
+          ]
+        },
+        {
           "id": "tech-airan",
           "name": "AI-RAN",
           "type": "concept",
           "matched_aliases": [
             "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-d8e9cc6cd06afaa2",
+          "name": "Samsung AI vRAN",
+          "type": "technology",
+          "matched_aliases": [
+            "Samsung AI vRAN"
           ]
         },
         {
@@ -5223,11 +5315,27 @@
       },
       "resolved_entities": [
         {
+          "id": "org-3b2cd13bc3dc957e",
+          "name": "Open CPX MSA",
+          "type": "organization",
+          "matched_aliases": [
+            "Open CPX MSA"
+          ]
+        },
+        {
           "id": "org-e972546000b214f3",
           "name": "Coherent",
           "type": "organization",
           "matched_aliases": [
             "Coherent"
+          ]
+        },
+        {
+          "id": "tech-5ea15de60af693aa",
+          "name": "ELSFP",
+          "type": "technology",
+          "matched_aliases": [
+            "ELSFP"
           ]
         },
         {
@@ -7027,6 +7135,14 @@
           "type": "organization",
           "matched_aliases": [
             "SoftBank"
+          ]
+        },
+        {
+          "id": "product-7aafe6db14783285",
+          "name": "AITRAS",
+          "type": "product",
+          "matched_aliases": [
+            "AITRAS"
           ]
         },
         {
@@ -11554,7 +11670,7 @@
         "legacy_unreviewed": 23,
         "pending": 11,
         "closed": 5,
-        "entity_candidates": 5,
+        "entity_candidates": 0,
         "relation_candidates": 17,
         "trend_candidates": 1
       },
@@ -11611,39 +11727,7 @@
         {
           "id": "e-2067040fec9cdb50683e0733",
           "state": "pending",
-          "entities": [
-            {
-              "key": "vran",
-              "mention": "vRAN",
-              "candidate": {
-                "name": "Virtualized Radio Access Network",
-                "type": "technology",
-                "aliases": [
-                  "vRAN"
-                ],
-                "distinct_from": {
-                  "tech-ran": "RAN 是无线接入网总类；vRAN 是把无线接入功能虚拟化的软件架构子类，不能合并为同一规范实体。"
-                }
-              },
-              "verification": "原文首段明确 virtualized radio access network 缩写 vRAN，指软件化实现方式，不等于全部 RAN 或供应商平台。",
-              "state": "entity_review"
-            },
-            {
-              "key": "samsungvran",
-              "mention": "Samsung AI vRAN",
-              "candidate": {
-                "name": "Samsung AI vRAN",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {
-                  "tech-airan": "AI-RAN 是通用技术范畴，原文所述 Samsung AI vRAN 是特定厂商的软件化无线接入实现，不是通用概念的别名。",
-                  "tech-ran": "无线接入网为广义技术，Samsung AI vRAN 明确限具体厂商软件实现与 CPU 集成环境。"
-                }
-              },
-              "verification": "证据标题与官方首段的 Samsung AI-powered vRAN 指 Samsung 的具体 AI vRAN 软件实现，非泛称 AI-RAN 产品，也不是 Samsung Semiconductor 公司。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "samsungvran",
@@ -11659,8 +11743,8 @@
                 "source_locator": "Intel official announcement lead; What is new about Samsung’s AI-powered vRAN running on Intel?",
                 "predicate_reason": "主体是特定 vRAN 软件，客体是实际 CPU 运行平台，不用模糊 uses，不推断 Samsung 与 Intel 的合同或法人关系。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "tech-d8e9cc6cd06afaa2",
               "object_id": "product-4e0dc8d389a9aa41"
             },
             {
@@ -11677,8 +11761,8 @@
                 "source_locator": "What performance gains did the Samsung field trials show?",
                 "predicate_reason": "具体软件实现了所述 AI-RAN 信道与链路功能，而非单纯采用一个机构、测试对象或未落实计划。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "tech-d8e9cc6cd06afaa2",
               "object_id": "tech-airan"
             }
           ],
@@ -11884,32 +11968,7 @@
         {
           "id": "e-e854e30e4ae76d51d9ef653b",
           "state": "pending",
-          "entities": [
-            {
-              "key": "elsfp",
-              "mention": "ELSFP",
-              "candidate": {
-                "name": "ELSFP",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 shared toolkit 和 ECOC 6.4T 演示将 ELSFP(s) 描述为可插拔外置激光源模块构件，不是 NPO/CPO 本身。",
-              "state": "entity_review"
-            },
-            {
-              "key": "cpx",
-              "mention": "Open CPX MSA",
-              "candidate": {
-                "name": "Open CPX MSA",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 Open ecosystems 段明确 Coherent 为 founding member、组织定义共同形态与接口；独立查阅 Open CPX 官方 About us，自称国际标准化协作组织，区别其制定的规范。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "npo",
@@ -11943,9 +12002,9 @@
                 "source_locator": "PhotoLink paragraph — ECOC 2026 6.4T NPO demo; shared toolkit",
                 "predicate_reason": "ELSFP 在演示中是构建模块，而非被评估的独立产品或运行平台；待规范实体生成后验证。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "tech-6eeb227b3937488f",
-              "object_id": null
+              "object_id": "tech-5ea15de60af693aa"
             },
             {
               "subject": "coh",
@@ -11961,9 +12020,9 @@
                 "source_locator": "Open ecosystems will shape NPO adoption — founding member; Open CPX MSA official About us",
                 "predicate_reason": "成员身份和技术采用、共同开发不同，现有谓词不准确；候选仅供新关系类型审阅。"
               },
-              "state": "entity_pending",
+              "state": "type_review",
               "subject_id": "org-e972546000b214f3",
-              "object_id": null
+              "object_id": "org-3b2cd13bc3dc957e"
             }
           ],
           "trend_candidates": [],
@@ -12132,20 +12191,7 @@
         {
           "id": "e-w-air",
           "state": "pending",
-          "entities": [
-            {
-              "key": "aitras",
-              "mention": "AITRAS",
-              "candidate": {
-                "name": "AITRAS",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "SoftBank 2025-10-29 官方公告将 AITRAS 明确称作自有 AI-RAN product，名称在摘要中，属于特定产品而非 AI-RAN 通用技术。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "softbank",
@@ -12161,9 +12207,9 @@
                 "source_locator": "Announcement lead; Future Outlook",
                 "predicate_reason": "原文明确其自身产品开发，而非仅参加测试、提供园区或采用别的产品。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-softbank",
-              "object_id": null
+              "object_id": "product-7aafe6db14783285"
             },
             {
               "subject": "aitras",
@@ -12179,8 +12225,8 @@
                 "source_locator": "Outline of Outdoor Field Trial; System Architecture and Features of AITRAS",
                 "predicate_reason": "特定产品实现 AI-RAN 机制，区别于组织使用技术或仅宣称未来支持。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-7aafe6db14783285",
               "object_id": "tech-airan"
             }
           ],
