@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "agent": "daily-research",
+  "cadence": "manual",
+  "date": "2026-12-24",
+  "scan_base_sha": "9b1f422308b64276db5f4d59c2b367b98b4146c1",
+  "base_sha": "c73383fda6071dc6f43d24be39068f1b299e60ff",
+  "limitations": "首轮手动小样本。实际完成四类检索入口、3条历史遗漏正式入库、8个待查候选记录；搜索结果与实际打开页面仅限可核验样本，未完成63个种子域名全面轮询或任何责任组全量历史扫描，30/90/365桶均需继续安排。没有将搜索摘要、规划和厂商声明当独立生产实测。本轮不主张全球召回率。",
+  "queries": [
+    {
+      "id": "open-1",
+      "lane": "open",
+      "group": "facility",
+      "query": "AI data center infrastructure 2026 network bottleneck new architecture customer deployment power constraints interconnect capacity December 2026",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary"
+      ],
+      "candidate_ids": [
+        "iea"
+      ],
+      "notes": "开放式入口，检索命中不同产业瓶颈；仅记录实际查阅的官方摘要，本轮并非全网穷举。",
+      "status": "partial"
+    },
+    {
+      "id": "industry-1",
+      "lane": "industry",
+      "group": "optical-wan",
+      "query": "AI data center network site connectivity new service deployment architecture provider operator December 2026 North America official announcement",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+        "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina"
+      ],
+      "candidate_ids": [
+        "att-aws",
+        "hotwire"
+      ],
+      "notes": "运营/客户角度检索；AT&T 正式可用事件可核验；另一个结果需补日期与成熟度，搜索引擎可能返回窗口外结果。",
+      "status": "partial"
+    },
+    {
+      "id": "science-1",
+      "lane": "science",
+      "group": "research",
+      "query": "December 2026 2612 communication networks adaptive wireless optical network routing distributed inference",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://arxiv.org/abs/2604.22706",
+        "https://arxiv.org/abs/2512.24110"
+      ],
+      "candidate_ids": [
+        "survey",
+        "thz",
+        "unavailable"
+      ],
+      "notes": "科研查询及回溯所得摘要；一条原文打开失败，不计入 opened_urls；尚未完成证据核验。",
+      "status": "partial"
+    },
+    {
+      "id": "historical-wan",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "2026 AI data center optical network architecture deployment transponders fiber physical layer capacity North America site:ciena.com OR site:nokia.com before:2026-09-25 after:2025-12-24",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+        "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/"
+      ],
+      "candidate_ids": [
+        "aureon",
+        "nokia-suite"
+      ],
+      "notes": "实际日期边界的365天桶内抽样，结果只完成初阅，仍为部分覆盖；其余 30/90 天桶与其他领域待轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "historical-facility-google",
+      "lane": "historical",
+      "group": "facility",
+      "query": "data centers AI power aware workload orchestration Google demand response load shifting AI 2026 official grid flexible compute based on workloads",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/"
+      ],
+      "candidate_ids": [
+        "google-dr"
+      ],
+      "notes": "实际搜索2026历史事件，非逐日全覆盖；该候选已逐项核验和正式发布。",
+      "status": "partial"
+    },
+    {
+      "id": "historical-facility-flex",
+      "lane": "historical",
+      "group": "facility",
+      "query": "AI data center power flex workload scheduling dynamic grid response 2026 NVIDIA DSX power official demand response Microsoft grid 2026",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+        "https://docs.nvidia.com/dsx/flex/integrator-guide"
+      ],
+      "candidate_ids": [
+        "nvidia-flex",
+        "dsx-guide"
+      ],
+      "notes": "跟进开放式瓶颈信号；已核实 NVIDIA 原文历史事件，指南留待核验；该责任组历史扫描仍非全面。",
+      "status": "partial"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "google-dr",
+      "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
+      "event_key": "google-data-center-demand-response-contract-20260319",
+      "event_date": "2026-03-19",
+      "disposition": "published",
+      "reason": "2026-12-24 打开 Google 原始博客，核对 2026-03-19 日期、1 GW 合同口径、How it works 原文与末段场址限制；main 无同 URL/事件键/主题叶。",
+      "node_id": "e-2701672d804aadf91a348dae",
+      "upload_issue": 101,
+      "merge_pr": 103,
+      "gap_issue": 102,
+      "next_check": "跟进结构分支、独立测量、跨站点编排和反馈缺口；不把厂商陈述当独立验证。"
+    },
+    {
+      "id": "nvidia-flex",
+      "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
+      "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+      "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
+      "event_date": "2026-09-15",
+      "disposition": "published",
+      "reason": "2026-12-24 打开 NVIDIA 官方 2026-09-15 峰会博文，核对 AI Factory Flexible-Load Program 段的演示、数百次信号、计划集成语义。与 Google 3月签约机制为不同主体和事件。",
+      "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+      "upload_issue": 101,
+      "merge_pr": 103,
+      "gap_issue": 102,
+      "next_check": "跟进结构分支、独立测量、跨站点编排和反馈缺口；不把厂商陈述当独立验证。"
+    },
+    {
+      "id": "att-aws",
+      "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+      "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+      "event_key": "att-aws-interconnect-last-mile-ga-20261130",
+      "event_date": "2026-11-30",
+      "disposition": "published",
+      "reason": "2026-12-24 打开 AT&T 2026-11-30 原始公告，核实 At-a-glance、What’s new 及 FAQ，有明确 GA、速率和连接结构；与既有 AT&T 卫星合作、AWS EFA 集群互联完全不同。",
+      "node_id": "e-82c1c76b43e420446caa5a47",
+      "upload_issue": 101,
+      "merge_pr": 103
+    },
+    {
+      "id": "iea",
+      "title": "IEA 数据中心电力约束报告",
+      "source_url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+      "disposition": "held",
+      "reason": "打开报告摘要；作为需求环境线索，不是技术架构部署证据，暂未完成事件日期与单独机制核验。",
+      "next_check": "检查版本日期、地域数据，抽取可证伪的研究问题；避免重复报告。"
+    },
+    {
+      "id": "hotwire",
+      "title": "Hotwire 与 Nokia AI-fabric-ready 网络",
+      "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+      "disposition": "held",
+      "reason": "打开公告；计划建设不等于商用，未完成与既有事件对照。",
+      "next_check": "核对完整发布时间、已建/在建界限、光层与客户侧原始信源。"
+    },
+    {
+      "id": "survey",
+      "title": "通信网络研究线索：arXiv 2604.22706",
+      "source_url": "https://arxiv.org/abs/2604.22706",
+      "disposition": "held",
+      "reason": "打开综述摘要，未完成原始机制与北美归属核验，不作为独立实验。",
+      "next_check": "追溯论文引用中的原始工作和实验。"
+    },
+    {
+      "id": "thz",
+      "title": "THz-WDC 研究愿景",
+      "source_url": "https://arxiv.org/abs/2512.24110",
+      "event_date": "2025-12-30",
+      "disposition": "held",
+      "reason": "打开论文摘要；愿景不能作为已验证原型，地域归属及实验尚待核验。",
+      "next_check": "核对作者机构、相关测试床及可复现实验。"
+    },
+    {
+      "id": "unavailable",
+      "title": "arXiv 2609.04025 待取原文",
+      "source_url": "https://arxiv.org/abs/2609.04025",
+      "disposition": "held",
+      "reason": "尝试打开未成功；仅记录候选线索，未归入实际打开来源。",
+      "next_check": "重试原文/正式会议页面；无法核验则拒绝。"
+    },
+    {
+      "id": "aureon",
+      "title": "Nokia、t3 Broadband、Aureon 超高容量光网络",
+      "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+      "disposition": "held",
+      "reason": "已打开；尚需核定事件日期、客户合作和部署成熟度以及与 MOFN 等已有概念的边界。",
+      "next_check": "查客户和光网络原始公告，核实日期及架构机制。"
+    },
+    {
+      "id": "nokia-suite",
+      "title": "Nokia 面向 AI 时代网络的应用优化光方案",
+      "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+      "disposition": "held",
+      "reason": "已打开，产品发布内容未全部逐项查实，不以发布推断客户实际部署。",
+      "next_check": "核对产品时间、版本、客户部署和独立技术证据。"
+    },
+    {
+      "id": "dsx-guide",
+      "title": "NVIDIA DSX Flex 集成指南",
+      "source_url": "https://docs.nvidia.com/dsx/flex/integrator-guide",
+      "disposition": "held",
+      "reason": "已打开指南；未确定发布日期和独立的新事件，不能把规划和指南当生产部署。",
+      "next_check": "核实正式版本日期、接口与测试报告，区分与已入库演示的证据重复。"
+    }
+  ]
+}
