@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "scope": "North America first; global comparison where evidence adds mechanism/market context",
+  "limits": {
+    "daily_query_lanes": [
+      "open",
+      "industry",
+      "science",
+      "historical"
+    ],
+    "source_group_interval_days": 7,
+    "historical_windows_days": [
+      30,
+      90,
+      365
+    ],
+    "history_rotate": "oldest actually completed group/window; partial/blocked is still due",
+    "audit_interval_days": 7
+  },
+  "groups": [
+    {
+      "id": "wireless",
+      "title": "无线与频谱",
+      "roles": [
+        "research",
+        "equipment",
+        "operator",
+        "standards"
+      ],
+      "seeds": [
+        "ericsson.com",
+        "nokia.com",
+        "samsung.com",
+        "att.com",
+        "t-mobile.com",
+        "verizon.com",
+        "3gpp.org",
+        "o-ran.org",
+        "ai-ran.org",
+        "fcc.gov",
+        "ised-isde.canada.ca"
+      ],
+      "questions": [
+        "新空口与频谱/卫星/感知如何改变架构？",
+        "运营需求、外场和标准推进暴露什么新瓶颈？"
+      ]
+    },
+    {
+      "id": "optical-device",
+      "title": "光器件、硅光与传输",
+      "roles": [
+        "research",
+        "equipment",
+        "component",
+        "standards"
+      ],
+      "seeds": [
+        "ciena.com",
+        "nokia.com",
+        "coherent.com",
+        "lumentum.com",
+        "corning.com",
+        "credosemi.com",
+        "marvell.com",
+        "broadcom.com",
+        "oiforum.com",
+        "openzrplus.org",
+        "ofcconference.org"
+      ],
+      "questions": [
+        "容量、集成、能耗、工艺与新光学机制如何变化？",
+        "新产品依赖哪些过去未关注的器件/工艺？"
+      ]
+    },
+    {
+      "id": "optical-wan",
+      "title": "光网络、长途与交付模式",
+      "roles": [
+        "operator",
+        "fiber_owner",
+        "equipment",
+        "customer"
+      ],
+      "seeds": [
+        "zayo.com",
+        "lumen.com",
+        "arelion.com",
+        "equinix.com",
+        "ciena.com",
+        "nokia.com",
+        "corning.com",
+        "att.com",
+        "verizon.com",
+        "google.com",
+        "microsoft.com",
+        "aws.amazon.com"
+      ],
+      "questions": [
+        "云/AI客户如何获得跨站光容量，建设运营控制权怎样改变？",
+        "专网、租用、自建、海缆、光层简化与管理模式有哪些新组合？"
+      ]
+    },
+    {
+      "id": "network",
+      "title": "网络架构、算力互联与广域状态",
+      "roles": [
+        "equipment",
+        "customer",
+        "research",
+        "standards"
+      ],
+      "seeds": [
+        "cisco.com",
+        "juniper.net",
+        "nvidia.com",
+        "arista.com",
+        "broadcom.com",
+        "cloudflare.com",
+        "aws.amazon.com",
+        "ultraethernet.org",
+        "ualinkconsortium.org",
+        "ietf.org",
+        "opencompute.org"
+      ],
+      "questions": [
+        "跨机架、集群、站点、云的控制面/数据面及服务语义是否变化？",
+        "客户部署、协议、标准及开源中有哪些不属于现有分类的机制？"
+      ]
+    },
+    {
+      "id": "compute",
+      "title": "AI 计算、内存与系统软件",
+      "roles": [
+        "customer",
+        "equipment",
+        "research",
+        "open_source"
+      ],
+      "seeds": [
+        "nvidia.com",
+        "amd.com",
+        "intel.com",
+        "asteralabs.com",
+        "micron.com",
+        "broadcom.com",
+        "cloud.google.com",
+        "aws.amazon.com",
+        "azure.microsoft.com",
+        "github.com",
+        "arxiv.org"
+      ],
+      "questions": [
+        "算力、内存、I/O与计算调度的主要瓶颈如何转移？",
+        "推理、训练、端侧、异构系统中是否出现新的互联或资源模式？"
+      ]
+    },
+    {
+      "id": "facility",
+      "title": "AI 基础设施、电力与热管理",
+      "roles": [
+        "customer",
+        "operator",
+        "equipment",
+        "standards"
+      ],
+      "seeds": [
+        "vertiv.com",
+        "schneider-electric.com",
+        "eaton.com",
+        "nvidia.com",
+        "opencompute.org",
+        "iea.org",
+        "energy.gov",
+        "digitalrealty.com",
+        "equinix.com"
+      ],
+      "questions": [
+        "电力、供冷、建设周期、站点分布如何改变网络布局？",
+        "基础设施约束产生了哪些新架构、标准或采购模式？"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "开放科研、专利与标准",
+      "roles": [
+        "research",
+        "patent",
+        "standards"
+      ],
+      "seeds": [
+        "arxiv.org",
+        "patents.google.com",
+        "uspto.gov",
+        "ieee.org",
+        "acm.org",
+        "optica.org",
+        "ietf.org",
+        "3gpp.org",
+        "opencompute.org"
+      ],
+      "questions": [
+        "新机制、负结果、原型与专利有什么非同义独立证据？",
+        "通信边界之外有哪些可迁移的科学/计算技术？"
+      ]
+    },
+    {
+      "id": "demand",
+      "title": "需求侧、客户建设与产业结构",
+      "roles": [
+        "customer",
+        "operator",
+        "infrastructure",
+        "capital"
+      ],
+      "seeds": [
+        "openai.com",
+        "anthropic.com",
+        "cloud.google.com",
+        "microsoft.com",
+        "aws.amazon.com",
+        "meta.com",
+        "oracle.com",
+        "coreweave.com",
+        "sec.gov",
+        "canada.ca"
+      ],
+      "questions": [
+        "AI工作负载、资本开支、采购/合同、部署与监管如何改变通信需求？",
+        "技术供给与客户真实部署之间的新控制点是什么？"
+      ]
+    }
+  ]
+}

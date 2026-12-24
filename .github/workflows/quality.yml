@@ -19,6 +19,8 @@ jobs:
           python3 scripts/test_structure_guard.py
           python3 scripts/test_entity_review.py
           python3 scripts/test_synthesis_guard.py
+          python3 scripts/test_discovery_guard.py
+          python3 scripts/discovery_guard.py
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
           git diff --exit-code -- registry.json TREE.md tree.html
@@ -37,3 +39,9 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           python3 scripts/synthesis_guard.py
+
+      - name: Enforce append-only source-backed discovery audit
+        if: startsWith(github.ref_name, 'discovery/run-')
+        run: |
+          git fetch --no-tags origin main:refs/remotes/origin/main
+          python3 scripts/discovery_guard.py --append-guard
