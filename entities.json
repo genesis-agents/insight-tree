@@ -1642,6 +1642,119 @@
           "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/"
         }
       ]
+    },
+    {
+      "id": "project-3b8746e854630ee1",
+      "name": "SluiceKV",
+      "type": "project",
+      "aliases": [
+        "SluiceKV",
+        "SluiceKV control plane"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e40d5f24784852c4c2cc85d4",
+          "mention": "SluiceKV",
+          "source_url": "https://arxiv.org/abs/2612.39579"
+        }
+      ]
+    },
+    {
+      "id": "project-a23068ed466ae247",
+      "name": "SymbolicLight V3",
+      "type": "project",
+      "aliases": [
+        "SymbolicLight V3",
+        "SymbolicLight"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "SymbolicLight V3",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "product-61f052e1a60214dd",
+      "name": "NVIDIA GeForce RTX 5090",
+      "type": "product",
+      "aliases": [
+        "NVIDIA GeForce RTX 5090",
+        "RTX 5090"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "RTX 5090",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "concept-edf0d8ee04947294",
+      "name": "Activation Sparsity",
+      "type": "concept",
+      "aliases": [
+        "Activation Sparsity",
+        "激活稀疏",
+        "activation sparsity"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "激活稀疏",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "project-82a208225582b3b2",
+      "name": "Atrium",
+      "type": "project",
+      "aliases": [
+        "Atrium",
+        "Atrium KV cache management"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-962bd363a12fcfc2238487d9",
+          "mention": "Atrium",
+          "source_url": "https://arxiv.org/abs/2612.38356v1"
+        }
+      ]
+    },
+    {
+      "id": "project-9c37b3650271bbb4",
+      "name": "TensorRT-LLM",
+      "type": "project",
+      "aliases": [
+        "TensorRT-LLM",
+        "TensorRT LLM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-962bd363a12fcfc2238487d9",
+          "mention": "TensorRT-LLM",
+          "source_url": "https://arxiv.org/abs/2612.38356v1"
+        }
+      ]
+    },
+    {
+      "id": "project-3a96aca3da0e37ce",
+      "name": "RampMeter",
+      "type": "project",
+      "aliases": [
+        "RampMeter",
+        "RampMeter admission control"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e18fd34e3b49d769b93a2363",
+          "mention": "RampMeter",
+          "source_url": "https://arxiv.org/abs/2612.38927v1"
+        }
+      ]
     }
   ]
 }

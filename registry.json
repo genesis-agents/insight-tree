@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 113,
+    "canonical_entity_count": 120,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -1645,6 +1645,119 @@
           "node_id": "e-w-air",
           "mention": "AITRAS",
           "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/"
+        }
+      ]
+    },
+    {
+      "id": "project-3b8746e854630ee1",
+      "name": "SluiceKV",
+      "type": "project",
+      "aliases": [
+        "SluiceKV",
+        "SluiceKV control plane"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e40d5f24784852c4c2cc85d4",
+          "mention": "SluiceKV",
+          "source_url": "https://arxiv.org/abs/2612.39579"
+        }
+      ]
+    },
+    {
+      "id": "project-a23068ed466ae247",
+      "name": "SymbolicLight V3",
+      "type": "project",
+      "aliases": [
+        "SymbolicLight V3",
+        "SymbolicLight"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "SymbolicLight V3",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "product-61f052e1a60214dd",
+      "name": "NVIDIA GeForce RTX 5090",
+      "type": "product",
+      "aliases": [
+        "NVIDIA GeForce RTX 5090",
+        "RTX 5090"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "RTX 5090",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "concept-edf0d8ee04947294",
+      "name": "Activation Sparsity",
+      "type": "concept",
+      "aliases": [
+        "Activation Sparsity",
+        "激活稀疏",
+        "activation sparsity"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e69b0cf5471056e2980f6b7c",
+          "mention": "激活稀疏",
+          "source_url": "https://arxiv.org/abs/2612.38845"
+        }
+      ]
+    },
+    {
+      "id": "project-82a208225582b3b2",
+      "name": "Atrium",
+      "type": "project",
+      "aliases": [
+        "Atrium",
+        "Atrium KV cache management"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-962bd363a12fcfc2238487d9",
+          "mention": "Atrium",
+          "source_url": "https://arxiv.org/abs/2612.38356v1"
+        }
+      ]
+    },
+    {
+      "id": "project-9c37b3650271bbb4",
+      "name": "TensorRT-LLM",
+      "type": "project",
+      "aliases": [
+        "TensorRT-LLM",
+        "TensorRT LLM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-962bd363a12fcfc2238487d9",
+          "mention": "TensorRT-LLM",
+          "source_url": "https://arxiv.org/abs/2612.38356v1"
+        }
+      ]
+    },
+    {
+      "id": "project-3a96aca3da0e37ce",
+      "name": "RampMeter",
+      "type": "project",
+      "aliases": [
+        "RampMeter",
+        "RampMeter admission control"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e18fd34e3b49d769b93a2363",
+          "mention": "RampMeter",
+          "source_url": "https://arxiv.org/abs/2612.38927v1"
         }
       ]
     }
@@ -4233,6 +4346,22 @@
           ]
         },
         {
+          "id": "project-82a208225582b3b2",
+          "name": "Atrium",
+          "type": "project",
+          "matched_aliases": [
+            "Atrium"
+          ]
+        },
+        {
+          "id": "project-9c37b3650271bbb4",
+          "name": "TensorRT-LLM",
+          "type": "project",
+          "matched_aliases": [
+            "TensorRT-LLM"
+          ]
+        },
+        {
           "id": "tech-decode",
           "name": "Decode",
           "type": "concept",
@@ -5483,6 +5612,14 @@
       "path": "nodes/e-e18fd34e3b49d769b93a2363.md",
       "resolved_entities": [
         {
+          "id": "project-3a96aca3da0e37ce",
+          "name": "RampMeter",
+          "type": "project",
+          "matched_aliases": [
+            "RampMeter"
+          ]
+        },
+        {
           "id": "tech-decode",
           "name": "Decode",
           "type": "concept",
@@ -5640,6 +5777,14 @@
       "path": "nodes/e-e40d5f24784852c4c2cc85d4.md",
       "resolved_entities": [
         {
+          "id": "project-3b8746e854630ee1",
+          "name": "SluiceKV",
+          "type": "project",
+          "matched_aliases": [
+            "SluiceKV"
+          ]
+        },
+        {
           "id": "project-6c87e5496f592f3c",
           "name": "SGLang",
           "type": "project",
@@ -5767,7 +5912,33 @@
         "base_sha": "e4354bdb2170edee99f579103f97f6674089d8c6"
       },
       "path": "nodes/e-e69b0cf5471056e2980f6b7c.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-edf0d8ee04947294",
+          "name": "Activation Sparsity",
+          "type": "concept",
+          "matched_aliases": [
+            "激活稀疏"
+          ]
+        },
+        {
+          "id": "product-61f052e1a60214dd",
+          "name": "NVIDIA GeForce RTX 5090",
+          "type": "product",
+          "matched_aliases": [
+            "RTX 5090"
+          ]
+        },
+        {
+          "id": "project-a23068ed466ae247",
+          "name": "SymbolicLight V3",
+          "type": "project",
+          "matched_aliases": [
+            "SymbolicLight V3",
+            "SymbolicLight"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -12497,7 +12668,7 @@
         "legacy_unreviewed": 23,
         "pending": 13,
         "closed": 7,
-        "entity_candidates": 6,
+        "entity_candidates": 0,
         "relation_candidates": 18,
         "trend_candidates": 4
       },
@@ -12680,43 +12851,7 @@
         {
           "id": "e-962bd363a12fcfc2238487d9",
           "state": "pending",
-          "entities": [
-            {
-              "key": "atrium",
-              "mention": "Atrium",
-              "verification": "原文标题与摘要明确 Atrium 为把解码副本定为唯一主副本的 KV 缓存管理系统名称。",
-              "candidate": {
-                "name": "Atrium",
-                "type": "project",
-                "aliases": [
-                  "Atrium KV cache management"
-                ],
-                "distinct_from": {
-                  "project-nvidia-dynamo": "NVIDIA Dynamo 是分离式推理运行时，Atrium 是其上可叠加的 KV 主副本缓存管理层，机制不同。",
-                  "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享存储项目，Atrium 以排他主副本避免共享存储的多份计数，设计相反。",
-                  "tech-kv-cache": "KV Cache 是键值缓存概念，Atrium 是管理其副本放置的具体系统。"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "tensorrt",
-              "mention": "TensorRT-LLM",
-              "verification": "原文明确 GB300 NVL72 上 TensorRT-LLM with Atrium 的最大吞吐对比，为具体推理引擎。",
-              "candidate": {
-                "name": "TensorRT-LLM",
-                "type": "project",
-                "aliases": [
-                  "TensorRT LLM"
-                ],
-                "distinct_from": {
-                  "project-ec8207a3dde607f7": "vLLM 是独立开源推理框架，TensorRT-LLM 是 NVIDIA 的推理引擎，两者不同。",
-                  "project-6c87e5496f592f3c": "SGLang 与 TensorRT-LLM 为两个不同的推理引擎，原文分别给出两者的吞吐对比。"
-                }
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "atrium",
@@ -12732,8 +12867,8 @@
                 "source_locator": "arXiv 摘要主副本句",
                 "predicate_reason": "原文证明该系统以 KV 缓存状态为直接管理对象并改变其副本计数，属于机制采用信息状态的实验关系，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-82a208225582b3b2",
               "object_id": "tech-kv-cache"
             },
             {
@@ -12750,8 +12885,8 @@
                 "source_locator": "arXiv 摘要 SGLang 吞吐句",
                 "predicate_reason": "原文把 Atrium 作为 SGLang 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-82a208225582b3b2",
               "object_id": "project-6c87e5496f592f3c"
             },
             {
@@ -12768,9 +12903,9 @@
                 "source_locator": "arXiv 摘要 TensorRT-LLM 吞吐句",
                 "predicate_reason": "原文把 Atrium 作为 TensorRT-LLM 的缓存层组合实测，是软件组件采用推理引擎的实验关系，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-82a208225582b3b2",
+              "object_id": "project-9c37b3650271bbb4"
             }
           ],
           "trend_candidates": [
@@ -12866,25 +13001,7 @@
         {
           "id": "e-e18fd34e3b49d769b93a2363",
           "state": "pending",
-          "entities": [
-            {
-              "key": "rampmeter",
-              "mention": "RampMeter",
-              "verification": "原文摘要明确 RampMeter 为估计开放会话预期 KV 需求并控制新会话准入的所提机制名称。",
-              "candidate": {
-                "name": "RampMeter",
-                "type": "project",
-                "aliases": [
-                  "RampMeter admission control"
-                ],
-                "distinct_from": {
-                  "project-6c87e5496f592f3c": "SGLang 是推理服务框架，RampMeter 是估计会话 KV 需求并控制准入的机制，层级不同。",
-                  "tech-kv-cache": "KV Cache 是键值缓存概念，RampMeter 是防止其容量耗尽的准入控制系统。"
-                }
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "rampmeter",
@@ -12900,8 +13017,8 @@
                 "source_locator": "arXiv 摘要 RampMeter 定义句",
                 "predicate_reason": "原文证明该机制以 KV 缓存需求状态为直接控制对象，属于机制采用信息状态的实验关系，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-3a96aca3da0e37ce",
               "object_id": "tech-kv-cache"
             }
           ],
@@ -12920,26 +13037,7 @@
         {
           "id": "e-e40d5f24784852c4c2cc85d4",
           "state": "pending",
-          "entities": [
-            {
-              "key": "sluicekv",
-              "mention": "SluiceKV",
-              "verification": "原文标题与摘要明确 SluiceKV 为协调存储 I/O 与 GPU 准入的控制面名称，并给出其三个机制组件。",
-              "candidate": {
-                "name": "SluiceKV",
-                "type": "project",
-                "aliases": [
-                  "SluiceKV control plane"
-                ],
-                "distinct_from": {
-                  "project-6c87e5496f592f3c": "SGLang 是推理服务框架，SluiceKV 是协调其分层 KV 读取与准入的控制面，层级不同。",
-                  "project-2bdf5932925584b9": "Mooncake 是分布式 KV 共享项目，SluiceKV 是单系统分层缓存 I/O 与准入控制面，机制不同。",
-                  "tech-kv-cache": "KV Cache 是键值缓存概念本身，SluiceKV 是管理其分层读取生命周期的具体系统。"
-                }
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "sluicekv",
@@ -12955,8 +13053,8 @@
                 "source_locator": "arXiv 摘要 Page Lifecycle Ledger 句",
                 "predicate_reason": "原文证明该控制面以 KV 缓存状态为直接管理对象并据此调度，属于机制采用信息状态的实验关系，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-3b8746e854630ee1",
               "object_id": "tech-kv-cache"
             },
             {
@@ -12973,8 +13071,8 @@
                 "source_locator": "arXiv 摘要 SGLang prefetch timeout 句",
                 "predicate_reason": "原文把 SluiceKV 放在 SGLang 的预取与重算路径中评估，是软件组件采用推理框架的实验关系，故用 uses 而非 runs_on 硬件平台。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-3b8746e854630ee1",
               "object_id": "project-6c87e5496f592f3c"
             }
           ],
@@ -12993,42 +13091,7 @@
         {
           "id": "e-e69b0cf5471056e2980f6b7c",
           "state": "pending",
-          "entities": [
-            {
-              "key": "symboliclight",
-              "mention": "SymbolicLight V3",
-              "verification": "原文标题与摘要明确 SymbolicLight V3 为 197.45M 参数的原生激活稀疏双路径架构，SymbolicLight V3 名称与角色明确。",
-              "candidate": {
-                "name": "SymbolicLight V3",
-                "type": "project",
-                "aliases": [
-                  "SymbolicLight"
-                ],
-                "distinct_from": {
-                  "product-cafe6b4e424e7347": "Amazon Ergo 是 Amazon 产品，SymbolicLight V3 是论文提出的原生稀疏模型架构，主体完全不同。",
-                  "project-ec8207a3dde607f7": "vLLM 是推理服务框架，SymbolicLight V3 是模型架构与协同内核的研究项目，层级不同。"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "rtx5090",
-              "mention": "RTX 5090",
-              "verification": "原文摘要明确协同设计内核在 RTX 5090 上达到 1,400.7 tok/s，RTX 5090 为具体硬件型号而非泛称。",
-              "candidate": {
-                "name": "NVIDIA GeForce RTX 5090",
-                "type": "product",
-                "aliases": [
-                  "RTX 5090"
-                ],
-                "distinct_from": {
-                  "product-79204ed9e3ad0eb3": "Intel GPU D270 是 Intel 预生产推理 GPU，RTX 5090 是 NVIDIA 消费级 GPU，厂商与产品不同。",
-                  "org-nvidia": "NVIDIA 是机构，RTX 5090 是其具体 GPU 产品型号，两者层级不同。"
-                }
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "symboliclight",
@@ -13044,9 +13107,9 @@
                 "source_locator": "arXiv 摘要 RTX 5090 内核句",
                 "predicate_reason": "原文证明内核软件实际运行于 RTX 5090 计算平台完成测量，属于软件运行于硬件平台的精确关系，故用 runs_on。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-a23068ed466ae247",
+              "object_id": "product-61f052e1a60214dd"
             }
           ],
           "trend_candidates": [],
@@ -13252,8 +13315,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
-        "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-e69b0cf5471056e2980f6b7c"
+        "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
