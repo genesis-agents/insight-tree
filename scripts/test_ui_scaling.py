@@ -15,6 +15,15 @@ class UIScalingTest(unittest.TestCase):
             start=TEMPLATE.index('function '+name+'(')
             end=re.search(r'\nfunction [a-zA-Z]',TEMPLATE[start+1:])
             self.assertIn('pagedList(', TEMPLATE[start:start+1+end.start()] if end else TEMPLATE[start:], name)
+    def test_graph_first_and_growth_audit_secondary(self):
+        e=TEMPLATE[TEMPLATE.index('function entityDetail('):TEMPLATE.index('const treePages=')]
+        self.assertLess(e.index('semanticDiagram(p,id)'),e.index('semanticDisclosure(p,id)'))
+        g=TEMPLATE[TEMPLATE.index('function semanticDiagram('):TEMPLATE.index('function semanticDisclosure(')]
+        for token in ('const size=6','marker-end','r.subject','r.object','r.predicate'):
+            self.assertIn(token,g)
+        d=TEMPLATE[TEMPLATE.index('function growthPage('):TEMPLATE.index('function trendEvidence(')]
+        self.assertLess(d.index('本期证据 · 技术发生了什么'),d.index('入库审计与原始日志（溯源）'))
+        self.assertIn("const audit=el('details'",d)
     @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
     def test_million_records_only_render_current_page(self):
         start=TEMPLATE.index('function pagedList(')

@@ -33,3 +33,9 @@ Operational migration checkpoints (proposed thresholds, to be validated with rea
 - Synthesis: searchable report archive with cadence filter, 5 reports/page, explicit selection; key conclusions/lines/opportunities paginated.
 
 CI regression tests check bounded code paths and execute the shared paginator with one million synthetic items (not a 100M live-service performance benchmark). The current static snapshot still has full-data transfer/build cost; the migration contract above is necessary before large-scale operation.
+
+## Information architecture (researcher-first)
+
+The growth page defaults to the most recent recorded review day. It leads with distinct published new evidence, canonical entities, explicit relationships and structure additions by recorded review/proposal date, not the number of issues or upload attempts. Each evidence item has its mechanism and source/graph links. Seven-day counts and domain coverage are computed from published receipt/relationship data. Raw intake receipts and logs are collapsed under audit; they are not the primary research experience. Dates are explicitly not merge timestamps or original event dates.
+
+Graph views are graph-first: published semantic relations render as actual directed edges between canonical endpoints, with predicate labels, clickable endpoints and a maximum of six edges per diagram page. For an evidence anchor, edges are shown between the actual entity endpoints, not mistaken evidence-to-entity links. When no explicit relation exists, only a clearly labeled navigational graph is shown. Statements, boundaries, provenance and co-occurrence are disclosed separately on request; do not lead with text lists in a graph view.
