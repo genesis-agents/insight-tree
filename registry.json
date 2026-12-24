@@ -1844,6 +1844,37 @@
       "entity_issues": []
     },
     {
+      "id": "ai-grid-workload-orchestration",
+      "parent": "ai-facility-energy",
+      "kind": "branch",
+      "title": "电网感知 AI 负载编排与算电协同",
+      "status": "结构",
+      "tags": [
+        "Grid-aware orchestration",
+        "Demand response",
+        "算电协同",
+        "Flexible AI load"
+      ],
+      "related": [
+        "e-2701672d804aadf91a348dae",
+        "e-c1af66c1f7bd0b4860e67fb8",
+        "ai-modular-power-cooling",
+        "n-wa",
+        "n-fabric"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "研究电网信号、供电限制、AI作业优先级及算力状态联合约束下的负载调节、功率编排与跨站调度控制；重点辨析电力事件到计算动作、状态反馈和网络传输的闭环。",
+      "entities": [],
+      "path": "nodes/ai-grid-workload-orchestration.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "id": "ai-hbm-packaging",
       "parent": "ai-compute-memory",
       "kind": "branch",
