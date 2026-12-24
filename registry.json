@@ -2902,6 +2902,270 @@
       "entity_issues": []
     },
     {
+      "checked_date": "2026-12-23",
+      "summary": "Cloudflare 2026-12-23 官方博客称，其 Workers AI 把分词、视觉编码、预填充与解码拆为独立可扩缩服务（TEPD 分离），先在 DeepSeek-V4.1-Flash-1214 部署上线：生产流量切换后 p95 首 token 延迟下降 51.9%（10.31 秒降至 4.96 秒），提示词吞吐提升 24.2%，预填充队列 p99 等待减半；分词服务纯 CPU 运行，四个单 GPU 编码副本支撑整个生产部署，分词与编码服务基于 vLLM 入口，KV 缓存经 Mooncake 跨 pod 共享，并以 KV 缓存感知路由跳过已缓存前缀的重复图像编码。",
+      "parent": "n-kvdn",
+      "source_type": "厂商官方技术博客",
+      "event_date": "2026-12-23",
+      "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "event_key": "cloudflare-tepd-disaggregation-production-20261223",
+      "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+      "source_key": "url:https://blog.cloudflare.com/tepd-disaggregation",
+      "id": "e-9a5685a750a3733ac422f1a5",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "TEPD",
+        "分离推理",
+        "KV 缓存感知路由",
+        "多模态推理",
+        "vLLM",
+        "Mooncake",
+        "KVDN"
+      ],
+      "related": [
+        "ai-operator-compiler",
+        "n-kv2"
+      ],
+      "entities": [
+        "org-738e22f0acab814c",
+        "project-ec8207a3dde607f7",
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-kvdn",
+        "tech-prefill"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "生产 p95 首 token 延迟",
+          "value": "10.31 秒降至 4.96 秒（-51.9%）",
+          "context": "DeepSeek-V4.1-Flash-1214 生产流量切换 TEPD 前后，Cloudflare 自报，流量构成与机队规模两窗口不同"
+        },
+        {
+          "label": "生产提示词吞吐",
+          "value": "+24.2%",
+          "context": "同上生产切换对比，Cloudflare 自报"
+        },
+        {
+          "label": "32 并发请求吞吐",
+          "value": "PD 分离的 4.2 倍",
+          "context": "受控对比：4xH200 预填充加 8xH200 解码，512 个 MP-DocVQA 问题，暖 KV 缓存"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "canonical_id": "org-738e22f0acab814c",
+            "key": "cloudflare",
+            "mention": "Cloudflare",
+            "verification": "原文为 Cloudflare 官方博客，作者机构即 Cloudflare，文中 Workers AI 为其推理服务，身份与角色明确。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "TEPD",
+                "TEPD disaggregation",
+                "TEPD 分离"
+              ],
+              "distinct_from": {
+                "tech-decode": "解码是推理的单个生成阶段，TEPD 是四阶段分离的服务架构，不等同于解码本身。",
+                "tech-kvdn": "KVDN 是 KV 状态分发网络概念，TEPD 是单部署内四阶段服务分离与路由架构，机制与范围不同。",
+                "tech-prefill": "预填充是推理的单个阶段，TEPD 是把分词、编码、预填充、解码四阶段拆为独立服务的整体架构，两者层级不同。"
+              },
+              "name": "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+              "type": "technology"
+            },
+            "key": "tepd",
+            "mention": "TEPD",
+            "verification": "原文明确定义 tokenize-encode-prefill-decode (TEPD) disaggregation 为其新服务架构名称，并给出四阶段拆分方式。"
+          },
+          {
+            "canonical_id": "tech-kv-cache",
+            "key": "kv",
+            "mention": "KV 缓存",
+            "verification": "原文多处讨论 key-value (KV) cache 的分页、命中与跨 pod 共享，即已登记的 KV Cache 概念。"
+          },
+          {
+            "canonical_id": "tech-prefill",
+            "key": "prefill",
+            "mention": "预填充",
+            "verification": "原文 prefill 阶段计算并存储 KV，中文摘要以预填充指代同一阶段，与已登记 Prefill 概念一致。"
+          },
+          {
+            "canonical_id": "tech-decode",
+            "key": "decode",
+            "mention": "解码",
+            "verification": "原文 decode 为内存受限的生成阶段，中文摘要以解码指代同一阶段，与已登记 Decode 概念一致。"
+          },
+          {
+            "canonical_id": "project-ec8207a3dde607f7",
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "原文分词服务运行 vLLM launch render、编码器运行 vLLM mm-encoder-only 模式，即已登记的开源推理项目 vLLM。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "Mooncake distributed KV cache"
+              ],
+              "distinct_from": {
+                "tech-kv-cache": "KV Cache 是键值缓存概念本身，Mooncake 是实现分布式 KV 共享与 RDMA 传输的具体开源项目。"
+              },
+              "name": "Mooncake",
+              "type": "project"
+            },
+            "key": "mooncake",
+            "mention": "Mooncake",
+            "verification": "原文称以 Mooncake 在预填充 pod 间共享 KV 缓存并以其 RDMA 传输视觉嵌入，为具体项目而非泛称。"
+          },
+          {
+            "key": "kvdn",
+            "mention": "KVDN",
+            "canonical_id": "tech-kvdn",
+            "verification": "本条挂载于 KVDN 与推理状态网络分支，TEPD 的 KV 感知路由与跨 pod KV 共享属于推理状态分发范畴，与已登记 KVDN 概念一致。"
+          }
+        ],
+        "no_relation_reason": "",
+        "relations": [
+          {
+            "boundary": "仅限原文所述 Workers AI 部署与该模型，其他模型为后续计划。",
+            "object": "tepd",
+            "predicate": "develops",
+            "statement": "Cloudflare 开发并上线 TEPD 分离架构，先用于 DeepSeek-V4.1-Flash-1214 生产部署。",
+            "subject": "cloudflare",
+            "verification": "原文称 we separated tokenization and vision encoding into independently scalable services 并报告生产切换结果。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "technical_mechanism",
+              "mode": "development",
+              "source_locator": "博客开头 TEPD 定义段",
+              "predicate_reason": "原文以第一人称描述 Cloudflare 自行拆分四阶段服务并上线生产，属于明确的研发主体与技术机制关系，故用 develops。"
+            }
+          },
+          {
+            "boundary": "命中判定基于最终一致的 KV Lookup 索引，误判时快速失败重试。",
+            "object": "kv",
+            "predicate": "uses",
+            "statement": "TEPD 以 KV 缓存感知路由判定缓存命中，跳过已缓存前缀的重复图像编码。",
+            "subject": "tepd",
+            "verification": "原文 KV cache-aware routing 与 skip re-encoding 两节明确描述该机制。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "information_state",
+              "mode": "production",
+              "source_locator": "KV cache-aware routing 节",
+              "predicate_reason": "原文明确 TEPD 路由以 KV 缓存命中判定决定是否编码，是机制采用信息状态的已落实生产关系，故用 uses。"
+            }
+          },
+          {
+            "boundary": "仅限原文所述 Workers AI 推理部署。",
+            "object": "mooncake",
+            "predicate": "uses",
+            "statement": "Cloudflare 以 Mooncake 在预填充 pod 间共享 KV 缓存。",
+            "subject": "cloudflare",
+            "verification": "原文称 At Cloudflare, we use Mooncake to share KV cache across prefill pods。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "software",
+              "mode": "production",
+              "source_locator": "Caching opportunities 节",
+              "predicate_reason": "原文直述 Cloudflare 使用 Mooncake 跨 pod 共享 KV 缓存，为机构采用软件的已落实关系，故用 uses。"
+            }
+          },
+          {
+            "boundary": "仅限原文实现，SGLang 上游支持为计划中事项。",
+            "object": "vllm",
+            "predicate": "uses",
+            "statement": "TEPD 的分词服务与编码服务分别运行 vLLM 的 render 入口与 mm-encoder-only 模式。",
+            "subject": "tepd",
+            "verification": "原文 Enabling disaggregated tokenization and encoding 两节明确写明 vLLM 入口与模式。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "software",
+              "mode": "production",
+              "source_locator": "Enabling disaggregated tokenization 节",
+              "predicate_reason": "原文分词与编码服务分别运行 vLLM 的 render 与 mm-encoder-only 入口，是架构机制采用软件组件的关系，故用 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [
+          {
+            "boundary": "单厂商自报生产数据，流量构成两窗口不同，未经独立复现。",
+            "predicate": "supports",
+            "statement": "TEPD 生产数据支持集群内 KV 复用与感知路由降低首 token 延迟的方向。",
+            "trend_id": "n-kv2",
+            "verification": "原文生产节报告 L1 命中率 34% 升至 51%、跳过 92.36% 编码与 p95 延迟下降。"
+          }
+        ]
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-n-kv-llmd-tpu-20261222"
+        ],
+        "rationale": "既有节点为 NVIDIA Dynamo 预填充/解码分离与 llm-d 三层 KV 缓存；本条为 Cloudflare 把分词与视觉编码也拆为独立服务的 TEPD 架构及生产数据，主体、拆分阶段、机制与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 59,
+        "base_sha": "90f201a2ba2a29ec2b0aff89b1a49cb0588e41c0"
+      },
+      "path": "nodes/e-9a5685a750a3733ac422f1a5.md",
+      "resolved_entities": [
+        {
+          "id": "org-738e22f0acab814c",
+          "name": "Cloudflare",
+          "type": "organization",
+          "matched_aliases": [
+            "Cloudflare"
+          ]
+        },
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV 缓存"
+          ]
+        },
+        {
+          "id": "tech-kvdn",
+          "name": "KV Distribution Network",
+          "type": "concept",
+          "matched_aliases": [
+            "KVDN"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "预填充"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -3069,6 +3333,195 @@
           "type": "organization",
           "matched_aliases": [
             "3GPP"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "checked_date": "2026-12-23",
+      "summary": "Intel 2026-12-23 官方页公布预生产 GPU D270 的软件就绪与推理实测：单卡 160GiB LPDDR5X、PCIe Gen5 x16、350W 功耗上限，vLLM 与 SGLang 双栈支持；MXFP4 量化 Qwen4-35B-A3B 在 8K 输入、1K 输出下，高吞吐场景聚合输出超过 2,000 token/s，交互场景接近 1,000 token/s 且平均每输出 token 时间低于 8 毫秒。",
+      "parent": "ai-compute-memory",
+      "source_type": "厂商官方技术新闻稿",
+      "event_date": "2026-12-23",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "event_key": "intel-gpu-d270-qwen4-inference-20261223",
+      "title": "Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s",
+      "source_key": "url:https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "id": "e-d541cd30592eaed7e483cabd",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Intel GPU D270",
+        "推理加速器",
+        "LPDDR5X",
+        "MXFP4"
+      ],
+      "related": [
+        "ai-operator-compiler"
+      ],
+      "entities": [
+        "project-ec8207a3dde607f7"
+      ],
+      "updated_at": "2026-12-23",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "高吞吐场景聚合输出",
+          "value": "超过 2,000 token/s",
+          "context": "单卡预生产 D270，Qwen4-35B-A3B MXFP4，8K 输入 1K 输出，多 token 预测开启，Intel 自测"
+        },
+        {
+          "label": "64 并发 vLLM 输出",
+          "value": "2,119.5 token/s",
+          "context": "同上条件，平均首 token 时间 2,137 毫秒，Intel 自测"
+        },
+        {
+          "label": "单卡显存与功耗上限",
+          "value": "160GiB LPDDR5X，350W",
+          "context": "预生产卡规格，PCIe Gen5 x16，原文脚注"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "candidate": {
+              "aliases": [
+                "Intel Corporation",
+                "英特尔"
+              ],
+              "distinct_from": {
+                "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
+                "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
+              },
+              "name": "Intel",
+              "type": "organization"
+            },
+            "key": "intel",
+            "mention": "Intel",
+            "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "GPU D270",
+                "D270"
+              ],
+              "distinct_from": {
+                "product-b44b0fdeea656059": "AMD Instinct MI350 为 AMD 的加速器产品，D270 为 Intel 的预生产推理 GPU，厂商与产品均不同。",
+                "product-cafe6b4e424e7347": "Amazon Ergo 为 Amazon 的产品，D270 为 Intel 的 GPU 硬件，两者无关。"
+              },
+              "name": "Intel GPU D270",
+              "type": "product"
+            },
+            "key": "d270",
+            "mention": "Intel GPU D270",
+            "verification": "原文标题与脚注明确 Intel GPU D270 为预生产单卡硬件，给出显存、接口与功耗规格。"
+          },
+          {
+            "canonical_id": "project-ec8207a3dde607f7",
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "原文脚注列出 vLLM 容器版本与 Intel XPU 支持分支，即已登记的开源推理项目 vLLM。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "SGLang inference framework"
+              ],
+              "distinct_from": {
+                "project-ec8207a3dde607f7": "SGLang 与 vLLM 为两个不同的开源推理框架，原文分别给出两者的容器与分支。",
+                "project-llm-d": "llm-d 为 Kubernetes 原生推理编排项目，SGLang 为单机推理服务框架，层级不同。"
+              },
+              "name": "SGLang",
+              "type": "project"
+            },
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "原文称 SGLang 与 vLLM 双栈同步支持，并列出 SGLang 容器版本与 Intel XPU 分支。"
+          },
+          {
+            "candidate": {
+              "aliases": [
+                "Qwen4 35B A3B"
+              ],
+              "distinct_from": {},
+              "name": "Qwen4-35B-A3B",
+              "type": "product"
+            },
+            "key": "qwen4",
+            "mention": "Qwen4-35B-A3B",
+            "verification": "原文以 Qwen4-35B-A3B 为实测模型，MXFP4 量化、8K 输入 1K 输出，模型身份与测试角色明确。"
+          }
+        ],
+        "no_relation_reason": "",
+        "relations": [
+          {
+            "boundary": "预生产硬件，上市时间与价格未披露。",
+            "object": "d270",
+            "predicate": "develops",
+            "statement": "Intel 开发预生产 GPU D270 并公布其软件就绪状态与推理实测。",
+            "subject": "intel",
+            "verification": "原文为 Intel 官方页，标题与脚注均以 Intel GPU D270 为主体。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "标题与 GPU 脚注",
+              "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
+            }
+          },
+          {
+            "subject": "vllm",
+            "predicate": "runs_on",
+            "object": "d270",
+            "statement": "vLLM（Intel XPU 支持版）在单卡 D270 上运行 Qwen4-35B-A3B 实测。",
+            "boundary": "仅限原文预生产硬件与测试版本。",
+            "verification": "原文脚注列出 vLLM 容器与 XPU 分支，64 并发结果标注为 vLLM 单卡运行。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "GPU SW stack 脚注 vLLM 行",
+              "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+            }
+          },
+          {
+            "subject": "sglang",
+            "predicate": "runs_on",
+            "object": "d270",
+            "statement": "SGLang（Intel XPU 支持版）在单卡 D270 上运行同一模型实测。",
+            "boundary": "仅限原文预生产硬件与测试版本。",
+            "verification": "原文脚注列出 SGLang 容器与 XPU 分支，框架栏并列 SGLang 与 vLLM 双栈。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "GPU SW stack 脚注 SGLang 行",
+              "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+            }
+          }
+        ],
+        "trend_candidates": []
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 AMD TLX 算子扩展至 MI350 与 vLLM 为 Amazon Ergo 引入激活稀疏内核；本条为 Intel 预生产 GPU D270 的硬件规格与单卡推理实测，主体、硬件与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 59,
+        "base_sha": "90f201a2ba2a29ec2b0aff89b1a49cb0588e41c0"
+      },
+      "path": "nodes/e-d541cd30592eaed7e483cabd.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
           ]
         }
       ],
@@ -9078,11 +9531,11 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 27,
-        "pending": 8,
+        "pending": 10,
         "closed": 1,
-        "entity_candidates": 9,
-        "relation_candidates": 12,
-        "trend_candidates": 0
+        "entity_candidates": 15,
+        "relation_candidates": 19,
+        "trend_candidates": 1
       },
       "items": [
         {
@@ -9311,6 +9764,133 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "state": "pending",
+          "entities": [
+            {
+              "candidate": {
+                "aliases": [
+                  "TEPD",
+                  "TEPD disaggregation",
+                  "TEPD 分离"
+                ],
+                "distinct_from": {
+                  "tech-decode": "解码是推理的单个生成阶段，TEPD 是四阶段分离的服务架构，不等同于解码本身。",
+                  "tech-kvdn": "KVDN 是 KV 状态分发网络概念，TEPD 是单部署内四阶段服务分离与路由架构，机制与范围不同。",
+                  "tech-prefill": "预填充是推理的单个阶段，TEPD 是把分词、编码、预填充、解码四阶段拆为独立服务的整体架构，两者层级不同。"
+                },
+                "name": "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+                "type": "technology"
+              },
+              "key": "tepd",
+              "mention": "TEPD",
+              "verification": "原文明确定义 tokenize-encode-prefill-decode (TEPD) disaggregation 为其新服务架构名称，并给出四阶段拆分方式。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "Mooncake distributed KV cache"
+                ],
+                "distinct_from": {
+                  "tech-kv-cache": "KV Cache 是键值缓存概念本身，Mooncake 是实现分布式 KV 共享与 RDMA 传输的具体开源项目。"
+                },
+                "name": "Mooncake",
+                "type": "project"
+              },
+              "key": "mooncake",
+              "mention": "Mooncake",
+              "verification": "原文称以 Mooncake 在预填充 pod 间共享 KV 缓存并以其 RDMA 传输视觉嵌入，为具体项目而非泛称。",
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "boundary": "仅限原文所述 Workers AI 部署与该模型，其他模型为后续计划。",
+              "object": "tepd",
+              "predicate": "develops",
+              "statement": "Cloudflare 开发并上线 TEPD 分离架构，先用于 DeepSeek-V4.1-Flash-1214 生产部署。",
+              "subject": "cloudflare",
+              "verification": "原文称 we separated tokenization and vision encoding into independently scalable services 并报告生产切换结果。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "technical_mechanism",
+                "mode": "development",
+                "source_locator": "博客开头 TEPD 定义段",
+                "predicate_reason": "原文以第一人称描述 Cloudflare 自行拆分四阶段服务并上线生产，属于明确的研发主体与技术机制关系，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-738e22f0acab814c",
+              "object_id": null
+            },
+            {
+              "boundary": "命中判定基于最终一致的 KV Lookup 索引，误判时快速失败重试。",
+              "object": "kv",
+              "predicate": "uses",
+              "statement": "TEPD 以 KV 缓存感知路由判定缓存命中，跳过已缓存前缀的重复图像编码。",
+              "subject": "tepd",
+              "verification": "原文 KV cache-aware routing 与 skip re-encoding 两节明确描述该机制。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "information_state",
+                "mode": "production",
+                "source_locator": "KV cache-aware routing 节",
+                "predicate_reason": "原文明确 TEPD 路由以 KV 缓存命中判定决定是否编码，是机制采用信息状态的已落实生产关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            },
+            {
+              "boundary": "仅限原文所述 Workers AI 推理部署。",
+              "object": "mooncake",
+              "predicate": "uses",
+              "statement": "Cloudflare 以 Mooncake 在预填充 pod 间共享 KV 缓存。",
+              "subject": "cloudflare",
+              "verification": "原文称 At Cloudflare, we use Mooncake to share KV cache across prefill pods。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "software",
+                "mode": "production",
+                "source_locator": "Caching opportunities 节",
+                "predicate_reason": "原文直述 Cloudflare 使用 Mooncake 跨 pod 共享 KV 缓存，为机构采用软件的已落实关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-738e22f0acab814c",
+              "object_id": null
+            },
+            {
+              "boundary": "仅限原文实现，SGLang 上游支持为计划中事项。",
+              "object": "vllm",
+              "predicate": "uses",
+              "statement": "TEPD 的分词服务与编码服务分别运行 vLLM 的 render 入口与 mm-encoder-only 模式。",
+              "subject": "tepd",
+              "verification": "原文 Enabling disaggregated tokenization and encoding 两节明确写明 vLLM 入口与模式。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "software",
+                "mode": "production",
+                "source_locator": "Enabling disaggregated tokenization 节",
+                "predicate_reason": "原文分词与编码服务分别运行 vLLM 的 render 与 mm-encoder-only 入口，是架构机制采用软件组件的关系，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "project-ec8207a3dde607f7"
+            }
+          ],
+          "trend_candidates": [
+            {
+              "boundary": "单厂商自报生产数据，流量构成两窗口不同，未经独立复现。",
+              "predicate": "supports",
+              "statement": "TEPD 生产数据支持集群内 KV 复用与感知路由降低首 token 延迟的方向。",
+              "trend_id": "n-kv2",
+              "verification": "原文生产节报告 L1 命中率 34% 升至 51%、跳过 92.36% 编码与 p95 延迟下降。",
+              "state": "manual_review"
+            }
+          ],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-b91cdd64878bf7f0f5f8a5fe",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -9381,6 +9961,137 @@
               "statement": "Exynos Modem 2700 支持 3GPP Release 19。",
               "boundary": "产品规格声明，非完整标准一致性认证。",
               "verification": "官方规格直接列出 3GPP Release 19；支持标准谓词待审核，不扩大为完整实现。",
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-d541cd30592eaed7e483cabd",
+          "state": "pending",
+          "entities": [
+            {
+              "candidate": {
+                "aliases": [
+                  "Intel Corporation",
+                  "英特尔"
+                ],
+                "distinct_from": {
+                  "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
+                  "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
+                },
+                "name": "Intel",
+                "type": "organization"
+              },
+              "key": "intel",
+              "mention": "Intel",
+              "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "GPU D270",
+                  "D270"
+                ],
+                "distinct_from": {
+                  "product-b44b0fdeea656059": "AMD Instinct MI350 为 AMD 的加速器产品，D270 为 Intel 的预生产推理 GPU，厂商与产品均不同。",
+                  "product-cafe6b4e424e7347": "Amazon Ergo 为 Amazon 的产品，D270 为 Intel 的 GPU 硬件，两者无关。"
+                },
+                "name": "Intel GPU D270",
+                "type": "product"
+              },
+              "key": "d270",
+              "mention": "Intel GPU D270",
+              "verification": "原文标题与脚注明确 Intel GPU D270 为预生产单卡硬件，给出显存、接口与功耗规格。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "SGLang inference framework"
+                ],
+                "distinct_from": {
+                  "project-ec8207a3dde607f7": "SGLang 与 vLLM 为两个不同的开源推理框架，原文分别给出两者的容器与分支。",
+                  "project-llm-d": "llm-d 为 Kubernetes 原生推理编排项目，SGLang 为单机推理服务框架，层级不同。"
+                },
+                "name": "SGLang",
+                "type": "project"
+              },
+              "key": "sglang",
+              "mention": "SGLang",
+              "verification": "原文称 SGLang 与 vLLM 双栈同步支持，并列出 SGLang 容器版本与 Intel XPU 分支。",
+              "state": "entity_review"
+            },
+            {
+              "candidate": {
+                "aliases": [
+                  "Qwen4 35B A3B"
+                ],
+                "distinct_from": {},
+                "name": "Qwen4-35B-A3B",
+                "type": "product"
+              },
+              "key": "qwen4",
+              "mention": "Qwen4-35B-A3B",
+              "verification": "原文以 Qwen4-35B-A3B 为实测模型，MXFP4 量化、8K 输入 1K 输出，模型身份与测试角色明确。",
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "boundary": "预生产硬件，上市时间与价格未披露。",
+              "object": "d270",
+              "predicate": "develops",
+              "statement": "Intel 开发预生产 GPU D270 并公布其软件就绪状态与推理实测。",
+              "subject": "intel",
+              "verification": "原文为 Intel 官方页，标题与脚注均以 Intel GPU D270 为主体。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "标题与 GPU 脚注",
+                "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "vllm",
+              "predicate": "runs_on",
+              "object": "d270",
+              "statement": "vLLM（Intel XPU 支持版）在单卡 D270 上运行 Qwen4-35B-A3B 实测。",
+              "boundary": "仅限原文预生产硬件与测试版本。",
+              "verification": "原文脚注列出 vLLM 容器与 XPU 分支，64 并发结果标注为 vLLM 单卡运行。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "GPU SW stack 脚注 vLLM 行",
+                "predicate_reason": "原文证明推理软件实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": "project-ec8207a3dde607f7",
+              "object_id": null
+            },
+            {
+              "subject": "sglang",
+              "predicate": "runs_on",
+              "object": "d270",
+              "statement": "SGLang（Intel XPU 支持版）在单卡 D270 上运行同一模型实测。",
+              "boundary": "仅限原文预生产硬件与测试版本。",
+              "verification": "原文脚注列出 SGLang 容器与 XPU 分支，框架栏并列 SGLang 与 vLLM 双栈。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "GPU SW stack 脚注 SGLang 行",
+                "predicate_reason": "原文证明 SGLang 实际运行于 D270 计算平台完成实测，属于软件运行于硬件平台的精确关系，故用 runs_on 而非 uses。"
+              },
               "state": "entity_pending",
               "subject_id": null,
               "object_id": null
@@ -9673,7 +10384,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 36,
+      "verified_evidence": 38,
       "evidence_with_relations": 23,
       "entities_with_relations": 50,
       "trends_with_related_evidence_pending_review": 23,
@@ -9683,8 +10394,18 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "related_verified_events": 7,
+        "related_verified_events": 8,
         "candidate_evidence": [
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
           {
             "id": "e-n-kv-llmd-tpu-20261222",
             "title": "llm-d 在 TPU 上引入三层 KV 缓存",
@@ -10575,6 +11296,18 @@
       "version": 1,
       "events": [
         {
+          "id": "evt-0fd90f0129de183705381858c6a40807",
+          "event_key": "intel-gpu-d270-qwen4-inference-20261223",
+          "evidence_id": "e-d541cd30592eaed7e483cabd",
+          "title": "Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source_type": "厂商官方技术新闻稿",
+          "checked_date": "2026-12-23",
+          "parent": "ai-compute-memory"
+        },
+        {
           "id": "evt-17e4ed0ae9583e0ff909c261056e4074",
           "event_key": "flexcompute-tidy3d-smatrix-autograd-notebook",
           "evidence_id": "e-o-solver",
@@ -10693,6 +11426,18 @@
           "source_type": "厂商官方技术博客",
           "checked_date": "2026-12-22",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223",
+          "evidence_id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "source_type": "厂商官方技术博客",
+          "checked_date": "2026-12-23",
+          "parent": "n-kvdn"
         },
         {
           "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
@@ -12167,9 +12912,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-34bb90ee26581ca23a0fdc09016a622e",
+          "kind": "semantic_enrichment",
+          "target_id": "e-9a5685a750a3733ac422f1a5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-80a28bc6d9d4402e3fbd1d20f35f656c",
           "kind": "semantic_enrichment",
           "target_id": "e-8bff4427c697046b8f0d201b",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-98a11c62747f2aa1ecde85cd75dc7e30",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d541cd30592eaed7e483cabd",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -12688,6 +13449,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-9a5685a750a3733ac422f1a5",
             "e-n-kv-llmd-tpu-20261222",
             "e-82cf11057499e945d3a85823",
             "e-d5e8d0f5f53af1dfb8102226",
@@ -12820,15 +13582,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 36,
+        "events": 38,
         "active_assertion_anchors": 40,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 24,
-        "tasks": 89,
+        "tasks": 91,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "12bcc4983a34754c19c86cce9898cc3f0402dc998c81a3da7e09e09c0e91a2af"
+      "snapshot": "7d58663d237bc1c3adc6f69d43493bc44be8f858b5ba2eaa5bf682f8629fc221"
     }
   }
 }
