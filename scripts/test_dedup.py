@@ -40,4 +40,5 @@ class DedupTest(unittest.TestCase):
 from test_ontology import OntologyTest
 from test_ui_scaling import UIScalingTest
 from test_research import ResearchTest
+from test_indexed_ontology import IndexedOntologyTest
 if __name__=='__main__':unittest.main(verbosity=2)

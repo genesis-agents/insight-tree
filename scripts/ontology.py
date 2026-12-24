@@ -402,7 +402,7 @@ def call_tool(registry,name,args):
         return {"queue":review_queue(registry),"health":health(registry)}
     raise ValueError("unknown tool")
 
-def mcp(registry):
+def mcp(registry, *, catalog=TOOLS, handler=call_tool, server_name="insight-tree-ontology"):
     """Minimal read-only local stdio MCP server; no writes, networking, tokens or side effects."""
     for line in sys.stdin:
         request=None
@@ -411,12 +411,12 @@ def mcp(registry):
             if "id" not in request:continue
             method=request["method"];params=request.get("params",{})
             if method=="initialize":
-                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":"insight-tree-ontology","version":"1.2.0"}}
+                result={"protocolVersion":"2025-06-18","capabilities":{"tools":{}},"serverInfo":{"name":server_name,"version":"1.2.0"}}
             elif method=="ping":result={}
-            elif method=="tools/list":result={"tools":TOOLS}
+            elif method=="tools/list":result={"tools":catalog}
             elif method=="tools/call":
                 try:
-                    output=call_tool(registry,params["name"],params.get("arguments",{}))
+                    output=handler(registry,params["name"],params.get("arguments",{}))
                     result={"content":[{"type":"text","text":json.dumps(output,ensure_ascii=False)}]}
                 except (ValueError,TypeError,KeyError) as exc:
                     result={"isError":True,"content":[{"type":"text","text":str(exc)}]}

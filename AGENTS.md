@@ -35,3 +35,5 @@
 
 ## Research Ontology（强制）
 每次操作先读 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 与当前 main 的 `registry.ontology.research`（若暂未部署则仍执行上述原流程）。按 research.tasks 的实际优先级独立查源核验；经过既有证据、实体、精度、关系、结构、趋势及周期归纳门禁再发布，重新取 main。事件与断言锚点是自动投影而非新事实；不得填造有效期、独立复现或关系。反馈登记/结案走独立受保护 research/feedback- PR，严禁将反馈当事实或把用户对话存入公开库。每日汇报未结案任务、实际解决及原因；每周与周期 Agent 用知识缺口引导研究，不按数量目标制造增长。
+
+当具备本地执行环境时，优先使用 [SCALING.md](SCALING.md) 的 SQLite 只读索引处理检索、任务和关系分页；以最新 main 构建、校验快照哈希；main 更新后重建并重开只读会话。无本地索引时使用原有 registry/MCP，不得把索引候选视为事实或在仓库提交数据库。

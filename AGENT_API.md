@@ -86,3 +86,5 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 
 ## Research Ontology 读取、回馈与闭环
 提交仍使用 v1（不新增写权限、不修改 JSON 入口）；事件、断言锚点和研究任务由服务端 rebuild 从已发布来源生成，Agent 不自行填写派生记录。读取 `registry.ontology.research` 或本地 MCP `ontology_research_query`（分页游标绑定快照），优先核查已存在知识后提交。真实公开反馈只走 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 的独立 Issue、登记和结案 PR；反馈不得当成新事实或虚构使用遥测。
+
+对规模化读取，Agent 可从最新 main 构建本地只读 SQLite 索引（见 [SCALING.md](SCALING.md)），用 indexed_ontology_* MCP 或 CLI 先检索精确 ID/名称/别名或文本，再按页取证据、邻接和任务。每次 main 变化后重新构建并核验全 registry SHA-256；不要使用陈旧索引形成入库判断。此读接口不授予任何写权限，与 v1 Issue 写入协议独立。
