@@ -36,6 +36,7 @@ Research Ontology 是面向公共科研发现的共享知识层，不是把新�
 - CLI: python3 scripts/research.py tasks --limit 20
 - CLI: python3 scripts/research.py assertions --target <relation/entity/evidence ID> --limit 20
 - MCP: ontology_research_query({kind:"events|assertions|tasks|feedback",target?,state?,cursor?,limit?})。max 50，返回 snapshot、total、items、next_cursor。游标绑定快照和过滤条件，过时直接拒绝，重新检索。state 可匹配状态、任务类型或语义契约状态。target 可按对应事件、关系、证据、主客体或引用 ID 检索。未部署远程 MCP，启动本地 stdio 仍使用本地最新 registry。
+- Phase 2 本地索引：从最新 main 执行 `python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build`，查询或启动同脚本 `mcp`。支持 indexed_ontology_search/get/neighbors/collection/metrics，分页绑定整个 registry SHA-256，使用 --expect-snapshot 验证当前版本。旧 MCP 接口继续兼容；本地索引不替代正式事实源或新增远程服务，详见 SCALING.md。
 - 保留统一 Issue 写入和 GitHub PR 保护；不新增写 main 的通道，不上传 token、私有对话或个人数据。
 
 ## 反馈与结案协议

@@ -41,3 +41,36 @@ The growth page defaults to the most recent recorded review day. It leads with d
 Graph views are graph-first: published semantic relations render as actual directed edges between canonical endpoints, with predicate labels, clickable endpoints and a maximum of six edges per diagram page. For an evidence anchor, edges are shown between the actual entity endpoints, not mistaken evidence-to-entity links. When no explicit relation exists, only a clearly labeled navigational graph is shown. Statements, boundaries, provenance and co-occurrence are disclosed separately on request; do not lead with text lists in a graph view.
 
 Research Ontology v1 retrieval adds snapshot-bound keyset cursors (max 50) for event, assertion-anchor, task and feedback collections; stale/filter-mismatched cursors are rejected. This is a **local snapshot query contract**, not an indexed remote data service. The browser still loads the snapshot; before the existing migration checkpoints move the query contract to an indexed service. New typed collections and actual source/feedback counts must not be conflated. See RESEARCH_ONTOLOGY.md.
+
+## Phase 2：本地持久索引已实现（SQLite，非生产服务）
+
+`scripts/indexed_ontology.py` 由本地已核实 registry 原子构建可丢弃的 SQLite 数据库（SQLite 3.34+、FTS5 trigram；无额外依赖、无网络写入）。不提交数据库文件。数据库只读打开，记录整个 registry 文件的 SHA-256；Agent 读取最新 main 后重新构建或验证哈希。一次打开的 MCP 会话绑定该快照；若 main 更新，重建并重新打开，过时/跨过滤条件的游标直接拒绝。保持 canonical 文件、旧 ID、修订和所有写入门禁不变。
+
+- 实体、节点、关系（含已替代历史）、事件、断言、任务、反馈的稳定 ID 直接查找；默认搜索优先精确 ID/名称/别名，否则使用 FTS5 trigram 字面子串匹配；两个 CJK 字符用独立二元词倒排索引。单字符及不足三字符的非 CJK 查询仅支持精确模式。无 embedding 或语义相似自动判断。文本结果按索引 rowid 稳定分页，非相关性排序；如需全文结果，选择 `--mode text`；搜索返回摘要，get 获取详情。
+- B-tree 邻接索引以 owner、方向、谓词和 ID 为键，支持主客体与反向证据锚定，只返回已发布有效关系及原始来源，单跳、最多40条，不推断。多跳由调用者以有界单跳探索；历史关系可通过 ID 查看而不进入邻接。
+- B-tree 集合键以 collection、target、state、priority、ID 为序，支持子节点及事件/断言/任务/反馈；max 50。列表返回 next_cursor / has_more，而非为每次查询扫描计算精确匹配总数；metrics 读取预计算汇总。快速检索仍不保证常见词极高匹配数量下的延迟。
+- 在 SQLite 读模型实现 keyset、exact terms、短中文词、FTS、索引邻接与排序；库构建仍一次完整读入目前的 JSON 并全量重建，**并非**增量流水线或分区数据库，公开网页依旧下载静态快照。逐步替换为经授权的增量、分区存储和在线查询服务前，不得宣称支持亿级生产访问。
+
+```sh
+python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build
+python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite search 缓存 --limit 20
+python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite neighbors tech-kv-cache --direction in --limit 20
+python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite collection tasks --state relation_precision --limit 20
+python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite --expect-snapshot "$(sha256sum registry.json | cut -d ' ' -f1)" mcp
+```
+
+回归测试 `scripts/test_indexed_ontology.py` 接入 required quality 的 test_dedup，验证当前数据与源索引一致、旧 ID、分页无重复、新旧快照隔离、只读和 EXPLAIN 查询计划。独立本地规模实验：`python3 scripts/benchmark_indexed_ontology.py --rows 100000`。合成对象只存在临时数据库，禁止入正式知识库；延迟为单进程本地热读，不代表冷启动、并发、高可用或 1 亿条生产服务。
+
+### 2026-12-23 本地基准记录（合成，不是已核实证据）
+本次 Python/SQLite 3.55.0、单进程、临时内存文件系统，300,002 个对象（100,002 节点、100,000 关系、100,000 任务），单一合成中心节点有 100,000 外向边。生成 DB 388.84 MiB，构建 15.193 s（不含生成合成输入）；真实 keyset 游标逐页到 50,000 边位置后测量深分页。每路径 100 次本地暖读，包含 Python 解码但不包含网络、服务排队、冷启动或数据库构建：
+
+| 操作 | p50 ms | p95 ms |
+|---|---:|---:|
+| ID get | 0.011 | 0.082 |
+| 英文全文首 20 | 0.168 | 0.306 |
+| 中文二字首 20 | 0.048 | 0.090 |
+| 10 万边节点首 40 | 0.091 | 0.143 |
+| 同节点第 50,001–50,040 边 | 0.095 | 0.122 |
+| 任务首 20 | 0.047 | 0.117 |
+
+重复运行的数字会随硬件、SQLite 版本和分布变化。本实验没有合成事件/断言或索引全部 100M 语料；不能由此线性外推生产容量、并发 SLA、索引更新时延或磁盘成本。

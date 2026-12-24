@@ -40,7 +40,8 @@ git diff -- TREE.md registry.json
 ## 科研本体 · Genesis Research Ontology
 
 - [Research Ontology v1：事件、断言、知识缺口、反馈及自进化协议](RESEARCH_ONTOLOGY.md)
-- 本地分页：`python3 scripts/research.py tasks --limit 20`（MCP: ontology_research_query）。数据为静态小规模快照；尚未部署亿级查询服务。
+- 本地快照分页：`python3 scripts/research.py tasks --limit 20`（MCP: ontology_research_query）。
+- [本地 SQLite 索引与规模验收](SCALING.md)：`python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build`；支持查询、分页邻接、研究任务与 stdio MCP。网页仍为静态快照；尚未部署亿级在线查询服务。
 
 - [语义关系、Agent 接口与自演进规则](ONTOLOGY.md)
 - [科研本体交互页](https://genesis-agents.github.io/insight-tree/tree.html#ontology)
