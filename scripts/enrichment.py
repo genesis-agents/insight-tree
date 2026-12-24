@@ -52,7 +52,7 @@ def validate(n, entities, rows, types, *, fresh=True):
     kinds={}; keys=set(); declared=set(); candidate_names=set()
     for e in es:
         require(isinstance(e,dict) and set(e) in ({'key','mention','canonical_id','verification'},{'key','mention','candidate','verification'}),'invalid ontology entity fields')
-        key=e['key']; mention=prose(e['mention'],'mention',3)
+        key=e['key']; mention=prose(e['mention'],'mention',2 if 'canonical_id' in e else 3)
         require(len(mention)<=180 and isinstance(key,str) and KEY.fullmatch(key) and key not in keys,'invalid/duplicate entity key')
         keys.add(key)
         require(alias_match(mention,review_text(n)),'entity mention must appear in evidence title, summary or tags')

@@ -73,6 +73,20 @@ class TestIntake(unittest.TestCase):
         self.assertIn(i,{e['id'] for e in accepted['resolved_entities']})
         self.assertEqual(queue([accepted],d,ont)['counts']['closed'],1)
         self.assertFalse(resolve({'title':'zqxw','id':'unrelated-other'},d)[0])
+    def test_registered_short_alias_only(self):
+        from enrichment import validate, approved_ids
+        entity=next(e for e in ENTS if e['id']=='tech-decode')
+        self.assertIn('解码',entity['aliases'])
+        manifest=ontology_manifest()
+        manifest['entities']=[{'key':'decode','mention':'解码','canonical_id':entity['id'],'verification':'Synthetic source explicitly identifies the decoding phase.'}]
+        node={'title':'解码实验','summary':'Synthetic simulation','ontology_review':manifest}
+        self.assertEqual(validate(node,ENTS,ROWS,{}),{entity['id']})
+        self.assertEqual(approved_ids(node,ENTS),{entity['id']})
+        with self.assertRaises(ValueError):validate(dict(node,title='Unrelated experiment'),ENTS,ROWS,{})
+        ambiguous=ENTS+[{'id':'ambiguous','type':'concept','name':'Another concept','aliases':['解码']}]
+        with self.assertRaises(ValueError):validate(node,ambiguous,ROWS,{})
+        bad=copy.deepcopy(node);bad['ontology_review']['entities']=[{'key':'new','mention':'解码','candidate':{'name':'解码','type':'concept','aliases':[],'distinct_from':{}},'verification':'Synthetic fixture is not an authorized new entity.'}]
+        with self.assertRaises(ValueError):validate(bad,ENTS,ROWS,{})
     def test_fenced_body(self):
         self.assertEqual(plain_json('```json\n{"version":1}\n```'),{'version':1})
     def test_new_and_batch_repeat(self):

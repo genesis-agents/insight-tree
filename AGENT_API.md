@@ -73,7 +73,7 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 
 `ontology_review` 必须含四项：
 
-- `entities`：1–30 个来源中重要的公开非个人实体，逐项给出唯一局部 `key`、真实 `mention`（必须出现在 title/summary/tags）、`verification`（至少25字符，说明原文身份/角色、不是仅凭名字）。已有实体写 `canonical_id`；仅当姓名/别名唯一匹配规范字典且有来源证据才可锚定，包括已登记的短别名；歧义不得猜测。新实体写 `candidate:{name,type,aliases,distinct_from}`，允许 organization/technology/concept/product/project/standard；不能把未审核候选算成规范实体。每个已解析 ID 都必须列出；新名称碰撞先消歧，近邻逐个给出 distinct_from。
+- `entities`：1–30 个来源中重要的公开非个人实体，逐项给出唯一局部 `key`、真实 `mention`（必须出现在 title/summary/tags）、`verification`（至少25字符，说明原文身份/角色、不是仅凭名字）。已有实体写 `canonical_id`；仅当姓名/别名唯一匹配规范字典且有来源证据才可锚定，包括已登记的两个字符短别名（如“解码”“硅光”）；仅限来源局部、唯一且有验证，不自动创建全局别名；歧义不得猜测。新实体写 `candidate:{name,type,aliases,distinct_from}`，允许 organization/technology/concept/product/project/standard；不能把未审核候选算成规范实体。每个已解析 ID 都必须列出；新名称碰撞先消歧，近邻逐个给出 distinct_from。
 - `relations`：0–40 条来源表达的关系，每项 `subject,predicate,object,statement,boundary,verification`。主客体使用清单中的局部 key，关系类型使用 ontology/relation-types.json。已知类型必须满足定义域/值域；若原文关系不能用已登记类型表达，可提议新谓词 slug，状态 type_review，绝不自动扩展类型或发布。不得凭共现推理。没有可明确提取的实体关系时 `no_relation_reason` 必须具体说明原文为何不能建立方向性关系（≥25字符）。
 - `trend_candidates`：0–15 条候选，含 `trend_id,predicate,statement,boundary,verification`，predicate 仅 supports/contradicts/validates。这些都是研究判断，需独立人工审核，不是事实边。
 - `no_relation_reason`：非空关系可留空；空关系必须具体解释。原文无法访问、身份不明、日期不明的材料留待审，不得通过写泛化理由伪造完整。
