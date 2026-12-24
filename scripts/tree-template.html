@@ -53,8 +53,12 @@
 
 .structure-new,.structure-descendants{display:inline-flex;align-items:center;flex-shrink:0;border-radius:4px;padding:1px 5px;font-size:10px;font-weight:750;line-height:1.45;background:#d9efe2;color:#236746;white-space:nowrap}.structure-descendants{background:#e4effa;color:#245f93}.recent-structure-link{display:block;padding:7px 14px;background:#f1f8f4;border-bottom:1px solid #d6e7dd;color:#286342;text-decoration:none;font-size:12px;font-weight:650}.recent-structure-link:hover{text-decoration:underline}.structure-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}.structure-count{padding:8px 12px;border-radius:7px;background:#eef6f2;border:1px solid #d5e6db;color:#286342;display:flex;align-items:baseline;gap:7px}.structure-count strong{font-size:23px;font-variant-numeric:tabular-nums}.structure-count span{font-size:12px}.structure-growth-graph{margin:12px 0 18px}.structure-group{margin:0 0 13px;padding:10px 12px;background:#f6f9fb;border:1px solid #dce6ec;border-radius:8px}.structure-group-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.structure-group-head strong{color:#286342;white-space:nowrap}.structure-path{display:flex;align-items:center;flex-wrap:wrap;gap:5px;font-size:12px;font-weight:650}.structure-children{margin:10px 0 0 13px;padding-left:17px;border-left:2px solid #9cc8b2}.structure-child{position:relative;background:white;border:1px solid #d8e7df;border-radius:7px;margin:0 0 8px;padding:8px 12px}.structure-child:before{content:'';position:absolute;width:18px;left:-19px;top:19px;border-top:2px solid #9cc8b2}.structure-child-head{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-weight:700}.structure-type{background:#eaf5ee;color:#286342;padding:2px 5px;border-radius:4px;font-size:11px}.structure-child p.tiny{margin:4px 0;line-height:1.45}.structure-child .ops-action{padding:2px 7px;font-size:11px}.structure-activity{display:grid;grid-template-columns:minmax(120px,1fr) minmax(100px,1.3fr) 32px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #eef3f5}.structure-activity-label{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12px}.structure-track{height:10px;background:#edf2f4;border-radius:6px;overflow:hidden}.structure-track i{display:block;height:100%;background:#4b9677;border-radius:6px}.structure-activity strong{color:#286342;text-align:right;font-variant-numeric:tabular-nums}.growth-metrics{grid-template-columns:repeat(6,minmax(0,1fr))}.growth-metric:nth-child(n+4){border-top-color:#a67534}.ops-action[aria-pressed=true]{background:#245f93;color:white;border-color:#245f93}@media(max-width:900px){.growth-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:500px){.growth-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.structure-count{padding:6px;gap:4px}.structure-count strong{font-size:19px}.structure-activity{grid-template-columns:minmax(90px,1fr) minmax(50px,.8fr) 24px}.structure-child{padding:7px}.structure-children{margin-left:5px;padding-left:12px}.structure-child:before{width:13px;left:-14px}}
 
+
+/* Source management uses the same compact operations-page visual language. */
+.source-top-actions{margin-bottom:16px}.source-note{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--muted);font-size:12px;margin:0 0 14px}.source-warning{padding:10px 13px;border:1px solid #e4c99d;background:#fff7e8;border-radius:7px;color:#845a23;margin:10px 0 14px}.source-matrix-wrap{overflow:auto}.source-matrix{width:100%;border-collapse:collapse;min-width:700px}.source-matrix th,.source-matrix td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}.source-matrix th{font-size:12px;color:var(--muted);background:#f5f8fa}.source-matrix td:nth-child(2){font-weight:650;white-space:nowrap}.source-domain-link{font:inherit;font-weight:650;color:var(--blue);background:none;border:0;padding:0;text-align:left;cursor:pointer}.source-domain-link:hover{text-decoration:underline}.source-meter{height:6px;width:min(100px,100%);background:#e7edf2;border-radius:6px;overflow:hidden}.source-meter i{display:block;height:100%;background:#428669;border-radius:6px}.source-small{display:block;color:var(--muted);white-space:nowrap}.source-list-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,0.35fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.source-list-row:last-child{border-bottom:0}.source-list-row h4{font-size:15px;margin:0}.source-list-row .ops-actions{margin-top:7px}.source-row-meta{display:flex;align-items:flex-end;flex-direction:column;gap:5px;color:var(--muted);font-variant-numeric:tabular-nums}.source-verification{margin-top:8px;color:var(--muted)}.source-verification summary{cursor:pointer;color:var(--blue);font-size:12px}@media(max-width:600px){.source-list-row{grid-template-columns:1fr;gap:6px}.source-row-meta{align-items:flex-start;flex-direction:row;flex-wrap:wrap}.source-list-row .ops-actions{gap:5px}}
+
 </style></head><body>
-<header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#ontology" data-ops="#ontology">科研本体</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
+<header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#sources" data-ops="#sources">信源管理</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#ontology" data-ops="#ontology">科研本体</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
 <div class="shell" id="mainShell"><section class="panel"><div class="viewbar"><button id="treeMode" aria-pressed="true">树视图</button><button id="graphMode" aria-pressed="false">实体图谱</button><button id="globalMode" aria-pressed="false">全局图谱</button></div><div class="bar" id="sidebarbar"><input id="search" placeholder="搜索技术、实体、信源…" aria-label="搜索洞察"><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>待研究</option></select><button id="expand">展开</button><button id="collapse">收起</button></div><a id="recentStructureLink" href="#growth" class="recent-structure-link" hidden></a><div id="tree"></div></section><section class="panel detail" id="detail"></section></div>
 <section id="globalView" hidden aria-label="全局知识图谱">
   <div class="global-header">
@@ -404,7 +408,7 @@ function renderGlobal(){initGlobalGraph();globalTransform();globalHover(null)}
 // Operations views are read-only projections of main and the public GitHub review queue.
 const repoUrl='https://github.com/genesis-agents/insight-tree', repoApi='https://api.github.com/repos/genesis-agents/insight-tree';
 const pages=data.pages||{},receipts=pages.receipts||[],dailyLogs=pages.logs||[];
-const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#synthesis':'周期洞察','#agents':'Agent 接入','#ontology':'科研本体'};
+const operationsRoutes={'#growth':'每日增长','#reviews':'趋势审核','#synthesis':'周期洞察','#agents':'Agent 接入','#ontology':'科研本体','#sources':'信源管理'};
 function opsLink(label,url,primary=false){const a=el('a',label,'ops-action'+(primary?' primary':''));a.href=url;if(url.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'}return a}
 function pagedList(parent,values,renderItem,{size=8,empty='没有符合条件的结果。'}={}){
   let page=0;const body=el('div'),bar=el('div',undefined,'pagebar'),prev=el('button','上一页','ops-action'),next=el('button','下一页','ops-action'),label=el('span');label.setAttribute('aria-live','polite');bar.append(prev,label,next);parent.append(body,bar);
@@ -906,7 +910,132 @@ function ontologyPage(p){
   health.append(el('p','缺少显式关系不等于缺少所有证据，也不等于命题错误。','tiny'));right.append(health);
   const access=opsCard('Agent 读写与反馈');access.append(opsStats([[rm.feedback_receipts||0,'已登记反馈'],[rm.feedback_closed||0,'反馈已结案']]),el('p','统一 JSON 索引与本地只读 MCP；反馈需独立审核后登记，不代表事实或使用量。'),opsLink('读取知识索引','registry.json'),opsLink('本体与接口规范','https://github.com/genesis-agents/insight-tree/blob/main/ONTOLOGY.md'),opsLink('提交知识缺口反馈','https://github.com/genesis-agents/insight-tree/issues/new?title=%5BOntology%20Feedback%5D%20'));if(research.feedback.length){const d=el('details');d.append(el('summary','反馈审计'));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)pagedList(d,research.feedback,f=>{const row=el('div');row.append(opsLink('#'+f.issue+' · '+f.query,f.issue_url),el('p',f.state==='review_closed_not_truth'?'已结案（非事实认证）':'已登记待核验','tiny'));return row;},{size:8})});access.append(d)}right.append(access);
 }
-function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else if(hash==='#ontology')ontologyPage(p);else agentsPage(p)}
+// Read public, append-only source and discovery audit records only on this page.
+// The catalog is not embedded in the generated tree, so source-only PRs remain
+// valid and the management view reflects new admissions without a UI rebuild.
+const sourceCatalog={radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loading:false,loaded:false,rateLimited:false,loadedAt:null};
+const sourceFolders={audits:'discovery/sources',runs:'discovery/runs'};
+const sourceDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
+const sourceHost=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.hostname.toLowerCase().replace(/^www\./,''):null}catch{return null}};
+const sourceSafeUrl=url=>sourceHost(url)?url:null;
+const sourceRecent=(last,day)=>sourceDate(last)&&sourceDate(day)&&last<=day&&(Date.parse(day)-Date.parse(last))/86400000<7;
+function sourceProjection(radar,audits,runs,day){
+  const groups=radar.groups||[],domains=new Map(),visited=new Map(),history=new Map(),auditLatest=new Map();
+  for(const g of groups)for(const seed of g.seeds||[]){let d=domains.get(seed);if(!d){d={domain:seed,groups:[],last:null,audit:null};domains.set(seed,d)}d.groups.push(g.id)}
+  const ordered=(items)=>[...items].sort((a,b)=>(a.data.date||'').localeCompare(b.data.date||'')||a.path.localeCompare(b.path));
+  for(const {path,data:record} of ordered(audits)){if(!sourceDate(record.date)||record.date>day)continue;for(const c of record.candidates||[]){if(typeof c.domain==='string')auditLatest.set(c.domain,{...c,path,date:record.date})}}
+  for(const {data:run} of ordered(runs)){if(!sourceDate(run.date)||run.date>day)continue;for(const q of run.queries||[]){
+    for(const url of q.opened_urls||[]){const host=sourceHost(url);if(host&&(!visited.has(host)||visited.get(host)<run.date))visited.set(host,run.date)}
+    if(q.lane==='historical'&&[30,90,365].includes(q.window_days)){const key=q.group+'|'+q.window_days,h=history.get(key)||{completed:null,latest:null,status:null};h.latest=run.date;h.status=q.status;if(q.status==='completed')h.completed=run.date;history.set(key,h)}
+  }}
+  for(const [host,date] of visited){let part=host;while(part){const row=domains.get(part);if(row&&(!row.last||date>row.last))row.last=date;const sep=part.indexOf('.');if(sep<0)break;part=part.slice(sep+1)}}
+  const rows=[...domains.values()].map(d=>({...d,audit:auditLatest.get(d.domain)||null,fresh:sourceRecent(d.last,day)})).sort((a,b)=>a.domain.localeCompare(b.domain));
+  const rowsByDomain=new Map(rows.map(r=>[r.domain,r]));
+  const summary=groups.map(g=>{const members=[...new Set(g.seeds||[])].map(x=>rowsByDomain.get(x)).filter(Boolean);return {id:g.id,title:g.title,count:members.length,fresh:members.filter(d=>d.fresh).length,ever:members.filter(d=>d.last).length,history:[30,90,365].map(w=>({window:w,...(history.get(g.id+'|'+w)||{completed:null,latest:null,status:null})}))}});
+  return {rows,groups:summary,unique:rows.length,fresh:rows.filter(d=>d.fresh).length,ever:rows.filter(d=>d.last).length,reviewed:rows.filter(d=>d.audit?.status==='admitted').length,candidates:[...auditLatest.values()].filter(c=>!domains.has(c.domain)&&['held','rejected','admitted'].includes(c.status)).sort((a,b)=>String(b.checked_date||b.date).localeCompare(String(a.checked_date||a.date))||a.domain.localeCompare(b.domain))};
+}
+async function sourceJson(url){
+  const response=await fetch(url,{cache:'no-store',credentials:'omit'});
+  if(!response.ok){if(response.status===429||response.status===403)sourceCatalog.rateLimited=true;throw Error('HTTP '+response.status)}
+  return response.json();
+}
+function sourcePathList(payload,folder){
+  if(!Array.isArray(payload))throw Error('无法获取审计目录');
+  return payload.filter(x=>x.type==='file'&&typeof x.name==='string'&&/^\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]*\.json$/.test(x.name)&&x.path===folder+'/'+x.name)
+     .map(x=>x.path).sort((a,b)=>b.localeCompare(a));
+}
+async function sourceLoad({reset=false,more=false}={}){
+  if(sourceCatalog.loading)return;
+  sourceCatalog.loading=true;
+  if(reset){Object.assign(sourceCatalog,{radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loaded:false,rateLimited:false,loadedAt:null})}
+  const present=()=>{if(location.hash==='#sources')sourcesPage($('operationsView'))};
+  present();
+  try{
+    if(!sourceCatalog.radar){try{const v=await sourceJson('discovery/radar.json');if(v.version!==1||!Array.isArray(v.groups))throw Error('不支持的信源雷达格式');sourceCatalog.radar=v}catch(e){sourceCatalog.failures.push('信源雷达：'+e.message)}}
+    if(!sourceCatalog.rateLimited&&!sourceCatalog.loaded){
+      for(const key of ['audits','runs']){
+        if(sourceCatalog.rateLimited)break;
+        try{sourceCatalog.paths[key]=sourcePathList(await sourceJson(repoApi+'/contents/'+sourceFolders[key]+'?ref=main'),sourceFolders[key])}
+        catch(e){sourceCatalog.failures.push((key==='audits'?'信源审核目录':'发现审计目录')+'：'+e.message)}
+      }
+    }
+    if(!sourceCatalog.rateLimited&&(!sourceCatalog.loaded||more)){
+      for(const key of ['audits','runs']){
+        const paths=sourceCatalog.paths[key];let end=Math.min(paths.length,sourceCatalog.offset[key]+10);
+        for(let i=sourceCatalog.offset[key];i<end;i++){
+          if(sourceCatalog.rateLimited)break;
+          const path=paths[i];
+          try{const data=await sourceJson(path);if(data.version!==1||!Array.isArray(data.candidates)||(key==='runs'&&!Array.isArray(data.queries)))throw Error('未识别的记录格式');sourceCatalog[key].push({path,data})}
+          catch(e){sourceCatalog.failures.push(path+'：'+e.message)}
+          sourceCatalog.offset[key]=i+1;
+        }
+        if(sourceCatalog.rateLimited)break;
+      }
+    }
+  }finally{sourceCatalog.loaded=true;sourceCatalog.loading=false;sourceCatalog.loadedAt=new Date();present()}
+}
+let sourceUiFilter={group:'',status:'',query:'',auditStatus:'held'};
+function sourcesPage(p){
+  p.replaceChildren();
+  p.append(opsHeading('信源管理','统一查看信源准入、责任域、实际访问与历史回溯审计。'));
+  const actions=el('div',undefined,'ops-actions source-top-actions'),refresh=el('button',sourceCatalog.loading?'正在读取…':'刷新信源数据','ops-action primary');
+  refresh.disabled=sourceCatalog.loading;refresh.onclick=()=>sourceLoad({reset:true});
+  actions.append(refresh,opsLink('信源雷达规则',repoUrl+'/blob/main/SOURCE_RADAR.md'),opsLink('信源审核记录',repoUrl+'/tree/main/discovery/sources'),opsLink('待办与反馈',repoUrl+'/issues'));
+  p.append(actions);
+  if(!sourceCatalog.loaded&&!sourceCatalog.loading){sourceLoad();return}
+  if(sourceCatalog.loading){const box=opsCard('正在读取信源与审计记录');box.append(el('p','按顺序读取公开数据，不触发 Agent 或研究任务。'));p.append(box)}
+  if(!sourceCatalog.radar){if(sourceCatalog.loaded)p.append(el('p','未能读取正式雷达，当前无法核实信源数量。请稍后手动刷新。','source-warning'));return}
+  const day=torontoDay(),radar=sourceCatalog.radar,v=sourceProjection(radar,sourceCatalog.audits,sourceCatalog.runs,day);
+  const ready=sourceCatalog.loaded&&!sourceCatalog.loading,hasMore=['audits','runs'].some(k=>sourceCatalog.offset[k]<sourceCatalog.paths[k].length);
+  const partial=sourceCatalog.failures.length>0||hasMore||!ready,part=partial?'（已读样本）':'';
+  p.append(opsStats([[v.unique,'正式信源 · 唯一域名'],[v.groups.length,'责任域'],[ready?v.fresh:'—','近7天实访'+part],[ready?v.unique-v.fresh:'—','未见近7天访问'+part],[ready?v.reviewed:'—','有准入审计记录'+part],[ready?v.candidates.filter(c=>c.status==='held').length:'—','待核信源'+part]]));
+  const note=el('div',undefined,'source-note');
+  note.append(el('span','审核 '+sourceCatalog.audits.length+' / '+sourceCatalog.paths.audits.length+' 份 · 发现 '+sourceCatalog.runs.length+' / '+sourceCatalog.paths.runs.length+' 份 · 截至 '+day+'（多伦多）'));
+  if(sourceCatalog.loadedAt)note.append(el('span','页面读取 '+sourceCatalog.loadedAt.toLocaleTimeString('zh-CN',{timeZone:'America/Toronto',hour12:false})));
+  if(hasMore){const more=el('button','读取更早审计','ops-action');more.disabled=sourceCatalog.loading||sourceCatalog.rateLimited;more.onclick=()=>sourceLoad({more:true});note.append(more)}
+  p.append(note);
+  if(sourceCatalog.rateLimited)p.append(el('p','数据服务限流或访问受限：本次已停止后续读取，不会自动重试。','source-warning'));
+  if(sourceCatalog.failures.length){const d=el('details',undefined,'source-warning');d.append(el('summary','部分记录未读取，访问与历史统计为下界'),el('p','无法访问或尚未同步的记录不会被认定已覆盖。'));pagedList(d,sourceCatalog.failures,x=>el('p',x,'tiny'),{size:5});p.append(d)}
+  const overview=opsCard('责任域与历史窗口');
+  overview.append(el('p','仅将审计中实际打开的原始页面计作访问；历史窗口的“有样本”不是穷举完成。','tiny'));
+  const wrapper=el('div',undefined,'source-matrix-wrap'),table=el('table',undefined,'source-matrix'),thead=el('thead'),tr=el('tr');
+  for(const x of ['责任域','正式信源','7日实访','30天','90天','365天']){const h=el('th',x);h.setAttribute('scope','col');tr.append(h)}thead.append(tr);table.append(thead);
+  const body=el('tbody');for(const g of v.groups){const row=el('tr'),label=el('td'),filter=el('button',g.title,'source-domain-link');
+    filter.onclick=()=>{sourceUiFilter.group=g.id;catalogGroup.value=g.id;drawCatalog();catalog.scrollIntoView({block:'start'})};
+    label.append(filter);row.append(label,el('td',String(g.count)));const coverage=el('td'),meter=el('div',undefined,'source-meter'),fill=el('i');fill.style.width=(g.count?100*g.fresh/g.count:0)+'%';meter.append(fill);coverage.append(el('span',ready?g.fresh+'/'+g.count:'—'),meter);row.append(coverage);
+    for(const h of g.history){const cell=el('td');const status=h.completed?'有样本':h.latest?(h.status==='blocked'?'受阻':'部分'):'未见';cell.append(el('span',status,'badge '+(h.completed?'verified':h.latest?'pending':'')));if(h.completed||h.latest)cell.append(el('small',h.completed||h.latest,'source-small'));if(h.completed&&h.status!=='completed')cell.append(el('small','近期 '+(h.status==='blocked'?'受阻':'部分'),'source-small'));row.append(cell)}
+    body.append(row)
+  }table.append(body);wrapper.append(table);overview.append(wrapper);p.append(overview);
+  const catalog=opsCard('正式信源清单'),filters=el('div',undefined,'ops-filters'),search=el('input');
+  search.type='search';search.placeholder='搜索域名、来源标题、责任域…';search.setAttribute('aria-label','搜索信源');search.value=sourceUiFilter.query;
+  const names=new Map(v.groups.map(g=>[g.id,g.title])),catalogGroup=opsSelect('信源责任域',[['','全部责任域'],...v.groups.map(g=>[g.id,g.title])]),catalogStatus=opsSelect('访问状态',[['','全部访问状态'],['fresh','近7天已访问'],['due','超过7天'],['unseen','未见访问记录'],['reviewed','有准入审计']]);
+  catalogGroup.value=sourceUiFilter.group;catalogStatus.value=sourceUiFilter.status;filters.append(search,catalogGroup,catalogStatus);catalog.append(filters);
+  const catalogRows=el('div');catalog.append(catalogRows);
+  function drawCatalog(){sourceUiFilter={...sourceUiFilter,group:catalogGroup.value,status:catalogStatus.value,query:search.value};const q=search.value.toLowerCase().trim(),status=catalogStatus.value;
+    const matching=v.rows.filter(d=>(!catalogGroup.value||d.groups.includes(catalogGroup.value))&&(!q||[d.domain,d.audit?.title,d.audit?.role,...d.groups.map(id=>names.get(id))].join(' ').toLowerCase().includes(q))&&(!status||status==='fresh'&&d.fresh||status==='due'&&d.last&&!d.fresh||status==='unseen'&&!d.last||status==='reviewed'&&d.audit?.status==='admitted'));
+    catalogRows.replaceChildren();catalogRows.append(el('p','符合条件 '+matching.length+' / '+v.unique+' 个独立域名','tiny'));
+    pagedList(catalogRows,matching,d=>{const row=el('div',undefined,'source-list-row'),left=el('div'),right=el('div',undefined,'source-row-meta');left.append(el('h4',d.domain),el('p',d.groups.map(id=>names.get(id)||id).join(' · '),'tiny'));if(d.audit?.role)left.append(el('p',d.audit.role,'tiny'));
+      right.append(el('span',!ready?'读取中':d.fresh?'7日内访问':d.last?'待轮转':'未见访问','badge '+(d.fresh?'verified':'pending')),el('small','最近访问：'+(d.last||'无已读记录')));
+      if(d.audit?.status==='admitted')right.append(el('small','准入核验：'+(d.audit.checked_date||d.audit.date)));
+      const links=el('div',undefined,'ops-actions');links.append(opsLink('打开信源',sourceSafeUrl(d.audit?.source_url)||('https://'+d.domain)));if(d.audit)links.append(opsLink('审核记录',repoUrl+'/blob/main/'+d.audit.path));
+      left.append(links);row.append(left,right);
+      if(d.audit?.verification){const details=el('details',undefined,'source-verification');details.append(el('summary','查看审核依据'),el('p',d.audit.verification,'tiny'));left.append(details)}
+      return row},{size:15,empty:'没有符合条件的信源。'});
+  }
+  search.oninput=drawCatalog;catalogGroup.onchange=drawCatalog;catalogStatus.onchange=drawCatalog;drawCatalog();
+  p.append(catalog);
+  const [grid,queueColumn,logColumn]=opsGrid(),queue=opsCard('信源审核队列'),queueFilter=opsSelect('审核状态',[['held','待核实'],['rejected','未准入'],['admitted','准入记录待同步'],['','全部']]),queueRows=el('div');
+  queueFilter.value=sourceUiFilter.auditStatus;queue.append(el('p','只显示已登记在正式信源审计中的候选；尚未登记的线索请查看 GitHub 待办。','tiny'),queueFilter,queueRows);
+  function drawQueue(){sourceUiFilter.auditStatus=queueFilter.value;queueRows.replaceChildren();const rows=v.candidates.filter(c=>!queueFilter.value||c.status===queueFilter.value);pagedList(queueRows,rows,c=>{const x=el('div',undefined,'ops-row');x.append(el('h4',c.domain),el('p',(names.get(c.group)||c.group)+' · '+(c.checked_date||c.date),'tiny'),el('p',c.verification||'暂无审核说明'),el('p',c.next_check?'下一步：'+c.next_check:'准入记录与当前雷达需进一步核对','tiny'),opsLink('查看原始审核',repoUrl+'/blob/main/'+c.path));return x},{size:8,empty:'已读审计中没有该状态的信源。'})}
+  queueFilter.onchange=drawQueue;drawQueue();queueColumn.append(queue);
+  const logs=opsCard('最近审计记录');
+  const records=[...sourceCatalog.runs.map(x=>({...x,type:'发现/回溯'})),...sourceCatalog.audits.map(x=>({...x,type:'信源审核'}))].sort((a,b)=>String(b.data.date).localeCompare(String(a.data.date))||b.path.localeCompare(a.path));
+  pagedList(logs,records,r=>{const x=el('div',undefined,'ops-row');x.append(el('h4',r.path.split('/').pop().replace(/\.json$/,'')),el('p',r.type+' · '+r.data.date+' · '+(r.type==='信源审核'?(r.data.candidates||[]).length+' 个候选':(r.data.queries||[]).length+' 次查询、'+(r.data.candidates||[]).length+' 个线索'),'tiny'),opsLink('查看审计',repoUrl+'/blob/main/'+r.path));return x},{size:8,empty:'尚无已读取的审计记录。'});
+  logColumn.append(logs);p.append(grid);
+  const rules=opsCard('准入与管理规则');rules.append(el('p','本页面为只读管理与审核入口。新增、迁移及拒绝通过原有 Source Admission 保护流程；打开此页不执行 Agent、不修改雷达或知识库。'),opsLink('查看雷达原始数据','discovery/radar.json'),opsLink('审核流程',repoUrl+'/blob/main/SOURCE_RADAR.md'),opsLink('发现及历史审计',repoUrl+'/tree/main/discovery/runs'));p.append(rules);
+}
+
+function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else if(hash==='#ontology')ontologyPage(p);else if(hash==='#sources')sourcesPage(p);else agentsPage(p)}
 
 $('globalMode').onclick=()=>route('#global');$('globalTreeMode').onclick=()=>route('#node/'+selected);$('globalEntityMode').onclick=()=>route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected);$('globalModeActive').onclick=()=>globalFit();
 $('search').addEventListener('input',render);$('filter').addEventListener('change',render);$('expand').onclick=()=>{if(ns.length<=250)opened=new Set(ns.map(n=>n.id));else{opened=new Set(['root']);for(let p=selected;p;p=by.get(p)?.parent)opened.add(p);for(const c of kids.get(selected)||[])if(c.kind!=='evidence')opened.add(c.id)}render()};$('collapse').onclick=()=>{opened=new Set(['root','communication']);render()};$('treeMode').onclick=()=>{$('search').value='';route('#node/'+selected)};$('graphMode').onclick=()=>{$('search').value='';route(activeEntity?'#entity/'+activeEntity:'#graph/'+selected)};window.addEventListener('hashchange',applyRoute);loadPublicationCache();applyRoute();if(pendingPublications().length)syncPublicationDates();
