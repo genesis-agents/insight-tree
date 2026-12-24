@@ -8614,6 +8614,37 @@
     },
     "relations": [
       {
+        "id": "r-000a99afa15e69d4a49cbaae",
+        "subject": "org-dfea28ea0ac3566c",
+        "predicate": "publishes",
+        "object": "tech-ualink",
+        "evidence_ids": [
+          "e-8bff4427c697046b8f0d201b"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "UALink Consortium 于 2025-04-08 宣布批准并公开发布 UALink 200G 1.0 规范。",
+        "boundary": "仅为 UALink 200G 1.0 标准正式公开，200G/lane 与 1024 加速器是规范目标能力，不代表部署实测。",
+        "verification": "2026-12-24 独立阅读联盟两页原始 NEWS RELEASE PDF；第1页标题、要点和首段明确 ratification 与公开可用，第2页注明规范下载入口。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "standard",
+          "mode": "publication",
+          "source_locator": {
+            "e-8bff4427c697046b8f0d201b": "原始 PDF 第1页 NEWS RELEASE 与 News Highlights；第2页规范公开下载说明"
+          },
+          "predicate_reason": "客体在该事件中是已发布的 UALink 200G 1.0 规范，规范技术实体在现有字典中归为 technology；不能把未来厂商产品部署等同规范发布。"
+        },
+        "sources": [
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "event_date": "2025-04-08"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-0151a034a2e5d97a500be80c",
         "subject": "project-nvidia-dynamo",
         "predicate": "implements",
@@ -8686,6 +8717,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-0b3e6ec1ed4d5a503aa57cca",
+        "subject": "org-a1417ac157e0c5ea",
+        "predicate": "participates_in_development",
+        "object": "project-2f3793d5cb11233f",
+        "evidence_ids": [
+          "e-8d92b7118b3ae223af5f8ab6"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Princeton University 所属研究者参与 RTC Speed Test 研究原型设计及验证。",
+        "boundary": "仅限预印本所署名的研究者贡献，不表示机构独家发明、知识产权归属或合同合作。",
+        "verification": "2026-12-24 合入实体后独立复读原论文首页机构署名、摘要及 §4，确认作者共同描述并实现工具，实体端点在当前已核实节点均可解析。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-8d92b7118b3ae223af5f8ab6": "首页署名机构、摘要、§4 RTC Speed Test Design"
+          },
+          "predicate_reason": "论文署名机构支持其所属研究人员在研究原型中的参与，不能代替独家开发或机构层面的法律关系。"
+        },
+        "sources": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-0be17c8ae90f8460e93772a9",
@@ -8796,6 +8858,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-105be9797ed94c1a4f70acd8",
+        "subject": "product-6db41525e10de5b8",
+        "predicate": "implements",
+        "object": "tech-6ae6315ef818c054",
+        "evidence_ids": [
+          "e-85f3e7bc5ced21cf21b4c4b3"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Ericsson AIR 3267 宽带射频实现 Massive MIMO 并支持三载波，使用集成射频与处理架构。",
+        "boundary": "限 2026-12-21 原厂发布及已开始交付的设备技术描述；商用部署计划 2027 Q1，不保证容量或效率实测。",
+        "verification": "2026-12-24 独立复查 Ericsson 原始公告开头及 Three carrier frequencies in a single 13 kg radio，明确产品是实际发布的 wideband Massive MIMO radio，非单纯路线预告。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "hardware",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-85f3e7bc5ced21cf21b4c4b3": "Announcement lead; Ericsson Silicon; Three carrier frequencies in a single 13 kg radio"
+          },
+          "predicate_reason": "主体为具体射频硬件，客体为其已实现的 Massive MIMO 技术机制；不同于公司采用、平台依赖或尚未部署的计划。"
+        },
+        "sources": [
+          {
+            "id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-14a9ce9826c6dba55111b019",
@@ -9007,6 +9100,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-2bfbed335c617be24be0d9be",
+        "subject": "org-96eebba49dbbf422",
+        "predicate": "develops",
+        "object": "product-79204ed9e3ad0eb3",
+        "evidence_ids": [
+          "e-d541cd30592eaed7e483cabd"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Intel 开发基于其 Xe3P 架构的 D270 推理 GPU，并披露预生产样机的软件和模型性能验证。",
+        "boundary": "限 Intel 2026-12-23 官方技术披露；预生产，性能来自该厂商测试条件，不代表量产、第三方复现或所有模型。",
+        "verification": "2026-12-24 独立复读 Intel GPU D270 官方新闻正文，确认 Intel 自身架构、GPU 产品设计、软件生态与预生产性能比较；端点为 Intel 与单独 GPU 产品。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-d541cd30592eaed7e483cabd": "Intel GPU D270: Software Ready for Evolving AI Models — D270 architecture; Under the hood; performance results"
+          },
+          "predicate_reason": "官方资料明确 D270 是 Intel 自身 GPU 架构与设计的产品，而非仅用其他厂商芯片作测试；限定预生产开发状态。"
+        },
+        "sources": [
+          {
+            "id": "e-d541cd30592eaed7e483cabd",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-37af7af5aea0c21b5720aa3c",
         "subject": "org-hyperlume",
         "predicate": "uses",
@@ -9134,6 +9258,37 @@
         }
       },
       {
+        "id": "r-47b1d984a50e10bd0841a738",
+        "subject": "project-2f3793d5cb11233f",
+        "predicate": "uses",
+        "object": "project-b0615fbda5fbdf31",
+        "evidence_ids": [
+          "e-8d92b7118b3ae223af5f8ab6"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "RTC Speed Test 将测得的包到达和丢失记录转换成事件日志，并离线调用 libwebrtc 接收端的视频时序模拟器及 jitter buffer。",
+        "boundary": "限离线播放时序估计，工具不执行实际视频解码；不声称采用完整 libwebrtc 端到端协议栈。",
+        "verification": "2026-12-24 独立复读 §4.2、图3，原文明确离线使用 libwebrtc 接收代码回放日志并估计帧率及播放卡顿。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-8d92b7118b3ae223af5f8ab6": "§4.2 QoE-related metrics; Fig. 3 System Overview"
+          },
+          "predicate_reason": "明确把软件库的接收端代码作为离线计算手段，非硬件执行平台、测试目标或代码仓库归属。"
+        },
+        "sources": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-4ce38a20646634f232d90499",
         "subject": "org-nvidia",
         "predicate": "publishes",
@@ -9169,6 +9324,37 @@
           "path": "ontology/confirmations/2026-12-24-source-precision.json",
           "agent": "daily-research"
         }
+      },
+      {
+        "id": "r-4d31adbbbace51bf99d3b750",
+        "subject": "project-2f3793d5cb11233f",
+        "predicate": "uses",
+        "object": "tech-316e38bfec948f6e",
+        "evidence_ids": [
+          "e-8d92b7118b3ae223af5f8ab6"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "RTC Speed Test 在发送端采用 Google Congestion Control 拥塞控制机制，根据接收方报告的包到达和丢失信息调节合成视频流量。",
+        "boundary": "研究原型采用简化 UDP 反馈，控制器经作者回放比较；不等于完整 WebRTC 或商用视频栈。",
+        "verification": "2026-12-24 独立复读 §4.1.2 及 §4.3.1，原文注明发送端重新实现 GCC 逻辑，与 libwebrtc 控制器输出作比较；没有把算法名的 Google 推断为研究参与方。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-8d92b7118b3ae223af5f8ab6": "§4.1.2 Congestion Control and Traffic Generation; §4.3.1 GCC validation"
+          },
+          "predicate_reason": "GCC 是工具实际采用的闭环拥塞控制手段，并非运行该软件的计算硬件、测量目标或合作主体。"
+        },
+        "sources": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-531f5f7de6b6323940a36c53",
@@ -9272,6 +9458,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-661e7f45f2bc33de88e0d289",
+        "subject": "org-edf532f59de911d5",
+        "predicate": "participates_in_development",
+        "object": "project-2f3793d5cb11233f",
+        "evidence_ids": [
+          "e-8d92b7118b3ae223af5f8ab6"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "University of Colorado Boulder 所属研究者参与 RTC Speed Test 研究原型设计及验证。",
+        "boundary": "仅限预印本所署名的研究者贡献，不表示机构独家发明、知识产权归属或合同合作。",
+        "verification": "2026-12-24 合入实体后独立复读原论文首页机构署名、摘要及 §4，确认作者共同描述并实现工具，实体端点在当前已核实节点均可解析。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "research_artifact",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-8d92b7118b3ae223af5f8ab6": "首页署名机构、摘要、§4 RTC Speed Test Design"
+          },
+          "predicate_reason": "论文署名机构支持其所属研究人员在研究原型中的参与，不能代替独家开发或机构层面的法律关系。"
+        },
+        "sources": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-6aa43a98ef0ad14a2eef68f5",
@@ -9936,6 +10153,37 @@
         }
       },
       {
+        "id": "r-c0a782c0a24bd4b382827290",
+        "subject": "project-2c5bb507fcd72e2d",
+        "predicate": "uses",
+        "object": "tech-ac43aeebbc1e0d62",
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "StarInfer 在所述 GPU scale-up 域中利用 NVLink 进行跨副本 KV 缓存获取和机架内互联传输。",
+        "boundary": "限 GB200/GB300 NVLink 域及作者研究试验；不推断跨地域、多云、任意设备或生产吞吐。",
+        "verification": "2026-12-24 独立阅读论文 §5.1 Testbeds、Table 3、§5.2.1，明确跨托盘的 prefill/decode KV 传输使用多节点 NVLink，且对端 GPU 获取缓存比 host copying 更快。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "§5.1 Testbeds (Table 3); §5.2.1; Fig. 3"
+          },
+          "predicate_reason": "NVLink 在此是用于状态搬运的实际互联技术手段，客体不是软件运行的 GPU 计算平台，也不宣称对所有通信路径的支持。"
+        },
+        "sources": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-c447fec2918804dd3479e36c",
         "subject": "org-738e22f0acab814c",
         "predicate": "uses",
@@ -10240,6 +10488,21 @@
           "r-1dcfe160490471b61547b231",
           "r-cfa9a5e6ec49b49755cb78c7",
           "r-26836a3885a9b8a33f6f63b2"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-24-rtc-and-legacy-closure.json",
+        "agent": "daily-research",
+        "checked_date": "2026-12-24",
+        "relation_ids": [
+          "r-661e7f45f2bc33de88e0d289",
+          "r-0b3e6ec1ed4d5a503aa57cca",
+          "r-4d31adbbbace51bf99d3b750",
+          "r-47b1d984a50e10bd0841a738",
+          "r-2bfbed335c617be24be0d9be",
+          "r-105be9797ed94c1a4f70acd8",
+          "r-000a99afa15e69d4a49cbaae",
+          "r-c0a782c0a24bd4b382827290"
         ]
       }
     ],
@@ -10929,10 +11192,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 27,
-        "pending": 10,
-        "closed": 2,
+        "pending": 7,
+        "closed": 5,
         "entity_candidates": 0,
-        "relation_candidates": 17,
+        "relation_candidates": 9,
         "trend_candidates": 1
       },
       "items": [
@@ -11021,17 +11284,6 @@
           "entities": [],
           "relations": [
             {
-              "subject": "e3",
-              "predicate": "implements",
-              "object": "e4",
-              "statement": "AIR 3267 为宽带 Massive MIMO 射频设备。",
-              "boundary": "限该产品规格；商用部署仍为计划。",
-              "verification": "核对原官方稿标题及正文对 wideband Massive MIMO radio 与 AIR 3267 的直接描述。",
-              "state": "precision_review",
-              "subject_id": "product-6db41525e10de5b8",
-              "object_id": "tech-6ae6315ef818c054"
-            },
-            {
               "subject": "e2",
               "predicate": "supplies_to",
               "object": "e1",
@@ -11068,21 +11320,9 @@
         },
         {
           "id": "e-8bff4427c697046b8f0d201b",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "e2",
-              "predicate": "publishes",
-              "object": "e1",
-              "statement": "UALink Consortium 发布 UALink 200G 1.0 规范。",
-              "boundary": "仅发布该版本规范，不等于硬件产品均已实现或互操作。",
-              "verification": "复核联盟原始新闻稿明确 UALink 200G 1.0 规范获批准并发布。",
-              "state": "precision_review",
-              "subject_id": "org-dfea28ea0ac3566c",
-              "object_id": "tech-ualink"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -11091,78 +11331,6 @@
           "state": "pending",
           "entities": [],
           "relations": [
-            {
-              "subject": "ucb",
-              "predicate": "participates_in_development",
-              "object": "rtc",
-              "statement": "University of Colorado Boulder 所属研究者参与 RTC Speed Test 研究原型的开发。",
-              "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
-              "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
-              "semantics": {
-                "subject_role": "research_contributor",
-                "object_role": "research_artifact",
-                "mode": "research_prototype",
-                "source_locator": "首页署名机构、摘要、§4 测试工具设计",
-                "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-edf532f59de911d5",
-              "object_id": "project-2f3793d5cb11233f"
-            },
-            {
-              "subject": "princeton",
-              "predicate": "participates_in_development",
-              "object": "rtc",
-              "statement": "Princeton University 所属研究者参与 RTC Speed Test 研究原型的开发。",
-              "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
-              "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
-              "semantics": {
-                "subject_role": "research_contributor",
-                "object_role": "research_artifact",
-                "mode": "research_prototype",
-                "source_locator": "首页署名机构、摘要、§4 测试工具设计",
-                "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-a1417ac157e0c5ea",
-              "object_id": "project-2f3793d5cb11233f"
-            },
-            {
-              "subject": "rtc",
-              "predicate": "uses",
-              "object": "gcc",
-              "statement": "RTC Speed Test 实现 GCC 拥塞控制逻辑，使合成视频流量速率由接收端反馈调节。",
-              "boundary": "研究工具简化 UDP 反馈协议，不等价完整 WebRTC 商用栈。",
-              "verification": "独立阅读原论文§4.1.2 Congestion Control and Traffic Generation，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "research_prototype",
-                "source_locator": "§4.1.2 Congestion Control and Traffic Generation",
-                "predicate_reason": "明确采用拥塞控制算法作为发送端技术手段，不是硬件运行平台、测试对象或研发参与。"
-              },
-              "state": "ready",
-              "subject_id": "project-2f3793d5cb11233f",
-              "object_id": "tech-316e38bfec948f6e"
-            },
-            {
-              "subject": "rtc",
-              "predicate": "uses",
-              "object": "lib",
-              "statement": "RTC Speed Test 对采集包记录离线调用 libwebrtc 的接收端抖动缓冲代码估计播放时序。",
-              "boundary": "仅离线接收逻辑，无实际解码，非整个实时视频栈。",
-              "verification": "独立阅读原论文§4.2 Deriving QoE Metrics，图3，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "software",
-                "mode": "research_prototype",
-                "source_locator": "§4.2 Deriving QoE Metrics，图3",
-                "predicate_reason": "把 libwebrtc 接收端代码作为离线分析软件手段；不是软硬件运行平台，也不是机构关系。"
-              },
-              "state": "ready",
-              "subject_id": "project-2f3793d5cb11233f",
-              "object_id": "project-b0615fbda5fbdf31"
-            },
             {
               "subject": "rtc",
               "predicate": "evaluates",
@@ -11242,48 +11410,17 @@
         },
         {
           "id": "e-d541cd30592eaed7e483cabd",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "boundary": "预生产硬件，上市时间与价格未披露。",
-              "object": "d270",
-              "predicate": "develops",
-              "statement": "Intel 开发预生产 GPU D270 并公布其软件就绪状态与推理实测。",
-              "subject": "intel",
-              "verification": "原文为 Intel 官方页，标题与脚注均以 Intel GPU D270 为主体。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "hardware",
-                "mode": "development",
-                "source_locator": "标题与 GPU 脚注",
-                "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-96eebba49dbbf422",
-              "object_id": "product-79204ed9e3ad0eb3"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
         {
           "id": "e-d5e8d0f5f53af1dfb8102226",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "e6",
-              "predicate": "uses",
-              "object": "e11",
-              "statement": "StarInfer 利用 NVLink 机架内互联在模型副本间共享 KV Cache 与权重。",
-              "boundary": "限论文机架内 NVLink 测试场景，不外推跨站点互联。",
-              "verification": "复核论文摘要和实验设置，明确 NVLink 与机架内副本传输技术边界。",
-              "state": "precision_review",
-              "subject_id": "project-2c5bb507fcd72e2d",
-              "object_id": "tech-ac43aeebbc1e0d62"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -11520,8 +11657,8 @@
     },
     "health": {
       "verified_evidence": 39,
-      "evidence_with_relations": 25,
-      "entities_with_relations": 55,
+      "evidence_with_relations": 27,
+      "entities_with_relations": 65,
       "trends_with_related_evidence_pending_review": 23,
       "trends_without_direct_evidence_links": 15
     },
@@ -12981,6 +13118,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-16dd28e7b183a6285eb591dbb1ea854c",
+          "relation_id": "r-661e7f45f2bc33de88e0d289",
+          "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
+          "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
+          "subject": "org-edf532f59de911d5",
+          "predicate": "participates_in_development",
+          "object": "project-2f3793d5cb11233f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "首页署名机构、摘要、§4 RTC Speed Test Design",
+          "source_url": "https://arxiv.org/abs/2612.38957",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-1a4a548f375797db0f97265412bc94a9",
           "relation_id": "r-b7ac7b5b4c3a2f72acd7f761",
           "event_id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
@@ -13501,6 +13658,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-82af3b77ac2914b3e1ba782e9077e319",
+          "relation_id": "r-000a99afa15e69d4a49cbaae",
+          "event_id": "evt-ddb4e6997f4859d8e0d6f55f0c96486e",
+          "evidence_id": "e-8bff4427c697046b8f0d201b",
+          "subject": "org-dfea28ea0ac3566c",
+          "predicate": "publishes",
+          "object": "tech-ualink",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "原始 PDF 第1页 NEWS RELEASE 与 News Highlights；第2页规范公开下载说明",
+          "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+          "source_event_date": "2025-04-08",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-834180329d0c7559d9459849a9913c82",
           "relation_id": "r-0a8bc54862587c80df14e3c6",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -13516,6 +13693,26 @@
           "source_url": "https://arxiv.org/abs/2612.35240",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-8502f6b3960b7c5dc70ca57b7e618c9e",
+          "relation_id": "r-105be9797ed94c1a4f70acd8",
+          "event_id": "evt-2a04786c456d6a0be1126cacfe69fdd1",
+          "evidence_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "subject": "product-6db41525e10de5b8",
+          "predicate": "implements",
+          "object": "tech-6ae6315ef818c054",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Announcement lead; Ericsson Silicon; Three carrier frequencies in a single 13 kg radio",
+          "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13701,6 +13898,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-b6f174526819e677434f6d7205fd80dc",
+          "relation_id": "r-4d31adbbbace51bf99d3b750",
+          "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
+          "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
+          "subject": "project-2f3793d5cb11233f",
+          "predicate": "uses",
+          "object": "tech-316e38bfec948f6e",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "§4.1.2 Congestion Control and Traffic Generation; §4.3.1 GCC validation",
+          "source_url": "https://arxiv.org/abs/2612.38957",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-b765bd8b9b2b21be3808d5ca194aeef9",
           "relation_id": "r-867d18e212bb54057d8a38c1",
           "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
@@ -13719,6 +13936,66 @@
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": "r-77ef8c7dd5cc3706940d75a7"
+        },
+        {
+          "id": "ast-bb908d97ee5e7eb4c2501e5ab789bfd5",
+          "relation_id": "r-47b1d984a50e10bd0841a738",
+          "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
+          "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
+          "subject": "project-2f3793d5cb11233f",
+          "predicate": "uses",
+          "object": "project-b0615fbda5fbdf31",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "§4.2 QoE-related metrics; Fig. 3 System Overview",
+          "source_url": "https://arxiv.org/abs/2612.38957",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-be30d3976f6330fccf42e1227d87afa8",
+          "relation_id": "r-2bfbed335c617be24be0d9be",
+          "event_id": "evt-0fd90f0129de183705381858c6a40807",
+          "evidence_id": "e-d541cd30592eaed7e483cabd",
+          "subject": "org-96eebba49dbbf422",
+          "predicate": "develops",
+          "object": "product-79204ed9e3ad0eb3",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Intel GPU D270: Software Ready for Evolving AI Models — D270 architecture; Under the hood; performance results",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-bea21891ae89419a8f88fd65c20604e4",
+          "relation_id": "r-0b3e6ec1ed4d5a503aa57cca",
+          "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
+          "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
+          "subject": "org-a1417ac157e0c5ea",
+          "predicate": "participates_in_development",
+          "object": "project-2f3793d5cb11233f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "首页署名机构、摘要、§4 RTC Speed Test Design",
+          "source_url": "https://arxiv.org/abs/2612.38957",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
         },
         {
           "id": "ast-bfb8a3dbdae82b8505dbff9235897c61",
@@ -13981,6 +14258,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-f4e3e25af1a4806242b2d488d75a2007",
+          "relation_id": "r-c0a782c0a24bd4b382827290",
+          "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
+          "evidence_id": "e-d5e8d0f5f53af1dfb8102226",
+          "subject": "project-2c5bb507fcd72e2d",
+          "predicate": "uses",
+          "object": "tech-ac43aeebbc1e0d62",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "§5.1 Testbeds (Table 3); §5.2.1; Fig. 3",
+          "source_url": "https://arxiv.org/abs/2612.35240",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-f7de75b266c7e5786ea021621130c547",
           "relation_id": "r-9d87b609e00440460ea4508c",
           "event_id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
@@ -14159,33 +14456,9 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3170afd1d394cc5477dd1465d00ff322",
-          "kind": "semantic_enrichment",
-          "target_id": "e-d5e8d0f5f53af1dfb8102226",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-80a28bc6d9d4402e3fbd1d20f35f656c",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8bff4427c697046b8f0d201b",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-98a11c62747f2aa1ecde85cd75dc7e30",
-          "kind": "semantic_enrichment",
-          "target_id": "e-d541cd30592eaed7e483cabd",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -14832,14 +15105,14 @@
       "feedback": [],
       "metrics": {
         "events": 39,
-        "active_assertion_anchors": 47,
+        "active_assertion_anchors": 55,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 37,
-        "tasks": 85,
+        "structured_active_anchors": 45,
+        "tasks": 82,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "3159a9e5389667a5f51d7ba74a64d39131a54da54628ffa48cc0c2e38c35d0aa"
+      "snapshot": "bda76e713f528062511e2326c6e7b9017118314238ab324047351218d74b3e93"
     }
   }
 }
