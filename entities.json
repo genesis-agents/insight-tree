@@ -1755,6 +1755,252 @@
           "source_url": "https://arxiv.org/abs/2612.38927v1"
         }
       ]
+    },
+    {
+      "id": "org-1db9e4de9eaff213",
+      "name": "Ciena",
+      "type": "organization",
+      "aliases": [
+        "Ciena"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "Ciena",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "concept-7ec6d3bba6ebb771",
+      "name": "Managed Optical Fiber Network",
+      "type": "concept",
+      "aliases": [
+        "Managed Optical Fiber Network",
+        "MOFN"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "MOFN",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        },
+        {
+          "node_id": "e-21aa1cbcea3487ebf8063488",
+          "mention": "MOFN",
+          "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+        },
+        {
+          "node_id": "e-a98e5b510cb88f397b3170cb",
+          "mention": "MOFN",
+          "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+        }
+      ]
+    },
+    {
+      "id": "tech-9e5c920e73d237a6",
+      "name": "Colorless Directionless Contentionless ROADM",
+      "type": "technology",
+      "aliases": [
+        "Colorless Directionless Contentionless ROADM",
+        "CDC ROADM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "CDC ROADM",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "tech-775dd0b5beeaf61f",
+      "name": "Colorless Direct Attach ROADM",
+      "type": "technology",
+      "aliases": [
+        "Colorless Direct Attach ROADM",
+        "CDA ROADM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "CDA ROADM",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "tech-bf163dd74d40e251",
+      "name": "Transponder Direct Attach",
+      "type": "technology",
+      "aliases": [
+        "Transponder Direct Attach",
+        "TDA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "transponder direct attach",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "tech-d73955a695c8c238",
+      "name": "Coherent Plugs",
+      "type": "technology",
+      "aliases": [
+        "Coherent Plugs"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-071a7ad4a0538da550b9400c",
+          "mention": "Coherent Plugs",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+        }
+      ]
+    },
+    {
+      "id": "org-25840752b9e41b87",
+      "name": "Zayo",
+      "type": "organization",
+      "aliases": [
+        "Zayo"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-21aa1cbcea3487ebf8063488",
+          "mention": "Zayo",
+          "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+        }
+      ]
+    },
+    {
+      "id": "product-d1c20ac0d275c3ad",
+      "name": "Zayo Flexible MOFN",
+      "type": "product",
+      "aliases": [
+        "Zayo Flexible MOFN"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-21aa1cbcea3487ebf8063488",
+          "mention": "Zayo Flexible MOFN",
+          "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+        }
+      ]
+    },
+    {
+      "id": "concept-595bce88ac6fcae8",
+      "name": "Data center demand response",
+      "type": "concept",
+      "aliases": [
+        "Data center demand response",
+        "Demand response"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2701672d804aadf91a348dae",
+          "mention": "Demand response",
+          "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/"
+        },
+        {
+          "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "mention": "Demand response",
+          "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+        }
+      ]
+    },
+    {
+      "id": "product-4dd4a47ef2345273",
+      "name": "AWS Interconnect – last mile with AT&T",
+      "type": "product",
+      "aliases": [
+        "AWS Interconnect – last mile with AT&T",
+        "AWS Interconnect – last mile"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-82c1c76b43e420446caa5a47",
+          "mention": "AWS Interconnect – last mile",
+          "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html"
+        }
+      ]
+    },
+    {
+      "id": "standard-f01b9e2b145bd82d",
+      "name": "MACsec",
+      "type": "standard",
+      "aliases": [
+        "MACsec"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-82c1c76b43e420446caa5a47",
+          "mention": "MACsec",
+          "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html"
+        }
+      ]
+    },
+    {
+      "id": "org-456f45fddc2e725c",
+      "name": "Lumen",
+      "type": "organization",
+      "aliases": [
+        "Lumen"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a98e5b510cb88f397b3170cb",
+          "mention": "Lumen",
+          "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+        }
+      ]
+    },
+    {
+      "id": "concept-88f572e23e085226",
+      "name": "Dark Fiber",
+      "type": "concept",
+      "aliases": [
+        "Dark Fiber"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a98e5b510cb88f397b3170cb",
+          "mention": "Dark Fiber",
+          "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+        }
+      ]
+    },
+    {
+      "id": "org-847ae937a99a88fc",
+      "name": "Emerald AI",
+      "type": "organization",
+      "aliases": [
+        "Emerald AI"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "mention": "Emerald AI",
+          "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+        }
+      ]
+    },
+    {
+      "id": "org-519382e5725ea600",
+      "name": "Silicon Valley Power",
+      "type": "organization",
+      "aliases": [
+        "Silicon Valley Power"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "mention": "Silicon Valley Power",
+          "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+        }
+      ]
     }
   ]
 }

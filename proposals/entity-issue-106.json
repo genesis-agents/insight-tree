@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "issue": 106,
+  "base_sha": "1e156e16999980e849454d1ceed1ddc4558f128d",
+  "agent": "daily-entity-review",
+  "accepted_count": 15,
+  "results": [
+    {
+      "record": 0,
+      "name": "Ciena",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-1db9e4de9eaff213",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Managed Optical Fiber Network",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-7ec6d3bba6ebb771",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Colorless Directionless Contentionless ROADM",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-9e5c920e73d237a6",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Colorless Direct Attach ROADM",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-775dd0b5beeaf61f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Transponder Direct Attach",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-bf163dd74d40e251",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Coherent Plugs",
+      "matched_ids": [],
+      "near_ids": [
+        "org-e972546000b214f3"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-d73955a695c8c238",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Zayo",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-25840752b9e41b87",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Zayo Flexible MOFN",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-d1c20ac0d275c3ad",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Data center demand response",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-595bce88ac6fcae8",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "AWS Interconnect – last mile with AT&T",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-4dd4a47ef2345273",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 10,
+      "name": "MACsec",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-f01b9e2b145bd82d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "Lumen",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-456f45fddc2e725c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "Dark Fiber",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-88f572e23e085226",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 13,
+      "name": "Emerald AI",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-847ae937a99a88fc",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 14,
+      "name": "Silicon Valley Power",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-519382e5725ea600",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "daily-entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Ciena",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "Ciena",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Ciena 官方 technical marketing 原文由机构发布，提供面向运营商和 AI 客户的光网络技术选项。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Managed Optical Fiber Network",
+        "type": "concept",
+        "aliases": [
+          "MOFN"
+        ],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "MOFN",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          },
+          {
+            "node_id": "e-21aa1cbcea3487ebf8063488",
+            "mention": "MOFN",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+          },
+          {
+            "node_id": "e-a98e5b510cb88f397b3170cb",
+            "mention": "MOFN",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+        }
+      },
+      {
+        "name": "Colorless Directionless Contentionless ROADM",
+        "type": "technology",
+        "aliases": [
+          "CDC ROADM"
+        ],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "CDC ROADM",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 colorless, directionless, contentionless ROADM 作为任意波长路由的高灵活架构。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Colorless Direct Attach ROADM",
+        "type": "technology",
+        "aliases": [
+          "CDA ROADM"
+        ],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "CDA ROADM",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 colorless, direct attach ROADM 为简化可扩展的光网络架构选项。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Transponder Direct Attach",
+        "type": "technology",
+        "aliases": [
+          "TDA"
+        ],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "transponder direct attach",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确 TDA 指转发器直连 ROADM 端口、省去中间复用或光滤波器。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Coherent Plugs",
+        "type": "technology",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-071a7ad4a0538da550b9400c",
+            "mention": "Coherent Plugs",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文技术表明确相干光可插拔模块作为城域备选传输器件，给出400G/800G能力。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "tech-cpo": "相干可插拔光模块可插拔封装及相干传输，CPO 是光器件与交换或计算芯片共封装，二者不是同一实体。",
+          "org-e972546000b214f3": "Coherent 是光通信器件制造企业；Coherent Plugs 是 Ciena 文档中泛指相干可插拔收发模块的技术类别，不是厂商身份或单一产品。"
+        }
+      },
+      {
+        "name": "Zayo",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-21aa1cbcea3487ebf8063488",
+            "mention": "Zayo",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Zayo 官方新闻室以自身身份发布产品，明确是负责交付及运营服务的数字网络基础设施商。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Zayo Flexible MOFN",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-21aa1cbcea3487ebf8063488",
+            "mention": "Zayo Flexible MOFN",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文标题及导语使用该名称明确发布 Zayo 的具体托管光网络产品，而非通用模式。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "tech-dci": "该产品提供专用光网络及托管服务，DCI 是一般互联应用，不对应特定 Zayo 产品。"
+        }
+      },
+      {
+        "name": "Data center demand response",
+        "type": "concept",
+        "aliases": [
+          "Demand response"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2701672d804aadf91a348dae",
+            "mention": "Demand response",
+            "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/"
+          },
+          {
+            "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+            "mention": "Demand response",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Google 原文 How it works 将需求响应定义为配合电网在特定时段限制或转移部分 ML 工作负载，所指是算力负荷响应而非普通机架电源。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "AWS Interconnect – last mile with AT&T",
+        "type": "product",
+        "aliases": [
+          "AWS Interconnect – last mile"
+        ],
+        "supports": [
+          {
+            "node_id": "e-82c1c76b43e420446caa5a47",
+            "mention": "AWS Interconnect – last mile",
+            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "AT&T 公告导语及标题将此名称用于已经在北弗吉尼亚正式可用的企业专用云接入产品。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "tech-dci": "DCI 是跨数据中心互联场景；此具体产品面向企业位置到云的专用末端接入与控制门户。"
+        }
+      },
+      {
+        "name": "MACsec",
+        "type": "standard",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-82c1c76b43e420446caa5a47",
+            "mention": "MACsec",
+            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "公告明确 MACsec encryption 在 AT&T 与 AWS 连接之间默认开启，是链路层加密机制，未声称端到端全面加密。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Lumen",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-a98e5b510cb88f397b3170cb",
+            "mention": "Lumen",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "Lumen 官方服务说明以自身服务能力为主体，明确运营中心、现场服务和光纤基础设施角色。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Dark Fiber",
+        "type": "concept",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-a98e5b510cb88f397b3170cb",
+            "mention": "Dark Fiber",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "原文明确定义未点亮光纤，可由客户点亮和管理，是托管服务所依托的物理资源。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "tech-dci": "暗纤是未点亮的物理光纤资源，可用于多种连接场景，DCI 是跨数据中心连接的功能与应用。"
+        }
+      },
+      {
+        "name": "Emerald AI",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+            "mention": "Emerald AI",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "峰会博文明确 Emerald AI 是与 NVIDIA、Silicon Valley Power 演示自动负荷降低的合作机构，亦为 Conductor 软件提供方。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Silicon Valley Power",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+            "mention": "Silicon Valley Power",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "NVIDIA 原文说明 Silicon Valley Power 是运营柔性负荷并网项目、发出电网需求信号的电力机构。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
