@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "agent": "historical-relation-review",
+  "base_sha": "5f0860802f411de4012b37f8ab788dcc6538f51b",
+  "records": [
+    {
+      "id": "r-4ce38a20646634f232d90499",
+      "subject": "org-nvidia",
+      "predicate": "publishes",
+      "object": "project-nvidia-dynamo",
+      "evidence_ids": [
+        "e-n-dynamo"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "NVIDIA 于 2026-03-12 正式发布 Dynamo v1.0.0 分布式推理平台。",
+      "boundary": "仅为正式版本发布及其文档披露；不证明所有部署场景的性能或可用性。",
+      "verification": "复核 NVIDIA 官方 Dynamo v1.0.0 发布说明的 GA 日期与首个主要版本描述。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-0151a034a2e5d97a500be80c",
+      "subject": "project-nvidia-dynamo",
+      "predicate": "implements",
+      "object": "tech-kv-cache",
+      "evidence_ids": [
+        "e-n-dynamo"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Dynamo v1.0.0 的 KV block manager 实现按优先级过滤的缓存卸载，并增加了独立 KV 索引器。",
+      "boundary": "限于该版本发行说明中的功能，非独立性能验证。",
+      "verification": "复核官方发行说明 Router、KV Block Manager 中的 Standalone KV Indexer 和 KVBM Priority Offload。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-531f5f7de6b6323940a36c53",
+      "subject": "tech-decode",
+      "predicate": "uses",
+      "object": "tech-kv-cache",
+      "evidence_ids": [
+        "e-36a73e7707ac3599d2a0e1fc"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "在 AWS 披露的分离推理互联场景，KV cache 在 prefill 与 decode 加速器池之间移动供解码使用。",
+      "boundary": "限于文中分离式推理的数据流；不推断所有模型、任意缓存格式或跨可用区部署。",
+      "verification": "复核 AWS EFAv5 技术博客分离推理数据流及 The software that makes it work，明确 KV 搬运发生于两个资源池。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-7bf36bb8732e24dc093c1138",
+      "subject": "tech-prefill",
+      "predicate": "uses",
+      "object": "tech-kv-cache",
+      "evidence_ids": [
+        "e-n-layer"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "NVIDIA 专利申请 US20260220434A1 图 3 的实施例将 prefill 计算的中间状态存储于 KV cache 360，随后可转换状态供另一模型解码。",
+      "boundary": "专利披露的实施例，不代表已实现、商业部署、通用跨模型兼容或实测性能。",
+      "verification": "复核专利原文 FIG. 3 说明中 input tokens 304、prefill 350a、KV cache 360 及 translation networks 390。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-a784ec25de9db75aa3de7927",
+      "subject": "tech-isac",
+      "predicate": "uses",
+      "object": "tech-ran",
+      "evidence_ids": [
+        "e-3b766ca0beec4ed8ae84bbac"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "该 ISAC 研究采用现有 5G RAN 的 O-RAN Split 7.2 试验床，从商用手机上行 SRS 提取感知参数。",
+      "boundary": "限于 2026-12-22 arXiv 论文中的室内实验与校准条件；不推断 6G 商用 ISAC 性能。",
+      "verification": "复核论文摘要、Introduction 中对 5G RAN 平台与 ISAC 的定义，以及端到端 SRS 测试描述。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-5426ad088e60be7f7cf2e6b8",
+      "subject": "org-3gpp",
+      "predicate": "develops",
+      "object": "tech-ran",
+      "evidence_ids": [
+        "e-w-6g-ran-ericsson-20261221"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "据 Ericsson 技术文章，3GPP 自 2025 年末开展 6G RAN 架构研究，并在既有 RAN 结构基础上研究新增原生 AI/ML 与感知能力。",
+      "boundary": "仅为 Ericsson 对标准研究进度的公开描述；研究预期到 2027 Q2，不是正式规范已完成。",
+      "verification": "核对 Ericsson 2026-12-21 原文关于 3GPP study、现有架构基础以及新增能力的段落。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-39f5fce4c8050b876d97b5f7",
+      "subject": "org-flexcompute",
+      "predicate": "develops",
+      "object": "project-tidy3d",
+      "evidence_ids": [
+        "e-o-solver"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Flexcompute 的 Tidy3D 电磁求解器提供可微仿真能力；官方示例以自动微分和伴随优化构建波导交叉结构。",
+      "boundary": "限于该官方示例与求解器产品身份；示例为二维仿真，不证明制造后性能或普适加速比。",
+      "verification": "复核 Flexcompute 原始 Tidy3D S-Matrix 优化 notebook 及其官方 What is Tidy3D? FAQ 对产品归属说明。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-a832b1357d21b161f8b96f3c",
+      "subject": "tech-cpo",
+      "predicate": "uses",
+      "object": "tech-silicon-photonics",
+      "evidence_ids": [
+        "e-e854e30e4ae76d51d9ef653b"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Coherent 的 2026 CPO 演示包含可插接硅光 CPO 与外部激光源的实现路线。",
+      "boundary": "限于 Coherent 披露的具体演示路线，CPO 与硅光并不等价，也不代表所有 CPO 实现都采用硅光。",
+      "verification": "复核 Coherent 官方 NPO Finds Its Place Between Pluggables and CPO 中 CPO demonstrations 与 shared building blocks 段。",
+      "claim_level": "source_documented"
+    }
+  ]
+}
