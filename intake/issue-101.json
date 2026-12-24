@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "issue": 101,
+  "base_sha": "9b1f422308b64276db5f4d59c2b367b98b4146c1",
+  "agent": "daily-research",
+  "accepted_count": 3,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-2701672d804aadf91a348dae",
+      "event_key": "google-data-center-demand-response-contract-20260319",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-google"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-c1af66c1f7bd0b4860e67fb8",
+      "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 6,
+        "new_entity_candidates": 5,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-82c1c76b43e420446caa5a47",
+      "event_key": "att-aws-interconnect-last-mile-ga-20261130",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-88a1a75812a05316",
+        "org-f745a15153c4dacf"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
