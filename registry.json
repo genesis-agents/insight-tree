@@ -2243,6 +2243,226 @@
       "entity_issues": []
     },
     {
+      "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+      "parent": "o-dci",
+      "event_key": "ciena-mofn-architecture-technical-note-20260514",
+      "checked_date": "2026-12-24",
+      "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+      "summary": "Ciena 描述面向 hyperscaler 的 MOFN 光层设计从高灵活度 CDC ROADM 向更简化的 CDA ROADM 或 transponder direct attach（TDA）选项演进，并讨论 Coherent Plugs、C+L 波段放大、光层保护及跨运营商可视性。",
+      "source_type": "设备商官方技术说明",
+      "event_date": "2026-05-14",
+      "source_key": "url:https://ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+      "id": "e-071a7ad4a0538da550b9400c",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Ciena",
+        "MOFN",
+        "CDC ROADM",
+        "CDA ROADM",
+        "transponder direct attach",
+        "Coherent Plugs",
+        "C+L",
+        "光通信",
+        "DCI"
+      ],
+      "related": [],
+      "entities": [
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "visual": {
+        "layout": "grid",
+        "title": "MOFN 光网络架构选项",
+        "caption": "Ciena 技术文描述的选项，非具体客户网络实装；不代表替代必然性。",
+        "items": [
+          {
+            "title": "CDC ROADM",
+            "description": "高灵活度波长路由"
+          },
+          {
+            "title": "CDA ROADM",
+            "description": "简化的光层架构选项"
+          },
+          {
+            "title": "TDA",
+            "description": "转发器直连 ROADM 端口，不经过中间复用/解复用或滤波"
+          },
+          {
+            "title": "Coherent Plugs / C+L",
+            "description": "面向城域容量增长和光纤利用率的选项"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "相干可插拔模块能力",
+          "value": "400G / 800G",
+          "context": "Ciena 技术表列出的模块传输能力，非某 MOFN 实际承载速率或独立测试结果。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ciena",
+            "mention": "Ciena",
+            "verification": "Ciena 官方 technical marketing 原文由机构发布，提供面向运营商和 AI 客户的光网络技术选项。",
+            "candidate": {
+              "name": "Ciena",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mofn",
+            "mention": "MOFN",
+            "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+            "candidate": {
+              "name": "Managed Optical Fiber Network",
+              "type": "concept",
+              "aliases": [
+                "MOFN"
+              ],
+              "distinct_from": {
+                "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+              }
+            }
+          },
+          {
+            "key": "cdc",
+            "mention": "CDC ROADM",
+            "verification": "原文明确 colorless, directionless, contentionless ROADM 作为任意波长路由的高灵活架构。",
+            "candidate": {
+              "name": "Colorless Directionless Contentionless ROADM",
+              "type": "technology",
+              "aliases": [
+                "CDC ROADM"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "cda",
+            "mention": "CDA ROADM",
+            "verification": "原文明确 colorless, direct attach ROADM 为简化可扩展的光网络架构选项。",
+            "candidate": {
+              "name": "Colorless Direct Attach ROADM",
+              "type": "technology",
+              "aliases": [
+                "CDA ROADM"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "tda",
+            "mention": "transponder direct attach",
+            "verification": "原文明确 TDA 指转发器直连 ROADM 端口、省去中间复用或光滤波器。",
+            "candidate": {
+              "name": "Transponder Direct Attach",
+              "type": "technology",
+              "aliases": [
+                "TDA"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "plugs",
+            "mention": "Coherent Plugs",
+            "verification": "原文技术表明确相干光可插拔模块作为城域备选传输器件，给出400G/800G能力。",
+            "candidate": {
+              "name": "Coherent Plugs",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {
+                "tech-cpo": "相干可插拔光模块可插拔封装及相干传输，CPO 是光器件与交换或计算芯片共封装，二者不是同一实体。"
+              }
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "verification": "原文 C&L-band amplification 段明确将城域高容量 DCI 描述为支持 AI 数据中心互联的需求场景。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "mofn",
+            "predicate": "has_design_option",
+            "object": "cda",
+            "statement": "CDA ROADM 是 Ciena 技术说明提出的 MOFN 光网络设计选项。",
+            "boundary": "厂商描述选项与应用趋势，不意味着所有 MOFN 实际采用。",
+            "verification": "原文 Optical innovations 段对比 CDC 与较简化的 CDA ROADM，讨论 MOFN 光层架构。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "Optical innovations are changing the architectures being deployed for MOFN services",
+              "predicate_reason": "表示源明确论述的候选设计，不等于已运行采用、开发或实现，需新类型人工审核。"
+            }
+          },
+          {
+            "subject": "mofn",
+            "predicate": "has_design_option",
+            "object": "tda",
+            "statement": "TDA 是面向 MOFN 的简化点到点光层设计选项。",
+            "boundary": "技术选项，不宣称已部署或实际降本。",
+            "verification": "原文明确与 CDA 并列介绍 TDA 并解释直连机制，不把评估部署推成具体客户使用。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "Optical innovations 段及 ROADM evolution 图",
+              "predicate_reason": "表示可用光网络设计选项，不能把厂商方案介绍直接写成 uses 或生产部署，需类型人工审核。"
+            }
+          },
+          {
+            "subject": "mofn",
+            "predicate": "has_design_option",
+            "object": "plugs",
+            "statement": "相干可插拔模块被 Ciena 列为城域 MOFN 的考虑选项。",
+            "boundary": "原文为 being considered，不计实际生产或确切商用案例。",
+            "verification": "原文 Coherent plugs 段明确作为传统转发器替代方案正在被考虑；技术表为器件名义能力。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "planned",
+              "source_locator": "Coherent plugs 段及 Optical technology 表",
+              "predicate_reason": "表达仍在考虑的方案而非已经运行的采用关系，应独立审核此设计选项类型。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 97,
+        "base_sha": "f02c75ae0a3d3b05b4799ecde8d5283057b3fa4c"
+      },
+      "path": "nodes/e-071a7ad4a0538da550b9400c.md",
+      "resolved_entities": [
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "summary": "瑞典 Sivers Semiconductors 公布来自 WT Microelectronics 的 580 万美元初始订单，涉及 100 mW 连续波 InP DFB 激光器，面向 800G/1.6T 数据中心可插拔光模块；提供裸片及 chip-on-submount 两种形态，2027 年客户认证与放量仍是目标。",
       "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
       "event_date": "2026-12-22",
@@ -2648,6 +2868,167 @@
           "type": "concept",
           "matched_aliases": [
             "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+      "parent": "o-dci",
+      "event_key": "zayo-flexible-mofn-launch-20261204",
+      "checked_date": "2026-12-24",
+      "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+      "summary": "Zayo 正式发布 Zayo Flexible MOFN（Managed Optical Fiber Network），将专用光纤及光设备构成的私有 Layer 1 网络交付给 AI 基础设施及其他客户，由运营商负责设计、部署、监测、维护和技术支持；支持接入符合条件的客户自有/第三方光纤，长途场景可选择建设—运营—移交。",
+      "source_type": "运营商官方产品发布公告",
+      "event_date": "2026-12-04",
+      "source_key": "url:https://zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity",
+      "id": "e-21aa1cbcea3487ebf8063488",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Zayo",
+        "MOFN",
+        "Zayo Flexible MOFN",
+        "Layer 1",
+        "光网络托管",
+        "专用光纤",
+        "DCI"
+      ],
+      "related": [
+        "n-kv5",
+        "n-wa"
+      ],
+      "entities": [
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "visual": {
+        "layout": "layers",
+        "title": "Flexible MOFN 的控制与交付边界",
+        "caption": "依据 Zayo 公告绘制的服务职责示意，不代表实际客户部署或唯一合同方式。",
+        "items": [
+          {
+            "title": "客户",
+            "description": "指定容量、连接需求，参与设备、设计与治理决策"
+          },
+          {
+            "title": "管理与建设",
+            "description": "Zayo 负责设计、部署、监测、故障处理及维护"
+          },
+          {
+            "title": "专用 L1 光网络",
+            "description": "专用光纤及设备，可纳入符合条件的第三方/客户自有光纤"
+          },
+          {
+            "title": "可选长途 BOT",
+            "description": "在合同期结束时由客户承接设备所有权及运行职责"
+          }
+        ]
+      },
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "zayo",
+            "mention": "Zayo",
+            "verification": "Zayo 官方新闻室以自身身份发布产品，明确是负责交付及运营服务的数字网络基础设施商。",
+            "candidate": {
+              "name": "Zayo",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mofn",
+            "mention": "MOFN",
+            "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+            "candidate": {
+              "name": "Managed Optical Fiber Network",
+              "type": "concept",
+              "aliases": [
+                "MOFN"
+              ],
+              "distinct_from": {
+                "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+              }
+            }
+          },
+          {
+            "key": "flexmofn",
+            "mention": "Zayo Flexible MOFN",
+            "verification": "原文标题及导语使用该名称明确发布 Zayo 的具体托管光网络产品，而非通用模式。",
+            "candidate": {
+              "name": "Zayo Flexible MOFN",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {
+                "tech-dci": "该产品提供专用光网络及托管服务，DCI 是一般互联应用，不对应特定 Zayo 产品。"
+              }
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "canonical_id": "tech-dci",
+            "verification": "Zayo 原文 Scale AI and cloud infrastructure 段明确连接数据中心与关键基础设施位置；DCI 为这一真实应用场景的规范名称。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "zayo",
+            "predicate": "offers_service",
+            "object": "flexmofn",
+            "statement": "Zayo 宣布推出 Zayo Flexible MOFN 服务。",
+            "boundary": "发布声明，不代表客户实际部署、独立 SLA 或收入。",
+            "verification": "官方公告导语明确 Zayo 推出该服务并描述运营范围，关系是产品提供者而非客户使用或研发。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "product",
+              "mode": "publication",
+              "source_locator": "公告导语及 Dedicated Infrastructure 段",
+              "predicate_reason": "现有谓词不表达运营商提供托管服务这一商业技术交付事实，需独立审核新谓词，不能用开发或采用替代。"
+            }
+          },
+          {
+            "subject": "flexmofn",
+            "predicate": "is_variant_of",
+            "object": "mofn",
+            "statement": "Zayo Flexible MOFN 是 MOFN 的具体托管服务实现形态。",
+            "boundary": "产品分类由官方命名和定义支持；不外推为所有 MOFN 均支持 BOT。",
+            "verification": "原文用全称 Flexible Managed Optical Fiber Network 命名产品并解释专用网络和管理责任，明确具体服务对应通用模式。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "公告标题及 private Layer 1 optical network 段",
+              "predicate_reason": "具体产品是服务模式的一种实现形态，与技术谱系演进或硬件采用并不相同，需要独立审核类型。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 97,
+        "base_sha": "f02c75ae0a3d3b05b4799ecde8d5283057b3fa4c"
+      },
+      "path": "nodes/e-21aa1cbcea3487ebf8063488.md",
+      "resolved_entities": [
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
           ]
         }
       ],
@@ -4664,6 +5045,162 @@
           "type": "concept",
           "matched_aliases": [
             "预填充"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
+      "parent": "o-dci",
+      "event_key": "lumen-mofn-managed-backbone-document-20251017",
+      "checked_date": "2026-12-24",
+      "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+      "summary": "Lumen 的历史官方说明明确 Managed Optical Fiber Network（MOFN）建立在 Dark Fiber 之上，覆盖城域和长途专用光网络，服务含设计、工程、现场技术和 NOC 监测；无需客户自备光传输设备或独立运营中心。",
+      "source_type": "运营商官方服务机制说明",
+      "event_date": "2025-10-17",
+      "source_key": "url:https://lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+      "id": "e-a98e5b510cb88f397b3170cb",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lumen",
+        "MOFN",
+        "Dark Fiber",
+        "光网络托管",
+        "NOC",
+        "DCI"
+      ],
+      "related": [],
+      "entities": [
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "visual": {
+        "layout": "layers",
+        "title": "Lumen MOFN 依托暗纤的服务层次",
+        "caption": "根据 2025 年官方服务机制描述，非客户实装图。",
+        "items": [
+          {
+            "title": "私有光网络",
+            "description": "面向企业及数据中心的城域/长途连接"
+          },
+          {
+            "title": "托管层",
+            "description": "设计及工程、容量升级、故障处理、24/7 NOC 监测"
+          },
+          {
+            "title": "Dark Fiber",
+            "description": "未点亮光纤是可由光设备激活的物理底座"
+          }
+        ]
+      },
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lumen",
+            "mention": "Lumen",
+            "verification": "Lumen 官方服务说明以自身服务能力为主体，明确运营中心、现场服务和光纤基础设施角色。",
+            "candidate": {
+              "name": "Lumen",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mofn",
+            "mention": "MOFN",
+            "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+            "candidate": {
+              "name": "Managed Optical Fiber Network",
+              "type": "concept",
+              "aliases": [
+                "MOFN"
+              ],
+              "distinct_from": {
+                "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+              }
+            }
+          },
+          {
+            "key": "darkfiber",
+            "mention": "Dark Fiber",
+            "verification": "原文明确定义未点亮光纤，可由客户点亮和管理，是托管服务所依托的物理资源。",
+            "candidate": {
+              "name": "Dark Fiber",
+              "type": "concept",
+              "aliases": [],
+              "distinct_from": {
+                "tech-dci": "暗纤是未点亮的物理光纤资源，可用于多种连接场景，DCI 是跨数据中心连接的功能与应用。"
+              }
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "canonical_id": "tech-dci",
+            "verification": "Lumen 原文明确 uses 包含 interconnecting data centers；DCI 为该跨数据中心连接场景的规范名称，不代表新产品或技术。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "lumen",
+            "predicate": "offers_service",
+            "object": "mofn",
+            "statement": "Lumen 描述自身提供 MOFN 托管光网络服务。",
+            "boundary": "限运营商服务说明，不代表某一客户实际部署。",
+            "verification": "原文 What is MOFN 明确该服务由 Lumen 设计，Why Lumen 说明专业服务与监控责任。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "What is MOFN? / Why Lumen for MOFN and dark fiber?",
+              "predicate_reason": "服务提供并非开发技术或采用技术的事实；当前关系字典无精确提供服务类型，保留类型审核。"
+            }
+          },
+          {
+            "subject": "mofn",
+            "predicate": "depends_on",
+            "object": "darkfiber",
+            "statement": "Lumen 所描述的 MOFN 以 Dark Fiber 为物理底座。",
+            "boundary": "这一依赖限 Lumen 所披露的构型，不推导所有 MOFN 合同或物理资源的产权。",
+            "verification": "What is MOFN 原文明确服务设计运行于 Dark Fiber 上；暗纤承载专用光网络物理连通性。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "What is MOFN? / How MOFN works with dark fiber",
+              "predicate_reason": "原文明示托管光服务在暗纤底座之上构建而非仅技术共现，离开该物理承载无法实现此构型。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-071a7ad4a0538da550b9400c",
+          "e-21aa1cbcea3487ebf8063488"
+        ],
+        "rationale": "三个不同机构、独立发布日期与原始来源。2025-10-17 Lumen 技术说明是已有暗纤上托管服务模式的历史基线，具体新增独立事实为暗纤底座及服务职责、NOC 和容量升级；2026-12-04 Zayo 是另一运营商发布 Flexible MOFN、第三方光纤与可选 BOT 的事件；2026-05-14 Ciena 是设备商光层 CDA/TDA 和相干模块选项的独立技术说明。不是同一产品、同一发布事件或转载。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 97,
+        "base_sha": "f02c75ae0a3d3b05b4799ecde8d5283057b3fa4c"
+      },
+      "path": "nodes/e-a98e5b510cb88f397b3170cb.md",
+      "resolved_entities": [
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
           ]
         }
       ],
@@ -12666,10 +13203,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 13,
+        "pending": 16,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 18,
+        "entity_candidates": 12,
+        "relation_candidates": 25,
         "trend_candidates": 4
       },
       "items": [
@@ -12685,6 +13222,154 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-071a7ad4a0538da550b9400c",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ciena",
+              "mention": "Ciena",
+              "verification": "Ciena 官方 technical marketing 原文由机构发布，提供面向运营商和 AI 客户的光网络技术选项。",
+              "candidate": {
+                "name": "Ciena",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mofn",
+              "mention": "MOFN",
+              "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+              "candidate": {
+                "name": "Managed Optical Fiber Network",
+                "type": "concept",
+                "aliases": [
+                  "MOFN"
+                ],
+                "distinct_from": {
+                  "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "cdc",
+              "mention": "CDC ROADM",
+              "verification": "原文明确 colorless, directionless, contentionless ROADM 作为任意波长路由的高灵活架构。",
+              "candidate": {
+                "name": "Colorless Directionless Contentionless ROADM",
+                "type": "technology",
+                "aliases": [
+                  "CDC ROADM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "cda",
+              "mention": "CDA ROADM",
+              "verification": "原文明确 colorless, direct attach ROADM 为简化可扩展的光网络架构选项。",
+              "candidate": {
+                "name": "Colorless Direct Attach ROADM",
+                "type": "technology",
+                "aliases": [
+                  "CDA ROADM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "tda",
+              "mention": "transponder direct attach",
+              "verification": "原文明确 TDA 指转发器直连 ROADM 端口、省去中间复用或光滤波器。",
+              "candidate": {
+                "name": "Transponder Direct Attach",
+                "type": "technology",
+                "aliases": [
+                  "TDA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "plugs",
+              "mention": "Coherent Plugs",
+              "verification": "原文技术表明确相干光可插拔模块作为城域备选传输器件，给出400G/800G能力。",
+              "candidate": {
+                "name": "Coherent Plugs",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {
+                  "tech-cpo": "相干可插拔光模块可插拔封装及相干传输，CPO 是光器件与交换或计算芯片共封装，二者不是同一实体。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "mofn",
+              "predicate": "has_design_option",
+              "object": "cda",
+              "statement": "CDA ROADM 是 Ciena 技术说明提出的 MOFN 光网络设计选项。",
+              "boundary": "厂商描述选项与应用趋势，不意味着所有 MOFN 实际采用。",
+              "verification": "原文 Optical innovations 段对比 CDC 与较简化的 CDA ROADM，讨论 MOFN 光层架构。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "Optical innovations are changing the architectures being deployed for MOFN services",
+                "predicate_reason": "表示源明确论述的候选设计，不等于已运行采用、开发或实现，需新类型人工审核。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "mofn",
+              "predicate": "has_design_option",
+              "object": "tda",
+              "statement": "TDA 是面向 MOFN 的简化点到点光层设计选项。",
+              "boundary": "技术选项，不宣称已部署或实际降本。",
+              "verification": "原文明确与 CDA 并列介绍 TDA 并解释直连机制，不把评估部署推成具体客户使用。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "Optical innovations 段及 ROADM evolution 图",
+                "predicate_reason": "表示可用光网络设计选项，不能把厂商方案介绍直接写成 uses 或生产部署，需类型人工审核。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "mofn",
+              "predicate": "has_design_option",
+              "object": "plugs",
+              "statement": "相干可插拔模块被 Ciena 列为城域 MOFN 的考虑选项。",
+              "boundary": "原文为 being considered，不计实际生产或确切商用案例。",
+              "verification": "原文 Coherent plugs 段明确作为传统转发器替代方案正在被考虑；技术表为器件名义能力。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "planned",
+                "source_locator": "Coherent plugs 段及 Optical technology 表",
+                "predicate_reason": "表达仍在考虑的方案而非已经运行的采用关系，应独立审核此设计选项类型。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -12729,6 +13414,94 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "Samsung 名称在该新闻中未明确具体法人或业务实体；不得归入 Samsung Semiconductor，后续实体身份核验。原文商用就绪与现场试验不等于全面生产部署。"
+        },
+        {
+          "id": "e-21aa1cbcea3487ebf8063488",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "zayo",
+              "mention": "Zayo",
+              "verification": "Zayo 官方新闻室以自身身份发布产品，明确是负责交付及运营服务的数字网络基础设施商。",
+              "candidate": {
+                "name": "Zayo",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mofn",
+              "mention": "MOFN",
+              "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+              "candidate": {
+                "name": "Managed Optical Fiber Network",
+                "type": "concept",
+                "aliases": [
+                  "MOFN"
+                ],
+                "distinct_from": {
+                  "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "flexmofn",
+              "mention": "Zayo Flexible MOFN",
+              "verification": "原文标题及导语使用该名称明确发布 Zayo 的具体托管光网络产品，而非通用模式。",
+              "candidate": {
+                "name": "Zayo Flexible MOFN",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {
+                  "tech-dci": "该产品提供专用光网络及托管服务，DCI 是一般互联应用，不对应特定 Zayo 产品。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "zayo",
+              "predicate": "offers_service",
+              "object": "flexmofn",
+              "statement": "Zayo 宣布推出 Zayo Flexible MOFN 服务。",
+              "boundary": "发布声明，不代表客户实际部署、独立 SLA 或收入。",
+              "verification": "官方公告导语明确 Zayo 推出该服务并描述运营范围，关系是产品提供者而非客户使用或研发。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "product",
+                "mode": "publication",
+                "source_locator": "公告导语及 Dedicated Infrastructure 段",
+                "predicate_reason": "现有谓词不表达运营商提供托管服务这一商业技术交付事实，需独立审核新谓词，不能用开发或采用替代。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "flexmofn",
+              "predicate": "is_variant_of",
+              "object": "mofn",
+              "statement": "Zayo Flexible MOFN 是 MOFN 的具体托管服务实现形态。",
+              "boundary": "产品分类由官方命名和定义支持；不外推为所有 MOFN 均支持 BOT。",
+              "verification": "原文用全称 Flexible Managed Optical Fiber Network 命名产品并解释专用网络和管理责任，明确具体服务对应通用模式。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "公告标题及 private Layer 1 optical network 段",
+                "predicate_reason": "具体产品是服务模式的一种实现形态，与技术谱系演进或硬件采用并不相同，需要独立审核类型。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-2c4e012764d1e285c9a96ef9",
@@ -12935,6 +13708,94 @@
               "state": "manual_review"
             }
           ],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-a98e5b510cb88f397b3170cb",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lumen",
+              "mention": "Lumen",
+              "verification": "Lumen 官方服务说明以自身服务能力为主体，明确运营中心、现场服务和光纤基础设施角色。",
+              "candidate": {
+                "name": "Lumen",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mofn",
+              "mention": "MOFN",
+              "verification": "原文以全称 Managed Optical Fiber Network 定义按客户需求建设、由服务商管理的专用光网络服务模式。",
+              "candidate": {
+                "name": "Managed Optical Fiber Network",
+                "type": "concept",
+                "aliases": [
+                  "MOFN"
+                ],
+                "distinct_from": {
+                  "tech-dci": "DCI 表示跨数据中心互联的功能或场景，并不规定光纤设备所有权或运营维护分工；MOFN 是服务交付和管理模式。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "darkfiber",
+              "mention": "Dark Fiber",
+              "verification": "原文明确定义未点亮光纤，可由客户点亮和管理，是托管服务所依托的物理资源。",
+              "candidate": {
+                "name": "Dark Fiber",
+                "type": "concept",
+                "aliases": [],
+                "distinct_from": {
+                  "tech-dci": "暗纤是未点亮的物理光纤资源，可用于多种连接场景，DCI 是跨数据中心连接的功能与应用。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "lumen",
+              "predicate": "offers_service",
+              "object": "mofn",
+              "statement": "Lumen 描述自身提供 MOFN 托管光网络服务。",
+              "boundary": "限运营商服务说明，不代表某一客户实际部署。",
+              "verification": "原文 What is MOFN 明确该服务由 Lumen 设计，Why Lumen 说明专业服务与监控责任。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "What is MOFN? / Why Lumen for MOFN and dark fiber?",
+                "predicate_reason": "服务提供并非开发技术或采用技术的事实；当前关系字典无精确提供服务类型，保留类型审核。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "mofn",
+              "predicate": "depends_on",
+              "object": "darkfiber",
+              "statement": "Lumen 所描述的 MOFN 以 Dark Fiber 为物理底座。",
+              "boundary": "这一依赖限 Lumen 所披露的构型，不推导所有 MOFN 合同或物理资源的产权。",
+              "verification": "What is MOFN 原文明确服务设计运行于 Dark Fiber 上；暗纤承载专用光网络物理连通性。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "What is MOFN? / How MOFN works with dark fiber",
+                "predicate_reason": "原文明示托管光服务在暗纤底座之上构建而非仅技术共现，离开该物理承载无法实现此构型。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
           "no_relation_reason": ""
         },
         {
@@ -13361,7 +14222,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 43,
+      "verified_evidence": 46,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
@@ -13845,6 +14706,92 @@
         "state": "review_existing"
       },
       {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 4,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-071a7ad4a0538da550b9400c",
+            "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+            "source_type": "设备商官方技术说明",
+            "event_date": "2026-05-14",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-a98e5b510cb88f397b3170cb",
+            "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+            "source_type": "运营商官方服务机制说明",
+            "event_date": "2025-10-17",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-kv5",
+        "title": "跨地域 / 跨云 KV 分发",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-patent",
+            "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+            "source_url": "https://patents.google.com/patent/US20260228135A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-08-06",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-scaleup",
         "title": "Scale-up / 超节点互联",
         "related_verified_events": 3,
@@ -13949,34 +14896,6 @@
         "state": "review_existing"
       },
       {
-        "id": "n-kv5",
-        "title": "跨地域 / 跨云 KV 分发",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-36a73e7707ac3599d2a0e1fc",
-            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
-            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-            "source_type": "云厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-patent",
-            "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
-            "source_url": "https://patents.google.com/patent/US20260228135A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-08-06",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
         "id": "n-test",
         "title": "网络仿真与自主实验闭环",
         "related_verified_events": 2,
@@ -13997,6 +14916,34 @@
             "source_url": "https://arxiv.org/abs/2612.36263",
             "source_type": "原始研究论文预印本（arXiv v1）",
             "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-wa",
+        "title": "跨集群与跨地域 AI 网络",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
             "reasons": [
               "related"
             ]
@@ -14117,24 +15064,6 @@
         "state": "review_existing"
       },
       {
-        "id": "n-wa",
-        "title": "跨集群与跨地域 AI 网络",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
         "id": "o-coherent",
         "title": "相干光与 oDSP 演进",
         "related_verified_events": 1,
@@ -14147,24 +15076,6 @@
             "event_date": "2026-12-21",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -14545,6 +15456,18 @@
           "parent": "w-mimo"
         },
         {
+          "id": "evt-894b8fa6ef8230779c2abe980815ba45",
+          "event_key": "ciena-mofn-architecture-technical-note-20260514",
+          "evidence_id": "e-071a7ad4a0538da550b9400c",
+          "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+          "event_date": "2026-05-14",
+          "date_precision": "day",
+          "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+          "source_type": "设备商官方技术说明",
+          "checked_date": "2026-12-24",
+          "parent": "o-dci"
+        },
+        {
           "id": "evt-8a32f9c5eb6ad9bdef468d7f2f250491",
           "event_key": "atrium-oracle-kv-cache-management-20261223",
           "evidence_id": "e-962bd363a12fcfc2238487d9",
@@ -14555,6 +15478,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-24",
           "parent": "n-kv2"
+        },
+        {
+          "id": "evt-8dfbc788c90c4bec20015e4d0572b177",
+          "event_key": "zayo-flexible-mofn-launch-20261204",
+          "evidence_id": "e-21aa1cbcea3487ebf8063488",
+          "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+          "event_date": "2026-12-04",
+          "date_precision": "day",
+          "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+          "source_type": "运营商官方产品发布公告",
+          "checked_date": "2026-12-24",
+          "parent": "o-dci"
         },
         {
           "id": "evt-8e7f3acd4eef6cad3bb71567abce0149",
@@ -14651,6 +15586,18 @@
           "source_type": "厂商官方技术博客（Coherent）",
           "checked_date": "2026-12-22",
           "parent": "o-cpo"
+        },
+        {
+          "id": "evt-aaa8ec7dcfe63d66e7144bf8da81618a",
+          "event_key": "lumen-mofn-managed-backbone-document-20251017",
+          "evidence_id": "e-a98e5b510cb88f397b3170cb",
+          "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
+          "event_date": "2025-10-17",
+          "date_precision": "day",
+          "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+          "source_type": "运营商官方服务机制说明",
+          "checked_date": "2026-12-24",
+          "parent": "o-dci"
         },
         {
           "id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
@@ -16405,6 +17352,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-73fc3c23f258a3fdc93cd4b4acce95e7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-071a7ad4a0538da550b9400c",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-78f6e5b7f678179b570f9398bf2288f1",
           "kind": "semantic_enrichment",
           "target_id": "e-07813a07f4ab38de7d0e085d",
@@ -16416,6 +17371,22 @@
           "id": "task-791ec11ee138c57c35a63acb55cff00f",
           "kind": "semantic_enrichment",
           "target_id": "e-e69b0cf5471056e2980f6b7c",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-80d49be19e562c342cb360363d5b8f19",
+          "kind": "semantic_enrichment",
+          "target_id": "e-21aa1cbcea3487ebf8063488",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-923515f749924964ef8307e36bea5ff2",
+          "kind": "semantic_enrichment",
+          "target_id": "e-a98e5b510cb88f397b3170cb",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -16739,7 +17710,10 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-o-dci-tejas-20261221"
+            "e-o-dci-tejas-20261221",
+            "e-21aa1cbcea3487ebf8063488",
+            "e-071a7ad4a0538da550b9400c",
+            "e-a98e5b510cb88f397b3170cb"
           ]
         },
         {
@@ -16791,7 +17765,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-o-dci-tejas-20261221"
+            "e-o-dci-tejas-20261221",
+            "e-21aa1cbcea3487ebf8063488"
           ]
         },
         {
@@ -16865,6 +17840,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
+            "e-21aa1cbcea3487ebf8063488",
             "e-n-patent"
           ]
         },
@@ -17059,15 +18035,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 43,
+        "events": 46,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 84,
+        "tasks": 87,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "534430731cf7a0f9cdd413470c8aa9ed88a287ac703712b3611c5f627df5edaa"
+      "snapshot": "d308479356609814c02dcea3930fa8be305cae363211bd1da65c09662860b60f"
     }
   }
 }
