@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "issue": 69,
+  "base_sha": "9a3ef1122861791170700bb566714521f6e6fa6b",
+  "agent": "star-digest",
+  "accepted_count": 14,
+  "results": [
+    {
+      "record": 0,
+      "name": "Transport Layer Security",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-96dffd307f7b4bcc",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Massive MIMO",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-4bb790d2f8b20aed"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-6ae6315ef818c054",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Direct-to-device satellite connectivity",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-523964194daadaf3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "UALink Consortium",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-ualink"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-dfea28ea0ac3566c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-1d045a810a8151ee",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Mooncake",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-2bdf5932925584b9",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Samsung Semiconductor",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-551302f940070ad1",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Exynos Modem 2700",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-2d1a0e5000e137a6",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "3GPP Release 19",
+      "matched_ids": [],
+      "near_ids": [
+        "org-3gpp"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-6f465e76c3f6e50b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "Intel",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7f1372afe1651394"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 10,
+      "name": "Intel GPU D270",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-79204ed9e3ad0eb3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "SGLang",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-6c87e5496f592f3c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "Qwen4-35B-A3B",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-bb2b6dba483447da",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 13,
+      "name": "NVIDIA NVLink",
+      "matched_ids": [],
+      "near_ids": [
+        "org-nvidia"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-ac43aeebbc1e0d62",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 14,
+      "name": "Low Earth Orbit",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-703edac1f043ea06",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Transport Layer Security",
+        "type": "technology",
+        "aliases": [
+          "TLS"
+        ],
+        "supports": [
+          {
+            "node_id": "e-01b1c0fbc69f68fb5e90d0d5",
+            "mention": "TLS",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "官方稿正文明确测试混合后量子 TLS 密钥交换及传统 TLS 互通，TLS 是安全传输协议，不是 PQC 的别名。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Massive MIMO",
+        "type": "technology",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "mention": "Massive MIMO",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "Ericsson 官方资料明确产品为 wideband Massive MIMO radio；不能将所有 Massive MIMO 自动归为 FDD。",
+        "distinct_from": {
+          "tech-4bb790d2f8b20aed": "通用 Massive MIMO 是大规模多天线技术，不能直接等同于已有 FDD Massive MIMO 特定双工方式的下位技术。"
+        }
+      },
+      {
+        "name": "Direct-to-device satellite connectivity",
+        "type": "technology",
+        "aliases": [
+          "direct-to-device",
+          "卫星直连"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8978553a8ccbe4bd38c91713",
+            "mention": "direct-to-device",
+            "source_url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文明确 direct-to-device satellite connectivity 及运营商地面频谱复用。此处仅指卫星直连设备，不是一般终端间 D2D 通信。",
+        "distinct_from": {}
+      },
+      {
+        "name": "UALink Consortium",
+        "type": "organization",
+        "aliases": [
+          "UALink 联盟"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8bff4427c697046b8f0d201b",
+            "mention": "UALink 联盟",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原始联盟新闻稿明确组织发布批准后的 UALink 200G 1.0 规范；发布主体应当与技术实体区分。",
+        "distinct_from": {
+          "tech-ualink": "UALink 联盟是维护发布规范的组织；UALink 技术是互联规范，不能因相同简称合并。"
+        }
+      },
+      {
+        "name": "Tokenize-Encode-Prefill-Decode (TEPD) Disaggregation",
+        "type": "technology",
+        "aliases": [
+          "TEPD",
+          "TEPD disaggregation",
+          "TEPD 分离"
+        ],
+        "supports": [
+          {
+            "node_id": "e-9a5685a750a3733ac422f1a5",
+            "mention": "TEPD",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文明确定义 tokenize-encode-prefill-decode (TEPD) disaggregation 为其新服务架构名称，并给出四阶段拆分方式。",
+        "distinct_from": {
+          "tech-decode": "解码是推理的单个生成阶段，TEPD 是四阶段分离的服务架构，不等同于解码本身。",
+          "tech-kvdn": "KVDN 是 KV 状态分发网络概念，TEPD 是单部署内四阶段服务分离与路由架构，机制与范围不同。",
+          "tech-prefill": "预填充是推理的单个阶段，TEPD 是把分词、编码、预填充、解码四阶段拆为独立服务的整体架构，两者层级不同。"
+        }
+      },
+      {
+        "name": "Mooncake",
+        "type": "project",
+        "aliases": [
+          "Mooncake distributed KV cache"
+        ],
+        "supports": [
+          {
+            "node_id": "e-9a5685a750a3733ac422f1a5",
+            "mention": "Mooncake",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文称以 Mooncake 在预填充 pod 间共享 KV 缓存并以其 RDMA 传输视觉嵌入，为具体项目而非泛称。",
+        "distinct_from": {
+          "tech-kv-cache": "KV Cache 是键值缓存概念本身，Mooncake 是实现分布式 KV 共享与 RDMA 传输的具体开源项目。"
+        }
+      },
+      {
+        "name": "Samsung Semiconductor",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-cbc79a76e59a7b23b78caae3",
+            "mention": "Samsung Semiconductor",
+            "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "三星半导体官方产品页是本证据的原始资料，发布主体与同名基带产品必须区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Exynos Modem 2700",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-cbc79a76e59a7b23b78caae3",
+            "mention": "Exynos Modem 2700",
+            "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "官方产品页产品标题、规格和状态直接标识 Exynos Modem 2700，具体型号而非整个 Exynos 系列。",
+        "distinct_from": {}
+      },
+      {
+        "name": "3GPP Release 19",
+        "type": "standard",
+        "aliases": [
+          "3GPP R19"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cbc79a76e59a7b23b78caae3",
+            "mention": "3GPP Release 19",
+            "source_url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "官方产品页规格明确标注 3GPP Release 19；支持某版本不是对整个规范全部能力的独立认证。",
+        "distinct_from": {
+          "org-3gpp": "3GPP 是制定规范的组织；Release 19 是其规范版本，二者不能合为一个实体。"
+        }
+      },
+      {
+        "name": "Intel",
+        "type": "organization",
+        "aliases": [
+          "Intel Corporation",
+          "英特尔"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d541cd30592eaed7e483cabd",
+            "mention": "Intel",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。",
+        "distinct_from": {
+          "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
+          "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
+        }
+      },
+      {
+        "name": "Intel GPU D270",
+        "type": "product",
+        "aliases": [
+          "GPU D270",
+          "D270"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d541cd30592eaed7e483cabd",
+            "mention": "Intel GPU D270",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文标题与脚注明确 Intel GPU D270 为预生产单卡硬件，给出显存、接口与功耗规格。",
+        "distinct_from": {
+          "product-b44b0fdeea656059": "AMD Instinct MI350 为 AMD 的加速器产品，D270 为 Intel 的预生产推理 GPU，厂商与产品均不同。",
+          "product-cafe6b4e424e7347": "Amazon Ergo 为 Amazon 的产品，D270 为 Intel 的 GPU 硬件，两者无关。"
+        }
+      },
+      {
+        "name": "SGLang",
+        "type": "project",
+        "aliases": [
+          "SGLang inference framework"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d541cd30592eaed7e483cabd",
+            "mention": "SGLang",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文称 SGLang 与 vLLM 双栈同步支持，并列出 SGLang 容器版本与 Intel XPU 分支。",
+        "distinct_from": {
+          "project-ec8207a3dde607f7": "SGLang 与 vLLM 为两个不同的开源推理框架，原文分别给出两者的容器与分支。",
+          "project-llm-d": "llm-d 为 Kubernetes 原生推理编排项目，SGLang 为单机推理服务框架，层级不同。"
+        }
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "type": "product",
+        "aliases": [
+          "Qwen4 35B A3B"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d541cd30592eaed7e483cabd",
+            "mention": "Qwen4-35B-A3B",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原文以 Qwen4-35B-A3B 为实测模型，MXFP4 量化、8K 输入 1K 输出，模型身份与测试角色明确。",
+        "distinct_from": {}
+      },
+      {
+        "name": "NVIDIA NVLink",
+        "type": "technology",
+        "aliases": [
+          "NVLink"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d5e8d0f5f53af1dfb8102226",
+            "mention": "NVLink",
+            "source_url": "https://arxiv.org/abs/2612.35240"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "论文原文明确利用 NVIDIA NVLink scale-up 互联共享状态与权重；NVLink 是具体互联技术，不是任意高速网络。",
+        "distinct_from": {
+          "org-nvidia": "NVIDIA 是企业组织；NVLink 是该企业的互联技术名称，不是组织别名。"
+        }
+      },
+      {
+        "name": "Low Earth Orbit",
+        "type": "concept",
+        "aliases": [
+          "LEO"
+        ],
+        "supports": [
+          {
+            "node_id": "e-f0c5cf8eec70d71e4d2c0183",
+            "mention": "LEO",
+            "source_url": "https://arxiv.org/abs/2612.36263"
+          }
+        ],
+        "checked_date": "2026-12-23",
+        "verification": "原始论文题目摘要明确稀疏高纬度 LEO 星座，LEO 为低地球轨道概念，而非具体星座或产品。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
