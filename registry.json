@@ -13149,6 +13149,165 @@
       "entity_issues": []
     },
     {
+      "id": "sec-ai-native",
+      "parent": "security",
+      "kind": "domain",
+      "title": "AI 原生与应用网络安全",
+      "status": "结构",
+      "tags": [
+        "AI security",
+        "Agent security",
+        "DPU",
+        "WAF",
+        "Zero Trust"
+      ],
+      "related": [
+        "e-08c72842037ffdc6ddd2e117",
+        "e-f8a23a4c24b2069a2e5bdda8",
+        "n-intel",
+        "ai-infrastructure"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "研究对 AI Agent、云应用及网络交互的持续身份与权限控制、独立运行时安全、流量行为检测和安全自治。",
+      "entities": [],
+      "path": "nodes/sec-ai-native.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "id": "sec-connectivity",
+      "parent": "security",
+      "kind": "domain",
+      "title": "通信与连接安全",
+      "status": "结构",
+      "tags": [
+        "PQC",
+        "TLS",
+        "IPsec",
+        "Network security"
+      ],
+      "related": [
+        "e-01b1c0fbc69f68fb5e90d0d5",
+        "wireless",
+        "network"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "研究无线、光、IP/云网及跨组织/跨域通信连接中的密码迁移、协议安全、可信接入和互操作验证。",
+      "entities": [],
+      "path": "nodes/sec-connectivity.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "id": "sec-pqc",
+      "parent": "sec-connectivity",
+      "kind": "branch",
+      "title": "后量子密码与安全协议演进",
+      "status": "结构",
+      "tags": [
+        "PQC",
+        "ML-KEM",
+        "TLS",
+        "SEPP",
+        "IPsec"
+      ],
+      "related": [
+        "e-01b1c0fbc69f68fb5e90d0d5",
+        "w-arch"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "研究 PQC 混合密钥交换、密码敏捷、TLS/IPsec 等协议演进及通信网络跨组织链路迁移。",
+      "entities": [],
+      "path": "nodes/sec-pqc.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "id": "sec-runtime-defense",
+      "parent": "sec-ai-native",
+      "kind": "branch",
+      "title": "智能攻击面与运行时主动防护",
+      "status": "结构",
+      "tags": [
+        "Agent security",
+        "Runtime security",
+        "DPU",
+        "Autonomous WAF",
+        "Continuous access evaluation"
+      ],
+      "related": [
+        "e-08c72842037ffdc6ddd2e117",
+        "e-f8a23a4c24b2069a2e5bdda8",
+        "n-intel"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "研究运行时独立安全域、持续身份/风险控制、跨请求攻击面检测以及从告警到经过验证的主动防御闭环。",
+      "entities": [],
+      "path": "nodes/sec-runtime-defense.md",
+      "resolved_entities": [
+        {
+          "id": "tech-4774a711d6f45042",
+          "name": "Autonomous WAF",
+          "type": "technology",
+          "matched_aliases": [
+            "Autonomous WAF"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "id": "security",
+      "parent": "root",
+      "kind": "theme",
+      "title": "网络安全",
+      "status": "结构",
+      "tags": [
+        "Cybersecurity",
+        "PQC",
+        "Zero Trust",
+        "AI security"
+      ],
+      "related": [
+        "e-01b1c0fbc69f68fb5e90d0d5",
+        "e-08c72842037ffdc6ddd2e117",
+        "e-f8a23a4c24b2069a2e5bdda8",
+        "communication",
+        "ai-infrastructure"
+      ],
+      "source_key": "",
+      "source_url": "",
+      "source_type": "",
+      "event_date": "",
+      "checked_date": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "summary": "以可信连接、可验证的身份权限、密码与运行时隔离、网络攻击面防护及安全自治为核心的长期研究主题，覆盖通信、云和 AI 基础设施的交叉安全。",
+      "entities": [],
+      "path": "nodes/security.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "id": "w-ai-ran",
       "parent": "w-arch",
       "kind": "trend",
