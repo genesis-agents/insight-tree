@@ -3035,6 +3035,107 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-03-19",
+      "source_type": "云客户官方部署与合同披露",
+      "parent": "ai-facility-energy",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
+      "event_key": "google-data-center-demand-response-contract-20260319",
+      "checked_date": "2026-12-24",
+      "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
+      "summary": "Google 宣布已把总计 1 GW 的数据中心 Demand response 容量纳入美国多家电力公司的长期能源合同；其技术路径是限制或转移部分 ML 工作负载，在指定时段降低站点整体电力需求。",
+      "source_key": "url:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone",
+      "id": "e-2701672d804aadf91a348dae",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Google",
+        "Demand response",
+        "ML workloads",
+        "算电协同",
+        "电网柔性"
+      ],
+      "related": [
+        "ai-modular-power-cooling",
+        "n-wa"
+      ],
+      "entities": [
+        "org-google"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "签约需求响应容量",
+          "value": "1 GW",
+          "context": "Google 自报已纳入美国多家电力公司的长期合同；非实测或持续削峰容量。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "google",
+            "mention": "Google",
+            "canonical_id": "org-google",
+            "verification": "Google 官方博客以自身为主体描述已签定需求响应合同及其数据中心机器学习负荷调节机制。"
+          },
+          {
+            "key": "dr",
+            "mention": "Demand response",
+            "verification": "Google 原文 How it works 将需求响应定义为配合电网在特定时段限制或转移部分 ML 工作负载，所指是算力负荷响应而非普通机架电源。",
+            "candidate": {
+              "name": "Data center demand response",
+              "type": "concept",
+              "aliases": [
+                "Demand response"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "google",
+            "predicate": "uses",
+            "object": "dr",
+            "statement": "Google 数据中心具备限制或转移部分机器学习负载的需求响应能力。",
+            "boundary": "公司所披露的能力，只适用于一定站点和工作负载，非所有站点实测。",
+            "verification": "How it works 明确说明 Google 需求响应能力会限制或转移一部分 ML workloads 来降低电力需求。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Google 官方博文 How it works 段",
+              "predicate_reason": "原文明示主体采用需求响应机制调节负荷，属于已披露的实际运营能力，不是仅合作共现或计划。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 101,
+        "base_sha": "9b1f422308b64276db5f4d59c2b367b98b4146c1"
+      },
+      "path": "nodes/e-2701672d804aadf91a348dae.md",
+      "resolved_entities": [
+        {
+          "id": "org-google",
+          "name": "Google",
+          "type": "organization",
+          "matched_aliases": [
+            "Google"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -3655,6 +3756,155 @@
           "type": "concept",
           "matched_aliases": [
             "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-11-30",
+      "source_type": "运营商原始正式商用发布",
+      "parent": "n-fabric",
+      "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+      "event_key": "att-aws-interconnect-last-mile-ga-20261130",
+      "checked_date": "2026-12-24",
+      "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+      "summary": "AT&T 与 AWS 发布 AWS Interconnect – last mile 服务在 Northern Virginia 正式可用：专用企业至云接入，跨两个数据中心四条 active 连接，AWS/AT&T 门户按需开通，带宽 1–100 Gbps，AT&T 与 AWS 间默认 MACsec。",
+      "source_key": "url:https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+      "id": "e-82c1c76b43e420446caa5a47",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "AT&T",
+        "AWS",
+        "AWS Interconnect – last mile",
+        "MACsec",
+        "Cloud connectivity"
+      ],
+      "related": [
+        "n-autonomy",
+        "n-wa"
+      ],
+      "entities": [
+        "org-88a1a75812a05316",
+        "org-f745a15153c4dacf"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "带宽选项",
+          "value": "1–100 Gbps",
+          "context": "正式产品的可选带宽，非流量测试。"
+        },
+        {
+          "label": "可用性服务承诺",
+          "value": "99.99%",
+          "context": "公告 SLA，非实测。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "att",
+            "mention": "AT&T",
+            "canonical_id": "org-f745a15153c4dacf",
+            "verification": "AT&T 官方公告明确自身业务为企业站点到云的服务提供方，与 AWS 协作交付。"
+          },
+          {
+            "key": "aws",
+            "mention": "AWS",
+            "canonical_id": "org-88a1a75812a05316",
+            "verification": "原文将 Amazon Web Services 明确简称 AWS，提供云接入端及管理门户。"
+          },
+          {
+            "key": "lastmile",
+            "mention": "AWS Interconnect – last mile",
+            "verification": "AT&T 公告导语及标题将此名称用于已经在北弗吉尼亚正式可用的企业专用云接入产品。",
+            "candidate": {
+              "name": "AWS Interconnect – last mile with AT&T",
+              "type": "product",
+              "aliases": [
+                "AWS Interconnect – last mile"
+              ],
+              "distinct_from": {
+                "tech-dci": "DCI 是跨数据中心互联场景；此具体产品面向企业位置到云的专用末端接入与控制门户。"
+              }
+            }
+          },
+          {
+            "key": "macsec",
+            "mention": "MACsec",
+            "verification": "公告明确 MACsec encryption 在 AT&T 与 AWS 连接之间默认开启，是链路层加密机制，未声称端到端全面加密。",
+            "candidate": {
+              "name": "MACsec",
+              "type": "standard",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "att",
+            "predicate": "offers_service",
+            "object": "lastmile",
+            "statement": "AT&T 在北弗吉尼亚宣布正式提供与 AWS 合作的 Last Mile 专用接入。",
+            "boundary": "仅已发布区域，其他区域为计划；非实际客户使用证明。",
+            "verification": "公告首段明确 general availability 及服务提供方，证明产品正式可用而非仅规划。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "product",
+              "mode": "publication",
+              "source_locator": "AT&T 公告导语及 At-a-glance",
+              "predicate_reason": "这是运营商提供商业服务的事实，不等于独立研发、采用或单纯发布软件，需要服务提供谓词。"
+            }
+          },
+          {
+            "subject": "lastmile",
+            "predicate": "uses",
+            "object": "macsec",
+            "statement": "宣布可用的 Last Mile 服务在 AT&T 与 AWS 链段默认启用 MACsec。",
+            "boundary": "加密仅限公告所指 AT&T 到 AWS 连接，不承诺端到端全路径。",
+            "verification": "What's new 中 Security 段明确 private connections include MACsec encryption on by default between AT&T and AWS。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "standard",
+              "mode": "documented_operation",
+              "source_locator": "What's new — Security",
+              "predicate_reason": "原文明确已经可用服务采用这一标准机制保护指定链段，非计划或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 101,
+        "base_sha": "9b1f422308b64276db5f4d59c2b367b98b4146c1"
+      },
+      "path": "nodes/e-82c1c76b43e420446caa5a47.md",
+      "resolved_entities": [
+        {
+          "id": "org-88a1a75812a05316",
+          "name": "Amazon Web Services",
+          "type": "organization",
+          "matched_aliases": [
+            "AWS"
+          ]
+        },
+        {
+          "id": "org-f745a15153c4dacf",
+          "name": "AT&T",
+          "type": "organization",
+          "matched_aliases": [
+            "AT&T"
           ]
         }
       ],
@@ -5249,6 +5499,174 @@
       },
       "path": "nodes/e-b91cdd64878bf7f0f5f8a5fe.md",
       "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-09-15",
+      "source_type": "设备商官方技术演示披露",
+      "parent": "ai-facility-energy",
+      "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+      "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
+      "checked_date": "2026-12-24",
+      "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
+      "summary": "NVIDIA 披露 Emerald AI 与 NVIDIA 在 Silicon Valley Power 柔性负荷并网项目演示自动降载，响应数百次电网需求信号并保护 AI 工作负载表现；Emerald AI 计划将 NVIDIA DSX Flex 用于 Conductor 电网响应式功率管理软件。",
+      "source_key": "url:https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories",
+      "id": "e-c1af66c1f7bd0b4860e67fb8",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NVIDIA",
+        "Emerald AI",
+        "Silicon Valley Power",
+        "DSX Flex",
+        "Conductor",
+        "Demand response",
+        "算电协同"
+      ],
+      "related": [
+        "ai-modular-power-cooling",
+        "n-wa"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "演示响应信号",
+          "value": "数百次",
+          "context": "NVIDIA 厂商自述；未提供完整事件、功率、响应时长或独立测量。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "canonical_id": "org-nvidia",
+            "verification": "NVIDIA 官方峰会博文明确其与 Emerald AI 参与柔性负荷演示，并披露 DSX Flex 规划。"
+          },
+          {
+            "key": "emerald",
+            "mention": "Emerald AI",
+            "verification": "峰会博文明确 Emerald AI 是与 NVIDIA、Silicon Valley Power 演示自动负荷降低的合作机构，亦为 Conductor 软件提供方。",
+            "candidate": {
+              "name": "Emerald AI",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "svp",
+            "mention": "Silicon Valley Power",
+            "verification": "NVIDIA 原文说明 Silicon Valley Power 是运营柔性负荷并网项目、发出电网需求信号的电力机构。",
+            "candidate": {
+              "name": "Silicon Valley Power",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dsx",
+            "mention": "DSX Flex",
+            "verification": "NVIDIA 原文将 DSX Flex 描述为接收网侧信号并按预设工作负载优先级执行能耗动作的协调机制。",
+            "candidate": {
+              "name": "NVIDIA DSX Flex",
+              "type": "technology",
+              "aliases": [
+                "DSX Flex"
+              ],
+              "distinct_from": {
+                "project-nvidia-dynamo": "NVIDIA Dynamo 是分离推理/请求与状态调度运行时；DSX Flex 是电网感知的功率编排机制，约束与控制层次不同。"
+              }
+            }
+          },
+          {
+            "key": "conductor",
+            "mention": "Conductor",
+            "verification": "NVIDIA 博文称 Conductor 为 Emerald AI 网侧响应式功率管理软件，并明确计划采用 DSX Flex，而非已经部署的集成。",
+            "candidate": {
+              "name": "Emerald AI Conductor",
+              "type": "product",
+              "aliases": [
+                "Conductor"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dr",
+            "mention": "Demand response",
+            "verification": "NVIDIA 博文将 demand-response events 描述为 DSX Flex 能接收的电网信号类别，并在柔性负荷演示中描述自动减载。",
+            "candidate": {
+              "name": "Data center demand response",
+              "type": "concept",
+              "aliases": [
+                "Demand response"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "emerald",
+            "predicate": "uses",
+            "object": "dr",
+            "statement": "Emerald AI 在 Silicon Valley Power 柔性负荷项目演示响应电网需求信号自动降载。",
+            "boundary": "限 NVIDIA 所述演示；不据此声称 DSX Flex 已投入商业生产。",
+            "verification": "原文明确 Emerald AI 与 NVIDIA 演示自动降载并响应数百次 grid demand signals。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "AI Factory Flexible-Load Program 段",
+              "predicate_reason": "原文说明演示直接利用需求响应机制调节负载；不是单纯计划或已集成 DSX Flex 的事实。"
+            }
+          },
+          {
+            "subject": "conductor",
+            "predicate": "plans_to_use",
+            "object": "dsx",
+            "statement": "Emerald AI 计划在 Conductor 软件使用 DSX Flex。",
+            "boundary": "原文 planning to use，不能作为已采用或已生产的关系。",
+            "verification": "原文明确 Emerald AI is planning to use NVIDIA DSX Flex for its Conductor grid-responsive power management software。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "technical_mechanism",
+              "mode": "planned",
+              "source_locator": "AI Factory Flexible-Load Program 第三段",
+              "predicate_reason": "原文只确认规划集成，没有明确实际采用；现有 uses 不适用，需审核计划采用谓词。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 101,
+        "base_sha": "9b1f422308b64276db5f4d59c2b367b98b4146c1"
+      },
+      "path": "nodes/e-c1af66c1f7bd0b4860e67fb8.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -13203,10 +13621,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 16,
+        "pending": 19,
         "closed": 7,
-        "entity_candidates": 12,
-        "relation_candidates": 25,
+        "entity_candidates": 20,
+        "relation_candidates": 30,
         "trend_candidates": 4
       },
       "items": [
@@ -13504,6 +13922,48 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-2701672d804aadf91a348dae",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "dr",
+              "mention": "Demand response",
+              "verification": "Google 原文 How it works 将需求响应定义为配合电网在特定时段限制或转移部分 ML 工作负载，所指是算力负荷响应而非普通机架电源。",
+              "candidate": {
+                "name": "Data center demand response",
+                "type": "concept",
+                "aliases": [
+                  "Demand response"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "google",
+              "predicate": "uses",
+              "object": "dr",
+              "statement": "Google 数据中心具备限制或转移部分机器学习负载的需求响应能力。",
+              "boundary": "公司所披露的能力，只适用于一定站点和工作负载，非所有站点实测。",
+              "verification": "How it works 明确说明 Google 需求响应能力会限制或转移一部分 ML workloads 来降低电力需求。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Google 官方博文 How it works 段",
+                "predicate_reason": "原文明示主体采用需求响应机制调节负荷，属于已披露的实际运营能力，不是仅合作共现或计划。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-google",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-2c4e012764d1e285c9a96ef9",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -13538,6 +13998,80 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-82c1c76b43e420446caa5a47",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lastmile",
+              "mention": "AWS Interconnect – last mile",
+              "verification": "AT&T 公告导语及标题将此名称用于已经在北弗吉尼亚正式可用的企业专用云接入产品。",
+              "candidate": {
+                "name": "AWS Interconnect – last mile with AT&T",
+                "type": "product",
+                "aliases": [
+                  "AWS Interconnect – last mile"
+                ],
+                "distinct_from": {
+                  "tech-dci": "DCI 是跨数据中心互联场景；此具体产品面向企业位置到云的专用末端接入与控制门户。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "macsec",
+              "mention": "MACsec",
+              "verification": "公告明确 MACsec encryption 在 AT&T 与 AWS 连接之间默认开启，是链路层加密机制，未声称端到端全面加密。",
+              "candidate": {
+                "name": "MACsec",
+                "type": "standard",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "att",
+              "predicate": "offers_service",
+              "object": "lastmile",
+              "statement": "AT&T 在北弗吉尼亚宣布正式提供与 AWS 合作的 Last Mile 专用接入。",
+              "boundary": "仅已发布区域，其他区域为计划；非实际客户使用证明。",
+              "verification": "公告首段明确 general availability 及服务提供方，证明产品正式可用而非仅规划。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "product",
+                "mode": "publication",
+                "source_locator": "AT&T 公告导语及 At-a-glance",
+                "predicate_reason": "这是运营商提供商业服务的事实，不等于独立研发、采用或单纯发布软件，需要服务提供谓词。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-f745a15153c4dacf",
+              "object_id": null
+            },
+            {
+              "subject": "lastmile",
+              "predicate": "uses",
+              "object": "macsec",
+              "statement": "宣布可用的 Last Mile 服务在 AT&T 与 AWS 链段默认启用 MACsec。",
+              "boundary": "加密仅限公告所指 AT&T 到 AWS 连接，不承诺端到端全路径。",
+              "verification": "What's new 中 Security 段明确 private connections include MACsec encryption on by default between AT&T and AWS。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "standard",
+                "mode": "documented_operation",
+                "source_locator": "What's new — Security",
+                "predicate_reason": "原文明确已经可用服务采用这一标准机制保护指定链段，非计划或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-82cf11057499e945d3a85823",
@@ -13804,6 +14338,120 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-c1af66c1f7bd0b4860e67fb8",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "emerald",
+              "mention": "Emerald AI",
+              "verification": "峰会博文明确 Emerald AI 是与 NVIDIA、Silicon Valley Power 演示自动负荷降低的合作机构，亦为 Conductor 软件提供方。",
+              "candidate": {
+                "name": "Emerald AI",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "svp",
+              "mention": "Silicon Valley Power",
+              "verification": "NVIDIA 原文说明 Silicon Valley Power 是运营柔性负荷并网项目、发出电网需求信号的电力机构。",
+              "candidate": {
+                "name": "Silicon Valley Power",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "dsx",
+              "mention": "DSX Flex",
+              "verification": "NVIDIA 原文将 DSX Flex 描述为接收网侧信号并按预设工作负载优先级执行能耗动作的协调机制。",
+              "candidate": {
+                "name": "NVIDIA DSX Flex",
+                "type": "technology",
+                "aliases": [
+                  "DSX Flex"
+                ],
+                "distinct_from": {
+                  "project-nvidia-dynamo": "NVIDIA Dynamo 是分离推理/请求与状态调度运行时；DSX Flex 是电网感知的功率编排机制，约束与控制层次不同。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "conductor",
+              "mention": "Conductor",
+              "verification": "NVIDIA 博文称 Conductor 为 Emerald AI 网侧响应式功率管理软件，并明确计划采用 DSX Flex，而非已经部署的集成。",
+              "candidate": {
+                "name": "Emerald AI Conductor",
+                "type": "product",
+                "aliases": [
+                  "Conductor"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "dr",
+              "mention": "Demand response",
+              "verification": "NVIDIA 博文将 demand-response events 描述为 DSX Flex 能接收的电网信号类别，并在柔性负荷演示中描述自动减载。",
+              "candidate": {
+                "name": "Data center demand response",
+                "type": "concept",
+                "aliases": [
+                  "Demand response"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "emerald",
+              "predicate": "uses",
+              "object": "dr",
+              "statement": "Emerald AI 在 Silicon Valley Power 柔性负荷项目演示响应电网需求信号自动降载。",
+              "boundary": "限 NVIDIA 所述演示；不据此声称 DSX Flex 已投入商业生产。",
+              "verification": "原文明确 Emerald AI 与 NVIDIA 演示自动降载并响应数百次 grid demand signals。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "AI Factory Flexible-Load Program 段",
+                "predicate_reason": "原文说明演示直接利用需求响应机制调节负载；不是单纯计划或已集成 DSX Flex 的事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "conductor",
+              "predicate": "plans_to_use",
+              "object": "dsx",
+              "statement": "Emerald AI 计划在 Conductor 软件使用 DSX Flex。",
+              "boundary": "原文 planning to use，不能作为已采用或已生产的关系。",
+              "verification": "原文明确 Emerald AI is planning to use NVIDIA DSX Flex for its Conductor grid-responsive power management software。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "technical_mechanism",
+                "mode": "planned",
+                "source_locator": "AI Factory Flexible-Load Program 第三段",
+                "predicate_reason": "原文只确认规划集成，没有明确实际采用；现有 uses 不适用，需审核计划采用谓词。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-cbc79a76e59a7b23b78caae3",
@@ -14222,7 +14870,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 46,
+      "verified_evidence": 49,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
@@ -14552,6 +15200,64 @@
         "state": "review_existing"
       },
       {
+        "id": "n-wa",
+        "title": "跨集群与跨地域 AI 网络",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-82c1c76b43e420446caa5a47",
+            "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+            "source_type": "运营商原始正式商用发布",
+            "event_date": "2026-11-30",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c1af66c1f7bd0b4860e67fb8",
+            "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+            "source_type": "设备商官方技术演示披露",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2701672d804aadf91a348dae",
+            "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
+            "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
+            "source_type": "云客户官方部署与合同披露",
+            "event_date": "2026-03-19",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "related_verified_events": 5,
@@ -14754,6 +15460,44 @@
         "state": "review_existing"
       },
       {
+        "id": "n-autonomy",
+        "title": "自治网络与网络智能体",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-f0c5cf8eec70d71e4d2c0183",
+            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+            "source_url": "https://arxiv.org/abs/2612.36263",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-08c72842037ffdc6ddd2e117",
+            "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
+            "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-82c1c76b43e420446caa5a47",
+            "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+            "source_type": "运营商原始正式商用发布",
+            "event_date": "2026-11-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv5",
         "title": "跨地域 / 跨云 KV 分发",
         "related_verified_events": 3,
@@ -14868,34 +15612,6 @@
         "state": "review_existing"
       },
       {
-        "id": "n-autonomy",
-        "title": "自治网络与网络智能体",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-f0c5cf8eec70d71e4d2c0183",
-            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
-            "source_url": "https://arxiv.org/abs/2612.36263",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-08c72842037ffdc6ddd2e117",
-            "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
-            "source_url": "https://blog.cloudflare.com/autonomous-waf/",
-            "source_type": "厂商官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
         "id": "n-test",
         "title": "网络仿真与自主实验闭环",
         "related_verified_events": 2,
@@ -14916,34 +15632,6 @@
             "source_url": "https://arxiv.org/abs/2612.36263",
             "source_type": "原始研究论文预印本（arXiv v1）",
             "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-wa",
-        "title": "跨集群与跨地域 AI 网络",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-21aa1cbcea3487ebf8063488",
-            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
-            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
-            "source_type": "运营商官方产品发布公告",
-            "event_date": "2026-12-04",
             "reasons": [
               "related"
             ]
@@ -15264,6 +15952,18 @@
       "version": 1,
       "events": [
         {
+          "id": "evt-0866c2d737c450748b4786903c8e2c6d",
+          "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
+          "evidence_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
+          "event_date": "2026-09-15",
+          "date_precision": "day",
+          "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+          "source_type": "设备商官方技术演示披露",
+          "checked_date": "2026-12-24",
+          "parent": "ai-facility-energy"
+        },
+        {
           "id": "evt-0fd90f0129de183705381858c6a40807",
           "event_key": "intel-gpu-d270-qwen4-inference-20261223",
           "evidence_id": "e-d541cd30592eaed7e483cabd",
@@ -15382,6 +16082,18 @@
           "source_type": "企业官方技术文档",
           "checked_date": "2026-12-22",
           "parent": "n-kv2"
+        },
+        {
+          "id": "evt-41102be43040f8d40a3894f1e77d5d61",
+          "event_key": "att-aws-interconnect-last-mile-ga-20261130",
+          "evidence_id": "e-82c1c76b43e420446caa5a47",
+          "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+          "event_date": "2026-11-30",
+          "date_precision": "day",
+          "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+          "source_type": "运营商原始正式商用发布",
+          "checked_date": "2026-12-24",
+          "parent": "n-fabric"
         },
         {
           "id": "evt-4190491bbe54769c0db24b349e98db45",
@@ -15514,6 +16226,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "w-test"
+        },
+        {
+          "id": "evt-999b83c2fd3244e696b3e045799f3576",
+          "event_key": "google-data-center-demand-response-contract-20260319",
+          "evidence_id": "e-2701672d804aadf91a348dae",
+          "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
+          "event_date": "2026-03-19",
+          "date_precision": "day",
+          "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
+          "source_type": "云客户官方部署与合同披露",
+          "checked_date": "2026-12-24",
+          "parent": "ai-facility-energy"
         },
         {
           "id": "evt-9dbd0b20283b236da20b207fc5001c9d",
@@ -17344,9 +18068,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-33236b545a15c572fc4aabc00d2013ef",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2701672d804aadf91a348dae",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-51653d8add1ad3708a139eeea05af5e5",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c1af66c1f7bd0b4860e67fb8",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -17387,6 +18127,14 @@
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-94d8e7a5cd2201c432bf66bdc8b6f972",
+          "kind": "semantic_enrichment",
+          "target_id": "e-82c1c76b43e420446caa5a47",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -17651,7 +18399,8 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-f0c5cf8eec70d71e4d2c0183",
-            "e-08c72842037ffdc6ddd2e117"
+            "e-08c72842037ffdc6ddd2e117",
+            "e-82c1c76b43e420446caa5a47"
           ]
         },
         {
@@ -17766,7 +18515,10 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
-            "e-21aa1cbcea3487ebf8063488"
+            "e-21aa1cbcea3487ebf8063488",
+            "e-82c1c76b43e420446caa5a47",
+            "e-c1af66c1f7bd0b4860e67fb8",
+            "e-2701672d804aadf91a348dae"
           ]
         },
         {
@@ -18035,15 +18787,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 46,
+        "events": 49,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 87,
+        "tasks": 90,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "d308479356609814c02dcea3930fa8be305cae363211bd1da65c09662860b60f"
+      "snapshot": "cd52814a920f93d7c25dd34ec245d79688f1dbea84e66b4fc9abf31145d178ce"
     }
   }
 }
