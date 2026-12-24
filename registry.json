@@ -3160,6 +3160,321 @@
       "entity_issues": []
     },
     {
+      "parent": "n-test",
+      "event_date": "2026-12-23",
+      "event_key": "rtc-speed-test-arxiv-2612.38957-v1",
+      "summary": "University of Colorado Boulder 与 Princeton University 研究者发表 RTC Speed Test：采用 Google Congestion Control（GCC）闭环生成类视频 UDP 流量，离线调用 libwebrtc 播放时序逻辑估计卡顿；在 CAIDA Ark、LEOScope 等测点采集固定宽带、蜂窝与 Starlink（LEO）会话，与 Chromium 中 WebRTC 视频呼叫对照。共分析 45,993 个会话；在样本中蜂窝与 Starlink 分别有 46.5% 和 31.2% 会话至少出现一种质量退化信号。",
+      "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+      "checked_date": "2026-12-24",
+      "source_url": "https://arxiv.org/abs/2612.38957",
+      "source_type": "原始学术预印本",
+      "source_key": "doi:10.48550/arxiv.2612.38957",
+      "id": "e-8d92b7118b3ae223af5f8ab6",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "RTC Speed Test",
+        "WebRTC",
+        "GCC",
+        "网络实验",
+        "接入网测量",
+        "QoE"
+      ],
+      "related": [
+        "e-f0c5cf8eec70d71e4d2c0183",
+        "e-f99137abcc898b894d4d0e46",
+        "w-test"
+      ],
+      "entities": [
+        "concept-703edac1f043ea06",
+        "org-google"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "visual": {
+        "layout": "flow",
+        "title": "从包级闭环到实时体验",
+        "caption": "依据原论文图3及 §4.1–4.2 的机制归纳；非测量拓扑截图。",
+        "items": [
+          {
+            "title": "合成视频流量",
+            "description": "发送合成 UDP 数据帧，由 GCC 根据接收端反馈调整速率。"
+          },
+          {
+            "title": "接入路径",
+            "description": "测点往返运行单向测试，记录丢包、到达时刻和重传。"
+          },
+          {
+            "title": "离线播放时序",
+            "description": "重放到 libwebrtc 接收端缓冲逻辑，估计时延、帧率及卡顿。"
+          },
+          {
+            "title": "体验指标",
+            "description": "与 Chromium 视频呼叫对照，分析实际接入路径样本的退化信号。"
+          }
+        ]
+      },
+      "metrics": [
+        {
+          "label": "有效会话",
+          "value": "45,993",
+          "context": "原始 46,481 次测试，排除 488 次；§5–6。"
+        },
+        {
+          "label": "测点",
+          "value": "55",
+          "context": "46 固定宽带、4 蜂窝、5 Starlink；§5。"
+        },
+        {
+          "label": "总体至少一种退化信号",
+          "value": "8.4%",
+          "context": "全部有效试验样本；非全球总体比例；§6.1。"
+        },
+        {
+          "label": "蜂窝 / Starlink 样本退化",
+          "value": "46.5% / 31.2%",
+          "context": "各自有效会话至少一种退化信号；样本不代表全球接入质量；§6.2。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ucb",
+            "mention": "University of Colorado Boulder",
+            "candidate": {
+              "name": "University of Colorado Boulder",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "预印本首页研究者署名明确列出 University of Colorado Boulder；不是已有 UC Berkeley 或 University of British Columbia。"
+          },
+          {
+            "key": "princeton",
+            "mention": "Princeton University",
+            "candidate": {
+              "name": "Princeton University",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "预印本首页列出 Princeton University 为署名机构之一，不表示独家权属。"
+          },
+          {
+            "key": "rtc",
+            "mention": "RTC Speed Test",
+            "candidate": {
+              "name": "RTC Speed Test",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原论文摘要和 §4 明确定义新型实时通信质量测量研究工具，而非接入网或商用测速服务。"
+          },
+          {
+            "key": "gcc",
+            "mention": "Google Congestion Control",
+            "candidate": {
+              "name": "Google Congestion Control",
+              "type": "technology",
+              "aliases": [
+                "GCC"
+              ],
+              "distinct_from": {}
+            },
+            "verification": "原文 §2 与 §4.1.2 将 GCC 定义为 WebRTC 默认的拥塞控制算法，而不是 Google 组织本身。"
+          },
+          {
+            "key": "lib",
+            "mention": "libwebrtc",
+            "candidate": {
+              "name": "libwebrtc",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §4.2 说明用 WebRTC Native Code 库的接收端代码重放包记录，软件实现与 WebRTC 技术区别。"
+          },
+          {
+            "key": "webrtc",
+            "mention": "WebRTC",
+            "candidate": {
+              "name": "WebRTC",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §4.3 描述用 Chromium 内 WebRTC 实现对照，WebRTC 为实时通信技术，不是单一软件库。"
+          },
+          {
+            "key": "ark",
+            "mention": "CAIDA Ark",
+            "candidate": {
+              "name": "CAIDA Ark",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §5 明确使用 CAIDA Ark 分布式网络测量测点，非接入服务提供者。"
+          },
+          {
+            "key": "leoscope",
+            "mention": "LEOScope",
+            "candidate": {
+              "name": "LEOScope",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §5 明确使用 LEOScope 的 Starlink 测量终端，属于测量平台而非卫星运营商。"
+          },
+          {
+            "key": "starlink",
+            "mention": "Starlink",
+            "candidate": {
+              "name": "Starlink",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §5–6 使用 Starlink 卫星宽带接入作为测量类别，实体在此指服务而非公司或星座运营合同。"
+          },
+          {
+            "key": "chromium",
+            "mention": "Chromium",
+            "candidate": {
+              "name": "Chromium",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            },
+            "verification": "原文 §4.3 明确以 Chromium v155 的 WebRTC 视频呼叫作为对照实现，不是 WebRTC 协议本身。"
+          },
+          {
+            "key": "google",
+            "mention": "Google",
+            "canonical_id": "org-google",
+            "verification": "原文提及算法名 Google Congestion Control 中的 Google，不构成 Google 参与本研究、合作或拥有本工具的证据。"
+          },
+          {
+            "key": "leo",
+            "mention": "LEO",
+            "canonical_id": "concept-703edac1f043ea06",
+            "verification": "原文 §6 将 LEO 卫星接入与蜂窝接入分开讨论，指 Low Earth Orbit 的接入环境。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ucb",
+            "predicate": "participates_in_development",
+            "object": "rtc",
+            "statement": "University of Colorado Boulder 所属研究者参与 RTC Speed Test 研究原型的开发。",
+            "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
+            "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+            "semantics": {
+              "subject_role": "research_contributor",
+              "object_role": "research_artifact",
+              "mode": "research_prototype",
+              "source_locator": "首页署名机构、摘要、§4 测试工具设计",
+              "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
+            }
+          },
+          {
+            "subject": "princeton",
+            "predicate": "participates_in_development",
+            "object": "rtc",
+            "statement": "Princeton University 所属研究者参与 RTC Speed Test 研究原型的开发。",
+            "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
+            "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+            "semantics": {
+              "subject_role": "research_contributor",
+              "object_role": "research_artifact",
+              "mode": "research_prototype",
+              "source_locator": "首页署名机构、摘要、§4 测试工具设计",
+              "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
+            }
+          },
+          {
+            "subject": "rtc",
+            "predicate": "uses",
+            "object": "gcc",
+            "statement": "RTC Speed Test 实现 GCC 拥塞控制逻辑，使合成视频流量速率由接收端反馈调节。",
+            "boundary": "研究工具简化 UDP 反馈协议，不等价完整 WebRTC 商用栈。",
+            "verification": "独立阅读原论文§4.1.2 Congestion Control and Traffic Generation，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "research_prototype",
+              "source_locator": "§4.1.2 Congestion Control and Traffic Generation",
+              "predicate_reason": "明确采用拥塞控制算法作为发送端技术手段，不是硬件运行平台、测试对象或研发参与。"
+            }
+          },
+          {
+            "subject": "rtc",
+            "predicate": "uses",
+            "object": "lib",
+            "statement": "RTC Speed Test 对采集包记录离线调用 libwebrtc 的接收端抖动缓冲代码估计播放时序。",
+            "boundary": "仅离线接收逻辑，无实际解码，非整个实时视频栈。",
+            "verification": "独立阅读原论文§4.2 Deriving QoE Metrics，图3，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "research_prototype",
+              "source_locator": "§4.2 Deriving QoE Metrics，图3",
+              "predicate_reason": "把 libwebrtc 接收端代码作为离线分析软件手段；不是软硬件运行平台，也不是机构关系。"
+            }
+          },
+          {
+            "subject": "rtc",
+            "predicate": "evaluates",
+            "object": "starlink",
+            "statement": "RTC Speed Test 在 Starlink 接入路径上测量实时通信性能退化。",
+            "boundary": "限 5 个 Starlink 测点，不能推断整个服务总体质量。",
+            "verification": "独立阅读原论文§5 部署与 §6.4 卫星网络性能，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+            "semantics": {
+              "subject_role": "research_artifact",
+              "object_role": "evaluation_target",
+              "mode": "experiment",
+              "source_locator": "§5 部署与 §6.4 卫星网络性能",
+              "predicate_reason": "该服务是明确测量对象而非工具采用的技术手段；现有 uses 不适用，保留新谓词评审。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 73,
+        "base_sha": "ca6651dbbe8333882b298402ec70d5e7f30605a7"
+      },
+      "path": "nodes/e-8d92b7118b3ae223af5f8ab6.md",
+      "resolved_entities": [
+        {
+          "id": "concept-703edac1f043ea06",
+          "name": "Low Earth Orbit",
+          "type": "concept",
+          "matched_aliases": [
+            "LEO"
+          ]
+        },
+        {
+          "id": "org-google",
+          "name": "Google",
+          "type": "organization",
+          "matched_aliases": [
+            "Google"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
       "source_type": "厂商官方技术博客",
       "summary": "Cloudflare 2026-12-23 官方博客称，其 Workers AI 把分词、视觉编码、预填充与解码拆为独立可扩缩服务（TEPD 分离），先在 DeepSeek-V4.1-Flash-1214 部署上线：生产流量切换后 p95 首 token 延迟下降 51.9%（10.31 秒降至 4.96 秒），提示词吞吐提升 24.2%，预填充队列 p99 等待减半；分词服务纯 CPU 运行，四个单 GPU 编码副本支撑整个生产部署，分词与编码服务基于 vLLM 入口，KV 缓存经 Mooncake 跨 pod 共享，并以 KV 缓存感知路由跳过已缓存前缀的重复图像编码。",
@@ -10113,10 +10428,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 27,
-        "pending": 9,
+        "pending": 10,
         "closed": 2,
-        "entity_candidates": 1,
-        "relation_candidates": 12,
+        "entity_candidates": 11,
+        "relation_candidates": 17,
         "trend_candidates": 1
       },
       "items": [
@@ -10265,6 +10580,228 @@
               "state": "precision_review",
               "subject_id": "org-dfea28ea0ac3566c",
               "object_id": "tech-ualink"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-8d92b7118b3ae223af5f8ab6",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ucb",
+              "mention": "University of Colorado Boulder",
+              "candidate": {
+                "name": "University of Colorado Boulder",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "预印本首页研究者署名明确列出 University of Colorado Boulder；不是已有 UC Berkeley 或 University of British Columbia。",
+              "state": "entity_review"
+            },
+            {
+              "key": "princeton",
+              "mention": "Princeton University",
+              "candidate": {
+                "name": "Princeton University",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "预印本首页列出 Princeton University 为署名机构之一，不表示独家权属。",
+              "state": "entity_review"
+            },
+            {
+              "key": "rtc",
+              "mention": "RTC Speed Test",
+              "candidate": {
+                "name": "RTC Speed Test",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原论文摘要和 §4 明确定义新型实时通信质量测量研究工具，而非接入网或商用测速服务。",
+              "state": "entity_review"
+            },
+            {
+              "key": "gcc",
+              "mention": "Google Congestion Control",
+              "candidate": {
+                "name": "Google Congestion Control",
+                "type": "technology",
+                "aliases": [
+                  "GCC"
+                ],
+                "distinct_from": {}
+              },
+              "verification": "原文 §2 与 §4.1.2 将 GCC 定义为 WebRTC 默认的拥塞控制算法，而不是 Google 组织本身。",
+              "state": "entity_review"
+            },
+            {
+              "key": "lib",
+              "mention": "libwebrtc",
+              "candidate": {
+                "name": "libwebrtc",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §4.2 说明用 WebRTC Native Code 库的接收端代码重放包记录，软件实现与 WebRTC 技术区别。",
+              "state": "entity_review"
+            },
+            {
+              "key": "webrtc",
+              "mention": "WebRTC",
+              "candidate": {
+                "name": "WebRTC",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §4.3 描述用 Chromium 内 WebRTC 实现对照，WebRTC 为实时通信技术，不是单一软件库。",
+              "state": "entity_review"
+            },
+            {
+              "key": "ark",
+              "mention": "CAIDA Ark",
+              "candidate": {
+                "name": "CAIDA Ark",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §5 明确使用 CAIDA Ark 分布式网络测量测点，非接入服务提供者。",
+              "state": "entity_review"
+            },
+            {
+              "key": "leoscope",
+              "mention": "LEOScope",
+              "candidate": {
+                "name": "LEOScope",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §5 明确使用 LEOScope 的 Starlink 测量终端，属于测量平台而非卫星运营商。",
+              "state": "entity_review"
+            },
+            {
+              "key": "starlink",
+              "mention": "Starlink",
+              "candidate": {
+                "name": "Starlink",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §5–6 使用 Starlink 卫星宽带接入作为测量类别，实体在此指服务而非公司或星座运营合同。",
+              "state": "entity_review"
+            },
+            {
+              "key": "chromium",
+              "mention": "Chromium",
+              "candidate": {
+                "name": "Chromium",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "verification": "原文 §4.3 明确以 Chromium v155 的 WebRTC 视频呼叫作为对照实现，不是 WebRTC 协议本身。",
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ucb",
+              "predicate": "participates_in_development",
+              "object": "rtc",
+              "statement": "University of Colorado Boulder 所属研究者参与 RTC Speed Test 研究原型的开发。",
+              "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
+              "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+              "semantics": {
+                "subject_role": "research_contributor",
+                "object_role": "research_artifact",
+                "mode": "research_prototype",
+                "source_locator": "首页署名机构、摘要、§4 测试工具设计",
+                "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "princeton",
+              "predicate": "participates_in_development",
+              "object": "rtc",
+              "statement": "Princeton University 所属研究者参与 RTC Speed Test 研究原型的开发。",
+              "boundary": "限论文署名及研究贡献，不指机构独家研发或所有权。",
+              "verification": "独立阅读原论文首页署名机构、摘要、§4 测试工具设计，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+              "semantics": {
+                "subject_role": "research_contributor",
+                "object_role": "research_artifact",
+                "mode": "research_prototype",
+                "source_locator": "首页署名机构、摘要、§4 测试工具设计",
+                "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "rtc",
+              "predicate": "uses",
+              "object": "gcc",
+              "statement": "RTC Speed Test 实现 GCC 拥塞控制逻辑，使合成视频流量速率由接收端反馈调节。",
+              "boundary": "研究工具简化 UDP 反馈协议，不等价完整 WebRTC 商用栈。",
+              "verification": "独立阅读原论文§4.1.2 Congestion Control and Traffic Generation，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "research_prototype",
+                "source_locator": "§4.1.2 Congestion Control and Traffic Generation",
+                "predicate_reason": "明确采用拥塞控制算法作为发送端技术手段，不是硬件运行平台、测试对象或研发参与。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "rtc",
+              "predicate": "uses",
+              "object": "lib",
+              "statement": "RTC Speed Test 对采集包记录离线调用 libwebrtc 的接收端抖动缓冲代码估计播放时序。",
+              "boundary": "仅离线接收逻辑，无实际解码，非整个实时视频栈。",
+              "verification": "独立阅读原论文§4.2 Deriving QoE Metrics，图3，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "research_prototype",
+                "source_locator": "§4.2 Deriving QoE Metrics，图3",
+                "predicate_reason": "把 libwebrtc 接收端代码作为离线分析软件手段；不是软硬件运行平台，也不是机构关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "rtc",
+              "predicate": "evaluates",
+              "object": "starlink",
+              "statement": "RTC Speed Test 在 Starlink 接入路径上测量实时通信性能退化。",
+              "boundary": "限 5 个 Starlink 测点，不能推断整个服务总体质量。",
+              "verification": "独立阅读原论文§5 部署与 §6.4 卫星网络性能，核对具体主体、角色、机制与实验范围；不把共现提升为事实。",
+              "semantics": {
+                "subject_role": "research_artifact",
+                "object_role": "evaluation_target",
+                "mode": "experiment",
+                "source_locator": "§5 部署与 §6.4 卫星网络性能",
+                "predicate_reason": "该服务是明确测量对象而非工具采用的技术手段；现有 uses 不适用，保留新谓词评审。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -10623,7 +11160,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 38,
+      "verified_evidence": 39,
       "evidence_with_relations": 25,
       "entities_with_relations": 55,
       "trends_with_related_evidence_pending_review": 23,
@@ -11085,6 +11622,44 @@
         "state": "review_existing"
       },
       {
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "source_type": "原始学术预印本",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-autonomy",
         "title": "自治网络与网络智能体",
         "related_verified_events": 2,
@@ -11133,6 +11708,34 @@
             "source_url": "https://patents.google.com/patent/US20260228135A1/en",
             "source_type": "公开专利申请文本",
             "event_date": "2026-08-06",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-test",
+        "title": "网络仿真与自主实验闭环",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "source_type": "原始学术预印本",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-f0c5cf8eec70d71e4d2c0183",
+            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
+            "source_url": "https://arxiv.org/abs/2612.36263",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
             "reasons": [
               "related"
             ]
@@ -11247,52 +11850,6 @@
             "event_date": "2026-12-21",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-test",
-        "title": "无线自主测试床与数字孪生",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-test",
-        "title": "网络仿真与自主实验闭环",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-f0c5cf8eec70d71e4d2c0183",
-            "title": "加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度",
-            "source_url": "https://arxiv.org/abs/2612.36263",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -11821,6 +12378,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-23",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-c63bea2e767bea9b2456a60f46f14565",
+          "event_key": "rtc-speed-test-arxiv-2612.38957-v1",
+          "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
+          "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.38957",
+          "source_type": "原始学术预印本",
+          "checked_date": "2026-12-24",
+          "parent": "n-test"
         },
         {
           "id": "evt-d206384c03f448c1d76d2e424654ff98",
@@ -13275,6 +13844,14 @@
           ]
         },
         {
+          "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8d92b7118b3ae223af5f8ab6",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -13569,6 +14146,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-8d92b7118b3ae223af5f8ab6",
             "e-f99137abcc898b894d4d0e46",
             "e-3b766ca0beec4ed8ae84bbac"
           ]
@@ -13650,6 +14228,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-8d92b7118b3ae223af5f8ab6",
             "e-f0c5cf8eec70d71e4d2c0183"
           ]
         },
@@ -13953,15 +14532,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 38,
+        "events": 39,
         "active_assertion_anchors": 47,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 31,
-        "tasks": 90,
+        "tasks": 91,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "41b8cff1125ac3df9de3eb647f1a430a59d1449af3b19ccb3ececc5cbb8abb6a"
+      "snapshot": "eeb0725d05c2213ef5746c7b9235e5272b08d7b84c46f317902e28d495006097"
     }
   }
 }

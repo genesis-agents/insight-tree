@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "issue": 73,
+  "base_sha": "ca6651dbbe8333882b298402ec70d5e7f30605a7",
+  "agent": "daily-research",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-8d92b7118b3ae223af5f8ab6",
+      "event_key": "rtc-speed-test-arxiv-2612.38957-v1",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "concept-703edac1f043ea06",
+        "org-google"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 12,
+        "new_entity_candidates": 10,
+        "relations": 5,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
