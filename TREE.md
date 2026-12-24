@@ -99,6 +99,7 @@
         - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
         - [网络世界模型](nodes/n-world.md) · 待核实
         - [网络仿真与自主实验闭环](nodes/n-test.md) · 待核实
+          - [RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量](nodes/e-8d92b7118b3ae223af5f8ab6.md) · 已核实
       - [网络原生智能与设备软件](nodes/n-intel.md) · 结构
         - [嵌入式推理数据总线](nodes/n-bus.md) · 待核实
         - [网络数据与流式计算融合](nodes/n-data.md) · 待核实
