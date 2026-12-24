@@ -1332,6 +1332,240 @@
           "source_url": "https://arxiv.org/abs/2612.36263"
         }
       ]
+    },
+    {
+      "id": "org-96eebba49dbbf422",
+      "name": "Intel",
+      "type": "organization",
+      "aliases": [
+        "Intel",
+        "Intel Corporation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d541cd30592eaed7e483cabd",
+          "mention": "Intel",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        },
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "Intel",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "product-4e0dc8d389a9aa41",
+      "name": "Intel Xeon 6 SoC",
+      "type": "product",
+      "aliases": [
+        "Intel Xeon 6 SoC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "Intel Xeon 6 SoC",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "org-e972546000b214f3",
+      "name": "Coherent",
+      "type": "organization",
+      "aliases": [
+        "Coherent"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "Coherent",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-6eeb227b3937488f",
+      "name": "Near-Packaged Optics",
+      "type": "technology",
+      "aliases": [
+        "Near-Packaged Optics",
+        "NPO"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "NPO",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-fbc9fa09cd18c96c",
+      "name": "Vertical-Cavity Surface-Emitting Laser",
+      "type": "technology",
+      "aliases": [
+        "Vertical-Cavity Surface-Emitting Laser",
+        "VCSEL"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "VCSEL",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "org-edf532f59de911d5",
+      "name": "University of Colorado Boulder",
+      "type": "organization",
+      "aliases": [
+        "University of Colorado Boulder"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "University of Colorado Boulder",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "org-a1417ac157e0c5ea",
+      "name": "Princeton University",
+      "type": "organization",
+      "aliases": [
+        "Princeton University"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Princeton University",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-2f3793d5cb11233f",
+      "name": "RTC Speed Test",
+      "type": "project",
+      "aliases": [
+        "RTC Speed Test"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "RTC Speed Test",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "tech-316e38bfec948f6e",
+      "name": "Google Congestion Control",
+      "type": "technology",
+      "aliases": [
+        "Google Congestion Control",
+        "GCC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Google Congestion Control",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-b0615fbda5fbdf31",
+      "name": "libwebrtc",
+      "type": "project",
+      "aliases": [
+        "libwebrtc"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "libwebrtc",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "tech-efb7b4fa5b973a13",
+      "name": "WebRTC",
+      "type": "technology",
+      "aliases": [
+        "WebRTC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "WebRTC",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-3f8ba0313b7176a1",
+      "name": "CAIDA Ark",
+      "type": "project",
+      "aliases": [
+        "CAIDA Ark"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "CAIDA Ark",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-4d1e645292ea955d",
+      "name": "LEOScope",
+      "type": "project",
+      "aliases": [
+        "LEOScope"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "LEOScope",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "product-2412f76972451e84",
+      "name": "Starlink",
+      "type": "product",
+      "aliases": [
+        "Starlink"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Starlink",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-ddf8d310d2169330",
+      "name": "Chromium",
+      "type": "project",
+      "aliases": [
+        "Chromium"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Chromium",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
     }
   ]
 }

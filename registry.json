@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 93,
+    "canonical_entity_count": 108,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -1337,6 +1337,240 @@
           "source_url": "https://arxiv.org/abs/2612.36263"
         }
       ]
+    },
+    {
+      "id": "org-96eebba49dbbf422",
+      "name": "Intel",
+      "type": "organization",
+      "aliases": [
+        "Intel",
+        "Intel Corporation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d541cd30592eaed7e483cabd",
+          "mention": "Intel",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        },
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "Intel",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "product-4e0dc8d389a9aa41",
+      "name": "Intel Xeon 6 SoC",
+      "type": "product",
+      "aliases": [
+        "Intel Xeon 6 SoC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2067040fec9cdb50683e0733",
+          "mention": "Intel Xeon 6 SoC",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "org-e972546000b214f3",
+      "name": "Coherent",
+      "type": "organization",
+      "aliases": [
+        "Coherent"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "Coherent",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-6eeb227b3937488f",
+      "name": "Near-Packaged Optics",
+      "type": "technology",
+      "aliases": [
+        "Near-Packaged Optics",
+        "NPO"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "NPO",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-fbc9fa09cd18c96c",
+      "name": "Vertical-Cavity Surface-Emitting Laser",
+      "type": "technology",
+      "aliases": [
+        "Vertical-Cavity Surface-Emitting Laser",
+        "VCSEL"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e854e30e4ae76d51d9ef653b",
+          "mention": "VCSEL",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html"
+        }
+      ]
+    },
+    {
+      "id": "org-edf532f59de911d5",
+      "name": "University of Colorado Boulder",
+      "type": "organization",
+      "aliases": [
+        "University of Colorado Boulder"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "University of Colorado Boulder",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "org-a1417ac157e0c5ea",
+      "name": "Princeton University",
+      "type": "organization",
+      "aliases": [
+        "Princeton University"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Princeton University",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-2f3793d5cb11233f",
+      "name": "RTC Speed Test",
+      "type": "project",
+      "aliases": [
+        "RTC Speed Test"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "RTC Speed Test",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "tech-316e38bfec948f6e",
+      "name": "Google Congestion Control",
+      "type": "technology",
+      "aliases": [
+        "Google Congestion Control",
+        "GCC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Google Congestion Control",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-b0615fbda5fbdf31",
+      "name": "libwebrtc",
+      "type": "project",
+      "aliases": [
+        "libwebrtc"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "libwebrtc",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "tech-efb7b4fa5b973a13",
+      "name": "WebRTC",
+      "type": "technology",
+      "aliases": [
+        "WebRTC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "WebRTC",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-3f8ba0313b7176a1",
+      "name": "CAIDA Ark",
+      "type": "project",
+      "aliases": [
+        "CAIDA Ark"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "CAIDA Ark",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-4d1e645292ea955d",
+      "name": "LEOScope",
+      "type": "project",
+      "aliases": [
+        "LEOScope"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "LEOScope",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "product-2412f76972451e84",
+      "name": "Starlink",
+      "type": "product",
+      "aliases": [
+        "Starlink"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Starlink",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
+    },
+    {
+      "id": "project-ddf8d310d2169330",
+      "name": "Chromium",
+      "type": "project",
+      "aliases": [
+        "Chromium"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8d92b7118b3ae223af5f8ab6",
+          "mention": "Chromium",
+          "source_url": "https://arxiv.org/abs/2612.38957"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -2037,6 +2271,22 @@
       },
       "path": "nodes/e-2067040fec9cdb50683e0733.md",
       "resolved_entities": [
+        {
+          "id": "org-96eebba49dbbf422",
+          "name": "Intel",
+          "type": "organization",
+          "matched_aliases": [
+            "Intel"
+          ]
+        },
+        {
+          "id": "product-4e0dc8d389a9aa41",
+          "name": "Intel Xeon 6 SoC",
+          "type": "product",
+          "matched_aliases": [
+            "Intel Xeon 6 SoC"
+          ]
+        },
         {
           "id": "tech-airan",
           "name": "AI-RAN",
@@ -3464,11 +3714,92 @@
           ]
         },
         {
+          "id": "org-a1417ac157e0c5ea",
+          "name": "Princeton University",
+          "type": "organization",
+          "matched_aliases": [
+            "Princeton University"
+          ]
+        },
+        {
+          "id": "org-edf532f59de911d5",
+          "name": "University of Colorado Boulder",
+          "type": "organization",
+          "matched_aliases": [
+            "University of Colorado Boulder"
+          ]
+        },
+        {
           "id": "org-google",
           "name": "Google",
           "type": "organization",
           "matched_aliases": [
             "Google"
+          ]
+        },
+        {
+          "id": "product-2412f76972451e84",
+          "name": "Starlink",
+          "type": "product",
+          "matched_aliases": [
+            "Starlink"
+          ]
+        },
+        {
+          "id": "project-2f3793d5cb11233f",
+          "name": "RTC Speed Test",
+          "type": "project",
+          "matched_aliases": [
+            "RTC Speed Test"
+          ]
+        },
+        {
+          "id": "project-3f8ba0313b7176a1",
+          "name": "CAIDA Ark",
+          "type": "project",
+          "matched_aliases": [
+            "CAIDA Ark"
+          ]
+        },
+        {
+          "id": "project-4d1e645292ea955d",
+          "name": "LEOScope",
+          "type": "project",
+          "matched_aliases": [
+            "LEOScope"
+          ]
+        },
+        {
+          "id": "project-b0615fbda5fbdf31",
+          "name": "libwebrtc",
+          "type": "project",
+          "matched_aliases": [
+            "libwebrtc"
+          ]
+        },
+        {
+          "id": "project-ddf8d310d2169330",
+          "name": "Chromium",
+          "type": "project",
+          "matched_aliases": [
+            "Chromium"
+          ]
+        },
+        {
+          "id": "tech-316e38bfec948f6e",
+          "name": "Google Congestion Control",
+          "type": "technology",
+          "matched_aliases": [
+            "Google Congestion Control",
+            "GCC"
+          ]
+        },
+        {
+          "id": "tech-efb7b4fa5b973a13",
+          "name": "WebRTC",
+          "type": "technology",
+          "matched_aliases": [
+            "WebRTC"
           ]
         }
       ],
@@ -4132,6 +4463,14 @@
       "path": "nodes/e-d541cd30592eaed7e483cabd.md",
       "resolved_entities": [
         {
+          "id": "org-96eebba49dbbf422",
+          "name": "Intel",
+          "type": "organization",
+          "matched_aliases": [
+            "Intel"
+          ]
+        },
+        {
           "id": "product-79204ed9e3ad0eb3",
           "name": "Intel GPU D270",
           "type": "product",
@@ -4617,11 +4956,35 @@
       "path": "nodes/e-e854e30e4ae76d51d9ef653b.md",
       "resolved_entities": [
         {
+          "id": "org-e972546000b214f3",
+          "name": "Coherent",
+          "type": "organization",
+          "matched_aliases": [
+            "Coherent"
+          ]
+        },
+        {
+          "id": "tech-6eeb227b3937488f",
+          "name": "Near-Packaged Optics",
+          "type": "technology",
+          "matched_aliases": [
+            "NPO"
+          ]
+        },
+        {
           "id": "tech-cpo",
           "name": "Co-Packaged Optics (CPO)",
           "type": "concept",
           "matched_aliases": [
             "CPO"
+          ]
+        },
+        {
+          "id": "tech-fbc9fa09cd18c96c",
+          "name": "Vertical-Cavity Surface-Emitting Laser",
+          "type": "technology",
+          "matched_aliases": [
+            "VCSEL"
           ]
         },
         {
@@ -10430,7 +10793,7 @@
         "legacy_unreviewed": 27,
         "pending": 10,
         "closed": 2,
-        "entity_candidates": 11,
+        "entity_candidates": 0,
         "relation_candidates": 17,
         "trend_candidates": 1
       },
@@ -10588,130 +10951,7 @@
         {
           "id": "e-8d92b7118b3ae223af5f8ab6",
           "state": "pending",
-          "entities": [
-            {
-              "key": "ucb",
-              "mention": "University of Colorado Boulder",
-              "candidate": {
-                "name": "University of Colorado Boulder",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "预印本首页研究者署名明确列出 University of Colorado Boulder；不是已有 UC Berkeley 或 University of British Columbia。",
-              "state": "entity_review"
-            },
-            {
-              "key": "princeton",
-              "mention": "Princeton University",
-              "candidate": {
-                "name": "Princeton University",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "预印本首页列出 Princeton University 为署名机构之一，不表示独家权属。",
-              "state": "entity_review"
-            },
-            {
-              "key": "rtc",
-              "mention": "RTC Speed Test",
-              "candidate": {
-                "name": "RTC Speed Test",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原论文摘要和 §4 明确定义新型实时通信质量测量研究工具，而非接入网或商用测速服务。",
-              "state": "entity_review"
-            },
-            {
-              "key": "gcc",
-              "mention": "Google Congestion Control",
-              "candidate": {
-                "name": "Google Congestion Control",
-                "type": "technology",
-                "aliases": [
-                  "GCC"
-                ],
-                "distinct_from": {}
-              },
-              "verification": "原文 §2 与 §4.1.2 将 GCC 定义为 WebRTC 默认的拥塞控制算法，而不是 Google 组织本身。",
-              "state": "entity_review"
-            },
-            {
-              "key": "lib",
-              "mention": "libwebrtc",
-              "candidate": {
-                "name": "libwebrtc",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §4.2 说明用 WebRTC Native Code 库的接收端代码重放包记录，软件实现与 WebRTC 技术区别。",
-              "state": "entity_review"
-            },
-            {
-              "key": "webrtc",
-              "mention": "WebRTC",
-              "candidate": {
-                "name": "WebRTC",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §4.3 描述用 Chromium 内 WebRTC 实现对照，WebRTC 为实时通信技术，不是单一软件库。",
-              "state": "entity_review"
-            },
-            {
-              "key": "ark",
-              "mention": "CAIDA Ark",
-              "candidate": {
-                "name": "CAIDA Ark",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §5 明确使用 CAIDA Ark 分布式网络测量测点，非接入服务提供者。",
-              "state": "entity_review"
-            },
-            {
-              "key": "leoscope",
-              "mention": "LEOScope",
-              "candidate": {
-                "name": "LEOScope",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §5 明确使用 LEOScope 的 Starlink 测量终端，属于测量平台而非卫星运营商。",
-              "state": "entity_review"
-            },
-            {
-              "key": "starlink",
-              "mention": "Starlink",
-              "candidate": {
-                "name": "Starlink",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §5–6 使用 Starlink 卫星宽带接入作为测量类别，实体在此指服务而非公司或星座运营合同。",
-              "state": "entity_review"
-            },
-            {
-              "key": "chromium",
-              "mention": "Chromium",
-              "candidate": {
-                "name": "Chromium",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "verification": "原文 §4.3 明确以 Chromium v155 的 WebRTC 视频呼叫作为对照实现，不是 WebRTC 协议本身。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ucb",
@@ -10727,9 +10967,9 @@
                 "source_locator": "首页署名机构、摘要、§4 测试工具设计",
                 "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-edf532f59de911d5",
+              "object_id": "project-2f3793d5cb11233f"
             },
             {
               "subject": "princeton",
@@ -10745,9 +10985,9 @@
                 "source_locator": "首页署名机构、摘要、§4 测试工具设计",
                 "predicate_reason": "论文描述作者创建工具，署名机构仅能支持所属研究人员的贡献，故不选独立 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-a1417ac157e0c5ea",
+              "object_id": "project-2f3793d5cb11233f"
             },
             {
               "subject": "rtc",
@@ -10763,9 +11003,9 @@
                 "source_locator": "§4.1.2 Congestion Control and Traffic Generation",
                 "predicate_reason": "明确采用拥塞控制算法作为发送端技术手段，不是硬件运行平台、测试对象或研发参与。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-2f3793d5cb11233f",
+              "object_id": "tech-316e38bfec948f6e"
             },
             {
               "subject": "rtc",
@@ -10781,9 +11021,9 @@
                 "source_locator": "§4.2 Deriving QoE Metrics，图3",
                 "predicate_reason": "把 libwebrtc 接收端代码作为离线分析软件手段；不是软硬件运行平台，也不是机构关系。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-2f3793d5cb11233f",
+              "object_id": "project-b0615fbda5fbdf31"
             },
             {
               "subject": "rtc",
@@ -10799,9 +11039,9 @@
                 "source_locator": "§5 部署与 §6.4 卫星网络性能",
                 "predicate_reason": "该服务是明确测量对象而非工具采用的技术手段；现有 uses 不适用，保留新谓词评审。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "type_review",
+              "subject_id": "project-2f3793d5cb11233f",
+              "object_id": "product-2412f76972451e84"
             }
           ],
           "trend_candidates": [],
@@ -10865,26 +11105,7 @@
         {
           "id": "e-d541cd30592eaed7e483cabd",
           "state": "pending",
-          "entities": [
-            {
-              "candidate": {
-                "aliases": [
-                  "Intel Corporation",
-                  "英特尔"
-                ],
-                "distinct_from": {
-                  "org-240389f4b730bad4": "AMD 与 Intel 为两家不同的半导体厂商，原文发布方为 Intel。",
-                  "org-nvidia": "NVIDIA 与 Intel 为两家不同的加速器厂商，原文硬件为 Intel GPU D270。"
-                },
-                "name": "Intel",
-                "type": "organization"
-              },
-              "key": "intel",
-              "mention": "Intel",
-              "verification": "原文为 Intel 官方新闻页，发布机构与硬件厂商均为 Intel，身份明确且字典中尚无该机构。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "boundary": "预生产硬件，上市时间与价格未披露。",
@@ -10900,8 +11121,8 @@
                 "source_locator": "标题与 GPU 脚注",
                 "predicate_reason": "原文为 Intel 官方页公布自家预生产 GPU D270 的规格与实测，研发主体与硬件客体明确，故用 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "org-96eebba49dbbf422",
               "object_id": "product-79204ed9e3ad0eb3"
             }
           ],
