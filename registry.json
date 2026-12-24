@@ -9263,6 +9263,37 @@
         }
       },
       {
+        "id": "r-0c2e78a1350812a77262605c",
+        "subject": "product-7aafe6db14783285",
+        "predicate": "implements",
+        "object": "tech-airan",
+        "evidence_ids": [
+          "e-w-air"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "AITRAS 实现 AI-RAN 架构，使用 GPU 在 DU 内以软件执行无线 PHY，并可整合 AI 处理。",
+        "boundary": "限 2025-10-29 室外试验的 O-RAN 7.2x 设计，作者报告 16-layer MU-MIMO，不代表所有负载结果。",
+        "verification": "二次独立复查 SoftBank 外场试验和系统架构，AITRAS 在 DU 中运行 GPU 软件 PHY，体现该产品的 AI-RAN 实现；仅为所述厂商外场试验。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "product",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-w-air": "Outline of Outdoor Field Trial; System Architecture and Features of AITRAS"
+          },
+          "predicate_reason": "特定产品实现 AI-RAN 机制，区别于组织使用技术或仅宣称未来支持。"
+        },
+        "sources": [
+          {
+            "id": "e-w-air",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "event_date": "2025-10-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-0d0f62ac2f621838d6bc95e5",
         "subject": "org-b3eee86d7071fe27",
         "predicate": "participates_in_development",
@@ -9607,6 +9638,68 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-2d2bf0a78e23361d1e7d015d",
+        "subject": "org-softbank",
+        "predicate": "develops",
+        "object": "product-7aafe6db14783285",
+        "evidence_ids": [
+          "e-w-air"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "SoftBank 开发其 AI-RAN 产品 AITRAS。",
+        "boundary": "限官方试验及研发披露，未证明商业份额、普遍部署或独家器件权属。",
+        "verification": "二次独立核对 SoftBank 2025-10-29 公告首段明确 AITRAS 为其 AI-RAN product，Future Outlook 明确其研发；不推断外部合作、独家器件或已全面量产。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-w-air": "Announcement lead; Future Outlook"
+          },
+          "predicate_reason": "原文明确其自身产品开发，而非仅参加测试、提供园区或采用别的产品。"
+        },
+        "sources": [
+          {
+            "id": "e-w-air",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "event_date": "2025-10-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-3550d778d85511a4afa02906",
+        "subject": "tech-6eeb227b3937488f",
+        "predicate": "uses",
+        "object": "tech-5ea15de60af693aa",
+        "evidence_ids": [
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Coherent 的 6.4T NPO 演示组合可插拔外部激光源 ELSFP 作为光源模块。",
+        "boundary": "限定该实际演示，既不证明任何 ELSFP 产品已量产，也不宣称所有 NPO 依赖 ELSFP。",
+        "verification": "二次独立检查 Coherent 原文 6.4T NPO 演示段，明确 pluggable external laser sources (ELSFPs) 的具体技术角色，非所有 NPO 的必要条件。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e854e30e4ae76d51d9ef653b": "PhotoLink paragraph — ECOC 2026 6.4T NPO demo; shared toolkit"
+          },
+          "predicate_reason": "ELSFP 在演示中是构建模块，而非被评估的独立产品或运行平台；待规范实体生成后验证。"
+        },
+        "sources": [
+          {
+            "id": "e-e854e30e4ae76d51d9ef653b",
+            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-37af7af5aea0c21b5720aa3c",
         "subject": "org-hyperlume",
         "predicate": "uses",
@@ -9877,6 +9970,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-598cfa186afa553c5a21597d",
+        "subject": "tech-d8e9cc6cd06afaa2",
+        "predicate": "runs_on",
+        "object": "product-4e0dc8d389a9aa41",
+        "evidence_ids": [
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Samsung AI vRAN 软件运行于 Intel Xeon 6 SoC CPU，并利用集成的 AI 与 RAN 加速。",
+        "boundary": "限厂商所披露商用就绪方案以及现场试验；不将结果外推为所有运营商已经部署或独立测量。",
+        "verification": "二次独立打开 Intel 2026-12-22 新闻，首段及产品小节明确 Samsung AI-powered vRAN runs on Intel Xeon 6 SoC；实际为厂商所述商用就绪方案和试验。运行平台与研发参与、合作合约不同。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-2067040fec9cdb50683e0733": "Intel official announcement lead; What is new about Samsung’s AI-powered vRAN running on Intel?"
+          },
+          "predicate_reason": "主体是特定 vRAN 软件，客体是实际 CPU 运行平台，不用模糊 uses，不推断 Samsung 与 Intel 的合同或法人关系。"
+        },
+        "sources": [
+          {
+            "id": "e-2067040fec9cdb50683e0733",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-5ddc8431d4a21321f91632fe",
         "subject": "org-738e22f0acab814c",
         "predicate": "uses",
@@ -10068,6 +10192,37 @@
           "initial_checked_date": "2026-12-23",
           "path": "ontology/revisions/2026-12-23-precision-review-01.json"
         }
+      },
+      {
+        "id": "r-6c848cc9f3b80bab8cb6b2d0",
+        "subject": "tech-d8e9cc6cd06afaa2",
+        "predicate": "implements",
+        "object": "tech-airan",
+        "evidence_ids": [
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Samsung AI vRAN 实现 CPU 原生 AI RAN 功能，包含信道分类与链路自适应。",
+        "boundary": "限厂商披露的功能与关联现场试验，不独立确认其收益或规模部署。",
+        "verification": "二次独立检查 Intel 原文现场试验段，明确 CPU AI RAN 信道分类器和链路自适应功能，已测试而非计划；平均收益为 Samsung 内部分析，未作独立复现。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-2067040fec9cdb50683e0733": "What performance gains did the Samsung field trials show?"
+          },
+          "predicate_reason": "具体软件实现了所述 AI-RAN 信道与链路功能，而非单纯采用一个机构、测试对象或未落实计划。"
+        },
+        "sources": [
+          {
+            "id": "e-2067040fec9cdb50683e0733",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-6cbacf3a47745611282f984a",
@@ -10368,6 +10523,37 @@
           "initial_checked_date": "2026-12-23",
           "path": "ontology/revisions/2026-12-23-precision-review-01.json"
         }
+      },
+      {
+        "id": "r-93519c19debdcc1c348a521e",
+        "subject": "tech-6eeb227b3937488f",
+        "predicate": "uses",
+        "object": "tech-silicon-photonics",
+        "evidence_ids": [
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Coherent 在 ECOC 2026 披露的 6.4T NPO 演示采用硅光技术。",
+        "boundary": "仅具体演示与厂商披露，不代表所有 NPO 实现、量产或独立实测。",
+        "verification": "二次独立复读 Coherent 原文中 ECOC 2026 6.4T NPO demonstration 的具体组合，硅光为演示中的实际构件，而非所有 NPO 客观必须采用。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e854e30e4ae76d51d9ef653b": "PhotoLink platform paragraph — 6.4T NPO demonstration at ECOC 2026"
+          },
+          "predicate_reason": "该演示的硅光是 NPO 光学引擎构建手段，不是全部 NPO 实现必须采用，也不是因果收益。"
+        },
+        "sources": [
+          {
+            "id": "e-e854e30e4ae76d51d9ef653b",
+            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-9d87b609e00440460ea4508c",
@@ -10964,6 +11150,19 @@
           "r-1dcfe160490471b61547b231",
           "r-cfa9a5e6ec49b49755cb78c7",
           "r-26836a3885a9b8a33f6f63b2"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-24-historical-semantic-closure.json",
+        "agent": "daily-research",
+        "checked_date": "2026-12-24",
+        "relation_ids": [
+          "r-598cfa186afa553c5a21597d",
+          "r-6c848cc9f3b80bab8cb6b2d0",
+          "r-93519c19debdcc1c348a521e",
+          "r-3550d778d85511a4afa02906",
+          "r-2d2bf0a78e23361d1e7d015d",
+          "r-0c2e78a1350812a77262605c"
         ]
       },
       {
@@ -11668,10 +11867,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 11,
-        "closed": 5,
+        "pending": 9,
+        "closed": 7,
         "entity_candidates": 0,
-        "relation_candidates": 17,
+        "relation_candidates": 11,
         "trend_candidates": 1
       },
       "items": [
@@ -11726,46 +11925,9 @@
         },
         {
           "id": "e-2067040fec9cdb50683e0733",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "samsungvran",
-              "predicate": "runs_on",
-              "object": "xeon",
-              "statement": "Samsung AI vRAN 软件运行于 Intel Xeon 6 SoC CPU，并利用集成的 AI 与 RAN 加速。",
-              "boundary": "限厂商所披露商用就绪方案以及现场试验；不将结果外推为所有运营商已经部署或独立测量。",
-              "verification": "2026-12-24 独立阅读 Intel 12-22 官方页首段和 What is new / How does Intel Xeon 6 SoC support AI in the RAN 小节，明确软件与 CPU 运行平台方向。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "documented_operation",
-                "source_locator": "Intel official announcement lead; What is new about Samsung’s AI-powered vRAN running on Intel?",
-                "predicate_reason": "主体是特定 vRAN 软件，客体是实际 CPU 运行平台，不用模糊 uses，不推断 Samsung 与 Intel 的合同或法人关系。"
-              },
-              "state": "ready",
-              "subject_id": "tech-d8e9cc6cd06afaa2",
-              "object_id": "product-4e0dc8d389a9aa41"
-            },
-            {
-              "subject": "samsungvran",
-              "predicate": "implements",
-              "object": "airan",
-              "statement": "Samsung AI vRAN 实现 CPU 原生 AI RAN 功能，包含信道分类与链路自适应。",
-              "boundary": "限厂商披露的功能与关联现场试验，不独立确认其收益或规模部署。",
-              "verification": "原始页 What performance gains did the Samsung field trials show? 段明确 AI Uplink/Downlink Channel Classifiers 及 AI Link Adaptation；非仅宣布未来支持。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "What performance gains did the Samsung field trials show?",
-                "predicate_reason": "具体软件实现了所述 AI-RAN 信道与链路功能，而非单纯采用一个机构、测试对象或未落实计划。"
-              },
-              "state": "ready",
-              "subject_id": "tech-d8e9cc6cd06afaa2",
-              "object_id": "tech-airan"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "Samsung 名称在该新闻中未明确具体法人或业务实体；不得归入 Samsung Semiconductor，后续实体身份核验。原文商用就绪与现场试验不等于全面生产部署。"
         },
@@ -11971,42 +12133,6 @@
           "entities": [],
           "relations": [
             {
-              "subject": "npo",
-              "predicate": "uses",
-              "object": "siph",
-              "statement": "Coherent 在 ECOC 2026 披露的 6.4T NPO 演示采用硅光技术。",
-              "boundary": "仅具体演示与厂商披露，不代表所有 NPO 实现、量产或独立实测。",
-              "verification": "独立阅读 Coherent 原文 6.4T NPO demonstration 段，明确 silicon photonics、fiber attach、ELSFP 与激光器组合。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "PhotoLink platform paragraph — 6.4T NPO demonstration at ECOC 2026",
-                "predicate_reason": "该演示的硅光是 NPO 光学引擎构建手段，不是全部 NPO 实现必须采用，也不是因果收益。"
-              },
-              "state": "ready",
-              "subject_id": "tech-6eeb227b3937488f",
-              "object_id": "tech-silicon-photonics"
-            },
-            {
-              "subject": "npo",
-              "predicate": "uses",
-              "object": "elsfp",
-              "statement": "Coherent 的 6.4T NPO 演示组合可插拔外部激光源 ELSFP 作为光源模块。",
-              "boundary": "限定该实际演示，既不证明任何 ELSFP 产品已量产，也不宣称所有 NPO 依赖 ELSFP。",
-              "verification": "独立阅读原文 ECOC 2026 NPO demonstration 与 shared toolkit 段，明确 pluggable external laser sources (ELSFPs) 的角色。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "PhotoLink paragraph — ECOC 2026 6.4T NPO demo; shared toolkit",
-                "predicate_reason": "ELSFP 在演示中是构建模块，而非被评估的独立产品或运行平台；待规范实体生成后验证。"
-              },
-              "state": "ready",
-              "subject_id": "tech-6eeb227b3937488f",
-              "object_id": "tech-5ea15de60af693aa"
-            },
-            {
               "subject": "coh",
               "predicate": "founding_member_of",
               "object": "cpx",
@@ -12190,46 +12316,9 @@
         },
         {
           "id": "e-w-air",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "softbank",
-              "predicate": "develops",
-              "object": "aitras",
-              "statement": "SoftBank 开发其 AI-RAN 产品 AITRAS。",
-              "boundary": "限官方试验及研发披露，未证明商业份额、普遍部署或独家器件权属。",
-              "verification": "源内标题下将 AITRAS 称作 its AI-RAN product，Future Outlook 明确 Through the development of AITRAS，核对开发主体。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "Announcement lead; Future Outlook",
-                "predicate_reason": "原文明确其自身产品开发，而非仅参加测试、提供园区或采用别的产品。"
-              },
-              "state": "ready",
-              "subject_id": "org-softbank",
-              "object_id": "product-7aafe6db14783285"
-            },
-            {
-              "subject": "aitras",
-              "predicate": "implements",
-              "object": "airan",
-              "statement": "AITRAS 实现 AI-RAN 架构，使用 GPU 在 DU 内以软件执行无线 PHY，并可整合 AI 处理。",
-              "boundary": "限 2025-10-29 室外试验的 O-RAN 7.2x 设计，作者报告 16-layer MU-MIMO，不代表所有负载结果。",
-              "verification": "原始公告 Outline 与 System Architecture and Features of AITRAS 明确 GPU 软件 PHY 的实际试验与技术机制。",
-              "semantics": {
-                "subject_role": "product",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Outline of Outdoor Field Trial; System Architecture and Features of AITRAS",
-                "predicate_reason": "特定产品实现 AI-RAN 机制，区别于组织使用技术或仅宣称未来支持。"
-              },
-              "state": "ready",
-              "subject_id": "product-7aafe6db14783285",
-              "object_id": "tech-airan"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "NVIDIA 园区与 GPU 不等同于 NVIDIA 参与开发该产品；原文没有在证据摘要中明确 GPU 型号，待独立证据，不造具体运行平台。"
         }
@@ -12285,8 +12374,8 @@
     },
     "health": {
       "verified_evidence": 39,
-      "evidence_with_relations": 27,
-      "entities_with_relations": 65,
+      "evidence_with_relations": 28,
+      "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 23,
       "trends_without_direct_evidence_links": 15
     },
@@ -13686,6 +13775,26 @@
       ],
       "assertions": [
         {
+          "id": "ast-078a71503cec1a2414771f5fe621f34e",
+          "relation_id": "r-3550d778d85511a4afa02906",
+          "event_id": "evt-a965789fa9b7e72ec1858ef2932834ec",
+          "evidence_id": "e-e854e30e4ae76d51d9ef653b",
+          "subject": "tech-6eeb227b3937488f",
+          "predicate": "uses",
+          "object": "tech-5ea15de60af693aa",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "PhotoLink paragraph — ECOC 2026 6.4T NPO demo; shared toolkit",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-094def947622bb182d5142331f1394b8",
           "relation_id": "r-cfa9a5e6ec49b49755cb78c7",
           "event_id": "evt-0fd90f0129de183705381858c6a40807",
@@ -13760,6 +13869,26 @@
           "source_locator": "首页署名机构、摘要、§4 RTC Speed Test Design",
           "source_url": "https://arxiv.org/abs/2612.38957",
           "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-18292c41f96a0a647ce1f62a2fac4a47",
+          "relation_id": "r-93519c19debdcc1c348a521e",
+          "event_id": "evt-a965789fa9b7e72ec1858ef2932834ec",
+          "evidence_id": "e-e854e30e4ae76d51d9ef653b",
+          "subject": "tech-6eeb227b3937488f",
+          "predicate": "uses",
+          "object": "tech-silicon-photonics",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "PhotoLink platform paragraph — 6.4T NPO demonstration at ECOC 2026",
+          "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+          "source_event_date": "2026-12-22",
           "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
@@ -14246,6 +14375,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-7b056ef3b72776dcdae0dc9b2e506ce6",
+          "relation_id": "r-598cfa186afa553c5a21597d",
+          "event_id": "evt-d9eed7d24f186f31fe1639074ed4401c",
+          "evidence_id": "e-2067040fec9cdb50683e0733",
+          "subject": "tech-d8e9cc6cd06afaa2",
+          "predicate": "runs_on",
+          "object": "product-4e0dc8d389a9aa41",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Intel official announcement lead; What is new about Samsung’s AI-powered vRAN running on Intel?",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-7b9e4591411d3960b0fb0406f702faf9",
           "relation_id": "r-eeffacd9824a1fd612929bee",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -14406,6 +14555,26 @@
           "replacement_relation_id": "r-0d0f62ac2f621838d6bc95e5"
         },
         {
+          "id": "ast-92a692f2bd59686ebefdf5fbf201ae13",
+          "relation_id": "r-2d2bf0a78e23361d1e7d015d",
+          "event_id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
+          "evidence_id": "e-w-air",
+          "subject": "org-softbank",
+          "predicate": "develops",
+          "object": "product-7aafe6db14783285",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Announcement lead; Future Outlook",
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+          "source_event_date": "2025-10-29",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-933739220aef73628e02cc2d9803ac5b",
           "relation_id": "r-bdbdbe66d260ec7701b0d3b2",
           "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
@@ -14546,6 +14715,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-b7634487cdb24def95da764308483227",
+          "relation_id": "r-6c848cc9f3b80bab8cb6b2d0",
+          "event_id": "evt-d9eed7d24f186f31fe1639074ed4401c",
+          "evidence_id": "e-2067040fec9cdb50683e0733",
+          "subject": "tech-d8e9cc6cd06afaa2",
+          "predicate": "implements",
+          "object": "tech-airan",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "What performance gains did the Samsung field trials show?",
+          "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-b765bd8b9b2b21be3808d5ca194aeef9",
           "relation_id": "r-867d18e212bb54057d8a38c1",
           "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
@@ -14641,6 +14830,26 @@
           "source_url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-c70b07ef3e6b28ab5e101ccad6552403",
+          "relation_id": "r-0c2e78a1350812a77262605c",
+          "event_id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
+          "evidence_id": "e-w-air",
+          "subject": "product-7aafe6db14783285",
+          "predicate": "implements",
+          "object": "tech-airan",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Outline of Outdoor Field Trial; System Architecture and Features of AITRAS",
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+          "source_event_date": "2025-10-29",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -15092,14 +15301,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-54b5d352688831c8310747ee441e0e66",
-          "kind": "semantic_enrichment",
-          "target_id": "e-w-air",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-78f6e5b7f678179b570f9398bf2288f1",
           "kind": "semantic_enrichment",
           "target_id": "e-07813a07f4ab38de7d0e085d",
@@ -15127,14 +15328,6 @@
           "id": "task-ce76c2febaeed4b4996f69631ca93532",
           "kind": "semantic_enrichment",
           "target_id": "e-cbc79a76e59a7b23b78caae3",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-d91acc975fccdd77be255d6d25a5d53a",
-          "kind": "semantic_enrichment",
-          "target_id": "e-2067040fec9cdb50683e0733",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -15733,14 +15926,14 @@
       "feedback": [],
       "metrics": {
         "events": 39,
-        "active_assertion_anchors": 55,
+        "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 45,
-        "tasks": 82,
+        "structured_active_anchors": 51,
+        "tasks": 80,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "e6bdf8d473b78a86fc22fad8ca0aeb0642224065262171c9b3edf26602f9adf7"
+      "snapshot": "2482bdc7b0142db04629b01b510334d8e892fc1ea5a251e2635f7bb5b33792df"
     }
   }
 }
