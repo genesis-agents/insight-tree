@@ -1,0 +1,1815 @@
+{
+  "version": 1,
+  "agent": "daily-research",
+  "cadence": "manual",
+  "date": "2026-12-24",
+  "scan_base_sha": "1e156e16999980e849454d1ceed1ddc4558f128d",
+  "base_sha": "87bb8445c3eec96cbad840a2e697823c32a71f30",
+  "limitations": "8责任组×30/90/365天非重叠历史桶均实际检索并重查，逐个页面审视日期。30天原主要检索至12/20，12/21–24另有现有试跑、独立查询及实际来源补查；没有穷举每一域名逐日出版物。completed指有有效窗口内样本，不是全量历史文章或全球召回。镜像不是原始科研全文。15条新证据已合并，旧待核实候选逐项处理；新候选必须继续复核，不强行发布。",
+  "queries": [
+    {
+      "id": "h-0",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "6G radio AI RAN satellite spectrum air interface field trial North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://investor.viavisolutions.com/news-events/news-releases/news-details/2024/VIAVI-Unveils-Groundbreaking-Advances-in-6G-and-AI-Research-with-Introduction-of-6G-City-Scale-Digital-Twin-and-AI-Native-Air-Interface/default.aspx",
+        "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/ai-ran-lab-tests",
+        "https://globals.ieice.org/en_transactions/communications/10.23919/transcom.2025RCI0001/_f",
+        "https://firstnet.gov/newsroom/blog/june-3gpp-meetings-mark-beginning-6g-era-public-safety",
+        "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/10/ai-ran-lab-tests?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-1",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "6G radio AI RAN satellite spectrum air interface field trial North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://globals.ieice.org/en_transactions/communications/10.23919/transcom.2025RCI0001/_pdf#page=1",
+        "https://investor.viavisolutions.com/news-events/news-releases/news-details/2024/VIAVI-Unveils-Groundbreaking-Advances-in-6G-and-AI-Research-with-Introduction-of-6G-City-Scale-Digital-Twin-and-AI-Native-Air-Interface/default.aspx",
+        "https://globals.ieice.org/en_transactions/communications/10.23919/transcom.2025RCI0001/_f",
+        "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+        "https://www.qualcomm.com/news/onq/2026/02/mwc-barcelona-2026-prototyping-ai-native-6g-services"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-2",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "6G radio AI RAN satellite spectrum air interface field trial North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://globals.ieice.org/en_transactions/communications/10.23919/transcom.2025RCI0001/_pdf#page=1",
+        "https://investor.viavisolutions.com/news-events/news-releases/news-details/2024/VIAVI-Unveils-Groundbreaking-Advances-in-6G-and-AI-Research-with-Introduction-of-6G-City-Scale-Digital-Twin-and-AI-Native-Air-Interface/default.aspx",
+        "https://globals.ieice.org/en_transactions/communications/10.23919/transcom.2025RCI0001/_f",
+        "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html",
+        "https://www.ericsson.com/en/blog/2025/6/blog-6g-standardization-technology-step-to-publish"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Northeastern 5/20 原型；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-3",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "silicon photonics coherent optics transceiver photonic device new prototype North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://openlightphotonics.com/newsroom/openlight-introduces-3-2t-dr8-silicon-photonics-pics-as-well-as-1-6t-dr8-lro-and-lpo-variants",
+        "https://pubmed.ncbi.nlm.nih.gov/41845660/",
+        "https://opg.optica.org/abstract.cfm?origin=search&uri=cleo_si-2026-STH1B.1",
+        "https://ir.towersemi.com/node/16641/pdf#page=1"
+      ],
+      "candidate_ids": [
+        "lead-3-24"
+      ],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-4",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "silicon photonics coherent optics transceiver photonic device new prototype North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://acacia-inc.com/acacia-resources/single-chip-silicon-photonics-100-gbs-coherent-transceiver/",
+        "https://pubmed.ncbi.nlm.nih.gov/41845660/",
+        "https://ir.towersemi.com/node/16641/pdf#page=1",
+        "https://pubmed.ncbi.nlm.nih.gov/42387757/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-5",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "silicon photonics coherent optics transceiver photonic device new prototype North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://acacia-inc.com/acacia-resources/single-chip-silicon-photonics-100-gbs-coherent-transceiver/",
+        "https://pubmed.ncbi.nlm.nih.gov/41845660/",
+        "https://towersemi.com/wp-content/uploads/2026/04/Coherent_Tower_400G_PR_FINAL03232026_1_AC.pdf#page=1",
+        "https://ir.towersemi.com/node/16641/pdf#page=1",
+        "https://www.leti-cea.com/cea-tech/leti/english/Documents/Press/List_News_Release_ISSCC_FINAL_13-02-26.pdf#page=1"
+      ],
+      "candidate_ids": [
+        "lead-5-23"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：Tower 3/23 400G/lane 原始PDF；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-6",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "optical network long haul fiber cloud AI data center dedicated optical service deployment North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+        "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2024/08/corning-and-lumen-reach-supply-agreement-on-next-generation-fiber-optic-cable-to-support-data-center-ai-demands.html",
+        "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+        "https://about.att.com/story/2025/data-transport.html",
+        "https://www.lumen.com/en-us/services/wavelengths.html"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-7",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "optical network long haul fiber cloud AI data center dedicated optical service deployment North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+        "https://about.att.com/story/2025/data-transport.html",
+        "https://ir.lumen.com/news/news-details/2024/Corning-and-Lumen-Reach-Supply-Agreement-on-Next-Generation-Fiber-Optic-Cable-to-Support-Data-Center-AI-Demands/default.aspx?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.lumen.com/en-us/services/wavelengths.html",
+        "https://assets.lumen.com/is/content/Lumen/Lumen-Edge-and-Regional-Expansion-Use-Case-LE-DCO?%24PDF%24=&Creativeid=060db65f-7391-43dd-a838-a47b504175ff#page=2"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-8",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "optical network long haul fiber cloud AI data center dedicated optical service deployment North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+        "https://about.att.com/story/2025/data-transport.html",
+        "https://www.lumen.com/en-us/services/wavelengths.html",
+        "https://assets.lumen.com/is/content/Lumen/Lumen-Edge-and-Regional-Expansion-Use-Case-LE-DCO?%24PDF%24=&Creativeid=060db65f-7391-43dd-a838-a47b504175ff#page=2",
+        "https://ir.lumen.com/news/news-details/2025/Lumen-and-Ciena-Transmit-Record-breaking-1-2-Tbps-Wavelength-Service-Across-3050-Kilometers/default.aspx",
+        "https://www.zayo.com/newsroom/zayo-achieves-record-breaking-1-tb-s-transmission-on-live-north-american-network-with-infineras-ice7-coherent-optical-solution/"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Lumen 区域DC案例内测3月，另有6月Aureon；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-9",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI scale out scale across network interconnect routing Ethernet collective state distributed inference North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://developer.nvidia.com/blog/how-to-connect-distributed-data-centers-into-large-ai-factories-with-scale-across-networking/",
+        "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Introduces-Spectrum-XGS-Ethernet-to-Connect-Distributed-Data-Centers-Into-Giga-Scale-AI-Super-Factories/default.aspx",
+        "https://datatracker.ietf.org/doc/html/draft-clad-rtgwg-ipfrr-aiml-00",
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+        "https://engineering.fb.com/2026/02/09/data-center-engineering/building-prometheus-how-backend-aggregation-enables-gigawatt-scale-ai-clusters/",
+        "https://mirrors.nic.funet.fi/pub/files/index/internet-drafts/draft-xu-idr-fare-in-sun-01.html"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-10",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI scale out scale across network interconnect routing Ethernet collective state distributed inference North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://developer.nvidia.com/blog/how-to-connect-distributed-data-centers-into-large-ai-factories-with-scale-across-networking/",
+        "https://nvidianews.nvidia.com/news/nvidia-introduces-spectrum-xgs-ethernet-to-connect-distributed-data-centers-into-giga-scale-ai-super-factories",
+        "https://datatracker.ietf.org/doc/html/draft-clad-rtgwg-ipfrr-aiml-00",
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+        "https://developer.nvidia.com/blog/inside-the-NVIDIA-rubin-platform-six-new-chips-one-ai-supercomputer/",
+        "https://engineering.fb.com/2026/02/09/data-center-engineering/building-prometheus-how-backend-aggregation-enables-gigawatt-scale-ai-clusters/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-11",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI scale out scale across network interconnect routing Ethernet collective state distributed inference North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://developer.nvidia.com/blog/how-to-connect-distributed-data-centers-into-large-ai-factories-with-scale-across-networking/",
+        "https://datatracker.ietf.org/doc/html/draft-clad-rtgwg-ipfrr-aiml-00",
+        "https://www.ietf.org/archive/id/draft-xu-idr-fare-in-sun-00.html",
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+        "https://developer.nvidia.com/blog/inside-the-NVIDIA-rubin-platform-six-new-chips-one-ai-supercomputer/",
+        "https://engineering.fb.com/2026/02/09/data-center-engineering/building-prometheus-how-backend-aggregation-enables-gigawatt-scale-ai-clusters/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Akamai 3/16；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-12",
+      "lane": "historical",
+      "group": "compute",
+      "query": "AI inference architecture memory accelerator compute interconnect workload scheduling North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://research.ibm.com/blog/lifting-the-cover-on-the-ibm-spyre-accelerator",
+        "https://www.qualcomm.com/data-center/expertise/ai-accelerators",
+        "https://engineering.fb.com/2019/03/14/data-center-engineering/accelerating-infrastructure/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/",
+        "https://www.expedera.com/wp-content/uploads/2023/02/Architectural-Considerations-for-Compute-in-Memory-in-AI-Inference-final.pdf#page=8"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-13",
+      "lane": "historical",
+      "group": "compute",
+      "query": "AI inference architecture memory accelerator compute interconnect workload scheduling North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://impact.ornl.gov/en/publications/memory-aware-scheduling-of-ai-workloads-on-a-messaging-based-vect/",
+        "https://research.ibm.com/blog/lifting-the-cover-on-the-ibm-spyre-accelerator",
+        "https://ai.meta.com/blog/meta-training-inference-accelerator-AI-MTIA/",
+        "https://developer.nvidia.com/blog/scaling-agentic-ai-factories-through-extreme-co-design-with-nvidia-bluefield",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-14",
+      "lane": "historical",
+      "group": "compute",
+      "query": "AI inference architecture memory accelerator compute interconnect workload scheduling North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://research.ibm.com/blog/lifting-the-cover-on-the-ibm-spyre-accelerator",
+        "https://passat.crhc.illinois.edu/aspdac27.pdf#page=1",
+        "https://in.micron.com/content/dam/micron/global/public/segments/ai/documents/white-papers/unified-memory-architecture-sustained-ai-inference.pdf#page=1",
+        "https://investors.cerebras.ai/static-files/df046ad9-b2df-4cb0-9849-b90b664faa9b#page=95",
+        "https://developer.nvidia.com/blog/?p=96079"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：IBM 2月ISSCC；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-15",
+      "lane": "historical",
+      "group": "facility",
+      "query": "AI data center power grid flexible load cooling infrastructure deployment North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://eta-publications.lbl.gov/publications/integrating-ai-data-centers-power?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.ashrae.org/technical-resources/topics-and-initiatives/ai-data-center/grid-interactive-design-demand-flexibility",
+        "https://www.deltaww.com/us/press/delta-bridges-energy-and-compute-for-ai-factories-based-on-nvidia-dsx",
+        "https://www.sciencedirect.com/science/article/pii/S2589004226018729"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-16",
+      "lane": "historical",
+      "group": "facility",
+      "query": "AI data center power grid flexible load cooling infrastructure deployment North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.ashrae.org/technical-resources/topics-and-initiatives/ai-data-center/grid-interactive-design-demand-flexibility",
+        "https://www.deltaww.com/us/press/delta-bridges-energy-and-compute-for-ai-factories-based-on-nvidia-dsx",
+        "https://eta.lbl.gov/publications/integrating-ai-data-centers-power",
+        "https://www.sdsc.edu/news/2026/PR20260824-CEC-datacenter.html",
+        "https://www.epri.com/research/sectors/technology/results/3002034464"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-17",
+      "lane": "historical",
+      "group": "facility",
+      "query": "AI data center power grid flexible load cooling infrastructure deployment North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.opencompute.org/documents/8285-emea26-paper/#page=1",
+        "https://blogs.nvidia.com/blog/power-flexible-ai-factories-energy-grid/",
+        "https://arxiv.org/abs/2606.25098",
+        "https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-39553.pdf#page=10",
+        "https://www.sdsc.edu/news/2026/PR20260824-CEC-datacenter.html"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：NVIDIA 3/25，UCSD 8/24；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-18",
+      "lane": "historical",
+      "group": "research",
+      "query": "communication wireless optical network AI research paper protocol standard novel mechanism North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://lirias.kuleuven.be/retrieve/c3b4abc8-9ddd-45f0-8996-9583b864d593#page=1",
+        "https://www.rd.ntt/e/research/JN202203_17536.html",
+        "https://backend.orbit.dtu.dk/ws/files/5151119/Zibar.pdf#page=2",
+        "https://www.sciencedirect.com/topics/computer-science/broadband-communication",
+        "https://link.springer.com/article/10.1007/s11276-023-03545-9",
+        "https://onlinelibrary.wiley.com/doi/10.1155/2017/8198017"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-19",
+      "lane": "historical",
+      "group": "research",
+      "query": "communication wireless optical network AI research paper protocol standard novel mechanism North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://lirias.kuleuven.be/retrieve/c3b4abc8-9ddd-45f0-8996-9583b864d593#page=1",
+        "https://www.sciencedirect.com/topics/computer-science/broadband-communication",
+        "https://people.ece.ubc.ca/vincentw/C/YW-GCW-2026.pdf#page=1",
+        "https://acris.aalto.fi/ws/portalfiles/portal/183471328/Experimental_5G_New_Radio_Transmission.pdf#page=1"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-20",
+      "lane": "historical",
+      "group": "research",
+      "query": "communication wireless optical network AI research paper protocol standard novel mechanism North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://lirias.kuleuven.be/retrieve/c3b4abc8-9ddd-45f0-8996-9583b864d593#page=1",
+        "https://www.sciencedirect.com/topics/computer-science/broadband-communication",
+        "https://wrap.warwick.ac.uk/id/eprint/184090/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-21",
+      "lane": "historical",
+      "group": "demand",
+      "query": "hyperscaler data center AI workload connectivity architecture customer deployment procurement North America original research official technical announcement after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-and-equinix-set-the-standard-with-the-ai-infrastructure-blueprint/",
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+        "https://www.cisco.com/c/en/us/products/collateral/networking/cloud-networking/validate-infra-service-ai-so.pdf#page=5",
+        "https://docs.equinix.com/managed-solutions/globally-available/managed-ai-factory/",
+        "https://www.cisco.com/c/en/us/solutions/collateral/artificial-intelligence/cisco-secure-ai-factory-nvidia-rackscale-faq.html",
+        "https://www.aboutamazon.com/news/aws/aws-data-centers-ai-factories"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-22",
+      "lane": "historical",
+      "group": "demand",
+      "query": "hyperscaler data center AI workload connectivity architecture customer deployment procurement North America original research official technical announcement after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.cisco.com/c/en/us/products/collateral/networking/cloud-networking/validate-infra-service-ai-so.pdf#page=5",
+        "https://docs.equinix.com/managed-solutions/globally-available/managed-ai-factory/",
+        "https://www.nvidia.com/content/dam/en-zz/Solutions/gated/ONTAP_AI_RA_with_8_node_DGX_A100.pdf#page=4",
+        "https://www.cisco.com/c/en/us/solutions/collateral/artificial-intelligence/cisco-secure-ai-factory-nvidia-rackscale-faq.html",
+        "https://lenovopress.lenovo.com/lp2339-nokia-and-lenovo-sovereign-ai-data-center-blueprint-solution",
+        "https://www.cisco.com/c/en/us/solutions/collateral/design-zone/ai-inference-routing-guide.pdf#page=5"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-23",
+      "lane": "historical",
+      "group": "demand",
+      "query": "hyperscaler data center AI workload connectivity architecture customer deployment procurement North America original research official technical announcement after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.cisco.com/c/en/us/products/collateral/networking/cloud-networking/validate-infra-service-ai-so.pdf#page=5",
+        "https://docs.equinix.com/managed-solutions/globally-available/managed-ai-factory/",
+        "https://www.nvidia.com/content/dam/en-zz/Solutions/gated/ONTAP_AI_RA_with_8_node_DGX_A100.pdf#page=4",
+        "https://www.cisco.com/c/en/us/solutions/collateral/artificial-intelligence/cisco-secure-ai-factory-nvidia-rackscale-faq.html",
+        "https://lenovopress.lenovo.com/lp2339-nokia-and-lenovo-sovereign-ai-data-center-blueprint-solution"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-24",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "AI RAN 6G radio field trial Open RAN site:ericsson.com OR site:samsung.com OR site:viavisolutions.com OR site:t-mobile.com November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+        "https://investor.viavisolutions.com/news-events/news-releases/news-details/2026/DOCOMO-and-VIAVI-Demonstrate-AI-Driven-Network-Control-For-6G/default.aspx",
+        "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+        "https://www.ericsson.com/en/press-releases/3/2026/vodafoneziggo-and-ericsson-become-first-in-the-netherlands-to-test-upper-6ghz-band-on-a-live-mobile-network"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：VodafoneZiggo 12/17 欧洲对照；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-25",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "AI RAN 6G radio field trial Open RAN site:ericsson.com OR site:samsung.com OR site:viavisolutions.com OR site:t-mobile.com October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+        "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+        "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+        "https://www.ericsson.com/en/news/2026/11/telia-sweden-collaborate-on-the-path-to-6g"
+      ],
+      "candidate_ids": [
+        "lead-25-20"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：Verizon 10月外场；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-26",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "AI RAN 6G radio field trial Open RAN site:ericsson.com OR site:samsung.com OR site:viavisolutions.com OR site:t-mobile.com March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.viavisolutions.com/en-us/news-releases/docomo-and-viavi-demonstrate-ai-driven-network-control-6g",
+        "https://www.ericsson.com/en/press-releases/7/2026/optus-and-ericsson-trial-ai-to-boost-5g-downlink",
+        "https://www.ericsson.com/en/press-releases/2/2026/softbank-corp-and-ericsson-conduct-japans-first-trial-of-ericsson-ai-in-ran-on-5g-commercial-network",
+        "https://news.samsung.com/global/samsung-electronics-and-kt-corporation-successfully-validate-ai-ran-on-commercial-networks-accelerating-6g-development"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：VIAVI/Qualcomm 范围内研究；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-27",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "OFC optical photonics transceiver 3.2T 224G coherent site:oiforum.com OR site:credosemi.com OR site:marvell.com OR site:lightmatter.co November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.oiforum.com/oif-publishes-common-electrical-i-o-cei-6-0-ia-with-new-224g-long-reach-and-medium-reach-specifications/",
+        "https://www.oiforum.com/meetings-events/oif-ofc-2026/",
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+        "https://lightmatter.co/press-release/lightmatter-expands-photonic-interconnect-roadmap-with-passage-l20-unified-optical-engine-for-npo-and-obo-applications/?asPDF=1#page=2"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-28",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "OFC optical photonics transceiver 3.2T 224G coherent site:oiforum.com OR site:credosemi.com OR site:marvell.com OR site:lightmatter.co October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.oiforum.com/oif-publishes-common-electrical-i-o-cei-6-0-ia-with-new-224g-long-reach-and-medium-reach-specifications/",
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+        "https://www.oiforum.com/meetings-events/oif-ofc-2026/",
+        "https://www.marvell.com/company/newsroom/marvell-connectivity-portfolio-3-2t-retimer-second-generation-1-6t-aec-dsp.html"
+      ],
+      "candidate_ids": [
+        "lead-28-21",
+        "lead-28-22"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：OIF 11/23 或 Marvell 10/13；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-29",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "OFC optical photonics transceiver 3.2T 224G coherent site:oiforum.com OR site:credosemi.com OR site:marvell.com OR site:lightmatter.co March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.oiforum.com/meetings-events/oif-ofc-2026/",
+        "https://www.oiforum.com/wp-content/uploads/OFC-2026-800ZR-Plugfest-White-Paper-Final.pdf#page=1",
+        "https://lightmatter.co/resource/ready-for-market-optical-interconnects-from-xpo-to-cpo/",
+        "https://www.oiforum.com/wp-content/uploads/OIF_PLL_Demo_promo_OFC2026_Terahop_v1.pdf#page=1"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：OFC 3月；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-30",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "AI optical network fiber long haul capacity deployment site:ciena.com OR site:nokia.com OR site:arelion.com OR site:microsoft.com OR site:zayo.com November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-teams-with-nvidia-to-scale-critical-network-capacity-for-ai-factories/",
+        "https://www.ciena.com/about/newsroom/press-releases/kisti-leverages-cienas-optical-and-routing-and-switching-solutions-to-advance-science-and-research-networks",
+        "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：KISTI/Ciena 12/3全球对照；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-31",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "AI optical network fiber long haul capacity deployment site:ciena.com OR site:nokia.com OR site:arelion.com OR site:microsoft.com OR site:zayo.com October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-teams-with-nvidia-to-scale-critical-network-capacity-for-ai-factories/",
+        "https://www.ciena.com/about/newsroom/press-releases/kisti-leverages-cienas-optical-and-routing-and-switching-solutions-to-advance-science-and-research-networks",
+        "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+        "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-32",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "AI optical network fiber long haul capacity deployment site:ciena.com OR site:nokia.com OR site:arelion.com OR site:microsoft.com OR site:zayo.com March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+        "https://www.zayo.com/newsroom/zayo-teams-with-nvidia-to-scale-critical-network-capacity-for-ai-factories/",
+        "https://www.zayo.com/newsroom/zayo-stays-ahead-of-ai-infrastructure-demand-through-long-term-fiber-supply-agreement-with-corning/",
+        "https://www.ciena.com/about/customer-stories/vision-net-uses-ciena-technology-to-support-ai-driven-demands"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Zayo 8/6 及 8/20；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-33",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI networks scale across interconnect Ethernet distributed inference site:akamai.com OR site:arista.com OR site:cisco.com OR site:ultraethernet.org November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+        "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/nvidia-and-cisco-new-pluggable-optics-to-scale-ai-factories.html",
+        "https://blogs.cisco.com/datacenter/industrys-first-mlperf-inference-benchmarking-across-multi-vendor-accelerators",
+        "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/cisco-advances-scalability-and-openness-at-ocp-2026.html"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-34",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI networks scale across interconnect Ethernet distributed inference site:akamai.com OR site:arista.com OR site:cisco.com OR site:ultraethernet.org October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/nvidia-and-cisco-new-pluggable-optics-to-scale-ai-factories.html",
+        "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+        "https://www.arista.com/company/news/press-release/24818-pr-20261007",
+        "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/cisco-advances-scalability-and-openness-at-ocp-2026.html"
+      ],
+      "candidate_ids": [
+        "lead-34-25"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：Arista 10/7 UEC 10/12；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-35",
+      "lane": "historical",
+      "group": "network",
+      "query": "AI networks scale across interconnect Ethernet distributed inference site:akamai.com OR site:arista.com OR site:cisco.com OR site:ultraethernet.org March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+        "https://blogs.cisco.com/datacenter/industrys-first-mlperf-inference-benchmarking-across-multi-vendor-accelerators",
+        "https://blogs.cisco.com/datacenter/scaling-the-future-why-ethernet-is-the-backbone-of-ai-supercomputing",
+        "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Akamai 3/16；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-36",
+      "lane": "historical",
+      "group": "compute",
+      "query": "inference memory architecture AI accelerator site:asteralabs.com OR site:amd.com OR site:intel.com OR site:azure.microsoft.com November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/",
+        "https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html",
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/advancing-muse-spark-open-agentic-inference-on-amd-gpus-with-tok.html"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-37",
+      "lane": "historical",
+      "group": "compute",
+      "query": "inference memory architecture AI accelerator site:asteralabs.com OR site:amd.com OR site:intel.com OR site:azure.microsoft.com October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "https://ir.asteralabs.com/node/9356/pdf#page=1",
+        "https://www.amd.com/en/blogs/2026/meet-the-next-amd-ryzen-ai-halo.html",
+        "https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/"
+      ],
+      "candidate_ids": [
+        "lead-37-26"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：Astera Orion 10/12；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-38",
+      "lane": "historical",
+      "group": "compute",
+      "query": "inference memory architecture AI accelerator site:asteralabs.com OR site:amd.com OR site:intel.com OR site:azure.microsoft.com March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "https://rocm.blogs.amd.com/software-tools-optimization/infera-di/README.html",
+        "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-outlines-architectures-for-agentic-ai-at-hot-chips-2026.html",
+        "https://newsroom.amd.com/news/aai-2026-cerebras-inference/"
+      ],
+      "candidate_ids": [
+        "lead-38-27"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：AMD ROCm 7/23；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-39",
+      "lane": "historical",
+      "group": "facility",
+      "query": "grid interactive data center power load cooling site:energy.gov OR site:epri.com OR site:nvidia.com OR site:eaton.com November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "https://www.epri.com/article/load-growth-impacts-us-electricity-prices",
+        "https://www.epri.com/research/products/000000003002036753",
+        "https://www.eaton.com/us/en-us/markets/data-centers/knowledge-center/grid-interactive-infrastructure-for-growth.html"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：NVIDIA 12/3 厂商访谈，非生产证据；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-40",
+      "lane": "historical",
+      "group": "facility",
+      "query": "grid interactive data center power load cooling site:energy.gov OR site:epri.com OR site:nvidia.com OR site:eaton.com October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://blogs.nvidia.com/blog/dsx-power/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx",
+        "https://www.epri.com/research/products/000000003002036753",
+        "https://www.eaton.com/us/en-us/markets/data-centers/knowledge-center/grid-interactive-infrastructure-for-growth.html"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：NVIDIA DSX 10/21；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-41",
+      "lane": "historical",
+      "group": "facility",
+      "query": "grid interactive data center power load cooling site:energy.gov OR site:epri.com OR site:nvidia.com OR site:eaton.com March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://blogs.nvidia.com/blog/from-megawatts-to-tokens-how-nvidia-maximizes-ai-factory-production/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.energy.gov/oe/articles/energy-additions-and-unique-role-microgrids",
+        "https://www.energy.gov/oe/articles/does-office-electricity-publishes-2026-draft-national-transmission-needs-study",
+        "https://powering-intelligence.epri.com/understanding-metrics.html"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：NVIDIA 9/15；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-42",
+      "lane": "historical",
+      "group": "research",
+      "query": "2026 communication networking wireless optica conference AI research paper site:arxiv.org OR site:usenix.org OR site:acm.org OR site:optica.org November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://baltimore.acm.org/acm-baltimore-chapter-11th-seminar/",
+        "https://vrst.acm.org/vrst2026/",
+        "https://iui.acm.org/2026/call-for-papers/",
+        "https://wuwnet.acm.org/2026/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-43",
+      "lane": "historical",
+      "group": "research",
+      "query": "2026 communication networking wireless optica conference AI research paper site:arxiv.org OR site:usenix.org OR site:acm.org OR site:optica.org October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://microarch.hosting.acm.org/micro59/",
+        "https://vrst.acm.org/vrst2026/",
+        "https://wuwnet.acm.org/2026/",
+        "https://iui.acm.org/2026/call-for-papers/"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：MICRO 10/31–11/4会议，会议本身不是成果；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-44",
+      "lane": "historical",
+      "group": "research",
+      "query": "2026 communication networking wireless optica conference AI research paper site:arxiv.org OR site:usenix.org OR site:acm.org OR site:optica.org March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.optica.org/events/meeting_archives/2026/signal_processing_in_photonic_communications/",
+        "https://opg.optica.org/abstract.cfm?uri=ECEOC-2026-Tu4_A1",
+        "https://sensys.acm.org/2026/cfp.html",
+        "https://www.usenix.org/conference/usenixsecurity26/call-for-papers"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Optica 9/20–24 论文入口；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-45",
+      "lane": "historical",
+      "group": "demand",
+      "query": "AI infrastructure cloud customer network data center deployment site:openai.com OR site:aws.amazon.com OR site:coreweave.com OR site:digitalrealty.com November December 2026 after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026/?trk=public_post_comment-text",
+        "https://www.digitalrealty.com/about/newsroom/press-releases/3403968/digital-realty-expands-sovereign-cloud-ecosystem-with-four-new-ovhcloud-deployments",
+        "https://wf.coreweave.com/news/coreweave-expands-global-ai-cloud-platform-with-new-capacity-in-denmark-and-first-ai-network-backbone",
+        "https://www.digitalrealty.com/resources/blog/ai-is-leaving-the-lab-heres-what-it-needs"
+      ],
+      "candidate_ids": [
+        "lead-45-30"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：OpenAI/AWS 12/1；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-46",
+      "lane": "historical",
+      "group": "demand",
+      "query": "AI infrastructure cloud customer network data center deployment site:openai.com OR site:aws.amazon.com OR site:coreweave.com OR site:digitalrealty.com October November 2026 after:2026-09-24 before:2026-11-24",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://wf.coreweave.com/news/coreweave-expands-global-ai-cloud-platform-with-new-capacity-in-denmark-and-first-ai-network-backbone",
+        "https://investor.digitalrealty.com/static-files/f3320be1-416f-4b29-99cb-ae5101df1626#page=1",
+        "https://www.digitalrealty.com/resources/blog/ai-is-leaving-the-lab-heres-what-it-needs",
+        "https://investor.digitalrealty.com/node/30736/pdf#page=1"
+      ],
+      "candidate_ids": [
+        "lead-46-28",
+        "lead-46-29"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：CoreWeave 10/27；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-47",
+      "lane": "historical",
+      "group": "demand",
+      "query": "AI infrastructure cloud customer network data center deployment site:openai.com OR site:aws.amazon.com OR site:coreweave.com OR site:digitalrealty.com March June August 2026 after:2025-12-23 before:2026-09-25",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026/",
+        "https://aws.amazon.com/blogs/networking-and-content-delivery/aws-and-microsoft-azure-collaborate-to-expand-multicloud-networking/",
+        "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+        "https://aws.amazon.com/it/blogs/machine-learning/aws-and-nvidia-deepen-strategic-collaboration-to-accelerate-ai-from-pilot-to-production/"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Digital Realty 6/17；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-48",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "December 2026 optical transceiver silicon photonics launch demonstration December 2026 site:coherent.com OR site:lightmatter.co OR site:lumentum.com OR site:credosemi.com after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Astera-Labs-and-Corning-to-Demonstrate-1060-nm-VCSEL-Based-PCIe-over-Optics-for-AI-Rack-Scale-Connectivity-at-the-2026-OCP-Global-Summit/default.aspx",
+        "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-49",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "site:zayo.com December 4 2026 Flexible Managed Optical Fiber Network official December 2026",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+        "https://www.zayo.com/category/newsroom/",
+        "https://www.zayo.com/services/fiber-transport/managed-optical-fiber-networks/"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Zayo 12/4；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-50",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "site:ciena.com November 17 2026 Internet2 2104 optical coherent pluggable link",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+        "https://investor.ciena.com/overview/default.aspx?source=news_body_link",
+        "https://investor.ciena.com/overview/default.aspx?ID=2048088&c=99134&p=irol-newsArticle"
+      ],
+      "candidate_ids": [],
+      "notes": "实际打开的结果中核对到窗口内样本：Ciena/Internet2 11/17；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-51",
+      "lane": "historical",
+      "group": "network",
+      "query": "December 2026 AI networking new deployment distributed inference December 2026 site:cisco.com OR site:cloudflare.com OR site:arista.com OR site:akamai.com after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://blog.cloudflare.com/tepd-disaggregation/",
+        "https://blog.cloudflare.com/open-sourcing-infire/?ref=explainx",
+        "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+      ],
+      "candidate_ids": [
+        "lead-51-31"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：Cloudflare Infire 12/11；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-52",
+      "lane": "historical",
+      "group": "research",
+      "query": "site:arxiv.org wireless communication network optical December 2026 submitted 1 December 2026 2612 routing communication network wireless optical after:2026-11-23 before:2026-12-21",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-20",
+      "opened_urls": [
+        "https://arxiv.org/pdf/2504.07043#page=2",
+        "https://arxiv.org/pdf/2510.25467#page=2",
+        "https://arxiv.org/pdf/2610.02457#page=13"
+      ],
+      "candidate_ids": [],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-53",
+      "lane": "historical",
+      "group": "research",
+      "query": "site:arxiv.org 2610 2611 wireless communication network optical networking AI Submitted October November 2026 North America",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://arxiv.org/pdf/2610.10753#page=1",
+        "https://arxiv.org/pdf/2609.32226#page=1",
+        "https://arxiv.org/pdf/2610.02457#page=13"
+      ],
+      "candidate_ids": [
+        "lead-53-32"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：arXiv 2609.32226 9/26 论文愿景，非部署；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-54",
+      "lane": "historical",
+      "group": "research",
+      "query": "site:arxiv.org optical or wireless communication networking April 2026 submitted April 2026 AI communication North America",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://arxiv.org/pdf/2604.09015#page=1",
+        "https://arxiv.org/pdf/2508.07394#page=1",
+        "https://arxiv.org/pdf/2607.03099#page=1"
+      ],
+      "candidate_ids": [
+        "lead-54-33"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：AirTF 7/3；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "h-55",
+      "lane": "historical",
+      "group": "research",
+      "query": "arxiv December 2026 2612 network communications optical wireless inference networking arxiv 2612 December 2026",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://arxiv.cnoctave.top/pdf/2612.20444#page=1",
+        "https://arxiv.cnoctave.top/pdf/2612.24123#page=1",
+        "https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MTIuMDUxMTA#page=1",
+        "https://arxiv.cnoctave.top/pdf/2612.16876#page=1",
+        "https://borowiecki.dev/pdf/2612.13453#page=1"
+      ],
+      "candidate_ids": [
+        "lead-55-35"
+      ],
+      "notes": "检索及打开有限返回页；有日期泄漏、缺少可核实的窗口内独立技术证据或原文访问受限；仍需继续轮转。",
+      "status": "partial"
+    },
+    {
+      "id": "h-56",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "December 2026 December optical photonics transceiver silicon optical interconnect product technology announcement December 2026",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://investors.st.com/static-files/888d0d42-b7f8-4f76-8462-b3235ffdb09c#page=2",
+        "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1#page=1",
+        "https://www.thecomponentclub.com/news/2026-12-why-the-future-of-ai-hardware-could-depend-on-replacing-copper-with-light"
+      ],
+      "candidate_ids": [
+        "lead-56-34"
+      ],
+      "notes": "实际打开的结果中核对到窗口内样本：ST 12/16 6-K；其他返回可能跨日期，不代表该域名/全组所有出版物均已回溯。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-0",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "复核原始出处 https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina"
+      ],
+      "candidate_ids": [
+        "published-0"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-1",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "复核原始出处 https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/"
+      ],
+      "candidate_ids": [
+        "published-1"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-2",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "复核原始出处 https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/"
+      ],
+      "candidate_ids": [
+        "published-2"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-3",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "复核原始出处 https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link"
+      ],
+      "candidate_ids": [
+        "published-3"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-4",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "复核原始出处 https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/"
+      ],
+      "candidate_ids": [
+        "published-4"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-5",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "复核原始出处 https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/"
+      ],
+      "candidate_ids": [
+        "published-5"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-6",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "复核原始出处 https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html"
+      ],
+      "candidate_ids": [
+        "published-6"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-7",
+      "lane": "historical",
+      "group": "optical-wan",
+      "query": "复核原始出处 https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365"
+      ],
+      "candidate_ids": [
+        "published-7"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-8",
+      "lane": "historical",
+      "group": "compute",
+      "query": "复核原始出处 https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+      "window_days": 90,
+      "from": "2026-09-25",
+      "to": "2026-11-23",
+      "opened_urls": [
+        "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
+      ],
+      "candidate_ids": [
+        "published-8"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-9",
+      "lane": "historical",
+      "group": "demand",
+      "query": "复核原始出处 https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native"
+      ],
+      "candidate_ids": [
+        "published-9"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-10",
+      "lane": "historical",
+      "group": "facility",
+      "query": "复核原始出处 https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html"
+      ],
+      "candidate_ids": [
+        "published-10"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-11",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "复核原始出处 https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005"
+      ],
+      "candidate_ids": [
+        "published-11"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-12",
+      "lane": "historical",
+      "group": "network",
+      "query": "复核原始出处 https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations"
+      ],
+      "candidate_ids": [
+        "published-12"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-13",
+      "lane": "historical",
+      "group": "optical-device",
+      "query": "复核原始出处 https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/"
+      ],
+      "candidate_ids": [
+        "published-13"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "proof-14",
+      "lane": "historical",
+      "group": "wireless",
+      "query": "复核原始出处 https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-09-24",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
+      ],
+      "candidate_ids": [
+        "published-14"
+      ],
+      "notes": "核对事件、出处、成熟度与最近 main，已发布实际证据。单一事件复查不等于该窗口全量文献覆盖。",
+      "status": "completed"
+    },
+    {
+      "id": "old-iea",
+      "lane": "industry",
+      "group": "facility",
+      "query": "前一轮候选原始出处复核 https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary"
+      ],
+      "candidate_ids": [
+        "old-iea"
+      ],
+      "notes": "宏观需求报告，未提供独立技术机制可核实事件；保留背景材料，不另建证据叶。",
+      "status": "partial"
+    },
+    {
+      "id": "old-survey",
+      "lane": "science",
+      "group": "research",
+      "query": "前一轮候选原始出处复核 https://arxiv.org/abs/2604.22706",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://arxiv.org/abs/2604.22706"
+      ],
+      "candidate_ids": [
+        "old-survey"
+      ],
+      "notes": "2604.22706 为综述，原文非新的实验/部署；作为研究参考，不独立发布。",
+      "status": "partial"
+    },
+    {
+      "id": "old-thz",
+      "lane": "science",
+      "group": "research",
+      "query": "前一轮候选原始出处复核 https://arxiv.org/abs/2512.24110",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://arxiv.org/abs/2512.24110"
+      ],
+      "candidate_ids": [
+        "old-thz"
+      ],
+      "notes": "2512.24110 为愿景与需求论证，非独立实验验证或部署，不作为已核实技术落地证据。",
+      "status": "partial"
+    },
+    {
+      "id": "old-unavailable",
+      "lane": "science",
+      "group": "research",
+      "query": "前一轮候选原始出处复核 https://arxiv.org/abs/2609.04025",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [],
+      "candidate_ids": [
+        "old-unavailable"
+      ],
+      "notes": "arXiv abs/pdf/html 仍无法访问，作者目录仅确认题名，无法验证机制及边界。",
+      "status": "partial"
+    },
+    {
+      "id": "old-dsx-guide",
+      "lane": "industry",
+      "group": "facility",
+      "query": "前一轮候选原始出处复核 https://docs.nvidia.com/dsx/flex/integrator-guide",
+      "window_days": 365,
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://docs.nvidia.com/dsx/flex/integrator-guide"
+      ],
+      "candidate_ids": [
+        "old-dsx-guide"
+      ],
+      "notes": "指南核对 Flex 1.7 / DPS 0.10 及 MQTT 机制；不是具独立事件日期的新增发布。用于已有技术叶背景，非新事件。",
+      "status": "partial"
+    },
+    {
+      "id": "independent-open",
+      "lane": "open",
+      "group": "facility",
+      "query": "AI infrastructure new bottlenecks unfamiliar network architecture customer deployment new shared infrastructure resource control 2026 December North America",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://www.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+        "https://www.reuters.com/commentary/reuters-open-interest/ais-power-grab-is-rewiring-us-grid-2026-12-23/",
+        "https://emt.gartnerweb.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+        "https://www.expresscomputer.in/artificial-intelligence-ai/ericsson-secures-new-agreements-amid-growth-in-ai-infrastructure-demand/142801/"
+      ],
+      "candidate_ids": [],
+      "notes": "开放式需求和新瓶颈查询，返回行业研究与评论；未将预测直接入库。",
+      "status": "partial"
+    },
+    {
+      "id": "compute-recent-catchup",
+      "lane": "historical",
+      "group": "compute",
+      "query": "补核原检索已打开的 Intel D270 原始发布（12/23） https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "window_days": 30,
+      "from": "2026-11-24",
+      "to": "2026-12-24",
+      "opened_urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+      ],
+      "candidate_ids": [],
+      "notes": "原始正文日期12/23；属于最近30日，超出最初检索12/20上限；该样本仅用于日期边界补查，不新增重复事件。",
+      "status": "completed"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "published-0",
+      "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+      "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+      "event_date": "2026-11-04",
+      "event_key": "nokia-hotwire-ip-optical-ai-fabric-20261104",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；客户公告发表于11月6日，明确原始事件11月4日；项目预期早2027上线，非已商用或实测延迟/能耗。",
+      "node_id": "e-4ada081877438011cdbc4ee5",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-1",
+      "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+      "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+      "event_date": "2026-06-18",
+      "event_key": "nokia-aureon-t3-hyperscale-optical-route-20260618",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；100/400 Tb/s 分别为初始设计/演进容量，不是已测全链路业务吞吐。厂商披露部署，未披露独立验收数据。",
+      "node_id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-2",
+      "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+      "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+      "event_date": "2026-03-16",
+      "event_key": "nokia-application-optimized-optical-portfolio-20260316",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；产品发布与路线图，不是已部署证明；40倍是厂商设计对比，未披露统一测试配置。",
+      "node_id": "e-42ad5697a6e501960ecf7d7a",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-3",
+      "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+      "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+      "event_date": "2026-11-17",
+      "event_key": "ciena-internet2-800g-2104km-20261117",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；双方试验声明，不代表大规模商用或所有链路；没有完整 OSNR/FEC/误码数据或独立复验。",
+      "node_id": "e-3fca8079600546da742aff41",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-4",
+      "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+      "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+      "event_date": "2026-09-09",
+      "event_key": "oif-1600zr-ia-publication-20260909",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；正式规范发布，不等于互操作测试已经完成或设备规模商用；120 km为规范适用范围。",
+      "node_id": "e-abcb0b2df097f7d13c7d4444",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-5",
+      "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+      "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+      "event_date": "2026-09-15",
+      "event_key": "credo-zeroflap-224g-16t-20260915",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；厂商产品公告；未提供大规模故障率、实际TTFT或独立测试。",
+      "node_id": "e-d843efc125f297447c3db377",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-6",
+      "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+      "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "event_date": "2026-04-22",
+      "event_key": "marvell-polariton-plasmonics-acquisition-20260422",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；收购及研发方向，不等于3.2T量产、性能已独立复验或已完成整合。",
+      "node_id": "e-71636bdf3605352a4ea33ebc",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-7",
+      "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+      "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "event_date": "2026-12-15",
+      "event_key": "microsoft-azure-hcf-15000km-20261215",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；微软自述，不代表15000公里全部承载流量，长途线路在建；改善量和未来目标不能混为实测。",
+      "node_id": "e-88e6d2430e56e5470bc9bb2a",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-8",
+      "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+      "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+      "event_date": "2026-10-12",
+      "event_key": "astera-orion-compute-agnostic-rack-20261012",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；设计及展示公告，并非160加速器生产验证；预计可用时间未证实出货。",
+      "node_id": "e-0f1b24afbbae4bd95e5fc1a3",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-9",
+      "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+      "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+      "event_date": "2026-06-17",
+      "event_key": "digital-realty-servicefabric-mcp-20260617",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；800+为平台覆盖范围，不是800站点完成MCP部署或生产测试；独立实际客户与 SLA 尚缺。",
+      "node_id": "e-fbbb5d399a2eb00eed14edc8",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-10",
+      "title": "Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案",
+      "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html",
+      "event_date": "2026-03-16",
+      "event_key": "eaton-beam-rubin-dsx-platform-20260316",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；发布与参考方案；不将厂商预测100 GW电网可用容量或数月建设期当作实测。",
+      "node_id": "e-57e1be1d2632667eb37ac04b",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-11",
+      "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+      "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+      "event_date": "2026-06-08",
+      "event_key": "oran-release5-ai-workflow-d2-20260608",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；规范公开公告，非功能已规模商用；不把2026公告当2025规范完成日期。",
+      "node_id": "e-09dca9f505e9507929cb97cd",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-12",
+      "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+      "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+      "event_date": "2026-03-16",
+      "event_key": "akamai-ai-grid-inference-orchestration-20260316",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；4400余位置是既有边缘网络规模，非4400节点均配GPU或验证服务；时延和成本收益待独立测量。",
+      "node_id": "e-5a5396b544689ba3370a0018",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-13",
+      "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+      "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+      "event_date": "2026-03-11",
+      "event_key": "lightmatter-qualcomm-passage-16lambda-20260311",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；样品验证和厂商容量声明，非量产或全系统互联性能；8倍对比缺少统一独立测试。",
+      "node_id": "e-d7ffd49f5b17128dce3445b5",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "published-14",
+      "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+      "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+      "event_date": "2026-05-20",
+      "event_key": "northeastern-open6g-massive-mimo-airan-prototype-20260520",
+      "disposition": "published",
+      "reason": "已重新打开原始来源，按成熟度和事件日期区分，语义去重及受保护 PR 通过；实验原型和研究方声明；未披露完整实测吞吐基线及独立复验。2月25日 OAI CU/DU 与 Category B 试验为较早事件，5月增加 NVIDIA GPU 的架构，本文不把原型当商用。",
+      "node_id": "e-acde3a753a27125fd5da21cc",
+      "upload_issue": 112,
+      "merge_pr": 113
+    },
+    {
+      "id": "old-iea",
+      "title": "IEA 数据中心电力约束报告",
+      "source_url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+      "disposition": "rejected",
+      "reason": "宏观需求报告，未提供独立技术机制可核实事件；保留背景材料，不另建证据叶。"
+    },
+    {
+      "id": "old-survey",
+      "title": "通信网络研究线索：arXiv 2604.22706",
+      "source_url": "https://arxiv.org/abs/2604.22706",
+      "disposition": "rejected",
+      "reason": "2604.22706 为综述，原文非新的实验/部署；作为研究参考，不独立发布。"
+    },
+    {
+      "id": "old-thz",
+      "title": "THz-WDC 研究愿景",
+      "source_url": "https://arxiv.org/abs/2512.24110",
+      "disposition": "rejected",
+      "reason": "2512.24110 为愿景与需求论证，非独立实验验证或部署，不作为已核实技术落地证据。"
+    },
+    {
+      "id": "old-unavailable",
+      "title": "arXiv 2609.04025 待取原文",
+      "source_url": "https://arxiv.org/abs/2609.04025",
+      "disposition": "held",
+      "reason": "arXiv abs/pdf/html 仍无法访问，作者目录仅确认题名，无法验证机制及边界。",
+      "next_check": "继续获取作者原始全文/正式会议库，核对原始机制、版本与结果，不用镜像替代原文。"
+    },
+    {
+      "id": "old-dsx-guide",
+      "title": "NVIDIA DSX Flex 集成指南",
+      "source_url": "https://docs.nvidia.com/dsx/flex/integrator-guide",
+      "disposition": "rejected",
+      "reason": "指南核对 Flex 1.7 / DPS 0.10 及 MQTT 机制；不是具独立事件日期的新增发布。用于已有技术叶背景，非新事件。"
+    },
+    {
+      "id": "lead-25-20",
+      "title": "Verizon and Ericsson advance 6G with first outdoor call",
+      "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+      "event_date": "2026-10-15",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "区分外场通话与真正6G标准化/商业化，补充技术配置并去重。"
+    },
+    {
+      "id": "lead-28-21",
+      "title": "Marvell Bolsters Connectivity Portfolio with New 3.2T Protocol-aware Retimer and Second-generation 1.6T AEC DSP",
+      "source_url": "https://www.marvell.com/company/newsroom/marvell-connectivity-portfolio-3-2t-retimer-second-generation-1-6t-aec-dsp.html",
+      "event_date": "2026-10-13",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查3.2T protocol-aware retimer与AEC DSP产品版本、样片边界。"
+    },
+    {
+      "id": "lead-28-22",
+      "title": "OIF Publishes Common Electrical I/O (CEI) 6.0 IA with New 224G Long Reach and Medium Reach Specifications – OIF",
+      "source_url": "https://www.oiforum.com/oif-publishes-common-electrical-i-o-cei-6-0-ia-with-new-224g-long-reach-and-medium-reach-specifications/",
+      "event_date": "2026-11-23",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查CEI 6.0规范正文，区分LR/MR 224G和厂商展示。"
+    },
+    {
+      "id": "lead-5-23",
+      "title": "Tower Semiconductor and Coherent Demonstrate 400Gbps/lane Data",
+      "source_url": "https://towersemi.com/wp-content/uploads/2026/04/Coherent_Tower_400G_PR_FINAL03232026_1_AC.pdf#page=1",
+      "event_date": "2026-03-23",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查实际速率、调制器工艺和测试条件；与现有光叶比对。"
+    },
+    {
+      "id": "lead-3-24",
+      "title": "OpenLight Introduces 3.2T DR8 Silicon Photonics… | OpenLight Photonics",
+      "source_url": "https://openlightphotonics.com/newsroom/openlight-introduces-3-2t-dr8-silicon-photonics-pics-as-well-as-1-6t-dr8-lro-and-lpo-variants",
+      "event_date": "2026-03-10",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查PIC alpha与完整模块、3.2T/1.6T边界。"
+    },
+    {
+      "id": "lead-34-25",
+      "title": "Arista Announces Rack-Scale Architectures for Scale-Up and Scale-Out AI Fabrics - Arista",
+      "source_url": "https://www.arista.com/company/news/press-release/24818-pr-20261007",
+      "event_date": "2026-10-07",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查机架级scale-up/out架构、端口及成熟度与旧叶差异。"
+    },
+    {
+      "id": "lead-37-26",
+      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale - AMD Newsroom",
+      "source_url": "https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/",
+      "event_date": "2026-10-12",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查CPU主导机架的参考蓝图与实际产品。"
+    },
+    {
+      "id": "lead-38-27",
+      "title": "Introducing AMD ROCm™ Infera: Scaling Goodput for Agentic AI with Distributed Inference Orchestration — ROCm Blogs",
+      "source_url": "https://rocm.blogs.amd.com/software-tools-optimization/infera-di/README.html",
+      "event_date": "2026-07-23",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查推理编排机制、基准设置与其他已有推理状态叶去重。"
+    },
+    {
+      "id": "lead-46-28",
+      "title": "CoreWeave Expands Global AI Cloud and Network Backbone",
+      "source_url": "https://wf.coreweave.com/news/coreweave-expands-global-ai-cloud-platform-with-new-capacity-in-denmark-and-first-ai-network-backbone",
+      "event_date": "2026-10-27",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查实际网络骨干与拟建范围。"
+    },
+    {
+      "id": "lead-46-29",
+      "title": "Digital Realty Brings Native AI Inference Platform on ServiceFabric® with Blackfuel",
+      "source_url": "https://investor.digitalrealty.com/node/30736/pdf#page=1",
+      "event_date": "2026-09-30",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查与6月ServiceFabric MCP事件边界，判断新增控制/部署。"
+    },
+    {
+      "id": "lead-45-30",
+      "title": "OpenAI and AWS expand partnership at re:Invent | OpenAI",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/?trk=public_post_comment-text",
+      "event_date": "2026-12-01",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查合作范围和与既有云合同的区别，不作部署推断。"
+    },
+    {
+      "id": "lead-51-31",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust | Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/open-sourcing-infire/?ref=explainx",
+      "event_date": "2026-12-11",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "核查Rust推理引擎实际开放组件和分布式网络机制。"
+    },
+    {
+      "id": "lead-53-32",
+      "title": "Adaptive E2E Monitoring Path Selection with Deep Reinforcement Learning in Multi-domain Optical Networks",
+      "source_url": "https://arxiv.org/pdf/2610.10753#page=1",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "题录只见月份编号，需进一步确认确切日期、实验和是否跨域；不预填日期。"
+    },
+    {
+      "id": "lead-54-33",
+      "title": "AirTF: Over-the-Air Token Fusion for Task-Oriented Multi-Modal Token Communications",
+      "source_url": "https://arxiv.org/pdf/2607.03099#page=1",
+      "event_date": "2026-07-03",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "需确认无线语义token融合论文实际方法及实验基线。"
+    },
+    {
+      "id": "lead-56-34",
+      "title": "Form 6-K for Stmicroelectronics NV filed 12/16/2026",
+      "source_url": "https://investors.st.com/static-files/888d0d42-b7f8-4f76-8462-b3235ffdb09c#page=2",
+      "event_date": "2026-12-16",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "原始6-K确认ST Lumiere和Almae激光能力；核查技术栈和交易/产品成熟度再入库。"
+    },
+    {
+      "id": "lead-55-35",
+      "title": "Computation-In-Transit with Programmable Integrated Photonics",
+      "source_url": "https://arxiv.org/abs/2612.20444",
+      "disposition": "held",
+      "reason": "本次实际检索出现新线索；未完成完整入库判定。",
+      "next_check": "镜像显示题录；正式 arXiv 原文不可访问，不以镜像作为已核实证据。"
+    }
+  ]
+}
