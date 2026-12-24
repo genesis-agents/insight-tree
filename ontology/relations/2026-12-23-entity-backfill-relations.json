@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "agent": "historical-relation-review",
+  "base_sha": "286f44f2aa137e4ccb8899682bf21d6bc82bd101",
+  "records": [
+    {
+      "id": "r-e1ca6eedb422899bb2eec24a",
+      "subject": "org-240389f4b730bad4",
+      "predicate": "uses",
+      "object": "tech-fe0db7f674504b69",
+      "evidence_ids": [
+        "e-003cde232f3e597d3fdf6a3f"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "AMD 官方技术文章披露在 CDNA4 Instinct MI350 上为 GEMM、attention、MoE 等算子采用 TLX 编程控制。",
+      "boundary": "限于该文章记录的内核与编译器工作；不声称 AMD 独立发明 TLX 或所有 AMD GPU 都采用 TLX。",
+      "verification": "复核 AMD 2026-12-22 TLX on AMD Instinct MI350 GPUs 的 Motivation、Conclusion 和实际算子描述。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-5881f3d7c43c48fe23dd13d6",
+      "subject": "tech-fe0db7f674504b69",
+      "predicate": "uses",
+      "object": "product-b44b0fdeea656059",
+      "evidence_ids": [
+        "e-003cde232f3e597d3fdf6a3f"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "TLX 在 MI350/CDNA4 上通过 direct-to-LDS、wave 调度及低级硬件控制实现特定 GPU 算子。",
+      "boundary": "仅为对应硬件架构和作者公开案例；不证明每个算子或其他硬件的性能。",
+      "verification": "复核原文 Getting Started 对 MI350 支持及 CDNA4 硬件控制，结论明确 MI350 上支持 21 类算子。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-229bda9e930cb17f174a38d2",
+      "subject": "org-738e22f0acab814c",
+      "predicate": "publishes",
+      "object": "tech-4774a711d6f45042",
+      "evidence_ids": [
+        "e-08c72842037ffdc6ddd2e117"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Cloudflare 宣布 Autonomous WAF 新能力进入企业客户闭测，利用时间窗口流量行为检测并告警。",
+      "boundary": "仅限闭测检测和建议规则；默认不拦截流量，全自动规则执行为后续计划。",
+      "verification": "复核 Cloudflare 原始发布段及 Joining the beta，明确能力名称、发布方和闭测边界。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-5ddc8431d4a21321f91632fe",
+      "subject": "org-738e22f0acab814c",
+      "predicate": "uses",
+      "object": "tech-942d8abc75dd8476",
+      "evidence_ids": [
+        "e-f8a23a4c24b2069a2e5bdda8"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Cloudflare Realtime 使用 eBPF socket filter hook 在路由后、进入用户态前过滤异常 UDP 流量。",
+      "boundary": "限于文章描述的 STUN/TURN 服务防护路径；不是所有 Cloudflare 服务的实现或独立性能测量。",
+      "verification": "复核 Cloudflare 原文 socket filter 段，明确 eBPF 在 Linux socket 路由后的作用。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-fec623575f9d3ca793a32807",
+      "subject": "org-2ab6d53e717a0e0d",
+      "predicate": "develops",
+      "object": "tech-4bb790d2f8b20aed",
+      "evidence_ids": [
+        "e-d779c48c530416b328988429"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Nokia 将其双频 FDD Massive MIMO 方案用于赞比亚 Ndola 的真实网络验证。",
+      "boundary": "仅为 Nokia 官方披露的方案开发和现场试验；尚不能确认具体容量收益、普遍商用或全球首个的独立核验。",
+      "verification": "复核 Nokia 官方公告明确方案为 Nokia 的双频技术，现场部署开始测试及优化。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-88d81fd979afdbd42fd544cd",
+      "subject": "org-27b8bd373dace457",
+      "predicate": "uses",
+      "object": "tech-4bb790d2f8b20aed",
+      "evidence_ids": [
+        "e-d779c48c530416b328988429"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "Airtel Africa 与 Nokia 联合在 Airtel Zambia 商用现网开展双频 FDD Massive MIMO 现场测试。",
+      "boundary": "仅限所述站点和试验阶段；不将 Airtel Africa 与本地子公司视为同一法人，也不推断规模部署。",
+      "verification": "复核 Nokia 公告的现场部署地点、联合测试主体及进行中的性能评估。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-45c9a32ebd44c241afe452d2",
+      "subject": "org-88a1a75812a05316",
+      "predicate": "develops",
+      "object": "tech-53bec2428f290ed2",
+      "evidence_ids": [
+        "e-36a73e7707ac3599d2a0e1fc"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "AWS 研发第五代 EFA，通过软硬件协同与 Nitro 硬件卸载改善网络消息率及延迟。",
+      "boundary": "限于官方公布的第五代工程实现与相应实例配置，性能为厂商披露，不独立外推。",
+      "verification": "复核 AWS EFAv5 原文 What has changed and what has stayed the same 及 EFAv5 硬件卸载段。",
+      "claim_level": "source_documented"
+    },
+    {
+      "id": "r-9d87b609e00440460ea4508c",
+      "subject": "tech-53bec2428f290ed2",
+      "predicate": "transfers",
+      "object": "tech-kv-cache",
+      "evidence_ids": [
+        "e-36a73e7707ac3599d2a0e1fc"
+      ],
+      "checked_date": "2026-12-23",
+      "statement": "AWS 将 EFAv5 用于分离推理中 prefill/decode 资源池间 KV cache 点对点搬运场景。",
+      "boundary": "限于文章描述的 EFA 支持实例与单一可用区；不证明跨 Region 或跨云能力、任意业务均达线速。",
+      "verification": "复核 AWS 官方博客明确分离推理 KV cache 搬运及 EFAv5 支持此类点对点传输的连续段落。",
+      "claim_level": "source_documented"
+    }
+  ]
+}
