@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "kind": "incremental",
+  "agent": "source-discovery",
+  "date": "2026-12-24",
+  "base_sha": "1bbc110d8330dfc79be524de68c6a43e18ae9644",
+  "limitations": "历史回溯出现此前雷达无该域的 RF 设备企业及测试中心；实际打开原始厂家公告，另一独立站点只返回一行未核实，不计入覆盖。本次独立 source-admission 门禁实跑。",
+  "candidates": [
+    {
+      "domain": "amplitechgroup.com",
+      "group": "wireless",
+      "status": "admitted",
+      "checked_date": "2026-12-24",
+      "query": "Northeastern University Demonstrates First Open-Source Prototype Massive MIMO AI-RAN System 2026 Open6G OTIC official",
+      "role": "北美开放 RAN 射频设备商原始发布",
+      "title": "AmpliTech Group And Northeastern University Demonstrate First Open-Source Massive MIMO O-RAN System with Category B Fronthaul",
+      "source_url": "https://www.amplitechgroup.com/news/amplitech-group-and-northeastern-university-demonstrate-first-open-source-massive-mimo-o-ran-system-with-category-b-fronthaul/",
+      "verification": "实际打开厂商原始新闻稿，2026年2月25日公开 64T64R Category B Open RAN 设备和大学开放协议栈验证；是新独立北美硬件供应者发布渠道，与 Northeastern 研究机构不同。仅准入信源，不声称全历史覆盖。"
+    },
+    {
+      "domain": "open6g.us",
+      "group": "wireless",
+      "status": "held",
+      "checked_date": "2026-12-24",
+      "query": "Northeastern University Demonstrates First Open-Source Prototype Massive MIMO AI-RAN System 2026 Open6G OTIC official",
+      "source_url": "https://www.open6g.us/",
+      "title": "Open6G OTIC",
+      "verification": "搜索索引显示测试中心名称，但实际 open 只返回一行，未能核实站点正文；不重复把已有 Northeastern University 域计作额外信源。",
+      "next_check": "尝试测试中心官方项目页与 Northeastern INSI 原始资料，确认独立发布渠道后才准入。"
+    }
+  ]
+}
