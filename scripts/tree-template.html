@@ -914,6 +914,81 @@ function ontologyPage(p){
 // The catalog is not embedded in the generated tree, so source-only PRs remain
 // valid and the management view reflects new admissions without a UI rebuild.
 const sourceCatalog={radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loading:false,loaded:false,rateLimited:false,loadedAt:null};
+const sourceScheduler={data:null,loaded:false,loading:false,error:null,loadedAt:null,timer:null,polls:0};
+function schedulerProjection(state,domains){
+  const by=new Set(domains),coverage=state.coverage||{};
+  const windows=[0,30,90,365].map(w=>{
+    const cells=[...by].map(d=>coverage[d+'|'+w]?.status);
+    return {w,total:by.size,complete:cells.filter(s=>s==='complete').length,partial:cells.filter(s=>s==='partial').length,blocked:cells.filter(s=>s==='blocked').length,unseen:cells.filter(s=>!['complete','partial','blocked'].includes(s)).length};
+  });
+  return {windows,rounds:[...(state.rounds||[])].reverse(),lease:state.lease};
+}
+function validateSchedulerState(s){
+  if(!s||s.version!==1||!sourceDate(s.as_of)||!s.days||!s.coverage||!Array.isArray(s.rounds))throw Error('调度状态格式无效');
+  if(s.lease&&(!s.lease.slot||!s.lease.owner||!s.lease.deadline))throw Error('租约记录无效');
+  return s;
+}
+function schedulerTime(t){
+  if(!t)return '未记录';
+  const d=new Date(t);return Number.isNaN(d.valueOf())?'格式未知':d.toLocaleString('zh-CN',{timeZone:'America/Toronto',hour12:false});
+}
+function scheduleSourceStatusRefresh(){
+  clearTimeout(sourceScheduler.timer);
+  sourceScheduler.timer=null;
+  if(!sourceScheduler.data?.lease||sourceScheduler.polls>=3||sourceCatalog.rateLimited)return;
+  if(Date.now()>Date.parse(sourceScheduler.data.lease.deadline))return;
+  // Only while user is reading the panel and a current lease is active. One GET
+  // every 3 minutes, at most three times. This never triggers any Agent.
+  sourceScheduler.timer=setTimeout(()=>{
+    if(location.hash!=='#sources'||document.visibilityState!=='visible'||sourceCatalog.loading||sourceCatalog.rateLimited)return;
+    sourceScheduler.polls++;sourceLoadScheduler().then(()=>{if(location.hash==='#sources')sourcesPage($('operationsView'))});
+  },180000);
+}
+async function sourceLoadScheduler(){
+  if(sourceScheduler.loading||sourceCatalog.rateLimited)return;
+  sourceScheduler.loading=true;sourceScheduler.error=null;
+  try{
+    const f=await sourceJson(repoApi+'/contents/scheduler-state.json?ref=control%2Finsight-scheduler');
+    if(f.encoding!=='base64'||typeof f.content!=='string')throw Error('未获得有效状态文件');
+    const data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content),x=>x.charCodeAt(0))));
+    sourceScheduler.data=validateSchedulerState(data);sourceScheduler.loadedAt=new Date();
+  }catch(e){sourceScheduler.error=e.message;clearTimeout(sourceScheduler.timer);sourceScheduler.timer=null}
+  finally{sourceScheduler.loaded=true;sourceScheduler.loading=false;if(!sourceScheduler.error)scheduleSourceStatusRefresh()}
+}
+function schedulerPanel(p,v){
+  const c=opsCard('遍历与历史回溯进度');
+  const refresh=el('button','刷新执行状态','ops-action');
+  refresh.disabled=sourceScheduler.loading||sourceCatalog.loading||sourceCatalog.rateLimited;
+  refresh.onclick=()=>{sourceScheduler.polls=0;sourceLoadScheduler().then(()=>{if(location.hash==='#sources')sourcesPage($('operationsView'))})};
+  const actions=el('div',undefined,'ops-actions');actions.append(refresh,opsLink('调度审计分支',repoUrl+'/tree/control/insight-scheduler'));c.append(actions);
+  const s=sourceScheduler.data;
+  if(!s){c.append(el('p',sourceScheduler.error?'未取得调度状态：'+sourceScheduler.error+'。不能估算完成率。':'等待读取云端调度状态。','tiny'));p.append(c);return}
+  if(sourceScheduler.error)c.append(el('p','本次刷新失败，以下为上次读取的快照：'+sourceScheduler.error,'source-warning'));
+  const projected=schedulerProjection(s,v.rows.map(d=>d.domain));
+  const day=torontoDay(),reserved=s.days[day]?.reserved||0,lease=projected.lease,stale=lease&&Date.now()>Date.parse(lease.deadline);
+  const status=s.halted?(s.halt_reason==='deployment_hold'?'部署锁定 · 待授权':'已熔断'):lease?(stale?'租约超时 · 等待核实':'租约已占用 · 执行中'):s.cooldown_until&&Date.now()<Date.parse(s.cooldown_until)?'冷却中':'等待下一轮';
+  c.append(opsStats([[status,'调度状态'],[reserved+' / 80','今日已预留请求'],[lease?(lease.requests??'未上报'):'—','本轮已报告请求'],[lease?lease.role:'—','当前执行角色']]));
+  c.append(el('p','回溯冻结日期：'+s.as_of+' · 状态写入：'+schedulerTime(s.updated_at)+' · 页面读取：'+schedulerTime(sourceScheduler.loadedAt?.toISOString()),'tiny'));
+  if(lease)c.append(el('p','当前槽 '+lease.slot+' · '+lease.phase+' · 游标 '+(lease.cursor||'未报告')+' · 截止 '+schedulerTime(lease.deadline),'tiny'));
+  if(s.cooldown_until)c.append(el('p','冷却恢复最早时间：'+schedulerTime(s.cooldown_until),'tiny'));
+  for(const x of projected.windows){
+    const row=el('div',undefined,'ops-row'),meter=el('div',undefined,'source-meter'),fill=el('i');
+    const pct=x.total?Math.floor(x.complete/x.total*100):0;fill.style.width=pct+'%';meter.append(fill);
+    row.append(el('h4',x.w?x.w+'天历史回溯':'基础信源遍历'),el('p',x.complete+' / '+x.total+' 已完成 · '+pct+'%','tiny'),meter,el('p','部分 '+x.partial+' · 受阻 '+x.blocked+' · 无已验证进度 '+x.unseen,'tiny'));c.append(row);
+  }
+  c.append(el('p','只统计调度台账确认并关联正式审计的完整覆盖；部分、受阻、样本和无记录不计入完成。冻结窗口内新增信源纳入当前分母。','tiny'));p.append(c);
+  const runs=opsCard('逐轮执行记录');
+  const results={completed:'正常结束',budget:'预算用尽待续',paused:'暂停待续','429':'限流停止',uncertain:'状态不明'};
+  const all=lease?[{...lease,outcome:stale?'uncertain':'running'},...projected.rounds]:projected.rounds;
+  pagedList(runs,all,r=>{
+    const row=el('div',undefined,'ops-row');
+    row.append(el('h4',r.slot+' · '+r.role),el('p',(r.outcome==='running'?'执行中':results[r.outcome]||r.outcome)+' · 请求 '+(r.requests??'未知')+' / 20','tiny'),
+      el('p','开始 '+schedulerTime(r.started_at)+' · 结束 '+schedulerTime(r.ended_at),'tiny'),el('p',r.note||r.phase||'未报告说明'),el('p','续跑游标：'+(r.cursor||'未记录'),'tiny'));
+    return row
+  },{size:8,empty:'尚无持久化运行记录。'});
+  p.append(runs);
+}
+
 const sourceFolders={audits:'discovery/sources',runs:'discovery/runs'};
 const sourceDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
 const sourceHost=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.hostname.toLowerCase().replace(/^www\./,''):null}catch{return null}};
@@ -947,11 +1022,12 @@ function sourcePathList(payload,folder){
 async function sourceLoad({reset=false,more=false}={}){
   if(sourceCatalog.loading)return;
   sourceCatalog.loading=true;
-  if(reset){Object.assign(sourceCatalog,{radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loaded:false,rateLimited:false,loadedAt:null})}
+  if(reset){clearTimeout(sourceScheduler.timer);sourceScheduler.polls=0;Object.assign(sourceCatalog,{radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loaded:false,rateLimited:false,loadedAt:null})}
   const present=()=>{if(location.hash==='#sources')sourcesPage($('operationsView'))};
   present();
   try{
-    if(!sourceCatalog.radar){try{const v=await sourceJson('discovery/radar.json');if(v.version!==1||!Array.isArray(v.groups))throw Error('不支持的信源雷达格式');sourceCatalog.radar=v}catch(e){sourceCatalog.failures.push('信源雷达：'+e.message)}}
+    if(!more&&(!sourceScheduler.loaded||reset)){await sourceLoadScheduler()}
+    if(!sourceCatalog.rateLimited&&!sourceCatalog.radar){try{const v=await sourceJson('discovery/radar.json');if(v.version!==1||!Array.isArray(v.groups))throw Error('不支持的信源雷达格式');sourceCatalog.radar=v}catch(e){sourceCatalog.failures.push('信源雷达：'+e.message)}}
     if(!sourceCatalog.rateLimited&&!sourceCatalog.loaded){
       for(const key of ['audits','runs']){
         if(sourceCatalog.rateLimited)break;
@@ -961,7 +1037,7 @@ async function sourceLoad({reset=false,more=false}={}){
     }
     if(!sourceCatalog.rateLimited&&(!sourceCatalog.loaded||more)){
       for(const key of ['audits','runs']){
-        const paths=sourceCatalog.paths[key];let end=Math.min(paths.length,sourceCatalog.offset[key]+10);
+        const paths=sourceCatalog.paths[key];let end=Math.min(paths.length,sourceCatalog.offset[key]+8);
         for(let i=sourceCatalog.offset[key];i<end;i++){
           if(sourceCatalog.rateLimited)break;
           const path=paths[i];
@@ -986,6 +1062,7 @@ function sourcesPage(p){
   if(sourceCatalog.loading){const box=opsCard('正在读取信源与审计记录');box.append(el('p','按顺序读取公开数据，不触发 Agent 或研究任务。'));p.append(box)}
   if(!sourceCatalog.radar){if(sourceCatalog.loaded)p.append(el('p','未能读取正式雷达，当前无法核实信源数量。请稍后手动刷新。','source-warning'));return}
   const day=torontoDay(),radar=sourceCatalog.radar,v=sourceProjection(radar,sourceCatalog.audits,sourceCatalog.runs,day);
+  schedulerPanel(p,v);
   const ready=sourceCatalog.loaded&&!sourceCatalog.loading,hasMore=['audits','runs'].some(k=>sourceCatalog.offset[k]<sourceCatalog.paths[k].length);
   const partial=sourceCatalog.failures.length>0||hasMore||!ready,part=partial?'（已读样本）':'';
   p.append(opsStats([[v.unique,'正式信源 · 唯一域名'],[v.groups.length,'责任域'],[ready?v.fresh:'—','近7天实访'+part],[ready?v.unique-v.fresh:'—','未见近7天访问'+part],[ready?v.reviewed:'—','有准入审计记录'+part],[ready?v.candidates.filter(c=>c.status==='held').length:'—','待核信源'+part]]));

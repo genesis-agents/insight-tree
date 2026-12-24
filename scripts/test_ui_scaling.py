@@ -31,13 +31,40 @@ if(v.groups[0].history[0].completed||v.groups[0].history[1].completed!=='2026-12
 if(sourceSafeUrl('javascript:alert(1)')||sourceSafeUrl('https://user:pw@example.com'))throw Error('unsafe source link');
 if(sourcePathList([{type:'file',name:'2026-12-24-ok.json',path:'discovery/runs/2026-12-24-ok.json'},{type:'file',name:'2026-12-24-bad.json',path:'../2026-12-24-bad.json'}],'discovery/runs').length!==1)throw Error('unsafe manifest path');
 Object.assign(sourceCatalog,{radar,audits,runs,loaded:true,loading:false,offset:{audits:1,runs:2},paths:{audits:audits.map(a=>a.path),runs:runs.map(r=>r.path)}});
+const scheduler={version:1,as_of:'2026-12-24',days:{'2026-12-24':{reserved:20}},coverage:{'example.com|0':{status:'complete'},'example.com|30':{status:'partial'},'overdue.com|30':{status:'blocked'},'old.com|30':{status:'complete'}},rounds:[{slot:'2026-12-24T07:00',role:'discovery',outcome:'budget',requests:18,started_at:'2026-12-24T12:00:00Z',ended_at:'2026-12-24T12:10:00Z',cursor:'next-domain'}],lease:null,updated_at:'2026-12-24T12:10:00Z'};
+const sp=schedulerProjection(scheduler,v.rows.map(r=>r.domain));
+if(sp.windows[0].complete!==1||sp.windows[1].complete!==0||sp.windows[1].partial!==1||sp.windows[1].blocked!==1||sp.windows[1].unseen!==1)throw Error('incorrect scheduler coverage or missing-domain denominator');
+sourceScheduler.data=scheduler;sourceScheduler.loaded=true;
 const page=el('div');sourcesPage(page);const rows=all(page,'source-list-row');
+if(!strings(page).includes('逐轮执行记录')||!strings(page).includes('18 / 20')||!strings(page).includes('next-domain')||!strings(page).includes('1 / 3 已完成'))throw Error('scheduler run record missing');
+
 if(rows.length!==3||!strings(page).includes('held.com')||!strings(page).includes('未见访问')||!strings(page).includes('部分'))throw Error('missing real catalog or audit display');
 const inputs=all(page,'ops-filters')[0].children;
 inputs[0].value='example.com';inputs[0].oninput();
 if(all(page,'source-list-row').length!==1)throw Error('search does not filter');
 '''
         subprocess.run(['node','-'],input=js,text=True,check=True,timeout=15)
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_scheduler_status_rate_limit_stops_all_reads(self):
+        source=TEMPLATE[TEMPLATE.index('const sourceCatalog='):TEMPLATE.index('function renderOperations(')]
+        fixture=r'''
+const repoApi='https://api.github.com/repos/genesis-agents/insight-tree';
+let calls=0;
+async function fetch(url,options){
+  calls++;
+  if(url!==repoApi+'/contents/scheduler-state.json?ref=control%2Finsight-scheduler'||options.credentials!=='omit')throw Error('unexpected endpoint or credentials');
+  return {ok:false,status:429};
+}
+'''
+        probe=r'''
+(async()=>{
+  await sourceLoadScheduler();
+  if(!sourceCatalog.rateLimited||!sourceScheduler.error?.includes('429')||sourceScheduler.timer!==null)throw Error('rate limit did not open circuit');
+  await sourceLoadScheduler();
+  if(calls!==1)throw Error('retry after 429');
+})().catch(e=>{console.error(e);process.exit(1)});
+'''
+        subprocess.run(['node','-'],input=fixture+source+probe,text=True,check=True,timeout=15)
     def test_no_all_record_selectors(self):
         for forbidden in ('traceSelect','reports.map((r,i)=>','...dates.map(d=>','...globalDomains.map(n=>[n.id,n.title])'):
             self.assertNotIn(forbidden,TEMPLATE)
