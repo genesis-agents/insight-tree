@@ -17,6 +17,7 @@
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
+        - [Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案](nodes/e-57e1be1d2632667eb37ac04b.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实
       - [NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排](nodes/e-c1af66c1f7bd0b4860e67fb8.md) · 已核实
@@ -25,18 +26,23 @@
       - [光器件与集成光子](nodes/o-device.md) · 结构
         - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
           - [Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性](nodes/e-e854e30e4ae76d51d9ef653b.md) · 已核实
+          - [Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s](nodes/e-d7ffd49f5b17128dce3445b5.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
           - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
+          - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实
+          - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
           - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
+          - [Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络](nodes/e-4ada081877438011cdbc4ee5.md) · 已核实
           - [Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离](nodes/e-a98e5b510cb88f397b3170cb.md) · 已核实
+          - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
           - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
           - [Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交](nodes/e-21aa1cbcea3487ebf8063488.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
@@ -49,7 +55,11 @@
         - [C+L 与宽带光系统](nodes/o-cl.md) · 待核实
         - [多路子载波与 DMB](nodes/o-dmb.md) · 待核实
         - [相干光与 oDSP 演进](nodes/o-coherent.md) · 待核实
+          - [Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验](nodes/e-3fca8079600546da742aff41.md) · 已核实
+          - [OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里](nodes/e-abcb0b2df097f7d13c7d4444.md) · 已核实
         - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
+          - [Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量](nodes/e-88e6d2430e56e5470bc9bb2a.md) · 已核实
+        - [Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构](nodes/e-42ad5697a6e501960ecf7d7a.md) · 已核实
     - [无线通信](nodes/wireless.md) · 结构
       - [6G 空口与物理层](nodes/w-air.md) · 结构
         - [极致 MIMO 与连续覆盖](nodes/w-mimo.md) · 待核实
@@ -63,10 +73,12 @@
           - [判定“发现”还是“优化”](nodes/q-w-discover.md) · 待研究
         - [无线环境/认知模型](nodes/w-world.md) · 待核实
         - [无线自主测试床与数字孪生](nodes/w-test.md) · 待核实
+          - [Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码](nodes/e-acde3a753a27125fd5da21cc.md) · 已核实
           - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
+          - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
@@ -85,8 +97,10 @@
           - [AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联](nodes/e-36a73e7707ac3599d2a0e1fc.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
+          - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实
           - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
+          - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
         - [AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通](nodes/e-82c1c76b43e420446caa5a47.md) · 已核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
@@ -117,4 +131,5 @@
         - [自治网络与网络智能体](nodes/n-autonomy.md) · 待核实
           - [闭环自治的安全回退边界](nodes/q-n-agent.md) · 待研究
           - [Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击](nodes/e-08c72842037ffdc6ddd2e117.md) · 已核实
+          - [Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放](nodes/e-fbbb5d399a2eb00eed14edc8.md) · 已核实
         - [Cloudflare 用 eBPF 为 Realtime 构建 UDP 洪泛防护：边缘 socket 层过滤 STUN/TURN](nodes/e-f8a23a4c24b2069a2e5bdda8.md) · 已核实

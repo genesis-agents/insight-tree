@@ -3028,6 +3028,216 @@
       "entity_issues": []
     },
     {
+      "event_key": "oran-release5-ai-workflow-d2-20260608",
+      "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+      "parent": "w-ai-ran",
+      "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+      "event_date": "2026-06-08",
+      "summary": "O-RAN Alliance 6月8日公告 Release 5 已完成，包含跨 RIC 的 AI模型开发训练工作流、D2跨 O-DU 载波聚合及安全增强。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+      "id": "e-09dca9f505e9507929cb97cd",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "O-RAN Alliance",
+        "R005",
+        "AI-RAN",
+        "RAN"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "oran",
+            "mention": "O-RAN Alliance",
+            "verification": "原文为 O-RAN Alliance 官方公告，明确其规范发布及R005工作。",
+            "candidate": {
+              "name": "O-RAN Alliance",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "r005",
+            "mention": "R005",
+            "verification": "原标题明确 Specification Release 5 (O-RAN-R005) 已完成。",
+            "candidate": {
+              "name": "O-RAN Release 5",
+              "type": "standard",
+              "aliases": [
+                "R005",
+                "O-RAN-R005"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "canonical_id": "tech-airan",
+            "verification": "R005 原文明确 AI RAN 框架和 AI/ML 工作流服务增强。"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "canonical_id": "tech-ran",
+            "verification": "R005 公告描述 radio access networks 及 RIC 控制面，RAN 指无线接入网络。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "oran",
+            "predicate": "publishes",
+            "object": "r005",
+            "statement": "O-RAN Alliance 公开 R005 规范完成公告",
+            "boundary": "规范工作完成2025年11月，2026-06-08是公告",
+            "verification": "原文 公告完成时间与 release notes 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "standard",
+              "mode": "publication",
+              "source_locator": "公告完成时间与 release notes 段",
+              "predicate_reason": "原文明确记载 O-RAN Alliance 公开 R005 规范完成公告；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-w-6g-ran-ericsson-20261221",
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "三个近邻分别为 AI-RAN Alliance 总体方向、Ericsson 2026年12月6G架构研究、SoftBank/NVIDIA 2025年10月 GPU 软件 PHY 试验；本证据为 O-RAN Alliance 2026年6月R005公开公告及跨 RIC 工作流/D2接口规范，主体、版本与事件均独立。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-09dca9f505e9507929cb97cd.md",
+      "resolved_entities": [
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "astera-orion-compute-agnostic-rack-20261012",
+      "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+      "parent": "n-scaleup",
+      "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+      "event_date": "2026-10-12",
+      "summary": "Orion 参考设计可选择不同 GPU/CPU，基于开放标准的 scale-up fabric 设计每pod最多连接160加速器，配套 COSMOS 管理与遥测。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+      "id": "e-0f1b24afbbae4bd95e5fc1a3",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Astera Labs",
+        "Orion"
+      ],
+      "related": [
+        "ai-compute-memory",
+        "n-scaleout"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "astera",
+            "mention": "Astera Labs",
+            "verification": "官方投资人公告明确 Astera Labs 为半导体互联方案厂商和 Orion 发布者。",
+            "candidate": {
+              "name": "Astera Labs",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "orion",
+            "mention": "Orion",
+            "verification": "原文明确 Orion 为 compute-agnostic 机架级参考设计。",
+            "candidate": {
+              "name": "Astera Labs Orion",
+              "type": "product",
+              "aliases": [
+                "Orion"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "astera",
+            "predicate": "develops",
+            "object": "orion",
+            "statement": "Astera Labs 公布自身 Orion 模块化参考架构",
+            "boundary": "设计发布，非量产证明",
+            "verification": "原文 公告首段及 modular rack scale 部分 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "公告首段及 modular rack scale 部分",
+              "predicate_reason": "原文明确记载 Astera Labs 公布自身 Orion 模块化参考架构；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-0f1b24afbbae4bd95e5fc1a3.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "Intel 2026-12-22 官方页称 Samsung 商用就绪的 AI vRAN 运行于 Intel Xeon 6 SoC，AI 与无线接入加速集成于同一 CPU，运营商可在承载网络负载的同一服务器上运行 AI 推理与训练，无需另加 AI 硬件；Samsung 与 Intel 现场试验中 CPU 型 AI 无线功能带来平均约 20% 下行吞吐提升，视距小区上行覆盖平均改善 69%。",
       "parent": "w-ai-ran",
       "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
@@ -3527,6 +3737,140 @@
       "entity_issues": []
     },
     {
+      "event_key": "nokia-aureon-t3-hyperscale-optical-route-20260618",
+      "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+      "parent": "o-dci",
+      "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+      "event_date": "2026-06-18",
+      "summary": "Nokia 公布区域运营商 Aureon 的超高容量线路，初始设计可达100 Tb/s，可扩展400 Tb/s，采用 Super C/L 光线路系统和 ICE7 1.2T 相干光。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network",
+      "id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Nokia",
+        "Aureon",
+        "t3 Broadband",
+        "ICE7",
+        "DCI"
+      ],
+      "related": [
+        "n-wa",
+        "o-cl"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "canonical_id": "org-2ab6d53e717a0e0d",
+            "verification": "Nokia 新闻稿明确 Nokia 为技术方案和设备提供商，项目合作与宣布的技术边界可核对。"
+          },
+          {
+            "key": "aureon",
+            "mention": "Aureon",
+            "verification": "公告的 About Aureon 确认其美国中西部连接及数据中心服务商身份。",
+            "candidate": {
+              "name": "Aureon",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "t3",
+            "mention": "t3 Broadband",
+            "verification": "新闻稿 About t3 Broadband 明确其网络基础设施设计和交付角色。",
+            "candidate": {
+              "name": "t3 Broadband",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ice7",
+            "mention": "ICE7",
+            "verification": "原文明确 1.2T ICE7 是此次部署的相干光学器件。",
+            "candidate": {
+              "name": "Nokia ICE7 coherent optics",
+              "type": "product",
+              "aliases": [
+                "ICE7"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "canonical_id": "tech-dci",
+            "verification": "原始发布清楚涉及数据中心光互联或区域AI基础设施连接；此为技术场景，并不等同于客户侧服务产品身份。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "aureon",
+            "predicate": "uses",
+            "object": "ice7",
+            "statement": "Aureon 的所披露网络部署采用 ICE7 相干光器件",
+            "boundary": "厂商部署披露，非独立验收",
+            "verification": "原文 powered by Nokia optical solutions 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "powered by Nokia optical solutions 段",
+              "predicate_reason": "原文明确记载 Aureon 的所披露网络部署采用 ICE7 相干光器件；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-4ada081877438011cdbc4ee5"
+        ],
+        "rationale": "Hotwire北卡2026年11月IP/光融合选型与Aureon北达科他至芝加哥2026年6月100Tb/s超高容量光网络部署，客户、地域、机制、时间及交付边界均为不同实际事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-2b2fb65a6d9c0ccc5f14a416.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -3866,6 +4210,205 @@
       "entity_issues": []
     },
     {
+      "event_key": "ciena-internet2-800g-2104km-20261117",
+      "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+      "parent": "o-coherent",
+      "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+      "event_date": "2026-11-17",
+      "summary": "Ciena WaveLogic 6 Nano 在芝加哥至堪萨斯城往返2104公里演示 800 Gb/s，可插拔采用135 GBaud PKT-MAX 与仅 EDFA 放大线路。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+      "id": "e-3fca8079600546da742aff41",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Ciena",
+        "Internet2",
+        "WaveLogic 6 Nano"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [
+        "org-1db9e4de9eaff213"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ciena",
+            "mention": "Ciena",
+            "canonical_id": "org-1db9e4de9eaff213",
+            "verification": "官方发布由 Ciena 与 Internet2 共同披露实际试验，Ciena 提供光学技术。"
+          },
+          {
+            "key": "internet2",
+            "mention": "Internet2",
+            "verification": "原文明确是美国科研教育网络和非营利组织，提供生产骨干试验路径。",
+            "candidate": {
+              "name": "Internet2",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "wl6n",
+            "mention": "WaveLogic 6 Nano",
+            "verification": "原文明确为执行800G 2104公里演示的相干可插拔模块。",
+            "candidate": {
+              "name": "Ciena WaveLogic 6 Nano",
+              "type": "product",
+              "aliases": [
+                "WaveLogic 6 Nano"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "internet2",
+            "predicate": "uses",
+            "object": "wl6n",
+            "statement": "Internet2 生产骨干上的联合试验使用 WaveLogic 6 Nano",
+            "boundary": "试验而非全面生产服务",
+            "verification": "原文 Successful 2,104 km trial 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Successful 2,104 km trial 段",
+              "predicate_reason": "原文明确记载 Internet2 生产骨干上的联合试验使用 WaveLogic 6 Nano；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-3fca8079600546da742aff41.md",
+      "resolved_entities": [
+        {
+          "id": "org-1db9e4de9eaff213",
+          "name": "Ciena",
+          "type": "organization",
+          "matched_aliases": [
+            "Ciena"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "nokia-application-optimized-optical-portfolio-20260316",
+      "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+      "parent": "o-transport",
+      "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+      "event_date": "2026-03-16",
+      "summary": "Nokia 在OFC前公开应用优化光方案：双面可插拔、全频带转发器、2.4T/3.2T 嵌入式及多轨光放大器，后者面向多纤扩容。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks",
+      "id": "e-42ad5697a6e501960ecf7d7a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Nokia",
+        "多轨光放大器"
+      ],
+      "related": [
+        "o-cl",
+        "o-dci",
+        "o-fst"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "canonical_id": "org-2ab6d53e717a0e0d",
+            "verification": "Nokia 新闻稿明确 Nokia 为技术方案和设备提供商，项目合作与宣布的技术边界可核对。"
+          },
+          {
+            "key": "amp",
+            "mention": "多轨光放大器",
+            "verification": "Nokia 公告的 multi-rail in-line amplifier 小节定义按多纤部署的线放密度和机架结构。",
+            "candidate": {
+              "name": "Multi-rail in-line amplifier",
+              "type": "technology",
+              "aliases": [
+                "多轨光放大器"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "nokia",
+            "predicate": "publishes",
+            "object": "amp",
+            "statement": "Nokia 发布多轨线放技术设计",
+            "boundary": "发布与预期可用，未证明生产部署",
+            "verification": "原文 Multi-rail in-line amplifier 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "Multi-rail in-line amplifier 段",
+              "predicate_reason": "原文明确记载 Nokia 发布多轨线放技术设计；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-2b2fb65a6d9c0ccc5f14a416",
+          "e-4ada081877438011cdbc4ee5"
+        ],
+        "rationale": "Hotwire具体客户IP/光融合选型，与Nokia 2026年3月光技术产品路线发布（双面可插拔、全频带转发及多轨线放）是不同主体角色、技术设计、时间和事件，非同一事件。 Aureon 6月18日跨州线路部署使用 Super C/L 与 ICE7，是另一个客户和部署事件；Nokia 3月16日为光产品技术发布，不等同于该部署。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-42ad5697a6e501960ecf7d7a.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "summary": "中国电信云计算研究院与复旦大学的 Handoff 将 KV Cache 跨模型迁移分解为逐层复用、发送端/接收端投影或重算，通过实测代价和任务质量门限离线规划。这是北美跨模型状态网络研究的必要国际比较，而非北美成果。",
       "source_url": "https://arxiv.org/abs/2612.34363",
       "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
@@ -4073,6 +4616,458 @@
           "type": "concept",
           "matched_aliases": [
             "prefill"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "nokia-hotwire-ip-optical-ai-fabric-20261104",
+      "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+      "parent": "o-dci",
+      "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+      "event_date": "2026-11-04",
+      "summary": "Hotwire 客户侧公告转载 11月4日 Nokia 原始发布：7750 Service Router 将 IP 与光能力集中于单平台，以简化网络元素；预计2027年初上线。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+      "id": "e-4ada081877438011cdbc4ee5",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Nokia",
+        "Hotwire",
+        "7750 Service Router",
+        "DCI"
+      ],
+      "related": [
+        "n-fabric",
+        "n-wa"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "canonical_id": "org-2ab6d53e717a0e0d",
+            "verification": "Nokia 新闻稿明确 Nokia 为技术方案和设备提供商，项目合作与宣布的技术边界可核对。"
+          },
+          {
+            "key": "hotwire",
+            "mention": "Hotwire",
+            "verification": "客户官网明确自身选择 Nokia 建设区域网络，且经营光纤接入服务。",
+            "candidate": {
+              "name": "Hotwire Communications",
+              "type": "organization",
+              "aliases": [
+                "Hotwire"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sr",
+            "mention": "7750 Service Router",
+            "verification": "官方明确该路由器平台集中 IP 路由与光能力，项目拟采用。",
+            "candidate": {
+              "name": "Nokia 7750 Service Router",
+              "type": "product",
+              "aliases": [
+                "7750 Service Router"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "canonical_id": "tech-dci",
+            "verification": "原始发布清楚涉及数据中心光互联或区域AI基础设施连接；此为技术场景，并不等同于客户侧服务产品身份。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "hotwire",
+            "predicate": "plans_to_use",
+            "object": "sr",
+            "statement": "Hotwire 宣布将采用 Nokia 7750 Service Router 建设新网络",
+            "boundary": "计划，预计2027年初上线",
+            "verification": "原文 公告中 optimized architecture 与 go-live 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "product",
+              "mode": "planned",
+              "source_locator": "公告中 optimized architecture 与 go-live 段",
+              "predicate_reason": "原文明确记载 Hotwire 宣布将采用 Nokia 7750 Service Router 建设新网络；按该事件真实语义使用 plans_to_use，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-4ada081877438011cdbc4ee5.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "eaton-beam-rubin-dsx-platform-20260316",
+      "title": "Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案",
+      "parent": "ai-modular-power-cooling",
+      "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html",
+      "event_date": "2026-03-16",
+      "summary": "Eaton 披露 Beam Rubin DSX 平台，预工程供电/配电/冷却，结合 NVIDIA Vera Rubin DSX reference design 与 Omniverse DSX blueprint。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html",
+      "id": "e-57e1be1d2632667eb37ac04b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Eaton",
+        "NVIDIA",
+        "Beam Rubin DSX"
+      ],
+      "related": [
+        "ai-grid-workload-orchestration"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "eaton",
+            "mention": "Eaton",
+            "verification": "Eaton 官方公告明确其电力管理企业和 Beam 方案发布主体。",
+            "candidate": {
+              "name": "Eaton",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "canonical_id": "org-nvidia",
+            "verification": "原文明确其 Vera Rubin DSX 参考架构和合作方角色。"
+          },
+          {
+            "key": "beam",
+            "mention": "Beam Rubin DSX",
+            "verification": "官方发布定义为从网侧供电到芯片冷却的模块化解决方案。",
+            "candidate": {
+              "name": "Eaton Beam Rubin DSX",
+              "type": "product",
+              "aliases": [
+                "Beam Rubin DSX"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "eaton",
+            "predicate": "develops",
+            "object": "beam",
+            "statement": "Eaton 发布自有 Beam Rubin DSX 供电与冷却方案",
+            "boundary": "参考设计，不是客户实测",
+            "verification": "原文 官方公告导语及 platform 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "官方公告导语及 platform 段",
+              "predicate_reason": "原文明确记载 Eaton 发布自有 Beam Rubin DSX 供电与冷却方案；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-57e1be1d2632667eb37ac04b.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "akamai-ai-grid-inference-orchestration-20260316",
+      "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+      "parent": "n-wa",
+      "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+      "event_date": "2026-03-16",
+      "summary": "Akamai 宣布在其4400余边缘位置的分布式网络上引入 NVIDIA AI Grid 参考设计，实时请求代理结合语义缓存和智能路由，GPU正在滚动部署。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+      "id": "e-5a5396b544689ba3370a0018",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Akamai",
+        "NVIDIA",
+        "AI Grid"
+      ],
+      "related": [
+        "n-kv3",
+        "n-kv5"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "akamai",
+            "mention": "Akamai",
+            "verification": "Akamai 官方发布明确自身全球边缘和推理云平台运营方。",
+            "candidate": {
+              "name": "Akamai Technologies",
+              "type": "organization",
+              "aliases": [
+                "Akamai"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "canonical_id": "org-nvidia",
+            "verification": "公告明确采用 NVIDIA AI Grid 参考设计和 GPU。"
+          },
+          {
+            "key": "grid",
+            "mention": "AI Grid",
+            "verification": "原文明确 NVIDIA AI Grid 是分布式推理部署参考设计。",
+            "candidate": {
+              "name": "NVIDIA AI Grid",
+              "type": "technology",
+              "aliases": [
+                "AI Grid"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "akamai",
+            "predicate": "uses",
+            "object": "grid",
+            "statement": "Akamai 宣布实施 NVIDIA AI Grid 架构",
+            "boundary": "滚动部署，不能外推所有边缘节点",
+            "verification": "原文 Architecture of Tokenomics 及公告导语 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Architecture of Tokenomics 及公告导语",
+              "predicate_reason": "原文明确记载 Akamai 宣布实施 NVIDIA AI Grid 架构；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-5a5396b544689ba3370a0018.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "marvell-polariton-plasmonics-acquisition-20260422",
+      "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+      "parent": "o-sip",
+      "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "event_date": "2026-04-22",
+      "summary": "Marvell 宣布收购瑞士 Polariton Technologies，目标将等离激元调制与硅光和 DSP 组合，用于3.2T及后续相干/DCI。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "id": "e-71636bdf3605352a4ea33ebc",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Marvell",
+        "Polariton",
+        "硅光",
+        "DCI"
+      ],
+      "related": [
+        "o-coherent"
+      ],
+      "entities": [
+        "tech-dci",
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "marvell",
+            "mention": "Marvell",
+            "verification": "Marvell 官方投资及新闻稿明确为收购方和数据基础设施半导体厂商。",
+            "candidate": {
+              "name": "Marvell Technology",
+              "type": "organization",
+              "aliases": [
+                "Marvell"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "polariton",
+            "mention": "Polariton",
+            "verification": "公告明确瑞士等离激元硅光器件研发企业，是该次收购目标。",
+            "candidate": {
+              "name": "Polariton Technologies",
+              "type": "organization",
+              "aliases": [
+                "Polariton"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sip",
+            "mention": "硅光",
+            "canonical_id": "tech-silicon-photonics",
+            "verification": "公告明确收购目的是等离激元器件与硅光调制技术组合。"
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "canonical_id": "tech-dci",
+            "verification": "原始发布清楚涉及数据中心光互联或区域AI基础设施连接；此为技术场景，并不等同于客户侧服务产品身份。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "marvell",
+            "predicate": "acquires",
+            "object": "polariton",
+            "statement": "Marvell 宣布收购 Polariton Technologies",
+            "boundary": "公司公告；不推断交割或量产",
+            "verification": "原文 新闻稿导语 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "organization",
+              "mode": "publication",
+              "source_locator": "Marvell 原始新闻稿导语及关于 Polariton 技术与收购的开头段落",
+              "predicate_reason": "原文明确记载 Marvell 宣布收购 Polariton Technologies；按该事件真实语义使用 acquires，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-71636bdf3605352a4ea33ebc.md",
+      "resolved_entities": [
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
+          ]
+        },
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "硅光"
           ]
         }
       ],
@@ -4521,6 +5516,95 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "microsoft-azure-hcf-15000km-20261215",
+      "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+      "parent": "o-hcf",
+      "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "event_date": "2026-12-15",
+      "summary": "Azure 网络官方博客报告已完成此前15000公里 HCF 承诺，生产线路承载客户流量；双向传输验证容量倍增，东美两区域长途线路正在安装。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+      "id": "e-88e6d2430e56e5470bc9bb2a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Microsoft",
+        "空芯光纤"
+      ],
+      "related": [
+        "n-wa",
+        "o-dci"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ms",
+            "mention": "Microsoft",
+            "verification": "Azure 官方网络博客明确 Microsoft 为云网络建设和运营主体。",
+            "candidate": {
+              "name": "Microsoft",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {
+                "org-c47db7d91e32416a": "Microsoft Research 是 Microsoft 的研究组织，而此公告主体为云网络业务和生产部署，规范公司身份应与研究机构区分。"
+              }
+            }
+          },
+          {
+            "key": "hcf",
+            "mention": "空芯光纤",
+            "verification": "文章明确 HCF 空芯光纤技术用于 Azure 实际生产网络。",
+            "candidate": {
+              "name": "Hollow Core Fiber",
+              "type": "technology",
+              "aliases": [
+                "空芯光纤",
+                "HCF"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ms",
+            "predicate": "uses",
+            "object": "hcf",
+            "statement": "Microsoft Azure 生产网络采用空芯光纤",
+            "boundary": "公司披露，部分区域线路实际承载流量；不推断所有长度",
+            "verification": "原文 Delivering at scale 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "Delivering at scale 段",
+              "predicate_reason": "原文明确记载 Microsoft Azure 生产网络采用空芯光纤；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-88e6d2430e56e5470bc9bb2a.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -5889,6 +6973,306 @@
       "entity_issues": []
     },
     {
+      "event_key": "oif-1600zr-ia-publication-20260909",
+      "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+      "parent": "o-coherent",
+      "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+      "event_date": "2026-09-09",
+      "summary": "OIF 发布 1600ZR IA，定义单跨、经放大的点到点 DWDM 链路最长120 km，实现单波承载1.6T Ethernet 客户接口。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects",
+      "id": "e-abcb0b2df097f7d13c7d4444",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "OIF",
+        "1600ZR",
+        "DWDM"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [
+        "tech-dwdm"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "oif",
+            "mention": "OIF",
+            "verification": "公告由 OIF 官方发布，说明其组织负责跨厂光网络互操作规范。",
+            "candidate": {
+              "name": "Optical Internetworking Forum",
+              "type": "organization",
+              "aliases": [
+                "OIF"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "zr",
+            "mention": "1600ZR",
+            "verification": "原文明确发布 1600ZR Coherent Interfaces Implementation Agreement，定义1.6T单波链路。",
+            "candidate": {
+              "name": "OIF 1600ZR",
+              "type": "standard",
+              "aliases": [
+                "1600ZR"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dwdm",
+            "mention": "DWDM",
+            "canonical_id": "tech-dwdm",
+            "verification": "原文明确限定点到点经放大的 Dense Wavelength Division Multiplexing 光链路。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "oif",
+            "predicate": "publishes",
+            "object": "zr",
+            "statement": "OIF 正式发布1600ZR实施协议",
+            "boundary": "规范，不证明实际部署",
+            "verification": "原文 公告导语及 IA 技术范围 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "standard",
+              "mode": "publication",
+              "source_locator": "公告导语及 IA 技术范围",
+              "predicate_reason": "原文明确记载 OIF 正式发布1600ZR实施协议；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-abcb0b2df097f7d13c7d4444.md",
+      "resolved_entities": [
+        {
+          "id": "tech-dwdm",
+          "name": "Dense Wavelength Division Multiplexing",
+          "type": "concept",
+          "matched_aliases": [
+            "DWDM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "northeastern-open6g-massive-mimo-airan-prototype-20260520",
+      "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+      "parent": "w-test",
+      "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+      "event_date": "2026-05-20",
+      "summary": "Northeastern Institute for Intelligent Networked Systems 的 Open6G OTIC 公告开源 Massive MIMO AI-RAN 原型：NVIDIA AI Aerial GPU L1/L2、OAI L2+ 和 AmpliTech Category B O-RU。",
+      "source_type": "大学研究机构原始对外发布（代发平台）",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+      "id": "e-acde3a753a27125fd5da21cc",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Northeastern",
+        "Open6G OTIC",
+        "NVIDIA",
+        "AI Aerial",
+        "OpenAirInterface",
+        "AmpliTech",
+        "Massive MIMO",
+        "AI-RAN",
+        "RAN"
+      ],
+      "related": [
+        "w-ai-ran",
+        "w-mimo"
+      ],
+      "entities": [
+        "org-nvidia",
+        "tech-6ae6315ef818c054",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ne",
+            "mention": "Northeastern",
+            "verification": "机构署名公告明确该大学所属 INSI Open6G 研究测试中心完成开放原型系统。",
+            "candidate": {
+              "name": "Northeastern University",
+              "type": "organization",
+              "aliases": [
+                "Northeastern"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "otic",
+            "mention": "Open6G OTIC",
+            "verification": "官方发布明确是研究人员进行下一代开放无线技术原型集成验证的测试中心。",
+            "candidate": {
+              "name": "Open6G OTIC",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nv",
+            "mention": "NVIDIA",
+            "canonical_id": "org-nvidia",
+            "verification": "公告明确 NVIDIA AI Aerial GPU 加速无线物理层与 RAN 处理，而非大学主体。"
+          },
+          {
+            "key": "aerial",
+            "mention": "AI Aerial",
+            "verification": "原文明确 NVIDIA AI Aerial 软件用于 L1、L2 与四层 CSI 反馈预编码 GPU 加速。",
+            "candidate": {
+              "name": "NVIDIA AI Aerial",
+              "type": "product",
+              "aliases": [
+                "AI Aerial"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "oai",
+            "mention": "OpenAirInterface",
+            "verification": "公告明确 OpenAirInterface 提供开源 L2+ RAN 栈与系统集成软件。",
+            "candidate": {
+              "name": "OpenAirInterface",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "amp",
+            "mention": "AmpliTech",
+            "verification": "公告与原始厂商新闻共同确认其 Category B 射频设备提供方。",
+            "candidate": {
+              "name": "AmpliTech Group",
+              "type": "organization",
+              "aliases": [
+                "AmpliTech"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mimo",
+            "mention": "Massive MIMO",
+            "canonical_id": "tech-6ae6315ef818c054",
+            "verification": "演示明确64天线码本波束成形及4层 MIMO CSI反馈预编码，属于 Massive MIMO。"
+          },
+          {
+            "key": "ai",
+            "mention": "AI-RAN",
+            "canonical_id": "tech-airan",
+            "verification": "公告明确这是 GPU 软件物理层增强的 AI-RAN 开源原型。"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "canonical_id": "tech-ran",
+            "verification": "无线接入系统由 O-RU、L1/L2 与 OAI 栈构成，明确 RAN 技术语境。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "otic",
+            "predicate": "uses",
+            "object": "aerial",
+            "statement": "Open6G OTIC 开源原型采用 NVIDIA AI Aerial 软件进行 L1 与 L2 处理。",
+            "boundary": "研究实验原型，非实际生产商用或独立复验。",
+            "verification": "大学机构发布的 demonstration 段明确 NVIDIA AI Aerial 用于 GPU 加速 L1/L2，和 OAI L2+结合。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "研究机构原始公告 Two-stage precoding 与 integration of NVIDIA AI Aerial 段",
+              "predicate_reason": "原文明确测试中心在原型中采用 Aerial 软件作为物理层处理机制，不是单纯企业共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "AI-RAN Alliance 总体方向材料与 SoftBank/NVIDIA 2025年室外 GPU PHY 试验皆不是 Northeastern 2026年5月开源 Massive MIMO CAT-B GPU两级预编码实验。研究主体、接口、验证环境、时间与具体试验不同。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-acde3a753a27125fd5da21cc.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-6ae6315ef818c054",
+          "name": "Massive MIMO",
+          "type": "technology",
+          "matched_aliases": [
+            "Massive MIMO"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -6914,6 +8298,282 @@
           "type": "technology",
           "matched_aliases": [
             "Massive MIMO"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "lightmatter-qualcomm-passage-16lambda-20260311",
+      "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+      "parent": "o-cpo",
+      "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+      "event_date": "2026-03-11",
+      "summary": "Passage 样片将 Qualcomm 112G PAM4 SerDes 与16波长 DWDM 光引擎结合，厂商报告单纤1.6 Tb/s，评估套件供先导客户测试。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect",
+      "id": "e-d7ffd49f5b17128dce3445b5",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lightmatter",
+        "Qualcomm",
+        "Passage",
+        "CPO",
+        "DWDM"
+      ],
+      "related": [
+        "n-scaleup",
+        "o-sip"
+      ],
+      "entities": [
+        "tech-cpo",
+        "tech-dwdm"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lm",
+            "mention": "Lightmatter",
+            "verification": "其原始公告明确 Lightmatter 提供 Passage 光子引擎及样片验证。",
+            "candidate": {
+              "name": "Lightmatter",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "qc",
+            "mention": "Qualcomm",
+            "verification": "原文明确其112G PAM4 SerDes 参与样片集成。",
+            "candidate": {
+              "name": "Qualcomm Technologies",
+              "type": "organization",
+              "aliases": [
+                "Qualcomm"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "passage",
+            "mention": "Passage",
+            "verification": "原文明确 Passage 为 CPO 光子引擎及评估模块产品。",
+            "candidate": {
+              "name": "Lightmatter Passage",
+              "type": "product",
+              "aliases": [
+                "Passage"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "cpo",
+            "mention": "CPO",
+            "canonical_id": "tech-cpo",
+            "verification": "原文明确 Passage 属 Co-Packaged Optics 芯粒。"
+          },
+          {
+            "key": "dwdm",
+            "mention": "DWDM",
+            "canonical_id": "tech-dwdm",
+            "verification": "原文明确采用16波长 Dense Wavelength Division Multiplexing。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "passage",
+            "predicate": "implements",
+            "object": "dwdm",
+            "statement": "Passage 样片使用16波长 DWDM 架构",
+            "boundary": "样片验证，不是量产",
+            "verification": "原文 新闻稿首段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "hardware",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Lightmatter 官方新闻稿导语、16波长 DWDM 架构技术说明及样品评价套件段落",
+              "predicate_reason": "原文明确记载 Passage 样片使用16波长 DWDM 架构；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "既有 NVIDIA 2025年3月 CPO 网络交换机发布是交换机平台事件，此次 Lightmatter/Qualcomm 2026年3月 16波长单纤1.6Tb/s 样片为独立企业、芯粒和样片验证，非同一产品或同一事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-d7ffd49f5b17128dce3445b5.md",
+      "resolved_entities": [
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
+          ]
+        },
+        {
+          "id": "tech-dwdm",
+          "name": "Dense Wavelength Division Multiplexing",
+          "type": "concept",
+          "matched_aliases": [
+            "DWDM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "credo-zeroflap-224g-16t-20260915",
+      "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+      "parent": "o-sip",
+      "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+      "event_date": "2026-09-15",
+      "summary": "Credo 宣布224G每通道1.6T ZeroFlap 模块，整合 DSP、Kfir200 硅光 PIC 及 PILOT 链路诊断平台。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure",
+      "id": "e-d843efc125f297447c3db377",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Credo",
+        "ZeroFlap",
+        "PILOT",
+        "PIC",
+        "硅光"
+      ],
+      "related": [
+        "n-fabric",
+        "o-cpo"
+      ],
+      "entities": [
+        "org-credo",
+        "tech-pic",
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "credo",
+            "mention": "Credo",
+            "canonical_id": "org-credo",
+            "verification": "Credo 自身发布新光收发器并列明产品组件。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。"
+          },
+          {
+            "key": "zf",
+            "mention": "ZeroFlap",
+            "verification": "发布明确224G-based ZeroFlap 1.6T 光模块产品系列，含实时诊断。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。",
+            "candidate": {
+              "name": "Credo ZeroFlap optical transceivers",
+              "type": "product",
+              "aliases": [
+                "ZeroFlap"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pilot",
+            "mention": "PILOT",
+            "verification": "公告明确 PILOT 为实时链路诊断与分析平台。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。",
+            "candidate": {
+              "name": "Credo PILOT diagnostic platform",
+              "type": "product",
+              "aliases": [
+                "PILOT"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pic",
+            "mention": "PIC",
+            "canonical_id": "tech-pic",
+            "verification": "公告明确 Kfir200 是 silicon photonics based photonic integrated circuit。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。"
+          },
+          {
+            "key": "sip",
+            "mention": "硅光",
+            "canonical_id": "tech-silicon-photonics",
+            "verification": "发布明确 Kfir200 硅光器件与 DSP 的产品集成。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "zf",
+            "predicate": "uses",
+            "object": "pic",
+            "statement": "ZeroFlap 新模块整合硅光 PIC",
+            "boundary": "产品发布，非独立量产测试",
+            "verification": "原文 公告组件集成段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Credo 9月15日公告首段、Kfir200 Silicon Photonics PIC Integration 技术小节",
+              "predicate_reason": "原文明确记载 ZeroFlap 新模块整合硅光 PIC；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "既有 NVIDIA 2025年3月 CPO 网络交换机发布与 Credo 2026年9月 224G/lane 1.6T ZeroFlap 可插拔产品发布在主体、封装形态、遥测机制、日期及事件上均不同，不能合并。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-d843efc125f297447c3db377.md",
+      "resolved_entities": [
+        {
+          "id": "org-credo",
+          "name": "Credo",
+          "type": "organization",
+          "matched_aliases": [
+            "Credo"
+          ]
+        },
+        {
+          "id": "tech-pic",
+          "name": "Photonic Integrated Circuit",
+          "type": "concept",
+          "matched_aliases": [
+            "PIC"
+          ]
+        },
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "硅光"
           ]
         }
       ],
@@ -7980,6 +9640,120 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "digital-realty-servicefabric-mcp-20260617",
+      "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+      "parent": "n-autonomy",
+      "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+      "event_date": "2026-06-17",
+      "summary": "Digital Realty 发布 ServiceFabric MCP，基于 AIPx 及策略/编排机制，提供代理可调用的 connectivity design、provisioning、API 接口，覆盖平台及第三方800多个数据中心。",
+      "source_type": "企业或机构官方发布",
+      "checked_date": "2026-12-24",
+      "source_key": "url:https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+      "id": "e-fbbb5d399a2eb00eed14edc8",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Digital Realty",
+        "ServiceFabric MCP",
+        "MCP",
+        "AIPx"
+      ],
+      "related": [
+        "n-bus",
+        "n-wa"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "dr",
+            "mention": "Digital Realty",
+            "verification": "官方投资人公告明确其数据中心运营商和 ServiceFabric 发布者身份。",
+            "candidate": {
+              "name": "Digital Realty",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sf",
+            "mention": "ServiceFabric MCP",
+            "verification": "公告明确该控制接口产品提供 AI-native programmable controls。",
+            "candidate": {
+              "name": "Digital Realty ServiceFabric MCP",
+              "type": "product",
+              "aliases": [
+                "ServiceFabric MCP"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mcp",
+            "mention": "MCP",
+            "verification": "公告说明 Model Context Protocol 作为 Agent 与基础设施的标准化接口。",
+            "candidate": {
+              "name": "Model Context Protocol",
+              "type": "standard",
+              "aliases": [
+                "MCP"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "aipx",
+            "mention": "AIPx",
+            "verification": "原文明确 AIPx 是该控制面的底层架构与私有互联机制。",
+            "candidate": {
+              "name": "AI Private Exchange",
+              "type": "technology",
+              "aliases": [
+                "AIPx"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "sf",
+            "predicate": "implements",
+            "object": "mcp",
+            "statement": "ServiceFabric MCP 使用 Model Context Protocol 提供 Agent 访问控制面",
+            "boundary": "已发布且内部验证；客户范围未独立核实",
+            "verification": "原文 公告导语及 four capability areas 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "standard",
+              "mode": "documented_operation",
+              "source_locator": "公告导语及 four capability areas",
+              "predicate_reason": "原文明确记载 ServiceFabric MCP 使用 Model Context Protocol 提供 Agent 访问控制面；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 112,
+        "base_sha": "1f0fb5cf6b53bc8f17d5fa54b6a68316fce0764c"
+      },
+      "path": "nodes/e-fbbb5d399a2eb00eed14edc8.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -14094,10 +15868,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 19,
+        "pending": 34,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 30,
+        "entity_candidates": 36,
+        "relation_candidates": 45,
         "trend_candidates": 4
       },
       "items": [
@@ -14214,6 +15988,115 @@
           "trend_candidates": []
         },
         {
+          "id": "e-09dca9f505e9507929cb97cd",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "oran",
+              "mention": "O-RAN Alliance",
+              "verification": "原文为 O-RAN Alliance 官方公告，明确其规范发布及R005工作。",
+              "candidate": {
+                "name": "O-RAN Alliance",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "r005",
+              "mention": "R005",
+              "verification": "原标题明确 Specification Release 5 (O-RAN-R005) 已完成。",
+              "candidate": {
+                "name": "O-RAN Release 5",
+                "type": "standard",
+                "aliases": [
+                  "R005",
+                  "O-RAN-R005"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "oran",
+              "predicate": "publishes",
+              "object": "r005",
+              "statement": "O-RAN Alliance 公开 R005 规范完成公告",
+              "boundary": "规范工作完成2025年11月，2026-06-08是公告",
+              "verification": "原文 公告完成时间与 release notes 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "standard",
+                "mode": "publication",
+                "source_locator": "公告完成时间与 release notes 段",
+                "predicate_reason": "原文明确记载 O-RAN Alliance 公开 R005 规范完成公告；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "astera",
+              "mention": "Astera Labs",
+              "verification": "官方投资人公告明确 Astera Labs 为半导体互联方案厂商和 Orion 发布者。",
+              "candidate": {
+                "name": "Astera Labs",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "orion",
+              "mention": "Orion",
+              "verification": "原文明确 Orion 为 compute-agnostic 机架级参考设计。",
+              "candidate": {
+                "name": "Astera Labs Orion",
+                "type": "product",
+                "aliases": [
+                  "Orion"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "astera",
+              "predicate": "develops",
+              "object": "orion",
+              "statement": "Astera Labs 公布自身 Orion 模块化参考架构",
+              "boundary": "设计发布，非量产证明",
+              "verification": "原文 公告首段及 modular rack scale 部分 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "公告首段及 modular rack scale 部分",
+                "predicate_reason": "原文明确记载 Astera Labs 公布自身 Orion 模块化参考架构；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-2067040fec9cdb50683e0733",
           "state": "closed",
           "entities": [],
@@ -14294,6 +16177,72 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-2b2fb65a6d9c0ccc5f14a416",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "aureon",
+              "mention": "Aureon",
+              "verification": "公告的 About Aureon 确认其美国中西部连接及数据中心服务商身份。",
+              "candidate": {
+                "name": "Aureon",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "t3",
+              "mention": "t3 Broadband",
+              "verification": "新闻稿 About t3 Broadband 明确其网络基础设施设计和交付角色。",
+              "candidate": {
+                "name": "t3 Broadband",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ice7",
+              "mention": "ICE7",
+              "verification": "原文明确 1.2T ICE7 是此次部署的相干光学器件。",
+              "candidate": {
+                "name": "Nokia ICE7 coherent optics",
+                "type": "product",
+                "aliases": [
+                  "ICE7"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "aureon",
+              "predicate": "uses",
+              "object": "ice7",
+              "statement": "Aureon 的所披露网络部署采用 ICE7 相干光器件",
+              "boundary": "厂商部署披露，非独立验收",
+              "verification": "原文 powered by Nokia optical solutions 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "powered by Nokia optical solutions 段",
+                "predicate_reason": "原文明确记载 Aureon 的所披露网络部署采用 ICE7 相干光器件；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-2c4e012764d1e285c9a96ef9",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -14315,10 +16264,328 @@
           "trend_candidates": []
         },
         {
+          "id": "e-3fca8079600546da742aff41",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "internet2",
+              "mention": "Internet2",
+              "verification": "原文明确是美国科研教育网络和非营利组织，提供生产骨干试验路径。",
+              "candidate": {
+                "name": "Internet2",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "wl6n",
+              "mention": "WaveLogic 6 Nano",
+              "verification": "原文明确为执行800G 2104公里演示的相干可插拔模块。",
+              "candidate": {
+                "name": "Ciena WaveLogic 6 Nano",
+                "type": "product",
+                "aliases": [
+                  "WaveLogic 6 Nano"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "internet2",
+              "predicate": "uses",
+              "object": "wl6n",
+              "statement": "Internet2 生产骨干上的联合试验使用 WaveLogic 6 Nano",
+              "boundary": "试验而非全面生产服务",
+              "verification": "原文 Successful 2,104 km trial 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Successful 2,104 km trial 段",
+                "predicate_reason": "原文明确记载 Internet2 生产骨干上的联合试验使用 WaveLogic 6 Nano；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-42ad5697a6e501960ecf7d7a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "amp",
+              "mention": "多轨光放大器",
+              "verification": "Nokia 公告的 multi-rail in-line amplifier 小节定义按多纤部署的线放密度和机架结构。",
+              "candidate": {
+                "name": "Multi-rail in-line amplifier",
+                "type": "technology",
+                "aliases": [
+                  "多轨光放大器"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "nokia",
+              "predicate": "publishes",
+              "object": "amp",
+              "statement": "Nokia 发布多轨线放技术设计",
+              "boundary": "发布与预期可用，未证明生产部署",
+              "verification": "原文 Multi-rail in-line amplifier 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "Multi-rail in-line amplifier 段",
+                "predicate_reason": "原文明确记载 Nokia 发布多轨线放技术设计；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-2ab6d53e717a0e0d",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-470ae3b79587f43bb8f101c5",
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-4ada081877438011cdbc4ee5",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "hotwire",
+              "mention": "Hotwire",
+              "verification": "客户官网明确自身选择 Nokia 建设区域网络，且经营光纤接入服务。",
+              "candidate": {
+                "name": "Hotwire Communications",
+                "type": "organization",
+                "aliases": [
+                  "Hotwire"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "sr",
+              "mention": "7750 Service Router",
+              "verification": "官方明确该路由器平台集中 IP 路由与光能力，项目拟采用。",
+              "candidate": {
+                "name": "Nokia 7750 Service Router",
+                "type": "product",
+                "aliases": [
+                  "7750 Service Router"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "hotwire",
+              "predicate": "plans_to_use",
+              "object": "sr",
+              "statement": "Hotwire 宣布将采用 Nokia 7750 Service Router 建设新网络",
+              "boundary": "计划，预计2027年初上线",
+              "verification": "原文 公告中 optimized architecture 与 go-live 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "product",
+                "mode": "planned",
+                "source_locator": "公告中 optimized architecture 与 go-live 段",
+                "predicate_reason": "原文明确记载 Hotwire 宣布将采用 Nokia 7750 Service Router 建设新网络；按该事件真实语义使用 plans_to_use，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-57e1be1d2632667eb37ac04b",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "eaton",
+              "mention": "Eaton",
+              "verification": "Eaton 官方公告明确其电力管理企业和 Beam 方案发布主体。",
+              "candidate": {
+                "name": "Eaton",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "beam",
+              "mention": "Beam Rubin DSX",
+              "verification": "官方发布定义为从网侧供电到芯片冷却的模块化解决方案。",
+              "candidate": {
+                "name": "Eaton Beam Rubin DSX",
+                "type": "product",
+                "aliases": [
+                  "Beam Rubin DSX"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "eaton",
+              "predicate": "develops",
+              "object": "beam",
+              "statement": "Eaton 发布自有 Beam Rubin DSX 供电与冷却方案",
+              "boundary": "参考设计，不是客户实测",
+              "verification": "原文 官方公告导语及 platform 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "官方公告导语及 platform 段",
+                "predicate_reason": "原文明确记载 Eaton 发布自有 Beam Rubin DSX 供电与冷却方案；按该事件真实语义使用 develops，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-5a5396b544689ba3370a0018",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "akamai",
+              "mention": "Akamai",
+              "verification": "Akamai 官方发布明确自身全球边缘和推理云平台运营方。",
+              "candidate": {
+                "name": "Akamai Technologies",
+                "type": "organization",
+                "aliases": [
+                  "Akamai"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "grid",
+              "mention": "AI Grid",
+              "verification": "原文明确 NVIDIA AI Grid 是分布式推理部署参考设计。",
+              "candidate": {
+                "name": "NVIDIA AI Grid",
+                "type": "technology",
+                "aliases": [
+                  "AI Grid"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "akamai",
+              "predicate": "uses",
+              "object": "grid",
+              "statement": "Akamai 宣布实施 NVIDIA AI Grid 架构",
+              "boundary": "滚动部署，不能外推所有边缘节点",
+              "verification": "原文 Architecture of Tokenomics 及公告导语 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Architecture of Tokenomics 及公告导语",
+                "predicate_reason": "原文明确记载 Akamai 宣布实施 NVIDIA AI Grid 架构；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-71636bdf3605352a4ea33ebc",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "marvell",
+              "mention": "Marvell",
+              "verification": "Marvell 官方投资及新闻稿明确为收购方和数据基础设施半导体厂商。",
+              "candidate": {
+                "name": "Marvell Technology",
+                "type": "organization",
+                "aliases": [
+                  "Marvell"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "polariton",
+              "mention": "Polariton",
+              "verification": "公告明确瑞士等离激元硅光器件研发企业，是该次收购目标。",
+              "candidate": {
+                "name": "Polariton Technologies",
+                "type": "organization",
+                "aliases": [
+                  "Polariton"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "marvell",
+              "predicate": "acquires",
+              "object": "polariton",
+              "statement": "Marvell 宣布收购 Polariton Technologies",
+              "boundary": "公司公告；不推断交割或量产",
+              "verification": "原文 新闻稿导语 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "organization",
+                "mode": "publication",
+                "source_locator": "Marvell 原始新闻稿导语及关于 Polariton 技术与收购的开头段落",
+                "predicate_reason": "原文明确记载 Marvell 宣布收购 Polariton Technologies；按该事件真实语义使用 acquires，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -14396,6 +16663,63 @@
               "state": "type_review",
               "subject_id": "org-ericsson",
               "object_id": "org-7f1372afe1651394"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-88e6d2430e56e5470bc9bb2a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ms",
+              "mention": "Microsoft",
+              "verification": "Azure 官方网络博客明确 Microsoft 为云网络建设和运营主体。",
+              "candidate": {
+                "name": "Microsoft",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {
+                  "org-c47db7d91e32416a": "Microsoft Research 是 Microsoft 的研究组织，而此公告主体为云网络业务和生产部署，规范公司身份应与研究机构区分。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "hcf",
+              "mention": "空芯光纤",
+              "verification": "文章明确 HCF 空芯光纤技术用于 Azure 实际生产网络。",
+              "candidate": {
+                "name": "Hollow Core Fiber",
+                "type": "technology",
+                "aliases": [
+                  "空芯光纤",
+                  "HCF"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ms",
+              "predicate": "uses",
+              "object": "hcf",
+              "statement": "Microsoft Azure 生产网络采用空芯光纤",
+              "boundary": "公司披露，部分区域线路实际承载流量；不推断所有长度",
+              "verification": "原文 Delivering at scale 段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "Delivering at scale 段",
+                "predicate_reason": "原文明确记载 Microsoft Azure 生产网络采用空芯光纤；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -14591,6 +16915,156 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-abcb0b2df097f7d13c7d4444",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "oif",
+              "mention": "OIF",
+              "verification": "公告由 OIF 官方发布，说明其组织负责跨厂光网络互操作规范。",
+              "candidate": {
+                "name": "Optical Internetworking Forum",
+                "type": "organization",
+                "aliases": [
+                  "OIF"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "zr",
+              "mention": "1600ZR",
+              "verification": "原文明确发布 1600ZR Coherent Interfaces Implementation Agreement，定义1.6T单波链路。",
+              "candidate": {
+                "name": "OIF 1600ZR",
+                "type": "standard",
+                "aliases": [
+                  "1600ZR"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "oif",
+              "predicate": "publishes",
+              "object": "zr",
+              "statement": "OIF 正式发布1600ZR实施协议",
+              "boundary": "规范，不证明实际部署",
+              "verification": "原文 公告导语及 IA 技术范围 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "standard",
+                "mode": "publication",
+                "source_locator": "公告导语及 IA 技术范围",
+                "predicate_reason": "原文明确记载 OIF 正式发布1600ZR实施协议；按该事件真实语义使用 publishes，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-acde3a753a27125fd5da21cc",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ne",
+              "mention": "Northeastern",
+              "verification": "机构署名公告明确该大学所属 INSI Open6G 研究测试中心完成开放原型系统。",
+              "candidate": {
+                "name": "Northeastern University",
+                "type": "organization",
+                "aliases": [
+                  "Northeastern"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "otic",
+              "mention": "Open6G OTIC",
+              "verification": "官方发布明确是研究人员进行下一代开放无线技术原型集成验证的测试中心。",
+              "candidate": {
+                "name": "Open6G OTIC",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "aerial",
+              "mention": "AI Aerial",
+              "verification": "原文明确 NVIDIA AI Aerial 软件用于 L1、L2 与四层 CSI 反馈预编码 GPU 加速。",
+              "candidate": {
+                "name": "NVIDIA AI Aerial",
+                "type": "product",
+                "aliases": [
+                  "AI Aerial"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "oai",
+              "mention": "OpenAirInterface",
+              "verification": "公告明确 OpenAirInterface 提供开源 L2+ RAN 栈与系统集成软件。",
+              "candidate": {
+                "name": "OpenAirInterface",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "amp",
+              "mention": "AmpliTech",
+              "verification": "公告与原始厂商新闻共同确认其 Category B 射频设备提供方。",
+              "candidate": {
+                "name": "AmpliTech Group",
+                "type": "organization",
+                "aliases": [
+                  "AmpliTech"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "otic",
+              "predicate": "uses",
+              "object": "aerial",
+              "statement": "Open6G OTIC 开源原型采用 NVIDIA AI Aerial 软件进行 L1 与 L2 处理。",
+              "boundary": "研究实验原型，非实际生产商用或独立复验。",
+              "verification": "大学机构发布的 demonstration 段明确 NVIDIA AI Aerial 用于 GPU 加速 L1/L2，和 OAI L2+结合。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "研究机构原始公告 Two-stage precoding 与 integration of NVIDIA AI Aerial 段",
+                "predicate_reason": "原文明确测试中心在原型中采用 Aerial 软件作为物理层处理机制，不是单纯企业共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-b91cdd64878bf7f0f5f8a5fe",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -14695,6 +17169,130 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-d7ffd49f5b17128dce3445b5",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lm",
+              "mention": "Lightmatter",
+              "verification": "其原始公告明确 Lightmatter 提供 Passage 光子引擎及样片验证。",
+              "candidate": {
+                "name": "Lightmatter",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "qc",
+              "mention": "Qualcomm",
+              "verification": "原文明确其112G PAM4 SerDes 参与样片集成。",
+              "candidate": {
+                "name": "Qualcomm Technologies",
+                "type": "organization",
+                "aliases": [
+                  "Qualcomm"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "passage",
+              "mention": "Passage",
+              "verification": "原文明确 Passage 为 CPO 光子引擎及评估模块产品。",
+              "candidate": {
+                "name": "Lightmatter Passage",
+                "type": "product",
+                "aliases": [
+                  "Passage"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "passage",
+              "predicate": "implements",
+              "object": "dwdm",
+              "statement": "Passage 样片使用16波长 DWDM 架构",
+              "boundary": "样片验证，不是量产",
+              "verification": "原文 新闻稿首段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "hardware",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Lightmatter 官方新闻稿导语、16波长 DWDM 架构技术说明及样品评价套件段落",
+                "predicate_reason": "原文明确记载 Passage 样片使用16波长 DWDM 架构；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-dwdm"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-d843efc125f297447c3db377",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "zf",
+              "mention": "ZeroFlap",
+              "verification": "发布明确224G-based ZeroFlap 1.6T 光模块产品系列，含实时诊断。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。",
+              "candidate": {
+                "name": "Credo ZeroFlap optical transceivers",
+                "type": "product",
+                "aliases": [
+                  "ZeroFlap"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "pilot",
+              "mention": "PILOT",
+              "verification": "公告明确 PILOT 为实时链路诊断与分析平台。；已逐项核对 Credo 官方新闻稿 2026 年9月15日发布及所述组件身份、技术机制和产品边界。",
+              "candidate": {
+                "name": "Credo PILOT diagnostic platform",
+                "type": "product",
+                "aliases": [
+                  "PILOT"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "zf",
+              "predicate": "uses",
+              "object": "pic",
+              "statement": "ZeroFlap 新模块整合硅光 PIC",
+              "boundary": "产品发布，非独立量产测试",
+              "verification": "原文 公告组件集成段 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Credo 9月15日公告首段、Kfir200 Silicon Photonics PIC Integration 技术小节",
+                "predicate_reason": "原文明确记载 ZeroFlap 新模块整合硅光 PIC；按该事件真实语义使用 uses，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-pic"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-e18fd34e3b49d769b93a2363",
@@ -14910,6 +17508,88 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-fbbb5d399a2eb00eed14edc8",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "dr",
+              "mention": "Digital Realty",
+              "verification": "官方投资人公告明确其数据中心运营商和 ServiceFabric 发布者身份。",
+              "candidate": {
+                "name": "Digital Realty",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "sf",
+              "mention": "ServiceFabric MCP",
+              "verification": "公告明确该控制接口产品提供 AI-native programmable controls。",
+              "candidate": {
+                "name": "Digital Realty ServiceFabric MCP",
+                "type": "product",
+                "aliases": [
+                  "ServiceFabric MCP"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mcp",
+              "mention": "MCP",
+              "verification": "公告说明 Model Context Protocol 作为 Agent 与基础设施的标准化接口。",
+              "candidate": {
+                "name": "Model Context Protocol",
+                "type": "standard",
+                "aliases": [
+                  "MCP"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "aipx",
+              "mention": "AIPx",
+              "verification": "原文明确 AIPx 是该控制面的底层架构与私有互联机制。",
+              "candidate": {
+                "name": "AI Private Exchange",
+                "type": "technology",
+                "aliases": [
+                  "AIPx"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "sf",
+              "predicate": "implements",
+              "object": "mcp",
+              "statement": "ServiceFabric MCP 使用 Model Context Protocol 提供 Agent 访问控制面",
+              "boundary": "已发布且内部验证；客户范围未独立核实",
+              "verification": "原文 公告导语及 four capability areas 明确支持该主体、客体、方向及限定技术动作；不是仅凭共现或推断因果。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "standard",
+                "mode": "documented_operation",
+                "source_locator": "公告导语及 four capability areas",
+                "predicate_reason": "原文明确记载 ServiceFabric MCP 使用 Model Context Protocol 提供 Agent 访问控制面；按该事件真实语义使用 implements，不把规划、合作共现或性能声明泛化成商用事实。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-n-dynamo-disaggregation",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -15012,8 +17692,11 @@
     },
     "gaps": {
       "evidence_without_entities": [
+        "e-0f1b24afbbae4bd95e5fc1a3",
         "e-2c4e012764d1e285c9a96ef9",
-        "e-b91cdd64878bf7f0f5f8a5fe"
+        "e-88e6d2430e56e5470bc9bb2a",
+        "e-b91cdd64878bf7f0f5f8a5fe",
+        "e-fbbb5d399a2eb00eed14edc8"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -15059,11 +17742,11 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 49,
+      "verified_evidence": 64,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
-      "trends_with_related_evidence_pending_review": 23,
-      "trends_without_direct_evidence_links": 15
+      "trends_with_related_evidence_pending_review": 27,
+      "trends_without_direct_evidence_links": 11
     },
     "review_queue": [
       {
@@ -15175,9 +17858,225 @@
         "state": "review_existing"
       },
       {
+        "id": "n-wa",
+        "title": "跨集群与跨地域 AI 网络",
+        "related_verified_events": 10,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-82c1c76b43e420446caa5a47",
+            "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
+            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
+            "source_type": "运营商原始正式商用发布",
+            "event_date": "2026-11-30",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-4ada081877438011cdbc4ee5",
+            "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-04",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c1af66c1f7bd0b4860e67fb8",
+            "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
+            "source_type": "设备商官方技术演示披露",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-18",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-fbbb5d399a2eb00eed14edc8",
+            "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2701672d804aadf91a348dae",
+            "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
+            "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
+            "source_type": "云客户官方部署与合同披露",
+            "event_date": "2026-03-19",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-5a5396b544689ba3370a0018",
+            "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+            "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 10,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-4ada081877438011cdbc4ee5",
+            "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-04",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-18",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-071a7ad4a0538da550b9400c",
+            "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+            "source_type": "设备商官方技术说明",
+            "event_date": "2026-05-14",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-a98e5b510cb88f397b3170cb",
+            "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+            "source_type": "运营商官方服务机制说明",
+            "event_date": "2025-10-17",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv3",
         "title": "KV 感知路由",
-        "related_verified_events": 8,
+        "related_verified_events": 9,
         "candidate_evidence": [
           {
             "id": "e-e18fd34e3b49d769b93a2363",
@@ -15240,6 +18139,16 @@
             ]
           },
           {
+            "id": "e-5a5396b544689ba3370a0018",
+            "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+            "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
             "id": "e-n-dynamo",
             "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
             "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
@@ -15257,6 +18166,84 @@
             "event_date": null,
             "reasons": [
               "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2067040fec9cdb50683e0733",
+            "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+            "source_type": "厂商官方技术新闻稿",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-6g-ran-ericsson-20261221",
+            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-09dca9f505e9507929cb97cd",
+            "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-08",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-air",
+            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "source_type": "运营商官方试验公告",
+            "event_date": "2025-10-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "parent"
             ]
           }
         ],
@@ -15331,6 +18318,74 @@
         "state": "review_existing"
       },
       {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-e854e30e4ae76d51d9ef653b",
+            "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+            "source_type": "厂商官方技术博客（Coherent）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-senko-jpt-20261221",
+            "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+            "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv4",
         "title": "跨集群 KV 传输",
         "related_verified_events": 5,
@@ -15389,125 +18444,9 @@
         "state": "review_existing"
       },
       {
-        "id": "n-wa",
-        "title": "跨集群与跨地域 AI 网络",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-21aa1cbcea3487ebf8063488",
-            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
-            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
-            "source_type": "运营商官方产品发布公告",
-            "event_date": "2026-12-04",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-82c1c76b43e420446caa5a47",
-            "title": "AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通",
-            "source_url": "https://about.att.com/story/2026/attbiz-aws-last-mile.html",
-            "source_type": "运营商原始正式商用发布",
-            "event_date": "2026-11-30",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-c1af66c1f7bd0b4860e67fb8",
-            "title": "NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排",
-            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
-            "source_type": "设备商官方技术演示披露",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-2701672d804aadf91a348dae",
-            "title": "Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力",
-            "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/",
-            "source_type": "云客户官方部署与合同披露",
-            "event_date": "2026-03-19",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-ai-ran",
-        "title": "AI-RAN 与 RAN 计算融合",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-2067040fec9cdb50683e0733",
-            "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
-            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
-            "source_type": "厂商官方技术新闻稿",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-w-6g-ran-ericsson-20261221",
-            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
-            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
-            "source_type": "厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-w-air",
-            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
-            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
-            "source_type": "运营商官方试验公告",
-            "event_date": "2025-10-29",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-w-air-alliance",
-            "title": "AI-RAN Alliance：三类发展方向",
-            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
-            "source_type": "联盟白皮书",
-            "event_date": "2024-12",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
-        "related_verified_events": 4,
+        "related_verified_events": 5,
         "candidate_evidence": [
           {
             "id": "e-36a73e7707ac3599d2a0e1fc",
@@ -15527,6 +18466,16 @@
             "event_date": "2026-10-12",
             "reasons": [
               "parent"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
             ]
           },
           {
@@ -15553,20 +18502,68 @@
         "state": "review_existing"
       },
       {
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "related_verified_events": 4,
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "related_verified_events": 5,
         "candidate_evidence": [
           {
-            "id": "e-e854e30e4ae76d51d9ef653b",
-            "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
-            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
-            "source_type": "厂商官方技术博客（Coherent）",
-            "event_date": "2026-12-22",
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
             "reasons": [
               "parent"
             ]
           },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "related_verified_events": 5,
+        "candidate_evidence": [
           {
             "id": "e-07813a07f4ab38de7d0e085d",
             "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
@@ -15578,13 +18575,33 @@
             ]
           },
           {
-            "id": "e-o-cpo-senko-jpt-20261221",
-            "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
-            "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
             "reasons": [
               "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "related"
             ]
           },
           {
@@ -15594,55 +18611,7 @@
             "source_type": "企业官方公告",
             "event_date": "2025-03-18",
             "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 4,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-21aa1cbcea3487ebf8063488",
-            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
-            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
-            "source_type": "运营商官方产品发布公告",
-            "event_date": "2026-12-04",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-071a7ad4a0538da550b9400c",
-            "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
-            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
-            "source_type": "设备商官方技术说明",
-            "event_date": "2026-05-14",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-a98e5b510cb88f397b3170cb",
-            "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
-            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
-            "source_type": "运营商官方服务机制说明",
-            "event_date": "2025-10-17",
-            "reasons": [
-              "parent"
+              "related"
             ]
           }
         ],
@@ -15651,7 +18620,7 @@
       {
         "id": "n-autonomy",
         "title": "自治网络与网络智能体",
-        "related_verified_events": 3,
+        "related_verified_events": 4,
         "candidate_evidence": [
           {
             "id": "e-f0c5cf8eec70d71e4d2c0183",
@@ -15682,6 +18651,16 @@
             "reasons": [
               "related"
             ]
+          },
+          {
+            "id": "e-fbbb5d399a2eb00eed14edc8",
+            "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-17",
+            "reasons": [
+              "parent"
+            ]
           }
         ],
         "state": "review_existing"
@@ -15689,7 +18668,7 @@
       {
         "id": "n-kv5",
         "title": "跨地域 / 跨云 KV 分发",
-        "related_verified_events": 3,
+        "related_verified_events": 4,
         "candidate_evidence": [
           {
             "id": "e-36a73e7707ac3599d2a0e1fc",
@@ -15720,43 +18699,63 @@
             "reasons": [
               "related"
             ]
+          },
+          {
+            "id": "e-5a5396b544689ba3370a0018",
+            "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+            "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
           }
         ],
         "state": "review_existing"
       },
       {
-        "id": "n-scaleup",
-        "title": "Scale-up / 超节点互联",
-        "related_verified_events": 3,
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "related_verified_events": 4,
         "candidate_evidence": [
           {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
             "event_date": "2026-12-21",
             "reasons": [
               "related"
             ]
           },
           {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
             "reasons": [
-              "related"
+              "parent"
             ]
           },
           {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
             "reasons": [
               "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "related"
             ]
           }
         ],
@@ -15765,7 +18764,7 @@
       {
         "id": "w-test",
         "title": "无线自主测试床与数字孪生",
-        "related_verified_events": 3,
+        "related_verified_events": 4,
         "candidate_evidence": [
           {
             "id": "e-8d92b7118b3ae223af5f8ab6",
@@ -15795,6 +18794,54 @@
             "event_date": "2026-12-22",
             "reasons": [
               "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-mimo",
+        "title": "极致 MIMO 与连续覆盖",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-d779c48c530416b328988429",
+            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
+            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+            "source_type": "厂商官方新闻稿（Ericsson）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "related"
             ]
           }
         ],
@@ -15829,26 +18876,26 @@
         "state": "review_existing"
       },
       {
-        "id": "o-sip",
-        "title": "硅光与异质集成",
+        "id": "o-cl",
+        "title": "C+L 与宽带光系统",
         "related_verified_events": 2,
         "candidate_evidence": [
           {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
+            "id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-18",
             "reasons": [
               "related"
             ]
           },
           {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
             "reasons": [
               "related"
             ]
@@ -15913,46 +18960,54 @@
         "state": "review_existing"
       },
       {
-        "id": "w-mimo",
-        "title": "极致 MIMO 与连续覆盖",
-        "related_verified_events": 2,
+        "id": "n-bus",
+        "title": "嵌入式推理数据总线",
+        "related_verified_events": 1,
         "candidate_evidence": [
           {
-            "id": "e-d779c48c530416b328988429",
-            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
-            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
+            "id": "e-fbbb5d399a2eb00eed14edc8",
+            "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-17",
             "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-85f3e7bc5ced21cf21b4c4b3",
-            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
-            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
-            "source_type": "厂商官方新闻稿（Ericsson）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
+              "related"
             ]
           }
         ],
         "state": "review_existing"
       },
       {
-        "id": "o-coherent",
-        "title": "相干光与 oDSP 演进",
+        "id": "o-fst",
+        "title": "全频谱转发 FST",
         "related_verified_events": 1,
         "candidate_evidence": [
           {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
             "reasons": [
               "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-hcf",
+        "title": "空芯光纤与低时延光链路",
+        "related_verified_events": 1,
+        "candidate_evidence": [
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "parent"
             ]
           }
         ],
@@ -16032,13 +19087,6 @@
         "state": "review_existing"
       },
       {
-        "id": "n-bus",
-        "title": "嵌入式推理数据总线",
-        "related_verified_events": 0,
-        "candidate_evidence": [],
-        "state": "research_gap"
-      },
-      {
         "id": "n-data",
         "title": "网络数据与流式计算融合",
         "related_verified_events": 0,
@@ -16067,29 +19115,8 @@
         "state": "research_gap"
       },
       {
-        "id": "o-cl",
-        "title": "C+L 与宽带光系统",
-        "related_verified_events": 0,
-        "candidate_evidence": [],
-        "state": "research_gap"
-      },
-      {
         "id": "o-dmb",
         "title": "多路子载波与 DMB",
-        "related_verified_events": 0,
-        "candidate_evidence": [],
-        "state": "research_gap"
-      },
-      {
-        "id": "o-fst",
-        "title": "全频谱转发 FST",
-        "related_verified_events": 0,
-        "candidate_evidence": [],
-        "state": "research_gap"
-      },
-      {
-        "id": "o-hcf",
-        "title": "空芯光纤与低时延光链路",
         "related_verified_events": 0,
         "candidate_evidence": [],
         "state": "research_gap"
@@ -16141,6 +19168,18 @@
       "version": 1,
       "events": [
         {
+          "id": "evt-016bf69c93af1bea7752795a2f220360",
+          "event_key": "microsoft-azure-hcf-15000km-20261215",
+          "evidence_id": "e-88e6d2430e56e5470bc9bb2a",
+          "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+          "event_date": "2026-12-15",
+          "date_precision": "day",
+          "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-hcf"
+        },
+        {
           "id": "evt-0866c2d737c450748b4786903c8e2c6d",
           "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
           "evidence_id": "e-c1af66c1f7bd0b4860e67fb8",
@@ -16153,6 +19192,18 @@
           "parent": "ai-facility-energy"
         },
         {
+          "id": "evt-0a03b1d0816c68ef28bf1e33dde63e37",
+          "event_key": "oif-1600zr-ia-publication-20260909",
+          "evidence_id": "e-abcb0b2df097f7d13c7d4444",
+          "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+          "event_date": "2026-09-09",
+          "date_precision": "day",
+          "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-coherent"
+        },
+        {
           "id": "evt-0fd90f0129de183705381858c6a40807",
           "event_key": "intel-gpu-d270-qwen4-inference-20261223",
           "evidence_id": "e-d541cd30592eaed7e483cabd",
@@ -16163,6 +19214,18 @@
           "source_type": "厂商官方技术新闻稿",
           "checked_date": "2026-12-23",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-14b2bcb48bb6d89a57a32204d6e8cd87",
+          "event_key": "nokia-application-optimized-optical-portfolio-20260316",
+          "evidence_id": "e-42ad5697a6e501960ecf7d7a",
+          "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+          "event_date": "2026-03-16",
+          "date_precision": "day",
+          "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-transport"
         },
         {
           "id": "evt-17e4ed0ae9583e0ff909c261056e4074",
@@ -16261,6 +19324,30 @@
           "parent": "n-kv2"
         },
         {
+          "id": "evt-3423ce40b6ed2b649903c44c0d40c8cb",
+          "event_key": "nokia-hotwire-ip-optical-ai-fabric-20261104",
+          "evidence_id": "e-4ada081877438011cdbc4ee5",
+          "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+          "event_date": "2026-11-04",
+          "date_precision": "day",
+          "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-dci"
+        },
+        {
+          "id": "evt-35a05cfab96c55ffe1ce2200eb49b844",
+          "event_key": "northeastern-open6g-massive-mimo-airan-prototype-20260520",
+          "evidence_id": "e-acde3a753a27125fd5da21cc",
+          "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+          "event_date": "2026-05-20",
+          "date_precision": "day",
+          "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+          "source_type": "大学研究机构原始对外发布（代发平台）",
+          "checked_date": "2026-12-24",
+          "parent": "w-test"
+        },
+        {
           "id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
           "event_key": "nvidia-dynamo-disaggregated-serving-nixl-documentation",
           "evidence_id": "e-n-dynamo-disaggregation",
@@ -16309,6 +19396,18 @@
           "parent": "o-dci"
         },
         {
+          "id": "evt-59fb3d4790ac6d112a857698528b5ace",
+          "event_key": "astera-orion-compute-agnostic-rack-20261012",
+          "evidence_id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+          "event_date": "2026-10-12",
+          "date_precision": "day",
+          "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "n-scaleup"
+        },
+        {
           "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
           "event_key": "amd-kernelforge-open-source-20261221",
           "evidence_id": "e-2c4e012764d1e285c9a96ef9",
@@ -16355,6 +19454,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-22",
           "parent": "w-mimo"
+        },
+        {
+          "id": "evt-84ab887d2be72f0435437977e23b8043",
+          "event_key": "credo-zeroflap-224g-16t-20260915",
+          "evidence_id": "e-d843efc125f297447c3db377",
+          "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+          "event_date": "2026-09-15",
+          "date_precision": "day",
+          "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-sip"
         },
         {
           "id": "evt-894b8fa6ef8230779c2abe980815ba45",
@@ -16417,6 +19528,18 @@
           "parent": "w-test"
         },
         {
+          "id": "evt-9631d8c78a449a464aca9845f841595f",
+          "event_key": "digital-realty-servicefabric-mcp-20260617",
+          "evidence_id": "e-fbbb5d399a2eb00eed14edc8",
+          "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+          "event_date": "2026-06-17",
+          "date_precision": "day",
+          "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "n-autonomy"
+        },
+        {
           "id": "evt-999b83c2fd3244e696b3e045799f3576",
           "event_key": "google-data-center-demand-response-contract-20260319",
           "evidence_id": "e-2701672d804aadf91a348dae",
@@ -16429,6 +19552,18 @@
           "parent": "ai-facility-energy"
         },
         {
+          "id": "evt-9c1998236818190ee04d4d14f536be8f",
+          "event_key": "oran-release5-ai-workflow-d2-20260608",
+          "evidence_id": "e-09dca9f505e9507929cb97cd",
+          "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+          "event_date": "2026-06-08",
+          "date_precision": "day",
+          "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "w-ai-ran"
+        },
+        {
           "id": "evt-9dbd0b20283b236da20b207fc5001c9d",
           "event_key": "nvidia-dynamo-v1-ga-20260312",
           "evidence_id": "e-n-dynamo",
@@ -16439,6 +19574,18 @@
           "source_type": "NVIDIA 官方版本说明",
           "checked_date": "2026-12-22",
           "parent": "n-kv2"
+        },
+        {
+          "id": "evt-9ed9bea67294b72b4b9cdc1056f368de",
+          "event_key": "lightmatter-qualcomm-passage-16lambda-20260311",
+          "evidence_id": "e-d7ffd49f5b17128dce3445b5",
+          "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+          "event_date": "2026-03-11",
+          "date_precision": "day",
+          "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-cpo"
         },
         {
           "id": "evt-9f872290b3185a9c314ed05a21c9629e",
@@ -16525,6 +19672,18 @@
           "parent": "w-ai-ran"
         },
         {
+          "id": "evt-c39012b037fda084e3ff8e4f61bf3469",
+          "event_key": "akamai-ai-grid-inference-orchestration-20260316",
+          "evidence_id": "e-5a5396b544689ba3370a0018",
+          "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
+          "event_date": "2026-03-16",
+          "date_precision": "day",
+          "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "n-wa"
+        },
+        {
           "id": "evt-c43da6bcab5922b77bb365761097c450",
           "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221",
           "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
@@ -16547,6 +19706,18 @@
           "source_type": "原始学术预印本",
           "checked_date": "2026-12-24",
           "parent": "n-test"
+        },
+        {
+          "id": "evt-c72279c5fdf4555f22e9c0bf58f94218",
+          "event_key": "marvell-polariton-plasmonics-acquisition-20260422",
+          "evidence_id": "e-71636bdf3605352a4ea33ebc",
+          "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+          "event_date": "2026-04-22",
+          "date_precision": "day",
+          "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-sip"
         },
         {
           "id": "evt-d206384c03f448c1d76d2e424654ff98",
@@ -16645,6 +19816,18 @@
           "parent": "n-kv1"
         },
         {
+          "id": "evt-e02910f6eeb1a064cbb876c722a0bb37",
+          "event_key": "ciena-internet2-800g-2104km-20261117",
+          "evidence_id": "e-3fca8079600546da742aff41",
+          "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+          "event_date": "2026-11-17",
+          "date_precision": "day",
+          "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-coherent"
+        },
+        {
           "id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
           "event_key": "cloudflare-autonomous-waf-closed-beta-20261222",
           "evidence_id": "e-08c72842037ffdc6ddd2e117",
@@ -16681,6 +19864,18 @@
           "parent": "n-kv4"
         },
         {
+          "id": "evt-ea908747435d01030451988d2e64feb3",
+          "event_key": "eaton-beam-rubin-dsx-platform-20260316",
+          "evidence_id": "e-57e1be1d2632667eb37ac04b",
+          "title": "Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案",
+          "event_date": "2026-03-16",
+          "date_precision": "day",
+          "source_url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-collaborates-with-nvidia-to-unveil-its-beam-rubin-dsx-platform.html",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "ai-modular-power-cooling"
+        },
+        {
           "id": "evt-eae1d9b2321e799da85c8d1f00300c04",
           "event_key": "amd-tlx-mi350-21-operators-20261222",
           "evidence_id": "e-003cde232f3e597d3fdf6a3f",
@@ -16703,6 +19898,18 @@
           "source_type": "开源项目官方发布说明",
           "checked_date": "2026-12-22",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-f67cd189319fd50415de6c4af25776b6",
+          "event_key": "nokia-aureon-t3-hyperscale-optical-route-20260618",
+          "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
+          "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+          "event_date": "2026-06-18",
+          "date_precision": "day",
+          "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+          "source_type": "企业或机构官方发布",
+          "checked_date": "2026-12-24",
+          "parent": "o-dci"
         },
         {
           "id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
@@ -18241,6 +21448,22 @@
           "referenced_ids": []
         },
         {
+          "id": "task-01678365ece69397aff50d580bd3be17",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5a5396b544689ba3370a0018",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-08eaad3204b07a9645f9618de1691a44",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2b2fb65a6d9c0ccc5f14a416",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -18252,6 +21475,22 @@
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-28f4dfc3be0f902233614caf8392c99f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-3fca8079600546da742aff41",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-30aef6b5977359cb9a03647854d4ab26",
+          "kind": "semantic_enrichment",
+          "target_id": "e-57e1be1d2632667eb37ac04b",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -18273,9 +21512,33 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3a963a7499591d9b145a6846fbd45b8b",
+          "kind": "semantic_enrichment",
+          "target_id": "e-abcb0b2df097f7d13c7d4444",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-51653d8add1ad3708a139eeea05af5e5",
           "kind": "semantic_enrichment",
           "target_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-6488e3662f77797447895c829e3f5b9f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-695d66012c2a662d23df0953fdf58056",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d7ffd49f5b17128dce3445b5",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -18329,9 +21592,41 @@
           "referenced_ids": []
         },
         {
+          "id": "task-9611db8fa55d69c7c02f7424cd9c26d2",
+          "kind": "semantic_enrichment",
+          "target_id": "e-42ad5697a6e501960ecf7d7a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-99526b1f6633ff46e289196864163a42",
+          "kind": "semantic_enrichment",
+          "target_id": "e-09dca9f505e9507929cb97cd",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-a04d4b8dd9ae9a7e869b1334ea344043",
+          "kind": "semantic_enrichment",
+          "target_id": "e-acde3a753a27125fd5da21cc",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-a3a0619910a40d7ff426d5a738cd4b7a",
+          "kind": "semantic_enrichment",
+          "target_id": "e-4ada081877438011cdbc4ee5",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -18345,9 +21640,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-c1772cac09399ed4cf673546dfb53c4f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d843efc125f297447c3db377",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-c432a2a1ec872d2d5b499987919f91e1",
           "kind": "semantic_enrichment",
           "target_id": "e-f0c5cf8eec70d71e4d2c0183",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c64cad15830908622901ed5e04affec0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-88e6d2430e56e5470bc9bb2a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -18369,6 +21680,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-ee8766efd13fc855d73f866731cb731f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-71636bdf3605352a4ea33ebc",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f9f812a8f269b88634d4b38f0a40a38d",
           "kind": "semantic_enrichment",
           "target_id": "e-e854e30e4ae76d51d9ef653b",
@@ -18380,6 +21699,14 @@
           "id": "task-fae5cfcbc0e4389f9663dc85f82550ca",
           "kind": "semantic_enrichment",
           "target_id": "e-8978553a8ccbe4bd38c91713",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-ff813a5a8c0188973c166c41b9c2a453",
+          "kind": "semantic_enrichment",
+          "target_id": "e-fbbb5d399a2eb00eed14edc8",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -18577,7 +21904,8 @@
           "referenced_ids": [
             "e-8d92b7118b3ae223af5f8ab6",
             "e-f99137abcc898b894d4d0e46",
-            "e-3b766ca0beec4ed8ae84bbac"
+            "e-3b766ca0beec4ed8ae84bbac",
+            "e-acde3a753a27125fd5da21cc"
           ]
         },
         {
@@ -18589,7 +21917,8 @@
           "referenced_ids": [
             "e-f0c5cf8eec70d71e4d2c0183",
             "e-08c72842037ffdc6ddd2e117",
-            "e-82c1c76b43e420446caa5a47"
+            "e-82c1c76b43e420446caa5a47",
+            "e-fbbb5d399a2eb00eed14edc8"
           ]
         },
         {
@@ -18601,6 +21930,8 @@
           "referenced_ids": [
             "e-d5e8d0f5f53af1dfb8102226",
             "e-n-uec-11-20261012",
+            "e-0f1b24afbbae4bd95e5fc1a3",
+            "e-d7ffd49f5b17128dce3445b5",
             "e-8bff4427c697046b8f0d201b"
           ]
         },
@@ -18614,6 +21945,8 @@
             "e-e854e30e4ae76d51d9ef653b",
             "e-07813a07f4ab38de7d0e085d",
             "e-o-cpo-senko-jpt-20261221",
+            "e-d843efc125f297447c3db377",
+            "e-d7ffd49f5b17128dce3445b5",
             "e-o-cpo-nvidia-20250318"
           ]
         },
@@ -18627,6 +21960,8 @@
             "e-3b766ca0beec4ed8ae84bbac",
             "e-2067040fec9cdb50683e0733",
             "e-w-6g-ran-ericsson-20261221",
+            "e-09dca9f505e9507929cb97cd",
+            "e-acde3a753a27125fd5da21cc",
             "e-w-air",
             "e-w-air-alliance"
           ]
@@ -18649,9 +21984,26 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
+            "e-88e6d2430e56e5470bc9bb2a",
             "e-21aa1cbcea3487ebf8063488",
+            "e-3fca8079600546da742aff41",
+            "e-4ada081877438011cdbc4ee5",
+            "e-abcb0b2df097f7d13c7d4444",
+            "e-2b2fb65a6d9c0ccc5f14a416",
             "e-071a7ad4a0538da550b9400c",
+            "e-42ad5697a6e501960ecf7d7a",
             "e-a98e5b510cb88f397b3170cb"
+          ]
+        },
+        {
+          "id": "task-391ce1dcc48b5b0c63e3ab99acc8d3ec",
+          "kind": "trend_review",
+          "target_id": "o-cl",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-2b2fb65a6d9c0ccc5f14a416",
+            "e-42ad5697a6e501960ecf7d7a"
           ]
         },
         {
@@ -18697,6 +22049,16 @@
           ]
         },
         {
+          "id": "task-71fb9923154d52cb2a34954b09b5f741",
+          "kind": "trend_review",
+          "target_id": "o-hcf",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-88e6d2430e56e5470bc9bb2a"
+          ]
+        },
+        {
           "id": "task-7b1291c3ed5b0ca7efb64e00e444f67a",
           "kind": "trend_review",
           "target_id": "n-wa",
@@ -18704,10 +22066,15 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
+            "e-88e6d2430e56e5470bc9bb2a",
             "e-21aa1cbcea3487ebf8063488",
             "e-82c1c76b43e420446caa5a47",
+            "e-4ada081877438011cdbc4ee5",
             "e-c1af66c1f7bd0b4860e67fb8",
-            "e-2701672d804aadf91a348dae"
+            "e-2b2fb65a6d9c0ccc5f14a416",
+            "e-fbbb5d399a2eb00eed14edc8",
+            "e-2701672d804aadf91a348dae",
+            "e-5a5396b544689ba3370a0018"
           ]
         },
         {
@@ -18719,8 +22086,19 @@
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
             "e-n-uec-11-20261012",
+            "e-0f1b24afbbae4bd95e5fc1a3",
             "e-8bff4427c697046b8f0d201b",
             "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-9eccb2e1dc2b490688246b64106af111",
+          "kind": "trend_review",
+          "target_id": "n-bus",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-fbbb5d399a2eb00eed14edc8"
           ]
         },
         {
@@ -18759,7 +22137,10 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-o-dci-tejas-20261221"
+            "e-o-dci-tejas-20261221",
+            "e-3fca8079600546da742aff41",
+            "e-abcb0b2df097f7d13c7d4444",
+            "e-71636bdf3605352a4ea33ebc"
           ]
         },
         {
@@ -18770,7 +22151,8 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-d779c48c530416b328988429",
-            "e-85f3e7bc5ced21cf21b4c4b3"
+            "e-85f3e7bc5ced21cf21b4c4b3",
+            "e-acde3a753a27125fd5da21cc"
           ]
         },
         {
@@ -18782,7 +22164,8 @@
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
             "e-21aa1cbcea3487ebf8063488",
-            "e-n-patent"
+            "e-n-patent",
+            "e-5a5396b544689ba3370a0018"
           ]
         },
         {
@@ -18798,6 +22181,7 @@
             "e-470ae3b79587f43bb8f101c5",
             "e-n-patent",
             "e-n-layer",
+            "e-5a5396b544689ba3370a0018",
             "e-n-dynamo",
             "e-n-dynamo-disaggregation"
           ]
@@ -18810,7 +22194,20 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-07813a07f4ab38de7d0e085d",
+            "e-d843efc125f297447c3db377",
+            "e-71636bdf3605352a4ea33ebc",
+            "e-d7ffd49f5b17128dce3445b5",
             "e-o-cpo-nvidia-20250318"
+          ]
+        },
+        {
+          "id": "task-ec9a64f5fc79a69b02606fc9a06831b1",
+          "kind": "trend_review",
+          "target_id": "o-fst",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-42ad5697a6e501960ecf7d7a"
           ]
         },
         {
@@ -18854,33 +22251,9 @@
           ]
         },
         {
-          "id": "task-080204cbeee888ced3eba904811aeb5d",
-          "kind": "research_gap",
-          "target_id": "o-fst",
-          "priority": 40,
-          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-16284a9d60f4c758c66bb5ab0f5e9b5a",
-          "kind": "research_gap",
-          "target_id": "n-bus",
-          "priority": 40,
-          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-1e0d2c3c6d5b0c0322c63960fcddda7c",
           "kind": "research_gap",
           "target_id": "w-design",
-          "priority": 40,
-          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-23fb407a0a8cda365a9c998aa68be9ed",
-          "kind": "research_gap",
-          "target_id": "o-hcf",
           "priority": 40,
           "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
           "referenced_ids": []
@@ -18964,27 +22337,19 @@
           "priority": 40,
           "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
           "referenced_ids": []
-        },
-        {
-          "id": "task-f8cd678ba89f3802220b0983f49ae4ad",
-          "kind": "research_gap",
-          "target_id": "o-cl",
-          "priority": 40,
-          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
-          "referenced_ids": []
         }
       ],
       "feedback": [],
       "metrics": {
-        "events": 49,
+        "events": 64,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 90,
+        "tasks": 105,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "cd52814a920f93d7c25dd34ec245d79688f1dbea84e66b4fc9abf31145d178ce"
+      "snapshot": "bd8144472d1711e015284ab2820f03997f2ba4e6821f7c2e0ce91e990c6ed455"
     }
   }
 }
