@@ -8817,7 +8817,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "§3.1 Cross-replica prefix fetch；§5.2.1–5.2.2 Memory pooling and host memory"
+          },
+          "predicate_reason": "StarInfer 将前缀缓存复用作为推理原型的计算和存储机制，并以跨副本、主机内存层级实现获取；这里不是泛指 KV 状态传输或硬件运行平台。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立重读 StarInfer 原始论文，尤其 §5.2 的 prompt token hits 来自本地或对端 GPU、主机内存层及内存压力实验；原有断言与边界准确，保留作者原型报告，不保证所有负载命中或跨站点。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-196878a5860d616eb4e935ea",
@@ -9138,7 +9153,22 @@
             "event_date": "2026-03-12"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "publication",
+          "source_locator": {
+            "e-n-dynamo": "Dynamo v1.0.0 release notes — GA Mar 12, 2026"
+          },
+          "predicate_reason": "NVIDIA 自己的正式版本文档给出 v1.0.0 GA 日期，所以是已发布软件版本，不是计划、部署或研发参与。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立打开 NVIDIA 正式 Dynamo v1.0.0 发行说明，标题和首段明确 GA 2026-03-12，核对版本与日期一致，未外推其部署或实测性能。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-531f5f7de6b6323940a36c53",
@@ -9438,7 +9468,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-85f3e7bc5ced21cf21b4c4b3": "2026-12-21 press release — Ericsson developed the wideband AIR 3267; delivery and KDDI deployment plan"
+          },
+          "predicate_reason": "官方公告直接把 Ericsson 识别为 AIR 3267 射频的开发者，明确基于 Ericsson Silicon 设计，不是单纯客户试用或机构共现；交付不等同 KDDI 已商用。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立重读 Ericsson 官方公告关于开发、硬件和开始交付的段落，并核对 KDDI 计划于 2027 年部署；现有断言仅限厂商开发与交付，保持边界。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-78a17115ffce046c8c414977",
@@ -9709,7 +9754,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-3b766ca0beec4ed8ae84bbac": "§3.1 System Overview, Figure 1; §3.2 SRS-based CSI Extraction"
+          },
+          "predicate_reason": "具体 ISAC 感知研究以现有无线接入网的上行参考信号和 O-RAN 测量链为提取角度和时延信息的技术手段，而不是对 RAN 商用系统性能的泛化证明。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立重读原始预印本 2612.36860v1 的实验架构，商用终端上行 SRS 经 O-RU 与 O-DU 得到 CSI 并分析 AoA/ToF；关系仅适用于该 5G 试验床及室内校准条件。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-a7f8ee66421fff59c07d8eaa",
@@ -9762,7 +9822,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e854e30e4ae76d51d9ef653b": "Balancing integration and modularity — 2026 ECOC/OFC CPO demonstrations; A shared toolkit"
+          },
+          "predicate_reason": "原文明确演示过可插座化硅光 CPO 加外部光源，因此 CPO 在这一实现路线采用硅光技术；非硅光与 CPO 等价或全部设计必须采用。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立重读 Coherent 官方 2026-12-22 文章；CPO 演示段明确 socketed silicon photonics-based CPO with external laser source。保留为厂商披露演示方案，不将设计空间泛化为实测结论。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-b7ac7b5b4c3a2f72acd7f761",
@@ -9784,7 +9859,22 @@
             "event_date": "2025-10-29"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-w-air": "2025-10-29 official announcement — Outline of the Outdoor Field Trial; System Architecture and Features of AITRAS"
+          },
+          "predicate_reason": "SoftBank 在自身 AI-RAN 产品外场实验中实际使用软件化 GPU PHY 技术方案；主体是试验组织、客体是 AI-RAN 技术，而非硬件运行平台、产业合作或已规模部署。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-24",
+          "verification": "2026-12-24 独立打开 SoftBank 2025-10-29 官方公告，核对 AITRAS 室外试验及 GPU DU PHY 处理，明确是厂商报告的外场验证，商用部署仅为未来计划。",
+          "path": "ontology/confirmations/2026-12-24-source-precision.json",
+          "agent": "daily-research"
+        }
       },
       {
         "id": "r-bc3588142210bc99a52448a3",
@@ -10393,6 +10483,102 @@
         "checked_date": "2026-12-23",
         "agent": "ontology-precision",
         "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-14a9ce9826c6dba55111b019",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "§3.1 Cross-replica prefix fetch；§5.2.1–5.2.2 Memory pooling and host memory"
+          },
+          "predicate_reason": "StarInfer 将前缀缓存复用作为推理原型的计算和存储机制，并以跨副本、主机内存层级实现获取；这里不是泛指 KV 状态传输或硬件运行平台。"
+        },
+        "verification": "2026-12-24 独立重读 StarInfer 原始论文，尤其 §5.2 的 prompt token hits 来自本地或对端 GPU、主机内存层及内存压力实验；原有断言与边界准确，保留作者原型报告，不保证所有负载命中或跨站点。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
+      },
+      {
+        "relation_id": "r-4ce38a20646634f232d90499",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "publication",
+          "source_locator": {
+            "e-n-dynamo": "Dynamo v1.0.0 release notes — GA Mar 12, 2026"
+          },
+          "predicate_reason": "NVIDIA 自己的正式版本文档给出 v1.0.0 GA 日期，所以是已发布软件版本，不是计划、部署或研发参与。"
+        },
+        "verification": "2026-12-24 独立打开 NVIDIA 正式 Dynamo v1.0.0 发行说明，标题和首段明确 GA 2026-03-12，核对版本与日期一致，未外推其部署或实测性能。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
+      },
+      {
+        "relation_id": "r-7863691ae0b1e52bba19b2e2",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-85f3e7bc5ced21cf21b4c4b3": "2026-12-21 press release — Ericsson developed the wideband AIR 3267; delivery and KDDI deployment plan"
+          },
+          "predicate_reason": "官方公告直接把 Ericsson 识别为 AIR 3267 射频的开发者，明确基于 Ericsson Silicon 设计，不是单纯客户试用或机构共现；交付不等同 KDDI 已商用。"
+        },
+        "verification": "2026-12-24 独立重读 Ericsson 官方公告关于开发、硬件和开始交付的段落，并核对 KDDI 计划于 2027 年部署；现有断言仅限厂商开发与交付，保持边界。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
+      },
+      {
+        "relation_id": "r-a784ec25de9db75aa3de7927",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-3b766ca0beec4ed8ae84bbac": "§3.1 System Overview, Figure 1; §3.2 SRS-based CSI Extraction"
+          },
+          "predicate_reason": "具体 ISAC 感知研究以现有无线接入网的上行参考信号和 O-RAN 测量链为提取角度和时延信息的技术手段，而不是对 RAN 商用系统性能的泛化证明。"
+        },
+        "verification": "2026-12-24 独立重读原始预印本 2612.36860v1 的实验架构，商用终端上行 SRS 经 O-RU 与 O-DU 得到 CSI 并分析 AoA/ToF；关系仅适用于该 5G 试验床及室内校准条件。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
+      },
+      {
+        "relation_id": "r-a832b1357d21b161f8b96f3c",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e854e30e4ae76d51d9ef653b": "Balancing integration and modularity — 2026 ECOC/OFC CPO demonstrations; A shared toolkit"
+          },
+          "predicate_reason": "原文明确演示过可插座化硅光 CPO 加外部光源，因此 CPO 在这一实现路线采用硅光技术；非硅光与 CPO 等价或全部设计必须采用。"
+        },
+        "verification": "2026-12-24 独立重读 Coherent 官方 2026-12-22 文章；CPO 演示段明确 socketed silicon photonics-based CPO with external laser source。保留为厂商披露演示方案，不将设计空间泛化为实测结论。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
+      },
+      {
+        "relation_id": "r-b7ac7b5b4c3a2f72acd7f761",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-w-air": "2025-10-29 official announcement — Outline of the Outdoor Field Trial; System Architecture and Features of AITRAS"
+          },
+          "predicate_reason": "SoftBank 在自身 AI-RAN 产品外场实验中实际使用软件化 GPU PHY 技术方案；主体是试验组织、客体是 AI-RAN 技术，而非硬件运行平台、产业合作或已规模部署。"
+        },
+        "verification": "2026-12-24 独立打开 SoftBank 2025-10-29 官方公告，核对 AITRAS 室外试验及 GPU DU PHY 处理，明确是厂商报告的外场验证，商用部署仅为未来计划。",
+        "checked_date": "2026-12-24",
+        "agent": "daily-research",
+        "path": "ontology/confirmations/2026-12-24-source-precision.json"
       }
     ],
     "superseded": [
@@ -10660,27 +10846,11 @@
     ],
     "precision_queue": [
       {
-        "id": "r-14a9ce9826c6dba55111b019",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ]
-      },
-      {
         "id": "r-39f5fce4c8050b876d97b5f7",
         "state": "legacy_unreviewed",
         "predicate": "develops",
         "evidence_ids": [
           "e-o-solver"
-        ]
-      },
-      {
-        "id": "r-4ce38a20646634f232d90499",
-        "state": "legacy_unreviewed",
-        "predicate": "publishes",
-        "evidence_ids": [
-          "e-n-dynamo"
         ]
       },
       {
@@ -10708,14 +10878,6 @@
         ]
       },
       {
-        "id": "r-7863691ae0b1e52bba19b2e2",
-        "state": "legacy_unreviewed",
-        "predicate": "develops",
-        "evidence_ids": [
-          "e-85f3e7bc5ced21cf21b4c4b3"
-        ]
-      },
-      {
         "id": "r-7bf36bb8732e24dc093c1138",
         "state": "legacy_unreviewed",
         "predicate": "uses",
@@ -10737,30 +10899,6 @@
         "predicate": "transfers",
         "evidence_ids": [
           "e-36a73e7707ac3599d2a0e1fc"
-        ]
-      },
-      {
-        "id": "r-a784ec25de9db75aa3de7927",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-3b766ca0beec4ed8ae84bbac"
-        ]
-      },
-      {
-        "id": "r-a832b1357d21b161f8b96f3c",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-e854e30e4ae76d51d9ef653b"
-        ]
-      },
-      {
-        "id": "r-b7ac7b5b4c3a2f72acd7f761",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-w-air"
         ]
       },
       {
@@ -12852,12 +12990,12 @@
           "object": "tech-airan",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "2025-10-29 official announcement — Outline of the Outdoor Field Trial; System Architecture and Features of AITRAS",
           "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
           "source_event_date": "2025-10-29",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -12872,12 +13010,12 @@
           "object": "tech-silicon-photonics",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Balancing integration and modularity — 2026 ECOC/OFC CPO demonstrations; A shared toolkit",
           "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
           "source_event_date": "2026-12-22",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13152,12 +13290,12 @@
           "object": "tech-ran",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "§3.1 System Overview, Figure 1; §3.2 SRS-based CSI Extraction",
           "source_url": "https://arxiv.org/abs/2612.36860",
           "source_event_date": "2026-12-22",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13172,12 +13310,12 @@
           "object": "product-6db41525e10de5b8",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "2026-12-21 press release — Ericsson developed the wideband AIR 3267; delivery and KDDI deployment plan",
           "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
           "source_event_date": "2026-12-21",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13312,12 +13450,12 @@
           "object": "tech-prefix",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "§3.1 Cross-replica prefix fetch；§5.2.1–5.2.2 Memory pooling and host memory",
           "source_url": "https://arxiv.org/abs/2612.35240",
           "source_event_date": "2026-12-21",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13732,12 +13870,12 @@
           "object": "project-nvidia-dynamo",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "Dynamo v1.0.0 release notes — GA Mar 12, 2026",
           "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
           "source_event_date": "2026-03-12",
-          "checked_date": "2026-12-23",
+          "checked_date": "2026-12-24",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -13925,16 +14063,6 @@
           ]
         },
         {
-          "id": "task-2980f6802ece6cc1c4de062487dbab70",
-          "kind": "relation_precision",
-          "target_id": "r-4ce38a20646634f232d90499",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-dynamo"
-          ]
-        },
-        {
           "id": "task-56f9c6a8d6c507786fe289e3549b9d2f",
           "kind": "relation_precision",
           "target_id": "r-60904164d7b6952bffca516b",
@@ -13952,16 +14080,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-w-6g-ran-ericsson-20261221"
-          ]
-        },
-        {
-          "id": "task-9bfdd61bc4d4a207ba05dfaf6d55042b",
-          "kind": "relation_precision",
-          "target_id": "r-14a9ce9826c6dba55111b019",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-d5e8d0f5f53af1dfb8102226"
           ]
         },
         {
@@ -14012,46 +14130,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-71a08b8dccf8bfe2a3da4ac9"
-          ]
-        },
-        {
-          "id": "task-eb5c35290538ef47196045a8ca7eea6c",
-          "kind": "relation_precision",
-          "target_id": "r-7863691ae0b1e52bba19b2e2",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-85f3e7bc5ced21cf21b4c4b3"
-          ]
-        },
-        {
-          "id": "task-f0a3199f7dbd1a4204bc07b87aee8843",
-          "kind": "relation_precision",
-          "target_id": "r-b7ac7b5b4c3a2f72acd7f761",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-w-air"
-          ]
-        },
-        {
-          "id": "task-f575200ce43169d3ec31e3e0a2627685",
-          "kind": "relation_precision",
-          "target_id": "r-a784ec25de9db75aa3de7927",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-3b766ca0beec4ed8ae84bbac"
-          ]
-        },
-        {
-          "id": "task-f886d08bb7387c60137c3aec0b141138",
-          "kind": "relation_precision",
-          "target_id": "r-a832b1357d21b161f8b96f3c",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-e854e30e4ae76d51d9ef653b"
           ]
         },
         {
@@ -14756,12 +14834,12 @@
         "events": 39,
         "active_assertion_anchors": 47,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 31,
-        "tasks": 91,
+        "structured_active_anchors": 37,
+        "tasks": 85,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "eeb0725d05c2213ef5746c7b9235e5272b08d7b84c46f317902e28d495006097"
+      "snapshot": "3159a9e5389667a5f51d7ba74a64d39131a54da54628ffa48cc0c2e38c35d0aa"
     }
   }
 }
