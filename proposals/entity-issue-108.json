@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "issue": 108,
+  "base_sha": "43150271280020d8eb21a0bdb0c12be916473fe2",
+  "agent": "daily-entity-review",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "name": "NVIDIA DSX Flex",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-81c58db33aea9350",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Emerald AI Conductor",
+      "matched_ids": [],
+      "near_ids": [
+        "org-847ae937a99a88fc"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-8be07525da2cadc1",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "daily-entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "NVIDIA DSX Flex",
+        "type": "technology",
+        "aliases": [
+          "DSX Flex"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+            "mention": "DSX Flex",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "NVIDIA 原文将 DSX Flex 描述为接收网侧信号并按预设工作负载优先级执行能耗动作的协调机制。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "project-nvidia-dynamo": "NVIDIA Dynamo 是分离推理/请求与状态调度运行时；DSX Flex 是电网感知的功率编排机制，约束与控制层次不同。"
+        }
+      },
+      {
+        "name": "Emerald AI Conductor",
+        "type": "product",
+        "aliases": [
+          "Conductor"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c1af66c1f7bd0b4860e67fb8",
+            "mention": "Conductor",
+            "source_url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "NVIDIA 博文称 Conductor 为 Emerald AI 网侧响应式功率管理软件，并明确计划采用 DSX Flex，而非已经部署的集成。；本轮再次打开并核对原始发布页面中的名称、身份与技术上下文。",
+        "distinct_from": {
+          "org-847ae937a99a88fc": "Emerald AI 是公开披露的公司及软件提供者，Emerald AI Conductor 是其网侧响应式功率管理软件产品；主体与产品身份不同。"
+        }
+      }
+    ]
+  }
+}
