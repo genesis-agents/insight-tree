@@ -7151,7 +7151,22 @@
             "event_date": "2026-03-12"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo": "Features & Improvements — Standalone KV Indexer / KVBM Priority Offload"
+          },
+          "predicate_reason": "版本功能说明显示软件实际实现缓存索引和卸载策略，因此是实现缓存管理而非仅采用缓存概念。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Dynamo v1.0.0 发行说明，确认独立索引器与优先级卸载过滤均为该版本描述的功能；不据此宣称独立性能验证。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-0a8bc54862587c80df14e3c6",
@@ -7173,7 +7188,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "information_state",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "Deadline-aware chunking / Table 1, cross-replica prefix fetch"
+          },
+          "predicate_reason": "原型把其他副本缓存状态传到请求侧并调度传输；对象是移动的信息状态，不是仅使用概念或共享存储。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 StarInfer 论文的跨副本传输和 deadline-aware chunking 设计及表格，确认机架级缓存获取与传输调度；不外推跨站点。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-0be17c8ae90f8460e93772a9",
@@ -7195,7 +7225,22 @@
             "event_date": null
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo-disaggregation": "Efficient KV Transfer / KV Transfer step"
+          },
+          "predicate_reason": "Dynamo 调用 NIXL 软件库作为分离推理的数据搬运手段，原文未表明 NIXL 是 Dynamo 的执行平台或唯一依赖。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Dynamo dev 文档，确认 prefill 到 decode 的 KV transfer 采用 NIXL；仅为文档所述架构。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-0d0f62ac2f621838d6bc95e5",
@@ -7253,7 +7298,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-01b1c0fbc69f68fb5e90d0d5": "Press release — hybrid post-quantum TLS key exchange / interoperability"
+          },
+          "predicate_reason": "SEPP 在明确的联合实验中以 PQC 密钥交换作为安全机制，采用关系不等同于标准发布或全网部署。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新核对 Ericsson 关于 11 月 17 日 PoC 的公告，确认外部接口的混合后量子交换与传统方案互通；仅限该实验。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-14a9ce9826c6dba55111b019",
@@ -7297,7 +7357,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "End-to-end tiered KV-cache architecture on TPU / prefix-aware routing and benchmark configuration"
+          },
+          "predicate_reason": "llm-d 的配置结合前缀路由和共享缓存，主体采用明确技术机制而非运行在该机制上，也不保证命中。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "复读 llm-d 技术博文的 TPU 分层架构、前缀感知路由与实验配置；不将厂商/社区自测当独立复现。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-229bda9e930cb17f174a38d2",
@@ -7319,7 +7394,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "publication",
+          "source_locator": {
+            "e-08c72842037ffdc6ddd2e117": "Introducing Autonomous WAF / Joining the beta / Get started"
+          },
+          "predicate_reason": "Cloudflare 明确公开发布首个闭测版本的软件能力，发布仅描述该版本的可用性而非普遍商用或自动拦截。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "原文称首发闭测已供企业客户按区加入，检测、告警及规则推荐；不默认阻断，保持现有断言边界。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-24fffb267dc2d4550d9c9553",
@@ -7377,7 +7467,22 @@
             "event_date": "2025-09-29"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-o-micro": "Credo to Acquire Hyperlume, Inc. — technology description, paragraph 4"
+          },
+          "predicate_reason": "声明明确 Hyperlume 的互连技术采用专用 microLED 器件及低功耗电路，采用不等于发明或证明量产。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Credo 2025-09-29 收购公告，技术段明确该机制；由收购方披露，不是独立验证。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-39f5fce4c8050b876d97b5f7",
@@ -7421,7 +7526,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-36a73e7707ac3599d2a0e1fc": "Introducing EFAv5 / The foundation: Nitro / The design principles in practice"
+          },
+          "predicate_reason": "AWS 明确描述自身工程团队在 Nitro 的迭代开发、软固件与硅硬化，开发关系而非单纯使用第三方平台。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 AWS EFAv5 技术文章，确认第五代基于 Nitro 的硬件和软固件协同及消息率延迟改善是官方声明；未独立复测。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-4ce38a20646634f232d90499",
@@ -7509,7 +7629,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-f8a23a4c24b2069a2e5bdda8": "Realtime UDP flood defense — eBPF socket filter hook / packet filtering path"
+          },
+          "predicate_reason": "Cloudflare 公开描述其特定 Realtime 服务使用 eBPF 挂钩执行过滤，属于实际采用机制而不是泛化的开发声明。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Cloudflare 官方技术博文中 STUN/TURN 过滤路径，确认路由后、用户态前的 socket filter hook；不外推其它服务。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-60904164d7b6952bffca516b",
@@ -7719,7 +7854,22 @@
             "event_date": "2026-10-12"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "standard",
+          "mode": "publication",
+          "source_locator": {
+            "e-n-uec-11-20261012": "Ultra Ethernet Consortium Releases Specification 1.1 — title / release introduction"
+          },
+          "predicate_reason": "联盟明确发布具体规范版本，故为发布标准而非实现标准或证明兼容性、性能及商业部署。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 UEC 规范 1.1 官方发布新闻，确认 2026-10-12 发布，未把标准文本当部署或实测。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-7bf36bb8732e24dc093c1138",
@@ -7763,7 +7913,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-o-dci-tejas-20261221": "Tejas Networks successfully delivers a multi-terabit long-haul DWDM link — project announcement"
+          },
+          "predicate_reason": "项目公告明确工程使用相干 DWDM 与多波长，采用是已描述项目的技术机制而非同类设备普遍运行的推断。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Tejas 的 PowerTel 公告，明确已开通长途 DCI 链路及 TJ1600 OTN/DWDM 系统、多波长；容量仍为厂商声明。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-88bb1a5cb30f52fd6d4d574d",
@@ -7785,7 +7950,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "experiment",
+          "source_locator": {
+            "e-01b1c0fbc69f68fb5e90d0d5": "Press release — November 17 PoC conducted in Telefónica Germany laboratory"
+          },
+          "predicate_reason": "Teléfónica 的联合实验明确使用 Ericsson SEPP 进行外部接口密钥交换，不能转写为已在现网规模运行。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 Ericsson 新闻稿中 11 月 17 日实验室 PoC、主体与设备，确认试验场景；不宣称独立复验或商用。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-88d81fd979afdbd42fd544cd",
@@ -8011,7 +8191,22 @@
             "event_date": "2026-12-21"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "information_state",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "Handoff v2 abstract / introduction (CROSS) / VI-B performance evaluation"
+          },
+          "predicate_reason": "Handoff 原型具体调度发送端计算、网络传输及接收端构建，使兼容 KV 状态发生跨模型迁移而非直接复用任意格式。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "核对 arXiv v2 的 CROSS 设计、运行计划和性能评估，确认特定模型对及资源条件下的原型迁移；非跨地域生产服务。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-d2e20f1011977ff9117a23c3",
@@ -8091,7 +8286,22 @@
             "event_date": null
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo-disaggregation": "Efficient KV Transfer / KV Transfer step (NIXL direct GPU transfer)"
+          },
+          "predicate_reason": "NIXL 软件库在所述架构中承担缓存状态的数据移动，传输对象为信息状态而不是整个模型或计算平台。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "复读 Dynamo dev 文档的 NIXL GPU 到 GPU 搬运段落，确认描述的 transfer 操作；不外推后端、距离或带宽。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-f33ba34335738d61154ef4f3",
@@ -8113,7 +8323,22 @@
             "event_date": "2026-12-22"
           }
         ],
-        "semantic_contract": "legacy_unreviewed"
+        "semantic_contract": "structured",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "End-to-end tiered KV-cache architecture on TPU / multi-tier offloading"
+          },
+          "predicate_reason": "llm-d 确切实现缓存状态在 HBM、主机内存、POSIX 层的卸载路径，故为实现而不只是使用缓存概念。"
+        },
+        "precision_confirmation": {
+          "checked_date": "2026-12-23",
+          "verification": "重新阅读 llm-d 官方社区文中 vllm-torchtpu、TPU Sync 和共享存储的分层架构与实验配置，未独立复测跨区域或其它场景。",
+          "path": "ontology/confirmations/2026-12-23-source-precision.json",
+          "agent": "ontology-precision"
+        }
       },
       {
         "id": "r-fec623575f9d3ca793a32807",
@@ -8215,7 +8440,248 @@
         ]
       }
     ],
-    "precision_confirmations": [],
+    "precision_confirmations": [
+      {
+        "relation_id": "r-0151a034a2e5d97a500be80c",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo": "Features & Improvements — Standalone KV Indexer / KVBM Priority Offload"
+          },
+          "predicate_reason": "版本功能说明显示软件实际实现缓存索引和卸载策略，因此是实现缓存管理而非仅采用缓存概念。"
+        },
+        "verification": "重新阅读 Dynamo v1.0.0 发行说明，确认独立索引器与优先级卸载过滤均为该版本描述的功能；不据此宣称独立性能验证。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-0a8bc54862587c80df14e3c6",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "information_state",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d5e8d0f5f53af1dfb8102226": "Deadline-aware chunking / Table 1, cross-replica prefix fetch"
+          },
+          "predicate_reason": "原型把其他副本缓存状态传到请求侧并调度传输；对象是移动的信息状态，不是仅使用概念或共享存储。"
+        },
+        "verification": "重新阅读 StarInfer 论文的跨副本传输和 deadline-aware chunking 设计及表格，确认机架级缓存获取与传输调度；不外推跨站点。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-0be17c8ae90f8460e93772a9",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo-disaggregation": "Efficient KV Transfer / KV Transfer step"
+          },
+          "predicate_reason": "Dynamo 调用 NIXL 软件库作为分离推理的数据搬运手段，原文未表明 NIXL 是 Dynamo 的执行平台或唯一依赖。"
+        },
+        "verification": "重新阅读 Dynamo dev 文档，确认 prefill 到 decode 的 KV transfer 采用 NIXL；仅为文档所述架构。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-0f93dcfb324c34fc39c6a6e5",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-01b1c0fbc69f68fb5e90d0d5": "Press release — hybrid post-quantum TLS key exchange / interoperability"
+          },
+          "predicate_reason": "SEPP 在明确的联合实验中以 PQC 密钥交换作为安全机制，采用关系不等同于标准发布或全网部署。"
+        },
+        "verification": "重新核对 Ericsson 关于 11 月 17 日 PoC 的公告，确认外部接口的混合后量子交换与传统方案互通；仅限该实验。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-196878a5860d616eb4e935ea",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "End-to-end tiered KV-cache architecture on TPU / prefix-aware routing and benchmark configuration"
+          },
+          "predicate_reason": "llm-d 的配置结合前缀路由和共享缓存，主体采用明确技术机制而非运行在该机制上，也不保证命中。"
+        },
+        "verification": "复读 llm-d 技术博文的 TPU 分层架构、前缀感知路由与实验配置；不将厂商/社区自测当独立复现。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-229bda9e930cb17f174a38d2",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "publication",
+          "source_locator": {
+            "e-08c72842037ffdc6ddd2e117": "Introducing Autonomous WAF / Joining the beta / Get started"
+          },
+          "predicate_reason": "Cloudflare 明确公开发布首个闭测版本的软件能力，发布仅描述该版本的可用性而非普遍商用或自动拦截。"
+        },
+        "verification": "原文称首发闭测已供企业客户按区加入，检测、告警及规则推荐；不默认阻断，保持现有断言边界。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-37af7af5aea0c21b5720aa3c",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-o-micro": "Credo to Acquire Hyperlume, Inc. — technology description, paragraph 4"
+          },
+          "predicate_reason": "声明明确 Hyperlume 的互连技术采用专用 microLED 器件及低功耗电路，采用不等于发明或证明量产。"
+        },
+        "verification": "重新阅读 Credo 2025-09-29 收购公告，技术段明确该机制；由收购方披露，不是独立验证。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-45c9a32ebd44c241afe452d2",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-36a73e7707ac3599d2a0e1fc": "Introducing EFAv5 / The foundation: Nitro / The design principles in practice"
+          },
+          "predicate_reason": "AWS 明确描述自身工程团队在 Nitro 的迭代开发、软固件与硅硬化，开发关系而非单纯使用第三方平台。"
+        },
+        "verification": "重新阅读 AWS EFAv5 技术文章，确认第五代基于 Nitro 的硬件和软固件协同及消息率延迟改善是官方声明；未独立复测。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-5ddc8431d4a21321f91632fe",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-f8a23a4c24b2069a2e5bdda8": "Realtime UDP flood defense — eBPF socket filter hook / packet filtering path"
+          },
+          "predicate_reason": "Cloudflare 公开描述其特定 Realtime 服务使用 eBPF 挂钩执行过滤，属于实际采用机制而不是泛化的开发声明。"
+        },
+        "verification": "重新阅读 Cloudflare 官方技术博文中 STUN/TURN 过滤路径，确认路由后、用户态前的 socket filter hook；不外推其它服务。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-78a17115ffce046c8c414977",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "standard",
+          "mode": "publication",
+          "source_locator": {
+            "e-n-uec-11-20261012": "Ultra Ethernet Consortium Releases Specification 1.1 — title / release introduction"
+          },
+          "predicate_reason": "联盟明确发布具体规范版本，故为发布标准而非实现标准或证明兼容性、性能及商业部署。"
+        },
+        "verification": "重新阅读 UEC 规范 1.1 官方发布新闻，确认 2026-10-12 发布，未把标准文本当部署或实测。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-82e2daaa7d989d614c0b6ae8",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-o-dci-tejas-20261221": "Tejas Networks successfully delivers a multi-terabit long-haul DWDM link — project announcement"
+          },
+          "predicate_reason": "项目公告明确工程使用相干 DWDM 与多波长，采用是已描述项目的技术机制而非同类设备普遍运行的推断。"
+        },
+        "verification": "重新阅读 Tejas 的 PowerTel 公告，明确已开通长途 DCI 链路及 TJ1600 OTN/DWDM 系统、多波长；容量仍为厂商声明。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-88bb1a5cb30f52fd6d4d574d",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "software",
+          "mode": "experiment",
+          "source_locator": {
+            "e-01b1c0fbc69f68fb5e90d0d5": "Press release — November 17 PoC conducted in Telefónica Germany laboratory"
+          },
+          "predicate_reason": "Teléfónica 的联合实验明确使用 Ericsson SEPP 进行外部接口密钥交换，不能转写为已在现网规模运行。"
+        },
+        "verification": "重新阅读 Ericsson 新闻稿中 11 月 17 日实验室 PoC、主体与设备，确认试验场景；不宣称独立复验或商用。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-bdbdbe66d260ec7701b0d3b2",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "information_state",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-470ae3b79587f43bb8f101c5": "Handoff v2 abstract / introduction (CROSS) / VI-B performance evaluation"
+          },
+          "predicate_reason": "Handoff 原型具体调度发送端计算、网络传输及接收端构建，使兼容 KV 状态发生跨模型迁移而非直接复用任意格式。"
+        },
+        "verification": "核对 arXiv v2 的 CROSS 设计、运行计划和性能评估，确认特定模型对及资源条件下的原型迁移；非跨地域生产服务。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-f24fc3127a19199981a19d13",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-n-dynamo-disaggregation": "Efficient KV Transfer / KV Transfer step (NIXL direct GPU transfer)"
+          },
+          "predicate_reason": "NIXL 软件库在所述架构中承担缓存状态的数据移动，传输对象为信息状态而不是整个模型或计算平台。"
+        },
+        "verification": "复读 Dynamo dev 文档的 NIXL GPU 到 GPU 搬运段落，确认描述的 transfer 操作；不外推后端、距离或带宽。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      },
+      {
+        "relation_id": "r-f33ba34335738d61154ef4f3",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-n-kv-llmd-tpu-20261222": "End-to-end tiered KV-cache architecture on TPU / multi-tier offloading"
+          },
+          "predicate_reason": "llm-d 确切实现缓存状态在 HBM、主机内存、POSIX 层的卸载路径，故为实现而不只是使用缓存概念。"
+        },
+        "verification": "重新阅读 llm-d 官方社区文中 vllm-torchtpu、TPU Sync 和共享存储的分层架构与实验配置，未独立复测跨区域或其它场景。",
+        "checked_date": "2026-12-23",
+        "agent": "ontology-precision",
+        "path": "ontology/confirmations/2026-12-23-source-precision.json"
+      }
+    ],
     "superseded": [
       {
         "previous_id": "r-e1ca6eedb422899bb2eec24a",
@@ -8481,38 +8947,6 @@
     ],
     "precision_queue": [
       {
-        "id": "r-0151a034a2e5d97a500be80c",
-        "state": "legacy_unreviewed",
-        "predicate": "implements",
-        "evidence_ids": [
-          "e-n-dynamo"
-        ]
-      },
-      {
-        "id": "r-0a8bc54862587c80df14e3c6",
-        "state": "legacy_unreviewed",
-        "predicate": "transfers",
-        "evidence_ids": [
-          "e-d5e8d0f5f53af1dfb8102226"
-        ]
-      },
-      {
-        "id": "r-0be17c8ae90f8460e93772a9",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-n-dynamo-disaggregation"
-        ]
-      },
-      {
-        "id": "r-0f93dcfb324c34fc39c6a6e5",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-01b1c0fbc69f68fb5e90d0d5"
-        ]
-      },
-      {
         "id": "r-14a9ce9826c6dba55111b019",
         "state": "legacy_unreviewed",
         "predicate": "uses",
@@ -8521,43 +8955,11 @@
         ]
       },
       {
-        "id": "r-196878a5860d616eb4e935ea",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-n-kv-llmd-tpu-20261222"
-        ]
-      },
-      {
-        "id": "r-229bda9e930cb17f174a38d2",
-        "state": "legacy_unreviewed",
-        "predicate": "publishes",
-        "evidence_ids": [
-          "e-08c72842037ffdc6ddd2e117"
-        ]
-      },
-      {
-        "id": "r-37af7af5aea0c21b5720aa3c",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-o-micro"
-        ]
-      },
-      {
         "id": "r-39f5fce4c8050b876d97b5f7",
         "state": "legacy_unreviewed",
         "predicate": "develops",
         "evidence_ids": [
           "e-o-solver"
-        ]
-      },
-      {
-        "id": "r-45c9a32ebd44c241afe452d2",
-        "state": "legacy_unreviewed",
-        "predicate": "develops",
-        "evidence_ids": [
-          "e-36a73e7707ac3599d2a0e1fc"
         ]
       },
       {
@@ -8585,14 +8987,6 @@
         ]
       },
       {
-        "id": "r-5ddc8431d4a21321f91632fe",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-f8a23a4c24b2069a2e5bdda8"
-        ]
-      },
-      {
         "id": "r-60904164d7b6952bffca516b",
         "state": "legacy_unreviewed",
         "predicate": "uses",
@@ -8609,35 +9003,11 @@
         ]
       },
       {
-        "id": "r-78a17115ffce046c8c414977",
-        "state": "legacy_unreviewed",
-        "predicate": "publishes",
-        "evidence_ids": [
-          "e-n-uec-11-20261012"
-        ]
-      },
-      {
         "id": "r-7bf36bb8732e24dc093c1138",
         "state": "legacy_unreviewed",
         "predicate": "uses",
         "evidence_ids": [
           "e-n-layer"
-        ]
-      },
-      {
-        "id": "r-82e2daaa7d989d614c0b6ae8",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-o-dci-tejas-20261221"
-        ]
-      },
-      {
-        "id": "r-88bb1a5cb30f52fd6d4d574d",
-        "state": "legacy_unreviewed",
-        "predicate": "uses",
-        "evidence_ids": [
-          "e-01b1c0fbc69f68fb5e90d0d5"
         ]
       },
       {
@@ -8689,35 +9059,11 @@
         ]
       },
       {
-        "id": "r-bdbdbe66d260ec7701b0d3b2",
-        "state": "legacy_unreviewed",
-        "predicate": "transfers",
-        "evidence_ids": [
-          "e-470ae3b79587f43bb8f101c5"
-        ]
-      },
-      {
         "id": "r-d950620fd27942896285a074",
         "state": "legacy_unreviewed",
         "predicate": "uses",
         "evidence_ids": [
           "e-o-cpo-nvidia-20250318"
-        ]
-      },
-      {
-        "id": "r-f24fc3127a19199981a19d13",
-        "state": "legacy_unreviewed",
-        "predicate": "transfers",
-        "evidence_ids": [
-          "e-n-dynamo-disaggregation"
-        ]
-      },
-      {
-        "id": "r-f33ba34335738d61154ef4f3",
-        "state": "legacy_unreviewed",
-        "predicate": "implements",
-        "evidence_ids": [
-          "e-n-kv-llmd-tpu-20261222"
         ]
       },
       {
@@ -10752,9 +11098,9 @@
           "object": "tech-786b8dee6cdbe805",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Press release — hybrid post-quantum TLS key exchange / interoperability",
           "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -10792,9 +11138,9 @@
           "object": "tech-prefix",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "End-to-end tiered KV-cache architecture on TPU / prefix-aware routing and benchmark configuration",
           "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
@@ -10832,9 +11178,9 @@
           "object": "tech-49fcb268ee7041c8",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Press release — November 17 PoC conducted in Telefónica Germany laboratory",
           "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -10852,9 +11198,9 @@
           "object": "tech-4774a711d6f45042",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "Introducing Autonomous WAF / Joining the beta / Get started",
           "source_url": "https://blog.cloudflare.com/autonomous-waf/",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
@@ -11032,9 +11378,9 @@
           "object": "tech-kv-cache",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "End-to-end tiered KV-cache architecture on TPU / multi-tier offloading",
           "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
@@ -11172,9 +11518,9 @@
           "object": "tech-942d8abc75dd8476",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Realtime UDP flood defense — eBPF socket filter hook / packet filtering path",
           "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
@@ -11192,9 +11538,9 @@
           "object": "tech-kv-cache",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "Deadline-aware chunking / Table 1, cross-replica prefix fetch",
           "source_url": "https://arxiv.org/abs/2612.35240",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -11212,9 +11558,9 @@
           "object": "tech-ue",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "Ultra Ethernet Consortium Releases Specification 1.1 — title / release introduction",
           "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
           "source_event_date": "2026-10-12",
           "checked_date": "2026-12-23",
@@ -11272,9 +11618,9 @@
           "object": "tech-kv-cache",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "Handoff v2 abstract / introduction (CROSS) / VI-B performance evaluation",
           "source_url": "https://arxiv.org/abs/2612.34363",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -11292,9 +11638,9 @@
           "object": "tech-kv-cache",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Efficient KV Transfer / KV Transfer step (NIXL direct GPU transfer)",
           "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
           "source_event_date": null,
           "checked_date": "2026-12-23",
@@ -11312,9 +11658,9 @@
           "object": "tech-microled",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Credo to Acquire Hyperlume, Inc. — technology description, paragraph 4",
           "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
           "source_event_date": "2025-09-29",
           "checked_date": "2026-12-23",
@@ -11392,9 +11738,9 @@
           "object": "tech-53bec2428f290ed2",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Introducing EFAv5 / The foundation: Nitro / The design principles in practice",
           "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -11432,9 +11778,9 @@
           "object": "tech-kv-cache",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Features & Improvements — Standalone KV Indexer / KVBM Priority Offload",
           "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
           "source_event_date": "2026-03-12",
           "checked_date": "2026-12-23",
@@ -11452,9 +11798,9 @@
           "object": "tech-dwdm",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Tejas Networks successfully delivers a multi-terabit long-haul DWDM link — project announcement",
           "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
@@ -11572,9 +11918,9 @@
           "object": "tech-nixl",
           "claim_level": "source_documented",
           "state": "active",
-          "semantic_contract": "legacy_unreviewed",
-          "mode": null,
-          "source_locator": null,
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Efficient KV Transfer / KV Transfer step",
           "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
           "source_event_date": null,
           "checked_date": "2026-12-23",
@@ -11645,26 +11991,6 @@
       ],
       "tasks": [
         {
-          "id": "task-05fe1057374dfa61732b5e7ba0354db3",
-          "kind": "relation_precision",
-          "target_id": "r-0be17c8ae90f8460e93772a9",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-dynamo-disaggregation"
-          ]
-        },
-        {
-          "id": "task-0a3a17ca7874f31cee8fbb4ea37121bd",
-          "kind": "relation_precision",
-          "target_id": "r-0f93dcfb324c34fc39c6a6e5",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-01b1c0fbc69f68fb5e90d0d5"
-          ]
-        },
-        {
           "id": "task-1825e90bda10ee3d66aa6bd2166bb76b",
           "kind": "relation_precision",
           "target_id": "r-88d81fd979afdbd42fd544cd",
@@ -11695,16 +12021,6 @@
           ]
         },
         {
-          "id": "task-40da6f4b7ec3b0c21780dc3ec0e71415",
-          "kind": "relation_precision",
-          "target_id": "r-82e2daaa7d989d614c0b6ae8",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-o-dci-tejas-20261221"
-          ]
-        },
-        {
           "id": "task-56f9c6a8d6c507786fe289e3549b9d2f",
           "kind": "relation_precision",
           "target_id": "r-60904164d7b6952bffca516b",
@@ -11725,36 +12041,6 @@
           ]
         },
         {
-          "id": "task-8d55baa68d0ad5c47ebda3b33fef469c",
-          "kind": "relation_precision",
-          "target_id": "r-88bb1a5cb30f52fd6d4d574d",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-01b1c0fbc69f68fb5e90d0d5"
-          ]
-        },
-        {
-          "id": "task-92361569b12825646e583904a521516b",
-          "kind": "relation_precision",
-          "target_id": "r-196878a5860d616eb4e935ea",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-kv-llmd-tpu-20261222"
-          ]
-        },
-        {
-          "id": "task-925e96c37ea412479424050318aa97e1",
-          "kind": "relation_precision",
-          "target_id": "r-45c9a32ebd44c241afe452d2",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-36a73e7707ac3599d2a0e1fc"
-          ]
-        },
-        {
           "id": "task-9bfdd61bc4d4a207ba05dfaf6d55042b",
           "kind": "relation_precision",
           "target_id": "r-14a9ce9826c6dba55111b019",
@@ -11762,16 +12048,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-d5e8d0f5f53af1dfb8102226"
-          ]
-        },
-        {
-          "id": "task-9edff447d305911fd2e379dae34e04cf",
-          "kind": "relation_precision",
-          "target_id": "r-37af7af5aea0c21b5720aa3c",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-o-micro"
           ]
         },
         {
@@ -11785,26 +12061,6 @@
           ]
         },
         {
-          "id": "task-a391c3c8b575435d91571840f94a9ebb",
-          "kind": "relation_precision",
-          "target_id": "r-5ddc8431d4a21321f91632fe",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-f8a23a4c24b2069a2e5bdda8"
-          ]
-        },
-        {
-          "id": "task-a516ae1fe712763b272cb7f11f1edd49",
-          "kind": "relation_precision",
-          "target_id": "r-f24fc3127a19199981a19d13",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-dynamo-disaggregation"
-          ]
-        },
-        {
           "id": "task-b3dd923025f38829ba6c3e4dd91123f3",
           "kind": "relation_precision",
           "target_id": "r-9d87b609e00440460ea4508c",
@@ -11812,16 +12068,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc"
-          ]
-        },
-        {
-          "id": "task-b943b45e1459dc46e60ed99c5e93b03e",
-          "kind": "relation_precision",
-          "target_id": "r-0151a034a2e5d97a500be80c",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-dynamo"
           ]
         },
         {
@@ -11835,26 +12081,6 @@
           ]
         },
         {
-          "id": "task-be7e8ddefe8fecb0e0519a78af1e6921",
-          "kind": "relation_precision",
-          "target_id": "r-f33ba34335738d61154ef4f3",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-kv-llmd-tpu-20261222"
-          ]
-        },
-        {
-          "id": "task-ca0e02abaa06334669bb1183b928dfa2",
-          "kind": "relation_precision",
-          "target_id": "r-bdbdbe66d260ec7701b0d3b2",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-470ae3b79587f43bb8f101c5"
-          ]
-        },
-        {
           "id": "task-d2c67e67c7ffbd9e51e0b4afd08ef49c",
           "kind": "relation_precision",
           "target_id": "r-fec623575f9d3ca793a32807",
@@ -11862,16 +12088,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-d779c48c530416b328988429"
-          ]
-        },
-        {
-          "id": "task-d34ddfd49f5b40baf4ad8bba14187d76",
-          "kind": "relation_precision",
-          "target_id": "r-229bda9e930cb17f174a38d2",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-08c72842037ffdc6ddd2e117"
           ]
         },
         {
@@ -11922,26 +12138,6 @@
           "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
           "referenced_ids": [
             "e-e854e30e4ae76d51d9ef653b"
-          ]
-        },
-        {
-          "id": "task-fb3f714bbc9e702c11f81baede7fdb16",
-          "kind": "relation_precision",
-          "target_id": "r-78a17115ffce046c8c414977",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-n-uec-11-20261012"
-          ]
-        },
-        {
-          "id": "task-fbd8d00ad06d5ef723b6ec6417e2873d",
-          "kind": "relation_precision",
-          "target_id": "r-0a8bc54862587c80df14e3c6",
-          "priority": 10,
-          "reason": "重新阅读原始来源，确认角色、状态、定位及谓词；不是事实错误判定。",
-          "referenced_ids": [
-            "e-d5e8d0f5f53af1dfb8102226"
           ]
         },
         {
@@ -12627,12 +12823,12 @@
         "events": 36,
         "active_assertion_anchors": 40,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 9,
-        "tasks": 104,
+        "structured_active_anchors": 24,
+        "tasks": 89,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "500848361a496e0ee2c8539f5735978ff118a4a2e4bf482c00da0538192fb1fe"
+      "snapshot": "12bcc4983a34754c19c86cce9898cc3f0402dc998c81a3da7e09e09c0e91a2af"
     }
   }
 }
