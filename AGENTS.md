@@ -29,5 +29,9 @@
 ## UI 生长与数据规模
 遵照 [SCALING.md](SCALING.md)：禁止按数据规模增长的全量下拉框、列表 DOM 和本体关系追溯图；必须检索/过滤、分页、按需展开及限制关系扇出。生成页面当前是小型静态快照，不宣称支持 1 亿条；达到迁移检查点前先压测，规划授权后的独立索引查询服务，保持现有受保护数据入库控制面。
 
+关系不得以泛化“采用”回避明确的执行平台和参与研发角色；优先精确谓词，缺失类型则保留候选。既有谓词修订使用 ONTOLOGY.md 的 append-only precision 人工审核通道，维护旧 ID、替代 ID 和来源链，修订不计新增。
+
+每日执行强制关系语义契约的角色、状态、原文定位和谓词判据检查，并优先清理 registry.ontology.precision_queue。符合既有事实的 source_documented 关系仅可纯新增 confirmation 独立 PR，latest main + push quality + expected_head_sha；不会增加关系总数。必须独立读源，不能把校验通过当成事实正确。需要纠正谓词和类型继续使用人工审核 precision PR。
+
 ## Research Ontology（强制）
 每次操作先读 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 与当前 main 的 `registry.ontology.research`（若暂未部署则仍执行上述原流程）。按 research.tasks 的实际优先级独立查源核验；经过既有证据、实体、精度、关系、结构、趋势及周期归纳门禁再发布，重新取 main。事件与断言锚点是自动投影而非新事实；不得填造有效期、独立复现或关系。反馈登记/结案走独立受保护 research/feedback- PR，严禁将反馈当事实或把用户对话存入公开库。每日汇报未结案任务、实际解决及原因；每周与周期 Agent 用知识缺口引导研究，不按数量目标制造增长。

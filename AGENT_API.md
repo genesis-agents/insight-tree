@@ -74,11 +74,15 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 `ontology_review` 必须含四项：
 
 - `entities`：1–30 个来源中重要的公开非个人实体，逐项给出唯一局部 `key`、真实 `mention`（必须出现在 title/summary/tags）、`verification`（至少25字符，说明原文身份/角色、不是仅凭名字）。已有实体写 `canonical_id`；仅当姓名/别名唯一匹配规范字典且有来源证据才可锚定，包括已登记的两个字符短别名（如“解码”“硅光”）；仅限来源局部、唯一且有验证，不自动创建全局别名；歧义不得猜测。新实体写 `candidate:{name,type,aliases,distinct_from}`，允许 organization/technology/concept/product/project/standard；不能把未审核候选算成规范实体。每个已解析 ID 都必须列出；新名称碰撞先消歧，近邻逐个给出 distinct_from。
-- `relations`：0–40 条来源表达的关系，每项 `subject,predicate,object,statement,boundary,verification`。主客体使用清单中的局部 key，关系类型使用 ontology/relation-types.json。已知类型必须满足定义域/值域；若原文关系不能用已登记类型表达，可提议新谓词 slug，状态 type_review，绝不自动扩展类型或发布。不得凭共现推理。没有可明确提取的实体关系时 `no_relation_reason` 必须具体说明原文为何不能建立方向性关系（≥25字符）。
+- `relations`：0–40 条来源表达的关系，每项 `subject,predicate,object,statement,boundary,verification,semantics`。主客体使用清单中的局部 key，关系类型使用 ontology/relation-types.json。已知类型必须满足定义域/值域；若原文关系不能用已登记类型表达，可提议新谓词 slug，状态 type_review，绝不自动扩展类型或发布。不得凭共现推理。没有可明确提取的实体关系时 `no_relation_reason` 必须具体说明原文为何不能建立方向性关系（≥25字符）。
 - `trend_candidates`：0–15 条候选，含 `trend_id,predicate,statement,boundary,verification`，predicate 仅 supports/contradicts/validates。这些都是研究判断，需独立人工审核，不是事实边。
 - `no_relation_reason`：非空关系可留空；空关系必须具体解释。原文无法访问、身份不明、日期不明的材料留待审，不得通过写泛化理由伪造完整。
 
 接受回执记录语义清单计数；正式叶的前置元数据永久保存清单。registry.ontology.enrichment 为可重算持续队列，实际实体/显式关系合入并锚定该证据后才自动关闭对应任务。新实体与关系不在 intake PR 中直接入库。每天提交新的实体候选 Issue、逐项复核普通关系候选并提交只新增事实关系的 PR；相同关系已有不同证据时留独立佐证待审，禁止重复造边。旧资料按 ONTOLOGY.md 的历史清单协议补齐。
+
+关系谓词选择：对照 ONTOLOGY.md 的 definition/excludes 比较最具体的关系；真实执行平台使用 runs_on，原文证明研究团队参与而非独占开发使用 participates_in_development。不得用 uses 代替运行于、研发参与、测试对象、待部署计划等其他真实机制；如无适当类型，明确列入 type_review。verification 必须描述原文支持的具体方向、角色及为何选择该谓词，boundary 写明厂商披露/论文原型/生产/计划及技术范围；不能仅写“有关联”。已发布关系修正走独立人工审核 precision PR，不能重复新增同一旧关系。
+
+新语义关系候选的 `semantics` 必填：subject_role、object_role、mode、source_locator、predicate_reason，具体枚举见 submission.schema.json 与 ONTOLOGY.md。服务端检查角色与规范实体类型、谓词、事实状态的一致性；例如 uses 不得把 compute_platform 当客体，runs_on 的主体须为 software，客体为 compute_platform，mode 仅 documented_operation/experiment/production；作者所属机构贡献不能用 developer 角色代替 research_contributor。source_locator 是候选原文的具体位置，predicate_reason 至少25字。缺失、不匹配则 held_ontology；未知谓词只能留 type_review。提交独立正式关系 PR 时，source_locator 改为按 evidence_ids 逐一键入的映射。历史候选无新契约的 precision_review 不自动发布。
 
 ## Research Ontology 读取、回馈与闭环
 提交仍使用 v1（不新增写权限、不修改 JSON 入口）；事件、断言锚点和研究任务由服务端 rebuild 从已发布来源生成，Agent 不自行填写派生记录。读取 `registry.ontology.research` 或本地 MCP `ontology_research_query`（分页游标绑定快照），优先核查已存在知识后提交。真实公开反馈只走 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 的独立 Issue、登记和结案 PR；反馈不得当成新事实或虚构使用遥测。

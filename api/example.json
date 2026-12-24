@@ -52,11 +52,18 @@
         "relations": [
           {
             "subject": "llmd",
-            "predicate": "uses",
+            "predicate": "runs_on",
             "object": "tpu",
-            "statement": "llm-d 实验使用 TPU v7。",
+            "statement": "llm-d 分层 KV 缓存推理方案在 Google Cloud TPU v7 上运行。",
             "boundary": "仅为官方博客的特定实验条件。",
-            "verification": "示例：原文实验平台为 Google Cloud TPU v7，须独立核对。"
+            "verification": "示例：原文实验平台为 Google Cloud TPU v7，须独立核对。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "原始文章 Multi-tier offloading、Compute 测试配置",
+              "predicate_reason": "主体是推理软件栈，客体是明确的 TPU 计算平台；这里是实际测量配置，不是泛化采用或计划支持。"
+            }
           }
         ],
         "trend_candidates": [],
