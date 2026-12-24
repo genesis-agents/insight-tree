@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "issue": 92,
+  "base_sha": "e4354bdb2170edee99f579103f97f6674089d8c6",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-e69b0cf5471056e2980f6b7c",
+      "event_key": "symboliclight-v3-activation-sparse-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e18fd34e3b49d769b93a2363",
+      "event_key": "rampmeter-kv-metastability-agentic-serving-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "score": 0.36,
+          "title_similarity": 0.033,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-kvdn"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 1
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
