@@ -21,6 +21,8 @@ jobs:
           python3 scripts/test_synthesis_guard.py
           python3 scripts/test_discovery_guard.py
           python3 scripts/test_source_guard.py
+          python3 scripts/test_scheduler_state.py
+          python3 scripts/test_ui_scaling.py
           python3 scripts/source_guard.py
           python3 scripts/discovery_guard.py
           python3 scripts/dedup.py
