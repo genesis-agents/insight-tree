@@ -79,3 +79,27 @@ that work ended. This UI is checkpoint-based, not a per-request telemetry stream
 Existing main discovery audits, evidence, entities, quality checks, and tree
 are authoritative. The branch contains no account identifiers, personal data,
 credentials, unpublished proprietary material, or private prompts.
+
+
+## Explicit one-time manual trial (operator authorized, no retry)
+
+A manually authorized trial outside 07:00/10:00/13:00/16:00 is admitted only
+when the shared control state has a `trial` object with `kind: manual`,
+`status: armed`, an exact Toronto local `allowed_slot` (YYYY-MM-DDTHH:MM),
+`auto_retry: false`, and a unique public non-secret `authorization` of the
+form manual-<8+ lowercase letters/digits/hyphens>. An ordinary trial is also
+restricted to its exact armed slot. No fake timestamp, no retroactive slot,
+no alternate slot. The existing ±15-minute admission window, one-owner
+atomic CAS, 20-unit reservation, daily 80-unit budget, deadline, and no
+automatic orphan recovery all remain in force. Replace any prior unrun
+trial only with explicit operator approval, confirmed no active lease, and
+a fast-forward state commit. Do not independently schedule a second run.
+
+The canonical reserve transition consumes the armed trial, sets
+`in_progress` and its owner; canonical close automatically re-locks the
+ledger and marks `awaiting_review`, even for a normal outcome. An error
+before successful close preserves the lease and blocks later work. If 429
+occurs, stop immediately without an external closure write or any retry.
+Explicit review is required before further activation. Manual authorization
+is not a bypass of GitHub authentication, the daily budget, or ChatGPT
+account limits.
