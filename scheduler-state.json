@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-25T00:28",
-    "owner": "manual-research-20261225-002818",
-    "role": "discovery",
-    "started_at": "2026-12-25T05:28:53Z",
-    "deadline": "2026-12-25T05:38:53Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "entity-review:issue-145:await-trusted-receipt:base-befe275fa6c34dae506b6b1bcf41403e2dc6afdd:then-push-quality-merge-and-relation;global-write-lock-pending"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -31,9 +22,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T05:28:53Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T05:30:12Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -86,6 +77,19 @@
       "ended_at": "2026-12-25T02:35:43.703521Z",
       "outcome": "budget",
       "note": "PR #144 正式闭环证据合入：当前 base 4665c6cce48f8199c1098a770ecbce40fbbd7909 与 PR 一致；同 tree e58cc82b39f77f0212d5e3eba0feb6680d456ae8 空提交7c7b8b16e5cb84ee47e3faedf041156eefdcbb99 经 CAS fast-forward；GitHub Actions app 15368、真实 push quality 51710041458 success、mergeable_state clean 后 expected-head 正常 merge，main befe275fa6c34dae506b6b1bcf41403e2dc6afdd。读取该 main registry：138节点、177规范实体，新证据 e-5de8a6bf156e00477e08eb74 已核实并位于 sec-pqc；enrichment 两新实体待审核、一条语义关系等待实体。重新打开同一 Cloudflare 原始公告并针对当前词典预检实体2条可接受；独立 entity-review Issue #145 提交成功，工作流 51710319978 in_progress、51710320662 pending（单 Issue，非研究 Agent），尚未确认服务端回执或正式实体合并。main quality 51710200615 success，Pages 51710198660 success。今天预算80/80，本轮20/20含最终CAS，因预算不额外读回。未观察429；无自动研究/重试。下一授权先读 Issue #145 可信回执、全局写入锁需单独部署、核对全通道门禁与主干规则；不得把待审实体/关系算已入库。"
+    },
+    {
+      "slot": "2026-12-25T00:28",
+      "owner": "manual-research-20261225-002818",
+      "role": "discovery",
+      "started_at": "2026-12-25T05:28:53Z",
+      "deadline": "2026-12-25T05:38:53Z",
+      "requests": 19,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
+      "ended_at": "2026-12-25T05:30:12Z",
+      "outcome": "budget",
+      "note": "一次性人工授权受控续跑：当前主干 4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2 与生产验收基线一致，已核对调度脚本 blob SHA 与本地相同；全局写锁空闲，单轮原子 CAS 准入及逐字状态读回成功。PR #146 实际 closed/merged（97999fcacabcc973b48241c3636565af8cd4ea70），原 Issue #145 两个实体 Cloudflare One/product-d15f2763e4640e7a 和 Cloudflare One Appliance/product-74a08f788282b02b 已入规范词典；PR #144 证据 e-5de8a6bf156e00477e08eb74 已在主干，未重复提交。重新阅读 Cloudflare 官方 2026-02-23 公告正文，开头平台采用 PQ 加密、2025/2026 WAN 增量段落明确 IPsec 和 Appliance；源支持产品采用 PQC 的能力断言，不证明具体算法或客户部署实测。独立核对 ready 候选、实体ID、uses 语义契约，无该证据正式关系。剩余预算不足以完整取得写租约、创建关系 PR、push quality、保护合并、验证部署及释放写租约，因此仅准确续跑断点，未主干写入、未启动任何例行自动化及全量来源遍历。预计 19 次含本结案的3次CAS操作与最终读回，1次余量；结案前未观察429或重试。本轮研究租约按 canonical close 重新暂停等待审查。"
     }
   ],
   "coverage": {
@@ -93,30 +97,31 @@
       "domain": "cloudflare.com",
       "window": 0,
       "status": "partial",
-      "note": "原始公告已重读、PR #144 已正式合并一条证据并成功发布网页；实体审核 Issue #145 待可信回执。单样本非全域覆盖。",
-      "updated_at": "2026-12-25T02:35:43.703521Z"
+      "note": "PR #144 的正式证据和 PR #146 的两个正式规范实体均在 PR #148 生产基线中核实。2026-12-25 重新打开原始公告，证据关联候选 relation ready；未创建新证据或实体，未穷举域。",
+      "updated_at": "2026-12-25T05:30:12Z"
     },
     "cloudflare.com|365": {
       "domain": "cloudflare.com",
       "window": 365,
       "status": "partial",
-      "note": "同一官方公告已形成正式证据叶，仍非365天穷举。",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "updated_at": "2026-12-25T02:35:43.703521Z"
+      "note": "同一原始公告（2026-02-23）重读、复核合并回执与已发布实体；只有既有样本，不构成历史窗口全覆盖。",
+      "updated_at": "2026-12-25T05:30:12Z"
     }
   },
-  "next_cursor": "entity-review:issue-145:await-trusted-receipt:base-befe275fa6c34dae506b6b1bcf41403e2dc6afdd:then-push-quality-merge-and-relation;global-write-lock-pending",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
     "authorization": "manual-research-20261225-002818",
     "allowed_slot": "2026-12-25T00:28",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "One controlled continuation: verify entity intake, check the pending source-anchored relation, persist exact cursor and stop; no recurring activation.",
     "requires_review_before_recurring": true,
-    "owner": "manual-research-20261225-002818"
+    "owner": "manual-research-20261225-002818",
+    "outcome": "budget"
   }
 }
