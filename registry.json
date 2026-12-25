@@ -16275,6 +16275,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-3c7b3b4037ea2c43a4acca42",
+        "subject": "org-ericsson",
+        "predicate": "develops",
+        "object": "product-449d4a5a607cd652",
+        "evidence_ids": [
+          "e-afca875542e299df4d52457a"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "Ericsson 研发并提供 6G 概念验证套件，部署于 Verizon 商用站点完成预标准外场通话验证。",
+        "boundary": "限预标准概念验证演示，非商用产品发布。",
+        "verification": "2026-12-25 打开 Ericsson 官方新闻稿核实套件部署与测试验证段落。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-afca875542e299df4d52457a": "Ericsson 新闻稿套件部署段 The Ericsson 6G proof-of-concept kit was fully deployed"
+          },
+          "predicate_reason": "原文明确套件为 Ericsson 自有概念验证设备并由其部署验证，属于组织研发产品原型的关系，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-afca875542e299df4d52457a",
+            "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+            "event_date": "2026-10-15"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-42abbcec16f2b8a48b57a4ce",
         "subject": "org-738e22f0acab814c",
         "predicate": "develops",
@@ -16512,6 +16543,37 @@
             "id": "e-2067040fec9cdb50683e0733",
             "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
             "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-5ab81200b78a93b6d1fcccc0",
+        "subject": "project-08fc9d526712e1a4",
+        "predicate": "runs_on",
+        "object": "product-82f120268711dc99",
+        "evidence_ids": [
+          "e-fc8b2fc28c1b22ed593247f1"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "PlateauTree 运行时在昇腾 950DT 上运行并完成草稿树投机解码评估，GDN 重放 HBM 降低最高 63.8 倍。",
+        "boundary": "限论文评估配置与所报模型，作者自报，未经独立复现。",
+        "verification": "2026-12-25 打开 arXiv 原始摘要页核实 Evaluated on Ascend 950DT 及 HBM 与吞吐数字。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-fc8b2fc28c1b22ed593247f1": "arXiv 摘要评估句 Evaluated on Ascend 950DT"
+          },
+          "predicate_reason": "原文证明软件实际运行于该加速器平台完成测量，故用 runs_on 而非泛化 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-fc8b2fc28c1b22ed593247f1",
+            "source_url": "https://arxiv.org/abs/2612.40521",
+            "event_date": "2026-12-24"
           }
         ],
         "semantic_contract": "structured"
@@ -17734,6 +17796,15 @@
           "r-000a99afa15e69d4a49cbaae",
           "r-c0a782c0a24bd4b382827290"
         ]
+      },
+      {
+        "path": "ontology/relations/2026-12-25-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-25",
+        "relation_ids": [
+          "r-5ab81200b78a93b6d1fcccc0",
+          "r-3c7b3b4037ea2c43a4acca42"
+        ]
       }
     ],
     "precision_confirmations": [
@@ -18422,10 +18493,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 41,
-        "closed": 9,
+        "pending": 39,
+        "closed": 11,
         "entity_candidates": 4,
-        "relation_candidates": 51,
+        "relation_candidates": 49,
         "trend_candidates": 4
       },
       "items": [
@@ -19428,28 +19499,9 @@
         },
         {
           "id": "e-afca875542e299df4d52457a",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "ericsson",
-              "predicate": "develops",
-              "object": "kit",
-              "statement": "Ericsson 研发并提供 6G 概念验证套件，部署于 Verizon 商用站点完成预标准外场通话验证。",
-              "boundary": "限预标准概念验证演示，非商用产品发布。",
-              "verification": "原文称 The Ericsson 6G proof-of-concept kit was fully deployed at the site, and test validation was completed。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "research_prototype",
-                "source_locator": "Ericsson 新闻稿套件部署段",
-                "predicate_reason": "原文明确套件为 Ericsson 自有概念验证设备并由其部署验证，属于组织研发产品原型的关系，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-ericsson",
-              "object_id": "product-449d4a5a607cd652"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -19863,28 +19915,9 @@
         },
         {
           "id": "e-fc8b2fc28c1b22ed593247f1",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "plateautree",
-              "predicate": "runs_on",
-              "object": "ascend950",
-              "statement": "PlateauTree 运行时在昇腾 950DT 上运行并完成草稿树投机解码评估。",
-              "boundary": "限论文评估配置，作者自报。",
-              "verification": "摘要明确 Evaluated on Ascend 950DT 并给出 HBM 与吞吐数字。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "experiment",
-                "source_locator": "arXiv 摘要评估句",
-                "predicate_reason": "原文证明软件实际运行于该加速器平台完成测量，故用 runs_on 而非泛化 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-08fc9d526712e1a4",
-              "object_id": "product-82f120268711dc99"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -20039,8 +20072,8 @@
     },
     "health": {
       "verified_evidence": 73,
-      "evidence_with_relations": 29,
-      "entities_with_relations": 72,
+      "evidence_with_relations": 31,
+      "entities_with_relations": 75,
       "trends_with_related_evidence_pending_review": 27,
       "trends_without_direct_evidence_links": 11
     },
@@ -23252,6 +23285,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-a90845b2ebf211bcb58e12cc7f9bbfca",
+          "relation_id": "r-3c7b3b4037ea2c43a4acca42",
+          "event_id": "evt-85771c8de9d09212da201b5d91cc7d39",
+          "evidence_id": "e-afca875542e299df4d52457a",
+          "subject": "org-ericsson",
+          "predicate": "develops",
+          "object": "product-449d4a5a607cd652",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "Ericsson 新闻稿套件部署段 The Ericsson 6G proof-of-concept kit was fully deployed",
+          "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+          "source_event_date": "2026-10-15",
+          "checked_date": "2026-12-25",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-af10be5209364c2c773ecd7ea63ac8d3",
           "relation_id": "r-6aa43a98ef0ad14a2eef68f5",
           "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
@@ -23467,6 +23520,26 @@
           "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-ca6ac48dafd09f932c7ce9bd60cd29fa",
+          "relation_id": "r-5ab81200b78a93b6d1fcccc0",
+          "event_id": "evt-ed6586219e71360985e698725068f07b",
+          "evidence_id": "e-fc8b2fc28c1b22ed593247f1",
+          "subject": "project-08fc9d526712e1a4",
+          "predicate": "runs_on",
+          "object": "product-82f120268711dc99",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "arXiv 摘要评估句 Evaluated on Ascend 950DT",
+          "source_url": "https://arxiv.org/abs/2612.40521",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-25",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -24010,14 +24083,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-9162c3610cc8d3937504b2d263d2323a",
-          "kind": "semantic_enrichment",
-          "target_id": "e-fc8b2fc28c1b22ed593247f1",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
@@ -24101,14 +24166,6 @@
           "id": "task-c432a2a1ec872d2d5b499987919f91e1",
           "kind": "semantic_enrichment",
           "target_id": "e-f0c5cf8eec70d71e4d2c0183",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-c634b2c74c97f5d05c238620dd8d43a8",
-          "kind": "semantic_enrichment",
-          "target_id": "e-afca875542e299df4d52457a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -24833,14 +24890,14 @@
       "feedback": [],
       "metrics": {
         "events": 73,
-        "active_assertion_anchors": 62,
+        "active_assertion_anchors": 64,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 52,
-        "tasks": 112,
+        "structured_active_anchors": 54,
+        "tasks": 110,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "e978570d142fb48316840ec37f8dc07717f2da23c6e190482d9275961dbdc3ee"
+      "snapshot": "826e408bccce30f1a1d3e067d46374b29e2d0e7f381ad9e2741bc9c2afcf8edf"
     }
   }
 }
