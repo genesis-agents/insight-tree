@@ -11625,6 +11625,141 @@
       "entity_issues": []
     },
     {
+      "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+      "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224",
+      "event_date": "2026-12-24",
+      "checked_date": "2026-12-25",
+      "parent": "ai-operator-compiler",
+      "source_url": "https://arxiv.org/abs/2612.40521",
+      "summary": "2026-12-24 提交的 arXiv 论文提出 PlateauTree，运行于 vllm-ascend 的免训练无损草稿树投机解码运行时，无需修改 vLLM 调度器。它把树预算对齐校准后的硬件矩阵分块平台，以只读 Split-KV 注意力消除被拒 KV 写入，在片上 Unified Buffer 内验证 Gated DeltaNet 树。在昇腾 950DT 上 GDN 重放 HBM 较状态快照降低最高 63.8 倍，比 RecoverSSM-Tree 快 1.16 至 1.31 倍，Muse Glimmer 1.5 30B 并发 1 至 16 端到端吞吐最高提升 15.7%。",
+      "source_type": "arXiv 预印本论文",
+      "source_key": "url:https://arxiv.org/abs/2612.40521",
+      "id": "e-fc8b2fc28c1b22ed593247f1",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PlateauTree",
+        "昇腾 950DT",
+        "草稿树",
+        "投机解码",
+        "vllm-ascend",
+        "vLLM"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [
+        "project-ec8207a3dde607f7",
+        "tech-decode"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "GDN 重放 HBM",
+          "value": "降低最高 63.8 倍",
+          "context": "相对状态快照，昇腾 950DT，作者自报"
+        },
+        {
+          "label": "端到端吞吐",
+          "value": "最高 +15.7%（并发 1-16）",
+          "context": "Muse Glimmer 1.5 30B，强线性投机基线之上，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "plateautree",
+            "mention": "PlateauTree",
+            "verification": "原文标题与摘要明确 PlateauTree 为 vllm-ascend 内的免训练无损草稿树运行时。",
+            "candidate": {
+              "name": "PlateauTree",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ascend950",
+            "mention": "昇腾 950DT",
+            "verification": "原文摘要明确评估在 Ascend 950DT 上进行，为具体加速器型号。",
+            "candidate": {
+              "name": "Ascend 950DT",
+              "type": "product",
+              "aliases": [
+                "昇腾 950DT"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "原文摘要明确 PlateauTree 无需修改 vLLM 调度器，vLLM 为其所依托的推理框架。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "标题与摘要中的投机解码明确指草稿提出、目标并行验证的解码机制，与字典 Decode 概念一致。",
+            "canonical_id": "tech-decode"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "plateautree",
+            "predicate": "runs_on",
+            "object": "ascend950",
+            "statement": "PlateauTree 运行时在昇腾 950DT 上运行并完成草稿树投机解码评估。",
+            "boundary": "限论文评估配置，作者自报。",
+            "verification": "摘要明确 Evaluated on Ascend 950DT 并给出 HBM 与吞吐数字。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "arXiv 摘要评估句",
+              "predicate_reason": "原文证明软件实际运行于该加速器平台完成测量，故用 runs_on 而非泛化 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-71a08b8dccf8bfe2a3da4ac9"
+        ],
+        "rationale": "e-71a08b8dccf8bfe2a3da4ac9 为 vLLM 为 Amazon Ergo 引入激活稀疏内核的既有事件；e-295b63f4e4db8e3dbd464b19 为本批 TorchSpec 草稿训练框架。PlateauTree 为昇腾 950DT 上免训练草稿树运行时，主体、硬件、机制与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 149,
+        "base_sha": "58e42634e7143363eca808f1fbaeeb6e6f5f4906"
+      },
+      "path": "nodes/e-fc8b2fc28c1b22ed593247f1.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "id": "e-n-dynamo-disaggregation",
       "parent": "n-kv2",
       "kind": "evidence",
@@ -17934,10 +18069,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 40,
+        "pending": 41,
         "closed": 8,
-        "entity_candidates": 10,
-        "relation_candidates": 49,
+        "entity_candidates": 12,
+        "relation_candidates": 50,
         "trend_candidates": 4
       },
       "items": [
@@ -19420,6 +19555,60 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "plateautree",
+              "mention": "PlateauTree",
+              "verification": "原文标题与摘要明确 PlateauTree 为 vllm-ascend 内的免训练无损草稿树运行时。",
+              "candidate": {
+                "name": "PlateauTree",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ascend950",
+              "mention": "昇腾 950DT",
+              "verification": "原文摘要明确评估在 Ascend 950DT 上进行，为具体加速器型号。",
+              "candidate": {
+                "name": "Ascend 950DT",
+                "type": "product",
+                "aliases": [
+                  "昇腾 950DT"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "plateautree",
+              "predicate": "runs_on",
+              "object": "ascend950",
+              "statement": "PlateauTree 运行时在昇腾 950DT 上运行并完成草稿树投机解码评估。",
+              "boundary": "限论文评估配置，作者自报。",
+              "verification": "摘要明确 Evaluated on Ascend 950DT 并给出 HBM 与吞吐数字。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "arXiv 摘要评估句",
+                "predicate_reason": "原文证明软件实际运行于该加速器平台完成测量，故用 runs_on 而非泛化 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-n-dynamo-disaggregation",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -19570,7 +19759,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 71,
+      "verified_evidence": 72,
       "evidence_with_relations": 29,
       "entities_with_relations": 72,
       "trends_with_related_evidence_pending_review": 27,
@@ -21798,6 +21987,18 @@
           "parent": "ai-compute-memory"
         },
         {
+          "id": "evt-ed6586219e71360985e698725068f07b",
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224",
+          "evidence_id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.40521",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-25",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-ef65f996f81b358ae519d6710de896d1",
           "event_key": "sglang-1-0-1-release-20261222",
           "evidence_id": "e-82cf11057499e945d3a85823",
@@ -23526,6 +23727,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-9162c3610cc8d3937504b2d263d2323a",
+          "kind": "semantic_enrichment",
+          "target_id": "e-fc8b2fc28c1b22ed593247f1",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
@@ -24332,15 +24541,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 71,
+        "events": 72,
         "active_assertion_anchors": 62,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 52,
-        "tasks": 111,
+        "tasks": 112,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "fb5edc0435ea3e1659fe53ccb5f8af9cf70f9ad6b5c1df0f1c8c4011a7f76ded"
+      "snapshot": "668a945b43a6b3c8cb089e547743a58185e6663587b6b4e2e4a53c332d2d86ca"
     }
   }
 }

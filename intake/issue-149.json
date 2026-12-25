@@ -1,28 +1,28 @@
 {
   "version": 1,
   "issue": 149,
-  "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2",
+  "base_sha": "58e42634e7143363eca808f1fbaeeb6e6f5f4906",
   "agent": "star-digest",
-  "accepted_count": 4,
+  "accepted_count": 1,
   "results": [
     {
       "record": 0,
       "candidate_id": "e-295b63f4e4db8e3dbd464b19",
       "event_key": "torchspec-disaggregated-speculative-decode-training-20261224",
-      "identity_matches": [],
+      "identity_matches": [
+        {
+          "id": "e-295b63f4e4db8e3dbd464b19",
+          "action": "update_existing",
+          "reason": "same stable node ID"
+        }
+      ],
       "semantic_candidates": [],
       "resolved_entities": [
         "tech-decode"
       ],
       "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 5,
-        "new_entity_candidates": 4,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
+      "decision": "skipped_duplicate",
+      "reason": "same canonical source/URL"
     },
     {
       "record": 1,
@@ -61,8 +61,14 @@
         "tech-decode"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
       "record": 2,
@@ -81,6 +87,18 @@
           "same_parent": true,
           "same_date": true,
           "event_key": "torchspec-disaggregated-speculative-decode-training-20261224"
+        },
+        {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "score": 0.36,
+          "title_similarity": 0.258,
+          "shared_entities": [
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224"
         }
       ],
       "resolved_entities": [
@@ -94,24 +112,30 @@
       "record": 3,
       "candidate_id": "e-6a72acb5c44da8692e9cf625",
       "event_key": "atlas-scope-agent-memory-authorization-20261224",
-      "identity_matches": [],
+      "identity_matches": [
+        {
+          "id": "e-6a72acb5c44da8692e9cf625",
+          "action": "update_existing",
+          "reason": "same stable node ID"
+        }
+      ],
       "semantic_candidates": [],
       "resolved_entities": [],
       "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 2,
-        "new_entity_candidates": 2,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
+      "decision": "skipped_duplicate",
+      "reason": "same canonical source/URL"
     },
     {
       "record": 4,
       "candidate_id": "e-eb369291255846a7f4ca1681",
       "event_key": "zayo-north-america-fiber-expansion-20261217",
-      "identity_matches": [],
+      "identity_matches": [
+        {
+          "id": "e-eb369291255846a7f4ca1681",
+          "action": "update_existing",
+          "reason": "same stable node ID"
+        }
+      ],
       "semantic_candidates": [
         {
           "id": "e-21aa1cbcea3487ebf8063488",
@@ -133,34 +157,28 @@
         "tech-dci"
       ],
       "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 5,
-        "new_entity_candidates": 2,
-        "relations": 0,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
+      "decision": "skipped_duplicate",
+      "reason": "same canonical source/URL"
     },
     {
       "record": 5,
       "candidate_id": "e-afca875542e299df4d52457a",
       "event_key": "verizon-ericsson-pre-standard-6g-outdoor-call-20261015",
-      "identity_matches": [],
+      "identity_matches": [
+        {
+          "id": "e-afca875542e299df4d52457a",
+          "action": "update_existing",
+          "reason": "same stable node ID"
+        }
+      ],
       "semantic_candidates": [],
       "resolved_entities": [
         "org-aacca8bcb37aefa0",
         "org-ericsson"
       ],
       "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 3,
-        "new_entity_candidates": 1,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
+      "decision": "skipped_duplicate",
+      "reason": "same canonical source/URL"
     }
   ]
 }
