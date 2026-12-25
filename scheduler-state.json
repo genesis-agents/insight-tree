@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-24T21:31",
-    "owner": "manual-e2e-20261224-213126",
-    "role": "discovery",
-    "started_at": "2026-12-25T02:31:26.222610Z",
-    "deadline": "2026-12-25T02:41:26.222610Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "intake:pr-144:blocked:push-required-quality:c5740919e2249834d8f4e85ca2b292f8e6d0112a:tree-e58cc82b39f77f0212d5e3eba0feb6680d456ae8:base-4665c6cce48f8199c1098a770ecbce40fbbd7909:then-entity-review"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -25,9 +16,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T02:31:26.222610Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T02:35:43.703521Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -67,6 +58,19 @@
       "ended_at": "2026-12-25T02:10:42.871159Z",
       "outcome": "budget",
       "note": "受控续跑原 Cloudflare Issue #137。main 已由 098cf697 变为 4665c6cce48f8199c1098a770ecbce40fbbd7909；实取 registry 137节点177实体，目标证据/两实体均未正式入库，重跑本地去重及语义门禁为 accepted_candidate。按原 AGENT_API 关闭过期未合并 PR #138，保留原 Issue 并移除/重加 agent-upload 标签一次，可信 GitHub Actions 回执 #8053032852 生成最新基线 PR #144，accepted_candidate=1。核查单一新增证据 e-5de8a6bf156e00477e08eb74 和5个允许文件差异。PR #144 head c5740919e2249834d8f4e85ca2b292f8e6d0112a，tree e58cc82b39f77f0212d5e3eba0feb6680d456ae8，父 4665c6cce48f8199c1098a770ecbce40fbbd7909。预检 workflow_dispatch 51707117277 success，合并 blocked。下一授权应先核对主干/PR，再以同 tree 创建空提交，fast-forward PR head 触发 push quality，正常合并后才创建独立实体审核 Issue。20请求预算含结案读回，无429，无自动重试或全量研究。"
+    },
+    {
+      "slot": "2026-12-24T21:31",
+      "owner": "manual-e2e-20261224-213126",
+      "role": "discovery",
+      "started_at": "2026-12-25T02:31:26.222610Z",
+      "deadline": "2026-12-25T02:41:26.222610Z",
+      "requests": 20,
+      "phase": "intake",
+      "cursor": "entity-review:issue-145:await-trusted-receipt:base-befe275fa6c34dae506b6b1bcf41403e2dc6afdd:then-push-quality-merge-and-relation;global-write-lock-pending",
+      "ended_at": "2026-12-25T02:35:43.703521Z",
+      "outcome": "budget",
+      "note": "PR #144 正式闭环证据合入：当前 base 4665c6cce48f8199c1098a770ecbce40fbbd7909 与 PR 一致；同 tree e58cc82b39f77f0212d5e3eba0feb6680d456ae8 空提交7c7b8b16e5cb84ee47e3faedf041156eefdcbb99 经 CAS fast-forward；GitHub Actions app 15368、真实 push quality 51710041458 success、mergeable_state clean 后 expected-head 正常 merge，main befe275fa6c34dae506b6b1bcf41403e2dc6afdd。读取该 main registry：138节点、177规范实体，新证据 e-5de8a6bf156e00477e08eb74 已核实并位于 sec-pqc；enrichment 两新实体待审核、一条语义关系等待实体。重新打开同一 Cloudflare 原始公告并针对当前词典预检实体2条可接受；独立 entity-review Issue #145 提交成功，工作流 51710319978 in_progress、51710320662 pending（单 Issue，非研究 Agent），尚未确认服务端回执或正式实体合并。main quality 51710200615 success，Pages 51710198660 success。今天预算80/80，本轮20/20含最终CAS，因预算不额外读回。未观察429；无自动研究/重试。下一授权先读 Issue #145 可信回执、全局写入锁需单独部署、核对全通道门禁与主干规则；不得把待审实体/关系算已入库。"
     }
   ],
   "coverage": {
@@ -74,30 +78,31 @@
       "domain": "cloudflare.com",
       "window": 0,
       "status": "partial",
-      "note": "原始公告已重读，可信 Issue #137 接受一条候选 PR #138 尚未合入；单样本非全域覆盖。",
-      "updated_at": "2026-12-25T01:31:00.780183Z"
+      "note": "原始公告已重读、PR #144 已正式合并一条证据并成功发布网页；实体审核 Issue #145 待可信回执。单样本非全域覆盖。",
+      "updated_at": "2026-12-25T02:35:43.703521Z"
     },
     "cloudflare.com|365": {
       "domain": "cloudflare.com",
       "window": 365,
       "status": "partial",
-      "note": "同一官方公告已核对和生成候选；非历史穷举。",
+      "note": "同一官方公告已形成正式证据叶，仍非365天穷举。",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "updated_at": "2026-12-25T01:31:00.780183Z"
+      "updated_at": "2026-12-25T02:35:43.703521Z"
     }
   },
-  "next_cursor": "intake:pr-144:blocked:push-required-quality:c5740919e2249834d8f4e85ca2b292f8e6d0112a:tree-e58cc82b39f77f0212d5e3eba0feb6680d456ae8:base-4665c6cce48f8199c1098a770ecbce40fbbd7909:then-entity-review",
+  "next_cursor": "entity-review:issue-145:await-trusted-receipt:base-befe275fa6c34dae506b6b1bcf41403e2dc6afdd:then-push-quality-merge-and-relation;global-write-lock-pending",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
     "authorization": "manual-e2e-20261224-213126",
     "allowed_slot": "2026-12-24T21:31",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "PR144 evidence merge via required quality, source-anchored entity review; no full research or retries",
     "requires_review_before_recurring": true,
-    "owner": "manual-e2e-20261224-213126"
+    "owner": "manual-e2e-20261224-213126",
+    "outcome": "budget"
   }
 }
