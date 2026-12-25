@@ -1,10 +1,16 @@
 {
   "version": 1,
   "lease": {
+    "owner": "maintenance-ui-20261224-2230",
+    "branch": "ops/ui-unified-workspaces-20261224",
+    "base_sha": "97999fcacabcc973b48241c3636565af8cd4ea70",
+    "acquired_at": "2026-12-25T03:28:29.566501+00:00"
+  },
+  "last_release": {
     "owner": "maintenance-ui-20261224-2223",
     "branch": "entity/issue-145-51710319978-1",
-    "base_sha": "befe275fa6c34dae506b6b1bcf41403e2dc6afdd",
-    "acquired_at": "2026-12-25T03:25:39.279981+00:00"
-  },
-  "last_release": null
+    "merged": true,
+    "merge_commit": "97999fcacabcc973b48241c3636565af8cd4ea70",
+    "closed_at": "2026-12-25T03:28:29.566501+00:00"
+  }
 }
