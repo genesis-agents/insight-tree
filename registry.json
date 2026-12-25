@@ -4541,6 +4541,116 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-15",
+      "parent": "ai-grid-workload-orchestration",
+      "checked_date": "2026-12-24",
+      "title": "Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入",
+      "event_key": "camus-ppl-flexconnect-flexible-interconnection-20261215",
+      "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+      "summary": "Camus Energy 与美国电力公司 PPL Corporation 于 2026-12-15 宣布扩大自 2022 年开始的合作，新增灵活并网能力：Camus 的 FlexConnect 按电网实时状态为公用事业建立并下达运行限额，大型用电客户（含数据中心）据此调整用电，从而在不等待重大电网升级的情况下更快接入并维持可靠性。Camus 自称该软件可把并网周期缩短三至五年，其公用事业伙伴覆盖七百万客户；PPL 服务美国四个州、超过 360 万客户。",
+      "source_type": "厂商官方新闻稿",
+      "source_key": "url:https://camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+      "id": "e-34317325746f602708d10d78",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Camus Energy",
+        "PPL Corporation",
+        "FlexConnect",
+        "灵活并网",
+        "数据中心供电",
+        "电网编排"
+      ],
+      "related": [
+        "ai-facility-energy"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "并网周期缩短",
+          "value": "三至五年",
+          "context": "Camus 公司介绍自述，未经独立验证，未披露 PPL 侧站点与容量"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "camus",
+            "mention": "Camus Energy",
+            "verification": "原文标题与首段明确 Camus Energy 为灵活并网技术提供方、与 PPL 扩大合作的主体，公司介绍称其由前 Google 与 Amazon 分布式计算专家创立。",
+            "candidate": {
+              "name": "Camus Energy",
+              "type": "organization",
+              "aliases": [
+                "Camus"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ppl",
+            "mention": "PPL Corporation",
+            "verification": "原文首段明确 PPL Corporation 为美国能源公司、合作的公用事业一方，总部位于宾夕法尼亚州 Allentown，服务超过 360 万客户。",
+            "candidate": {
+              "name": "PPL Corporation",
+              "type": "organization",
+              "aliases": [
+                "PPL"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "flexconnect",
+            "mention": "FlexConnect",
+            "verification": "原文明确 FlexConnect 为 Camus 的灵活并网技术，按电网条件建立并传达运行限额供大客户调节用电。",
+            "candidate": {
+              "name": "FlexConnect",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {
+                "tech-35d1ad7b3b05abc0": "NVIDIA AI Grid 是 NVIDIA 的 AI 工厂电网协同平台；FlexConnect 是 Camus 面向公用事业的灵活并网限额软件，主体与机制不同。"
+              }
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "camus",
+            "predicate": "develops",
+            "object": "flexconnect",
+            "statement": "Camus Energy 开发并提供 FlexConnect 灵活并网软件，按电网条件生成运行限额。",
+            "boundary": "限厂商新闻稿披露的产品与合作范围，PPL 侧具体部署未披露。",
+            "verification": "原文称 Camus's FlexConnect technology 并在公司介绍中称其软件缩短并网周期，明确该产品为 Camus 自有技术。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "software",
+              "mode": "development",
+              "source_locator": "Camus 官方新闻稿 FlexConnect 段与公司介绍段",
+              "predicate_reason": "原文明确 FlexConnect 为 Camus 自有技术且由其向公用事业伙伴提供，属于组织研发软件产品的关系，故用 develops 而非 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 135,
+        "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086"
+      },
+      "path": "nodes/e-34317325746f602708d10d78.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "AWS 于 2026-12-21 披露第五代 Elastic Fabric Adapter（EFAv5）的实现与应用：NitroV7 双 SoC 网卡面向 NVIDIA Vera Rubin 实例提供 1.6 Tb/s 每 GPU 带宽，消息率较 EFAv4 最高 10 倍；SRD 端侧拥塞控制和恢复支持同一 Availability Zone 内互联，覆盖 Prefill、Decode、KV Cache 搬运，兼容 NVIDIA Dynamo 和 NIXL。",
       "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
       "event_date": "2026-12-21",
@@ -5646,6 +5756,128 @@
           "matched_aliases": [
             "NVIDIA AI Grid",
             "AI Grid"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-21",
+      "parent": "sec-pqc",
+      "checked_date": "2026-12-24",
+      "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+      "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221",
+      "source_url": "https://arxiv.org/abs/2612.35590v1",
+      "summary": "2026-12-21 提交的 arXiv 论文用开放真值测试台评估后量子密码（Post-Quantum Cryptography, PQC）迁移评估工具：16 种 TLS、SSH 与 MQTT 服务器配置、108 项预定义属性，并把网络、证书与源码扫描合并为 Cryptography Bill of Materials（CBOM）。结果显示多个工具不报告已支持的后量子组，NIST 曲线混合组、纯 ML-KEM 组与 ML-DSA 证书场景尤甚；16 个服务中 13 个支持后量子密钥交换，但 112 项资产的合并清单 66 条算法条目中识别出的后量子算法为零。",
+      "source_type": "arXiv 预印本论文",
+      "source_key": "url:https://arxiv.org/abs/2612.35590v1",
+      "id": "e-5ccd64236276a6b86dfb6baf",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Post-Quantum Cryptography",
+        "PQC",
+        "ML-KEM",
+        "CBOM",
+        "TLS",
+        "迁移评估"
+      ],
+      "related": [
+        "sec-connectivity"
+      ],
+      "entities": [
+        "tech-786b8dee6cdbe805",
+        "tech-96dffd307f7b4bcc"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "支持后量子密钥交换的服务",
+          "value": "13/16",
+          "context": "作者真值测试台 16 种 TLS/SSH/MQTT 配置，预印本自报"
+        },
+        {
+          "label": "合并 CBOM 清单识别的后量子算法",
+          "value": "0/66 条算法条目",
+          "context": "112 项资产合并清单，作者自报，未独立复现"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "pqc",
+            "mention": "Post-Quantum Cryptography",
+            "verification": "原文标题与摘要明确研究对象为向 post-quantum cryptography 的迁移及其评估工具，即已登记的后量子密码技术。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          },
+          {
+            "key": "tls",
+            "mention": "TLS",
+            "verification": "原文测试台含 TLS 服务器配置并测量客户端默认密钥交换，即已登记的 Transport Layer Security 协议。",
+            "canonical_id": "tech-96dffd307f7b4bcc"
+          },
+          {
+            "key": "mlkem",
+            "mention": "ML-KEM",
+            "verification": "原文摘要明确纯 ML-KEM 组是工具漏报的后量子密钥封装机制组别，为具体算法机制而非 PQC 总类。",
+            "candidate": {
+              "name": "ML-KEM",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {
+                "tech-786b8dee6cdbe805": "后量子密码是密码技术总类；ML-KEM 是其中具体的格基密钥封装机制，不能合并为同一规范实体。"
+              }
+            }
+          },
+          {
+            "key": "cbom",
+            "mention": "CBOM",
+            "verification": "原文摘要明确把网络、证书与源码扫描合并为 Cryptography Bill of Materials（CBOM）密码清单并评估其识别结果。",
+            "candidate": {
+              "name": "Cryptography Bill of Materials",
+              "type": "concept",
+              "aliases": [
+                "CBOM"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文是评估工具与清单的测量研究，PQC、TLS、ML-KEM 与 CBOM 在文中是被测对象与清单载体，未表达可独立锚定的方向性机制关系，强行建边会把测试配置误记为技术关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5"
+        ],
+        "rationale": "既有节点为 Ericsson 与 Telefónica 的量子安全 5G 漫游 PoC（SEPP 混合后量子 TLS 互通）；本条为 PQC 迁移评估工具的真值台测量，主体、机制与事件日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 135,
+        "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086"
+      },
+      "path": "nodes/e-5ccd64236276a6b86dfb6baf.md",
+      "resolved_entities": [
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "Post-Quantum Cryptography",
+            "后量子密码",
+            "PQC"
+          ]
+        },
+        {
+          "id": "tech-96dffd307f7b4bcc",
+          "name": "Transport Layer Security",
+          "type": "technology",
+          "matched_aliases": [
+            "TLS"
           ]
         }
       ],
@@ -16901,10 +17133,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 34,
+        "pending": 36,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 45,
+        "entity_candidates": 5,
+        "relation_candidates": 46,
         "trend_candidates": 4
       },
       "items": [
@@ -17189,6 +17421,76 @@
           "trend_candidates": []
         },
         {
+          "id": "e-34317325746f602708d10d78",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "camus",
+              "mention": "Camus Energy",
+              "verification": "原文标题与首段明确 Camus Energy 为灵活并网技术提供方、与 PPL 扩大合作的主体，公司介绍称其由前 Google 与 Amazon 分布式计算专家创立。",
+              "candidate": {
+                "name": "Camus Energy",
+                "type": "organization",
+                "aliases": [
+                  "Camus"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ppl",
+              "mention": "PPL Corporation",
+              "verification": "原文首段明确 PPL Corporation 为美国能源公司、合作的公用事业一方，总部位于宾夕法尼亚州 Allentown，服务超过 360 万客户。",
+              "candidate": {
+                "name": "PPL Corporation",
+                "type": "organization",
+                "aliases": [
+                  "PPL"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "flexconnect",
+              "mention": "FlexConnect",
+              "verification": "原文明确 FlexConnect 为 Camus 的灵活并网技术，按电网条件建立并传达运行限额供大客户调节用电。",
+              "candidate": {
+                "name": "FlexConnect",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {
+                  "tech-35d1ad7b3b05abc0": "NVIDIA AI Grid 是 NVIDIA 的 AI 工厂电网协同平台；FlexConnect 是 Camus 面向公用事业的灵活并网限额软件，主体与机制不同。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "camus",
+              "predicate": "develops",
+              "object": "flexconnect",
+              "statement": "Camus Energy 开发并提供 FlexConnect 灵活并网软件，按电网条件生成运行限额。",
+              "boundary": "限厂商新闻稿披露的产品与合作范围，PPL 侧具体部署未披露。",
+              "verification": "原文称 Camus's FlexConnect technology 并在公司介绍中称其软件缩短并网周期，明确该产品为 Camus 自有技术。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "software",
+                "mode": "development",
+                "source_locator": "Camus 官方新闻稿 FlexConnect 段与公司介绍段",
+                "predicate_reason": "原文明确 FlexConnect 为 Camus 自有技术且由其向公用事业伙伴提供，属于组织研发软件产品的关系，故用 develops 而非 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-36a73e7707ac3599d2a0e1fc",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -17344,6 +17646,43 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "mlkem",
+              "mention": "ML-KEM",
+              "verification": "原文摘要明确纯 ML-KEM 组是工具漏报的后量子密钥封装机制组别，为具体算法机制而非 PQC 总类。",
+              "candidate": {
+                "name": "ML-KEM",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {
+                  "tech-786b8dee6cdbe805": "后量子密码是密码技术总类；ML-KEM 是其中具体的格基密钥封装机制，不能合并为同一规范实体。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "cbom",
+              "mention": "CBOM",
+              "verification": "原文摘要明确把网络、证书与源码扫描合并为 Cryptography Bill of Materials（CBOM）密码清单并评估其识别结果。",
+              "candidate": {
+                "name": "Cryptography Bill of Materials",
+                "type": "concept",
+                "aliases": [
+                  "CBOM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文是评估工具与清单的测量研究，PQC、TLS、ML-KEM 与 CBOM 在文中是被测对象与清单载体，未表达可独立锚定的方向性机制关系，强行建边会把测试配置误记为技术关系。"
         },
         {
           "id": "e-71636bdf3605352a4ea33ebc",
@@ -18225,6 +18564,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
+        "e-34317325746f602708d10d78",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
@@ -18271,7 +18611,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 64,
+      "verified_evidence": 66,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 27,
@@ -19697,6 +20037,18 @@
       "version": 1,
       "events": [
         {
+          "id": "evt-01080d3bf4c40b1483d9f51f8361f06d",
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221",
+          "evidence_id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.35590v1",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-24",
+          "parent": "sec-pqc"
+        },
+        {
           "id": "evt-016bf69c93af1bea7752795a2f220360",
           "event_key": "microsoft-azure-hcf-15000km-20261215",
           "evidence_id": "e-88e6d2430e56e5470bc9bb2a",
@@ -20427,6 +20779,18 @@
           "source_type": "开源项目官方发布说明",
           "checked_date": "2026-12-22",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-f16aef8e69b0e232ee4bc898a3881d45",
+          "event_key": "camus-ppl-flexconnect-flexible-interconnection-20261215",
+          "evidence_id": "e-34317325746f602708d10d78",
+          "title": "Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入",
+          "event_date": "2026-12-15",
+          "date_precision": "day",
+          "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-24",
+          "parent": "ai-grid-workload-orchestration"
         },
         {
           "id": "evt-f67cd189319fd50415de6c4af25776b6",
@@ -22137,6 +22501,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-9b02e5a0a43d8699c2a0baecde5f92d7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5ccd64236276a6b86dfb6baf",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-a04d4b8dd9ae9a7e869b1334ea344043",
           "kind": "semantic_enrichment",
           "target_id": "e-acde3a753a27125fd5da21cc",
@@ -22188,6 +22560,14 @@
           "id": "task-c64cad15830908622901ed5e04affec0",
           "kind": "semantic_enrichment",
           "target_id": "e-88e6d2430e56e5470bc9bb2a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-ce1357a2cd41451fdcb05e3efbc4f7d5",
+          "kind": "semantic_enrichment",
+          "target_id": "e-34317325746f602708d10d78",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -22870,15 +23250,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 64,
+        "events": 66,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 105,
+        "tasks": 107,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "bd8144472d1711e015284ab2820f03997f2ba4e6821f7c2e0ce91e990c6ed455"
+      "snapshot": "95427a816ec586ae7806c4571b1eb1823cdae80fb5014b1492c5828661dcbafe"
     }
   }
 }

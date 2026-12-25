@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "issue": 135,
+  "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-34317325746f602708d10d78",
+      "event_key": "camus-ppl-flexconnect-flexible-interconnection-20261215",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-5ccd64236276a6b86dfb6baf",
+      "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+          "score": 0.438,
+          "title_similarity": 0.065,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805",
+            "tech-96dffd307f7b4bcc"
+          ],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "tech-786b8dee6cdbe805",
+        "tech-96dffd307f7b4bcc"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
