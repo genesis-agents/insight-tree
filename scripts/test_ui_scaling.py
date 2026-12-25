@@ -418,3 +418,31 @@ async function fetch(url,opts){calls++;active++;peak=Math.max(peak,active);
 })().catch(e=>{console.error(e);process.exit(1)});
 '''
         subprocess.run(['node','-'],input=fixture+live+probe,text=True,check=True,timeout=15)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_workspace_five_growth_loops(self):
+        """The default workspace shows the five growth loops of GROWTH.md v5 from snapshot dates alone."""
+        import json
+        workspace=(ROOT/'scripts/workspace-template.html').read_text()
+        output=(ROOT/'tree.html').read_text()
+        data=output.split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0]
+        loops=workspace[workspace.index('let loopCache=null;'):workspace.index('const LOOP_STATE=')]
+        for marker in ("+pulse()+","'<div class=\"home-grid\">","function evCard(","pagebar('dailyN',list.length,size)"):
+            self.assertIn(marker,workspace)
+        self.assertNotIn('研究判断，不等于正式核实趋势',workspace)
+        fixture=r'''
+const D=DATA,N=new Map(D.nodes.map(x=>[x.id,x])),E=new Map(D.entities.map(x=>[x.id,x])),EV=D.nodes.filter(n=>n.kind==='evidence');
+const entityIds=n=>(n.resolved_entities||[]).map(x=>x.id),validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
+let TODAY='2026-12-25';const torontoDay=()=>TODAY;
+'''.replace('DATA',data,1)
+        probe=r'''
+let rows=growthLoops();
+if(rows.map(r=>r.key).join()!=='evidence,entity,relation,structure,synthesis')throw Error('five loops in order');
+if(rows.some(r=>r.spark.length!==14||r.days[13]!==TODAY||r.week!==r.spark.slice(-7).reduce((a,b)=>a+b,0)))throw Error('14-day series');
+const ev=rows[0];if(ev.total!==EV.filter(n=>n.status==='已核实').length||ev.last>TODAY)throw Error('evidence totals');
+if(rows.find(r=>r.key==='synthesis').total!==D.pages.syntheses.length)throw Error('synthesis total');
+if(rows.some(r=>!['ok','warn','risk'].includes(r.state)))throw Error('state');
+TODAY='2027-03-01';loopCache=null;rows=growthLoops();
+if(rows.some(r=>r.state!=='risk'||r.week!==0))throw Error('stale growth must read as stalled, never fabricated');
+'''
+        subprocess.run(['node','-'],input=fixture+loops+probe,text=True,check=True,timeout=15)
