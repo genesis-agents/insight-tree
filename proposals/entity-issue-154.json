@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "issue": 154,
+  "base_sha": "f447b106ce6a90386aaefe999a0c8d2e201048f0",
+  "agent": "star-digest",
+  "accepted_count": 10,
+  "results": [
+    {
+      "record": 0,
+      "name": "TorchSpec",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-74b0b2635a7f7ff4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Kimi-K3",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-9615d7aff8bef29a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "DFlash2",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-98c013307c4a5345",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "PlateauTree",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-08fc9d526712e1a4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Ascend 950DT",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-82f120268711dc99",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "ATLAS-Scope",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-2f735e093c538ad5",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Corning",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-7c3cc56409a93bb7",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Crown Castle",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-687c1f4c391cbe05",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Ericsson 6G Proof-of-Concept Kit",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-449d4a5a607cd652",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "VECD-MoE",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-b56ee6244357837a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "TorchSpec",
+        "type": "project",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-295b63f4e4db8e3dbd464b19",
+            "mention": "TorchSpec",
+            "source_url": "https://arxiv.org/abs/2612.40677"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "2026-12-25 重新打开 arXiv 原文核实：TorchSpec 为分离目标推理与草稿训练的训练框架，标题与摘要名称一致。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Kimi-K3",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-295b63f4e4db8e3dbd464b19",
+            "mention": "Kimi-K3",
+            "source_url": "https://arxiv.org/abs/2612.40677"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确 Kimi-K3 为前沿目标模型，已发布其 EAGLE-3、DFlash2 与 DSpark 草稿。",
+        "distinct_from": {}
+      },
+      {
+        "name": "DFlash2",
+        "type": "technology",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-295b63f4e4db8e3dbd464b19",
+            "mention": "DFlash2",
+            "source_url": "https://arxiv.org/abs/2612.40677"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确 DFlash2 为 Kimi-K3 草稿算法之一并给出服务吞吐倍数。",
+        "distinct_from": {}
+      },
+      {
+        "name": "PlateauTree",
+        "type": "project",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-fc8b2fc28c1b22ed593247f1",
+            "mention": "PlateauTree",
+            "source_url": "https://arxiv.org/abs/2612.40521"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "2026-12-25 重新打开 arXiv 原文核实：PlateauTree 为 vllm-ascend 内免训练无损草稿树运行时。",
+        "distinct_from": {
+          "project-ec8207a3dde607f7": "vLLM 是推理服务框架，PlateauTree 是运行于 vllm-ascend 的草稿树运行时，层级不同。"
+        }
+      },
+      {
+        "name": "Ascend 950DT",
+        "type": "product",
+        "aliases": [
+          "昇腾 950DT"
+        ],
+        "supports": [
+          {
+            "node_id": "e-fc8b2fc28c1b22ed593247f1",
+            "mention": "昇腾 950DT",
+            "source_url": "https://arxiv.org/abs/2612.40521"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确评估在 Ascend 950DT 上进行，为具体加速器型号，中文别名昇腾 950DT 见证据标题。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ATLAS-Scope",
+        "type": "project",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-6a72acb5c44da8692e9cf625",
+            "mention": "ATLAS-Scope",
+            "source_url": "https://arxiv.org/abs/2612.40629"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "2026-12-25 重新打开 arXiv 原文核实：ATLAS-Scope 为分离记忆内容与可执行权限的授权控制面。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Corning",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-eb369291255846a7f4ca1681",
+            "mention": "Corning",
+            "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "Zayo 官方新闻稿明确 15,000 路由英里扩建由与 Corning 的长期光纤供应协议支持。",
+        "distinct_from": {
+          "org-25840752b9e41b87": "Zayo 是网络运营商，Corning 是光纤供应方，机构角色不同。"
+        }
+      },
+      {
+        "name": "Crown Castle",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-eb369291255846a7f4ca1681",
+            "mention": "Crown Castle",
+            "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "Zayo 官方新闻稿明确其于 2026 年 5 月收购 Crown Castle 的城域光纤。",
+        "distinct_from": {
+          "org-25840752b9e41b87": "Zayo 是收购方运营商，Crown Castle 是被收购城域光纤资产的原持有方，机构不同。"
+        }
+      },
+      {
+        "name": "Ericsson 6G Proof-of-Concept Kit",
+        "type": "product",
+        "aliases": [
+          "6G 概念验证套件"
+        ],
+        "supports": [
+          {
+            "node_id": "e-afca875542e299df4d52457a",
+            "mention": "6G 概念验证套件",
+            "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "Ericsson 官方新闻稿明确其 6G proof-of-concept kit 完整部署于 Verizon 商用站点并完成测试验证。",
+        "distinct_from": {
+          "org-ericsson": "Ericsson 是机构，该套件是其具体概念验证设备，层级不同。"
+        }
+      },
+      {
+        "name": "VECD-MoE",
+        "type": "technology",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-4f483ac1f20633d8ac54019e",
+            "mention": "VECD-MoE",
+            "source_url": "https://arxiv.org/abs/2612.40254"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "2026-12-25 重新打开 arXiv 原文核实：VECD-MoE 为利用验证目标观测维护临时低秩补偿器的运行时机制。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 179,
+    "canonical_entity_count": 189,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2697,6 +2697,158 @@
           "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/"
         }
       ]
+    },
+    {
+      "id": "project-74b0b2635a7f7ff4",
+      "name": "TorchSpec",
+      "type": "project",
+      "aliases": [
+        "TorchSpec"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-295b63f4e4db8e3dbd464b19",
+          "mention": "TorchSpec",
+          "source_url": "https://arxiv.org/abs/2612.40677"
+        }
+      ]
+    },
+    {
+      "id": "product-9615d7aff8bef29a",
+      "name": "Kimi-K3",
+      "type": "product",
+      "aliases": [
+        "Kimi-K3"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-295b63f4e4db8e3dbd464b19",
+          "mention": "Kimi-K3",
+          "source_url": "https://arxiv.org/abs/2612.40677"
+        }
+      ]
+    },
+    {
+      "id": "tech-98c013307c4a5345",
+      "name": "DFlash2",
+      "type": "technology",
+      "aliases": [
+        "DFlash2"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-295b63f4e4db8e3dbd464b19",
+          "mention": "DFlash2",
+          "source_url": "https://arxiv.org/abs/2612.40677"
+        }
+      ]
+    },
+    {
+      "id": "project-08fc9d526712e1a4",
+      "name": "PlateauTree",
+      "type": "project",
+      "aliases": [
+        "PlateauTree"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fc8b2fc28c1b22ed593247f1",
+          "mention": "PlateauTree",
+          "source_url": "https://arxiv.org/abs/2612.40521"
+        }
+      ]
+    },
+    {
+      "id": "product-82f120268711dc99",
+      "name": "Ascend 950DT",
+      "type": "product",
+      "aliases": [
+        "Ascend 950DT",
+        "昇腾 950DT"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-fc8b2fc28c1b22ed593247f1",
+          "mention": "昇腾 950DT",
+          "source_url": "https://arxiv.org/abs/2612.40521"
+        }
+      ]
+    },
+    {
+      "id": "project-2f735e093c538ad5",
+      "name": "ATLAS-Scope",
+      "type": "project",
+      "aliases": [
+        "ATLAS-Scope"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6a72acb5c44da8692e9cf625",
+          "mention": "ATLAS-Scope",
+          "source_url": "https://arxiv.org/abs/2612.40629"
+        }
+      ]
+    },
+    {
+      "id": "org-7c3cc56409a93bb7",
+      "name": "Corning",
+      "type": "organization",
+      "aliases": [
+        "Corning"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-eb369291255846a7f4ca1681",
+          "mention": "Corning",
+          "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+        }
+      ]
+    },
+    {
+      "id": "org-687c1f4c391cbe05",
+      "name": "Crown Castle",
+      "type": "organization",
+      "aliases": [
+        "Crown Castle"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-eb369291255846a7f4ca1681",
+          "mention": "Crown Castle",
+          "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+        }
+      ]
+    },
+    {
+      "id": "product-449d4a5a607cd652",
+      "name": "Ericsson 6G Proof-of-Concept Kit",
+      "type": "product",
+      "aliases": [
+        "Ericsson 6G Proof-of-Concept Kit",
+        "6G 概念验证套件"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-afca875542e299df4d52457a",
+          "mention": "6G 概念验证套件",
+          "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development"
+        }
+      ]
+    },
+    {
+      "id": "tech-b56ee6244357837a",
+      "name": "VECD-MoE",
+      "type": "technology",
+      "aliases": [
+        "VECD-MoE"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-4f483ac1f20633d8ac54019e",
+          "mention": "VECD-MoE",
+          "source_url": "https://arxiv.org/abs/2612.40254"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -4559,6 +4711,30 @@
       "path": "nodes/e-295b63f4e4db8e3dbd464b19.md",
       "resolved_entities": [
         {
+          "id": "product-9615d7aff8bef29a",
+          "name": "Kimi-K3",
+          "type": "product",
+          "matched_aliases": [
+            "Kimi-K3"
+          ]
+        },
+        {
+          "id": "project-74b0b2635a7f7ff4",
+          "name": "TorchSpec",
+          "type": "project",
+          "matched_aliases": [
+            "TorchSpec"
+          ]
+        },
+        {
+          "id": "tech-98c013307c4a5345",
+          "name": "DFlash2",
+          "type": "technology",
+          "matched_aliases": [
+            "DFlash2"
+          ]
+        },
+        {
           "id": "tech-decode",
           "name": "Decode",
           "type": "concept",
@@ -5879,6 +6055,14 @@
       "path": "nodes/e-4f483ac1f20633d8ac54019e.md",
       "resolved_entities": [
         {
+          "id": "tech-b56ee6244357837a",
+          "name": "VECD-MoE",
+          "type": "technology",
+          "matched_aliases": [
+            "VECD-MoE"
+          ]
+        },
+        {
           "id": "tech-decode",
           "name": "Decode",
           "type": "concept",
@@ -6509,7 +6693,16 @@
         "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2"
       },
       "path": "nodes/e-6a72acb5c44da8692e9cf625.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "project-2f735e093c538ad5",
+          "name": "ATLAS-Scope",
+          "type": "project",
+          "matched_aliases": [
+            "ATLAS-Scope"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -9042,6 +9235,14 @@
           "matched_aliases": [
             "Ericsson"
           ]
+        },
+        {
+          "id": "product-449d4a5a607cd652",
+          "name": "Ericsson 6G Proof-of-Concept Kit",
+          "type": "product",
+          "matched_aliases": [
+            "6G 概念验证套件"
+          ]
         }
       ],
       "entity_issues": []
@@ -11195,6 +11396,22 @@
           ]
         },
         {
+          "id": "org-687c1f4c391cbe05",
+          "name": "Crown Castle",
+          "type": "organization",
+          "matched_aliases": [
+            "Crown Castle"
+          ]
+        },
+        {
+          "id": "org-7c3cc56409a93bb7",
+          "name": "Corning",
+          "type": "organization",
+          "matched_aliases": [
+            "Corning"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
@@ -11860,6 +12077,22 @@
       },
       "path": "nodes/e-fc8b2fc28c1b22ed593247f1.md",
       "resolved_entities": [
+        {
+          "id": "product-82f120268711dc99",
+          "name": "Ascend 950DT",
+          "type": "product",
+          "matched_aliases": [
+            "昇腾 950DT"
+          ]
+        },
+        {
+          "id": "project-08fc9d526712e1a4",
+          "name": "PlateauTree",
+          "type": "project",
+          "matched_aliases": [
+            "PlateauTree"
+          ]
+        },
         {
           "id": "project-ec8207a3dde607f7",
           "name": "vLLM",
@@ -18189,9 +18422,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 42,
-        "closed": 8,
-        "entity_candidates": 14,
+        "pending": 41,
+        "closed": 9,
+        "entity_candidates": 4,
         "relation_candidates": 51,
         "trend_candidates": 4
       },
@@ -18447,42 +18680,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "torchspec",
-              "mention": "TorchSpec",
-              "verification": "原文标题与摘要明确 TorchSpec 为分离目标推理与草稿训练的训练框架，名称与角色明确。",
-              "candidate": {
-                "name": "TorchSpec",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "kimik3",
-              "mention": "Kimi-K3",
-              "verification": "原文摘要明确 Kimi-K3 为前沿目标模型，草稿在其 64K 上下文配置下训练。",
-              "candidate": {
-                "name": "Kimi-K3",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "dflash2",
-              "mention": "DFlash2",
-              "verification": "原文摘要明确 DFlash2 为已训练发布的 Kimi-K3 草稿之一，并给出其服务吞吐倍数。",
-              "candidate": {
-                "name": "DFlash2",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "disagg",
               "mention": "投机解码草稿训练",
               "verification": "原文摘要明确该机制把目标推理与草稿训练拆到独立 GPU 池并流式传递目标状态。",
@@ -18513,7 +18710,7 @@
                 "predicate_reason": "原文证明框架实际实现该分离机制而非仅采用现成工具，故用 implements 表达软件实现技术机制。"
               },
               "state": "entity_pending",
-              "subject_id": null,
+              "subject_id": "project-74b0b2635a7f7ff4",
               "object_id": null
             }
           ],
@@ -18685,18 +18882,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "vecd",
-              "mention": "VECD-MoE",
-              "verification": "原文摘要明确 VECD-MoE 为利用验证目标观测维护临时低秩补偿器的运行时机制。",
-              "candidate": {
-                "name": "VECD-MoE",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "comp",
               "mention": "在线补偿",
               "verification": "原文摘要明确在线误差补偿在专家路由锥内维护临时补偿器且零永久额外位宽。",
@@ -18727,7 +18912,7 @@
                 "predicate_reason": "原文证明该技术实际实现在线补偿机制，故用 implements 而非共现式 uses。"
               },
               "state": "entity_pending",
-              "subject_id": null,
+              "subject_id": "tech-b56ee6244357837a",
               "object_id": null
             }
           ],
@@ -18828,18 +19013,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "atlas",
-              "mention": "ATLAS-Scope",
-              "verification": "原文摘要明确 ATLAS-Scope 为分离记忆内容与可执行权限的授权控制面。",
-              "candidate": {
-                "name": "ATLAS-Scope",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "argauth",
               "mention": "参数级授权",
               "verification": "原文摘要明确其把经认证委托编译为参数级授权收据并调解敏感参数。",
@@ -18870,7 +19043,7 @@
                 "predicate_reason": "原文证明系统实际实现参数级授权机制，故用 implements 表达软件实现安全机制。"
               },
               "state": "entity_pending",
-              "subject_id": null,
+              "subject_id": "project-2f735e093c538ad5",
               "object_id": null
             }
           ],
@@ -19256,22 +19429,7 @@
         {
           "id": "e-afca875542e299df4d52457a",
           "state": "pending",
-          "entities": [
-            {
-              "key": "kit",
-              "mention": "6G 概念验证套件",
-              "verification": "原文明确 Ericsson 6G proof-of-concept kit 完整部署于 Verizon 商用站点并完成测试验证。",
-              "candidate": {
-                "name": "Ericsson 6G Proof-of-Concept Kit",
-                "type": "product",
-                "aliases": [
-                  "6G 概念验证套件"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ericsson",
@@ -19287,9 +19445,9 @@
                 "source_locator": "Ericsson 新闻稿套件部署段",
                 "predicate_reason": "原文明确套件为 Ericsson 自有概念验证设备并由其部署验证，属于组织研发产品原型的关系，故用 develops。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-ericsson",
-              "object_id": null
+              "object_id": "product-449d4a5a607cd652"
             }
           ],
           "trend_candidates": [],
@@ -19601,33 +19759,8 @@
         },
         {
           "id": "e-eb369291255846a7f4ca1681",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "corning",
-              "mention": "Corning",
-              "verification": "原文明确 15,000 路由英里扩建由与 Corning 的长期光纤供应协议支持。",
-              "candidate": {
-                "name": "Corning",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "crown",
-              "mention": "Crown Castle",
-              "verification": "原文明确 Zayo 于 2026 年 5 月收购 Crown Castle 的城域光纤。",
-              "candidate": {
-                "name": "Crown Castle",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文关系以收购整合、合作建设与供应协议为主，现有谓词不能准确表达企业收购与供应关系，强行用 uses 会误述机制，故本条不提取方向性关系，实体仅作身份登记。"
@@ -19731,34 +19864,7 @@
         {
           "id": "e-fc8b2fc28c1b22ed593247f1",
           "state": "pending",
-          "entities": [
-            {
-              "key": "plateautree",
-              "mention": "PlateauTree",
-              "verification": "原文标题与摘要明确 PlateauTree 为 vllm-ascend 内的免训练无损草稿树运行时。",
-              "candidate": {
-                "name": "PlateauTree",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "ascend950",
-              "mention": "昇腾 950DT",
-              "verification": "原文摘要明确评估在 Ascend 950DT 上进行，为具体加速器型号。",
-              "candidate": {
-                "name": "Ascend 950DT",
-                "type": "product",
-                "aliases": [
-                  "昇腾 950DT"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "plateautree",
@@ -19774,9 +19880,9 @@
                 "source_locator": "arXiv 摘要评估句",
                 "predicate_reason": "原文证明软件实际运行于该加速器平台完成测量，故用 runs_on 而非泛化 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-08fc9d526712e1a4",
+              "object_id": "product-82f120268711dc99"
             }
           ],
           "trend_candidates": [],
@@ -19886,7 +19992,6 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
-        "e-6a72acb5c44da8692e9cf625",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
@@ -23857,14 +23962,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-56bf9d3eb08a41fc950d7374e91bac81",
-          "kind": "semantic_enrichment",
-          "target_id": "e-eb369291255846a7f4ca1681",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-6488e3662f77797447895c829e3f5b9f",
           "kind": "semantic_enrichment",
           "target_id": "e-0f1b24afbbae4bd95e5fc1a3",
@@ -24739,11 +24836,11 @@
         "active_assertion_anchors": 62,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 52,
-        "tasks": 113,
+        "tasks": 112,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "ba63d9b053f05ba4336c024c3dc9fa72e35141326e2fc708f09f32ee79609144"
+      "snapshot": "e978570d142fb48316840ec37f8dc07717f2da23c6e190482d9275961dbdc3ee"
     }
   }
 }
