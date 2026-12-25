@@ -27,6 +27,7 @@
       - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
+        - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
