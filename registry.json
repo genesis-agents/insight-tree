@@ -4949,6 +4949,120 @@
       "entity_issues": []
     },
     {
+      "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+      "source_type": "厂商官方新闻稿",
+      "checked_date": "2026-12-25",
+      "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+      "event_key": "broadcom-tomahawk6-production-volume-20260312",
+      "parent": "n-scaleout",
+      "summary": "Broadcom 2026-03-12 官方新闻稿称 Tomahawk 6 系列交换芯片已量产出货，从首次送样到量产不到三个季度；吞吐为上一代 Tomahawk 5 的两倍，支持 100G 与 200G SerDes，面向 Scale-out 与 Scale-up AI 网络。",
+      "event_date": "2026-03-12",
+      "source_key": "url:https://broadcom.com/company/news/product-releases/64031",
+      "id": "e-33e145d5b538ea9f109a1d33",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Broadcom",
+        "Tomahawk 6",
+        "102.4T 交换芯片",
+        "SerDes",
+        "Scale-out",
+        "Scale-up"
+      ],
+      "related": [
+        "n-fabric",
+        "n-scaleup"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "单芯片交换容量",
+          "value": "102.4 Tbps",
+          "context": "Broadcom 新闻稿标题"
+        },
+        {
+          "label": "送样到量产",
+          "value": "不到三个季度",
+          "context": "厂商自述"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "broadcom",
+            "mention": "Broadcom",
+            "verification": "新闻稿以 Broadcom Inc.（NASDAQ: AVGO）名义发布，为 Tomahawk 6 的研发与供应商。",
+            "candidate": {
+              "name": "Broadcom",
+              "type": "organization",
+              "aliases": [
+                "Broadcom Inc."
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "th6",
+            "mention": "Tomahawk 6",
+            "verification": "新闻稿明确 Tomahawk 6 family switch series 为本次量产出货的以太网交换芯片产品系列。",
+            "candidate": {
+              "name": "Broadcom Tomahawk 6",
+              "type": "product",
+              "aliases": [
+                "Tomahawk 6"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "serdes",
+            "mention": "SerDes",
+            "verification": "新闻稿明确 Tomahawk 6 支持 100G 与 200G SerDes，为芯片对外电接口的串并转换电路。",
+            "candidate": {
+              "name": "SerDes",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "broadcom",
+            "predicate": "develops",
+            "object": "th6",
+            "statement": "Broadcom 研发并量产出货 Tomahawk 6 交换芯片系列。",
+            "boundary": "限厂商新闻稿自述，未披露出货量与客户。",
+            "verification": "新闻稿正文 Broadcom ... announced that the Tomahawk 6 family switch series is now shipping in production volume。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "Broadcom 新闻稿首段",
+              "predicate_reason": "主体是芯片厂商本身，原文明确其产品系列由其开发并出货，不是仅采用或供应关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 168,
+        "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
+      },
+      "path": "nodes/e-33e145d5b538ea9f109a1d33.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-15",
       "parent": "ai-grid-workload-orchestration",
       "checked_date": "2026-12-24",
@@ -8063,6 +8177,212 @@
       "entity_issues": []
     },
     {
+      "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+      "source_type": "监管机构正式命令文本",
+      "checked_date": "2026-12-25",
+      "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+      "event_key": "fcc-26-46-upper-c-band-order-20260722",
+      "parent": "w-spectrum",
+      "summary": "FCC 于 2026-07-22 通过（07-24 发布）Upper C-band 报告与命令 FCC 26-46，将 3.98–4.2 GHz 中 160 MHz 通过拍卖开放给下一代无线业务，与此前 280 MHz 下 C 频段合成 440 MHz 连续中频段；OBBB 法案要求 2027-07-04 前完成不少于 100 MHz 的拍卖。",
+      "event_date": "2026-07-22",
+      "source_key": "url:https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+      "id": "e-8ef1c5df8e7e20313cb874c4",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FCC",
+        "Upper C-band",
+        "中频段频谱",
+        "频谱拍卖",
+        "3.98–4.2 GHz"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "拍卖频谱",
+          "value": "160 MHz（3.98–4.2 GHz 内）",
+          "context": "FCC 26-46 第 3 段"
+        },
+        {
+          "label": "合并连续中频段",
+          "value": "440 MHz",
+          "context": "与下 C 频段 280 MHz 合并，第 4 段"
+        },
+        {
+          "label": "法定拍卖期限",
+          "value": "2027-07-04 前不少于 100 MHz",
+          "context": "OBBB Act，第 4 段"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "fcc",
+            "mention": "FCC",
+            "verification": "命令文本首页为 Federal Communications Commission 正式命令 FCC 26-46，FCC 为美国频谱监管机构。",
+            "candidate": {
+              "name": "Federal Communications Commission",
+              "type": "organization",
+              "aliases": [
+                "FCC",
+                "美国联邦通信委员会"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ucband",
+            "mention": "Upper C-band",
+            "verification": "命令标题 Upper C-band (3.98–4.2 GHz) 明确该频段为本次重新配置与拍卖对象。",
+            "candidate": {
+              "name": "Upper C-band",
+              "type": "concept",
+              "aliases": [
+                "上 C 频段"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "现有关系类型中 publishes 的客体须为标准、技术、概念或项目且仅限发布作品或规范；监管命令对频段的分配与拍卖安排不是发布技术或规范，也不是研发、采用或运行关系，原文无法用已登记谓词准确表达，故不建立关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 168,
+        "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
+      },
+      "path": "nodes/e-8ef1c5df8e7e20313cb874c4.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+      "source_type": "标准组织官方标准页",
+      "checked_date": "2026-12-25",
+      "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+      "event_key": "ieee-802.3dj-2026-standard-approved-20261209",
+      "parent": "n-scaleout",
+      "summary": "IEEE SA 标准委员会于 2026-12-09 批准 IEEE 802.3dj-2026（以太网第 13 号修正案），新增 1.6 Tb/s 的 MAC 参数，以及 200 Gb/s、400 Gb/s、800 Gb/s、1.6 Tb/s 的物理层与管理参数；标准页状态为 Active Standard。",
+      "event_date": "2026-12-09",
+      "source_key": "url:https://standards.ieee.org/ieee/802.3dj/11115",
+      "id": "e-9435a4fd45d1b8afd6a14acf",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "IEEE 802.3dj",
+        "1.6T 以太网",
+        "以太网标准",
+        "Scale-out"
+      ],
+      "related": [
+        "n-fabric",
+        "o-dci"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "标准批准日期",
+          "value": "2026-12-09",
+          "context": "IEEE SA Standards Board，官方标准页"
+        },
+        {
+          "label": "速率范围",
+          "value": "MAC 1.6 Tb/s；PHY 200G/400G/800G/1.6T",
+          "context": "官方标准标题"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ieeesa",
+            "mention": "IEEE SA",
+            "verification": "官方标准页由 IEEE Standards Association 发布，明确其标准委员会（Standards Board）批准本修正案，为标准制定组织本身。",
+            "candidate": {
+              "name": "IEEE Standards Association",
+              "type": "organization",
+              "aliases": [
+                "IEEE SA"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "std3dj",
+            "mention": "IEEE 802.3dj",
+            "verification": "官方标准页标题与编号 IEEE 802.3dj-2026 明确其为以太网第 13 号修正案，状态 Active Standard。",
+            "candidate": {
+              "name": "IEEE 802.3dj",
+              "type": "standard",
+              "aliases": [
+                "IEEE 802.3dj-2026",
+                "802.3dj"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ethernet",
+            "mention": "以太网",
+            "verification": "标准页明确本修正案修正 IEEE Std 802.3 以太网标准并定义 1.6 Tb/s MAC 参数。",
+            "candidate": {
+              "name": "Ethernet",
+              "type": "technology",
+              "aliases": [
+                "以太网"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ieeesa",
+            "predicate": "publishes",
+            "object": "std3dj",
+            "statement": "IEEE SA 标准委员会批准并发布 IEEE 802.3dj-2026 为现行标准。",
+            "boundary": "限标准批准与状态，不含产品符合性或互通测试。",
+            "verification": "标准页显示 Board Approval 2026-12-09、状态 Active Standard；邮件原文 The IEEE SA Standards Board approved the following item at its meeting today。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "standard",
+              "mode": "publication",
+              "source_locator": "IEEE SA 标准页 Board Approval 与 Status 字段；B400G 邮件 msg02026 正文",
+              "predicate_reason": "主体为标准组织，客体为其批准生效的正式标准而非草案，符合 publishes 的正式规范发布定义。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 168,
+        "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
+      },
+      "path": "nodes/e-9435a4fd45d1b8afd6a14acf.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_key": "atrium-oracle-kv-cache-management-20261223",
       "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
       "source_type": "arXiv 预印本论文",
@@ -10597,6 +10917,203 @@
           "type": "concept",
           "matched_aliases": [
             "硅光"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+      "source_type": "运营商官方新闻室博客",
+      "checked_date": "2026-12-25",
+      "source_url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+      "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203",
+      "parent": "w-ai-ran",
+      "summary": "T-Mobile RAN 工程高级副总裁 Grant Castle 2026-12-03 在 NVIDIA GTC DC 宣布：与 Nokia 合作，T-Mobile 已在商用网络上用 NVIDIA Aerial RAN Computer 驱动的 AI-RAN 承载真实用户流量，先从少数站点开始评估规模化条件。此前与 Nokia、NVIDIA 的单站友好用户试验中，AI 信道估计使上行频谱效率最高提升 15%。",
+      "event_date": "2026-12-03",
+      "source_key": "url:https://t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+      "id": "e-dbaf909ea5fcbad7450a9d72",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "T-Mobile",
+        "AI-RAN",
+        "Nokia",
+        "NVIDIA",
+        "Ericsson",
+        "Aerial RAN Computer",
+        "信道估计",
+        "频谱效率",
+        "RAN"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "org-1a99ed672ed4cbae",
+        "org-2ab6d53e717a0e0d",
+        "org-ericsson",
+        "org-nvidia",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "上行频谱效率",
+          "value": "最高 +15%",
+          "context": "Nokia/NVIDIA 单站友好用户试验，AI 信道估计"
+        },
+        {
+          "label": "AI 链路自适应",
+          "value": "约 +10% 频谱效率，下行吞吐最高 +15%",
+          "context": "Ericsson 试验"
+        },
+        {
+          "label": "AI 波束赋形",
+          "value": "约 +12% 频谱效率，忙时吞吐 +16%",
+          "context": "试验数据"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "tmo",
+            "mention": "T-Mobile",
+            "verification": "原文为 T-Mobile 新闻室博客，T-Mobile 为在自有商用网络部署 AI-RAN 的运营商。",
+            "canonical_id": "org-1a99ed672ed4cbae"
+          },
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "verification": "原文 Working with Nokia，Nokia 为构建该 AI-RAN 方案的合作设备商。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "原文明确 AI-RAN powered by NVIDIA's Aerial RAN Computer，NVIDIA 提供加速计算平台。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "ericsson",
+            "mention": "Ericsson",
+            "verification": "原文明确与 Ericsson 进行 AI 链路自适应与波束赋形试验，属另一条 AI-RAN 路线。",
+            "canonical_id": "org-ericsson"
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "原文主题即 AI-RAN technology，在无线接入网中引入 AI 与加速计算。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "arc",
+            "mention": "Aerial RAN Computer",
+            "verification": "原文明确 NVIDIA's Aerial RAN Computer 为驱动商用站点 AI-RAN 的计算平台。",
+            "candidate": {
+              "name": "NVIDIA Aerial RAN Computer",
+              "type": "product",
+              "aliases": [
+                "Aerial RAN Computer"
+              ],
+              "distinct_from": {
+                "product-49b4afa39d63d770": "NVIDIA AI Aerial 是软件平台品牌；本候选是原文所称承载 RAN 与 AI 负载的 Aerial RAN Computer 硬件计算平台，二者对象不同。"
+              }
+            }
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "canonical_id": "tech-ran",
+            "verification": "原文讨论的 AI-RAN 即在无线接入网（RAN）中引入 AI，RAN 指运营商蜂窝无线接入网本身。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "tmo",
+            "predicate": "uses",
+            "object": "airan",
+            "statement": "T-Mobile 在其商用网络少数站点采用 AI-RAN 承载真实用户流量。",
+            "boundary": "限少数站点，未披露数量与商用性能结果。",
+            "verification": "原文 T-Mobile is now carrying real customer traffic on our live commercial network with AI-RAN technology ... starting with a handful of sites。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "T-Mobile 新闻室博客第二段",
+              "predicate_reason": "运营商在明确限定的商用站点中采用该技术承载流量，没有更精确的运行平台或研发参与关系可表达主体与技术之间的联系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-o-cpo-nvidia-20250318",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "逐项比对：e-w-air 是 SoftBank 于 2025-10 在 NVIDIA 园区的室外试验，运营商、地点与阶段均不同；e-w-air-alliance 为 AI-RAN Alliance 方向说明而非部署事件；e-w-6g-ran-ericsson-20261221 为 Ericsson 6G RAN 架构披露；e-acde3a… 为 Northeastern 开源原型。本条为 T-Mobile 2026-12-03 在美国商用网络少数站点承载真实用户流量，主体、事件、时间与阶段均独立。 e-o-cpo-nvidia-20250318 为 NVIDIA 硅光 CPO 交换机发布，属光互联领域，与本条无关。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 168,
+        "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
+      },
+      "path": "nodes/e-dbaf909ea5fcbad7450a9d72.md",
+      "resolved_entities": [
+        {
+          "id": "org-1a99ed672ed4cbae",
+          "name": "T-Mobile",
+          "type": "organization",
+          "matched_aliases": [
+            "T-Mobile"
+          ]
+        },
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        },
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
           ]
         }
       ],
@@ -18493,10 +19010,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 39,
+        "pending": 43,
         "closed": 11,
-        "entity_candidates": 4,
-        "relation_candidates": 49,
+        "entity_candidates": 13,
+        "relation_candidates": 52,
         "trend_candidates": 4
       },
       "items": [
@@ -18821,6 +19338,74 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-33e145d5b538ea9f109a1d33",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "broadcom",
+              "mention": "Broadcom",
+              "verification": "新闻稿以 Broadcom Inc.（NASDAQ: AVGO）名义发布，为 Tomahawk 6 的研发与供应商。",
+              "candidate": {
+                "name": "Broadcom",
+                "type": "organization",
+                "aliases": [
+                  "Broadcom Inc."
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "th6",
+              "mention": "Tomahawk 6",
+              "verification": "新闻稿明确 Tomahawk 6 family switch series 为本次量产出货的以太网交换芯片产品系列。",
+              "candidate": {
+                "name": "Broadcom Tomahawk 6",
+                "type": "product",
+                "aliases": [
+                  "Tomahawk 6"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "serdes",
+              "mention": "SerDes",
+              "verification": "新闻稿明确 Tomahawk 6 支持 100G 与 200G SerDes，为芯片对外电接口的串并转换电路。",
+              "candidate": {
+                "name": "SerDes",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "broadcom",
+              "predicate": "develops",
+              "object": "th6",
+              "statement": "Broadcom 研发并量产出货 Tomahawk 6 交换芯片系列。",
+              "boundary": "限厂商新闻稿自述，未披露出货量与客户。",
+              "verification": "新闻稿正文 Broadcom ... announced that the Tomahawk 6 family switch series is now shipping in production volume。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "Broadcom 新闻稿首段",
+                "predicate_reason": "主体是芯片厂商本身，原文明确其产品系列由其开发并出货，不是仅采用或供应关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-34317325746f602708d10d78",
@@ -19310,6 +19895,115 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-8ef1c5df8e7e20313cb874c4",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fcc",
+              "mention": "FCC",
+              "verification": "命令文本首页为 Federal Communications Commission 正式命令 FCC 26-46，FCC 为美国频谱监管机构。",
+              "candidate": {
+                "name": "Federal Communications Commission",
+                "type": "organization",
+                "aliases": [
+                  "FCC",
+                  "美国联邦通信委员会"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ucband",
+              "mention": "Upper C-band",
+              "verification": "命令标题 Upper C-band (3.98–4.2 GHz) 明确该频段为本次重新配置与拍卖对象。",
+              "candidate": {
+                "name": "Upper C-band",
+                "type": "concept",
+                "aliases": [
+                  "上 C 频段"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "现有关系类型中 publishes 的客体须为标准、技术、概念或项目且仅限发布作品或规范；监管命令对频段的分配与拍卖安排不是发布技术或规范，也不是研发、采用或运行关系，原文无法用已登记谓词准确表达，故不建立关系。"
+        },
+        {
+          "id": "e-9435a4fd45d1b8afd6a14acf",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ieeesa",
+              "mention": "IEEE SA",
+              "verification": "官方标准页由 IEEE Standards Association 发布，明确其标准委员会（Standards Board）批准本修正案，为标准制定组织本身。",
+              "candidate": {
+                "name": "IEEE Standards Association",
+                "type": "organization",
+                "aliases": [
+                  "IEEE SA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "std3dj",
+              "mention": "IEEE 802.3dj",
+              "verification": "官方标准页标题与编号 IEEE 802.3dj-2026 明确其为以太网第 13 号修正案，状态 Active Standard。",
+              "candidate": {
+                "name": "IEEE 802.3dj",
+                "type": "standard",
+                "aliases": [
+                  "IEEE 802.3dj-2026",
+                  "802.3dj"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ethernet",
+              "mention": "以太网",
+              "verification": "标准页明确本修正案修正 IEEE Std 802.3 以太网标准并定义 1.6 Tb/s MAC 参数。",
+              "candidate": {
+                "name": "Ethernet",
+                "type": "technology",
+                "aliases": [
+                  "以太网"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ieeesa",
+              "predicate": "publishes",
+              "object": "std3dj",
+              "statement": "IEEE SA 标准委员会批准并发布 IEEE 802.3dj-2026 为现行标准。",
+              "boundary": "限标准批准与状态，不含产品符合性或互通测试。",
+              "verification": "标准页显示 Board Approval 2026-12-09、状态 Active Standard；邮件原文 The IEEE SA Standards Board approved the following item at its meeting today。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "standard",
+                "mode": "publication",
+                "source_locator": "IEEE SA 标准页 Board Approval 与 Status 字段；B400G 邮件 msg02026 正文",
+                "predicate_reason": "主体为标准组织，客体为其批准生效的正式标准而非草案，符合 publishes 的正式规范发布定义。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-962bd363a12fcfc2238487d9",
           "state": "pending",
           "entities": [],
@@ -19660,6 +20354,50 @@
               "state": "ready",
               "subject_id": "product-f29eeb4910cecf99",
               "object_id": "tech-pic"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-dbaf909ea5fcbad7450a9d72",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "arc",
+              "mention": "Aerial RAN Computer",
+              "verification": "原文明确 NVIDIA's Aerial RAN Computer 为驱动商用站点 AI-RAN 的计算平台。",
+              "candidate": {
+                "name": "NVIDIA Aerial RAN Computer",
+                "type": "product",
+                "aliases": [
+                  "Aerial RAN Computer"
+                ],
+                "distinct_from": {
+                  "product-49b4afa39d63d770": "NVIDIA AI Aerial 是软件平台品牌；本候选是原文所称承载 RAN 与 AI 负载的 Aerial RAN Computer 硬件计算平台，二者对象不同。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "tmo",
+              "predicate": "uses",
+              "object": "airan",
+              "statement": "T-Mobile 在其商用网络少数站点采用 AI-RAN 承载真实用户流量。",
+              "boundary": "限少数站点，未披露数量与商用性能结果。",
+              "verification": "原文 T-Mobile is now carrying real customer traffic on our live commercial network with AI-RAN technology ... starting with a handful of sites。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "T-Mobile 新闻室博客第二段",
+                "predicate_reason": "运营商在明确限定的商用站点中采用该技术承载流量，没有更精确的运行平台或研发参与关系可表达主体与技术之间的联系。"
+              },
+              "state": "ready",
+              "subject_id": "org-1a99ed672ed4cbae",
+              "object_id": "tech-airan"
             }
           ],
           "trend_candidates": [],
@@ -20025,6 +20763,9 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
+        "e-33e145d5b538ea9f109a1d33",
+        "e-8ef1c5df8e7e20313cb874c4",
+        "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
@@ -20071,7 +20812,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 73,
+      "verified_evidence": 77,
       "evidence_with_relations": 31,
       "entities_with_relations": 75,
       "trends_with_related_evidence_pending_review": 27,
@@ -20081,7 +20822,7 @@
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "related_verified_events": 11,
+        "related_verified_events": 12,
         "candidate_evidence": [
           {
             "id": "e-o-dci-tejas-20261221",
@@ -20109,6 +20850,16 @@
             "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
             "reasons": [
               "related"
             ]
@@ -20513,7 +21264,7 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "related_verified_events": 7,
+        "related_verified_events": 8,
         "candidate_evidence": [
           {
             "id": "e-3b766ca0beec4ed8ae84bbac",
@@ -20543,6 +21294,16 @@
             "event_date": "2026-12-21",
             "reasons": [
               "related"
+            ]
+          },
+          {
+            "id": "e-dbaf909ea5fcbad7450a9d72",
+            "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+            "source_url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+            "source_type": "运营商官方新闻室博客",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
             ]
           },
           {
@@ -20583,6 +21344,84 @@
             "event_date": "2024-12",
             "reasons": [
               "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "related"
             ]
           }
         ],
@@ -20651,6 +21490,74 @@
             "event_date": "2026-07-30",
             "reasons": [
               "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "parent"
             ]
           }
         ],
@@ -20777,122 +21684,6 @@
             "event_date": null,
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-scaleout",
-        "title": "Scale-out / AI 以太网",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-36a73e7707ac3599d2a0e1fc",
-            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
-            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-            "source_type": "云厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-0f1b24afbbae4bd95e5fc1a3",
-            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
-            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-scaleup",
-        "title": "Scale-up / 超节点互联",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-0f1b24afbbae4bd95e5fc1a3",
-            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
-            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -21299,6 +22090,34 @@
         "state": "review_existing"
       },
       {
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8ef1c5df8e7e20313cb874c4",
+            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+            "source_type": "监管机构正式命令文本",
+            "event_date": "2026-07-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-bus",
         "title": "嵌入式推理数据总线",
         "related_verified_events": 1,
@@ -21382,24 +22201,6 @@
             "source_url": "https://www.flexcompute.com/tidy3d/examples/notebooks/Autograd27Smatrix/",
             "source_type": "官方可复现仿真 notebook",
             "event_date": null,
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
             "reasons": [
               "parent"
             ]
@@ -21747,6 +22548,30 @@
           "parent": "o-dci"
         },
         {
+          "id": "evt-542306965604e7709b89f67304d73d3c",
+          "event_key": "ieee-802.3dj-2026-standard-approved-20261209",
+          "evidence_id": "e-9435a4fd45d1b8afd6a14acf",
+          "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+          "event_date": "2026-12-09",
+          "date_precision": "day",
+          "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+          "source_type": "标准组织官方标准页",
+          "checked_date": "2026-12-25",
+          "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-586f1614149a1157e936013553a5b3a4",
+          "event_key": "broadcom-tomahawk6-production-volume-20260312",
+          "evidence_id": "e-33e145d5b538ea9f109a1d33",
+          "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+          "event_date": "2026-03-12",
+          "date_precision": "day",
+          "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "n-scaleout"
+        },
+        {
           "id": "evt-59fb3d4790ac6d112a857698528b5ace",
           "event_key": "astera-orion-compute-agnostic-rack-20261012",
           "evidence_id": "e-0f1b24afbbae4bd95e5fc1a3",
@@ -22047,6 +22872,18 @@
           "parent": "o-dci"
         },
         {
+          "id": "evt-b506acc869b3397dc9c1402ce2815c70",
+          "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203",
+          "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+          "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+          "event_date": "2026-12-03",
+          "date_precision": "day",
+          "source_url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+          "source_type": "运营商官方新闻室博客",
+          "checked_date": "2026-12-25",
+          "parent": "w-ai-ran"
+        },
+        {
           "id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
           "event_key": "softbank-nvidia-aitras-outdoor-20251029",
           "evidence_id": "e-w-air",
@@ -22141,6 +22978,18 @@
           "source_type": "厂商官方技术新闻稿",
           "checked_date": "2026-12-23",
           "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-db0690694c59c5e40616a2157d9d694c",
+          "event_key": "fcc-26-46-upper-c-band-order-20260722",
+          "evidence_id": "e-8ef1c5df8e7e20313cb874c4",
+          "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+          "event_date": "2026-07-22",
+          "date_precision": "day",
+          "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+          "source_type": "监管机构正式命令文本",
+          "checked_date": "2026-12-25",
+          "parent": "w-spectrum"
         },
         {
           "id": "evt-ddb4e6997f4859d8e0d6f55f0c96486e",
@@ -24083,6 +24932,22 @@
           "referenced_ids": []
         },
         {
+          "id": "task-8230f1c098a8c3ab8f1f356543fea59d",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8ef1c5df8e7e20313cb874c4",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-8266137fac347d9a4090576593f46fc6",
+          "kind": "semantic_enrichment",
+          "target_id": "e-dbaf909ea5fcbad7450a9d72",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
@@ -24235,6 +25100,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
+          "kind": "semantic_enrichment",
+          "target_id": "e-9435a4fd45d1b8afd6a14acf",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f9f812a8f269b88634d4b38f0a40a38d",
           "kind": "semantic_enrichment",
           "target_id": "e-e854e30e4ae76d51d9ef653b",
@@ -24246,6 +25119,14 @@
           "id": "task-fae5cfcbc0e4389f9663dc85f82550ca",
           "kind": "semantic_enrichment",
           "target_id": "e-8978553a8ccbe4bd38c91713",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-fc3ea71bbe9e01a549851189e20d4490",
+          "kind": "semantic_enrichment",
+          "target_id": "e-33e145d5b538ea9f109a1d33",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -24478,6 +25359,7 @@
             "e-d5e8d0f5f53af1dfb8102226",
             "e-n-uec-11-20261012",
             "e-0f1b24afbbae4bd95e5fc1a3",
+            "e-33e145d5b538ea9f109a1d33",
             "e-d7ffd49f5b17128dce3445b5",
             "e-8bff4427c697046b8f0d201b"
           ]
@@ -24507,6 +25389,7 @@
             "e-3b766ca0beec4ed8ae84bbac",
             "e-2067040fec9cdb50683e0733",
             "e-w-6g-ran-ericsson-20261221",
+            "e-dbaf909ea5fcbad7450a9d72",
             "e-09dca9f505e9507929cb97cd",
             "e-acde3a753a27125fd5da21cc",
             "e-w-air",
@@ -24533,6 +25416,7 @@
             "e-o-dci-tejas-20261221",
             "e-eb369291255846a7f4ca1681",
             "e-88e6d2430e56e5470bc9bb2a",
+            "e-9435a4fd45d1b8afd6a14acf",
             "e-21aa1cbcea3487ebf8063488",
             "e-3fca8079600546da742aff41",
             "e-4ada081877438011cdbc4ee5",
@@ -24572,7 +25456,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-f99137abcc898b894d4d0e46"
+            "e-f99137abcc898b894d4d0e46",
+            "e-8ef1c5df8e7e20313cb874c4"
           ]
         },
         {
@@ -24633,8 +25518,10 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
+            "e-9435a4fd45d1b8afd6a14acf",
             "e-n-uec-11-20261012",
             "e-0f1b24afbbae4bd95e5fc1a3",
+            "e-33e145d5b538ea9f109a1d33",
             "e-8bff4427c697046b8f0d201b",
             "e-o-cpo-nvidia-20250318"
           ]
@@ -24889,15 +25776,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 73,
+        "events": 77,
         "active_assertion_anchors": 64,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 54,
-        "tasks": 110,
+        "tasks": 114,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "826e408bccce30f1a1d3e067d46374b29e2d0e7f381ad9e2741bc9c2afcf8edf"
+      "snapshot": "6f17252be2abb2bb61b4b6ef714fc4c70856b14fcb6d9f1b79465096ef78bc52"
     }
   }
 }

@@ -80,6 +80,7 @@
           - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
+          - [FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段](nodes/e-8ef1c5df8e7e20313cb874c4.md) · 已核实
           - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
         - [Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖](nodes/e-afca875542e299df4d52457a.md) · 已核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
@@ -95,6 +96,7 @@
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
+          - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
@@ -109,6 +111,8 @@
       - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
         - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
           - [AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联](nodes/e-36a73e7707ac3599d2a0e1fc.md) · 已核实
+          - [Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up](nodes/e-33e145d5b538ea9f109a1d33.md) · 已核实
+          - [IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层](nodes/e-9435a4fd45d1b8afd6a14acf.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
           - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "issue": 168,
+  "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d",
+  "agent": "daily-research",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-9435a4fd45d1b8afd6a14acf",
+      "event_key": "ieee-802.3dj-2026-standard-approved-20261209",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-33e145d5b538ea9f109a1d33",
+      "event_key": "broadcom-tomahawk6-production-volume-20260312",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-dbaf909ea5fcbad7450a9d72",
+      "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "score": 0.551,
+          "title_similarity": 0.428,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029"
+        },
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.461,
+          "title_similarity": 0.386,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        },
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.416,
+          "title_similarity": 0.336,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        },
+        {
+          "id": "e-acde3a753a27125fd5da21cc",
+          "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+          "score": 0.375,
+          "title_similarity": 0.315,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "northeastern-open6g-massive-mimo-airan-prototype-20260520"
+        },
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.35,
+          "title_similarity": 0.37,
+          "shared_entities": [
+            "org-nvidia"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        }
+      ],
+      "resolved_entities": [
+        "org-1a99ed672ed4cbae",
+        "org-2ab6d53e717a0e0d",
+        "org-ericsson",
+        "org-nvidia",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 7,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-8ef1c5df8e7e20313cb874c4",
+      "event_key": "fcc-26-46-upper-c-band-order-20260722",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
