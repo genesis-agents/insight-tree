@@ -456,6 +456,48 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .rf-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
 .rf-tags span{font-size:11px;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:0 8px;line-height:1.7}
 .chip.static{cursor:default}
+.tg-scroll{overflow:auto;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface-2);padding:10px}
+.tg{display:block}
+.tg-edge{fill:none;stroke:var(--line-strong);stroke-width:1.4}
+.tg-node{cursor:pointer}
+.tg-node rect{fill:var(--surface);stroke:var(--line-strong);stroke-width:1}
+.tg-node text{font-size:13px;fill:var(--ink)}
+.tg-node .tg-cnt{fill:var(--muted);font-size:12px}
+.tg-node:hover rect,.tg-node:focus-visible rect{stroke:var(--accent);stroke-width:2}
+.tg-node:focus{outline:none}
+.tg-node.k-root rect{fill:var(--accent);stroke:var(--accent)}
+.tg-node.k-root text{fill:#fff}
+.tg-node.k-theme rect{fill:var(--accent-soft-2);stroke:var(--accent-line)}
+.tg-node.k-theme text{font-weight:700}
+.tg-node.k-domain rect{fill:var(--accent-soft)}
+.tg-node.grow rect{stroke:var(--ok);stroke-width:1.6}
+.tg-node.cur rect{stroke:var(--accent);stroke-width:2.2}
+.tg-more rect{fill:transparent;stroke-dasharray:4 3}
+.tg-more text{fill:var(--accent)}
+.rg-wrap{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface-2);overflow:hidden}
+.rg{display:block;width:100%;height:auto}
+.rg-rel{stroke:var(--judg);stroke-width:1.6}
+.rg-co{stroke:var(--line-strong);stroke-width:1.3;stroke-dasharray:5 4}
+.rg-inv{stroke:var(--line-strong);stroke-width:1.2}
+.rg marker path{fill:var(--judg)}
+.rg-label{font-size:12px;fill:var(--judg);paint-order:stroke;stroke:var(--surface-2);stroke-width:5px;stroke-linejoin:round}
+.rg-node rect{fill:var(--surface);stroke:var(--line-strong)}
+.rg-node text{font-size:13px;fill:var(--ink)}
+.rg-node[data-action]{cursor:pointer}
+.rg-node[data-action]:hover rect,.rg-node[data-action]:focus-visible rect{stroke:var(--accent);stroke-width:2}
+.rg-node:focus{outline:none}
+.rg-node.sem rect{stroke:var(--judg-line);fill:var(--judg-soft)}
+.rg-node.co rect{stroke-dasharray:4 3}
+.rg-node.co text{fill:var(--ink-2)}
+.rg-center rect{fill:var(--accent);stroke:var(--accent)}
+.rg-center text{fill:#fff;font-weight:700;font-size:14px}
+.rg-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:var(--fs-xs);color:var(--muted)}
+.rg-legend span{display:inline-flex;align-items:center;gap:6px}
+.lg-line{display:inline-block;width:22px;border-top:2px solid var(--judg)}
+.lg-line.co{border-top:2px dashed var(--line-strong)}
+.lg-line.inv{border-top-color:var(--line-strong)}
+.lg-box{display:inline-block;width:14px;height:10px;border:1px solid var(--line-strong);border-radius:3px;background:var(--surface)}
+.lg-box.grow{border-color:var(--ok)}
 @media(max-width:1180px){.rf-layout{grid-template-columns:minmax(0,1fr)}.rf-rail{position:static;max-height:none;overflow:visible}}
 @media(max-width:680px){.rf-hero{padding:18px 16px}.rf-hero h1{font-size:var(--fs-xl)}.rf-card{padding:16px}.rf-stats{gap:10px 22px}.rf-toolbar .filter,.rf-toolbar select.filter{flex:1 1 100%;min-width:0}.rf-domains,.rf-sub,.rf-ents{grid-template-columns:minmax(0,1fr)}.side-collapse{display:none}}
 </style></head>
@@ -482,7 +524,7 @@ const EV=D.nodes.filter(n=>n.kind==='evidence'),ROOT=N.get(D.root),children=id=>
 const ICON_PATH={panel:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 10l-2 2 2 2"/>',pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',trend:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',flask:'<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/>',tree:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v10M12 12H5v5M12 12h7v5"/>',graph:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.2 7.3l7.5 1.2M7 8.3l1.5 7.3M11.3 16.8l5.2-6.6"/>',radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',auto:'<circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>',ext:'<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',cloud:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/><path d="M12 12v4M12 18.5v.5"/>',sprout:'<path d="M12 21v-9"/><path d="M12 12C12 8 9 5 4 5c0 4 3 7 8 7z"/><path d="M12 14c0-3 2.5-6 7-6 0 3.5-2.5 6-7 6z"/>'};
 const icon=(name,cls='')=>'<svg class="i '+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(ICON_PATH[name]||'')+'</svg>';
 const PAGE=[['daily','每日洞察','洞察','pulse'],['period','趋势与机会','洞察','trend'],['research','研究议题','洞察','flask'],['map','技术地图','知识','tree'],['ontology','科研本体','知识','graph'],['sources','信源覆盖','生长运维','radar'],['ops','生长运行','生长运维','gear']];
-const S={page:'daily',dailyDomain:'all',dailySort:'checked_date',dailyN:0,report:0,reportTab:'overview',navCollapsed:storageGet('insight-ui-nav-collapsed')==='1',mapGrowth:'all',entityGrowth:'all',entityN:0,relationN:0,view:null,mapQ:'',dirOpen:new Set(),nodeEvN:0,nodeEvSort:'event',entEvN:0,entSort:'recent',entityDomain:'all',reportN:0,researchMode:'topics',topicFilter:'all',topicSearch:'',researchN:0,topic:D.ontology.review_queue[0]?.id,task:D.ontology.research.tasks[0]?.id,entity:E.has('tech-kvdn')?'tech-kvdn':D.entities[0]?.id,entitySearch:'',entityType:'all',entityTab:'timeline',sourceTab:'overview',sourceGroup:'all',sourceSearch:'',sourceStatus:'all',sourceN:0,source:null,opTab:'overview',theme:(()=>{try{return localStorage.getItem('insight-ui-theme-v1')||'auto'}catch{return 'auto'}})()};
+const S={page:'daily',dailyDomain:'all',dailySort:'checked_date',dailyN:0,report:0,reportTab:'overview',navCollapsed:storageGet('insight-ui-nav-collapsed')==='1',mapGrowth:'all',entityGrowth:'all',entityN:0,relationN:0,view:null,mapView:'dir',mapQ:'',dirOpen:new Set(),nodeEvN:0,nodeEvSort:'event',entEvN:0,entSort:'recent',entityDomain:'all',reportN:0,researchMode:'topics',topicFilter:'all',topicSearch:'',researchN:0,topic:D.ontology.review_queue[0]?.id,task:D.ontology.research.tasks[0]?.id,entity:E.has('tech-kvdn')?'tech-kvdn':D.entities[0]?.id,entitySearch:'',entityType:'all',entityTab:'timeline',sourceTab:'overview',sourceGroup:'all',sourceSearch:'',sourceStatus:'all',sourceN:0,source:null,opTab:'overview',theme:(()=>{try{return localStorage.getItem('insight-ui-theme-v1')||'auto'}catch{return 'auto'}})()};
 const kinds={root:'全树',theme:'主干',domain:'领域',branch:'技术分支',trend:'研究命题',question:'研究问题',evidence:'已核实证据'};
 const types={organization:'机构',technology:'技术',concept:'概念',product:'产品',project:'项目',person:'人物',standard:'标准',method:'方法',paper:'论文',dataset:'数据集'};
 const taskTypes={relation_precision:'关系语义复核',entity_discovery:'实体发现',trend_review:'趋势审核',research_gap:'研究缺口',evidence_enrichment:'证据增强',semantic_enrichment:'语义增强',source_review:'原始信源复核'};
@@ -665,10 +707,10 @@ function renderMapHome(){
   if(!doms)return '';
   const ev=nodeEvidence(t.id);
   return '<section class="rf-theme"><div class="rf-theme-head"><button class="rf-theme-title" data-action="mapNode" data-value="'+esc(t.id)+'">'+esc(t.title)+'</button>'+nodeGrowth(t.id)+'<span class="small">'+structKids(t.id).length+' 个领域 · '+countBelow(t.id,'branch')+' 个分支 · '+ev.length+' 条证据</span></div>'+(t.summary?'<p class="rf-theme-lead">'+esc(abbrev(t.summary,160))+'</p>':'')+'<div class="rf-domains">'+doms+'</div></section>'}).join('');
- return head('知识','技术地图','按「主干 → 领域 → 技术分支」浏览全部技术方向。点进任一方向，查看定义、证据、研究命题与相关实体。')+
+ return head('知识','技术地图','按「主干 → 领域 → 技术分支」浏览全部技术方向，可切换为结构图谱。点进任一方向，查看定义、证据、研究命题与相关实体。')+
  '<div class="growth-banner">'+icon('sprout','sm')+'<strong>近 7 天</strong><span>证据 <b>+'+g.evidence+'</b></span><span>结构 <b>+'+g.structures.length+'</b></span><span class="small">'+shortDate(g.lo)+' – '+shortDate(g.end)+' · 已确认合入</span><span class="spacer"></span>'+howto()+'</div>'+
- '<div class="rf-toolbar">'+input('mapQ','筛选技术方向，例如 光互联、KV、后量子')+seg('mapGrowth',[['all','全部方向'],['new','近 7 天有增长']])+'<span class="small">'+(q||S.mapGrowth!=='all'?'匹配 '+domainsShown+' 个领域 · '+branchesShown+' 个分支':D.nodes.filter(n=>n.kind==='theme').length+' 个主干 · '+domains().length+' 个领域 · '+D.nodes.filter(n=>n.kind==='branch').length+' 个分支 · '+EV.length+' 条证据')+'</span></div>'+
- (themes||empty('没有匹配的技术方向。换个关键词，或切回「全部方向」。'))+
+ '<div class="rf-toolbar">'+seg('mapView',[['dir','目录'],['graph','结构图谱']])+(S.mapView==='graph'?'':input('mapQ','筛选技术方向，例如 光互联、KV、后量子')+seg('mapGrowth',[['all','全部方向'],['new','近 7 天有增长']]))+'<span class="small">'+(q||S.mapGrowth!=='all'?'匹配 '+domainsShown+' 个领域 · '+branchesShown+' 个分支':D.nodes.filter(n=>n.kind==='theme').length+' 个主干 · '+domains().length+' 个领域 · '+D.nodes.filter(n=>n.kind==='branch').length+' 个分支 · '+EV.length+' 条证据')+'</span></div>'+
+ (S.mapView==='graph'?card('结构图谱 · 主干 → 领域 → 技术分支',treeGraph(ROOT),'<a class="adv-link" href="'+esc(advancedUrl('#global'))+'">全局知识图谱（含实体与语义关系）'+icon('ext','sm')+'</a>'):(themes||empty('没有匹配的技术方向。换个关键词，或切回「全部方向」。')))+
  (D.pages.structures.length?card('最近的结构演进','<div class="rf-list">'+D.pages.structures.slice(0,4).map(p=>'<button class="rf-mini" data-action="proposal" data-value="'+esc(p.path)+'"><span class="rf-foot">'+date(p.date)+' · '+(p.nodes||[]).length+' 个结构节点</span>'+esc(p.title)+'</button>').join('')+'</div>'):'')
 }
 function subCard(k){const ev=nodeEvidence(k.id),sub=structKids(k.id);return '<button class="rf-subcard" data-action="mapNode" data-value="'+esc(k.id)+'"><div class="rf-subcard-top"><span class="small">'+esc(kinds[k.kind]||k.kind)+'</span>'+nodeGrowth(k.id)+'</div><h3>'+esc(k.title)+'</h3>'+(k.summary?'<p>'+esc(k.summary)+'</p>':'')+'<div class="rf-foot">'+ev.length+' 条证据'+(sub.length?' · '+sub.length+' 个子方向':'')+(ev[0]?' · 最近 '+date(ev[0].event_date):'')+'</div></button>'}
@@ -684,6 +726,7 @@ function renderNode(n){
  rfStats([[ev.length,'条已核实证据'],kids.length&&[kids.length,'个子方向'],props.length&&[props.length,'项研究命题'],[ents.size,'个相关实体'],[ev[0]?date(ev[0].event_date):'—','最近证据']])+'</header>'+
  '<div class="rf-layout"><div class="rf-main">'+
  (kids.length?card('子方向','<div class="rf-sub">'+kids.map(subCard).join('')+'</div>','<span class="small">'+kids.length+' 个</span>'):'')+
+ (kids.some(k=>structKids(k.id).length)?card('结构图谱',treeGraph(n)):'')+
  card('证据',list.length?pageSlice('nodeEvN',list,EV_PAGE).map(x=>evRow(x,n.kind==='theme')).join('')+pager('nodeEvN',list.length,EV_PAGE):empty('这个方向下还没有已核实证据。'),list.length>1?seg('nodeEvSort',[['event','按事件日期'],['checked','按核实日期']]):'')+
  (props.length?card('研究命题与问题',props.map(p=>'<button class="rf-ev" data-action="mapNode" data-value="'+esc(p.id)+'"><div class="rf-meta">'+badge(kinds[p.kind]||p.kind,'violet')+nodeGrowth(p.id)+'</div><h3>'+esc(p.title)+'</h3>'+(p.summary?'<p>'+esc(p.summary)+'</p>':'')+'</button>').join(''),'<span class="small">研究判断，需以证据检验</span>'):'')+
  (details.length?card('定义、判断与验证边界',details.map(x=>'<div class="rf-detail"><h3>'+esc(x.title)+'</h3>'+txt(x.text)+'</div>').join('')):'')+
@@ -699,6 +742,7 @@ function renderEvidence(n){
  rfStats([[date(n.event_date),'事件发生'],[date(n.checked_date),'核实日期'],[esc(n.source_type||'未登记'),'原始资料'],[ents.length,'个规范实体'],[rels.length,'条语义关系']])+
  '<div class="rf-actions">'+(validUrl(n.source_url)?'<a class="btn primary" href="'+esc(n.source_url)+'" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>':'')+'<a class="adv-link" href="'+esc(advancedUrl('#node/'+n.id))+'">原文摘录与机制图 '+icon('ext','sm')+'</a></div></header>'+
  '<div class="rf-layout"><div class="rf-main">'+card('事实摘要',txt(n.summary))+
+ (ents.length>1?card('实体与关系图谱',evidenceGraph(n,ents,rels)):'')+
  ((n.metrics||[]).length?card('关键指标','<div class="rf-metrics">'+n.metrics.map(m=>'<div class="rf-metric"><span class="small">'+esc(m.label)+'</span><b>'+esc(m.value)+'</b>'+(m.context?'<span class="rf-foot">'+esc(m.context)+'</span>':'')+'</div>').join('')+'</div>'):'')+
  details.map(x=>card(x.title,txt(x.text))).join('')+
  (rels.length?card('这条证据支撑的语义关系',rels.map(r=>relRow(r,null)).join(''),'<span class="small">'+rels.length+' 条</span>'):'')+
@@ -708,6 +752,59 @@ function renderEvidence(n){
  (sibs.length?card('同方向其他证据','<div class="rf-list">'+sibs.map(x=>'<button class="rf-mini" data-action="evidence" data-value="'+esc(x.id)+'"><span class="rf-foot">'+date(x.event_date)+'</span>'+esc(x.title)+'</button>').join('')+'</div>'):'')+
  card('来源',(validUrl(n.source_url)?'<a class="wrap small" href="'+esc(n.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.source_url)+'</a>':'<p class="small">未登记可打开的原始链接。</p>')+((n.additional_sources||[]).length?'<p class="small">另有 '+n.additional_sources.length+' 个独立佐证来源。</p>':''))+
  '</aside></div>'
+}
+/* 图谱：结构树图（技术地图/方向页）与放射关系图（实体页/证据页），扇出有上限 */
+const GRAPH_FANOUT=12,GRAPH_CO=6;
+function textW(s){let w=0;for(const ch of String(s))w+=ch.charCodeAt(0)>255?13:7.4;return w}
+function fit(label,max){let t=String(label);if(textW(t)<=max)return t;while(t.length>1&&textW(t+'…')>max)t=t.slice(0,-1);return t+'…'}
+function treeGraph(root,maxDepth=3){
+ const H=34,GAP=10,COL=236,W=200;let leaf=0;const items=[];
+ const lay=(n,depth)=>{const kids=depth<maxDepth?structKids(n.id):[],shown=kids.slice(0,DIR_LIMIT),it={n,depth,kids:[]};items.push(it);
+  if(shown.length){it.kids=shown.map(k=>lay(k,depth+1));if(kids.length>shown.length){const m={more:kids.length-shown.length,parent:n,depth:depth+1,y:(leaf++)*(H+GAP),kids:[]};items.push(m);it.kids.push(m)}it.y=(it.kids[0].y+it.kids[it.kids.length-1].y)/2}
+  else it.y=(leaf++)*(H+GAP);return it};
+ lay(root,0);
+ const depthMax=Math.max(...items.map(x=>x.depth)),width=depthMax*COL+W+16,height=Math.max(H+12,leaf*(H+GAP)+2),X=d=>8+d*COL,Y=y=>6+y;
+ let edges='',nodes='';
+ for(const it of items){for(const k of it.kids){const x1=X(it.depth)+W,y1=Y(it.y)+H/2,x2=X(k.depth),y2=Y(k.y)+H/2,mx=(x1+x2)/2;edges+='<path class="tg-edge" d="M'+x1+' '+y1+'C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2+'"/>'}
+  if(it.more){nodes+='<g class="tg-node tg-more" data-action="mapNode" data-value="'+esc(it.parent.id)+'" tabindex="0" role="button" aria-label="查看 '+esc(it.parent.title)+' 的全部子方向"><rect x="'+X(it.depth)+'" y="'+Y(it.y)+'" width="'+W+'" height="'+H+'" rx="8"/><text x="'+(X(it.depth)+12)+'" y="'+(Y(it.y)+22)+'">另有 '+it.more+' 个，进入查看 ›</text></g>';continue}
+  const n=it.n,ev=nodeEvidence(n.id).length,label=n.id===D.root?'洞察树':n.title;
+  nodes+='<g class="tg-node k-'+esc(n.kind)+(hasGrowth(n.id)?' grow':'')+(n.id===root.id?' cur':'')+'" data-action="mapNode" data-value="'+esc(n.id)+'" tabindex="0" role="button" aria-label="'+esc(label+'，'+ev+' 条证据')+'"><title>'+esc(label+' · '+(kinds[n.kind]||n.kind)+' · '+ev+' 条证据')+'</title><rect x="'+X(it.depth)+'" y="'+Y(it.y)+'" width="'+W+'" height="'+H+'" rx="8"/><text x="'+(X(it.depth)+12)+'" y="'+(Y(it.y)+22)+'">'+esc(fit(label,W-54))+'</text><text class="tg-cnt" x="'+(X(it.depth)+W-10)+'" y="'+(Y(it.y)+22)+'" text-anchor="end">'+ev+'</text></g>'}
+ return '<div class="tg-scroll"><svg class="tg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'" role="group" aria-label="'+esc((root.id===D.root?'洞察树':root.title)+' 的结构图谱')+'">'+edges+nodes+'</svg></div><div class="rg-legend"><span><i class="lg-box"></i>节点右侧数字为下属证据数</span><span><i class="lg-box grow"></i>近 7 天有增长</span><span>点击节点进入方向页</span></div>'
+}
+function radialGraph(cfg){
+ const nodes=cfg.nodes,n=nodes.length;if(!n)return '';
+ const W=820,H=Math.max(380,Math.min(540,250+n*18)),cx=W/2,cy=H/2,rx=W/2-112,ry=H/2-48,pos=new Map();
+ nodes.forEach((x,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;pos.set(x.id,[cx+rx*Math.cos(a),cy+ry*Math.sin(a)])});
+ const trim=(x1,y1,x2,y2,d1,d2)=>{const L=Math.hypot(x2-x1,y2-y1)||1,ux=(x2-x1)/L,uy=(y2-y1)/L;return [x1+ux*d1,y1+uy*d1,x2-ux*d2,y2-uy*d2]};
+ const line=(p,cls,arrow)=>'<line class="'+cls+'" x1="'+p[0].toFixed(1)+'" y1="'+p[1].toFixed(1)+'" x2="'+p[2].toFixed(1)+'" y2="'+p[3].toFixed(1)+'"'+(arrow?' marker-end="url(#rgArrow)"':'')+'/>';
+ const lab=(p,t)=>t?'<text class="rg-label" x="'+((p[0]+p[2])/2).toFixed(1)+'" y="'+((p[1]+p[3])/2+4).toFixed(1)+'" text-anchor="middle">'+esc(fit(t,120))+'</text>':'';
+ let edges='',labels='';
+ for(const s of cfg.spokes||[]){const [x,y]=pos.get(s.to),p=s.dir==='in'?trim(x,y,cx,cy,20,26):trim(cx,cy,x,y,26,20);edges+=line(p,s.cls||'rg-rel',!!s.arrow);labels+=lab(p,s.label)}
+ for(const c of cfg.chords||[]){if(!pos.has(c.a)||!pos.has(c.b))continue;const [x1,y1]=pos.get(c.a),[x2,y2]=pos.get(c.b),p=trim(x1,y1,x2,y2,20,20);edges+=line(p,'rg-rel',true);labels+=lab(p,c.label)}
+ const pill=(x,y,label,cls,action,id,max)=>{const t=fit(label,max),w=Math.ceil(textW(t))+28;return '<g class="rg-node '+cls+'"'+(action?' data-action="'+action+'" data-value="'+esc(id)+'" tabindex="0" role="button"':'')+' aria-label="'+esc(label)+'"><title>'+esc(label)+'</title><rect x="'+(x-w/2).toFixed(1)+'" y="'+(y-16).toFixed(1)+'" width="'+w+'" height="32" rx="16"/><text x="'+x.toFixed(1)+'" y="'+(y+5).toFixed(1)+'" text-anchor="middle">'+esc(t)+'</text></g>'};
+ const body=nodes.map(x=>{const [px,py]=pos.get(x.id);return pill(px,py,x.label,x.cls||'',x.action,x.id,150)}).join('')+pill(cx,cy,cfg.center.label,'rg-center',cfg.center.action,cfg.center.id,230);
+ return '<div class="rg-wrap"><svg class="rg" viewBox="0 0 '+W+' '+H+'" role="group" aria-label="'+esc(cfg.title)+'"><defs><marker id="rgArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>'+edges+labels+body+'</svg></div><div class="rg-legend">'+cfg.legend+(cfg.more?'<span>'+esc(cfg.more)+'</span>':'')+'</div>'
+}
+function entityGraph(e){
+ const nb=new Map();for(const r of idx().relByEnt.get(e.id)||[]){const o=r.subject===e.id?r.object:r.subject;if(o===e.id||!E.has(o))continue;if(!nb.has(o))nb.set(o,[]);nb.get(o).push(r)}
+ const co=new Map();for(const n of entStatOf(e.id).ev)for(const id of idx().evEnts.get(n.id)||[])if(id!==e.id&&!nb.has(id))co.set(id,(co.get(id)||0)+1);
+ const sem=[...nb].sort((a,b)=>b[1].length-a[1].length).slice(0,GRAPH_FANOUT),cos=[...co].sort((a,b)=>b[1]-a[1]).slice(0,GRAPH_CO);
+ const hidden=Math.max(0,nb.size-sem.length)+Math.max(0,co.size-cos.length);
+ return radialGraph({title:e.name+' 的关系图谱',center:{label:e.name,id:e.id},
+  nodes:[...sem.map(([id])=>({id,label:E.get(id).name,cls:'sem',action:'entity'})),...cos.map(([id])=>({id,label:E.get(id).name,cls:'co',action:'entity'}))],
+  spokes:[...sem.map(([id,rs])=>({to:id,label:relationLabel(rs[0].predicate)+(rs.length>1?' 等 '+rs.length+' 条':''),arrow:true,dir:rs[0].subject===e.id?'out':'in'})),...cos.map(([id])=>({to:id,cls:'rg-co'}))],
+  legend:'<span><i class="lg-line"></i>语义关系（有原始来源，箭头表示方向）</span><span><i class="lg-line co"></i>同一证据中出现（不是语义关系）</span>',
+  more:hidden?'另有 '+hidden+' 个关联实体未画出，见下方列表':''})
+}
+function evidenceGraph(n,ents,rels){
+ const order=[];for(const r of rels)for(const id of [r.subject,r.object])if(ents.includes(id)&&!order.includes(id))order.push(id);for(const id of ents)if(!order.includes(id))order.push(id);
+ const view=order.slice(0,14),set=new Set(view);
+ return radialGraph({title:'这条证据涉及的实体与关系',center:{label:n.title},
+  nodes:view.map(id=>({id,label:E.get(id).name,cls:'sem',action:'entity'})),
+  spokes:view.map(id=>({to:id,cls:'rg-inv'})),
+  chords:rels.filter(r=>set.has(r.subject)&&set.has(r.object)).map(r=>({a:r.subject,b:r.object,label:relationLabel(r.predicate)})),
+  legend:'<span><i class="lg-line inv"></i>证据涉及的规范实体</span><span><i class="lg-line"></i>这条证据支撑的语义关系（箭头表示方向）</span>',
+  more:ents.length>view.length?'另有 '+(ents.length-view.length)+' 个实体未画出':''})
 }
 function renderMap(){const v=S.view;if(v?.type==='node'&&N.has(v.id))return renderNode(N.get(v.id));if(v?.type==='evidence'&&N.has(v.id))return renderEvidence(N.get(v.id));return renderMapHome()}
 
@@ -735,6 +832,7 @@ function renderEntity(e){
  return crumbs([['科研本体','navigate','ontology'],[types[e.type]||e.type,'entType',e.type],[e.name]])+'<header class="rf-hero"><div class="row wraprow">'+badge(types[e.type]||e.type,'blue')+entityGrowth(e.id)+'</div><h1>'+esc(e.name)+'</h1>'+(al.length?'<div class="chips">'+al.map(a=>'<span class="chip static">'+esc(a)+'</span>').join('')+'</div>':'')+
  rfStats([[s.ev.length,'条已核实证据'],[rels.length,'条语义关系'],[nodes.length,'个技术方向'],[s.last?date(s.last):'—','最近证据']])+'</header>'+
  '<div class="rf-layout"><div class="rf-main">'+
+ (rels.length||co.size?card('关系图谱',entityGraph(e),'<a class="adv-link" href="'+esc(advancedUrl('#graph/'+e.id))+'">完整交互图谱 '+icon('ext','sm')+'</a>'):'')+
  card('语义关系',rels.length?pageSlice('relationN',rels,8).map(r=>relRow(r,e.id)).join('')+pager('relationN',rels.length,8):empty('尚未登记这个实体的直接语义关系。'),'<span class="small">有原始来源支撑的明确关系</span>')+
  card('证据时间线',s.ev.length?pageSlice('entEvN',s.ev,EV_PAGE).map(x=>evRow(x)).join('')+pager('entEvN',s.ev.length,EV_PAGE):empty('还没有关联的已核实证据。'),'<span class="small">按事件日期</span>')+
  '</div><aside class="rf-rail">'+
@@ -868,7 +966,7 @@ function applyHash(){const hash=location.hash.slice(1),[route,id]=hash.split('/'
  S.view=null;
  if(route==='node'&&N.has(id)){if(id!==D.root)S.view={type:N.get(id).kind==='evidence'?'evidence':'node',id};setPage('map',false,true)}
  else if(route==='entity'&&E.has(id)){S.view={type:'entity',id};setPage('ontology',false,true)}
- else if(route==='global'){location.replace(advancedUrl('#global'));return}
+ else if(route==='global'){S.mapView='graph';setPage('map',false,true)}
  else if(route==='ontology'&&id){location.replace(advancedUrl('#'+hash));return}
  else{const aliases={growth:'daily',synthesis:'period',reviews:'research',agents:'ops'};setPage(renderers[route]?route:(aliases[route]||'daily'),false,true)}
  window.scrollTo({top:y,behavior:'instant'});curHash=location.hash}
