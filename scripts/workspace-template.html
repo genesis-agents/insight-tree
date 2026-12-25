@@ -344,10 +344,124 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 @media(max-width:960px){.side{width:200px}.shell{margin-left:200px}.brief-cols{grid-template-columns:1fr}.topsearch{min-width:0}}
 @media(max-width:680px){.shell{margin-left:0}.mobile-menu{display:grid!important}.desktop-menu{display:none!important}.top{padding:0 14px;gap:10px}.topsearch{min-width:0;flex:0 0 auto;padding:7px 9px}.topsearch .ts-text,.topsearch .shortcut,.growth-pill .gp-text{display:none}.crumb #groupName,.crumb .sep{display:none}.main{padding:18px 16px 36px}.pulse-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px}.loop{flex:0 0 72%;scroll-snap-align:start}.home-rail{grid-template-columns:minmax(0,1fr)}.brief-cols{grid-template-columns:minmax(0,1fr)}.day-head{top:60px;padding:10px 16px 6px}.ev{padding:14px 16px}.feed-top{padding:14px 16px 10px}.pagehead{flex-direction:column;align-items:flex-start}.head-right{justify-content:flex-start}h1{font-size:22px}}
 @media(max-width:680px){.insight-columns{grid-template-columns:1fr}.insight-panel{padding:13px}.entity-layout.is-collapsed{grid-template-columns:minmax(0,1fr)}.grow-controls{gap:4px}}
+
+/* Reader-first v3: sidebar collapse, page-based detail, directory browsing */
+.brand{position:relative}
+.side-collapse{margin-left:auto;width:32px;height:32px;display:grid;place-items:center;border-radius:var(--r-sm);color:var(--ink-2);border:1px solid var(--line);background:var(--surface);flex-shrink:0}
+.side-collapse svg{width:18px;height:18px}
+.side-collapse:hover{background:var(--surface-2);border-color:var(--line);color:var(--ink)}
+.side-collapse:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.nav-collapsed .brand{flex-direction:column;gap:12px}
+.nav-collapsed .side-collapse{margin:0}
+.nav-collapsed .side-collapse svg{transform:scaleX(-1)}
+.nav-collapsed .side{width:68px}
+.nav-collapsed .shell{margin-left:68px}
+.top .desktop-menu{display:none!important}
+.rf-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;font-size:var(--fs-sm);color:var(--muted)}
+.rf-crumbs button{padding:0;color:var(--accent);font-size:inherit}
+.rf-crumbs button:hover{text-decoration:underline}
+.rf-crumbs .sep{color:var(--dim)}
+.rf-crumbs [aria-current]{color:var(--ink-2);font-weight:600;max-width:46ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rf-hero{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin:0 0 18px;box-shadow:var(--shadow-sm)}
+.rf-hero h1{font-size:var(--fs-2xl);line-height:1.32;margin:10px 0 8px;letter-spacing:0;color:var(--ink)}
+.rf-hero .lead{margin:0;max-width:900px;color:var(--ink-2);font-size:var(--fs-md);line-height:1.8}
+.rf-hero>.chips{margin-top:6px}
+.rf-stats{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.rf-stats div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rf-stats strong{font-size:var(--fs-lg);color:var(--ink);font-variant-numeric:tabular-nums;font-weight:700}
+.rf-stats span{font-size:var(--fs-xs);color:var(--muted)}
+.rf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}
+.rf-actions .btn.primary{text-decoration:none}
+.rf-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.rf-main{display:flex;flex-direction:column;gap:16px;min-width:0}
+.rf-rail{display:flex;flex-direction:column;gap:14px;min-width:0;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;padding-bottom:4px}
+.rf-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;min-width:0}
+.rf-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.rf-h h2{font-size:var(--fs-md);margin:0;color:var(--ink);font-weight:700}
+.rf-card .textblock{margin:0;font-size:var(--fs-md);line-height:1.85}
+.rf-detail+.rf-detail{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.rf-detail h3{font-size:var(--fs-sm);margin:0 0 6px;color:var(--ink)}
+.rf-sub{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.rf-subcard,.rf-ent{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);transition:border-color .15s,box-shadow .15s}
+.rf-subcard:hover,.rf-ent:hover{border-color:var(--accent-line);box-shadow:var(--shadow-sm)}
+.rf-subcard:focus-visible,.rf-ent:focus-visible,.rf-ev:focus-visible,.rf-branch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rf-subcard-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.rf-subcard-top .small:first-child{margin-right:auto}
+.rf-subcard h3,.rf-ent h3{margin:0;font-size:var(--fs-md);line-height:1.45;color:var(--ink)}
+.rf-subcard p,.rf-ent p{margin:0;color:var(--muted);font-size:var(--fs-sm);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rf-foot{font-size:var(--fs-xs);color:var(--dim);line-height:1.5}
+.rf-note{margin:0 0 10px}
+.rf-ev{display:block;width:100%;text-align:left;padding:14px 0;border-top:1px solid var(--line)}
+.rf-card>.rf-ev:first-of-type,.rf-h+.rf-ev{border-top:0;padding-top:2px}
+.rf-ev h3{margin:5px 0 4px;font-size:var(--fs-md);line-height:1.5;color:var(--ink)}
+.rf-ev:hover h3{color:var(--accent)}
+.rf-ev p{margin:0;color:var(--ink-2);font-size:var(--fs-sm);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rf-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:var(--fs-xs);color:var(--muted)}
+.rf-kpi{display:inline-flex;align-items:baseline;gap:6px;margin-top:8px;padding:3px 10px;border-radius:99px;background:var(--ok-soft);color:var(--ok);font-size:var(--fs-xs)}
+.rf-kpi b{font-size:var(--fs-sm)}
+.rf-metrics{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.rf-metric{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface-2)}
+.rf-metric b{font-size:var(--fs-lg);color:var(--ink);line-height:1.35}
+.rf-rel{padding:12px 0;border-top:1px solid var(--line)}
+.rf-h+.rf-rel{border-top:0;padding-top:2px}
+.rf-rel .triple{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:var(--fs-md)}
+.rf-rel .triple button{padding:0;color:var(--accent);font-weight:600;font-size:inherit}
+.rf-rel .triple b{color:var(--ink)}
+.rf-rel .pred{font-size:var(--fs-xs);color:var(--judg);background:var(--judg-soft);border:1px solid var(--judg-line);padding:1px 9px;border-radius:99px}
+.rf-rel p{margin:6px 0 0;color:var(--ink-2);font-size:var(--fs-sm);line-height:1.7}
+.rf-rel .rf-bound{color:var(--muted);font-size:var(--fs-xs)}
+.rf-rel .rf-meta{margin-top:6px}
+.rf-loc button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;padding:7px 8px;border-radius:var(--r-sm);font-size:var(--fs-sm);color:var(--ink-2);line-height:1.45}
+.rf-loc button:hover{background:var(--surface-2);color:var(--ink)}
+.rf-loc .t{flex:1;min-width:0}
+.rf-loc .n{color:var(--dim);font-size:var(--fs-xs);font-variant-numeric:tabular-nums}
+.rf-loc .lvl0{font-weight:600;color:var(--ink)}
+.rf-loc .lvl1{padding-left:20px}
+.rf-loc .lvl2{padding-left:36px;font-size:var(--fs-xs)}
+.rf-loc.flat .lvl0{font-weight:500;color:var(--ink-2)}
+.rf-loc .cur{background:var(--accent-soft);color:var(--accent);font-weight:650}
+.rf-loc .more{color:var(--accent);font-size:var(--fs-xs)}
+.rf-entlist{display:flex;flex-direction:column}
+.rf-entlist button{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;padding:8px 0;border-top:1px solid var(--line)}
+.rf-entlist button:first-child{border-top:0;padding-top:0}
+.rf-entlist b{color:var(--accent);font-size:var(--fs-sm)}
+.rf-list{display:flex;flex-direction:column}
+.rf-mini{display:flex;flex-direction:column;gap:2px;text-align:left;padding:9px 0;border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--ink-2);line-height:1.5}
+.rf-mini:first-child{border-top:0;padding-top:0}
+.rf-mini:hover{color:var(--accent)}
+.rf-rail>.adv-link{align-self:flex-start;padding:0 4px}
+.rf-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}
+.rf-toolbar .filter{width:auto;flex:0 1 320px;min-width:200px}
+.rf-toolbar select.filter{flex:0 1 210px;min-width:160px}
+.rf-typechips{margin:0 0 16px}
+.rf-theme{margin:0 0 28px}
+.rf-theme-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 6px}
+.rf-theme-title{padding:0;font-size:var(--fs-xl);font-weight:700;color:var(--ink);text-align:left}
+.rf-theme-title:hover{color:var(--accent)}
+.rf-theme-lead{margin:0 0 12px;color:var(--muted);font-size:var(--fs-sm);max-width:900px;line-height:1.7}
+.rf-domains{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
+.rf-domain{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.rf-domain-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rf-domain-title{padding:0;font-size:var(--fs-md);font-weight:700;color:var(--ink);text-align:left;margin-right:auto}
+.rf-domain-title:hover{color:var(--accent)}
+.rf-domain>.rf-foot{margin:2px 0 8px}
+.rf-branch{display:flex;align-items:center;gap:8px;width:100%;text-align:left;padding:7px 0;border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--ink-2);line-height:1.5}
+.rf-branch:hover{color:var(--accent)}
+.rf-branch .t{flex:1;min-width:0}
+.rf-branch .indent{color:var(--dim)}
+.rf-branch .n{color:var(--dim);font-size:var(--fs-xs);min-width:2ch;text-align:right;font-variant-numeric:tabular-nums}
+.rf-more{margin-top:6px;padding:4px 0;color:var(--accent);font-size:var(--fs-xs)}
+.rf-ents{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:14px}
+.rf-ent h3{color:var(--ink)}
+.rf-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.rf-tags span{font-size:11px;color:var(--muted);background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:0 8px;line-height:1.7}
+.chip.static{cursor:default}
+@media(max-width:1180px){.rf-layout{grid-template-columns:minmax(0,1fr)}.rf-rail{position:static;max-height:none;overflow:visible}}
+@media(max-width:680px){.rf-hero{padding:18px 16px}.rf-hero h1{font-size:var(--fs-xl)}.rf-card{padding:16px}.rf-stats{gap:10px 22px}.rf-toolbar .filter,.rf-toolbar select.filter{flex:1 1 100%;min-width:0}.rf-domains,.rf-sub,.rf-ents{grid-template-columns:minmax(0,1fr)}.side-collapse{display:none}}
 </style></head>
 <body>
-<aside class="side" id="side"><div class="brand"><div class="mark" id="brandMark"></div><div><b>洞察树</b><small>INSIGHT TREE</small></div></div><nav id="navigation" aria-label="主导航"></nav><div class="side-footer"><button class="theme-toggle" id="themeToggle" data-action="theme"></button><div class="row" style="gap:7px"><span class="dot"></span><b>公开知识快照</b></div><span id="snapshotMeta">只读 · 不触发研究任务</span></div></aside>
-<div class="shell"><header class="top"><button class="mobile-menu" id="mobileToggle" data-action="mobile" aria-label="打开导航"></button><button class="desktop-menu" id="desktopToggle" data-action="toggleNav" aria-label="折叠左侧导航" aria-expanded="true" title="折叠左侧导航"></button><div class="crumb"><span id="groupName">洞察</span><span class="sep" aria-hidden="true">/</span><b id="pageName">每日洞察</b></div><button class="topsearch" id="topSearch" data-action="search" aria-label="搜索技术、实体、证据"></button><button class="growth-pill" id="growthPill" data-action="navigate" data-value="ops" title="五条生长线的近 7 天状态"></button></header><main class="main" id="main"></main></div>
+<aside class="side" id="side"><div class="brand"><div class="mark" id="brandMark"></div><div class="brandcopy"><b>洞察树</b><small>INSIGHT TREE</small></div><button class="side-collapse" id="desktopToggle" data-action="toggleNav" aria-label="折叠侧栏" aria-expanded="true" title="折叠侧栏（[）"></button></div><nav id="navigation" aria-label="主导航"></nav><div class="side-footer"><button class="theme-toggle" id="themeToggle" data-action="theme"></button><div class="row" style="gap:7px"><span class="dot"></span><b>公开知识快照</b></div><span id="snapshotMeta">只读 · 不触发研究任务</span></div></aside>
+<div class="shell"><header class="top"><button class="mobile-menu" id="mobileToggle" data-action="mobile" aria-label="打开导航"></button><div class="crumb"><span id="groupName">洞察</span><span class="sep" aria-hidden="true">/</span><b id="pageName">每日洞察</b></div><button class="topsearch" id="topSearch" data-action="search" aria-label="搜索技术、实体、证据"></button><button class="growth-pill" id="growthPill" data-action="navigate" data-value="ops" title="五条生长线的近 7 天状态"></button></header><main class="main" id="main"></main></div>
 <div class="overlay" id="overlay" hidden><div class="drawer" id="drawer" role="dialog" aria-modal="true"></div></div><div class="toast" id="toast"></div>
 <script id="data" type="application/json">__DATA__</script>
 <script id="legacy-template" type="application/json">__LEGACY__</script>
@@ -365,10 +479,10 @@ const D=JSON.parse(embedded);
 D.radar={groups:[]};D.audit=[];D.observed={verifiedVisited:[]};
 const N=new Map(D.nodes.map(x=>[x.id,x])),E=new Map(D.entities.map(x=>[x.id,x])),R=new Map(D.ontology.relations.map(x=>[x.id,x]));
 const EV=D.nodes.filter(n=>n.kind==='evidence'),ROOT=N.get(D.root),children=id=>{let k=D.nodes.filter(n=>n.parent===id);return id===D.root?k.sort((a,b)=>['communication','security','ai-infrastructure'].indexOf(a.id)-['communication','security','ai-infrastructure'].indexOf(b.id)):k};
-const ICON_PATH={pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',trend:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',flask:'<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/>',tree:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v10M12 12H5v5M12 12h7v5"/>',graph:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.2 7.3l7.5 1.2M7 8.3l1.5 7.3M11.3 16.8l5.2-6.6"/>',radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',auto:'<circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>',ext:'<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',cloud:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/><path d="M12 12v4M12 18.5v.5"/>',sprout:'<path d="M12 21v-9"/><path d="M12 12C12 8 9 5 4 5c0 4 3 7 8 7z"/><path d="M12 14c0-3 2.5-6 7-6 0 3.5-2.5 6-7 6z"/>'};
+const ICON_PATH={panel:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 10l-2 2 2 2"/>',pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',trend:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',flask:'<path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/>',tree:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v10M12 12H5v5M12 12h7v5"/>',graph:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><circle cx="9" cy="18" r="2.5"/><path d="M8.2 7.3l7.5 1.2M7 8.3l1.5 7.3M11.3 16.8l5.2-6.6"/>',radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',auto:'<circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>',ext:'<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',cloud:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/><path d="M12 12v4M12 18.5v.5"/>',sprout:'<path d="M12 21v-9"/><path d="M12 12C12 8 9 5 4 5c0 4 3 7 8 7z"/><path d="M12 14c0-3 2.5-6 7-6 0 3.5-2.5 6-7 6z"/>'};
 const icon=(name,cls='')=>'<svg class="i '+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(ICON_PATH[name]||'')+'</svg>';
 const PAGE=[['daily','每日洞察','洞察','pulse'],['period','趋势与机会','洞察','trend'],['research','研究议题','洞察','flask'],['map','技术地图','知识','tree'],['ontology','科研本体','知识','graph'],['sources','信源覆盖','生长运维','radar'],['ops','生长运行','生长运维','gear']];
-const S={page:'daily',dailyDomain:'all',dailySort:'checked_date',dailyN:0,report:0,reportTab:'overview',navCollapsed:storageGet('insight-ui-nav-collapsed')==='1',mapCollapsed:false,ontologyCollapsed:false,mapGrowth:'all',entityGrowth:'all',entityN:0,relationN:0,mapEvidenceN:0,treePages:{},reportN:0,researchMode:'topics',topicFilter:'all',topicSearch:'',researchN:0,topic:D.ontology.review_queue[0]?.id,task:D.ontology.research.tasks[0]?.id,mapNode:D.root,mapMode:'tree',graphZoom:100,expanded:new Set([D.root,'communication','network','security','ai-infrastructure']),entity:E.has('tech-kvdn')?'tech-kvdn':D.entities[0]?.id,entitySearch:'',entityType:'all',entityTab:'timeline',sourceTab:'overview',sourceGroup:'all',sourceSearch:'',sourceStatus:'all',sourceN:0,source:null,opTab:'overview',theme:(()=>{try{return localStorage.getItem('insight-ui-theme-v1')||'auto'}catch{return 'auto'}})()};
+const S={page:'daily',dailyDomain:'all',dailySort:'checked_date',dailyN:0,report:0,reportTab:'overview',navCollapsed:storageGet('insight-ui-nav-collapsed')==='1',mapGrowth:'all',entityGrowth:'all',entityN:0,relationN:0,view:null,mapQ:'',dirOpen:new Set(),nodeEvN:0,nodeEvSort:'event',entEvN:0,entSort:'recent',entityDomain:'all',reportN:0,researchMode:'topics',topicFilter:'all',topicSearch:'',researchN:0,topic:D.ontology.review_queue[0]?.id,task:D.ontology.research.tasks[0]?.id,entity:E.has('tech-kvdn')?'tech-kvdn':D.entities[0]?.id,entitySearch:'',entityType:'all',entityTab:'timeline',sourceTab:'overview',sourceGroup:'all',sourceSearch:'',sourceStatus:'all',sourceN:0,source:null,opTab:'overview',theme:(()=>{try{return localStorage.getItem('insight-ui-theme-v1')||'auto'}catch{return 'auto'}})()};
 const kinds={root:'全树',theme:'主干',domain:'领域',branch:'技术分支',trend:'研究命题',question:'研究问题',evidence:'已核实证据'};
 const types={organization:'机构',technology:'技术',concept:'概念',product:'产品',project:'项目',person:'人物',standard:'标准',method:'方法',paper:'论文',dataset:'数据集'};
 const taskTypes={relation_precision:'关系语义复核',entity_discovery:'实体发现',trend_review:'趋势审核',research_gap:'研究缺口',evidence_enrichment:'证据增强',semantic_enrichment:'语义增强',source_review:'原始信源复核'};
@@ -401,11 +515,11 @@ function nodeChip(id){const n=N.get(id);return n?chip(abbrev(n.title,40),n.kind=
 function evidenceChips(ids){return '<div class="chips">'+(ids||[]).map(id=>nodeChip(id)).join('')+'</div>'}
 function domains(){return D.nodes.filter(n=>n.kind==='domain')}
 function pageLink(id){let v=PAGE.find(x=>x[0]===id);return v?link(v[1],'navigate',id):''}
-function renderNav(){document.body.classList.toggle('nav-collapsed',S.navCollapsed);const toggle=$('desktopToggle');toggle.setAttribute('aria-expanded',String(!S.navCollapsed));toggle.setAttribute('aria-label',S.navCollapsed?'展开左侧导航':'折叠左侧导航');toggle.title=toggle.getAttribute('aria-label');let group='';$('navigation').innerHTML=PAGE.map(([id,name,g,ico])=>{let h=g!==group?'<div class="nav-group">'+esc(g)+'</div>':'';group=g;return h+'<button class="nav-btn '+(S.page===id?'active':'')+'" data-action="navigate" data-value="'+id+'" title="'+esc(name)+'" aria-label="'+esc(name)+'"'+(S.page===id?' aria-current="page"':'')+'><span class="nav-icon" aria-hidden="true">'+icon(ico)+'</span><span class="nav-label">'+esc(name)+'</span></button>'}).join('');renderChrome()}
+function renderNav(){const collapsed=S.navCollapsed&&innerWidth>680;document.body.classList.toggle('nav-collapsed',collapsed);const toggle=$('desktopToggle');toggle.setAttribute('aria-expanded',String(!collapsed));toggle.setAttribute('aria-label',collapsed?'展开侧栏':'折叠侧栏');toggle.title=(collapsed?'展开侧栏':'折叠侧栏')+'（[）';let group='';$('navigation').innerHTML=PAGE.map(([id,name,g,ico])=>{let h=g!==group?'<div class="nav-group">'+esc(g)+'</div>':'';group=g;return h+'<button class="nav-btn '+(S.page===id?'active':'')+'" data-action="navigate" data-value="'+id+'" title="'+esc(name)+'" aria-label="'+esc(name)+'"'+(S.page===id?' aria-current="page"':'')+'><span class="nav-icon" aria-hidden="true">'+icon(ico)+'</span><span class="nav-label">'+esc(name)+'</span></button>'}).join('');renderChrome()}
 const THEMES=[['auto','跟随系统','auto'],['light','浅色','sun'],['dark','深色','moon']];
 function applyTheme(){const t=S.theme;if(t==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',t)}
 function renderChrome(){const th=THEMES.find(x=>x[0]===S.theme)||THEMES[0];$('themeToggle').innerHTML=icon(th[2],'sm')+'<span>外观：'+th[1]+'</span>';$('themeToggle').setAttribute('aria-label','切换外观，当前'+th[1]);
- $('brandMark').innerHTML=icon('sprout');$('desktopToggle').innerHTML=icon('menu');$('mobileToggle').innerHTML=icon('menu');
+ $('brandMark').innerHTML=icon('sprout');$('desktopToggle').innerHTML=icon('panel','sm');$('mobileToggle').innerHTML=icon('menu');
  $('topSearch').innerHTML=icon('search','sm')+'<span class="ts-text">搜索技术、实体、证据</span><span class="shortcut">Ctrl K</span>';
  const L=growthLoops(),live=L.filter(x=>x.state==='ok').length;$('growthPill').innerHTML='<span class="sdot '+(live===L.length?'ok':live>=3?'warn':'risk')+'"></span><span class="gp-text">五线生长 </span><b>'+live+'/'+L.length+'</b><span class="gp-text"> 持续中</span>';
  $('snapshotMeta').textContent='快照 '+(L[0].last||'—')+' · 只读，不触发研究任务'}
@@ -504,41 +618,131 @@ function renderResearch(){
  return head('洞察','研究议题','尚未成立的趋势命题、证据缺口与验证任务，按关联证据量排序跟进。')+
  '<div class="topic-summary"><div class="panel"><strong>'+topics.length+'</strong><div><b>研究命题</b><span class="small">现有趋势审视队列</span></div></div><div class="panel"><strong style="color:var(--blue)">'+review+'</strong><div><b>待证据审核</b><span class="small">存在关联证据</span></div></div><div class="panel"><strong style="color:var(--orange)">'+gap+'</strong><div><b>研究缺口</b><span class="small">无直接证据关联</span></div></div><div class="panel"><strong>'+tasks.length+'</strong><div><b>研究任务记录</b><span class="small">独立任务台账</span></div></div></div><div class="research-layout"><section class="panel"><div class="tablehead">'+tabs('researchMode',[['topics','趋势命题 · '+topics.length],['tasks','研究任务 · '+tasks.length]])+'<div class="row">'+input('topicSearch','搜索议题 / 验证问题')+(S.researchMode==='topics'?'<div style="min-width:150px">'+select('topicFilter',[['all','全部状态'],['review_existing','待证据审核'],['research_gap','研究缺口']])+'</div>':'')+'</div></div><div class="tablewrap"><table><thead><tr>'+(S.researchMode==='topics'?'<th>研究议题</th><th>关联证据</th><th>研究状态</th>':'<th>验证任务</th><th>优先级</th><th>引用记录</th>')+'</tr></thead><tbody>'+actual.map(t=>S.researchMode==='topics'?'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTopic" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(t.title)+'</div><span class="meta">'+esc(domain(N.get(t.id))?.title||'跨领域')+'</span></td><td class="count">'+t.related_verified_events+'</td><td>'+badge(t.state==='review_existing'?'待证据审核':'研究缺口',t.state==='review_existing'?'blue':'orange')+'</td></tr>':'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTask" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(targetName(t.target_id))+'</div><span class="meta">'+esc(taskTypes[t.kind]||t.kind)+'</span></td><td class="count">'+esc(t.priority)+'</td><td>'+t.referenced_ids.length+'</td></tr>').join('')+'</tbody></table></div>'+(rows.length?'':empty('未找到匹配记录'))+pagebar('researchN',rows.length,10)+'</section><aside class="panel inspector"><div class="rail-title">'+(S.researchMode==='topics'?'议题详情':'任务详情')+'</div>'+ (S.researchMode==='topics'?badge(selected.state==='review_existing'?'待证据审核':'研究缺口',selected.state==='review_existing'?'blue':'orange')+'<h2>'+esc(selected.title)+'</h2>'+txt(N.get(selected.id)?.summary||'当前为研究命题，尚未构成正式趋势。')+'<div class="detail-section"><h3>候选证据 · '+selected.candidate_evidence.length+'</h3><p class="small">候选证据仅与议题相关，尚未经审核认定为支撑。</p>'+selected.candidate_evidence.slice(0,5).map(c=>evidenceLine(N.get(c.id))).join('')+(selected.candidate_evidence.length?'':empty('暂无直接候选证据'))+'</div><div class="detail-section"><h3>验证切口</h3>'+((D.details[selected.id]||[]).filter(x=>/验证|问题|边界/.test(x.title)).slice(0,2).map(x=>'<div class="mini-label">'+esc(x.title)+'</div>'+txt(x.text)).join('')||'<p class="small">具体判据需在原始证据基础上定义，当前未记录。</p>')+'</div>'+btn('定位到技术地图','mapNode',selected.id,'primary'):badge(taskTypes[selected.kind]||selected.kind,'blue')+'<h2>'+esc(targetName(selected.target_id))+'</h2><p class="small">优先级 '+esc(selected.priority)+' · 台账无完成状态字段</p><div class="detail-section"><h3>任务原因</h3>'+txt(selected.reason)+'</div><div class="detail-section"><h3>参考记录</h3>'+selected.referenced_ids.map(id=>N.has(id)?evidenceLine(N.get(id)):'<p class="small wrap">'+esc(targetName(id))+'</p>').join('')+'</div>')+'</aside></div>'
 }
-const TREE_PAGE=20,TREE_LIMIT=250;
-function visibleTreeChildren(n){const rows=children(n.id).filter(k=>S.mapGrowth==='all'||isNewNode(k.id)||nodeGrowthCount(k.id)>0);if(n.id===D.root)return rows;const order={theme:0,domain:1,branch:2,trend:3,question:4,evidence:5};return rows.sort((a,b)=>(order[a.kind]??9)-(order[b.kind]??9)||Number(isNewNode(b.id))-Number(isNewNode(a.id))||a.title.localeCompare(b.title))}
-function expandTo(id){let n=N.get(id);if(S.mapGrowth==='new'&&!isNewNode(id)&&nodeGrowthCount(id)===0&&id!==D.root)S.mapGrowth='all';while(n){S.expanded.add(n.id);if(n.parent){const p=N.get(n.parent);const i=visibleTreeChildren(p).findIndex(x=>x.id===n.id);if(i>=0)S.treePages[p.id]=Math.floor(i/TREE_PAGE)}n=N.get(n.parent)}}
-function treeLine(n,depth=0,budget={left:TREE_LIMIT}){
- if(budget.left<=0)return '';budget.left--;
- const kids=visibleTreeChildren(n),open=S.expanded.has(n.id),page=Math.min(S.treePages[n.id]||0,Math.max(0,Math.ceil(kids.length/TREE_PAGE)-1)),start=page*TREE_PAGE,view=kids.slice(start,start+TREE_PAGE);
- const count=n.kind==='evidence'?'':countBelow(n.id,'evidence')||'';
- let out='<div class="tree-line '+(S.mapNode===n.id?'active':'')+(n.id===D.root?' tree-root':'')+'" style="padding-left:'+(7+Math.min(depth,8)*11)+'px"><button class="tree-toggle" data-action="toggleTree" data-value="'+esc(n.id)+'" title="展开 / 收起" aria-label="'+(open?'收起':'展开')+esc(n.title)+'" '+(kids.length?'aria-expanded="'+open+'"':'disabled')+'>'+(kids.length?(open?'▾':'▸'):'·')+'</button><button class="flex1" style="padding:0;text-align:left;font-size:inherit;line-height:inherit" data-action="'+(n.kind==='evidence'?'evidence':'mapNode')+'" data-value="'+esc(n.id)+'">'+esc(n.id===D.root?'洞察树全景':n.title)+'</button>'+nodeGrowth(n.id)+'<span class="tree-count">'+count+'</span></div>';
- if(open){for(const k of view){if(budget.left<=0)break;out+=treeLine(k,depth+1,budget)}if(kids.length>TREE_PAGE)out+='<div class="tree-pager" style="padding-left:'+(12+Math.min(depth,8)*11)+'px"><button data-action="treePage" data-value="'+esc(n.id)+'|'+(page-1)+'" '+(page===0?'disabled':'')+' aria-label="上一组子节点">‹</button><span>'+(start+1)+'–'+Math.min(start+TREE_PAGE,kids.length)+' / '+kids.length+'</span><button data-action="treePage" data-value="'+esc(n.id)+'|'+(page+1)+'" '+(start+TREE_PAGE>=kids.length?'disabled':'')+' aria-label="下一组子节点">›</button></div>'}
- if(n.id===D.root&&budget.left<=0)out+='<p class="small">已达到 '+TREE_LIMIT+' 个可见节点上限；收起其他分支后继续展开。</p>';
- return out
+const DIR_LIMIT=12,ENT_PAGE=24,EV_PAGE=10,STRUCT=new Set(['root','theme','domain','branch']);
+let indexCache=null;
+function idx(){
+ if(indexCache)return indexCache;
+ const nodeEv=new Map(),entStat=new Map(),relByEv=new Map(),relByEnt=new Map(),evEnts=new Map(),nameToId=new Map();
+ for(const e of D.entities)for(const a of [e.name,...(e.aliases||[])])if(a&&!nameToId.has(a))nameToId.set(a,e.id);
+ for(const n of D.nodes){const ids=new Set(entityIds(n).filter(id=>E.has(id)));for(const x of n.entities||[])if(typeof x==='string'&&nameToId.has(x))ids.add(nameToId.get(x));if(ids.size)evEnts.set(n.id,[...ids])}
+ for(const n of EV){
+  let a=N.get(n.parent);while(a){if(!nodeEv.has(a.id))nodeEv.set(a.id,[]);nodeEv.get(a.id).push(n);a=N.get(a.parent)}
+  for(const id of evEnts.get(n.id)||[]){let s=entStat.get(id);if(!s)entStat.set(id,s={ev:[],nodes:new Map(),last:'',domains:new Map()});s.ev.push(n);if((n.event_date||'')>s.last)s.last=n.event_date||'';s.nodes.set(n.parent,(s.nodes.get(n.parent)||0)+1);const d=domain(n);if(d)s.domains.set(d.id,(s.domains.get(d.id)||0)+1)}
+ }
+ for(const r of D.ontology.relations){for(const id of r.evidence_ids||[]){if(!relByEv.has(id))relByEv.set(id,[]);relByEv.get(id).push(r)}for(const id of new Set([r.subject,r.object])){if(!relByEnt.has(id))relByEnt.set(id,[]);relByEnt.get(id).push(r)}}
+ const byEvent=(a,b)=>(b.event_date||'').localeCompare(a.event_date||'');
+ for(const l of nodeEv.values())l.sort(byEvent);for(const s of entStat.values())s.ev.sort(byEvent);
+ return indexCache={nodeEv,entStat,relByEv,relByEnt,evEnts}
 }
-function mapCard(n){return '<button class="branch-card" data-action="mapNode" data-value="'+esc(n.id)+'"><div class="row wraprow">'+badge(kinds[n.kind]||n.kind,'blue')+nodeGrowth(n.id)+'</div><h3>'+esc(n.title)+'</h3><span class="small">'+countBelow(n.id,'evidence')+' 条下属证据'+(countBelow(n.id,'trend')?' · '+countBelow(n.id,'trend')+' 项研究命题':'')+'</span></button>'}
-
-function structureRoot(){return '<div class="panel map-intro"><div class="map-rootmark">'+icon('tree')+'</div><div class="flex1"><h2>洞察树全景</h2><p class="small">主干 → 领域 → 分支 → 研究命题与可核实证据</p></div><div class="map-indicators"><div><strong>'+D.nodes.filter(n=>n.kind==='theme').length+'</strong><span class="small">主干</span></div><div><strong>'+D.nodes.filter(n=>n.kind==='domain').length+'</strong><span class="small">领域</span></div><div><strong>'+D.nodes.filter(n=>n.kind==='branch').length+'</strong><span class="small">分支</span></div><div><strong>'+D.nodes.filter(n=>n.kind==='evidence').length+'</strong><span class="small">证据</span></div></div></div><div class="theme-columns">'+children(D.root).map(t=>'<div class="theme-card"><div class="theme-top"><div class="row between">'+badge('研究主干','blue')+nodeGrowth(t.id)+'<span class="small">'+countBelow(t.id,'evidence')+' 证据</span></div><h2 tabindex="0" data-action="mapNode" data-value="'+esc(t.id)+'">'+esc(t.title)+'</h2><span class="small">'+children(t.id).filter(n=>n.kind==='domain').length+' 个领域 · '+countBelow(t.id,'branch')+' 个分支</span></div>'+children(t.id).filter(n=>n.kind==='domain').map(d=>'<div class="domainbox"><div class="row between"><button data-action="mapNode" data-value="'+esc(d.id)+'">'+esc(d.title)+'</button>'+nodeGrowth(d.id)+'<span class="meta">'+countBelow(d.id,'evidence')+'</span></div>'+children(d.id).filter(n=>n.kind==='branch').map(n=>'<div class="branchline"><span>└</span><button data-action="mapNode" data-value="'+esc(n.id)+'">'+esc(n.title)+'</button>'+nodeGrowth(n.id)+'</div>').join('')+'</div>').join('')+'</div>').join('')+'</div><section class="panel pad sectiongap">'+section('最近结构演进',badge('已保存提案','green'))+D.pages.structures.slice(0,3).map(p=>'<div class="evidence-line"><div class="square-icon">⌘</div><div class="flex1"><div class="mini-title">'+esc(p.title)+'</div><div class="meta">'+date(p.date)+' · '+(p.nodes||[]).length+' 个结构节点</div></div>'+link('查看','proposal',p.path)+'</div>').join('')+'</section>'}
-function structureGraph(n){let kids=children(n.id).filter(x=>x.kind!=='evidence'),cols=Math.max(1,kids.length);return '<section class="panel graphview"><div class="sectionhead"><h3>结构关系 · '+esc(n.title)+'</h3>'+badge('父子层级，非语义断言','blue')+'</div><div class="row between wraprow"><p class="small">点击节点聚焦下一级；此处仅展示已登记的技术层级。</p><div class="row">'+btn('−','zoom','-10')+'<span class="small count">'+S.graphZoom+'%</span>'+btn('+','zoom','10')+btn('复位','zoom','reset')+'</div></div><div class="graph-scroll"><div class="graph-canvas" style="zoom:'+S.graphZoom+'%;--graph-cols:'+cols+';--bus:'+50/cols+'%;min-width:'+Math.max(0,cols*180+(cols-1)*17)+'px"><button class="graph-node graph-root" data-action="mapNode" data-value="'+esc(n.id)+'">'+esc(n.id===D.root?'洞察树':n.title)+'<span class="graph-growth">'+nodeGrowth(n.id)+'</span></button><div class="graph-connector"></div><div class="graph-nodes">'+kids.map(k=>'<div class="graph-column"><button class="graph-node" data-action="mapNode" data-value="'+esc(k.id)+'">'+esc(k.title)+'<span class="graph-growth">'+nodeGrowth(k.id)+'</span></button>'+children(k.id).filter(x=>x.kind!=='evidence').map(c=>'<button class="graph-node graph-domain" data-action="mapNode" data-value="'+esc(c.id)+'">'+esc(c.title)+'<span class="graph-growth">'+nodeGrowth(c.id)+'</span></button>').join('')+'</div>').join('')+'</div>'+(kids.length?'':empty('当前节点没有子结构。请返回上级或查看证据。'))+'</div></div></section>'}
-function renderMap(){let n=N.get(S.mapNode)||ROOT;let anc=[],a=n;while(a){anc.unshift(a);a=N.get(a.parent)}let ds=descendants(n.id),kids=children(n.id).filter(x=>x.kind!=='evidence'), evidence=ds.filter(x=>x.kind==='evidence');if(n.kind==='evidence')evidence=[n];
- const g=growthStats();S.mapEvidenceN=Math.min(S.mapEvidenceN,Math.max(0,Math.ceil(evidence.length/15)-1));
- return head('知识','技术地图','主干 → 领域 → 分支 → 证据。点击任一节点查看定义、近期生长与证据。', '<div class="grow-controls">'+btn(S.mapCollapsed?'展开洞察树':'折叠洞察树','togglePane','map')+seg('mapMode',[['tree','洞察树'],['graph','结构图谱']])+'</div>')+
- '<div class="growth-banner">'+icon('sprout','sm')+'<strong>近 7 天</strong><span>证据 <b>+'+g.evidence+'</b></span><span>结构 <b>+'+g.structures.length+'</b></span><span class="small">'+shortDate(g.lo)+' – '+shortDate(g.end)+' · 已确认合入</span><span class="spacer"></span>'+howto()+'</div>'+
- '<div class="map-layout '+(S.mapCollapsed?'is-collapsed':'')+'">'+(S.mapCollapsed?'':'<aside class="panel map-tree"><div class="sectionhead" style="padding:0 8px"><h3>洞察树</h3>'+link('全景','mapNode',D.root)+'</div><div class="growth-legend"><div class="row wraprow">'+newMark()+'<span class="small">节点本身</span><span class="growth-delta">+N</span><span class="small">下属新增（近 7 天）</span></div>'+seg('mapGrowth',[['all','全部'],['new','仅看增长']])+'</div>'+treeLine(ROOT)+'</aside>')+'<div>'+ (S.mapMode==='graph'?structureGraph(n):n.id===D.root?structureRoot():'<div class="row wraprow small" style="margin:0 0 12px">'+anc.map((k,i)=>link(i===0?'全景':k.title,'mapNode',k.id)).join(' / ')+'</div><section class="panel node-card"><div class="row between">'+badge(kinds[n.kind]||n.kind,'blue')+nodeGrowth(n.id)+'<span class="small">'+esc(n.status||'')+'</span></div><h2>'+esc(n.title)+'</h2>'+txt(n.summary||D.details[n.id]?.[0]?.text||'')+'<div class="row wraprow sectiongap">'+badge(evidence.length+' 条下属证据','green')+badge(ds.filter(x=>x.kind==='trend').length+' 项下属研究命题')+'</div>'+((D.details[n.id]||[]).length?'<details class="sectiongap"><summary class="small" style="cursor:pointer">查看定义、判断与验证边界</summary>'+(D.details[n.id]||[]).map(x=>'<div class="detail-section"><h3>'+esc(x.title)+'</h3>'+txt(x.text)+'</div>').join('')+'</details>':'')+'</section>'+ (kids.length?'<div class="grid2">'+kids.map(mapCard).join('')+'</div>':'')+'<section class="panel pad sectiongap">'+section('下属已核实证据 · '+evidence.length)+ (evidence.length?evidence.slice().sort((a,b)=>(b.event_date||'').localeCompare(a.event_date||'')).slice(S.mapEvidenceN*15,S.mapEvidenceN*15+15).map(evidenceLine).join('')+pagebar('mapEvidenceN',evidence.length,15):empty('此分支尚无下属直接证据，不代表不存在待核实关联。'))+'</section>'+((n.related||[]).length?'<section class="panel pad sectiongap">'+section('关联节点',badge('导航关联'))+evidenceChips(n.related)+'</section>':'')) +'</div></div>'
-}
+const EMPTY_STAT={ev:[],nodes:new Map(),last:'',domains:new Map()};
+const entStatOf=id=>idx().entStat.get(id)||EMPTY_STAT;
+const nodeEvidence=id=>idx().nodeEv.get(id)||[];
+const structKids=id=>children(id).filter(k=>STRUCT.has(k.kind));
+const pathOf=n=>{let a=[],x=n;while(x){a.unshift(x);x=N.get(x.parent)}return a};
+function crumbs(items){return '<nav class="rf-crumbs" aria-label="当前位置">'+items.map((x,i)=>i===items.length-1?'<span aria-current="page">'+esc(x[0])+'</span>':'<button data-action="'+x[1]+'" data-value="'+esc(x[2]||'')+'">'+esc(x[0])+'</button><span class="sep" aria-hidden="true">/</span>').join('')+'</nav>'}
+function nodeCrumbs(n){return crumbs([['技术地图','navigate','map'],...pathOf(n).filter(x=>x.id!==D.root).map(x=>[abbrev(x.title,30),'mapNode',x.id])])}
+function rfStats(items){return '<div class="rf-stats">'+items.filter(Boolean).map(([v,l])=>'<div><strong>'+v+'</strong><span>'+esc(l)+'</span></div>').join('')+'</div>'}
+function pager(key,total,size){return total>size?pagebar(key,total,size):''}
+function pageSlice(key,list,size){S[key]=Math.min(S[key]||0,Math.max(0,Math.ceil(list.length/size)-1));return list.slice(S[key]*size,S[key]*size+size)}
+function card(title,body,extra=''){return '<section class="rf-card"><div class="rf-h"><h2>'+esc(title)+'</h2>'+extra+'</div>'+body+'</section>'}
+function evRow(n,showDomain=true){const m=(n.metrics||[])[0],d=domain(n);return '<button class="rf-ev" data-action="evidence" data-value="'+esc(n.id)+'"><div class="rf-meta"><span>'+date(n.event_date)+'</span><span aria-hidden="true">·</span><span>'+esc(n.source_type||'原始来源')+'</span>'+(showDomain&&d?'<span class="badge outline">'+esc(d.title)+'</span>':'')+(isNewNode(n.id)?newMark():'')+(n.status!=='已核实'?'<span class="badge orange">'+esc(n.status||'待核实')+'</span>':'')+'</div><h3>'+esc(n.title)+'</h3><p>'+esc(n.summary)+'</p>'+(m?'<div class="rf-kpi"><b>'+esc(m.value)+'</b><span>'+esc(m.label)+'</span></div>':'')+'</button>'}
+function entLink(id,count){const e=E.get(id);return e?'<button class="chip" data-action="entity" data-value="'+esc(id)+'" title="'+esc(types[e.type]||e.type)+'">'+esc(e.name)+(count?' <span class="n">'+count+'</span>':'')+'</button>':''}
+function relRow(r,self){const end=id=>{const e=E.get(id);return id===self?'<b>'+esc(e?.name||id)+'</b>':'<button data-action="entity" data-value="'+esc(id)+'">'+esc(e?.name||id)+'</button>'};return '<div class="rf-rel"><div class="triple">'+end(r.subject)+'<span class="pred">'+esc(relationLabel(r.predicate))+' →</span>'+end(r.object)+(growthStats().relationIds.has(r.id)?newMark():'')+'</div>'+(r.statement?'<p>'+esc(r.statement)+'</p>':'')+(r.boundary?'<p class="rf-bound">边界：'+esc(r.boundary)+'</p>':'')+((r.evidence_ids||[]).length?'<div class="rf-meta">依据 '+(r.evidence_ids||[]).filter(id=>N.has(id)).map(id=>'<button class="linkbtn" data-action="evidence" data-value="'+esc(id)+'">'+esc(abbrev(N.get(id).title,34))+'</button>').join(' ')+'</div>':'')+'</div>'}
 function relationLabel(p){return D.ontology.relation_types[p]?.label||p}
-function renderOntology(){
- const g=growthStats();let e=E.get(S.entity)||D.entities[0];if(!e)return head('知识探索','科研本体','暂无已发布规范实体')+empty('暂无实体');let q=S.entitySearch.toLowerCase();
- let list=D.entities.filter(x=>(S.entityType==='all'||x.type===S.entityType)&&(S.entityGrowth==='all'||g.entityIds.has(x.id)||g.byEntity.has(x.id))&&[x.name,...(x.aliases||[])].join(' ').toLowerCase().includes(q)).sort((a,b)=>Number(g.entityIds.has(b.id))-Number(g.entityIds.has(a.id))||Number(g.byEntity.has(b.id))-Number(g.byEntity.has(a.id))||a.name.localeCompare(b.name));
- S.entityN=Math.min(S.entityN,Math.max(0,Math.ceil(list.length/20)-1));
- let linked=associations(e.id),ev=linked.filter(n=>n.kind==='evidence').sort((a,b)=>(b.event_date||'').localeCompare(a.event_date||'')),rel=D.ontology.relations.filter(r=>r.subject===e.id||r.object===e.id);
- S.relationN=Math.min(S.relationN,Math.max(0,Math.ceil(rel.length/10)-1));let relationView=rel.length?rel.slice().sort((a,b)=>Number(g.relationIds.has(b.id))-Number(g.relationIds.has(a.id))).slice(S.relationN*10,S.relationN*10+10).map(r=>'<div class="relation">'+(g.relationIds.has(r.id)?newMark():'')+'<div class="relation-row"><button class="end" data-action="entity" data-value="'+esc(r.subject)+'">'+esc(E.get(r.subject)?.name||r.subject)+'</button><span class="pred">'+esc(relationLabel(r.predicate))+' →</span><button class="end" data-action="entity" data-value="'+esc(r.object)+'">'+esc(E.get(r.object)?.name||r.object)+'</button></div><p class="small" style="margin-top:9px">'+esc(r.statement)+'</p><div class="callout" style="margin:9px 0">'+esc(r.boundary||'未记录边界')+'</div>'+evidenceChips(r.evidence_ids)+'</div>').join('')+pagebar('relationN',rel.length,10):empty('当前实体暂无已登记的直接语义关系。下方的节点关联不能代替语义关系。');
- return head('知识','科研本体','机构、技术、产品等规范实体，以及它们的证据时间线与有来源的语义关系。','<div class="grow-controls">'+btn(S.ontologyCollapsed?'展开本体导航':'折叠本体导航','togglePane','ontology')+badge(D.entities.length+' 实体 · '+D.ontology.relations.length+' 语义关系','blue')+'</div>')+
- '<div class="growth-banner">'+icon('sprout','sm')+'<strong>近 7 天</strong><span>实体 <b>+'+g.entities+'</b></span><span>语义关系 <b>+'+g.relations+'</b></span><span class="small">'+shortDate(g.lo)+' – '+shortDate(g.end)+' · 已确认合入</span><span class="spacer"></span>'+howto()+'</div>'+
- '<div class="entity-layout '+(S.ontologyCollapsed?'is-collapsed':'')+'">'+(S.ontologyCollapsed?'':'<aside class="panel entity-list"><div class="sectionhead" style="padding:0 6px"><h3>科研本体</h3><span class="small">'+list.length+' 项</span></div><div class="growth-legend"><div class="row wraprow">'+newMark()+'<span class="small">实体本身</span><span class="growth-delta">+N 关系</span></div>'+seg('entityGrowth',[['all','全部'],['new','仅看增长']])+'</div>'+input('entitySearch','搜索实体 / 别名')+'<div style="margin:7px 0 10px">'+select('entityType',[['all','全部实体类型'],...Array.from(new Set(D.entities.map(x=>x.type))).sort().map(x=>[x,types[x]||x])])+'</div>'+list.slice(S.entityN*20,S.entityN*20+20).map(x=>'<button class="entity-item '+(x.id===e.id?'active':'')+'" data-action="entity" data-value="'+esc(x.id)+'"><div class="entity-item-head"><b>'+esc(x.name)+'</b><div class="grow-controls">'+entityGrowth(x.id)+'</div></div><div class="meta">'+esc(types[x.type]||x.type)+(x.aliases?.some(a=>a!==x.name)?' · '+esc(abbrev(x.aliases.filter(a=>a!==x.name).join(' / '),37)):'')+'</div></button>').join('')+(list.length?pagebar('entityN',list.length,20):empty('当前筛选暂无实体'))+'</aside>')+'<section class="panel entity-profile"><div class="row wraprow between">'+badge(types[e.type]||e.type,'blue')+entityGrowth(e.id)+(/-[0-9a-f]{12,}$/.test(e.id)?'':'<span class="meta mono">'+esc(e.id)+'</span>')+'</div><h2 class="entity-name">'+esc(e.name)+'</h2><div class="chips">'+(e.aliases||[]).filter(a=>a!==e.name).map(a=>'<span class="chip">'+esc(a)+'</span>').join('')+'</div><div class="entity-totals"><div><strong>'+ev.length+'</strong><span class="small">关联已核实证据</span></div><div><strong>'+linked.filter(n=>n.kind!=='evidence').length+'</strong><span class="small">关联技术节点</span></div><div><strong>'+rel.length+'</strong><span class="small">直接语义关系</span></div></div>'+tabs('entityTab',[['timeline','证据时间线'],['relations','语义关系 · '+rel.length],['nodes','相关知识节点']])+
- (S.entityTab==='timeline'?'<div class="rail-title">按事件发生日期排序</div>'+(ev.length?'<div class="timeline">'+ev.map(n=>'<div class="timeline-entry"><div class="meta">'+date(n.event_date)+' · '+esc(n.source_type)+(isNewNode(n.id)?' '+newMark():'')+'</div><button data-action="evidence" data-value="'+esc(n.id)+'" style="text-align:left;padding:4px 0;font-weight:650;font-size:14px">'+esc(n.title)+'</button><p class="small clamp">'+esc(n.summary)+'</p>'+link('研读证据','evidence',n.id)+'</div>').join('')+'</div>':empty('当前没有已关联的证据。')):S.entityTab==='relations'?relationView:'<div class="callout">以下为节点与实体的导航关联，未必构成经核实的语义断言。</div>'+linked.filter(n=>n.kind!=='evidence').map(n=>'<div class="evidence-line"><div class="square-icon">⌘</div><div class="flex1"><button data-action="mapNode" data-value="'+esc(n.id)+'">'+esc(n.title)+'</button><div class="meta">'+esc(kinds[n.kind]||n.kind)+'</div></div></div>').join(''))+
- '</section><aside class="entity-rail"><section class="panel">'+section('实体关联',badge('按证据登记'))+'<div class="small">直接语义关系 '+rel.length+' 条 · 不能从共同出现自动推导语义。</div>'+rel.slice(0,3).map(r=>'<div class="evidence-line"><div class="flex1"><div class="meta">'+esc(relationLabel(r.predicate))+'</div><button data-action="entity" data-value="'+esc(r.subject===e.id?r.object:r.subject)+'">'+esc(E.get(r.subject===e.id?r.object:r.subject)?.name)+'</button></div></div>').join('')+(rel.length?'': '<div class="callout" style="margin-top:12px">尚未登记直接关系；保留证据关联供后续核实。</div>')+'</section><section class="panel">'+section('证据检查')+(ev.length?'<div class="mini-title">'+esc(ev[0].title)+'</div><p class="small" style="margin:8px 0">'+esc(abbrev(ev[0].summary,150))+'</p>'+btn('打开证据检查器','evidence',ev[0].id,'primary'):empty('没有关联证据'))+'</section><section class="panel">'+section('本体完整性')+'<div class="kv"><dt>有语义关系的证据</dt><dd>'+D.ontology.health.evidence_with_relations+' / '+EV.length+'</dd></div><div class="kv"><dt>有语义关系的实体</dt><dd>'+D.ontology.health.entities_with_relations+' / '+D.entities.length+'</dd></div><div class="kv"><dt>硬重复校验</dt><dd>'+D.quality.hard_duplicate_issues+'</dd></div></section></aside></div>'
+
+/* 技术地图：目录 → 方向页 → 证据页 */
+const hasGrowth=id=>isNewNode(id)||nodeGrowthCount(id)>0;
+const textHit=(n,q)=>!q||(n.title+' '+(n.summary||'')+' '+(n.tags||[]).join(' ')).toLowerCase().includes(q);
+function dirRows(d,q){const rows=[];const walk=(id,depth)=>{for(const b of structKids(id)){rows.push([b,depth]);walk(b.id,depth+1)}};walk(d.id,0);return rows.filter(([b])=>(!q||textHit(b,q)||textHit(d,q))&&(S.mapGrowth==='all'||hasGrowth(b.id)))}
+function renderMapHome(){
+ const g=growthStats(),q=S.mapQ.trim().toLowerCase();let domainsShown=0,branchesShown=0;
+ const themes=structKids(D.root).map(t=>{
+  const doms=structKids(t.id).map(d=>{
+   const rows=dirRows(d,q),self=(!q||textHit(d,q)||textHit(t,q))&&(S.mapGrowth==='all'||hasGrowth(d.id));
+   if(!rows.length&&!self)return '';domainsShown++;branchesShown+=rows.length;
+   const ev=nodeEvidence(d.id),open=S.dirOpen.has(d.id)||!!q,view=open?rows:rows.slice(0,DIR_LIMIT);
+   return '<article class="rf-domain"><div class="rf-domain-head"><button class="rf-domain-title" data-action="mapNode" data-value="'+esc(d.id)+'">'+esc(d.title)+'</button>'+nodeGrowth(d.id)+'</div><div class="rf-foot">'+countBelow(d.id,'branch')+' 个技术分支 · '+ev.length+' 条证据'+(ev[0]?' · 最近 '+date(ev[0].event_date):'')+'</div><div class="rf-branches">'+view.map(([b,depth])=>'<button class="rf-branch" style="padding-left:'+(depth*16)+'px" data-action="mapNode" data-value="'+esc(b.id)+'"><span class="t">'+(depth?'<span class="indent" aria-hidden="true">└ </span>':'')+esc(b.title)+'</span>'+nodeGrowth(b.id)+'<span class="n" title="证据数">'+nodeEvidence(b.id).length+'</span></button>').join('')+(rows.length>DIR_LIMIT&&!q?'<button class="rf-more" data-action="dirToggle" data-value="'+esc(d.id)+'">'+(open?'收起':'展开全部 '+rows.length+' 个分支')+'</button>':'')+(rows.length?'':'<p class="rf-foot">暂无下属分支，可进入领域查看证据。</p>')+'</div></article>'}).join('');
+  if(!doms)return '';
+  const ev=nodeEvidence(t.id);
+  return '<section class="rf-theme"><div class="rf-theme-head"><button class="rf-theme-title" data-action="mapNode" data-value="'+esc(t.id)+'">'+esc(t.title)+'</button>'+nodeGrowth(t.id)+'<span class="small">'+structKids(t.id).length+' 个领域 · '+countBelow(t.id,'branch')+' 个分支 · '+ev.length+' 条证据</span></div>'+(t.summary?'<p class="rf-theme-lead">'+esc(abbrev(t.summary,160))+'</p>':'')+'<div class="rf-domains">'+doms+'</div></section>'}).join('');
+ return head('知识','技术地图','按「主干 → 领域 → 技术分支」浏览全部技术方向。点进任一方向，查看定义、证据、研究命题与相关实体。')+
+ '<div class="growth-banner">'+icon('sprout','sm')+'<strong>近 7 天</strong><span>证据 <b>+'+g.evidence+'</b></span><span>结构 <b>+'+g.structures.length+'</b></span><span class="small">'+shortDate(g.lo)+' – '+shortDate(g.end)+' · 已确认合入</span><span class="spacer"></span>'+howto()+'</div>'+
+ '<div class="rf-toolbar">'+input('mapQ','筛选技术方向，例如 光互联、KV、后量子')+seg('mapGrowth',[['all','全部方向'],['new','近 7 天有增长']])+'<span class="small">'+(q||S.mapGrowth!=='all'?'匹配 '+domainsShown+' 个领域 · '+branchesShown+' 个分支':D.nodes.filter(n=>n.kind==='theme').length+' 个主干 · '+domains().length+' 个领域 · '+D.nodes.filter(n=>n.kind==='branch').length+' 个分支 · '+EV.length+' 条证据')+'</span></div>'+
+ (themes||empty('没有匹配的技术方向。换个关键词，或切回「全部方向」。'))+
+ (D.pages.structures.length?card('最近的结构演进','<div class="rf-list">'+D.pages.structures.slice(0,4).map(p=>'<button class="rf-mini" data-action="proposal" data-value="'+esc(p.path)+'"><span class="rf-foot">'+date(p.date)+' · '+(p.nodes||[]).length+' 个结构节点</span>'+esc(p.title)+'</button>').join('')+'</div>'):'')
 }
+function subCard(k){const ev=nodeEvidence(k.id),sub=structKids(k.id);return '<button class="rf-subcard" data-action="mapNode" data-value="'+esc(k.id)+'"><div class="rf-subcard-top"><span class="small">'+esc(kinds[k.kind]||k.kind)+'</span>'+nodeGrowth(k.id)+'</div><h3>'+esc(k.title)+'</h3>'+(k.summary?'<p>'+esc(k.summary)+'</p>':'')+'<div class="rf-foot">'+ev.length+' 条证据'+(sub.length?' · '+sub.length+' 个子方向':'')+(ev[0]?' · 最近 '+date(ev[0].event_date):'')+'</div></button>'}
+function locCard(n){const p=N.get(n.parent);if(!p)return '';const sib=structKids(p.id);let view=sib.slice(0,12);if(!view.includes(n))view.push(n);
+ const row=(x,lvl,cur)=>'<button class="lvl'+lvl+(cur?' cur':'')+'" data-action="mapNode" data-value="'+esc(x.id)+'"'+(cur?' aria-current="true"':'')+'><span class="t">'+esc(x.id===D.root?'技术地图全景':x.title)+'</span><span class="n">'+nodeEvidence(x.id).length+'</span></button>';
+ return '<section class="rf-card rf-loc"><div class="rf-h"><h2>所在位置</h2><span class="small">证据数</span></div>'+row(p,0,false)+view.map(x=>row(x,1,x.id===n.id)+(x.id===n.id?structKids(n.id).slice(0,8).map(c=>row(c,2,false)).join(''):'')).join('')+(sib.length>12?'<button class="lvl1 more" data-action="mapNode" data-value="'+esc(p.id)+'">查看全部 '+sib.length+' 个 ›</button>':'')+'</section>'}
+function renderNode(n){
+ const ev=nodeEvidence(n.id),kids=structKids(n.id),props=children(n.id).filter(k=>k.kind==='trend'||k.kind==='question'),ents=new Map(),details=D.details[n.id]||[];
+ for(const x of ev)for(const id of idx().evEnts.get(x.id)||[])ents.set(id,(ents.get(id)||0)+1);
+ const topEnts=[...ents].sort((a,b)=>b[1]-a[1]).slice(0,16);
+ let list=ev;if(S.nodeEvSort==='checked')list=ev.slice().sort((a,b)=>(b.checked_date||'').localeCompare(a.checked_date||''));
+ return nodeCrumbs(n)+'<header class="rf-hero"><div class="row wraprow">'+badge(kinds[n.kind]||n.kind,n.kind==='trend'||n.kind==='question'?'violet':'blue')+nodeGrowth(n.id)+'</div><h1>'+esc(n.title)+'</h1>'+(n.summary?'<p class="lead">'+esc(n.summary)+'</p>':'')+
+ rfStats([[ev.length,'条已核实证据'],kids.length&&[kids.length,'个子方向'],props.length&&[props.length,'项研究命题'],[ents.size,'个相关实体'],[ev[0]?date(ev[0].event_date):'—','最近证据']])+'</header>'+
+ '<div class="rf-layout"><div class="rf-main">'+
+ (kids.length?card('子方向','<div class="rf-sub">'+kids.map(subCard).join('')+'</div>','<span class="small">'+kids.length+' 个</span>'):'')+
+ card('证据',list.length?pageSlice('nodeEvN',list,EV_PAGE).map(x=>evRow(x,n.kind==='theme')).join('')+pager('nodeEvN',list.length,EV_PAGE):empty('这个方向下还没有已核实证据。'),list.length>1?seg('nodeEvSort',[['event','按事件日期'],['checked','按核实日期']]):'')+
+ (props.length?card('研究命题与问题',props.map(p=>'<button class="rf-ev" data-action="mapNode" data-value="'+esc(p.id)+'"><div class="rf-meta">'+badge(kinds[p.kind]||p.kind,'violet')+nodeGrowth(p.id)+'</div><h3>'+esc(p.title)+'</h3>'+(p.summary?'<p>'+esc(p.summary)+'</p>':'')+'</button>').join(''),'<span class="small">研究判断，需以证据检验</span>'):'')+
+ (details.length?card('定义、判断与验证边界',details.map(x=>'<div class="rf-detail"><h3>'+esc(x.title)+'</h3>'+txt(x.text)+'</div>').join('')):'')+
+ '</div><aside class="rf-rail">'+locCard(n)+
+ (topEnts.length?card('相关实体','<div class="chips">'+topEnts.map(([id,c])=>entLink(id,c)).join('')+'</div>','<span class="small">按证据数</span>'):'')+
+ ((n.related||[]).length?card('关联方向',evidenceChips(n.related),badge('导航关联')):'')+
+ '<a class="adv-link" href="'+esc(advancedUrl('#node/'+n.id))+'">在高级视图中打开 '+icon('ext','sm')+'</a></aside></div>'
+}
+function renderEvidence(n){
+ const rels=idx().relByEv.get(n.id)||[],ents=idx().evEnts.get(n.id)||[],p=N.get(n.parent),details=D.details[n.id]||[],d=domain(n),ok=n.status==='已核实';
+ const sibs=p?nodeEvidence(p.id).filter(x=>x.id!==n.id).slice(0,5):[];
+ return nodeCrumbs(n)+'<header class="rf-hero"><div class="row wraprow"><span class="badge '+(ok?'green':'orange')+'"><span class="sdot '+(ok?'ok':'warn')+'"></span>'+esc(n.status||'待核实')+'</span>'+(d?'<span class="badge outline">'+esc(d.title)+'</span>':'')+(isNewNode(n.id)?newMark():'')+'</div><h1>'+esc(n.title)+'</h1>'+
+ rfStats([[date(n.event_date),'事件发生'],[date(n.checked_date),'核实日期'],[esc(n.source_type||'未登记'),'原始资料'],[ents.length,'个规范实体'],[rels.length,'条语义关系']])+
+ '<div class="rf-actions">'+(validUrl(n.source_url)?'<a class="btn primary" href="'+esc(n.source_url)+'" target="_blank" rel="noopener noreferrer">打开原始来源 ↗</a>':'')+'<a class="adv-link" href="'+esc(advancedUrl('#node/'+n.id))+'">原文摘录与机制图 '+icon('ext','sm')+'</a></div></header>'+
+ '<div class="rf-layout"><div class="rf-main">'+card('事实摘要',txt(n.summary))+
+ ((n.metrics||[]).length?card('关键指标','<div class="rf-metrics">'+n.metrics.map(m=>'<div class="rf-metric"><span class="small">'+esc(m.label)+'</span><b>'+esc(m.value)+'</b>'+(m.context?'<span class="rf-foot">'+esc(m.context)+'</span>':'')+'</div>').join('')+'</div>'):'')+
+ details.map(x=>card(x.title,txt(x.text))).join('')+
+ (rels.length?card('这条证据支撑的语义关系',rels.map(r=>relRow(r,null)).join(''),'<span class="small">'+rels.length+' 条</span>'):'')+
+ '</div><aside class="rf-rail">'+
+ (ents.length?card('涉及实体','<div class="rf-entlist">'+ents.map(id=>{const e=E.get(id);return '<button data-action="entity" data-value="'+esc(id)+'"><b>'+esc(e.name)+'</b><span class="small">'+esc(types[e.type]||e.type)+' · '+entStatOf(id).ev.length+' 条证据</span></button>'}).join('')+'</div>'):'')+
+ (p?card('所属技术方向',subCard(p)):'')+
+ (sibs.length?card('同方向其他证据','<div class="rf-list">'+sibs.map(x=>'<button class="rf-mini" data-action="evidence" data-value="'+esc(x.id)+'"><span class="rf-foot">'+date(x.event_date)+'</span>'+esc(x.title)+'</button>').join('')+'</div>'):'')+
+ card('来源',(validUrl(n.source_url)?'<a class="wrap small" href="'+esc(n.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.source_url)+'</a>':'<p class="small">未登记可打开的原始链接。</p>')+((n.additional_sources||[]).length?'<p class="small">另有 '+n.additional_sources.length+' 个独立佐证来源。</p>':''))+
+ '</aside></div>'
+}
+function renderMap(){const v=S.view;if(v?.type==='node'&&N.has(v.id))return renderNode(N.get(v.id));if(v?.type==='evidence'&&N.has(v.id))return renderEvidence(N.get(v.id));return renderMapHome()}
+
+/* 科研本体：实体目录 → 实体页 */
+function renderEntityBrowser(){
+ const g=growthStats(),q=S.entitySearch.trim().toLowerCase(),rc=id=>(idx().relByEnt.get(id)||[]).length;
+ const base=D.entities.filter(x=>(S.entityGrowth==='all'||g.entityIds.has(x.id)||g.byEntity.has(x.id))&&(S.entityDomain==='all'||entStatOf(x.id).domains.has(S.entityDomain))&&(!q||[x.name,...(x.aliases||[])].join(' ').toLowerCase().includes(q)));
+ const tc=new Map();for(const x of base)tc.set(x.type,(tc.get(x.type)||0)+1);
+ if(S.entityType!=='all'&&!tc.has(S.entityType)&&!base.length)S.entityType='all';
+ const list=base.filter(x=>S.entityType==='all'||x.type===S.entityType);
+ const st=x=>entStatOf(x.id);
+ list.sort(S.entSort==='evidence'?(a,b)=>st(b).ev.length-st(a).ev.length||a.name.localeCompare(b.name):S.entSort==='name'?(a,b)=>a.name.localeCompare(b.name):(a,b)=>st(b).last.localeCompare(st(a).last)||st(b).ev.length-st(a).ev.length||a.name.localeCompare(b.name));
+ const chips='<div class="chips rf-typechips">'+[['all','全部',base.length],...[...tc].sort((a,b)=>b[1]-a[1]).map(([t,c])=>[t,types[t]||t,c])].map(([v,l,c])=>'<button class="chip '+(S.entityType===v?'on':'')+'" data-action="set" data-value="entityType|'+esc(v)+'" aria-pressed="'+(S.entityType===v)+'">'+esc(l)+' <span class="n">'+c+'</span></button>').join('')+'</div>';
+ const entCard=x=>{const s=st(x),doms=[...s.domains].sort((a,b)=>b[1]-a[1]).slice(0,2),al=(x.aliases||[]).filter(a=>a!==x.name);return '<button class="rf-ent" data-action="entity" data-value="'+esc(x.id)+'"><div class="rf-subcard-top"><span class="small">'+esc(types[x.type]||x.type)+'</span>'+entityGrowth(x.id)+'</div><h3>'+esc(x.name)+'</h3>'+(al.length?'<p>'+esc(abbrev(al.join(' / '),48))+'</p>':'')+'<div class="rf-foot">'+s.ev.length+' 条证据 · '+rc(x.id)+' 条关系'+(s.last?' · 最近 '+date(s.last):'')+'</div>'+(doms.length?'<div class="rf-tags">'+doms.map(([d])=>'<span>'+esc(N.get(d)?.title||d)+'</span>').join('')+'</div>':'')+'</button>'};
+ return head('知识','科研本体','技术、机构、产品等规范实体。按类型或技术领域筛选，点进实体查看它的证据时间线、语义关系与所在技术方向。','<span class="badge blue">'+D.entities.length+' 实体 · '+D.ontology.relations.length+' 语义关系</span>')+
+ '<div class="growth-banner">'+icon('sprout','sm')+'<strong>近 7 天</strong><span>实体 <b>+'+g.entities+'</b></span><span>语义关系 <b>+'+g.relations+'</b></span><span class="small">'+shortDate(g.lo)+' – '+shortDate(g.end)+' · 已确认合入</span><span class="spacer"></span>'+howto()+'</div>'+
+ '<div class="rf-toolbar">'+input('entitySearch','搜索实体名称或别名')+select('entityDomain',[['all','全部技术领域'],...domains().map(d=>[d.id,d.title])])+seg('entSort',[['recent','最近活跃'],['evidence','证据最多'],['name','名称']])+seg('entityGrowth',[['all','全部'],['new','近 7 天新增']])+'</div>'+chips+
+ (list.length?'<div class="rf-ents">'+pageSlice('entityN',list,ENT_PAGE).map(entCard).join('')+'</div>'+pager('entityN',list.length,ENT_PAGE):empty('没有符合条件的实体。'))
+}
+function renderEntity(e){
+ const s=entStatOf(e.id),gr=growthStats(),rels=(idx().relByEnt.get(e.id)||[]).slice().sort((a,b)=>Number(gr.relationIds.has(b.id))-Number(gr.relationIds.has(a.id)));
+ const nodes=[...s.nodes].map(([id,c])=>[N.get(id),c]).filter(x=>x[0]).sort((a,b)=>b[1]-a[1]);
+ const co=new Map();for(const n of s.ev)for(const id of idx().evEnts.get(n.id)||[])if(id!==e.id)co.set(id,(co.get(id)||0)+1);
+ const coTop=[...co].sort((a,b)=>b[1]-a[1]).slice(0,12),al=(e.aliases||[]).filter(a=>a!==e.name);
+ return crumbs([['科研本体','navigate','ontology'],[types[e.type]||e.type,'entType',e.type],[e.name]])+'<header class="rf-hero"><div class="row wraprow">'+badge(types[e.type]||e.type,'blue')+entityGrowth(e.id)+'</div><h1>'+esc(e.name)+'</h1>'+(al.length?'<div class="chips">'+al.map(a=>'<span class="chip static">'+esc(a)+'</span>').join('')+'</div>':'')+
+ rfStats([[s.ev.length,'条已核实证据'],[rels.length,'条语义关系'],[nodes.length,'个技术方向'],[s.last?date(s.last):'—','最近证据']])+'</header>'+
+ '<div class="rf-layout"><div class="rf-main">'+
+ card('语义关系',rels.length?pageSlice('relationN',rels,8).map(r=>relRow(r,e.id)).join('')+pager('relationN',rels.length,8):empty('尚未登记这个实体的直接语义关系。'),'<span class="small">有原始来源支撑的明确关系</span>')+
+ card('证据时间线',s.ev.length?pageSlice('entEvN',s.ev,EV_PAGE).map(x=>evRow(x)).join('')+pager('entEvN',s.ev.length,EV_PAGE):empty('还没有关联的已核实证据。'),'<span class="small">按事件日期</span>')+
+ '</div><aside class="rf-rail">'+
+ (nodes.length?'<section class="rf-card rf-loc flat"><div class="rf-h"><h2>所在技术方向</h2><span class="small">证据数</span></div>'+nodes.slice(0,10).map(([n,c])=>'<button class="lvl0" data-action="mapNode" data-value="'+esc(n.id)+'"><span class="t">'+esc(n.title)+'</span><span class="n">'+c+'</span></button>').join('')+'</section>':'')+
+ (coTop.length?card('常一起出现','<p class="rf-foot rf-note">同一条证据中共同出现的次数，不代表存在语义关系。</p><div class="chips">'+coTop.map(([id,c])=>entLink(id,c)).join('')+'</div>'):'')+
+ '<a class="adv-link" href="'+esc(advancedUrl('#entity/'+e.id))+'">在高级视图中打开 '+icon('ext','sm')+'</a></aside></div>'
+}
+function renderOntology(){const v=S.view;if(v?.type==='entity'&&E.has(v.id))return renderEntity(E.get(v.id));return renderEntityBrowser()}
 const API='https://api.github.com/repos/genesis-agents/insight-tree';
 const LIVE={radar:null,scheduler:null,collector:null,writer:null,audit:null,loading:false,attempted:false,errors:{},times:{},halt:false,count:0};
 let AUD=new Map(),SRC=[],readTail=Promise.resolve();
@@ -615,20 +819,21 @@ const renderers={daily:renderDaily,period:renderPeriod,research:renderResearch,m
 const advancedRoutes={daily:'#growth',period:'#synthesis',research:'#reviews',map:'#global',ontology:'#ontology',sources:'#sources',ops:'#agents'};
 const advancedLabels={daily:'发布与增长台账',period:'周期研判版本追溯',research:'审核队列与研究反馈',map:'全局交互图谱',ontology:'本体与语义健康',sources:'发现审计与准入记录',ops:'Agent 接入与运行回执'};
 function advancedUrl(hash){return '?advanced=1'+hash}
-function advancedLinks(){const selected=S.page==='map'&&S.mapNode!==D.root?'#node/'+S.mapNode:S.page==='ontology'&&S.entity?'#entity/'+S.entity:'';return '<a class="adv-link" href="'+esc(advancedUrl(advancedRoutes[S.page]))+'" title="在高级视图中打开">'+esc(advancedLabels[S.page])+' '+icon('ext','sm')+'</a>'+(selected?'<a class="adv-link" href="'+esc(advancedUrl(selected))+'" title="在高级视图中打开">当前详情 '+icon('ext','sm')+'</a>':'')}
-function render({scroll=false}={}){renderNav();let p=PAGE.find(x=>x[0]===S.page);$('groupName').textContent=p[2];$('pageName').textContent=p[1];document.title=p[1]+' · 洞察树';$('main').innerHTML=renderers[S.page]()+'<div class="footer-note"><span>洞察树 · 由 Agent 持续生长的公开研究知识库；事实与研究判断分开呈现。</span><span>'+D.nodes.length+' 个节点 · '+D.entities.length+' 个实体 · '+D.ontology.relations.length+' 条关系</span></div>';const h=$('main').querySelector('.pagehead .head-right');if(h)h.insertAdjacentHTML('afterbegin',advancedLinks());if(scroll)window.scrollTo({top:0,behavior:'instant'})}
+function advancedLinks(){const selected=S.view?(S.view.type==='entity'?'#entity/':'#node/')+S.view.id:'';return '<a class="adv-link" href="'+esc(advancedUrl(advancedRoutes[S.page]))+'" title="在高级视图中打开">'+esc(advancedLabels[S.page])+' '+icon('ext','sm')+'</a>'+(selected?'<a class="adv-link" href="'+esc(advancedUrl(selected))+'" title="在高级视图中打开">当前详情 '+icon('ext','sm')+'</a>':'')}
+function render({scroll=false}={}){renderNav();let p=PAGE.find(x=>x[0]===S.page);$('groupName').textContent=p[2];$('pageName').textContent=p[1];const vt=S.view?(S.view.type==='entity'?E.get(S.view.id)?.name:N.get(S.view.id)?.title):'';document.title=(vt||p[1])+' · 洞察树';$('main').innerHTML=renderers[S.page]()+'<div class="footer-note"><span>洞察树 · 由 Agent 持续生长的公开研究知识库；事实与研究判断分开呈现。</span><span>'+D.nodes.length+' 个节点 · '+D.entities.length+' 个实体 · '+D.ontology.relations.length+' 条关系</span></div>';const h=$('main').querySelector('.pagehead .head-right');if(h)h.insertAdjacentHTML('afterbegin',advancedLinks());if(scroll)window.scrollTo({top:0,behavior:'instant'})}
 function validUrl(s){try{return ['https:','http:'].includes(new URL(s).protocol)}catch{return false}}
 function drawer(title,content){$('overlay').hidden=false;$('drawer').className='drawer';$('drawer').innerHTML='<div class="drawerbar"><b>'+esc(title)+'</b><button class="close" data-action="close" aria-label="关闭">×</button></div><div class="drawerbody">'+content+'</div>';document.body.style.overflow='hidden';$('drawer').scrollTop=0;$('drawer').setAttribute('aria-label',title);$('drawer').querySelector('.close')?.focus({preventScroll:true})}
 let lastFocus=null;document.addEventListener('focusin',ev=>{if(!ev.target.closest('#overlay'))lastFocus=ev.target});
 function closeOverlay(){const was=!$('overlay').hidden;$('overlay').hidden=true;document.body.style.overflow='';if(was&&lastFocus?.isConnected)lastFocus.focus({preventScroll:true})}
-function showEvidence(id){let n=N.get(id);if(!n)return;drawer('证据详情','<div class="row wraprow">'+(n.kind==='evidence'?'<span class="badge '+(n.status==='已核实'?'green':'orange')+'"><span class="sdot '+(n.status==='已核实'?'ok':'warn')+'"></span>'+esc(n.status||'待核实')+'</span>':badge(kinds[n.kind],'blue'))+'<span class="badge outline">'+esc(domain(n)?.title||theme(n)?.title||'技术知识')+'</span>'+(isNewNode(n.id)?'<span class="badge blue"><span class="sdot new"></span>新增</span>':'')+'<span class="spacer"></span><a class="adv-link" href="'+esc(advancedUrl('#node/'+id))+'">原文摘录与机制图 '+icon('ext','sm')+'</a></div><h2>'+esc(n.title)+'</h2><div class="kv"><dt>事件发生日期</dt><dd>'+date(n.event_date)+'</dd></div><div class="kv"><dt>证据核实日期</dt><dd>'+date(n.checked_date)+'</dd></div><div class="kv"><dt>原始资料类型</dt><dd>'+esc(n.source_type||'未登记')+'</dd></div><div class="detail-section"><h3>事实摘要</h3>'+txt(n.summary)+'</div>'+(n.metrics?.length?'<div class="detail-section"><h3>技术数据</h3><div class="grid2">'+n.metrics.map(m=>'<div class="panel pad"><div class="small">'+esc(m.label)+'</div><h3 style="margin:5px 0">'+esc(m.value)+'</h3><div class="meta">'+esc(m.context)+'</div></div>').join('')+'</div></div>':'')+(D.details[n.id]||[]).map(x=>'<div class="detail-section"><h3>'+esc(x.title)+'</h3>'+txt(x.text)+'</div>').join('')+'<div class="detail-section"><h3>规范实体</h3><div class="chips">'+entityIds(n).map(id=>E.has(id)?chip(E.get(id).name,'entity',id):'').join('')+'</div></div><div class="detail-section"><h3>原始资料</h3>'+(validUrl(n.source_url)?'<a class="wrap" href="'+esc(n.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.source_url)+' ↗</a><p class="small">仅主动点击才会在浏览器中打开原始来源。</p>':'<p class="small">未登记可打开的原始链接。</p>')+'</div>'+btn('查看所属技术分支','mapNode',n.parent||D.root,'primary'))}
 function showSearch(){ $('overlay').hidden=false;$('drawer').className='search-modal';$('drawer').innerHTML='<div class="drawerbar"><b>全库搜索</b><button class="close" data-action="close" aria-label="关闭">×</button></div><div class="drawerbody"><input class="filter" type="search" id="globalSearch" placeholder="例如 KVDN、AI4S、Cloudflare…" aria-label="全库搜索"><div id="searchResults" style="margin-top:13px"></div></div>';document.body.style.overflow='hidden';searchResults('');$('globalSearch').focus()}
 function searchResults(q){q=q.trim().toLowerCase();let rows=q?[...D.entities.filter(e=>[e.name,...e.aliases].join(' ').toLowerCase().includes(q)).map(e=>[e.name,types[e.type]||e.type,'entity',e.id]),...D.nodes.filter(n=>(n.title+' '+(n.tags||[]).join(' ')).toLowerCase().includes(q)).map(n=>[n.title,kinds[n.kind],n.kind==='evidence'?'evidence':'mapNode',n.id])].slice(0,30):[['KV Distribution Network','概念','entity','tech-kvdn'],...children(D.root).map(n=>[n.title,kinds[n.kind],'mapNode',n.id])];$('searchResults').innerHTML=(q?'':'<div class="rail-title">快捷入口</div>')+(rows.length?rows.map(([title,kind,act,id])=>'<button class="search-result" data-action="'+act+'" data-value="'+esc(id)+'">'+badge(kind,'blue')+'<div class="flex1"><b>'+esc(title)+'</b></div><span class="small">›</span></button>').join(''):empty('没有匹配项'))}
-function setPage(page,scroll=true,keepHash=false){if(!renderers[page])return;S.page=page;closeOverlay();$('side').classList.remove('open');if(!keepHash&&location.hash.slice(1)!==page)history.replaceState(null,'','#'+page);render({scroll});if(page==='sources'||page==='ops')loadLive(false)}
-function setValue(key,val){if(!(key in S))return;S[key]=val;if(key==='reportTab')S.reportN=0;if(['entitySearch','entityType','entityGrowth'].includes(key))S.entityN=0;if(key==='mapGrowth')S.treePages={};if(key.startsWith('daily'))S.dailyN=0;if(['topicFilter','topicSearch','researchMode'].includes(key))S.researchN=0;if(['sourceGroup','sourceSearch','sourceStatus','sourceTab'].includes(key)){S.sourceN=0;S.source=null}render()}
+function setPage(page,scroll=true,keepHash=false){if(!renderers[page])return;S.page=page;closeOverlay();$('side').classList.remove('open');if(!keepHash&&location.hash.slice(1)!==page){S.view=null;history.pushState(null,'','#'+page)}render({scroll});if(page==='sources'||page==='ops')loadLive(false)}
+function setValue(key,val){if(!(key in S))return;S[key]=val;if(key==='reportTab')S.reportN=0;if(['entitySearch','entityType','entityGrowth','entityDomain','entSort'].includes(key))S.entityN=0;if(key==='nodeEvSort')S.nodeEvN=0;if(key.startsWith('daily'))S.dailyN=0;if(['topicFilter','topicSearch','researchMode'].includes(key))S.researchN=0;if(['sourceGroup','sourceSearch','sourceStatus','sourceTab'].includes(key)){S.sourceN=0;S.source=null}render()}
 function act(action,value){
  switch(action){
- case 'navigate':setPage(value);break;
+ case 'navigate':S.view=null;go('#'+value);break;
+ case 'dirToggle':if(S.dirOpen.has(value))S.dirOpen.delete(value);else S.dirOpen.add(value);render();break;
+ case 'entType':S.entityType=value;S.entityN=0;go('#ontology');break;
  case 'refreshLive':loadLive(true);break;
  case 'loadAudit':loadAudit();break;
  case 'set':{const i=value.indexOf('|');setValue(value.slice(0,i),value.slice(i+1));break}
@@ -636,16 +841,12 @@ function act(action,value){
  case 'report':S.report=Number(value);S.reportTab='overview';S.reportN=0;render({scroll:true});break;
  case 'openInsight':{const [idx,tab,item]=value.split('|');if(!D.pages.syntheses[Number(idx)]||!['overview','trends','topics','clues'].includes(tab))break;S.report=Number(idx);S.reportTab=tab;S.reportN=item?Math.floor(Number(item)/10):0;setPage('period',true);if(item!=='')requestAnimationFrame(()=>document.getElementById('report-item-'+Number(item))?.scrollIntoView({block:'start'}));break}
  case 'toggleNav':S.navCollapsed=!S.navCollapsed;storageSet('insight-ui-nav-collapsed',S.navCollapsed?'1':'0');renderNav();break;
- case 'togglePane':if(value==='map')S.mapCollapsed=!S.mapCollapsed;else if(value==='ontology')S.ontologyCollapsed=!S.ontologyCollapsed;render();break;
- case 'treePage':{const [id,page]=value.split('|');if(N.has(id)){S.treePages[id]=Math.max(0,Number(page));render()}break}
- case 'evidence':showEvidence(value);break;
+ case 'evidence':if(N.has(value))go('#node/'+value);break;
  case 'topic':S.researchMode='topics';S.topic=value;S.topicFilter='all';S.topicSearch='';S.researchN=Math.floor(D.ontology.review_queue.findIndex(x=>x.id===value)/10);setPage('research');break;
  case 'selectTopic':S.topic=value;render();break;
  case 'selectTask':S.task=value;render();break;
- case 'mapNode':if(!N.has(value))break;S.mapNode=value;S.mapEvidenceN=0;expandTo(value);setPage('map',S.page!=='map');history.replaceState(null,'','#node/'+value);break;
- case 'zoom':S.graphZoom=value==='reset'?100:Math.max(60,Math.min(180,S.graphZoom+Number(value)));render();break;
- case 'toggleTree':if(S.expanded.has(value))S.expanded.delete(value);else S.expanded.add(value);render();break;
- case 'entity':if(!E.has(value))break;S.entity=value;S.entityTab='timeline';S.relationN=0;if(S.page!=='ontology'){S.entitySearch='';S.entityType='all';S.entityGrowth='all';S.entityN=0}setPage('ontology',S.page!=='ontology');history.replaceState(null,'','#entity/'+value);break;
+ case 'mapNode':if(N.has(value))go(value===D.root?'#map':'#node/'+value);break;
+ case 'entity':if(E.has(value))go('#entity/'+value);break;
  case 'sourceGroup':S.sourceGroup=value;S.sourceTab='inventory';S.sourceN=0;S.source=null;render();break;
  case 'source':S.source=value;render();break;
  case 'proposal':{let p=D.pages.structures.find(x=>x.path===value);if(p)drawer('结构演进提案',badge('历史记录','blue')+'<h2>'+esc(p.title)+'</h2><p class="small">'+date(p.date)+'</p>'+(p.nodes||[]).map(n=>'<div class="detail-section"><h3>'+esc(N.get(n.id)?.title||n.title||n.id)+'</h3>'+txt(n.definition||n.reason||n.summary||'')+ (N.has(n.id)?link('定位知识节点','mapNode',n.id):'')+'</div>').join('')+'<details><summary>保存的完整提案</summary><pre>'+esc(JSON.stringify(p,null,2))+'</pre></details>');break}
@@ -659,8 +860,20 @@ function act(action,value){
 document.addEventListener('click',ev=>{if(ev.target===$('overlay')){closeOverlay();return}let el=ev.target.closest('[data-action]');if(el&&!el.disabled)act(el.dataset.action,el.dataset.value||'')});
 document.addEventListener('input',ev=>{let el=ev.target;if(el.id==='globalSearch'){searchResults(el.value);return}if(el.dataset.input&&el.tagName==='INPUT'){let key=el.dataset.input,value=el.value,pos=el.selectionStart;setValue(key,value);let fresh=document.querySelector('[data-input="'+key+'"]');if(fresh){fresh.focus();try{fresh.setSelectionRange(pos,pos)}catch{}}}});
 document.addEventListener('change',ev=>{let el=ev.target;if(el.dataset.input&&el.tagName==='SELECT')setValue(el.dataset.input,el.value)});
-document.addEventListener('keydown',ev=>{if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==='k'){ev.preventDefault();showSearch()}if(ev.key==='Escape')closeOverlay();if(ev.key==='Enter'&&ev.target.matches('[data-action][tabindex]'))act(ev.target.dataset.action,ev.target.dataset.value||'')});
-function applyHash(){const hash=location.hash.slice(1),[route,id]=hash.split('/');if(route==='node'&&N.has(id)){S.mapNode=id;expandTo(id);setPage('map',false,true);if(N.get(id).kind==='evidence')showEvidence(id);return}if(route==='entity'&&E.has(id)){S.entity=id;setPage('ontology',false,true);return}if(route==='global'){S.mapMode='graph';setPage('map',false,true);return}if(route==='ontology'&&id){location.replace(advancedUrl('#'+hash));return}const aliases={growth:'daily',synthesis:'period',reviews:'research',agents:'ops'};setPage(renderers[route]?route:(aliases[route]||'daily'),false,true)}
+document.addEventListener('keydown',ev=>{if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==='k'){ev.preventDefault();showSearch()}if(ev.key==='Escape')closeOverlay();if(ev.key==='['&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey&&!(ev.target.closest&&ev.target.closest('input,textarea,select,[contenteditable]'))){act('toggleNav','')}if(ev.key==='Enter'&&ev.target.matches('[data-action][tabindex]'))act(ev.target.dataset.action,ev.target.dataset.value||'')});
+const SCROLL=new Map();let curHash='',viaLink=false;
+function go(hash){viaLink=true;if(location.hash===hash)applyHash();else location.hash=hash}
+function applyHash(){const hash=location.hash.slice(1),[route,id]=hash.split('/');const y=viaLink?0:(SCROLL.get(location.hash)||0);viaLink=false;
+ if(hash!==curHash.slice(1)){S.nodeEvN=0;S.entEvN=0;S.relationN=0}
+ S.view=null;
+ if(route==='node'&&N.has(id)){if(id!==D.root)S.view={type:N.get(id).kind==='evidence'?'evidence':'node',id};setPage('map',false,true)}
+ else if(route==='entity'&&E.has(id)){S.view={type:'entity',id};setPage('ontology',false,true)}
+ else if(route==='global'){location.replace(advancedUrl('#global'));return}
+ else if(route==='ontology'&&id){location.replace(advancedUrl('#'+hash));return}
+ else{const aliases={growth:'daily',synthesis:'period',reviews:'research',agents:'ops'};setPage(renderers[route]?route:(aliases[route]||'daily'),false,true)}
+ window.scrollTo({top:y,behavior:'instant'});curHash=location.hash}
+window.addEventListener('scroll',()=>{if(curHash)SCROLL.set(curHash,scrollY)},{passive:true});
+window.addEventListener('resize',()=>renderNav());
 window.addEventListener('hashchange',applyHash);
 applyTheme();applyHash();
 }
