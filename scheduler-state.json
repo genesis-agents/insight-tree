@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-25T10:00",
+    "owner": "scheduled-discovery-20261225-1000",
+    "role": "discovery",
+    "started_at": "2026-12-25T15:03:48.805573Z",
+    "deadline": "2026-12-25T15:13:48.805573Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -14,10 +23,11 @@
       ]
     },
     "2026-12-25": {
-      "reserved": 60,
+      "reserved": 80,
       "slots": [
         "2026-12-25T00:28",
-        "2026-12-25T07:50"
+        "2026-12-25T07:50",
+        "2026-12-25T10:00"
       ],
       "maintenance_reservations": [
         {
@@ -33,7 +43,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T12:52:19Z",
+  "updated_at": "2026-12-25T15:03:48.805573Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
