@@ -554,6 +554,41 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .sj-scope summary{cursor:pointer}
 .sj-scope .sj-block{margin-top:12px}
 @media(max-width:760px){.sj-grid{grid-template-columns:minmax(0,1fr)}.sj-item{padding:16px}.sj-picker select.filter{min-width:0;width:100%}.sj-picker{width:100%}}
+/* 阶段全景 */
+.sc-card{padding:14px 18px}
+.sc-panel+.sc-panel{border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+.sc-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:4px 0 2px}
+.sc-name{font-size:var(--fs-md)}.sc-name.judg{color:var(--accent)}.sc-name.ok{color:var(--ok)}.sc-name.risk{color:var(--risk)}
+.sc-count{margin-left:auto}
+.sc-panel svg{display:block;width:100%;height:auto}
+.sc-band{fill:transparent}.sc-band.alt{fill:var(--surface-2)}
+.sc-phase{font-size:12px;fill:var(--dim)}.sc-phase.on{fill:var(--ink);font-weight:700}
+.sc-curve{fill:none;stroke-width:3;stroke-linecap:round}.sc-curve.judg{stroke:var(--accent)}.sc-curve.ok{stroke:var(--ok)}.sc-curve.risk{stroke:var(--risk)}
+.sc-pt{cursor:pointer}.sc-pt circle{stroke:var(--surface);stroke-width:2.5}.sc-pt text{font-size:11px;font-weight:700;fill:#fff;pointer-events:none}
+.sc-pt.judg circle,.sc-num.judg{fill:var(--accent);background:var(--accent)}
+.sc-pt.ring circle,.sc-num.ring{fill:var(--violet,#7c5cc4);background:var(--violet,#7c5cc4)}
+.sc-pt.warn circle,.sc-num.warn{fill:var(--warn,#c27a12);background:var(--warn,#c27a12)}
+.sc-pt:hover circle,.sc-pt:focus-visible circle{stroke:var(--ink)}.sc-pt:focus{outline:none}
+.sc-prev{fill:none;stroke:var(--dim);stroke-width:2;stroke-dasharray:3 2}
+.sc-move{fill:none;stroke:var(--dim);stroke-width:1.5;stroke-dasharray:4 3}.sc-arrowhead{fill:var(--dim)}
+.sc-legend{list-style:none;margin:12px 0 4px;padding:10px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:6px 18px}
+.sc-legend button{display:grid;grid-template-columns:auto 1fr;gap:0 8px;text-align:left;width:100%;padding:4px 0;color:var(--ink)}
+.sc-legend button:hover .sc-lt{color:var(--accent)}
+.sc-lt{font-size:var(--fs-sm);font-weight:600}.sc-ls{grid-column:2;font-size:var(--fs-xs);color:var(--muted)}.sc-ls em{font-style:normal;color:var(--dim)}
+.sc-num{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:50%;color:#fff;font-size:11px;font-weight:700;padding:0 4px}
+.sc-wait{margin-top:10px}
+.sj-stagechips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.sj-stagechip{font-size:var(--fs-xs);padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2)}
+.sj-stagechip b{color:var(--ink)}
+.sq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sq-cell{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;background:var(--surface-2);min-height:110px}
+.sq-cell.hi{background:var(--accent-soft);border-color:var(--accent-line)}
+.sq-name{font-weight:700;color:var(--ink);margin-bottom:2px}
+.sq-items{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.sq-items button{display:flex;gap:8px;align-items:center;text-align:left;font-size:var(--fs-sm);color:var(--ink);padding:2px 0}
+.sq-items button:hover{color:var(--accent)}
+@media(max-width:760px){.sq-grid{grid-template-columns:minmax(0,1fr)}.sc-legend{grid-template-columns:minmax(0,1fr)}}
+.rt-focus{display:block;margin-top:4px;color:var(--ink-2);line-height:1.5}.rt-focus b{color:var(--ink);font-weight:600}.rt-gap{display:block;margin-top:4px;color:var(--warn,#c27a12)}.rt-warn{margin:10px 0 4px;font-size:var(--fs-sm);line-height:1.7}
 @media(max-width:1180px){.rf-layout{grid-template-columns:minmax(0,1fr)}.rf-rail{position:static;max-height:none;overflow:visible}}
 @media(max-width:680px){.rf-hero{padding:18px 16px}.rf-hero h1{font-size:var(--fs-xl)}.rf-card{padding:16px}.rf-stats{gap:10px 22px}.rf-toolbar .filter,.rf-toolbar select.filter{flex:1 1 100%;min-width:0}.rf-domains,.rf-sub,.rf-ents{grid-template-columns:minmax(0,1fr)}.side-collapse{display:none}}
 </style></head>
@@ -724,7 +759,7 @@ function evidenceStrip(t,r,s){
 function judgmentCard(t,tab,i,r){
  const s=itemStrength(t),[,label,,dot]=SYN_KIND[tab],ev=s.evs.slice().sort((a,b)=>(b.event_date||'').localeCompare(a.event_date||''));
  return '<article class="sj-item" id="report-item-'+tab+'-'+i+'"><div class="sj-item-top"><span class="sj-type"><span class="sdot '+dot+'"></span>'+label+'</span>'+badge(t.change||'待审视',t.change==='待验证'?'orange':t.change==='减弱'?'':'violet')+(t.priority?'<span class="badge '+(t.priority==='高'?'blue':'')+'">优先级 '+esc(t.priority)+'</span>':'')+'</div>'+
- '<h3>'+esc(t.headline||t.title)+'</h3>'+(t.headline&&t.headline!==t.title?'<p class="sj-sub">'+esc(t.title)+'</p>':'')+strengthRow(s)+evidenceStrip(t,r,s)+
+ '<h3>'+(SJ_NUM.get(t)?'<span class="sc-num '+dot+'">'+SJ_NUM.get(t)+'</span> ':'')+esc(t.headline||t.title)+'</h3>'+(t.headline&&t.headline!==t.title?'<p class="sj-sub">'+esc(t.title)+'</p>':'')+((t.stages||[]).length?'<div class="sj-stagechips">'+t.stages.map(st=>'<span class="sj-stagechip" title="依据：'+esc(st.basis)+'">'+esc(st.curve)+' · <b>'+esc(st.phase)+'</b>'+(st.previous&&st.previous!==st.phase?'（上期 '+esc(st.previous)+'）':'')+'</span>').join('')+'</div>':'')+strengthRow(s)+evidenceStrip(t,r,s)+
  '<div class="sj-body"><div class="sj-block"><h4>判断</h4>'+txt(t.assessment)+'</div>'+(t.implication?'<div class="sj-block"><h4>意味着什么</h4>'+txt(t.implication)+'</div>':'')+(t.signals?'<div class="sj-block"><h4>观察信号</h4>'+txt(t.signals)+'</div>':'')+
  '<div class="sj-grid"><div class="sj-block sj-next"><h4>下一步验证</h4>'+txt(t.next_check)+'</div><div class="sj-block sj-bound"><h4>边界与未证实部分</h4>'+txt(t.boundary)+((t.counter_evidence_ids||[]).length?'<div class="sj-counter">反证：'+evidenceChips(t.counter_evidence_ids)+'</div>':'')+'</div></div></div>'+
  '<details class="sj-ev"><summary>支撑证据 '+ev.length+' 条'+(s.domains.length?' · '+s.domains.map(d=>esc(N.get(d)?.title||d)).join('、'):'')+'</summary>'+ev.map(n=>'<button class="rf-mini" data-action="evidence" data-value="'+esc(n.id)+'"><span class="rf-foot">'+date(n.event_date)+' · '+esc(domain(n)?.title||'')+'</span>'+esc(n.title)+'</button>').join('')+'</details>'+
@@ -736,10 +771,45 @@ function topicMatrix(r){
  const cell=(s,d)=>{const c=s.evs.filter(n=>domain(n)?.id===d.id).length;return '<td class="'+(c?'on':'')+'" style="--a:'+Math.min(1,c/3)+'">'+(c||'')+'</td>'};
  return card('大颗粒机会 × 技术领域','<div class="sj-matrix-wrap"><table class="sj-matrix"><thead><tr><th></th>'+cols.map(d=>'<th><button data-action="mapNode" data-value="'+esc(d.id)+'">'+esc(d.title)+'</button></th>').join('')+'</tr></thead><tbody>'+rows.map(([t,s],i)=>'<tr><th><button data-action="openInsight" data-value="'+S.report+'|topics|'+i+'">'+esc(t.headline||t.title)+'</button></th>'+cols.map(d=>cell(s,d)).join('')+'</tr>').join('')+'</tbody></table></div><p class="rf-foot rf-note" style="margin-top:8px">格内数字为该机会在各领域引用的已核实证据数；跨越的领域越多，越需要系统级研究。计数不代表置信度。</p>','<span class="small">看机会横跨哪些领域</span>')
 }
+/* 阶段曲线：报告按 SYNTHESIS.md v2 为每项声明所处曲线与阶段（附依据与证据），页面只做定位呈现，不推断阶段 */
+const STAGE_CURVES=[
+ ['技术成熟','技术本身走到哪一步：从原理到规模部署','judg',['原理探索','原型验证','现场试验','商用导入','规模部署'],[.1,.3,.5,.7,.9],t=>.12+.76/(1+Math.exp(-9*(t-.5)))],
+ ['产业落地','产业链是否形成闭环：生态、试点到规模复制','ok',['生态组建','试点项目','早期商用','规模复制','成熟分化'],[.1,.3,.5,.7,.9],t=>.1+.7/(1+Math.exp(-8*(t-.6)))],
+ ['市场预期','关注与预期所处位置（期望曲线），只依据报告引用的公开证据判断','risk',['萌芽','期望升温','预期顶峰','回调低谷','理性爬坡','稳定成熟'],[.06,.17,.27,.47,.7,.92],t=>.14+.74*Math.exp(-(((t-.27)/.11)**2))+.42/(1+Math.exp(-11*(t-.66)))]
+];
+let SJ_NUM=new Map();
+function stageNumbers(r){
+ const rows=[];for(const tab of ['trends','topics','clues'])(r[SYN_KIND[tab][0]]||[]).forEach((t,i)=>rows.push({t,tab,i,s:itemStrength(t)}));
+ rows.sort((a,b)=>(PRIO[b.t.priority]||0)-(PRIO[a.t.priority]||0)||['trends','topics','clues'].indexOf(a.tab)-['trends','topics','clues'].indexOf(b.tab)||b.s.score-a.s.score);
+ const num=new Map();rows.forEach((x,k)=>num.set(x.t,k+1));return {rows,num}
+}
+function stageOf(t,curve){return (t.stages||[]).find(s=>s.curve===curve)}
+function curvePanel([name,desc,tone,phases,ts,f],rows,num){
+ const W=900,H=176,L=36,Rr=16,T=14,B=40,X=t=>L+t*(W-L-Rr),Y=v=>T+(1-v)*(H-T-B);
+ let d='';for(let k=0;k<=120;k++){const t=k/120;d+=(k?'L':'M')+X(t).toFixed(1)+' '+Y(f(t)).toFixed(1)}
+ const placed=rows.map(x=>[x,stageOf(x.t,name)]).filter(([,s])=>s&&phases.includes(s.phase));
+ const slot=new Map(),marks=placed.map(([x,s])=>{const p=phases.indexOf(s.phase),k=slot.get(p)||0;slot.set(p,k+1);const t=ts[p]+(k%2?1:-1)*Math.ceil(k/2)*.028;return {x,s,t}});
+ const bands=phases.map((p,i)=>{const a=i?(ts[i-1]+ts[i])/2:0,b=i<phases.length-1?(ts[i]+ts[i+1])/2:1;return '<rect class="sc-band'+(i%2?' alt':'')+'" x="'+X(a).toFixed(1)+'" y="'+T+'" width="'+(X(b)-X(a)).toFixed(1)+'" height="'+(H-T-B)+'"/><text class="sc-phase'+(slot.has(i)?' on':'')+'" x="'+X(ts[i]).toFixed(1)+'" y="'+(H-B+18)+'" text-anchor="middle">'+esc(p)+'</text>'}).join('');
+ const moves=marks.filter(m=>m.s.previous&&phases.includes(m.s.previous)&&m.s.previous!==m.s.phase).map(m=>{const t0=ts[phases.indexOf(m.s.previous)];return '<circle class="sc-prev" cx="'+X(t0).toFixed(1)+'" cy="'+Y(f(t0)).toFixed(1)+'" r="7"><title>上期：'+esc(m.s.previous)+'</title></circle><path class="sc-move" d="M'+X(t0).toFixed(1)+' '+Y(f(t0)).toFixed(1)+' L'+X(m.t).toFixed(1)+' '+Y(f(m.t)).toFixed(1)+'" marker-end="url(#scArrow)"/>'}).join('');
+ const dots=marks.map(m=>{const cx=X(m.t).toFixed(1),cy=Y(f(m.t)).toFixed(1),n=num.get(m.x.t);return '<g class="sc-pt '+SYN_KIND[m.x.tab][3]+'" data-action="openInsight" data-value="'+S.report+'|'+m.x.tab+'|'+m.x.i+'" tabindex="0" role="button" aria-label="'+esc(n+' '+(m.x.t.headline||m.x.t.title)+' · '+name+' · '+m.s.phase)+'"><title>'+esc(n+'. '+(m.x.t.headline||m.x.t.title)+'\n'+name+' · '+m.s.phase+(m.s.previous&&m.s.previous!==m.s.phase?'（上期 '+m.s.previous+'）':'')+'\n依据：'+m.s.basis)+'</title><circle cx="'+cx+'" cy="'+cy+'" r="11"/><text x="'+cx+'" y="'+(+cy+4)+'" text-anchor="middle">'+n+'</text></g>'}).join('');
+ return '<div class="sc-panel"><div class="sc-head"><b class="sc-name '+tone+'">'+name+'</b><span class="small">'+esc(desc)+'</span><span class="small sc-count">'+marks.length+' 项</span></div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(name)+'曲线与各项所处阶段">'+bands+'<path class="sc-curve '+tone+'" d="'+d+'"/>'+moves+dots+'</svg></div>'
+}
+function stageLandscape(r){
+ const {rows,num}=stageNumbers(r),staged=rows.filter(x=>(x.t.stages||[]).length);
+ const legend=staged.length?'<ol class="sc-legend">'+staged.map(x=>'<li><button data-action="openInsight" data-value="'+S.report+'|'+x.tab+'|'+x.i+'"><span class="sc-num '+SYN_KIND[x.tab][3]+'">'+num.get(x.t)+'</span><span class="sc-lt">'+esc(x.t.headline||x.t.title)+'</span><span class="sc-ls">'+x.t.stages.map(s=>esc(s.curve+' · '+s.phase)+(s.previous&&s.previous!==s.phase?' <em>← '+esc(s.previous)+'</em>':'')).join('　')+'</span></button></li>').join('')+'</ol>':'';
+ const note=staged.length?'<p class="rf-foot rf-note">位置由周期报告逐项声明并附依据与证据，属于研究判断；曲线形状是示意，不表示数值。空心圈为上期位置。</p>':'<div class="callout sc-wait">本报告为 v1 契约，没有逐项声明所处阶段，因此曲线上暂无定位点——页面不会替报告推断阶段。自 2026-12-26 起的周期报告按 SYNTHESIS.md v2 为每项标注曲线、阶段、依据与证据后，点会出现在这里，并显示与上期相比的移动。</div>';
+ return '<section class="sj-section sc-wrap" id="sj-stages"><div class="sj-section-head"><h2>阶段全景</h2><span class="small">每个判断在技术成熟、产业落地、市场预期三条曲线上处于什么阶段</span></div><div class="rf-card sc-card"><svg width="0" height="0" style="position:absolute"><defs><marker id="scArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="sc-arrowhead"/></marker></defs></svg>'+STAGE_CURVES.map(c=>curvePanel(c,rows,num)).join('')+legend+note+'</div>'+stageQuadrant(rows,num)+'</section>'
+}
+function stageQuadrant(rows,num){
+ const pts=rows.map(x=>{const s=stageOf(x.t,'技术成熟')||stageOf(x.t,'产业落地');if(!s||!x.t.priority)return null;const c=STAGE_CURVES.find(c=>c[0]===s.curve),i=c[3].indexOf(s.phase);return i<0?null:{x,late:i>=2,high:x.t.priority==='高'}}).filter(Boolean);
+ if(!pts.length)return '';
+ const Q=[['前瞻布局',true,false,'影响大、仍处早期：投入研究储备与验证路线'],['落地攻坚',true,true,'影响大、已进入试验/商用：盯指标与规模化障碍'],['观察储备',false,false,'早期信号：低成本跟踪，等待确认信号'],['跟踪确认',false,true,'已在落地但影响有限：定期复核即可']];
+ return card('优先级 × 成熟度','<div class="sq-grid">'+Q.map(([name,high,late,desc])=>{const got=pts.filter(p=>p.high===high&&p.late===late);return '<div class="sq-cell'+(high?' hi':'')+'"><div class="sq-name">'+name+' <span class="muted">'+got.length+'</span></div><div class="small">'+desc+'</div><div class="sq-items">'+got.map(p=>'<button data-action="openInsight" data-value="'+S.report+'|'+p.x.tab+'|'+p.x.i+'"><span class="sc-num '+SYN_KIND[p.x.tab][3]+'">'+num.get(p.x.t)+'</span>'+esc(p.x.t.headline||p.x.t.title)+'</button>').join('')+'</div></div>'}).join('')+'</div><p class="rf-foot rf-note" style="margin-top:8px">纵轴为报告给出的优先级（高 / 中低），横轴按技术成熟（缺省用产业落地）阶段划分：原型验证及之前为早期，现场试验及之后为落地。</p>','<span class="small">该投入研究还是盯落地</span>')
+}
 function renderPeriod(){
  const reports=D.pages.syntheses,r=reports[S.report];
  if(!r)return head('洞察','趋势研判','尚无已发布的周期研判报告。')+empty('暂无周期报告');
- const ranked=rankedItems(r),top=ranked.slice(0,3),cited=new Set(['key_trends','major_topics','clues'].flatMap(k=>(r[k]||[]).flatMap(t=>t.evidence_ids||[]))),doms=new Set([...cited].map(id=>domain(N.get(id)||{})?.id).filter(Boolean));
+ SJ_NUM=stageNumbers(r).num;const ranked=rankedItems(r),top=ranked.slice(0,3),cited=new Set(['key_trends','major_topics','clues'].flatMap(k=>(r[k]||[]).flatMap(t=>t.evidence_ids||[]))),doms=new Set([...cited].map(id=>domain(N.get(id)||{})?.id).filter(Boolean));
  const v2=['key_trends','major_topics','clues'].some(k=>(r[k]||[]).some(t=>t.priority));
  const picker='<label class="sj-picker"><span class="small">报告</span><select class="filter" data-input="report" aria-label="选择周期报告">'+reports.map((x,i)=>'<option value="'+i+'" '+(i===S.report?'selected':'')+'>'+esc((CADENCE[x.cadence]||x.cadence)+' · '+x.period_start+' 至 '+x.period_end)+'</option>').join('')+'</select></label>';
  const section=tab=>{const [key,label,def]=SYN_KIND[tab],rows=(r[key]||[]).map((t,i)=>[t,i]).sort((a,b)=>(PRIO[b[0].priority]||0)-(PRIO[a[0].priority]||0)||itemStrength(b[0]).score-itemStrength(a[0]).score);
@@ -747,20 +817,32 @@ function renderPeriod(){
  return head('洞察','趋势研判','把周期报告的研究判断按重要性排好：先看结论和重点，再看证据强度、边界与下一步验证。',picker)+
  '<header class="rf-hero"><div class="row wraprow">'+badge(CADENCE[r.cadence]||r.cadence,'blue')+'<span class="badge violet" title="研究判断是对已核实证据的归纳，未经人工审核升级为正式趋势"><span class="sdot judg"></span>研究判断</span><span class="small">'+date(r.period_start)+' 至 '+date(r.period_end)+' · 审视 '+date(r.review_date)+'</span></div><h1>'+esc(r.title)+'</h1><p class="lead">'+esc(str(r.summary))+'</p>'+
  rfStats([[(r.key_trends||[]).length,'关键趋势'],[(r.major_topics||[]).length,'大颗粒机会'],[(r.clues||[]).length,'重点线索'],[cited.size,'条引用证据'],[doms.size,'个覆盖领域'],[r.stats?.period_events??'—','个报告期内事件']])+
- '<nav class="sj-jump" aria-label="跳转">'+['trends','topics','clues'].map(tab=>'<button data-action="jump" data-value="sj-'+tab+'">'+SYN_KIND[tab][1]+' · '+(r[SYN_KIND[tab][0]]||[]).length+'</button>').join('')+'</nav></header>'+
+ '<nav class="sj-jump" aria-label="跳转">'+'<button data-action="jump" data-value="sj-stages">阶段全景</button>'+['trends','topics','clues'].map(tab=>'<button data-action="jump" data-value="sj-'+tab+'">'+SYN_KIND[tab][1]+' · '+(r[SYN_KIND[tab][0]]||[]).length+'</button>').join('')+'</nav></header>'+
  (top.length?'<section class="sj-focus"><div class="sj-section-head"><h2>本期重点</h2><span class="small">'+(v2?'按报告给出的优先级，其次按证据覆盖排序':'按证据覆盖排序：独立事件、覆盖领域、涉及机构；不代表置信度')+'</span></div><div class="sj-focus-grid">'+top.map((x,k)=>'<button class="sj-focus-card" data-action="openInsight" data-value="'+S.report+'|'+x.tab+'|'+x.i+'"><div class="sj-rank">'+(k+1)+'</div><div class="sj-focus-body"><div class="sj-item-top"><span class="sj-type"><span class="sdot '+SYN_KIND[x.tab][3]+'"></span>'+SYN_KIND[x.tab][1]+'</span>'+(x.t.priority?'<span class="badge '+(x.t.priority==='高'?'blue':'')+'">优先级 '+esc(x.t.priority)+'</span>':'')+'</div><h3>'+esc(x.t.headline||x.t.title)+'</h3><p>'+esc(abbrev(str(x.t.implication||x.t.assessment),120))+'</p>'+strengthRow(x.s)+'</div></button>').join('')+'</div></section>':'')+
- topicMatrix(r)+section('trends')+section('topics')+section('clues')+
+ stageLandscape(r)+topicMatrix(r)+section('trends')+section('topics')+section('clues')+
  '<details class="rf-card sj-scope"><summary><b>报告口径</b><span class="small"> · 覆盖范围、与上期比较、基线</span></summary><div class="sj-block"><h4>覆盖范围</h4>'+txt(r.coverage)+'</div><div class="sj-block"><h4>与上期比较</h4>'+txt(r.comparison)+'</div><p class="rf-foot">版本 '+esc(r.version)+' · 基线 '+esc((r.base_sha||'').slice(0,7))+' · 报告只做研究归纳，正式趋势升级需独立人工审核。</p></details>'
 }
 function targetName(id){return N.get(id)?.title||E.get(id)?.name||(R.has(id)?(E.get(R.get(id).subject)?.name||R.get(id).subject)+' · '+(D.ontology.relation_types[R.get(id).predicate]?.label||R.get(id).predicate)+' · '+(E.get(R.get(id).object)?.name||R.get(id).object):id)}
+function topicFocus(t){
+ const evs=(t.candidate_evidence||[]).map(c=>N.get(c.id)).filter(Boolean).sort((a,b)=>(b.event_date||'').localeCompare(a.event_date||'')),orgs=new Map();
+ for(const n of evs)for(const id of idx().evEnts.get(n.id)||[]){const e=E.get(id);if(e?.type==='organization')orgs.set(id,(orgs.get(id)||0)+1)}
+ return {evs,orgs:[...orgs].sort((a,b)=>b[1]-a[1]).map(([id])=>E.get(id))}
+}
+function focusLine(t){const f=topicFocus(t);if(!f.evs.length)return '<span class="meta rt-gap">没有直接证据，范围尚未落到具体事件</span>';
+ return '<span class="meta rt-focus">'+(f.orgs.length?'<b>'+esc(f.orgs.slice(0,4).map(e=>e.name).join('、'))+(f.orgs.length>4?' 等 '+f.orgs.length+' 家':'')+'</b> · ':'')+'最新：'+esc(abbrev(f.evs[0].title,40))+'（'+esc(shortDate(f.evs[0].event_date))+'）</span>'}
+function topicScope(t){const f=topicFocus(t);
+ return '<div class="callout rt-warn"><b>这是研究方向，不是命题。</b>标题只说明范围；能被证实或推翻的命题要写清「谁 · 在什么指标上 · 到何时 · 达到什么阈值」。下面是现有证据实际覆盖到的具体对象。</div>'+
+ (f.orgs.length?'<div class="detail-section"><h3>证据里实际出现的机构 · '+f.orgs.length+'</h3><div class="chips">'+f.orgs.slice(0,12).map(e=>'<button class="chip" data-action="entity" data-value="'+esc(e.id)+'">'+esc(e.name)+'</button>').join('')+'</div></div>':'')+
+ (f.evs.length?'<div class="detail-section"><h3>具体事件时间线</h3>'+f.evs.slice(0,6).map(n=>'<button class="rf-mini" data-action="evidence" data-value="'+esc(n.id)+'"><span class="rf-foot">'+date(n.event_date)+'</span>'+esc(n.title)+'</button>').join('')+(f.evs.length>6?'<p class="small">另有 '+(f.evs.length-6)+' 条，见候选证据。</p>':'')+'</div>':'')
+}
 function renderResearch(){
  const topics=D.ontology.review_queue, tasks=D.ontology.research.tasks, review=topics.filter(t=>t.state==='review_existing').length,gap=topics.filter(t=>t.state==='research_gap').length;
  const search=S.topicSearch.toLowerCase();let rows=(S.researchMode==='topics'?topics.filter(t=>S.topicFilter==='all'||t.state===S.topicFilter):tasks).filter(t=>(t.title||targetName(t.target_id)||'').toLowerCase().includes(search)||(t.reason||'').toLowerCase().includes(search));
  S.researchN=Math.min(S.researchN,Math.max(0,Math.ceil(rows.length/10)-1));
  let selected= S.researchMode==='topics'?(rows.find(t=>t.id===S.topic)||rows[0]||topics[0]):(rows.find(t=>t.id===S.task)||rows[0]||tasks[0]);
  const actual=rows.slice(S.researchN*10,S.researchN*10+10);
- return head('洞察','研究议题','尚未成立的趋势命题、证据缺口与验证任务，按关联证据量排序跟进。')+
- '<div class="topic-summary"><div class="panel"><strong>'+topics.length+'</strong><div><b>研究命题</b><span class="small">现有趋势审视队列</span></div></div><div class="panel"><strong style="color:var(--blue)">'+review+'</strong><div><b>待证据审核</b><span class="small">存在关联证据</span></div></div><div class="panel"><strong style="color:var(--orange)">'+gap+'</strong><div><b>研究缺口</b><span class="small">无直接证据关联</span></div></div><div class="panel"><strong>'+tasks.length+'</strong><div><b>研究任务记录</b><span class="small">独立任务台账</span></div></div></div><div class="research-layout"><section class="panel"><div class="tablehead">'+tabs('researchMode',[['topics','趋势命题 · '+topics.length],['tasks','研究任务 · '+tasks.length]])+'<div class="row">'+input('topicSearch','搜索议题 / 验证问题')+(S.researchMode==='topics'?'<div style="min-width:150px">'+select('topicFilter',[['all','全部状态'],['review_existing','待证据审核'],['research_gap','研究缺口']])+'</div>':'')+'</div></div><div class="tablewrap"><table><thead><tr>'+(S.researchMode==='topics'?'<th>研究议题</th><th>关联证据</th><th>研究状态</th>':'<th>验证任务</th><th>优先级</th><th>引用记录</th>')+'</tr></thead><tbody>'+actual.map(t=>S.researchMode==='topics'?'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTopic" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(t.title)+'</div><span class="meta">'+esc(domain(N.get(t.id))?.title||'跨领域')+'</span></td><td class="count">'+t.related_verified_events+'</td><td>'+badge(t.state==='review_existing'?'待证据审核':'研究缺口',t.state==='review_existing'?'blue':'orange')+'</td></tr>':'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTask" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(targetName(t.target_id))+'</div><span class="meta">'+esc(taskTypes[t.kind]||t.kind)+'</span></td><td class="count">'+esc(t.priority)+'</td><td>'+t.referenced_ids.length+'</td></tr>').join('')+'</tbody></table></div>'+(rows.length?'':empty('未找到匹配记录'))+pagebar('researchN',rows.length,10)+'</section><aside class="panel inspector"><div class="rail-title">'+(S.researchMode==='topics'?'议题详情':'任务详情')+'</div>'+ (S.researchMode==='topics'?badge(selected.state==='review_existing'?'待证据审核':'研究缺口',selected.state==='review_existing'?'blue':'orange')+'<h2>'+esc(selected.title)+'</h2>'+txt(N.get(selected.id)?.summary||'当前为研究命题，尚未构成正式趋势。')+'<div class="detail-section"><h3>候选证据 · '+selected.candidate_evidence.length+'</h3><p class="small">候选证据仅与议题相关，尚未经审核认定为支撑。</p>'+selected.candidate_evidence.slice(0,5).map(c=>evidenceLine(N.get(c.id))).join('')+(selected.candidate_evidence.length?'':empty('暂无直接候选证据'))+'</div><div class="detail-section"><h3>验证切口</h3>'+((D.details[selected.id]||[]).filter(x=>/验证|问题|边界/.test(x.title)).slice(0,2).map(x=>'<div class="mini-label">'+esc(x.title)+'</div>'+txt(x.text)).join('')||'<p class="small">具体判据需在原始证据基础上定义，当前未记录。</p>')+'</div>'+btn('定位到技术地图','mapNode',selected.id,'primary'):badge(taskTypes[selected.kind]||selected.kind,'blue')+'<h2>'+esc(targetName(selected.target_id))+'</h2><p class="small">优先级 '+esc(selected.priority)+' · 台账无完成状态字段</p><div class="detail-section"><h3>任务原因</h3>'+txt(selected.reason)+'</div><div class="detail-section"><h3>参考记录</h3>'+selected.referenced_ids.map(id=>N.has(id)?evidenceLine(N.get(id)):'<p class="small wrap">'+esc(targetName(id))+'</p>').join('')+'</div>')+'</aside></div>'
+ return head('洞察','研究议题','每个研究方向实际覆盖了哪些机构和事件、还缺什么证据、要做哪些验证任务。')+
+ '<div class="topic-summary"><div class="panel"><strong>'+topics.length+'</strong><div><b>研究方向</b><span class="small">尚未写成可证伪命题</span></div></div><div class="panel"><strong style="color:var(--blue)">'+review+'</strong><div><b>待证据审核</b><span class="small">存在关联证据</span></div></div><div class="panel"><strong style="color:var(--orange)">'+gap+'</strong><div><b>研究缺口</b><span class="small">无直接证据关联</span></div></div><div class="panel"><strong>'+tasks.length+'</strong><div><b>研究任务记录</b><span class="small">独立任务台账</span></div></div></div><div class="research-layout"><section class="panel"><div class="tablehead">'+tabs('researchMode',[['topics','研究方向 · '+topics.length],['tasks','研究任务 · '+tasks.length]])+'<div class="row">'+input('topicSearch','搜索议题 / 验证问题')+(S.researchMode==='topics'?'<div style="min-width:150px">'+select('topicFilter',[['all','全部状态'],['review_existing','待证据审核'],['research_gap','研究缺口']])+'</div>':'')+'</div></div><div class="tablewrap"><table><thead><tr>'+(S.researchMode==='topics'?'<th>研究方向与具体所指</th><th>关联证据</th><th>研究状态</th>':'<th>验证任务</th><th>优先级</th><th>引用记录</th>')+'</tr></thead><tbody>'+actual.map(t=>S.researchMode==='topics'?'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTopic" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(t.title)+' <span class="meta">'+esc(domain(N.get(t.id))?.title||'跨领域')+'</span></div>'+focusLine(t)+'</td><td class="count">'+t.related_verified_events+'</td><td>'+badge(t.state==='review_existing'?'待证据审核':'研究缺口',t.state==='review_existing'?'blue':'orange')+'</td></tr>':'<tr class="click '+(selected.id===t.id?'selected':'')+'" tabindex="0" data-action="selectTask" data-value="'+esc(t.id)+'"><td><div class="strong">'+esc(targetName(t.target_id))+'</div><span class="meta">'+esc(taskTypes[t.kind]||t.kind)+'</span></td><td class="count">'+esc(t.priority)+'</td><td>'+t.referenced_ids.length+'</td></tr>').join('')+'</tbody></table></div>'+(rows.length?'':empty('未找到匹配记录'))+pagebar('researchN',rows.length,10)+'</section><aside class="panel inspector"><div class="rail-title">'+(S.researchMode==='topics'?'议题详情':'任务详情')+'</div>'+ (S.researchMode==='topics'?badge(selected.state==='review_existing'?'待证据审核':'研究缺口',selected.state==='review_existing'?'blue':'orange')+'<h2>'+esc(selected.title)+'</h2>'+txt(N.get(selected.id)?.summary||'当前为研究方向，尚未构成正式趋势。')+topicScope(selected)+'<div class="detail-section"><h3>候选证据 · '+selected.candidate_evidence.length+'</h3><p class="small">候选证据仅与议题相关，尚未经审核认定为支撑。</p>'+selected.candidate_evidence.slice(0,5).map(c=>evidenceLine(N.get(c.id))).join('')+(selected.candidate_evidence.length?'':empty('暂无直接候选证据'))+'</div><div class="detail-section"><h3>验证切口</h3>'+((D.details[selected.id]||[]).filter(x=>/验证|问题|边界/.test(x.title)).slice(0,2).map(x=>'<div class="mini-label">'+esc(x.title)+'</div>'+txt(x.text)).join('')||'<p class="small">具体判据需在原始证据基础上定义，当前未记录。</p>')+'</div>'+btn('定位到技术地图','mapNode',selected.id,'primary'):badge(taskTypes[selected.kind]||selected.kind,'blue')+'<h2>'+esc(targetName(selected.target_id))+'</h2><p class="small">优先级 '+esc(selected.priority)+' · 台账无完成状态字段</p><div class="detail-section"><h3>任务原因</h3>'+txt(selected.reason)+'</div><div class="detail-section"><h3>参考记录</h3>'+selected.referenced_ids.map(id=>N.has(id)?evidenceLine(N.get(id)):'<p class="small wrap">'+esc(targetName(id))+'</p>').join('')+'</div>')+'</aside></div>'
 }
 const DIR_LIMIT=12,ENT_PAGE=24,EV_PAGE=10,STRUCT=new Set(['root','theme','domain','branch']);
 let indexCache=null;

@@ -17,7 +17,11 @@ CHANGES={'新兴','增强','减弱','延续','待验证'}
 FIELDS={'version','agent','cadence','period_start','period_end','review_date','base_sha','title','coverage','comparison','summary','stats',*SECTIONS}
 ITEM={'title','change','assessment','boundary','next_check','evidence_ids','counter_evidence_ids','related_ids'}
 # Contract v2 (required for reports reviewed on/after V2_FROM): reader-facing priority and implications.
-ITEM_V2=ITEM|{'priority','headline','implication','signals'}
+ITEM_V2=ITEM|{'priority','headline','implication','signals','stages'}
+STAGE_CURVES={'技术成熟':('原理探索','原型验证','现场试验','商用导入','规模部署'),
+              '产业落地':('生态组建','试点项目','早期商用','规模复制','成熟分化'),
+              '市场预期':('萌芽','期望升温','预期顶峰','回调低谷','理性爬坡','稳定成熟')}
+STAGE={'curve','phase','previous','basis','evidence_ids'}
 PRIORITIES={'高':3,'中':2,'低':1}
 V2_FROM=date(2026,12,26)
 MAX_HIGH=2
@@ -97,6 +101,17 @@ def validate(reg,report,base_sha,path):
                 require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
                 require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
                 highs+=item['priority']=='高'
+                stages=item['stages']
+                require(isinstance(stages,list) and 1<=len(stages)<=3,'Each item must place itself on one to three stage curves')
+                require(len({s.get('curve') for s in stages if isinstance(s,dict)})==len(stages),'Stage curves must be distinct')
+                for st in stages:
+                    require(isinstance(st,dict) and set(st)==STAGE and st['curve'] in STAGE_CURVES,'Invalid stage placement')
+                    phases=STAGE_CURVES[st['curve']]
+                    require(st['phase'] in phases and (st['previous']=='' or st['previous'] in phases),'Unknown stage phase')
+                    text_field(st,'basis')
+                    ids=st['evidence_ids']
+                    require(isinstance(ids,list) and ids and len(ids)==len(set(ids)) and set(ids)<=set(item['evidence_ids']),
+                            'Stage placement must cite its own supporting evidence')
             for f in ('title','assessment','boundary','next_check'):text_field(item,f)
             title=normalized(item['title'])
             require(title and title not in names,'Duplicate synthesis title');names.add(title)
