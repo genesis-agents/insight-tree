@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "indicators": [
+    {
+      "id": "switch-asic-capacity",
+      "name": "以太网交换芯片单芯片容量",
+      "unit": "Tb/s",
+      "definition": "商用以太网交换 ASIC 单芯片总交换带宽，按厂商发布或量产公告口径。",
+      "anchor": "n-scaleout",
+      "comparability": "同一厂商各代可直接比较；跨厂商需注意是否同为单片、同为量产。",
+      "watch": [
+        {
+          "name": "Broadcom 新闻",
+          "url": "https://www.broadcom.com/company/news"
+        },
+        {
+          "name": "NVIDIA 新闻",
+          "url": "https://nvidianews.nvidia.com/"
+        }
+      ]
+    },
+    {
+      "id": "ethernet-max-rate",
+      "name": "IEEE 802.3 标准最高 MAC 速率",
+      "unit": "Tb/s",
+      "definition": "IEEE SA 批准的 802.3 修订中最高 MAC 数据速率，按批准日期计。",
+      "anchor": "n-scaleout",
+      "comparability": "标准规定值，代际可直接比较；批准日期不等于商用日期。",
+      "watch": [
+        {
+          "name": "IEEE 802.3 工作组",
+          "url": "https://www.ieee802.org/3/"
+        },
+        {
+          "name": "IEEE SA 标准",
+          "url": "https://standards.ieee.org/"
+        }
+      ]
+    },
+    {
+      "id": "scaleup-lane-rate",
+      "name": "超节点互联单通道速率",
+      "unit": "Gb/s",
+      "definition": "超节点（scale-up）开放互联规范或产品的单通道/单 lane 速率。",
+      "anchor": "n-scaleup",
+      "comparability": "规范标称值与产品实测不可混用；按 basis 区分。",
+      "watch": [
+        {
+          "name": "UALink 联盟",
+          "url": "https://ualinkconsortium.org/"
+        },
+        {
+          "name": "UEC 联盟",
+          "url": "https://ultraethernet.org/"
+        }
+      ]
+    },
+    {
+      "id": "scaleup-domain-size",
+      "name": "超节点单域加速器数量",
+      "unit": "个加速器",
+      "definition": "单个 scale-up 互联域内可直接内存语义互联的加速器数量上限或部署值。",
+      "anchor": "n-scaleup",
+      "comparability": "规范上限与实际部署规模需按 basis 区分。",
+      "watch": [
+        {
+          "name": "UALink 联盟",
+          "url": "https://ualinkconsortium.org/"
+        },
+        {
+          "name": "NVIDIA 新闻",
+          "url": "https://nvidianews.nvidia.com/"
+        }
+      ]
+    },
+    {
+      "id": "accelerator-scaleout-bandwidth",
+      "name": "每加速器 scale-out 网络带宽",
+      "unit": "Tb/s",
+      "definition": "公有云或系统厂商公布的每 GPU/加速器横向扩展网络带宽。",
+      "anchor": "n-scaleout",
+      "comparability": "按每加速器归一；整机或整柜带宽不计入。",
+      "watch": [
+        {
+          "name": "AWS EFA",
+          "url": "https://aws.amazon.com/hpc/efa/"
+        },
+        {
+          "name": "Google Cloud 博客",
+          "url": "https://cloud.google.com/blog/"
+        }
+      ]
+    },
+    {
+      "id": "coherent-wave-rate",
+      "name": "相干光单波速率",
+      "unit": "Gb/s",
+      "definition": "相干光模块或线路系统单波长净速率（部署或产品规格）。",
+      "anchor": "o-coherent",
+      "comparability": "模块规格与线路部署需按 basis 区分；取所列最高单波速率。",
+      "watch": [
+        {
+          "name": "OIF",
+          "url": "https://www.oiforum.com/"
+        },
+        {
+          "name": "Ciena 新闻",
+          "url": "https://www.ciena.com/about/newsroom"
+        }
+      ]
+    },
+    {
+      "id": "optical-link-capacity",
+      "name": "单条长途/DCI 光链路容量",
+      "unit": "Tb/s",
+      "definition": "运营商公开的单条长途或数据中心互联光链路设计或开通容量。",
+      "anchor": "o-dci",
+      "comparability": "设计容量与已开通容量不同；不代表实时吞吐。",
+      "watch": [
+        {
+          "name": "Nokia 新闻",
+          "url": "https://www.nokia.com/newsroom/"
+        },
+        {
+          "name": "Ciena 新闻",
+          "url": "https://www.ciena.com/about/newsroom"
+        }
+      ]
+    },
+    {
+      "id": "ai-fiber-route-miles",
+      "name": "面向 AI 的新建长途光纤路由里程",
+      "unit": "路由英里",
+      "definition": "运营商宣布或已开通、明确面向 AI 数据中心的新建长途光纤路由里程。",
+      "anchor": "o-dci",
+      "comparability": "宣布计划与已投入服务必须按 basis 区分；按公司分列，不跨公司加总。",
+      "watch": [
+        {
+          "name": "Zayo 新闻",
+          "url": "https://www.zayo.com/newsroom/"
+        },
+        {
+          "name": "Lumen 新闻",
+          "url": "https://news.lumen.com/"
+        }
+      ]
+    },
+    {
+      "id": "us-midband-spectrum",
+      "name": "美国新释放中频段频谱",
+      "unit": "MHz",
+      "definition": "FCC 命令或拍卖确定的新增中频段（1–7 GHz）商用频谱带宽。",
+      "anchor": "w-spectrum",
+      "comparability": "监管文件口径，按命令通过日期计。",
+      "watch": [
+        {
+          "name": "FCC 拍卖",
+          "url": "https://www.fcc.gov/auctions"
+        },
+        {
+          "name": "FCC 文件",
+          "url": "https://docs.fcc.gov/"
+        }
+      ]
+    },
+    {
+      "id": "radio-bandwidth",
+      "name": "基站射频瞬时/载波带宽",
+      "unit": "MHz",
+      "definition": "基站射频单元瞬时带宽或单载波带宽（商用产品或外场试验）。",
+      "anchor": "w-mimo",
+      "comparability": "瞬时带宽与载波带宽是不同口径，subject 中注明。",
+      "watch": [
+        {
+          "name": "Ericsson 新闻",
+          "url": "https://www.ericsson.com/en/newsroom"
+        },
+        {
+          "name": "Nokia 新闻",
+          "url": "https://www.nokia.com/newsroom/"
+        }
+      ]
+    },
+    {
+      "id": "ai-ran-spectral-gain",
+      "name": "AI-RAN 频谱效率增益",
+      "unit": "%",
+      "definition": "运营商商用网或外场试验中 AI 方法相对传统算法的频谱效率提升。",
+      "anchor": "w-ai-ran",
+      "comparability": "均为单站/试验口径，非全网；不与吞吐提升混用。",
+      "watch": [
+        {
+          "name": "AI-RAN Alliance",
+          "url": "https://ai-ran.org/"
+        },
+        {
+          "name": "T-Mobile 新闻",
+          "url": "https://www.t-mobile.com/news"
+        }
+      ]
+    },
+    {
+      "id": "accelerator-dc-revenue",
+      "name": "加速器厂商数据中心季度营收",
+      "unit": "十亿美元",
+      "definition": "GPU/加速器厂商财报披露的数据中心业务季度营收。",
+      "anchor": "ai-compute-memory",
+      "comparability": "财报口径，按财季结束日期计；各公司分部定义不同，不跨公司加总。",
+      "watch": [
+        {
+          "name": "NVIDIA 投资者关系",
+          "url": "https://investor.nvidia.com/"
+        },
+        {
+          "name": "AMD 投资者关系",
+          "url": "https://ir.amd.com/"
+        }
+      ]
+    },
+    {
+      "id": "accelerator-shipments",
+      "name": "AI 加速器出货量",
+      "unit": "万片",
+      "definition": "厂商或其正式文件披露的 AI 加速器出货数量。",
+      "anchor": "ai-compute-memory",
+      "comparability": "多数厂商不披露出货量；只收厂商或监管文件原文数字，不收分析师估算。",
+      "watch": [
+        {
+          "name": "NVIDIA 投资者关系",
+          "url": "https://investor.nvidia.com/"
+        },
+        {
+          "name": "SEC EDGAR",
+          "url": "https://www.sec.gov/edgar/search/"
+        }
+      ]
+    },
+    {
+      "id": "open-model-params",
+      "name": "开放权重大模型总参数量",
+      "unit": "十亿参数",
+      "definition": "主流开放权重模型官方模型卡或技术报告公布的总参数量（MoE 记总参数，subject 注明激活参数）。",
+      "anchor": "ai-operator-compiler",
+      "comparability": "以官方模型卡为准；不同架构（稠密/MoE）需在 subject 注明。",
+      "watch": [
+        {
+          "name": "Hugging Face 模型库",
+          "url": "https://huggingface.co/models"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/"
+        }
+      ]
+    },
+    {
+      "id": "dc-flexible-load",
+      "name": "数据中心可调负载签约容量",
+      "unit": "GW",
+      "definition": "数据中心运营者与电网签约的需求响应/可调负载容量。",
+      "anchor": "ai-grid-workload-orchestration",
+      "comparability": "签约容量非实测削峰；按公司分列。",
+      "watch": [
+        {
+          "name": "Google 博客",
+          "url": "https://blog.google/"
+        },
+        {
+          "name": "EPRI DCFlex",
+          "url": "https://msites.epri.com/dcflex"
+        }
+      ]
+    }
+  ]
+}

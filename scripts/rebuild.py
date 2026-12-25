@@ -6,6 +6,7 @@ import json, re
 from dedup import audit, resolve
 from research import build as build_research, guard_feedback
 from trend_guard import validate_trend_claims
+from trend_engine import build as build_trends
 from enrichment import validate as validate_enrichment, queue as enrichment_queue, guard_intake, load_historical
 from ontology import build as build_ontology, gaps as ontology_gaps, guard_ci as ontology_guard, health as ontology_health, review_queue as ontology_review_queue
 ROOT=Path(__file__).resolve().parents[1]
@@ -83,6 +84,7 @@ def rebuild():
     registry['ontology']['health']=ontology_health(registry)
     registry['ontology']['review_queue']=ontology_review_queue(registry)
     registry['ontology']['research']=build_research(ROOT,registry)
+    registry['trends']=build_trends(ROOT,rows)
     (ROOT/'registry.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     children={}
     for n in rows:children.setdefault(n['parent'],[]).append(n)
@@ -114,9 +116,9 @@ def rebuild():
         add=json.loads(p.read_text(encoding='utf-8'));target=by_path.get(add.get('report'))
         if not target:continue
         for it in add.get('items',[]):
-            rows=target.get(it['section'],[])
-            if 0<=it['index']<len(rows) and rows[it['index']]['title']==it['title']:
-                rows[it['index']].update(priority=it['priority'],stages=it['stages'])
+            items=target.get(it['section'],[])
+            if 0<=it['index']<len(items) and items[it['index']]['title']==it['title']:
+                items[it['index']].update(priority=it['priority'],stages=it['stages'])
         target['stage_addendum']={'path':str(p.relative_to(ROOT)),'review_date':add['review_date'],'method':add['method'],'count':len(add.get('items',[]))}
     pages={'publications':json.loads((ROOT/'scripts'/'publication-history.json').read_text(encoding='utf-8')),'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),

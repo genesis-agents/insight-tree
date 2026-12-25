@@ -43,5 +43,8 @@ daily/manual 必须记录四条路径（不能调用时如实记 blocked），�
 `python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD` 输出真实日志样本覆盖、未覆盖（含未曾实际打开的种子域）、历史桶、处置计数及仍未有后续结案候选。首次空日志是零覆盖，不产生虚假历史。单次 pilot 必须用非 MOFN 样本核实全链，并保留实际不能关闭的缺口；MOFN 仅为历史回归测试案例，不是主搜索词。
 
 
+## 指标补查（TRENDS.md）
+每次 discovery 从 registry `trends.indicators` 中覆盖状态为 `未覆盖` 或 `单时点` 的指标里轮换挑选，按其 `watch` 信源实际打开查找原文数值（含历史代际），先作为普通证据入库，再纯追加观测映射；查无结果也记入 discovery run，不制造数值。
+
 ## 动态信源独立审核
 遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。

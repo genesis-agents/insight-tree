@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "agent": "trend-pipeline",
+  "review_date": "2026-12-25",
+  "items": [
+    {
+      "indicator": "switch-asic-capacity",
+      "evidence_id": "e-33e145d5b538ea9f109a1d33",
+      "metric_label": "单芯片交换容量",
+      "value": 102.4,
+      "subject": "Broadcom Tomahawk 6（量产）",
+      "basis": "厂商规格"
+    },
+    {
+      "indicator": "ethernet-max-rate",
+      "evidence_id": "e-9435a4fd45d1b8afd6a14acf",
+      "metric_label": "速率范围",
+      "value": 1.6,
+      "subject": "IEEE 802.3dj-2026",
+      "basis": "标准规定"
+    },
+    {
+      "indicator": "scaleup-lane-rate",
+      "evidence_id": "e-8bff4427c697046b8f0d201b",
+      "metric_label": "每通道连接速率",
+      "value": 200,
+      "subject": "UALink 200G 1.0",
+      "basis": "标准规定"
+    },
+    {
+      "indicator": "scaleup-domain-size",
+      "evidence_id": "e-8bff4427c697046b8f0d201b",
+      "metric_label": "每 pod 连接规模",
+      "value": 1024,
+      "subject": "UALink 200G 1.0（规范上限）",
+      "basis": "标准规定"
+    },
+    {
+      "indicator": "accelerator-scaleout-bandwidth",
+      "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+      "metric_label": "EFA 带宽",
+      "value": 1.6,
+      "subject": "AWS EFAv5（Vera Rubin 实例）",
+      "basis": "厂商规格"
+    },
+    {
+      "indicator": "coherent-wave-rate",
+      "evidence_id": "e-071a7ad4a0538da550b9400c",
+      "metric_label": "相干可插拔模块能力",
+      "value": 800,
+      "subject": "Ciena 相干可插拔（技术表）",
+      "basis": "厂商规格"
+    },
+    {
+      "indicator": "coherent-wave-rate",
+      "evidence_id": "e-o-dci-tejas-20261221",
+      "metric_label": "相关波长",
+      "value": 800,
+      "subject": "Tejas / PowerTel 长途 DCI（部署波长）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "optical-link-capacity",
+      "evidence_id": "e-o-dci-tejas-20261221",
+      "metric_label": "链路容量",
+      "value": 7,
+      "subject": "Tejas / PowerTel 长途 DCI（已开通，>7）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "ai-fiber-route-miles",
+      "evidence_id": "e-eb369291255846a7f4ca1681",
+      "metric_label": "扩建计划",
+      "value": 15000,
+      "subject": "Zayo（至 2030 年计划）",
+      "basis": "厂商宣布计划"
+    },
+    {
+      "indicator": "us-midband-spectrum",
+      "evidence_id": "e-8ef1c5df8e7e20313cb874c4",
+      "metric_label": "拍卖频谱",
+      "value": 160,
+      "subject": "FCC 26-46 Upper C-band",
+      "basis": "监管文件"
+    },
+    {
+      "indicator": "radio-bandwidth",
+      "evidence_id": "e-85f3e7bc5ced21cf21b4c4b3",
+      "metric_label": "瞬时带宽",
+      "value": 600,
+      "subject": "Ericsson AIR 3267（瞬时带宽，产品规格）",
+      "basis": "厂商规格"
+    },
+    {
+      "indicator": "radio-bandwidth",
+      "evidence_id": "e-afca875542e299df4d52457a",
+      "metric_label": "载波带宽",
+      "value": 400,
+      "subject": "Verizon/Ericsson 7 GHz 预标准 6G（载波带宽，外场）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "ai-ran-spectral-gain",
+      "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+      "metric_label": "上行频谱效率",
+      "value": 15,
+      "subject": "Nokia/NVIDIA @ T-Mobile（上行 AI 信道估计，单站）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "ai-ran-spectral-gain",
+      "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+      "metric_label": "AI 链路自适应",
+      "value": 10,
+      "subject": "Ericsson @ T-Mobile（AI 链路自适应，试验）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "ai-ran-spectral-gain",
+      "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+      "metric_label": "AI 波束赋形",
+      "value": 12,
+      "subject": "Ericsson @ T-Mobile（AI 波束赋形，试验）",
+      "basis": "厂商自报"
+    },
+    {
+      "indicator": "dc-flexible-load",
+      "evidence_id": "e-2701672d804aadf91a348dae",
+      "metric_label": "签约需求响应容量",
+      "value": 1,
+      "subject": "Google（美国多家电力公司合同）",
+      "basis": "厂商自报"
+    }
+  ]
+}

@@ -22,6 +22,7 @@ jobs:
           python3 scripts/test_structure_guard.py
           python3 scripts/test_entity_review.py
           python3 scripts/test_synthesis_guard.py
+          python3 scripts/test_trend_engine.py
           python3 scripts/test_discovery_guard.py
           python3 scripts/test_source_guard.py
           python3 scripts/test_write_lease.py
@@ -54,6 +55,7 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           changed=$(git diff --name-only --no-renames refs/remotes/origin/main...HEAD)
+          python3 scripts/trend_engine.py --append-guard
           if [[ "$GITHUB_REF_NAME" == discovery/run-* ]] || grep -q '^discovery/runs/' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != discovery/run-* ]]; then
               echo "Discovery audits require discovery/run- branch and append guard." >&2

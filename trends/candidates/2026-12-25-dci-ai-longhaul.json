@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "agent": "trend-pipeline",
+  "created": "2026-12-25",
+  "parent": "o-dci",
+  "cluster": {
+    "kind": "node",
+    "id": "o-dci"
+  },
+  "proposition": {
+    "claim": "2026–2028 年，北美长途光纤投资从既有路由扩容转向为 AI 数据中心园区新建长途路由，运营商宣布的新建路由里程按计划兑现为已投入服务里程。",
+    "actors": [
+      "Zayo",
+      "NVIDIA",
+      "Corning",
+      "Aureon"
+    ],
+    "mechanism": "AI 园区选址追随电力而远离既有网络枢纽，需要新建连接园区与都会/云区域的长途路由；长期光纤供应协议锁定光纤产能。",
+    "horizon": "2028-12-31",
+    "confirm": "到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。",
+    "refute": "新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
+    "indicators": [
+      "ai-fiber-route-miles",
+      "optical-link-capacity"
+    ]
+  },
+  "evidence_ids": [
+    "e-eb369291255846a7f4ca1681",
+    "e-2b2fb65a6d9c0ccc5f14a416"
+  ],
+  "rationale": "Zayo 宣布至 2030 年新建 15,000 路由英里（与 NVIDIA 合作超过 8,000 英里、622 英里已开通），Aureon 新建北达科他至芝加哥 100 Tb/s 线路：新建路由而非扩容，指向 AI 园区选址带来的长途结构变化。"
+}
