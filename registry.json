@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 173,
+    "canonical_entity_count": 177,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2605,6 +2605,68 @@
           "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime"
         }
       ]
+    },
+    {
+      "id": "org-056e4910c0bd0594",
+      "name": "Camus Energy",
+      "type": "organization",
+      "aliases": [
+        "Camus Energy",
+        "Camus"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-34317325746f602708d10d78",
+          "mention": "Camus Energy",
+          "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+        }
+      ]
+    },
+    {
+      "id": "product-cb81664c685d2498",
+      "name": "FlexConnect",
+      "type": "product",
+      "aliases": [
+        "FlexConnect"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-34317325746f602708d10d78",
+          "mention": "FlexConnect",
+          "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+        }
+      ]
+    },
+    {
+      "id": "tech-16e7fcb5f951c374",
+      "name": "ML-KEM",
+      "type": "technology",
+      "aliases": [
+        "ML-KEM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5ccd64236276a6b86dfb6baf",
+          "mention": "ML-KEM",
+          "source_url": "https://arxiv.org/abs/2612.35590v1"
+        }
+      ]
+    },
+    {
+      "id": "concept-c03b005b9b5df0a2",
+      "name": "Cryptography Bill of Materials",
+      "type": "concept",
+      "aliases": [
+        "Cryptography Bill of Materials",
+        "CBOM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5ccd64236276a6b86dfb6baf",
+          "mention": "CBOM",
+          "source_url": "https://arxiv.org/abs/2612.35590v1"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -4647,7 +4709,25 @@
         "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086"
       },
       "path": "nodes/e-34317325746f602708d10d78.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-056e4910c0bd0594",
+          "name": "Camus Energy",
+          "type": "organization",
+          "matched_aliases": [
+            "Camus Energy",
+            "Camus"
+          ]
+        },
+        {
+          "id": "product-cb81664c685d2498",
+          "name": "FlexConnect",
+          "type": "product",
+          "matched_aliases": [
+            "FlexConnect"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -5862,6 +5942,23 @@
       },
       "path": "nodes/e-5ccd64236276a6b86dfb6baf.md",
       "resolved_entities": [
+        {
+          "id": "concept-c03b005b9b5df0a2",
+          "name": "Cryptography Bill of Materials",
+          "type": "concept",
+          "matched_aliases": [
+            "Cryptography Bill of Materials",
+            "CBOM"
+          ]
+        },
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "name": "ML-KEM",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-KEM"
+          ]
+        },
         {
           "id": "tech-786b8dee6cdbe805",
           "name": "Post-Quantum Cryptography",
@@ -17133,9 +17230,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 36,
-        "closed": 7,
-        "entity_candidates": 5,
+        "pending": 35,
+        "closed": 8,
+        "entity_candidates": 1,
         "relation_candidates": 46,
         "trend_candidates": 4
       },
@@ -17425,20 +17522,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "camus",
-              "mention": "Camus Energy",
-              "verification": "原文标题与首段明确 Camus Energy 为灵活并网技术提供方、与 PPL 扩大合作的主体，公司介绍称其由前 Google 与 Amazon 分布式计算专家创立。",
-              "candidate": {
-                "name": "Camus Energy",
-                "type": "organization",
-                "aliases": [
-                  "Camus"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "ppl",
               "mention": "PPL Corporation",
               "verification": "原文首段明确 PPL Corporation 为美国能源公司、合作的公用事业一方，总部位于宾夕法尼亚州 Allentown，服务超过 360 万客户。",
@@ -17449,20 +17532,6 @@
                   "PPL"
                 ],
                 "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "flexconnect",
-              "mention": "FlexConnect",
-              "verification": "原文明确 FlexConnect 为 Camus 的灵活并网技术，按电网条件建立并传达运行限额供大客户调节用电。",
-              "candidate": {
-                "name": "FlexConnect",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {
-                  "tech-35d1ad7b3b05abc0": "NVIDIA AI Grid 是 NVIDIA 的 AI 工厂电网协同平台；FlexConnect 是 Camus 面向公用事业的灵活并网限额软件，主体与机制不同。"
-                }
               },
               "state": "entity_review"
             }
@@ -17482,9 +17551,9 @@
                 "source_locator": "Camus 官方新闻稿 FlexConnect 段与公司介绍段",
                 "predicate_reason": "原文明确 FlexConnect 为 Camus 自有技术且由其向公用事业伙伴提供，属于组织研发软件产品的关系，故用 develops 而非 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-056e4910c0bd0594",
+              "object_id": "product-cb81664c685d2498"
             }
           ],
           "trend_candidates": [],
@@ -17649,37 +17718,8 @@
         },
         {
           "id": "e-5ccd64236276a6b86dfb6baf",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "mlkem",
-              "mention": "ML-KEM",
-              "verification": "原文摘要明确纯 ML-KEM 组是工具漏报的后量子密钥封装机制组别，为具体算法机制而非 PQC 总类。",
-              "candidate": {
-                "name": "ML-KEM",
-                "type": "technology",
-                "aliases": [],
-                "distinct_from": {
-                  "tech-786b8dee6cdbe805": "后量子密码是密码技术总类；ML-KEM 是其中具体的格基密钥封装机制，不能合并为同一规范实体。"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cbom",
-              "mention": "CBOM",
-              "verification": "原文摘要明确把网络、证书与源码扫描合并为 Cryptography Bill of Materials（CBOM）密码清单并评估其识别结果。",
-              "candidate": {
-                "name": "Cryptography Bill of Materials",
-                "type": "concept",
-                "aliases": [
-                  "CBOM"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文是评估工具与清单的测量研究，PQC、TLS、ML-KEM 与 CBOM 在文中是被测对象与清单载体，未表达可独立锚定的方向性机制关系，强行建边会把测试配置误记为技术关系。"
@@ -18564,7 +18604,6 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
-        "e-34317325746f602708d10d78",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
@@ -22501,14 +22540,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-9b02e5a0a43d8699c2a0baecde5f92d7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5ccd64236276a6b86dfb6baf",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-a04d4b8dd9ae9a7e869b1334ea344043",
           "kind": "semantic_enrichment",
           "target_id": "e-acde3a753a27125fd5da21cc",
@@ -23254,11 +23285,11 @@
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 107,
+        "tasks": 106,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "95427a816ec586ae7806c4571b1eb1823cdae80fb5014b1492c5828661dcbafe"
+      "snapshot": "bc9b618e4cc018f645c5775200844dc83a73a89680d4a3e0cd7fc421ff9bbbf7"
     }
   }
 }

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "issue": 139,
+  "base_sha": "9482090f79ecfba5dd706bd47e76efbf53da03bd",
+  "agent": "star-digest",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "name": "Camus Energy",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-056e4910c0bd0594",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "PPL Corporation",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7f1372afe1651394",
+        "org-96eebba49dbbf422"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 2,
+      "name": "FlexConnect",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-cb81664c685d2498",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "ML-KEM",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-16e7fcb5f951c374",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Cryptography Bill of Materials",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-c03b005b9b5df0a2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Camus Energy",
+        "type": "organization",
+        "aliases": [
+          "Camus"
+        ],
+        "supports": [
+          {
+            "node_id": "e-34317325746f602708d10d78",
+            "mention": "Camus Energy",
+            "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "2026-12-24 重新打开 Camus 官方新闻稿：标题与首段明确 Camus Energy 为灵活并网技术提供方，与 PPL 扩大合作；公司介绍称由前 Google 与 Amazon 分布式计算专家创立，服务 hyperscalers 与美国公用事业伙伴。",
+        "distinct_from": {}
+      },
+      {
+        "name": "PPL Corporation",
+        "type": "organization",
+        "aliases": [
+          "PPL"
+        ],
+        "supports": [
+          {
+            "node_id": "e-34317325746f602708d10d78",
+            "mention": "PPL Corporation",
+            "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "同一官方新闻稿首段明确 PPL Corporation（NYSE: PPL）为美国能源公司、合作的公用事业一方，总部位于宾夕法尼亚州 Allentown，服务超过 360 万客户。",
+        "distinct_from": {}
+      },
+      {
+        "name": "FlexConnect",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-34317325746f602708d10d78",
+            "mention": "FlexConnect",
+            "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "同一官方新闻稿明确 FlexConnect 为 Camus 的灵活并网技术，按电网条件建立并传达运行限额，大客户据此调节用电；公司介绍称其缩短并网周期三至五年（厂商自述）。",
+        "distinct_from": {
+          "tech-35d1ad7b3b05abc0": "NVIDIA AI Grid 是 NVIDIA 的 AI 工厂电网协同平台；FlexConnect 是 Camus 面向公用事业的灵活并网限额软件，主体与机制不同。"
+        }
+      },
+      {
+        "name": "ML-KEM",
+        "type": "technology",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-5ccd64236276a6b86dfb6baf",
+            "mention": "ML-KEM",
+            "source_url": "https://arxiv.org/abs/2612.35590v1"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "2026-12-24 重新打开 arXiv 摘要页：纯 ML-KEM 组被列为评估工具漏报的后量子密钥交换组别，与 NIST 曲线混合组、ML-DSA 证书并列，明确为具体密钥封装机制。",
+        "distinct_from": {
+          "tech-786b8dee6cdbe805": "后量子密码是密码技术总类；ML-KEM 是其中具体的格基密钥封装机制，不能合并为同一规范实体。"
+        }
+      },
+      {
+        "name": "Cryptography Bill of Materials",
+        "type": "concept",
+        "aliases": [
+          "CBOM"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5ccd64236276a6b86dfb6baf",
+            "mention": "CBOM",
+            "source_url": "https://arxiv.org/abs/2612.35590v1"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "同一 arXiv 摘要明确作者把网络、证书与源码扫描合并为 Cryptography Bill of Materials（CBOM）密码清单，112 项资产 66 条算法条目中后量子算法识别为零。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
