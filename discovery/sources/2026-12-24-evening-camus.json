@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "kind": "incremental",
+  "agent": "star-digest",
+  "date": "2026-12-24",
+  "base_sha": "919166efc9b94ea7981cbd5d66ab24a1253573ab",
+  "limitations": "晚间班新机构域名 1 个：实际打开官方新闻稿核实身份后准入 facility 组；准入不算访问覆盖，历史扫描另行轮转。",
+  "candidates": [
+    {
+      "domain": "camus.energy",
+      "group": "facility",
+      "role": "电网灵活并网与数据中心供电编排软件厂商",
+      "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+      "title": "Camus Energy and PPL Corporation Expand Partnership to Support Growing Electricity Demand",
+      "verification": "2026-12-24 实际打开 camus.energy 官方新闻稿，核对发布主体为 Camus Energy（灵活并网技术提供方）、技术范围为 FlexConnect 运行限额与数据中心并网，与 facility 责任域（算力设施与能源）直接相关；该域此前不在 radar seeds。",
+      "checked_date": "2026-12-24",
+      "query": "AI data center power grid interconnection flexible load utility December 2026 announcement",
+      "status": "admitted"
+    }
+  ]
+}
