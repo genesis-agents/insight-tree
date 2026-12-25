@@ -446,3 +446,31 @@ TODAY='2027-03-01';loopCache=null;rows=growthLoops();
 if(rows.some(r=>r.state!=='risk'||r.week!==0))throw Error('stale growth must read as stalled, never fabricated');
 '''
         subprocess.run(['node','-'],input=fixture+loops+probe,text=True,check=True,timeout=15)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_workspace_reader_first_navigation(self):
+        """Records open as addressable pages, the sidebar owns its collapse control, and browse lists stay bounded."""
+        workspace=(ROOT/'scripts/workspace-template.html').read_text()
+        output=(ROOT/'tree.html').read_text()
+        side=workspace[workspace.index('<aside class="side"'):workspace.index('</aside>')]
+        self.assertIn('id="desktopToggle"',side)
+        self.assertNotIn('function showEvidence',workspace)
+        for marker in ("case 'evidence':if(N.has(value))go('#node/'+value)","case 'entity':if(E.has(value))go('#entity/'+value)",
+                       "history.pushState(null,'','#'+page)","const DIR_LIMIT=12,ENT_PAGE=24,EV_PAGE=10",
+                       "pageSlice('entityN',list,ENT_PAGE)","pageSlice('nodeEvN',list,EV_PAGE)","rows.slice(0,DIR_LIMIT)"):
+            self.assertIn(marker,workspace)
+        data=output.split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0]
+        index=workspace[workspace.index('let indexCache=null;'):workspace.index('const EMPTY_STAT=')]
+        fixture=r'''
+const D=DATA,N=new Map(D.nodes.map(x=>[x.id,x])),E=new Map(D.entities.map(x=>[x.id,x])),EV=D.nodes.filter(n=>n.kind==='evidence');
+const entityIds=n=>(n.resolved_entities||[]).map(x=>x.id);
+const domain=n=>{let a=n;while(a&&a.kind!=='domain'&&a.parent)a=N.get(a.parent);return a?.kind==='domain'?a:null};
+'''.replace('DATA',data,1)
+        probe=r'''
+const I=idx();
+if((I.nodeEv.get(D.root)||[]).length!==EV.length)throw Error('every evidence leaf rolls up to the root');
+for(const n of EV){let a=N.get(n.parent);while(a){if(!I.nodeEv.get(a.id).includes(n))throw Error('ancestor roll-up');a=N.get(a.parent)}}
+for(const [id,s] of I.entStat){if(!E.has(id))throw Error('unknown entity');if(s.ev.some((x,i)=>i&&(s.ev[i-1].event_date||'')<(x.event_date||'')))throw Error('timeline order')}
+for(const r of D.ontology.relations)for(const id of r.evidence_ids||[])if(!I.relByEv.get(id).includes(r))throw Error('relation by evidence');
+'''
+        subprocess.run(['node','-'],input=fixture+index+probe,text=True,check=True,timeout=15)
