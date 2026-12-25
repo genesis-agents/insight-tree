@@ -35,8 +35,23 @@ const scheduler={version:1,as_of:'2026-12-24',days:{'2026-12-24':{reserved:20}},
 const sp=schedulerProjection(scheduler,v.rows.map(r=>r.domain));
 if(sp.windows[0].complete!==1||sp.windows[1].complete!==0||sp.windows[1].partial!==1||sp.windows[1].blocked!==1||sp.windows[1].unseen!==1)throw Error('incorrect scheduler coverage or missing-domain denominator');
 sourceScheduler.data=scheduler;sourceScheduler.loaded=true;
+dailyCollector.data={version:1,halted:false,lease:null,day:{date:'2026-12-24',targets:['example.com','overdue.com','unseen.com'],attempts:{'example.com':{status:'accessed'},'overdue.com':{status:'blocked'}}},rounds:[{date:'2026-12-24',slot:'07:00',outcome:'completed',attempted:2,target:3,requests:4,candidates:1,queue_path:'candidates/2026-12-24/0700-daily.json'}]};
+dailyCollector.loaded=true;
 const page=el('div');sourcesPage(page);const rows=all(page,'source-list-row');
 if(!strings(page).includes('逐轮执行记录')||!strings(page).includes('18 / 20')||!strings(page).includes('next-domain')||!strings(page).includes('1 / 3 已完成'))throw Error('scheduler run record missing');
+if(!strings(page).includes('2 / 3')||!strings(page).includes('访问成功或未变化')||!strings(page).includes('待核候选 1')||!strings(page).includes('查看候选与逐域记录'))throw Error('collector projection or queue missing');
+const oldDaily=dailyCollector.data;dailyCollector.data={...oldDaily,day:{...oldDaily.day,date:'2026-12-23'}};
+const oldPanel=el('div');collectorPanel(oldPanel,v);
+if(!strings(oldPanel).includes('0 / 3')||!strings(oldPanel).includes('2026-12-23'))throw Error('stale day falsely counted as today');
+dailyCollector.data=oldDaily;
+sourceScheduler.data={...scheduler,halted:true,halt_reason:'trial_complete'};
+const ended=el('div');schedulerPanel(ended,v);
+if(!strings(ended).includes('验收完成 · 待审核')||strings(ended).includes('已熔断'))throw Error('normal completion mislabeled as circuit breaker');
+sourceScheduler.data={...scheduler,halted:true,halt_reason:'trial_429'};
+const limited=el('div');schedulerPanel(limited,v);
+if(!strings(limited).includes('限流熔断 · 待审核')||strings(limited).includes('验收完成 · 待审核'))throw Error('rate limit mislabeled as normal completion');
+sourceScheduler.data=scheduler;
+
 
 if(rows.length!==3||!strings(page).includes('held.com')||!strings(page).includes('未见访问')||!strings(page).includes('部分'))throw Error('missing real catalog or audit display');
 const inputs=all(page,'ops-filters')[0].children;
@@ -61,6 +76,7 @@ async function fetch(url,options){
   await sourceLoadScheduler();
   if(!sourceCatalog.rateLimited||!sourceScheduler.error?.includes('429')||sourceScheduler.timer!==null)throw Error('rate limit did not open circuit');
   await sourceLoadScheduler();
+  await sourceLoadDailyCollector();
   if(calls!==1)throw Error('retry after 429');
 })().catch(e=>{console.error(e);process.exit(1)});
 '''
