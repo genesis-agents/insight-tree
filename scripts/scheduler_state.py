@@ -35,11 +35,19 @@ def reserve(s, *, slot, owner, role, now):
     s=deepcopy(s); t=dt(now)
     if s["version"]!=1 or s["halted"] or s["lease"]: raise Hold("held or active lease")
     if s["cooldown_until"] and t<dt(s["cooldown_until"]): raise Hold("cooldown")
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:00",slot): raise Hold("invalid scheduled slot")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}",slot): raise Hold("invalid slot timestamp")
     planned=datetime.fromisoformat(slot).replace(tzinfo=TZ)
-    if planned.hour not in HOURS or planned.minute or planned.second or planned.microsecond:
+    trial=s.get("trial")
+    manual=False
+    if trial is not None:
+        if trial.get("status")!="armed" or trial.get("allowed_slot")!=slot or trial.get("auto_retry") is not False:
+            raise Hold("trial not armed for this exact slot")
+        manual=trial.get("kind")=="manual"
+        if manual and not re.fullmatch(r"manual-[a-z0-9-]{8,80}",trial.get("authorization","")):
+            raise Hold("missing one-time manual authorization")
+    if not manual and (planned.hour not in HOURS or planned.minute or planned.second or planned.microsecond):
         raise Hold("not a scheduled slot")
-    if abs((t-planned.astimezone(timezone.utc)).total_seconds())>900: raise Hold("outside scheduled slot")
+    if abs((t-planned.astimezone(timezone.utc)).total_seconds())>900: raise Hold("outside authorized slot")
     if role not in ROLES or not re.fullmatch(r"[A-Za-z0-9_-]{8,128}",owner): raise Hold("invalid owner/role")
     day=planned.date().isoformat()
     b=s["days"].setdefault(day,{"reserved":0,"slots":[]})
@@ -49,6 +57,8 @@ def reserve(s, *, slot, owner, role, now):
     s["lease"]={"slot":slot,"owner":owner,"role":role,"started_at":iso(t),
                 "deadline":iso(t+timedelta(minutes=10)),"requests":None,"phase":"admitted",
                 "cursor":s["next_cursor"]}
+    if trial is not None:
+        trial.update(status="in_progress",owner=owner)
     s["updated_at"]=iso(t)
     return s
 
@@ -97,6 +107,12 @@ def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_se
     elif outcome=="uncertain": s["halted"]=True; s["halt_reason"]="uncertain"
     else: s["consecutive_429"]=0; s["cooldown_until"]=None
     s["rounds"].append({**l,"requests":requests,"ended_at":iso(t),"outcome":outcome,"note":note,"cursor":cursor})
+    trial=s.get("trial")
+    if trial is not None:
+        if trial.get("status")!="in_progress" or trial.get("owner")!=owner: raise Hold("trial ownership mismatch")
+        trial.update(status="awaiting_review",outcome=outcome)
+        s["halted"]=True
+        s["halt_reason"]="trial_429" if outcome=="429" else "trial_complete" if outcome!="uncertain" else "uncertain"
     s["lease"]=None; s["next_cursor"]=cursor; s["updated_at"]=iso(t)
     return s
 

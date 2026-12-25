@@ -22,6 +22,30 @@ class SchedulerTest(unittest.TestCase):
             s=close(s,owner=owner,now=f"{D}T{h+5:02d}:01:00Z",requests=4,outcome="429",note="request rejected",previous_terminated=True)
         self.assertTrue(s["halted"])
         with self.assertRaises(Hold): start(s,16,"test-run-9999")
+    def test_manual_trial_exact_slot_and_relock(self):
+        slot=D+"T18:54"; now="2026-12-25T23:54:00Z"; owner="test-manual-001"
+        s=initial(D)
+        with self.assertRaises(Hold):reserve(s,slot=slot,owner=owner,role="discovery",now=now)
+        s["trial"]={"kind":"manual","authorization":"manual-approved-0001","allowed_slot":slot,"status":"armed","auto_retry":False}
+        with self.assertRaises(Hold):reserve(s,slot=D+"T18:55",owner=owner,role="discovery",now=now)
+        with self.assertRaises(Hold):reserve(s,slot=slot,owner=owner,role="discovery",now="2026-12-26T00:20:00Z")
+        s=reserve(s,slot=slot,owner=owner,role="discovery",now=now)
+        self.assertEqual(s["trial"]["status"],"in_progress")
+        self.assertEqual(s["days"][D]["reserved"],20)
+        with self.assertRaises(Hold):reserve(s,slot=slot,owner="test-manual-002",role="discovery",now=now)
+        s=close(s,owner=owner,now="2026-12-25T23:58:00Z",requests=14,outcome="budget",note="one trial")
+        self.assertTrue(s["halted"]);self.assertIsNone(s["lease"])
+        self.assertEqual(s["trial"]["status"],"awaiting_review")
+        with self.assertRaises(Hold):reserve(s,slot=slot,owner="test-manual-003",role="discovery",now=now)
+    def test_scheduled_trial_cannot_run_other_slot(self):
+        s=initial(D);s["trial"]={"allowed_slot":D+"T10:00","status":"armed","auto_retry":False}
+        with self.assertRaises(Hold):start(s,7)
+        s=start(s,10)
+        self.assertEqual(s["trial"]["status"],"in_progress")
+    def test_manual_trial_cannot_bypass_daily_cap(self):
+        s=initial(D);s["days"][D]={"reserved":80,"slots":[D+"T07:00",D+"T10:00",D+"T13:00",D+"T16:00"]}
+        s["trial"]={"kind":"manual","authorization":"manual-approved-0002","allowed_slot":D+"T18:54","status":"armed","auto_retry":False}
+        with self.assertRaises(Hold):reserve(s,slot=D+"T18:54",owner="test-manual-003",role="discovery",now="2026-12-25T23:54:00Z")
     def test_mutex_no_timeout_takeover(self):
         s=start(initial(D))
         with self.assertRaises(Hold): start(s,10,"test-run-0002")
