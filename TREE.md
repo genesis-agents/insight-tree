@@ -7,8 +7,10 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
+        - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
+        - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "issue": 152,
+  "base_sha": "58e42634e7143363eca808f1fbaeeb6e6f5f4906",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-fc8b2fc28c1b22ed593247f1",
+      "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
+          "score": 0.45,
+          "title_similarity": 0.233,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-decode"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "vllm-ergo-activation-sparsity-kernels-20261222"
+        },
+        {
+          "id": "e-295b63f4e4db8e3dbd464b19",
+          "title": "TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍",
+          "score": 0.369,
+          "title_similarity": 0.263,
+          "shared_entities": [
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "torchspec-disaggregated-speculative-decode-training-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7",
+        "tech-decode"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-4f483ac1f20633d8ac54019e",
+      "event_key": "vecd-moe-online-error-compensation-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-295b63f4e4db8e3dbd464b19",
+          "title": "TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍",
+          "score": 0.394,
+          "title_similarity": 0.241,
+          "shared_entities": [
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "torchspec-disaggregated-speculative-decode-training-20261224"
+        },
+        {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "score": 0.36,
+          "title_similarity": 0.258,
+          "shared_entities": [
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "tech-decode"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
