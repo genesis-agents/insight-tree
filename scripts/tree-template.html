@@ -88,7 +88,7 @@ header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(465px,40v
 .ops-section-panel[hidden]{display:none!important}
 @media(max-width:760px){.ops-section-tabs{gap:0}.ops-section-tab{padding:8px 10px;min-height:38px;font-size:12px}.ops-section-panel{gap:12px}}
 </style></head><body>
-<header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div><div class="workspace-nav">
+<header><div><a href="tree.html" onclick="this.href='tree.html'+location.hash" style="display:inline-block;margin-bottom:5px;color:#245f93;font-weight:700">← 返回新版工作台</a><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div><div class="workspace-nav">
   <nav class="nav nav-primary" aria-label="一级导航">
     <a href="#node/root" data-nav-group="knowledge" aria-current="location">知识库</a>
     <a href="#growth" data-nav-group="insights">研究洞察</a>
@@ -1081,6 +1081,7 @@ function schedulerTime(t){
   const d=new Date(t);return Number.isNaN(d.valueOf())?'格式未知':d.toLocaleString('zh-CN',{timeZone:'America/Toronto',hour12:false});
 }
 function scheduleSourceStatusRefresh(){
+  if(new URLSearchParams(location.search).get("advanced")==="1")return;
   clearTimeout(sourceScheduler.timer);
   sourceScheduler.timer=null;
   if(!sourceScheduler.data?.lease||sourceScheduler.polls>=3||sourceCatalog.rateLimited)return;
@@ -1162,9 +1163,13 @@ let uiReadTail=Promise.resolve();
 function uiRead(url,options={}){
   const run=uiReadTail.then(async()=>{
     if(sourceCatalog.rateLimited){const e=Error('数据服务已熔断，已停止后续读取');e.status=429;throw e}
+    if(typeof sessionStorage!=='undefined'){
+      if(sessionStorage.getItem('insight-ui-halt-v1')==='1'||Number(sessionStorage.getItem('insight-ui-count-v1')||0)>=20){sourceCatalog.rateLimited=true;const e=Error('页面只读预算用尽或已熔断');e.status=429;throw e}
+      sessionStorage.setItem('insight-ui-count-v1',String(Number(sessionStorage.getItem('insight-ui-count-v1')||0)+1))
+    }
     const response=await fetch(url,{...options,cache:'no-store',credentials:'omit'});
     if(!response.ok){
-      if(response.status===429||response.status===403){sourceCatalog.rateLimited=true;clearTimeout(sourceScheduler.timer);sourceScheduler.timer=null}
+      if(response.status===429||response.status===403){sourceCatalog.rateLimited=true;if(typeof sessionStorage!=='undefined')sessionStorage.setItem('insight-ui-halt-v1','1');clearTimeout(sourceScheduler.timer);sourceScheduler.timer=null}
       const e=Error('HTTP '+response.status);e.status=response.status;throw e;
     }
     return {response,body:await response.json()};
