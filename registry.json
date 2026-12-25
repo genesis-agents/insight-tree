@@ -16329,6 +16329,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-e2a102bc6ba46d8daa042b41",
+        "subject": "org-056e4910c0bd0594",
+        "predicate": "develops",
+        "object": "product-cb81664c685d2498",
+        "evidence_ids": [
+          "e-34317325746f602708d10d78"
+        ],
+        "checked_date": "2026-12-24",
+        "statement": "Camus Energy 开发并提供 FlexConnect 灵活并网软件，按电网条件生成运行限额供大客户调节用电。",
+        "boundary": "限厂商 2026-12-15 新闻稿披露的产品与合作范围，PPL 侧具体部署站点与容量未披露。",
+        "verification": "2026-12-24 实体合入后复读 Camus 官方新闻稿：原文称 Camus's FlexConnect technology，公司介绍称其软件缩短并网周期，端点均可在已核实节点解析。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "software",
+          "mode": "development",
+          "source_locator": {
+            "e-34317325746f602708d10d78": "Camus 官方新闻稿 FlexConnect 段与公司介绍段"
+          },
+          "predicate_reason": "原文明确 FlexConnect 为 Camus 自有技术并由其向公用事业伙伴提供，属于组织研发软件产品的关系，故用 develops 而非 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-34317325746f602708d10d78",
+            "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+            "event_date": "2026-12-15"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-f24fc3127a19199981a19d13",
         "subject": "tech-nixl",
         "predicate": "transfers",
@@ -16513,6 +16544,14 @@
           "r-1dcfe160490471b61547b231",
           "r-cfa9a5e6ec49b49755cb78c7",
           "r-26836a3885a9b8a33f6f63b2"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-24-evening-flexconnect.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-24",
+        "relation_ids": [
+          "r-e2a102bc6ba46d8daa042b41"
         ]
       },
       {
@@ -17233,7 +17272,7 @@
         "pending": 35,
         "closed": 8,
         "entity_candidates": 1,
-        "relation_candidates": 46,
+        "relation_candidates": 45,
         "trend_candidates": 4
       },
       "items": [
@@ -17536,26 +17575,7 @@
               "state": "entity_review"
             }
           ],
-          "relations": [
-            {
-              "subject": "camus",
-              "predicate": "develops",
-              "object": "flexconnect",
-              "statement": "Camus Energy 开发并提供 FlexConnect 灵活并网软件，按电网条件生成运行限额。",
-              "boundary": "限厂商新闻稿披露的产品与合作范围，PPL 侧具体部署未披露。",
-              "verification": "原文称 Camus's FlexConnect technology 并在公司介绍中称其软件缩短并网周期，明确该产品为 Camus 自有技术。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "software",
-                "mode": "development",
-                "source_locator": "Camus 官方新闻稿 FlexConnect 段与公司介绍段",
-                "predicate_reason": "原文明确 FlexConnect 为 Camus 自有技术且由其向公用事业伙伴提供，属于组织研发软件产品的关系，故用 develops 而非 uses。"
-              },
-              "state": "ready",
-              "subject_id": "org-056e4910c0bd0594",
-              "object_id": "product-cb81664c685d2498"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -18651,8 +18671,8 @@
     },
     "health": {
       "verified_evidence": 66,
-      "evidence_with_relations": 28,
-      "entities_with_relations": 70,
+      "evidence_with_relations": 29,
+      "entities_with_relations": 72,
       "trends_with_related_evidence_pending_review": 27,
       "trends_without_direct_evidence_links": 11
     },
@@ -21790,6 +21810,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-afb65bc54c59e381915bafd0639cd166",
+          "relation_id": "r-e2a102bc6ba46d8daa042b41",
+          "event_id": "evt-f16aef8e69b0e232ee4bc898a3881d45",
+          "evidence_id": "e-34317325746f602708d10d78",
+          "subject": "org-056e4910c0bd0594",
+          "predicate": "develops",
+          "object": "product-cb81664c685d2498",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Camus 官方新闻稿 FlexConnect 段与公司介绍段",
+          "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+          "source_event_date": "2026-12-15",
+          "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-b6f174526819e677434f6d7205fd80dc",
           "relation_id": "r-4d31adbbbace51bf99d3b750",
           "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
@@ -23282,14 +23322,14 @@
       "feedback": [],
       "metrics": {
         "events": 66,
-        "active_assertion_anchors": 61,
+        "active_assertion_anchors": 62,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 51,
+        "structured_active_anchors": 52,
         "tasks": 106,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "bc9b618e4cc018f645c5775200844dc83a73a89680d4a3e0cd7fc421ff9bbbf7"
+      "snapshot": "8642e78b6ffb472f349462b725194a1404b9b2f2c5478e9ee53be93f169cb08e"
     }
   }
 }
