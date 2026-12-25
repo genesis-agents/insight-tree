@@ -16,6 +16,12 @@ SECTIONS={'key_trends':(2,6),'clues':(1,8),'major_topics':(3,4)}
 CHANGES={'新兴','增强','减弱','延续','待验证'}
 FIELDS={'version','agent','cadence','period_start','period_end','review_date','base_sha','title','coverage','comparison','summary','stats',*SECTIONS}
 ITEM={'title','change','assessment','boundary','next_check','evidence_ids','counter_evidence_ids','related_ids'}
+# Contract v2 (required for reports reviewed on/after V2_FROM): reader-facing priority and implications.
+ITEM_V2=ITEM|{'priority','headline','implication','signals'}
+PRIORITIES={'高':3,'中':2,'低':1}
+V2_FROM=date(2026,12,26)
+MAX_HIGH=2
+HEADLINE_MAX=36
 
 def exact_date(value):
     require(isinstance(value,str) and bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}',value)),'Full YYYY-MM-DD required')
@@ -66,7 +72,11 @@ def bucket(n,by):
 
 def validate(reg,report,base_sha,path):
     require(isinstance(report,dict) and set(report)==FIELDS,'Invalid synthesis fields')
-    require(report['version']==1 and report['agent']=='periodic-synthesis','Invalid synthesis author/version')
+    require(report['version'] in (1,2) and report['agent']=='periodic-synthesis','Invalid synthesis author/version')
+    review_day=exact_date(report['review_date'])
+    require(report['version']==2 or review_day<V2_FROM,'Reports reviewed from 2026-12-26 must use synthesis contract v2')
+    fields=ITEM_V2 if report['version']==2 else ITEM
+    highs=0
     require(report['base_sha']==base_sha,'Stale synthesis base')
     m=REPORT.fullmatch(path)
     require(m and m.group(1)==report['cadence'] and m.group(2)==report['period_end'],'Report path/cadence mismatch')
@@ -81,7 +91,12 @@ def validate(reg,report,base_sha,path):
         items=report[section]
         require(isinstance(items,list) and len(items)<=limit,f'Too many {section}')
         for item in items:
-            require(isinstance(item,dict) and set(item)==ITEM,'Invalid synthesis item fields')
+            require(isinstance(item,dict) and set(item)==fields,'Invalid synthesis item fields')
+            if report['version']==2:
+                for f in ('headline','implication','signals'):text_field(item,f)
+                require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
+                require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
+                highs+=item['priority']=='高'
             for f in ('title','assessment','boundary','next_check'):text_field(item,f)
             title=normalized(item['title'])
             require(title and title not in names,'Duplicate synthesis title');names.add(title)
@@ -96,6 +111,10 @@ def validate(reg,report,base_sha,path):
             if section=='major_topics':
                 require(len({bucket(by[i],by) for i in refs}-{None})>=2,
                         'Major topic must connect at least two structural buckets')
+        if report['version']==2:
+            ranks=[PRIORITIES[i['priority']] for i in items]
+            require(ranks==sorted(ranks,reverse=True),f'{section} must be ordered from highest to lowest priority')
+    require(highs<=MAX_HIGH,'At most two items per report may be high priority')
     return sum(len(report[s]) for s in SECTIONS)
 
 def changed_paths(changes):

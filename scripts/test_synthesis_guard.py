@@ -20,8 +20,32 @@ REPORT={'version':1,'agent':'periodic-synthesis','cadence':'weekly','period_star
         'review_date':'2026-12-28','base_sha':'base','title':'Weekly','coverage':'Public registry','comparison':'First weekly report',
         'summary':'Evidence overview','stats':snapshot_stats(R,date(2026,12,21),date(2026,12,27)),
         'key_trends':[ITEM],'clues':[],'major_topics':[]}
+ITEM_V1=dict(ITEM)
+ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain'})
+REPORT['version']=2
 class SynthesisTests(unittest.TestCase):
     def test_valid(self):self.assertEqual(validate(R,REPORT,'base',PATH),1)
+    def test_v2_required_for_new_reports(self):
+        p=deepcopy(REPORT);p['version']=1;p['key_trends']=[dict(ITEM_V1)]
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_v1_accepted_for_legacy_reports(self):
+        p=deepcopy(REPORT);p['version']=1;p['key_trends']=[dict(ITEM_V1)];p['review_date']='2026-12-28'
+        legacy=deepcopy(p);legacy['review_date']='2026-12-25';legacy['period_start']='2026-12-14';legacy['period_end']='2026-12-20'
+        legacy['stats']=snapshot_stats(R,date(2026,12,14),date(2026,12,20))
+        self.assertEqual(validate(R,legacy,'base','synthesis/weekly-2026-12-20.json'),1)
+    def test_v2_fields(self):
+        for key,bad in (('priority','urgent'),('headline','x'*37),('implication',''),('signals','')):
+            p=deepcopy(REPORT);p['key_trends'][0][key]=bad
+            with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p=deepcopy(REPORT);del p['key_trends'][0]['signals']
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_v2_priority_order_and_cap(self):
+        low={**ITEM,'title':'Second','priority':'低','evidence_ids':['e-2','e-3']}
+        p=deepcopy(REPORT);p['key_trends']=[low,ITEM]
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p['key_trends']=[ITEM,low];self.assertEqual(validate(R,p,'base',PATH),2)
+        p['key_trends']=[ITEM,{**low,'priority':'高'}];p['clues']=[{**ITEM,'title':'Third','evidence_ids':['e-3']}]
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
     def test_bad_scope(self):
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html')]),PATH)
         with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','tree.html'),('M','nodes/a.md')])

@@ -455,11 +455,17 @@ if(rows.some(r=>r.state!=='risk'||r.week!==0))throw Error('stale growth must rea
         side=workspace[workspace.index('<aside class="side"'):workspace.index('</aside>')]
         self.assertIn('id="desktopToggle"',side)
         self.assertNotIn('function showEvidence',workspace)
+        import re
+        labels=re.findall(r"\['\w+','([^']+)','([^']+)','\w+'\]",workspace[workspace.index('const PAGE='):workspace.index('const S=')])
+        self.assertEqual(len(labels),7)
+        self.assertTrue(all(len(name)==4 and len(group)==4 for name,group in labels),labels)
         for marker in ("case 'evidence':if(N.has(value))go('#node/'+value)","case 'entity':if(E.has(value))go('#entity/'+value)",
                        "history.pushState(null,'','#'+page)","const DIR_LIMIT=12,ENT_PAGE=24,EV_PAGE=10",
                        "pageSlice('entityN',list,ENT_PAGE)","pageSlice('nodeEvN',list,EV_PAGE)","rows.slice(0,DIR_LIMIT)",
                        "const GRAPH_FANOUT=12,GRAPH_CO=6","seg('mapView',[['dir','目录'],['graph','结构图谱']])","card('关系图谱',entityGraph(e)",
-                       "else if(route==='global'){S.mapView='graph';setPage('map',false,true)}","kids.slice(0,DIR_LIMIT)","order.slice(0,14)"):
+                       "else if(route==='global'){S.mapView='graph';setPage('map',false,true)}","kids.slice(0,DIR_LIMIT)","order.slice(0,14)",
+                       "['period','趋势研判',","esc(t.headline||t.title)","(PRIO[b.t.priority]||0)-(PRIO[a.t.priority]||0)||b.s.score-a.s.score",
+                       "不代表置信度","<h4>下一步验证</h4>","边界与未证实部分"):
             self.assertIn(marker,workspace)
         data=output.split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0]
         index=workspace[workspace.index('let indexCache=null;'):workspace.index('const EMPTY_STAT=')]
