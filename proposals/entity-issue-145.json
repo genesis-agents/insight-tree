@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "issue": 145,
+  "base_sha": "befe275fa6c34dae506b6b1bcf41403e2dc6afdd",
+  "agent": "single-source-entity-review",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "name": "Cloudflare One",
+      "matched_ids": [],
+      "near_ids": [
+        "org-738e22f0acab814c"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-d15f2763e4640e7a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Cloudflare One Appliance",
+      "matched_ids": [],
+      "near_ids": [
+        "product-d15f2763e4640e7a"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-74a08f788282b02b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "single-source-entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Cloudflare One",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-5de8a6bf156e00477e08eb74",
+            "mention": "Cloudflare One",
+            "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "2026-12-24 重新打开 Cloudflare 2026-02-23 官方公告，正文开头明确称 Cloudflare One 是其 SASE 平台、涵盖企业 WAN 与零信任连接。名称、产品类型、支持证据及角色均核实；不把平台名称视为法人组织或独立公司。",
+        "distinct_from": {
+          "org-738e22f0acab814c": "Cloudflare 是发布公告的 Cloudflare, Inc. 组织，Cloudflare One 是公告明确命名的 SASE 连接安全产品平台；不是组织别名。"
+        }
+      },
+      {
+        "name": "Cloudflare One Appliance",
+        "type": "product",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-5de8a6bf156e00477e08eb74",
+            "mention": "Cloudflare One Appliance",
+            "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/"
+          }
+        ],
+        "checked_date": "2026-12-24",
+        "verification": "2026-12-24 重读 Cloudflare 官方公告的 2025/2026 增量段落，明确将 Cloudflare One Appliance 与 Cloudflare IPsec 并列作为 WAN 后量子支持对象；它是有明确名称的接入设备产品，不是 Cloudflare One 整体平台或 Cloudflare 组织。",
+        "distinct_from": {
+          "product-d15f2763e4640e7a": "Cloudflare One 表示厂商的完整 SASE 产品平台，Cloudflare One Appliance 是该平台在 WAN 接入场景所明确命名的具体设备产品；官方公告明确区别二者的范围。",
+          "org-738e22f0acab814c": "Cloudflare One Appliance 是 Cloudflare 的接入设备产品，不是发布该公告的法人组织 Cloudflare, Inc.。"
+        }
+      }
+    ]
+  }
+}
