@@ -32,7 +32,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T12:29:04.387527Z",
+  "updated_at": "2026-12-25T12:50:06.949126Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -146,5 +146,15 @@
     "max_reserved_per_day": 80,
     "no_auto_retry": true,
     "prior_manual_trial_reviewed": true
+  },
+  "trial": {
+    "kind": "manual",
+    "authorization": "manual-research-20261225-075006",
+    "allowed_slot": "2026-12-25T07:50",
+    "status": "armed",
+    "auto_retry": false,
+    "max_requests": 20,
+    "scope": "One user-authorized discovery sample before 10:00 recurring slot. Preserve prior relation backlog; no new intake unless all required quality and budget safeguards fit.",
+    "requires_review_before_recurring": true
   }
 }
