@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "agent": "trend-pipeline",
+  "created": "2026-12-25",
+  "parent": "o-dci",
+  "cluster": {
+    "kind": "entity",
+    "id": "concept-7ec6d3bba6ebb771"
+  },
+  "proposition": {
+    "claim": "至 2027-12-31，北美长途/城域光纤运营商把 MOFN（运营商负责光层设计、建设、监测与运维的客户专用光网络）作为面向超大规模云与 AI 数据中心的主要交付形态之一，而不再只出售暗纤。",
+    "actors": [
+      "Lumen",
+      "Zayo",
+      "Ciena"
+    ],
+    "mechanism": "AI 数据中心互联对容量和上线速度的要求超过客户自建光层的节奏；运营商把暗纤、光设备与运维打包交付，设备商以简化光层降低运营商的运维成本。",
+    "horizon": "2027-12-31",
+    "confirm": "期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。",
+    "refute": "期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
+    "indicators": [
+      "ai-fiber-route-miles"
+    ]
+  },
+  "evidence_ids": [
+    "e-a98e5b510cb88f397b3170cb",
+    "e-071a7ad4a0538da550b9400c",
+    "e-21aa1cbcea3487ebf8063488"
+  ],
+  "rationale": "三家独立主体在 14 个月内先后公开 MOFN：Lumen（2025-10，暗纤上的托管专用光网络）、Ciena（2026-05，面向 hyperscaler 的 MOFN 光层设计）、Zayo（2026-12，Flexible MOFN 正式产品）。这是同一交付形态的持续出现，而「跨数据中心光互联」标签无法表达它。"
+}

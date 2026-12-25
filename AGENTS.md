@@ -26,6 +26,9 @@
 
 每日先按 DISCOVERY.md 完成四路发现及历史补全（已可合入证据队列不延误），再处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供人工审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。
 
+## 趋势生成与指标演进（强制）
+遵照 [TRENDS.md](TRENDS.md)：趋势按“已核实信号 → 自动信号簇 → 候选命题 → 人工批准的命题 → 追踪结案”产生。领域名、技术名词只是范围标签，不是趋势；新 trend 节点必须带经人工批准的 `proposition`（主体、机制、期限、成立/推翻判据、指标）。周期报告 v3 必须逐条处置新入库证据与待命题化信号簇。数值指标按 `metrics/indicators.json` 目录、以纯追加观测映射到已核实证据的原文指标，持续积累时间序列；不从二手汇总或记忆填数。Agent 不得自行写入命题批准。
+
 ## UI 生长与数据规模
 遵照 [SCALING.md](SCALING.md)：禁止按数据规模增长的全量下拉框、列表 DOM 和本体关系追溯图；必须检索/过滤、分页、按需展开及限制关系扇出。生成页面当前是小型静态快照，不宣称支持 1 亿条；达到迁移检查点前先压测，规划授权后的独立索引查询服务，保持现有受保护数据入库控制面。
 

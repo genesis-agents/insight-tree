@@ -23,14 +23,35 @@ REPORT={'version':1,'agent':'periodic-synthesis','cadence':'weekly','period_star
 ITEM_V1=dict(ITEM)
 ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain',
              'stages':[{'curve':'技术成熟','phase':'现场试验','previous':'原型验证','basis':'Operator field trial disclosed','evidence_ids':['e-1']}]})
-REPORT['version']=2
+REPORT['version']=3;REPORT['intake_triage']=[];REPORT['cluster_review']=[]
+class TriageV3Tests(unittest.TestCase):
+    def test_v3_required_from_2026_12_27(self):
+        p=deepcopy(REPORT);p['version']=2;del p['intake_triage'];del p['cluster_review']
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_newly_ingested_leaf_must_be_triaged(self):
+        with self.assertRaises(ValueError):validate(R,REPORT,'base',PATH,{'e-3'})
+        p=deepcopy(REPORT);p['intake_triage']=[{'id':'e-3','decision':'暂不纳入','reason':'Single vendor claim, wait for field data'}]
+        self.assertEqual(validate(R,p,'base',PATH,{'e-3'}),1)
+    def test_cited_leaf_counts_as_triaged(self):
+        self.assertEqual(validate(R,REPORT,'base',PATH,{'e-1'}),1)
+    def test_triage_rejects_unknown_or_bad_decision(self):
+        for t in ({'id':'e-9','decision':'暂不纳入','reason':'Not newly ingested here'},{'id':'e-3','decision':'忽略','reason':'Invalid decision label'}):
+            p=deepcopy(REPORT);p['intake_triage']=[t]
+            with self.assertRaises(ValueError):validate(R,p,'base',PATH,{'e-3'})
+    def test_open_clusters_must_be_reviewed(self):
+        reg=deepcopy(R);reg['trends']={'clusters':[{'id':'c-1','state':'待命题化'},{'id':'c-2','state':'候选待批'}]}
+        with self.assertRaises(ValueError):validate(reg,REPORT,'base',PATH)
+        p=deepcopy(REPORT);p['cluster_review']=[{'cluster_id':'c-1','decision':'提出候选命题','reason':'Three operators ship the same delivery model'}]
+        self.assertEqual(validate(reg,p,'base',PATH),1)
+        p['cluster_review'].append({'cluster_id':'c-2','decision':'暂不命题','reason':'Already has a pending candidate'})
+        with self.assertRaises(ValueError):validate(reg,p,'base',PATH)
 class SynthesisTests(unittest.TestCase):
     def test_valid(self):self.assertEqual(validate(R,REPORT,'base',PATH),1)
     def test_v2_required_for_new_reports(self):
         p=deepcopy(REPORT);p['version']=1;p['key_trends']=[dict(ITEM_V1)]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
     def test_v1_accepted_for_legacy_reports(self):
-        p=deepcopy(REPORT);p['version']=1;p['key_trends']=[dict(ITEM_V1)];p['review_date']='2026-12-28'
+        p=deepcopy(REPORT);p['version']=1;p['key_trends']=[dict(ITEM_V1)];p['review_date']='2026-12-28';p.pop('intake_triage');p.pop('cluster_review')
         legacy=deepcopy(p);legacy['review_date']='2026-12-25';legacy['period_start']='2026-12-14';legacy['period_end']='2026-12-20'
         legacy['stats']=snapshot_stats(R,date(2026,12,14),date(2026,12,20))
         self.assertEqual(validate(R,legacy,'base','synthesis/weekly-2026-12-20.json'),1)

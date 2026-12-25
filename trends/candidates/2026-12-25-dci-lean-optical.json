@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "agent": "trend-pipeline",
+  "created": "2026-12-25",
+  "parent": "o-dci",
+  "cluster": {
+    "kind": "node",
+    "id": "o-dci"
+  },
+  "proposition": {
+    "claim": "至 2027-12-31，面向超大规模云与 AI 的数据中心互联光层从 CDC ROADM 转向 CDA ROADM、转发器直连（TDA）与可插拔相干模块，IP 路由与光传输在同一平台融合部署。",
+    "actors": [
+      "Ciena",
+      "Nokia",
+      "Hotwire Communications"
+    ],
+    "mechanism": "点到点大容量互联不需要全灵活 ROADM；可插拔相干与 IP 光融合减少网元数量、功耗与运维环节。",
+    "horizon": "2027-12-31",
+    "confirm": "期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。",
+    "refute": "公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
+    "indicators": [
+      "coherent-wave-rate"
+    ]
+  },
+  "evidence_ids": [
+    "e-071a7ad4a0538da550b9400c",
+    "e-4ada081877438011cdbc4ee5"
+  ],
+  "rationale": "Ciena 描述 MOFN 光层从 CDC ROADM 向 CDA ROADM 或转发器直连（TDA）与可插拔相干演进；Nokia 7750 在 Hotwire 网络把 IP 与光能力集中到单平台（预计 2027 年初上线）。两者都在减少光层网元，方向一致但目前只有厂商方案与计划。"
+}

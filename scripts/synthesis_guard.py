@@ -24,6 +24,12 @@ STAGE_CURVES={'技术成熟':('原理探索','原型验证','现场试验','商�
 STAGE={'curve','phase','previous','basis','evidence_ids'}
 PRIORITIES={'高':3,'中':2,'低':1}
 V2_FROM=date(2026,12,26)
+# Contract v3 (TRENDS.md): every newly ingested verified leaf and every open signal
+# cluster must be explicitly triaged, so late-ingested or back-dated signals cannot
+# silently fall outside an event-date window.
+V3_FROM=date(2026,12,27)
+TRIAGE={'纳入研判','并入既有判断','暂不纳入'}
+CLUSTER_DECISIONS={'提出候选命题','已有命题覆盖','暂不命题'}
 MAX_HIGH=2
 HEADLINE_MAX=36
 
@@ -111,12 +117,31 @@ def validate_addendum(report,add,base_sha,path):
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
     return len(items)
 
-def validate(reg,report,base_sha,path):
-    require(isinstance(report,dict) and set(report)==FIELDS,'Invalid synthesis fields')
-    require(report['version'] in (1,2) and report['agent']=='periodic-synthesis','Invalid synthesis author/version')
+def validate_triage(reg,report,newly):
+    """v3: explicit disposition of every newly ingested leaf and every open signal cluster."""
+    cited={i for s in SECTIONS for it in report[s] for i in it['evidence_ids']+it['counter_evidence_ids']}
+    seen=set()
+    for t in report['intake_triage']:
+        require(isinstance(t,dict) and set(t)=={'id','decision','reason'} and t['decision'] in TRIAGE,'Invalid intake_triage entry')
+        require(t['id'] in newly and t['id'] not in seen,'intake_triage must list newly ingested leaves once: '+str(t['id']))
+        text_field(t,'reason');seen.add(t['id'])
+    missing=sorted(set(newly)-seen-cited)
+    require(not missing,'Newly ingested verified leaves lack triage: '+', '.join(missing[:8]))
+    open_clusters={c['id'] for c in reg.get('trends',{}).get('clusters',[]) if c['state']=='待命题化'}
+    done=set()
+    for c in report['cluster_review']:
+        require(isinstance(c,dict) and set(c)=={'cluster_id','decision','reason'} and c['decision'] in CLUSTER_DECISIONS,'Invalid cluster_review entry')
+        require(c['cluster_id'] in open_clusters and c['cluster_id'] not in done,'cluster_review must list open clusters once: '+str(c['cluster_id']))
+        text_field(c,'reason');done.add(c['cluster_id'])
+    require(done==open_clusters,'Open signal clusters lack review: '+', '.join(sorted(open_clusters-done)[:8]))
+
+def validate(reg,report,base_sha,path,newly=None):
+    require(isinstance(report,dict) and set(report)==(FIELDS|{'intake_triage','cluster_review'} if report.get('version')==3 else FIELDS),'Invalid synthesis fields')
+    require(isinstance(report,dict) and report.get('version') in (1,2,3) and report.get('agent')=='periodic-synthesis','Invalid synthesis author/version')
     review_day=exact_date(report['review_date'])
-    require(report['version']==2 or review_day<V2_FROM,'Reports reviewed from 2026-12-26 must use synthesis contract v2')
-    fields=ITEM_V2 if report['version']==2 else ITEM
+    require(report['version']>=2 or review_day<V2_FROM,'Reports reviewed from 2026-12-26 must use synthesis contract v2')
+    require(report['version']==3 or review_day<V3_FROM,'Reports reviewed from 2026-12-27 must use synthesis contract v3 (intake_triage, cluster_review)')
+    fields=ITEM_V2 if report['version']>=2 else ITEM
     highs=0
     require(report['base_sha']==base_sha,'Stale synthesis base')
     m=REPORT.fullmatch(path)
@@ -133,7 +158,7 @@ def validate(reg,report,base_sha,path):
         require(isinstance(items,list) and len(items)<=limit,f'Too many {section}')
         for item in items:
             require(isinstance(item,dict) and set(item)==fields,'Invalid synthesis item fields')
-            if report['version']==2:
+            if report['version']>=2:
                 for f in ('headline','implication','signals'):text_field(item,f)
                 require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
                 require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
@@ -153,11 +178,24 @@ def validate(reg,report,base_sha,path):
             if section=='major_topics':
                 require(len({bucket(by[i],by) for i in refs}-{None})>=2,
                         'Major topic must connect at least two structural buckets')
-        if report['version']==2:
+        if report['version']>=2:
             ranks=[PRIORITIES[i['priority']] for i in items]
             require(ranks==sorted(ranks,reverse=True),f'{section} must be ordered from highest to lowest priority')
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
+    if report['version']==3:validate_triage(reg,report,set(newly or ()))
     return sum(len(report[s]) for s in SECTIONS)
+
+def newly_ingested(base,reg,review_date):
+    """Verified leaves present at base but absent from the base of the latest earlier report."""
+    prior=[]
+    for p in git('ls-tree','-r','--name-only',base,'synthesis').splitlines():
+        if REPORT.fullmatch(p):
+            r=json.loads(git('show',f'{base}:{p}'))
+            if r['review_date']<=review_date:prior.append((r['review_date'],r['base_sha']))
+    ids=lambda g:{n['id'] for n in g['nodes'] if n['kind']=='evidence' and n['status']=='已核实'}
+    if not prior:return ids(reg)
+    old=json.loads(git('show',f'{max(prior)[1]}:registry.json'))
+    return ids(reg)-ids(old)
 
 def changed_paths(changes):
     added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p))]
@@ -181,7 +219,7 @@ def main():
         return
     registry=json.loads(git('show',f'{base}:registry.json'))
     report=json.loads((ROOT/path).read_text(encoding='utf-8'))
-    count=validate(registry,report,base,path)
+    count=validate(registry,report,base,path,newly_ingested(base,registry,report['review_date']) if report.get('version')==3 else None)
     print(f'Synthesis gate: {count} evidence-anchored research items, exact base {base}; no knowledge nodes edited.')
 
 if __name__=='__main__':

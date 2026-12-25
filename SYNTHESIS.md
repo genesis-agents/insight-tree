@@ -81,6 +81,18 @@
 
 cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同一 ITEM 字段（v2 含 headline、priority、implication、signals、stages；2026-12-26 前审视的历史报告保留 v1，不改写），数量和支撑证据门槛不同，引用真实 ID。禁止复制原文大段文本或编造计量、关系、实验结果。
 
+### 契约 v3：漏检防线（2026-12-27 起审视的报告必须使用）
+
+按事件日期取窗口会漏掉“晚入库”或“历史补录”的信号（例：MOFN 三条证据 12-24 才入库，事件分别在 2025-10、2026-05、2026-12-04，被基线、周报、月报同时漏掉）。v3 在 v2 基础上增加两个顶层字段，门禁强制：
+
+```json
+"intake_triage": [{"id":"<上一份报告基线之后新入库的已核实证据>","decision":"纳入研判|并入既有判断|暂不纳入","reason":"<理由>"}],
+"cluster_review": [{"cluster_id":"<基线 registry.trends.clusters 中状态为 待命题化 的簇>","decision":"提出候选命题|已有命题覆盖|暂不命题","reason":"<理由>"}]
+```
+
+- 新入库 = 本报告基线 registry 中存在、而上一份报告（按 review_date 最近）基线 registry 中不存在的已核实证据；已被任一条目 evidence_ids / counter_evidence_ids 引用的视为已处置。
+- 每个 `待命题化` 信号簇必须逐个处置一次；选择“提出候选命题”的，按 [TRENDS.md](TRENDS.md) 另开 `trends/` 纯追加 PR 提交候选命题文件，候选未经人工批准不是趋势。
+
 ## 发布与闭环
 
 1. 读取当前 main HEAD、AGENTS.md、GROWTH.md、STRUCTURE.md、DEDUP.md、AGENT_API.md、ENTITY_REVIEW.md、registry.json、entities.json、TREE.md、最近日志/回执/已发布报告/开放队列。对相关节点正文逐项查证，必要时重新打开原始公开来源。事件日期以实际记录为准，不将历史节点更新时间当事件日期。主动发现前期未覆盖主干、证据断层和待验证线索，为下一次 daily/weekly Agent 格式化研究问题。

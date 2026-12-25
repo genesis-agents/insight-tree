@@ -25786,5 +25786,1424 @@
       },
       "snapshot": "6f17252be2abb2bb61b4b6ef714fc4c70856b14fcb6d9f1b79465096ef78bc52"
     }
+  },
+  "trends": {
+    "as_of": "2026-12-24",
+    "propositions": [],
+    "candidates": [
+      {
+        "path": "trends/candidates/2026-12-25-dci-mofn.json",
+        "version": 1,
+        "agent": "trend-pipeline",
+        "created": "2026-12-25",
+        "parent": "o-dci",
+        "cluster": {
+          "kind": "entity",
+          "id": "concept-7ec6d3bba6ebb771"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，北美长途/城域光纤运营商把 MOFN（运营商负责光层设计、建设、监测与运维的客户专用光网络）作为面向超大规模云与 AI 数据中心的主要交付形态之一，而不再只出售暗纤。",
+          "actors": [
+            "Lumen",
+            "Zayo",
+            "Ciena"
+          ],
+          "mechanism": "AI 数据中心互联对容量和上线速度的要求超过客户自建光层的节奏；运营商把暗纤、光设备与运维打包交付，设备商以简化光层降低运营商的运维成本。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。",
+          "refute": "期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
+          "indicators": [
+            "ai-fiber-route-miles"
+          ]
+        },
+        "evidence_ids": [
+          "e-a98e5b510cb88f397b3170cb",
+          "e-071a7ad4a0538da550b9400c",
+          "e-21aa1cbcea3487ebf8063488"
+        ],
+        "rationale": "三家独立主体在 14 个月内先后公开 MOFN：Lumen（2025-10，暗纤上的托管专用光网络）、Ciena（2026-05，面向 hyperscaler 的 MOFN 光层设计）、Zayo（2026-12，Flexible MOFN 正式产品）。这是同一交付形态的持续出现，而「跨数据中心光互联」标签无法表达它。"
+      },
+      {
+        "path": "trends/candidates/2026-12-25-dci-lean-optical.json",
+        "version": 1,
+        "agent": "trend-pipeline",
+        "created": "2026-12-25",
+        "parent": "o-dci",
+        "cluster": {
+          "kind": "node",
+          "id": "o-dci"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，面向超大规模云与 AI 的数据中心互联光层从 CDC ROADM 转向 CDA ROADM、转发器直连（TDA）与可插拔相干模块，IP 路由与光传输在同一平台融合部署。",
+          "actors": [
+            "Ciena",
+            "Nokia",
+            "Hotwire Communications"
+          ],
+          "mechanism": "点到点大容量互联不需要全灵活 ROADM；可插拔相干与 IP 光融合减少网元数量、功耗与运维环节。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。",
+          "refute": "公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
+          "indicators": [
+            "coherent-wave-rate"
+          ]
+        },
+        "evidence_ids": [
+          "e-071a7ad4a0538da550b9400c",
+          "e-4ada081877438011cdbc4ee5"
+        ],
+        "rationale": "Ciena 描述 MOFN 光层从 CDC ROADM 向 CDA ROADM 或转发器直连（TDA）与可插拔相干演进；Nokia 7750 在 Hotwire 网络把 IP 与光能力集中到单平台（预计 2027 年初上线）。两者都在减少光层网元，方向一致但目前只有厂商方案与计划。"
+      },
+      {
+        "path": "trends/candidates/2026-12-25-dci-ai-longhaul.json",
+        "version": 1,
+        "agent": "trend-pipeline",
+        "created": "2026-12-25",
+        "parent": "o-dci",
+        "cluster": {
+          "kind": "node",
+          "id": "o-dci"
+        },
+        "proposition": {
+          "claim": "2026–2028 年，北美长途光纤投资从既有路由扩容转向为 AI 数据中心园区新建长途路由，运营商宣布的新建路由里程按计划兑现为已投入服务里程。",
+          "actors": [
+            "Zayo",
+            "NVIDIA",
+            "Corning",
+            "Aureon"
+          ],
+          "mechanism": "AI 园区选址追随电力而远离既有网络枢纽，需要新建连接园区与都会/云区域的长途路由；长期光纤供应协议锁定光纤产能。",
+          "horizon": "2028-12-31",
+          "confirm": "到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。",
+          "refute": "新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
+          "indicators": [
+            "ai-fiber-route-miles",
+            "optical-link-capacity"
+          ]
+        },
+        "evidence_ids": [
+          "e-eb369291255846a7f4ca1681",
+          "e-2b2fb65a6d9c0ccc5f14a416"
+        ],
+        "rationale": "Zayo 宣布至 2030 年新建 15,000 路由英里（与 NVIDIA 合作超过 8,000 英里、622 英里已开通），Aureon 新建北达科他至芝加哥 100 Tb/s 线路：新建路由而非扩容，指向 AI 园区选址带来的长途结构变化。"
+      },
+      {
+        "path": "trends/candidates/2026-12-25-dci-100t-line.json",
+        "version": 1,
+        "agent": "trend-pipeline",
+        "created": "2026-12-25",
+        "parent": "o-dci",
+        "cluster": {
+          "kind": "node",
+          "id": "o-dci"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，新建 AI 数据中心互联长途线路的公开设计普遍同时采用 Super C+L 波段与不低于 1.2 Tb/s 的单波速率，单纤对设计容量达到 100 Tb/s 级。",
+          "actors": [
+            "Nokia",
+            "Aureon",
+            "Tejas Networks"
+          ],
+          "mechanism": "单波速率提升与 C+L 扩展频谱叠加，在不新增光纤对的前提下提高单纤容量，降低 AI 园区互联的每比特成本。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。",
+          "refute": "期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
+          "indicators": [
+            "coherent-wave-rate",
+            "optical-link-capacity"
+          ]
+        },
+        "evidence_ids": [
+          "e-2b2fb65a6d9c0ccc5f14a416",
+          "e-o-dci-tejas-20261221"
+        ],
+        "rationale": "Aureon 线路初始设计 100 Tb/s、可扩展 400 Tb/s，采用 Super C/L 与 ICE7 1.2T 相干；Tejas 长途 DCI 仍以 400G/800G 波长达到 7 Tbps 以上。两者构成「新建线路是否以 C+L 与 1.2T 级单波为基线」的正反对照。"
+      }
+    ],
+    "clusters": [
+      {
+        "kind": "node",
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "signals": 7,
+        "publishers": 6,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-25840752b9e41b87",
+          "org-2ab6d53e717a0e0d",
+          "org-456f45fddc2e725c",
+          "org-586f97c232f64629",
+          "org-687c1f4c391cbe05",
+          "org-7aca73158761626c",
+          "org-7c3cc56409a93bb7",
+          "org-c968f48cbb51436e",
+          "org-nvidia",
+          "org-powertel",
+          "org-tejas"
+        ],
+        "first": "2025-10-17",
+        "last": "2026-12-21",
+        "quarters": [
+          0,
+          2,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-a98e5b510cb88f397b3170cb",
+          "e-071a7ad4a0538da550b9400c",
+          "e-2b2fb65a6d9c0ccc5f14a416",
+          "e-4ada081877438011cdbc4ee5",
+          "e-21aa1cbcea3487ebf8063488",
+          "e-eb369291255846a7f4ca1681",
+          "e-o-dci-tejas-20261221"
+        ],
+        "covered_by": [],
+        "state": "候选待批",
+        "candidates": [
+          "trends/candidates/2026-12-25-dci-100t-line.json",
+          "trends/candidates/2026-12-25-dci-ai-longhaul.json",
+          "trends/candidates/2026-12-25-dci-lean-optical.json",
+          "trends/candidates/2026-12-25-dci-mofn.json"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "n-kv2",
+        "title": "集群内共享与迁移",
+        "signals": 5,
+        "publishers": 3,
+        "organizations": [
+          "org-0cd06ce83ffbb471",
+          "org-3df3aeffc010ed87",
+          "org-71f532cf0a4272bb",
+          "org-9fbf261b62c1d7c0",
+          "org-b3eee86d7071fe27",
+          "org-c47db7d91e32416a",
+          "org-cdfbd50464948366",
+          "org-google",
+          "org-nvidia"
+        ],
+        "first": "2026-03-12",
+        "last": "2026-12-23",
+        "quarters": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-n-dynamo",
+          "e-470ae3b79587f43bb8f101c5",
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-n-kv-llmd-tpu-20261222",
+          "e-962bd363a12fcfc2238487d9"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "ai-compute-memory",
+        "title": "AI 加速器与存储架构",
+        "signals": 6,
+        "publishers": 5,
+        "organizations": [
+          "org-240389f4b730bad4",
+          "org-96eebba49dbbf422"
+        ],
+        "first": "2026-12-21",
+        "last": "2026-12-23",
+        "quarters": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-2c4e012764d1e285c9a96ef9",
+          "e-b91cdd64878bf7f0f5f8a5fe",
+          "e-003cde232f3e597d3fdf6a3f",
+          "e-71a08b8dccf8bfe2a3da4ac9",
+          "e-82cf11057499e945d3a85823",
+          "e-d541cd30592eaed7e483cabd"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "w-arch",
+        "title": "无线网络架构",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-27c348ea4f724d9a",
+          "org-335280a486601e2d",
+          "org-3gpp",
+          "org-aacca8bcb37aefa0",
+          "org-d78c885f62110165",
+          "org-ericsson",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-12-21",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-8978553a8ccbe4bd38c91713",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-f0c5cf8eec70d71e4d2c0183"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-airan",
+        "title": "AI-RAN",
+        "signals": 5,
+        "publishers": 5,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-96eebba49dbbf422",
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-acde3a753a27125fd5da21cc",
+          "e-09dca9f505e9507929cb97cd",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-6ae6315ef818c054",
+        "title": "Massive MIMO",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-27b8bd373dace457",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-7f1372afe1651394",
+          "org-ericsson",
+          "org-nvidia"
+        ],
+        "first": "2026-05-20",
+        "last": "2026-12-21",
+        "quarters": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-85f3e7bc5ced21cf21b4c4b3",
+          "e-d779c48c530416b328988429"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-cpo",
+        "title": "Co-Packaged Optics (CPO)",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-2ab6d53e717a0e0d",
+          "org-96eebba49dbbf422",
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-09dca9f505e9507929cb97cd",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-88a1a75812a05316",
+          "org-nvidia",
+          "org-uec"
+        ],
+        "first": "2026-03-12",
+        "last": "2026-12-21",
+        "quarters": [
+          1,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-33e145d5b538ea9f109a1d33",
+          "e-n-uec-11-20261012",
+          "e-9435a4fd45d1b8afd6a14acf",
+          "e-36a73e7707ac3599d2a0e1fc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-silicon-photonics",
+        "title": "Silicon Photonics",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-e972546000b214f3",
+          "org-ef05ef74122c50e1",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-21",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-dwdm",
+        "title": "Dense Wavelength Division Multiplexing",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-515be83ca6902753",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-powertel",
+          "org-tejas"
+        ],
+        "first": "2026-03-11",
+        "last": "2026-12-21",
+        "quarters": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "evidence_ids": [
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-abcb0b2df097f7d13c7d4444",
+          "e-o-dci-tejas-20261221"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-kvdn",
+        "title": "KV Distribution Network",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-738e22f0acab814c",
+          "org-nvidia"
+        ],
+        "first": "2026-08-06",
+        "last": "2026-12-23",
+        "quarters": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-n-patent",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-e18fd34e3b49d769b93a2363"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "concept-7ec6d3bba6ebb771",
+        "title": "Managed Optical Fiber Network",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-25840752b9e41b87",
+          "org-456f45fddc2e725c"
+        ],
+        "first": "2025-10-17",
+        "last": "2026-12-04",
+        "quarters": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "evidence_ids": [
+          "e-a98e5b510cb88f397b3170cb",
+          "e-071a7ad4a0538da550b9400c",
+          "e-21aa1cbcea3487ebf8063488"
+        ],
+        "covered_by": [],
+        "state": "候选待批",
+        "candidates": [
+          "trends/candidates/2026-12-25-dci-mofn.json"
+        ]
+      }
+    ],
+    "legacy_directions": [
+      {
+        "id": "n-autonomy",
+        "title": "自治网络与网络智能体",
+        "signals": 2
+      },
+      {
+        "id": "n-bus",
+        "title": "嵌入式推理数据总线",
+        "signals": 0
+      },
+      {
+        "id": "n-data",
+        "title": "网络数据与流式计算融合",
+        "signals": 0
+      },
+      {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "signals": 1
+      },
+      {
+        "id": "n-kv2",
+        "title": "集群内共享与迁移",
+        "signals": 5
+      },
+      {
+        "id": "n-kv3",
+        "title": "KV 感知路由",
+        "signals": 1
+      },
+      {
+        "id": "n-kv4",
+        "title": "跨集群 KV 传输",
+        "signals": 1
+      },
+      {
+        "id": "n-kv5",
+        "title": "跨地域 / 跨云 KV 分发",
+        "signals": 0
+      },
+      {
+        "id": "n-protocol",
+        "title": "从网络优化到协议机制发现",
+        "signals": 0
+      },
+      {
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "signals": 4
+      },
+      {
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "signals": 2
+      },
+      {
+        "id": "n-test",
+        "title": "网络仿真与自主实验闭环",
+        "signals": 1
+      },
+      {
+        "id": "n-wa",
+        "title": "跨集群与跨地域 AI 网络",
+        "signals": 1
+      },
+      {
+        "id": "n-world",
+        "title": "网络世界模型",
+        "signals": 0
+      },
+      {
+        "id": "o-auto",
+        "title": "自治光系统实验闭环",
+        "signals": 0
+      },
+      {
+        "id": "o-cl",
+        "title": "C+L 与宽带光系统",
+        "signals": 0
+      },
+      {
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "signals": 2
+      },
+      {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "signals": 4
+      },
+      {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "signals": 7
+      },
+      {
+        "id": "o-dmb",
+        "title": "多路子载波与 DMB",
+        "signals": 0
+      },
+      {
+        "id": "o-fst",
+        "title": "全频谱转发 FST",
+        "signals": 0
+      },
+      {
+        "id": "o-hcf",
+        "title": "空芯光纤与低时延光链路",
+        "signals": 1
+      },
+      {
+        "id": "o-inverse",
+        "title": "光子结构逆向设计",
+        "signals": 0
+      },
+      {
+        "id": "o-microled",
+        "title": "短距 microLED 光互联",
+        "signals": 1
+      },
+      {
+        "id": "o-ocs",
+        "title": "光路交换与 AI 集群",
+        "signals": 0
+      },
+      {
+        "id": "o-physics",
+        "title": "物理模型与可微仿真",
+        "signals": 0
+      },
+      {
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "signals": 2
+      },
+      {
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "signals": 4
+      },
+      {
+        "id": "w-core",
+        "title": "Agentic Core / AI 原生核心网",
+        "signals": 0
+      },
+      {
+        "id": "w-design",
+        "title": "从参数优化到空口结构发现",
+        "signals": 0
+      },
+      {
+        "id": "w-edge",
+        "title": "端侧、基站与边缘推理",
+        "signals": 1
+      },
+      {
+        "id": "w-lowpower",
+        "title": "低功耗无线与节能",
+        "signals": 0
+      },
+      {
+        "id": "w-mimo",
+        "title": "极致 MIMO 与连续覆盖",
+        "signals": 2
+      },
+      {
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "signals": 2
+      },
+      {
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "signals": 2
+      },
+      {
+        "id": "w-token",
+        "title": "Token 通信与语义传输",
+        "signals": 0
+      },
+      {
+        "id": "w-waveform",
+        "title": "波形与编码演进",
+        "signals": 0
+      },
+      {
+        "id": "w-world",
+        "title": "无线环境/认知模型",
+        "signals": 0
+      }
+    ],
+    "indicators": [
+      {
+        "id": "switch-asic-capacity",
+        "name": "以太网交换芯片单芯片容量",
+        "unit": "Tb/s",
+        "definition": "商用以太网交换 ASIC 单芯片总交换带宽，按厂商发布或量产公告口径。",
+        "anchor": "n-scaleout",
+        "comparability": "同一厂商各代可直接比较；跨厂商需注意是否同为单片、同为量产。",
+        "watch": [
+          {
+            "name": "Broadcom 新闻",
+            "url": "https://www.broadcom.com/company/news"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "switch-asic-capacity",
+            "evidence_id": "e-33e145d5b538ea9f109a1d33",
+            "metric_label": "单芯片交换容量",
+            "value": 102.4,
+            "subject": "Broadcom Tomahawk 6（量产）",
+            "basis": "厂商规格",
+            "date": "2026-03-12",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Broadcom 新闻稿标题"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-03-12",
+          "last": "2026-03-12",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "ethernet-max-rate",
+        "name": "IEEE 802.3 标准最高 MAC 速率",
+        "unit": "Tb/s",
+        "definition": "IEEE SA 批准的 802.3 修订中最高 MAC 数据速率，按批准日期计。",
+        "anchor": "n-scaleout",
+        "comparability": "标准规定值，代际可直接比较；批准日期不等于商用日期。",
+        "watch": [
+          {
+            "name": "IEEE 802.3 工作组",
+            "url": "https://www.ieee802.org/3/"
+          },
+          {
+            "name": "IEEE SA 标准",
+            "url": "https://standards.ieee.org/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "ethernet-max-rate",
+            "evidence_id": "e-9435a4fd45d1b8afd6a14acf",
+            "metric_label": "速率范围",
+            "value": 1.6,
+            "subject": "IEEE 802.3dj-2026",
+            "basis": "标准规定",
+            "date": "2026-12-09",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "官方标准标题"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-09",
+          "last": "2026-12-09",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "scaleup-lane-rate",
+        "name": "超节点互联单通道速率",
+        "unit": "Gb/s",
+        "definition": "超节点（scale-up）开放互联规范或产品的单通道/单 lane 速率。",
+        "anchor": "n-scaleup",
+        "comparability": "规范标称值与产品实测不可混用；按 basis 区分。",
+        "watch": [
+          {
+            "name": "UALink 联盟",
+            "url": "https://ualinkconsortium.org/"
+          },
+          {
+            "name": "UEC 联盟",
+            "url": "https://ultraethernet.org/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "scaleup-lane-rate",
+            "evidence_id": "e-8bff4427c697046b8f0d201b",
+            "metric_label": "每通道连接速率",
+            "value": 200,
+            "subject": "UALink 200G 1.0",
+            "basis": "标准规定",
+            "date": "2025-04-08",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "UALink 200G 1.0 规范标称值"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2025-04-08",
+          "last": "2025-04-08",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "scaleup-domain-size",
+        "name": "超节点单域加速器数量",
+        "unit": "个加速器",
+        "definition": "单个 scale-up 互联域内可直接内存语义互联的加速器数量上限或部署值。",
+        "anchor": "n-scaleup",
+        "comparability": "规范上限与实际部署规模需按 basis 区分。",
+        "watch": [
+          {
+            "name": "UALink 联盟",
+            "url": "https://ualinkconsortium.org/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "scaleup-domain-size",
+            "evidence_id": "e-8bff4427c697046b8f0d201b",
+            "metric_label": "每 pod 连接规模",
+            "value": 1024,
+            "subject": "UALink 200G 1.0（规范上限）",
+            "basis": "标准规定",
+            "date": "2025-04-08",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "联盟官方发布的规范上限，并非实测部署规模"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2025-04-08",
+          "last": "2025-04-08",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "accelerator-scaleout-bandwidth",
+        "name": "每加速器 scale-out 网络带宽",
+        "unit": "Tb/s",
+        "definition": "公有云或系统厂商公布的每 GPU/加速器横向扩展网络带宽。",
+        "anchor": "n-scaleout",
+        "comparability": "按每加速器归一；整机或整柜带宽不计入。",
+        "watch": [
+          {
+            "name": "AWS EFA",
+            "url": "https://aws.amazon.com/hpc/efa/"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "accelerator-scaleout-bandwidth",
+            "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
+            "metric_label": "EFA 带宽",
+            "value": 1.6,
+            "subject": "AWS EFAv5（Vera Rubin 实例）",
+            "basis": "厂商规格",
+            "date": "2026-12-21",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "AWS 公布的 Vera Rubin 实例配置"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-21",
+          "last": "2026-12-21",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "coherent-wave-rate",
+        "name": "相干光单波速率",
+        "unit": "Gb/s",
+        "definition": "相干光模块或线路系统单波长净速率（部署或产品规格）。",
+        "anchor": "o-coherent",
+        "comparability": "模块规格与线路部署需按 basis 区分；取所列最高单波速率。",
+        "watch": [
+          {
+            "name": "OIF",
+            "url": "https://www.oiforum.com/"
+          },
+          {
+            "name": "Ciena 新闻",
+            "url": "https://www.ciena.com/about/newsroom"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "coherent-wave-rate",
+            "evidence_id": "e-071a7ad4a0538da550b9400c",
+            "metric_label": "相干可插拔模块能力",
+            "value": 800,
+            "subject": "Ciena 相干可插拔（技术表）",
+            "basis": "厂商规格",
+            "date": "2026-05-14",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Ciena 技术表列出的模块传输能力，非某 MOFN 实际承载速率或独立测试结果。"
+          },
+          {
+            "indicator": "coherent-wave-rate",
+            "evidence_id": "e-o-dci-tejas-20261221",
+            "metric_label": "相关波长",
+            "value": 800,
+            "subject": "Tejas / PowerTel 长途 DCI（部署波长）",
+            "basis": "厂商自报",
+            "date": "2026-12-21",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "多条业务波长，未推定单链路总利用率"
+          }
+        ],
+        "coverage": {
+          "points": 2,
+          "subjects": 2,
+          "dates": 2,
+          "first": "2026-05-14",
+          "last": "2026-12-21",
+          "state": "时间序列"
+        }
+      },
+      {
+        "id": "optical-link-capacity",
+        "name": "单条长途/DCI 光链路容量",
+        "unit": "Tb/s",
+        "definition": "运营商公开的单条长途或数据中心互联光链路设计或开通容量。",
+        "anchor": "o-dci",
+        "comparability": "设计容量与已开通容量不同；不代表实时吞吐。",
+        "watch": [
+          {
+            "name": "Nokia 新闻",
+            "url": "https://www.nokia.com/newsroom/"
+          },
+          {
+            "name": "Ciena 新闻",
+            "url": "https://www.ciena.com/about/newsroom"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "optical-link-capacity",
+            "evidence_id": "e-o-dci-tejas-20261221",
+            "metric_label": "链路容量",
+            "value": 7,
+            "subject": "Tejas / PowerTel 长途 DCI（已开通，>7）",
+            "basis": "厂商自报",
+            "date": "2026-12-21",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "厂商公开披露；容量口径非实时吞吐"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-21",
+          "last": "2026-12-21",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "ai-fiber-route-miles",
+        "name": "面向 AI 的新建长途光纤路由里程",
+        "unit": "路由英里",
+        "definition": "运营商宣布或已开通、明确面向 AI 数据中心的新建长途光纤路由里程。",
+        "anchor": "o-dci",
+        "comparability": "宣布计划与已投入服务必须按 basis 区分；按公司分列，不跨公司加总。",
+        "watch": [
+          {
+            "name": "Zayo 新闻",
+            "url": "https://www.zayo.com/newsroom/"
+          },
+          {
+            "name": "Lumen 新闻",
+            "url": "https://news.lumen.com/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "ai-fiber-route-miles",
+            "evidence_id": "e-eb369291255846a7f4ca1681",
+            "metric_label": "扩建计划",
+            "value": 15000,
+            "subject": "Zayo（至 2030 年计划）",
+            "basis": "厂商宣布计划",
+            "date": "2026-12-17",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "厂商宣布的扩建计划，Corning 长期供应协议支持，非已建成"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-17",
+          "last": "2026-12-17",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "us-midband-spectrum",
+        "name": "美国新释放中频段频谱",
+        "unit": "MHz",
+        "definition": "FCC 命令或拍卖确定的新增中频段（1–7 GHz）商用频谱带宽。",
+        "anchor": "w-spectrum",
+        "comparability": "监管文件口径，按命令通过日期计。",
+        "watch": [
+          {
+            "name": "FCC 拍卖",
+            "url": "https://www.fcc.gov/auctions"
+          },
+          {
+            "name": "FCC 文件",
+            "url": "https://docs.fcc.gov/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "us-midband-spectrum",
+            "evidence_id": "e-8ef1c5df8e7e20313cb874c4",
+            "metric_label": "拍卖频谱",
+            "value": 160,
+            "subject": "FCC 26-46 Upper C-band",
+            "basis": "监管文件",
+            "date": "2026-07-22",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "FCC 26-46 第 3 段"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-07-22",
+          "last": "2026-07-22",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "radio-bandwidth",
+        "name": "基站射频瞬时/载波带宽",
+        "unit": "MHz",
+        "definition": "基站射频单元瞬时带宽或单载波带宽（商用产品或外场试验）。",
+        "anchor": "w-mimo",
+        "comparability": "瞬时带宽与载波带宽是不同口径，subject 中注明。",
+        "watch": [
+          {
+            "name": "Ericsson 新闻",
+            "url": "https://www.ericsson.com/en/newsroom"
+          },
+          {
+            "name": "Nokia 新闻",
+            "url": "https://www.nokia.com/newsroom/"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "radio-bandwidth",
+            "evidence_id": "e-afca875542e299df4d52457a",
+            "metric_label": "载波带宽",
+            "value": 400,
+            "subject": "Verizon/Ericsson 7 GHz 预标准 6G（载波带宽，外场）",
+            "basis": "厂商自报",
+            "date": "2026-10-15",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "预标准 6G 协议栈，7 GHz 频段，厂商新闻稿"
+          },
+          {
+            "indicator": "radio-bandwidth",
+            "evidence_id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "metric_label": "瞬时带宽",
+            "value": 600,
+            "subject": "Ericsson AIR 3267（瞬时带宽，产品规格）",
+            "basis": "厂商规格",
+            "date": "2026-12-21",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Ericsson 官方稿对 AIR 3267 的规格宣称；KDDI 三载波合计利用 240 MHz，商用部署计划 2027 年 Q1"
+          }
+        ],
+        "coverage": {
+          "points": 2,
+          "subjects": 2,
+          "dates": 2,
+          "first": "2026-10-15",
+          "last": "2026-12-21",
+          "state": "时间序列"
+        }
+      },
+      {
+        "id": "ai-ran-spectral-gain",
+        "name": "AI-RAN 频谱效率增益",
+        "unit": "%",
+        "definition": "运营商商用网或外场试验中 AI 方法相对传统算法的频谱效率提升。",
+        "anchor": "w-ai-ran",
+        "comparability": "均为单站/试验口径，非全网；不与吞吐提升混用。",
+        "watch": [
+          {
+            "name": "AI-RAN Alliance",
+            "url": "https://ai-ran.org/"
+          },
+          {
+            "name": "T-Mobile 新闻",
+            "url": "https://www.t-mobile.com/news"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "ai-ran-spectral-gain",
+            "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+            "metric_label": "AI 链路自适应",
+            "value": 10,
+            "subject": "Ericsson @ T-Mobile（AI 链路自适应，试验）",
+            "basis": "厂商自报",
+            "date": "2026-12-03",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Ericsson 试验"
+          },
+          {
+            "indicator": "ai-ran-spectral-gain",
+            "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+            "metric_label": "AI 波束赋形",
+            "value": 12,
+            "subject": "Ericsson @ T-Mobile（AI 波束赋形，试验）",
+            "basis": "厂商自报",
+            "date": "2026-12-03",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "试验数据"
+          },
+          {
+            "indicator": "ai-ran-spectral-gain",
+            "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+            "metric_label": "上行频谱效率",
+            "value": 15,
+            "subject": "Nokia/NVIDIA @ T-Mobile（上行 AI 信道估计，单站）",
+            "basis": "厂商自报",
+            "date": "2026-12-03",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Nokia/NVIDIA 单站友好用户试验，AI 信道估计"
+          }
+        ],
+        "coverage": {
+          "points": 3,
+          "subjects": 3,
+          "dates": 1,
+          "first": "2026-12-03",
+          "last": "2026-12-03",
+          "state": "单时点"
+        }
+      },
+      {
+        "id": "accelerator-dc-revenue",
+        "name": "加速器厂商数据中心季度营收",
+        "unit": "十亿美元",
+        "definition": "GPU/加速器厂商财报披露的数据中心业务季度营收。",
+        "anchor": "ai-compute-memory",
+        "comparability": "财报口径，按财季结束日期计；各公司分部定义不同，不跨公司加总。",
+        "watch": [
+          {
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
+          },
+          {
+            "name": "AMD 投资者关系",
+            "url": "https://ir.amd.com/"
+          }
+        ],
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "accelerator-shipments",
+        "name": "AI 加速器出货量",
+        "unit": "万片",
+        "definition": "厂商或其正式文件披露的 AI 加速器出货数量。",
+        "anchor": "ai-compute-memory",
+        "comparability": "多数厂商不披露出货量；只收厂商或监管文件原文数字，不收分析师估算。",
+        "watch": [
+          {
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/edgar/search/"
+          }
+        ],
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "open-model-params",
+        "name": "开放权重大模型总参数量",
+        "unit": "十亿参数",
+        "definition": "主流开放权重模型官方模型卡或技术报告公布的总参数量（MoE 记总参数，subject 注明激活参数）。",
+        "anchor": "ai-operator-compiler",
+        "comparability": "以官方模型卡为准；不同架构（稠密/MoE）需在 subject 注明。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "dc-flexible-load",
+        "name": "数据中心可调负载签约容量",
+        "unit": "GW",
+        "definition": "数据中心运营者与电网签约的需求响应/可调负载容量。",
+        "anchor": "ai-grid-workload-orchestration",
+        "comparability": "签约容量非实测削峰；按公司分列。",
+        "watch": [
+          {
+            "name": "Google 博客",
+            "url": "https://blog.google/"
+          },
+          {
+            "name": "EPRI DCFlex",
+            "url": "https://msites.epri.com/dcflex"
+          }
+        ],
+        "observations": [
+          {
+            "indicator": "dc-flexible-load",
+            "evidence_id": "e-2701672d804aadf91a348dae",
+            "metric_label": "签约需求响应容量",
+            "value": 1,
+            "subject": "Google（美国多家电力公司合同）",
+            "basis": "厂商自报",
+            "date": "2026-03-19",
+            "file": "metrics/observations/2026-12-25-baseline.json",
+            "context": "Google 自报已纳入美国多家电力公司的长期合同；非实测或持续削峰容量。"
+          }
+        ],
+        "coverage": {
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-03-19",
+          "last": "2026-03-19",
+          "state": "单时点"
+        }
+      }
+    ],
+    "rules": {
+      "cluster_days": 730,
+      "recent_days": 180,
+      "min_signals": 3
+    }
   }
 }
