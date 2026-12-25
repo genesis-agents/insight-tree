@@ -376,3 +376,45 @@ if(await lookupPublication(path))throw Error('non-main PR counted');
 })().catch(e=>{console.error(e);process.exitCode=1});
 """
         subprocess.run(['node','-'],input=env+paginator+intake+helpers+test,text=True,check=True,timeout=15)
+
+    def test_default_workspace_keeps_single_snapshot_and_complete_advanced_runtime(self):
+        import json
+        workspace=(ROOT/'scripts/workspace-template.html').read_text()
+        output=(ROOT/'tree.html').read_text()
+        data=json.loads(output.split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0])
+        legacy=json.loads(output.split('<script id="legacy-template" type="application/json">',1)[1].split('</script>',1)[0])
+        self.assertEqual(legacy,TEMPLATE)
+        self.assertEqual(len(data['nodes']),len(json.loads((ROOT/'registry.json').read_text())['nodes']))
+        for key in ('nodes','entities','ontology','quality'):
+            self.assertEqual(data[key],json.loads((ROOT/'registry.json').read_text())[key])
+        self.assertEqual(output.count('<script id="data" type="application/json">'),1)
+        for page in ('daily','period','research','map','ontology','sources','ops'):
+            self.assertIn("['"+page+"',",workspace)
+        for route in ('#growth','#synthesis','#reviews','#global','#ontology','#sources','#agents'):
+            self.assertIn(route,workspace)
+        for marker in ('scheduler-state.json','collector-progress.json','writer-state.json','discovery/radar.json'):
+            self.assertIn(marker,workspace)
+        self.assertNotIn('99.6%',workspace)
+        self.assertNotIn('离线视觉原型',workspace)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_workspace_read_gate_serial_and_session_circuit(self):
+        workspace=(ROOT/'scripts/workspace-template.html').read_text()
+        live=workspace[workspace.index("const API="):workspace.index("function syncSources()")]
+        fixture=r'''
+let calls=0,active=0,peak=0,fail=false;
+const saved=new Map(),sessionStorage={getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)};
+async function fetch(url,opts){calls++;active++;peak=Math.max(peak,active);
+ if(opts.credentials!=='omit'||opts.method!=='GET')throw Error('unsafe request');
+ await new Promise(r=>setTimeout(r,5));active--;return fail?{ok:false,status:429}:{ok:true,json:async()=>({ok:true})}}
+'''
+        probe=r'''
+(async()=>{await Promise.all([liveGet('a'),liveGet('b'),liveGet('c')]);
+ if(calls!==3||peak!==1)throw Error('parallel read');
+ fail=true;const results=await Promise.allSettled([liveGet('429'),liveGet('later'),liveGet('later2')]);
+ if(calls!==4||!LIVE.halt||saved.get('insight-ui-halt-v1')!=='1'||results.some(x=>x.status!=='rejected'))throw Error('no persistent circuit');
+ try{await liveGet('after')}catch{}
+ if(calls!==4)throw Error('retry after 429');
+})().catch(e=>{console.error(e);process.exit(1)});
+'''
+        subprocess.run(['node','-'],input=fixture+live+probe,text=True,check=True,timeout=15)

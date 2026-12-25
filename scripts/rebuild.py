@@ -33,6 +33,12 @@ def sections(body):
             current['text']+=line+'\n'
     # Related nodes and source already use structured fields in the viewer.
     return [{'title':x['title'],'text':x['text'].strip()} for x in out if x['text'].strip() and x['title'] not in {'父节点','关联节点','下级节点','原始来源'} and not x['title'].startswith('下级节点')]
+def render_workspace(legacy,embedded):
+    workspace=(ROOT/'scripts'/'workspace-template.html').read_text(encoding='utf-8')
+    # One canonical snapshot and one generated artifact; legacy advanced tools use the exact same data.
+    legacy_json=json.dumps(legacy,ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    return workspace.replace('__DATA__',embedded,1).replace('__LEGACY__',legacy_json,1)
+
 def rebuild():
     ontology_guard(ROOT)
     guard_feedback(ROOT)
@@ -107,6 +113,6 @@ def rebuild():
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
            'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}
     embedded=json.dumps({**registry,'details':details,'pages':pages},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
-    (ROOT/'tree.html').write_text(template.replace('__DATA__',embedded),encoding='utf-8')
+    (ROOT/'tree.html').write_text(render_workspace(template,embedded),encoding='utf-8')
     print(f'{len(rows)} nodes; {quality["hard_duplicate_issues"]} hard duplicates; {len(ents)} canonical entities; all structural references valid.')
 if __name__=='__main__':rebuild()
