@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-24T21:07",
-    "owner": "manual-e2e-20261224-210758",
-    "role": "discovery",
-    "started_at": "2026-12-25T02:07:58.921871Z",
-    "deadline": "2026-12-25T02:17:58.921871Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "intake:pr-138:blocked:push-required-quality:6911860c3bc90952723061ced961115ec14b9509:tree-203d6e32f3acf294e46917fe8bd71ad5ae59caaa:then-entity-review"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 60,
@@ -24,9 +15,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T02:07:58.921871Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T02:10:42.871159Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -53,6 +44,19 @@
       "ended_at": "2026-12-25T01:31:00.780183Z",
       "outcome": "budget",
       "note": "单一 Cloudflare 来源受控续跑：实际读取 2026-02-23 官方公告正文，核对最新 main 098cf697 的 registry（135 节点、173 实体），无相同正式证据，语义近邻2条已核对。Issue #137 可信 intake 回执 accepted_candidate=1，PR #138 生成证据 e-5de8a6bf156e00477e08eb74、2 个新实体候选及1条语义关系候选。PR head 6911860c3bc90952723061ced961115ec14b9509 的 workflow_dispatch quality 成功但 mergeable_state=blocked，尚未正式入库、实体审核/关系及 UI 发布未发生。须下一次授权以同 tree 203d6e32f3acf294e46917fe8bd71ad5ae59caaa 创建合规 push CI 空提交；不自动重试、不触发研究任务。20次预算含结案和最终读回，未观察429。"
+    },
+    {
+      "slot": "2026-12-24T21:07",
+      "owner": "manual-e2e-20261224-210758",
+      "role": "discovery",
+      "started_at": "2026-12-25T02:07:58.921871Z",
+      "deadline": "2026-12-25T02:17:58.921871Z",
+      "requests": 20,
+      "phase": "intake",
+      "cursor": "intake:pr-144:blocked:push-required-quality:c5740919e2249834d8f4e85ca2b292f8e6d0112a:tree-e58cc82b39f77f0212d5e3eba0feb6680d456ae8:base-4665c6cce48f8199c1098a770ecbce40fbbd7909:then-entity-review",
+      "ended_at": "2026-12-25T02:10:42.871159Z",
+      "outcome": "budget",
+      "note": "受控续跑原 Cloudflare Issue #137。main 已由 098cf697 变为 4665c6cce48f8199c1098a770ecbce40fbbd7909；实取 registry 137节点177实体，目标证据/两实体均未正式入库，重跑本地去重及语义门禁为 accepted_candidate。按原 AGENT_API 关闭过期未合并 PR #138，保留原 Issue 并移除/重加 agent-upload 标签一次，可信 GitHub Actions 回执 #8053032852 生成最新基线 PR #144，accepted_candidate=1。核查单一新增证据 e-5de8a6bf156e00477e08eb74 和5个允许文件差异。PR #144 head c5740919e2249834d8f4e85ca2b292f8e6d0112a，tree e58cc82b39f77f0212d5e3eba0feb6680d456ae8，父 4665c6cce48f8199c1098a770ecbce40fbbd7909。预检 workflow_dispatch 51707117277 success，合并 blocked。下一授权应先核对主干/PR，再以同 tree 创建空提交，fast-forward PR head 触发 push quality，正常合并后才创建独立实体审核 Issue。20请求预算含结案读回，无429，无自动重试或全量研究。"
     }
   ],
   "coverage": {
@@ -73,17 +77,18 @@
       "updated_at": "2026-12-25T01:31:00.780183Z"
     }
   },
-  "next_cursor": "intake:pr-138:blocked:push-required-quality:6911860c3bc90952723061ced961115ec14b9509:tree-203d6e32f3acf294e46917fe8bd71ad5ae59caaa:then-entity-review",
+  "next_cursor": "intake:pr-144:blocked:push-required-quality:c5740919e2249834d8f4e85ca2b292f8e6d0112a:tree-e58cc82b39f77f0212d5e3eba0feb6680d456ae8:base-4665c6cce48f8199c1098a770ecbce40fbbd7909:then-entity-review",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
     "authorization": "manual-e2e-20261224-210758",
     "allowed_slot": "2026-12-24T21:07",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "continue exactly Issue 137 and latest-main evidence/independent entity guards; no full research or retries",
     "requires_review_before_recurring": true,
-    "owner": "manual-e2e-20261224-210758"
+    "owner": "manual-e2e-20261224-210758",
+    "outcome": "budget"
   }
 }
