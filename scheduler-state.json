@@ -14,17 +14,25 @@
       ]
     },
     "2026-12-25": {
-      "reserved": 20,
+      "reserved": 40,
       "slots": [
         "2026-12-25T00:28"
+      ],
+      "maintenance_reservations": [
+        {
+          "kind": "operator-activation",
+          "reserved": 20,
+          "at": "2026-12-25T12:29:04.387527Z",
+          "note": "Conservative budget for explicit activation preflight/control CAS/automation management; not a research slot or coverage."
+        }
       ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2026-12-25T05:30:12Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2026-12-25T12:29:04.387527Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -112,7 +120,7 @@
   },
   "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
-  "trial": {
+  "last_manual_trial": {
     "kind": "manual",
     "authorization": "manual-research-20261225-002818",
     "allowed_slot": "2026-12-25T00:28",
@@ -123,5 +131,20 @@
     "requires_review_before_recurring": true,
     "owner": "manual-research-20261225-002818",
     "outcome": "budget"
+  },
+  "activation": {
+    "kind": "operator_authorized_recurring",
+    "at": "2026-12-25T12:29:04.387527Z",
+    "schedule_timezone": "America/Toronto",
+    "slots": [
+      "07:00",
+      "10:00",
+      "13:00",
+      "16:00"
+    ],
+    "max_requests_per_slot": 20,
+    "max_reserved_per_day": 80,
+    "no_auto_retry": true,
+    "prior_manual_trial_reviewed": true
   }
 }
