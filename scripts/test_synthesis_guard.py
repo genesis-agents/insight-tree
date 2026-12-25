@@ -21,7 +21,8 @@ REPORT={'version':1,'agent':'periodic-synthesis','cadence':'weekly','period_star
         'summary':'Evidence overview','stats':snapshot_stats(R,date(2026,12,21),date(2026,12,27)),
         'key_trends':[ITEM],'clues':[],'major_topics':[]}
 ITEM_V1=dict(ITEM)
-ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain'})
+ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain',
+             'stages':[{'curve':'技术成熟','phase':'现场试验','previous':'原型验证','basis':'Operator field trial disclosed','evidence_ids':['e-1']}]})
 REPORT['version']=2
 class SynthesisTests(unittest.TestCase):
     def test_valid(self):self.assertEqual(validate(R,REPORT,'base',PATH),1)
@@ -39,12 +40,27 @@ class SynthesisTests(unittest.TestCase):
             with self.assertRaises(ValueError):validate(R,p,'base',PATH)
         p=deepcopy(REPORT);del p['key_trends'][0]['signals']
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_v2_stages(self):
+        bad=[{'curve':'技术成熟','phase':'爆发','previous':'','basis':'x','evidence_ids':['e-1']},
+             {'curve':'热度','phase':'萌芽','previous':'','basis':'x','evidence_ids':['e-1']},
+             {'curve':'技术成熟','phase':'现场试验','previous':'','basis':'','evidence_ids':['e-1']},
+             {'curve':'技术成熟','phase':'现场试验','previous':'','basis':'x','evidence_ids':['e-3']},
+             {'curve':'技术成熟','phase':'现场试验','previous':'','basis':'x','evidence_ids':[]}]
+        for st in bad:
+            p=deepcopy(REPORT);p['key_trends'][0]['stages']=[st]
+            with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p=deepcopy(REPORT);p['key_trends'][0]['stages']=[]
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p=deepcopy(REPORT);s0=p['key_trends'][0]['stages'][0];p['key_trends'][0]['stages']=[s0,dict(s0)]
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p=deepcopy(REPORT);p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'预期顶峰','previous':'','basis':'Multiple vendor launches','evidence_ids':['e-1','e-2']})
+        self.assertEqual(validate(R,p,'base',PATH),1)
     def test_v2_priority_order_and_cap(self):
-        low={**ITEM,'title':'Second','priority':'低','evidence_ids':['e-2','e-3']}
+        low={**ITEM,'title':'Second','priority':'低','evidence_ids':['e-2','e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-2']}]}
         p=deepcopy(REPORT);p['key_trends']=[low,ITEM]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
         p['key_trends']=[ITEM,low];self.assertEqual(validate(R,p,'base',PATH),2)
-        p['key_trends']=[ITEM,{**low,'priority':'高'}];p['clues']=[{**ITEM,'title':'Third','evidence_ids':['e-3']}]
+        p['key_trends']=[ITEM,{**low,'priority':'高'}];p['clues']=[{**ITEM,'title':'Third','evidence_ids':['e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-3']}]}]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
     def test_bad_scope(self):
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html')]),PATH)
