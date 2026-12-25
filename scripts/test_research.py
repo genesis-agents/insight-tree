@@ -71,5 +71,10 @@ class ResearchTest(unittest.TestCase):
         page=s[s.index("function ontologyPage("):s.index("function renderOperations(")]
         self.assertIn("pagedList(taskList",page);self.assertIn("pagedList(ledgerList",page)
         self.assertIn("semanticDiagram(traceOut,start)",page)
-        self.assertLess(page.index("semanticDiagram(traceOut,start)"),page.index("left.append(ledger)"))
+        # The graph remains the first/default workspace, and the paged ledger
+        # lives in the separate events/assertions workspace instead of a left column.
+        self.assertIn("[['relations','关系与溯源'],['ledger','事件与断言']",page)
+        self.assertIn("sections.relations.append(",page)
+        self.assertIn("sections.ledger.append(ledger)",page)
+        self.assertLess(page.index("semanticDiagram(traceOut,start)"),page.index("sections.ledger.append(ledger)"))
 if __name__=="__main__":unittest.main(verbosity=2)

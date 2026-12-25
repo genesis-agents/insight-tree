@@ -59,6 +59,9 @@ python3 scripts/dedup.py
 branch="$prefix$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
 git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+# Claim the sole main writer after a nonempty candidate set is validated,
+# before creating/pushing the proposal. Busy or stale admission stops here.
+python3 scripts/write_lease.py acquire --owner "actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --ref "$branch" --base "$base"
 git checkout -b "$branch"
 # Only generated evidence and indexes plus the receipt are eligible.
 git add nodes/ registry.json TREE.md tree.html "intake/issue-$ISSUE_NUMBER.json"
