@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 177,
+    "canonical_entity_count": 179,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2665,6 +2665,36 @@
           "node_id": "e-5ccd64236276a6b86dfb6baf",
           "mention": "CBOM",
           "source_url": "https://arxiv.org/abs/2612.35590v1"
+        }
+      ]
+    },
+    {
+      "id": "product-d15f2763e4640e7a",
+      "name": "Cloudflare One",
+      "type": "product",
+      "aliases": [
+        "Cloudflare One"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de8a6bf156e00477e08eb74",
+          "mention": "Cloudflare One",
+          "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/"
+        }
+      ]
+    },
+    {
+      "id": "product-74a08f788282b02b",
+      "name": "Cloudflare One Appliance",
+      "type": "product",
+      "aliases": [
+        "Cloudflare One Appliance"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de8a6bf156e00477e08eb74",
+          "mention": "Cloudflare One Appliance",
+          "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/"
         }
       ]
     }
@@ -6093,6 +6123,22 @@
           "type": "organization",
           "matched_aliases": [
             "Cloudflare"
+          ]
+        },
+        {
+          "id": "product-74a08f788282b02b",
+          "name": "Cloudflare One Appliance",
+          "type": "product",
+          "matched_aliases": [
+            "Cloudflare One Appliance"
+          ]
+        },
+        {
+          "id": "product-d15f2763e4640e7a",
+          "name": "Cloudflare One",
+          "type": "product",
+          "matched_aliases": [
+            "Cloudflare One"
           ]
         },
         {
@@ -17398,7 +17444,7 @@
         "legacy_unreviewed": 23,
         "pending": 36,
         "closed": 8,
-        "entity_candidates": 3,
+        "entity_candidates": 1,
         "relation_candidates": 46,
         "trend_candidates": 4
       },
@@ -17874,36 +17920,7 @@
         {
           "id": "e-5de8a6bf156e00477e08eb74",
           "state": "pending",
-          "entities": [
-            {
-              "key": "platform",
-              "mention": "Cloudflare One",
-              "candidate": {
-                "name": "Cloudflare One",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {
-                  "org-738e22f0acab814c": "它是 Cloudflare 公告所称 Cloudflare One SASE 产品平台，不是发布公告的 Cloudflare, Inc. 法人组织。"
-                }
-              },
-              "verification": "公告开头明确称 Cloudflare One SASE platform，并把 WAN 与零信任访问列为平台组成能力；不是厂商组织别名。",
-              "state": "entity_review"
-            },
-            {
-              "key": "appliance",
-              "mention": "Cloudflare One Appliance",
-              "candidate": {
-                "name": "Cloudflare One Appliance",
-                "type": "product",
-                "aliases": [],
-                "distinct_from": {
-                  "org-738e22f0acab814c": "公告在 WAN 用例段落具体命名的是 Cloudflare One Appliance 接入设备产品，不是 Cloudflare, Inc. 组织。"
-                }
-              },
-              "verification": "官方公告的 WAN 增量段落将 Cloudflare One Appliance 与 Cloudflare IPsec 并列为支持后量子保护的接入途径，产品名与厂商及平台名有别。",
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "platform",
@@ -17919,8 +17936,8 @@
                 "source_locator": "2026-02-23 官方公告开头、2025/2026 WAN增量段落与可用性结尾",
                 "predicate_reason": "原文描述平台将后量子密码集成为连接保护手段；未披露具体算法实现或实际客户部署，所以仅表达产品能力使用，不表述实现某具体标准或生产实测。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-d15f2763e4640e7a",
               "object_id": "tech-786b8dee6cdbe805"
             }
           ],
