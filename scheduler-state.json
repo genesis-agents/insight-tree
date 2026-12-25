@@ -16,9 +16,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2026-12-25T02:35:43.703521Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2026-12-25T05:28:18.834109+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -95,14 +95,12 @@
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
-    "authorization": "manual-e2e-20261224-213126",
-    "allowed_slot": "2026-12-24T21:31",
-    "status": "awaiting_review",
+    "authorization": "manual-research-20261225-002818",
+    "allowed_slot": "2026-12-25T00:28",
+    "status": "armed",
     "auto_retry": false,
     "max_requests": 20,
-    "scope": "PR144 evidence merge via required quality, source-anchored entity review; no full research or retries",
-    "requires_review_before_recurring": true,
-    "owner": "manual-e2e-20261224-213126",
-    "outcome": "budget"
+    "scope": "One controlled continuation: verify entity intake, check the pending source-anchored relation, persist exact cursor and stop; no recurring activation.",
+    "requires_review_before_recurring": true
   }
 }
