@@ -3,7 +3,7 @@ from pathlib import Path
 from trend_guard import validate_trend_claims
 from copy import deepcopy
 from datetime import date
-from synthesis_guard import validate, changed_paths, snapshot_stats
+from synthesis_guard import validate, changed_paths, snapshot_stats, validate_addendum
 
 NODES=[{'id':'root','kind':'root','parent':None},
        {'id':'domain','kind':'domain','parent':'root'},
@@ -90,6 +90,31 @@ class SynthesisTests(unittest.TestCase):
     def test_empty_allowed(self):
         p=deepcopy(REPORT);p['key_trends']=[]
         self.assertEqual(validate(R,p,'base',PATH),0)
+class StageAddendumTests(unittest.TestCase):
+    def setUp(self):
+        self.report=deepcopy(REPORT);self.report['version']=1;self.report['key_trends']=[dict(ITEM_V1)]
+        self.path='synthesis/stages/weekly-2026-12-27.json'
+        self.add={'version':1,'agent':'periodic-synthesis','report':PATH,'review_date':'2026-12-28','base_sha':'base','method':'Placed from cited evidence types',
+                  'items':[{'section':'key_trends','index':0,'title':'Research judgment','priority':'中',
+                            'stages':[{'curve':'技术成熟','phase':'现场试验','previous':'','basis':'Operator trial','evidence_ids':['e-1']}]}]}
+    def test_valid(self):self.assertEqual(validate_addendum(self.report,self.add,'base',self.path),1)
+    def test_scope(self):
+        self.assertEqual(changed_paths([('A',self.path),('M','tree.html')]),self.path)
+        with self.assertRaises(ValueError):changed_paths([('A',self.path),('M',PATH),('M','tree.html')])
+    def test_rejects(self):
+        cases=[('base_sha','other'),('report','synthesis/weekly-2026-12-20.json'),('review_date','2026-12-27'),('method','')]
+        for key,val in cases:
+            a=deepcopy(self.add);a[key]=val
+            with self.assertRaises(ValueError):validate_addendum(self.report,a,'base',self.path)
+        for key,val in (('title','Other'),('index',3),('priority','urgent')):
+            a=deepcopy(self.add);a['items'][0][key]=val
+            with self.assertRaises(ValueError):validate_addendum(self.report,a,'base',self.path)
+        a=deepcopy(self.add);a['items'][0]['stages'][0]['evidence_ids']=['e-3']
+        with self.assertRaises(ValueError):validate_addendum(self.report,a,'base',self.path)
+        a=deepcopy(self.add);a['items'].append(deepcopy(a['items'][0]))
+        with self.assertRaises(ValueError):validate_addendum(self.report,a,'base',self.path)
+        v2=deepcopy(REPORT)
+        with self.assertRaises(ValueError):validate_addendum(v2,self.add,'base',self.path)
 class FormalTrendTests(unittest.TestCase):
     def setUp(self):
         self.r=deepcopy(R)
