@@ -8,9 +8,9 @@
     "role": "discovery",
     "started_at": "2026-12-25T00:59:31.354579Z",
     "deadline": "2026-12-25T01:09:31.354579Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "reconcile:issue129#issuecomment-8049046337"
+    "requests": 15,
+    "phase": "historical",
+    "cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake"
   },
   "days": {
     "2026-12-24": {
@@ -24,10 +24,27 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T00:59:31.354579Z",
+  "updated_at": "2026-12-25T01:01:37.254909Z",
   "rounds": [],
-  "coverage": {},
-  "next_cursor": "reconcile:issue129#issuecomment-8049046337",
+  "coverage": {
+    "cloudflare.com|0": {
+      "domain": "cloudflare.com",
+      "window": 0,
+      "status": "partial",
+      "note": "从 Issue #129 已记录待核安全证据接续：读取 Cloudflare 官方 2026-02-23 公告正文（网页检索索引标注抓取于3日前），核实厂商声明新增 WAN IPsec 与 Cloudflare One Appliance 的后量子支持；非独立性能验证，仅一个样本，未完成该域历史枚举或入库。原始URL https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+      "updated_at": "2026-12-25T01:01:37.254909Z"
+    },
+    "cloudflare.com|365": {
+      "domain": "cloudflare.com",
+      "window": 365,
+      "status": "partial",
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "note": "从 Issue #129 已记录待核安全证据接续：读取 Cloudflare 官方 2026-02-23 公告正文（网页检索索引标注抓取于3日前），核实厂商声明新增 WAN IPsec 与 Cloudflare One Appliance 的后量子支持；非独立性能验证，仅一个样本，未完成该域历史枚举或入库。原始URL https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+      "updated_at": "2026-12-25T01:01:37.254909Z"
+    }
+  },
+  "next_cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
