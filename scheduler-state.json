@@ -2,20 +2,30 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-24T20:26",
+    "owner": "manual-e2e-20261224-202628",
+    "role": "discovery",
+    "started_at": "2026-12-25T01:26:28.110279Z",
+    "deadline": "2026-12-25T01:36:28.110279Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake"
+  },
   "days": {
     "2026-12-24": {
-      "reserved": 20,
+      "reserved": 40,
       "slots": [
-        "2026-12-24T19:59"
+        "2026-12-24T19:59",
+        "2026-12-24T20:26"
       ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2026-12-25T01:02:41.463348Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2026-12-25T01:26:28.110279Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -53,15 +63,13 @@
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
-    "authorization": "manual-20261224-195931-direct",
-    "allowed_slot": "2026-12-24T19:59",
-    "status": "awaiting_review",
+    "authorization": "manual-e2e-20261224-202628",
+    "allowed_slot": "2026-12-24T20:26",
+    "status": "in_progress",
     "auto_retry": false,
     "max_requests": 20,
-    "scope": "direct one-shot checkpoint verification",
-    "supersedes_allowed_slot": "2026-12-24T19:09",
+    "scope": "one formal source Cloudflare; checkpoint-to-evidence and entity quality gates only; no full research or retries",
     "requires_review_before_recurring": true,
-    "owner": "manual-run-20261224-195931",
-    "outcome": "completed"
+    "owner": "manual-e2e-20261224-202628"
   }
 }
