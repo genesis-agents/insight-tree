@@ -33,6 +33,16 @@ jobs:
           python3 scripts/dedup.py
           python3 scripts/rebuild.py
           git diff --exit-code -- registry.json TREE.md tree.html
+      - name: Real Chromium acceptance of UI candidates (isolated traffic)
+        if: startsWith(github.ref_name, 'ui/')
+        run: node --experimental-websocket scripts/test_workspace_browser.mjs "${RUNNER_TEMP}/browser-acceptance"
+      - name: Store UI acceptance screenshots and result
+        if: always() && startsWith(github.ref_name, 'ui/')
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-acceptance
+          path: ${{ runner.temp }}/browser-acceptance
+          retention-days: 7
       - name: Enforce pure-additive structure proposal
         if: startsWith(github.ref_name, 'structure/')
         run: |
