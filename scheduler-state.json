@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-25T07:50",
-    "owner": "manual-research-20261225-075006",
-    "role": "discovery",
-    "started_at": "2026-12-25T12:50:38Z",
-    "deadline": "2026-12-25T13:00:38Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -40,9 +31,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T12:50:38Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T12:51:36Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -108,6 +99,19 @@
       "ended_at": "2026-12-25T05:30:12Z",
       "outcome": "budget",
       "note": "一次性人工授权受控续跑：当前主干 4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2 与生产验收基线一致，已核对调度脚本 blob SHA 与本地相同；全局写锁空闲，单轮原子 CAS 准入及逐字状态读回成功。PR #146 实际 closed/merged（97999fcacabcc973b48241c3636565af8cd4ea70），原 Issue #145 两个实体 Cloudflare One/product-d15f2763e4640e7a 和 Cloudflare One Appliance/product-74a08f788282b02b 已入规范词典；PR #144 证据 e-5de8a6bf156e00477e08eb74 已在主干，未重复提交。重新阅读 Cloudflare 官方 2026-02-23 公告正文，开头平台采用 PQ 加密、2025/2026 WAN 增量段落明确 IPsec 和 Appliance；源支持产品采用 PQC 的能力断言，不证明具体算法或客户部署实测。独立核对 ready 候选、实体ID、uses 语义契约，无该证据正式关系。剩余预算不足以完整取得写租约、创建关系 PR、push quality、保护合并、验证部署及释放写租约，因此仅准确续跑断点，未主干写入、未启动任何例行自动化及全量来源遍历。预计 19 次含本结案的3次CAS操作与最终读回，1次余量；结案前未观察429或重试。本轮研究租约按 canonical close 重新暂停等待审查。"
+    },
+    {
+      "slot": "2026-12-25T07:50",
+      "owner": "manual-research-20261225-075006",
+      "role": "discovery",
+      "started_at": "2026-12-25T12:50:38Z",
+      "deadline": "2026-12-25T13:00:38Z",
+      "requests": 20,
+      "phase": "scan",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
+      "ended_at": "2026-12-25T12:51:36Z",
+      "outcome": "budget",
+      "note": "User-authorized 07:50 one-time manual discovery before ordinary 10:00 slot; 6 preflight calls (scheduler ref/state, collector progress, global writer, live main, exact scheduler script) verified no active leases, no cooldown, main PR148 4d9c0ffb unchanged, current daily prior reserved40; manual armed and canonical reserve via exact non-force CAS, now reserved60. One actual new formal radar domain homepage opened independently: https://www.oiforum.com/, Hot Topics section OIF 1600ZR/1600ZR+ project lead plus 800G coherent/EEI/CEI/CMIS, dates and precise announcements not yet verified; record partial base only. Original Cloudflare relationship cursor preserved, OIF pending source check/audit recorded in coverage note, no new evidence/entity/semantic relation or research main PR, no 30/90/365 complete units. Actual collector ledger still empty at preflight, no claims of production 228 traversal or 10:00 execution before planned time. Total 20 planned including manual close verification and explicit operator review/restore CAS for user-authorized already-active 10:00 schedule, no retry; no 429 observed before close. User-authorized regular schedule stays subject to 20/slot, 80/day, final remaining20 reserved only by next normal slot."
     }
   ],
   "coverage": {
@@ -126,6 +130,13 @@
       "to": "2026-12-24",
       "note": "同一原始公告（2026-02-23）重读、复核合并回执与已发布实体；只有既有样本，不构成历史窗口全覆盖。",
       "updated_at": "2026-12-25T05:30:12Z"
+    },
+    "oiforum.com|0": {
+      "domain": "oiforum.com",
+      "window": 0,
+      "status": "partial",
+      "note": "2026-12-25 operator-authorized actual official homepage access https://www.oiforum.com/ . Hot Topics lists 1600ZR and 1600ZR+ projects, 800G coherent, energy efficient interfaces, CEI-224G and CMIS. OIF describes 1600ZR as DCI multi-vendor interoperable 1600 Gbps power-optimized work; says 1600ZR+ started. Homepage lacks precise event dates, primary project document/announcement not yet opened, dedup not checked; held discovery lead only. Next: click official News / Current Work / Press Room and actual project announcement, identify dates/primary document, compare current registry, publish actual discovery audit before any completion count. No 30/90/365 enumeration.",
+      "updated_at": "2026-12-25T12:51:36Z"
     }
   },
   "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
@@ -161,11 +172,12 @@
     "kind": "manual",
     "authorization": "manual-research-20261225-075006",
     "allowed_slot": "2026-12-25T07:50",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "One user-authorized discovery sample before 10:00 recurring slot. Preserve prior relation backlog; no new intake unless all required quality and budget safeguards fit.",
     "requires_review_before_recurring": true,
-    "owner": "manual-research-20261225-075006"
+    "owner": "manual-research-20261225-075006",
+    "outcome": "budget"
   }
 }
