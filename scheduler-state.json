@@ -31,9 +31,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2026-12-25T12:51:36Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2026-12-25T12:52:19Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -143,14 +143,14 @@
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
-    "authorization": "manual-research-20261225-002818",
-    "allowed_slot": "2026-12-25T00:28",
+    "authorization": "manual-research-20261225-075006",
+    "allowed_slot": "2026-12-25T07:50",
     "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
-    "scope": "One controlled continuation: verify entity intake, check the pending source-anchored relation, persist exact cursor and stop; no recurring activation.",
+    "scope": "One user-authorized discovery sample before 10:00 recurring slot. Preserve prior relation backlog; no new intake unless all required quality and budget safeguards fit.",
     "requires_review_before_recurring": true,
-    "owner": "manual-research-20261225-002818",
+    "owner": "manual-research-20261225-075006",
     "outcome": "budget"
   },
   "activation": {
@@ -168,16 +168,26 @@
     "no_auto_retry": true,
     "prior_manual_trial_reviewed": true
   },
-  "trial": {
-    "kind": "manual",
-    "authorization": "manual-research-20261225-075006",
-    "allowed_slot": "2026-12-25T07:50",
-    "status": "awaiting_review",
-    "auto_retry": false,
-    "max_requests": 20,
-    "scope": "One user-authorized discovery sample before 10:00 recurring slot. Preserve prior relation backlog; no new intake unless all required quality and budget safeguards fit.",
-    "requires_review_before_recurring": true,
-    "owner": "manual-research-20261225-075006",
-    "outcome": "budget"
+  "manual_trial_history": [
+    {
+      "kind": "manual",
+      "authorization": "manual-research-20261225-002818",
+      "allowed_slot": "2026-12-25T00:28",
+      "status": "awaiting_review",
+      "auto_retry": false,
+      "max_requests": 20,
+      "scope": "One controlled continuation: verify entity intake, check the pending source-anchored relation, persist exact cursor and stop; no recurring activation.",
+      "requires_review_before_recurring": true,
+      "owner": "manual-research-20261225-002818",
+      "outcome": "budget"
+    }
+  ],
+  "resume_after_manual": {
+    "kind": "operator_reviewed_clean_manual_close",
+    "at": "2026-12-25T12:52:19Z",
+    "reviewed_owner": "manual-research-20261225-075006",
+    "prior_close_sha": "03694498269e2cbd99390865e9398bfa002a37e4",
+    "regular_slot": "2026-12-25T10:00",
+    "note": "User explicitly requested one immediate run plus ordinary 10:00 slot verification; verified manual outcome budget, no 429, lease null and exact closure readback. No additional run triggered, daily 60/80 reserved."
   }
 }
