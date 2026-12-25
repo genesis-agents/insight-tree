@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "issue": 137,
+  "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086",
+  "agent": "single-source-closed-loop",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-5de8a6bf156e00477e08eb74",
+      "event_key": "cloudflare-sase-wan-ipsec-pqc-20260223",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-08c72842037ffdc6ddd2e117",
+          "title": "Cloudflare 发布 Autonomous WAF：跨请求状态检测智能体攻击",
+          "score": 0.443,
+          "title_similarity": 0.492,
+          "shared_entities": [
+            "org-738e22f0acab814c"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "cloudflare-autonomous-waf-closed-beta-20261222"
+        },
+        {
+          "id": "e-f8a23a4c24b2069a2e5bdda8",
+          "title": "Cloudflare 用 eBPF 为 Realtime 构建 UDP 洪泛防护：边缘 socket 层过滤 STUN/TURN",
+          "score": 0.35,
+          "title_similarity": 0.47,
+          "shared_entities": [
+            "org-738e22f0acab814c"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "cloudflare-ebpf-udp-flood-realtime-20261222"
+        }
+      ],
+      "resolved_entities": [
+        "org-738e22f0acab814c",
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

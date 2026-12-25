@@ -5652,6 +5652,133 @@
       "entity_issues": []
     },
     {
+      "parent": "sec-pqc",
+      "event_key": "cloudflare-sase-wan-ipsec-pqc-20260223",
+      "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+      "title": "Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance",
+      "source_type": "厂商官方公告",
+      "checked_date": "2026-12-24",
+      "summary": "Cloudflare 公告称，继 2025 年为安全 Web 网关及零信任访问加入后量子保护后，Cloudflare One 此次将 PQC 扩展到 WAN 场景中的 Cloudflare IPsec 与 Cloudflare One Appliance。厂商称方案已可用。",
+      "event_date": "2026-02-23",
+      "source_key": "url:https://cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post",
+      "id": "e-5de8a6bf156e00477e08eb74",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Cloudflare",
+        "Cloudflare One",
+        "Cloudflare One Appliance",
+        "PQC",
+        "IPsec",
+        "SASE"
+      ],
+      "related": [
+        "e-01b1c0fbc69f68fb5e90d0d5"
+      ],
+      "entities": [
+        "org-738e22f0acab814c",
+        "tech-786b8dee6cdbe805"
+      ],
+      "updated_at": "2026-12-24",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "cloudflare",
+            "mention": "Cloudflare",
+            "canonical_id": "org-738e22f0acab814c",
+            "verification": "公告署名及开头均明确 Cloudflare, Inc. 是该产品能力的发布厂商，身份与已登记的 Cloudflare 组织一致。"
+          },
+          {
+            "key": "pqc",
+            "mention": "PQC",
+            "canonical_id": "tech-786b8dee6cdbe805",
+            "verification": "官方公告把新增能力定义为现代 post-quantum encryption；此处 PQC 为后量子密码技术类别，而不是量子密钥分发。"
+          },
+          {
+            "key": "platform",
+            "mention": "Cloudflare One",
+            "candidate": {
+              "name": "Cloudflare One",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {
+                "org-738e22f0acab814c": "它是 Cloudflare 公告所称 Cloudflare One SASE 产品平台，不是发布公告的 Cloudflare, Inc. 法人组织。"
+              }
+            },
+            "verification": "公告开头明确称 Cloudflare One SASE platform，并把 WAN 与零信任访问列为平台组成能力；不是厂商组织别名。"
+          },
+          {
+            "key": "appliance",
+            "mention": "Cloudflare One Appliance",
+            "candidate": {
+              "name": "Cloudflare One Appliance",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {
+                "org-738e22f0acab814c": "公告在 WAN 用例段落具体命名的是 Cloudflare One Appliance 接入设备产品，不是 Cloudflare, Inc. 组织。"
+              }
+            },
+            "verification": "官方公告的 WAN 增量段落将 Cloudflare One Appliance 与 Cloudflare IPsec 并列为支持后量子保护的接入途径，产品名与厂商及平台名有别。"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "platform",
+            "predicate": "uses",
+            "object": "pqc",
+            "statement": "Cloudflare One 的 SASE 产品能力采用后量子密码保护网络连接，2026 年新增 WAN IPsec 与接入设备场景。",
+            "boundary": "厂商公告披露产品可用性和能力，未证明任何具体客户生产部署，也未独立验证协议实现或性能。",
+            "verification": "公告开头描述将后量子密码集成到主要网络配置，WAN增量段落明确列举Cloudflare IPsec和Cloudflare One Appliance，结尾称平台已可用。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "2026-02-23 官方公告开头、2025/2026 WAN增量段落与可用性结尾",
+              "predicate_reason": "原文描述平台将后量子密码集成为连接保护手段；未披露具体算法实现或实际客户部署，所以仅表达产品能力使用，不表述实现某具体标准或生产实测。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-08c72842037ffdc6ddd2e117",
+          "e-f8a23a4c24b2069a2e5bdda8"
+        ],
+        "rationale": "与现有Ericsson/Telefónica Germany 5G漫游SEPP PoC不同，本事件是Cloudflare企业WAN产品PQC支持公告，厂商、日期、连接协议及技术范围不同；与已有Cloudflare WAF、实时媒体UDP防护等证据也是不同技术事件。"
+      },
+      "ingestion": {
+        "agent": "single-source-closed-loop",
+        "issue": 137,
+        "base_sha": "098cf697d72beeed0c9da56c1f662be3e778d086"
+      },
+      "path": "nodes/e-5de8a6bf156e00477e08eb74.md",
+      "resolved_entities": [
+        {
+          "id": "org-738e22f0acab814c",
+          "name": "Cloudflare",
+          "type": "organization",
+          "matched_aliases": [
+            "Cloudflare"
+          ]
+        },
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码",
+            "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "marvell-polariton-plasmonics-acquisition-20260422",
       "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
       "parent": "o-sip",
@@ -16901,10 +17028,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 34,
+        "pending": 35,
         "closed": 7,
-        "entity_candidates": 0,
-        "relation_candidates": 45,
+        "entity_candidates": 2,
+        "relation_candidates": 46,
         "trend_candidates": 4
       },
       "items": [
@@ -17340,6 +17467,62 @@
               "state": "ready",
               "subject_id": "org-f41035a907b4e131",
               "object_id": "tech-35d1ad7b3b05abc0"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-5de8a6bf156e00477e08eb74",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "platform",
+              "mention": "Cloudflare One",
+              "candidate": {
+                "name": "Cloudflare One",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {
+                  "org-738e22f0acab814c": "它是 Cloudflare 公告所称 Cloudflare One SASE 产品平台，不是发布公告的 Cloudflare, Inc. 法人组织。"
+                }
+              },
+              "verification": "公告开头明确称 Cloudflare One SASE platform，并把 WAN 与零信任访问列为平台组成能力；不是厂商组织别名。",
+              "state": "entity_review"
+            },
+            {
+              "key": "appliance",
+              "mention": "Cloudflare One Appliance",
+              "candidate": {
+                "name": "Cloudflare One Appliance",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {
+                  "org-738e22f0acab814c": "公告在 WAN 用例段落具体命名的是 Cloudflare One Appliance 接入设备产品，不是 Cloudflare, Inc. 组织。"
+                }
+              },
+              "verification": "官方公告的 WAN 增量段落将 Cloudflare One Appliance 与 Cloudflare IPsec 并列为支持后量子保护的接入途径，产品名与厂商及平台名有别。",
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "platform",
+              "predicate": "uses",
+              "object": "pqc",
+              "statement": "Cloudflare One 的 SASE 产品能力采用后量子密码保护网络连接，2026 年新增 WAN IPsec 与接入设备场景。",
+              "boundary": "厂商公告披露产品可用性和能力，未证明任何具体客户生产部署，也未独立验证协议实现或性能。",
+              "verification": "公告开头描述将后量子密码集成到主要网络配置，WAN增量段落明确列举Cloudflare IPsec和Cloudflare One Appliance，结尾称平台已可用。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "2026-02-23 官方公告开头、2025/2026 WAN增量段落与可用性结尾",
+                "predicate_reason": "原文描述平台将后量子密码集成为连接保护手段；未披露具体算法实现或实际客户部署，所以仅表达产品能力使用，不表述实现某具体标准或生产实测。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-786b8dee6cdbe805"
             }
           ],
           "trend_candidates": [],
@@ -18271,7 +18454,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 64,
+      "verified_evidence": 65,
       "evidence_with_relations": 28,
       "entities_with_relations": 70,
       "trends_with_related_evidence_pending_review": 27,
@@ -19935,6 +20118,18 @@
           "source_type": "企业或机构官方发布",
           "checked_date": "2026-12-24",
           "parent": "n-scaleup"
+        },
+        {
+          "id": "evt-5b0dcd12b03bd2280b8953bdc55ffeb8",
+          "event_key": "cloudflare-sase-wan-ipsec-pqc-20260223",
+          "evidence_id": "e-5de8a6bf156e00477e08eb74",
+          "title": "Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance",
+          "event_date": "2026-02-23",
+          "date_precision": "day",
+          "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
+          "source_type": "厂商官方公告",
+          "checked_date": "2026-12-24",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
@@ -22201,6 +22396,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-cf36b36694e3f856737dc313e2a8a02a",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5de8a6bf156e00477e08eb74",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
@@ -22870,15 +23073,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 64,
+        "events": 65,
         "active_assertion_anchors": 61,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 51,
-        "tasks": 105,
+        "tasks": 106,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "bd8144472d1711e015284ab2820f03997f2ba4e6821f7c2e0ce91e990c6ed455"
+      "snapshot": "80af27adafcc7388fa6ede3dad6240c9abdb31739cd5c9d8be144e4550e3f493"
     }
   }
 }
