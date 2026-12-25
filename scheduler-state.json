@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-24T20:26",
-    "owner": "manual-e2e-20261224-202628",
-    "role": "discovery",
-    "started_at": "2026-12-25T01:26:28.110279Z",
-    "deadline": "2026-12-25T01:36:28.110279Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 40,
@@ -23,9 +14,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T01:26:28.110279Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T01:31:00.780183Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -39,6 +30,19 @@
       "ended_at": "2026-12-25T01:02:41.463348Z",
       "outcome": "completed",
       "note": "一次性受控验收：真实 CAS 获取唯一租约；恢复 Issue #129 原断点；核对正式雷达227域；读取一条 Cloudflare 官方原始公告样本并记录 partial；UI同源状态中间读回成功；未将样本认定为全量历史覆盖，未提交新证据/实体。20为含最终核验在内的计划总调用数。未观察到429。旧 OIF lead-28-22 及其他安全候选仍待办。"
+    },
+    {
+      "slot": "2026-12-24T20:26",
+      "owner": "manual-e2e-20261224-202628",
+      "role": "discovery",
+      "started_at": "2026-12-25T01:26:28.110279Z",
+      "deadline": "2026-12-25T01:36:28.110279Z",
+      "requests": 20,
+      "phase": "intake",
+      "cursor": "intake:pr-138:blocked:push-required-quality:6911860c3bc90952723061ced961115ec14b9509:tree-203d6e32f3acf294e46917fe8bd71ad5ae59caaa:then-entity-review",
+      "ended_at": "2026-12-25T01:31:00.780183Z",
+      "outcome": "budget",
+      "note": "单一 Cloudflare 来源受控续跑：实际读取 2026-02-23 官方公告正文，核对最新 main 098cf697 的 registry（135 节点、173 实体），无相同正式证据，语义近邻2条已核对。Issue #137 可信 intake 回执 accepted_candidate=1，PR #138 生成证据 e-5de8a6bf156e00477e08eb74、2 个新实体候选及1条语义关系候选。PR head 6911860c3bc90952723061ced961115ec14b9509 的 workflow_dispatch quality 成功但 mergeable_state=blocked，尚未正式入库、实体审核/关系及 UI 发布未发生。须下一次授权以同 tree 203d6e32f3acf294e46917fe8bd71ad5ae59caaa 创建合规 push CI 空提交；不自动重试、不触发研究任务。20次预算含结案和最终读回，未观察429。"
     }
   ],
   "coverage": {
@@ -46,30 +50,31 @@
       "domain": "cloudflare.com",
       "window": 0,
       "status": "partial",
-      "note": "从 Issue #129 已记录待核安全证据接续：读取 Cloudflare 官方 2026-02-23 公告正文（网页检索索引标注抓取于3日前），核实厂商声明新增 WAN IPsec 与 Cloudflare One Appliance 的后量子支持；非独立性能验证，仅一个样本，未完成该域历史枚举或入库。原始URL https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
-      "updated_at": "2026-12-25T01:01:37.254909Z"
+      "note": "原始公告已重读，可信 Issue #137 接受一条候选 PR #138 尚未合入；单样本非全域覆盖。",
+      "updated_at": "2026-12-25T01:31:00.780183Z"
     },
     "cloudflare.com|365": {
       "domain": "cloudflare.com",
       "window": 365,
       "status": "partial",
+      "note": "同一官方公告已核对和生成候选；非历史穷举。",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "note": "从 Issue #129 已记录待核安全证据接续：读取 Cloudflare 官方 2026-02-23 公告正文（网页检索索引标注抓取于3日前），核实厂商声明新增 WAN IPsec 与 Cloudflare One Appliance 的后量子支持；非独立性能验证，仅一个样本，未完成该域历史枚举或入库。原始URL https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
-      "updated_at": "2026-12-25T01:01:37.254909Z"
+      "updated_at": "2026-12-25T01:31:00.780183Z"
     }
   },
-  "next_cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake",
+  "next_cursor": "intake:pr-138:blocked:push-required-quality:6911860c3bc90952723061ced961115ec14b9509:tree-203d6e32f3acf294e46917fe8bd71ad5ae59caaa:then-entity-review",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
     "authorization": "manual-e2e-20261224-202628",
     "allowed_slot": "2026-12-24T20:26",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "one formal source Cloudflare; checkpoint-to-evidence and entity quality gates only; no full research or retries",
     "requires_review_before_recurring": true,
-    "owner": "manual-e2e-20261224-202628"
+    "owner": "manual-e2e-20261224-202628",
+    "outcome": "budget"
   }
 }
