@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "agent": "periodic-synthesis",
+  "report": "synthesis/baseline-2026-12-23.json",
+  "review_date": "2026-12-25",
+  "base_sha": "a4f2069b187002c8ecac97326bce0fbc8713a219",
+  "method": "逐项重读报告引用的已核实证据，只按证据显示的最高实际进展定位（预印本/开源原型→原型验证，运营商或厂商试验与 PoC→现场试验，正式产品或服务披露→商用导入，联盟规范/MSA/合作→生态组建）；市场预期曲线缺少可核实的公开依据，本次不定位。",
+  "items": [
+    {
+      "section": "key_trends",
+      "index": 0,
+      "title": "推理状态从单副本资源向分层、机架内及可用区内协同演进",
+      "priority": "高",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "",
+          "basis": "AWS 已为 Vera Rubin 实例披露 EFAv5 的分离推理与 KV 搬运能力；llm-d 1.0 正式版在 Google Cloud TPU v7 上提供三层 KV 缓存。StarInfer 与 Handoff 仍是预印本，不计入本阶段。",
+          "evidence_ids": [
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-n-kv-llmd-tpu-20261222"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "key_trends",
+      "index": 1,
+      "title": "AI-RAN 算力路线从专用 GPU 扩展至 CPU 原生 AI",
+      "priority": "高",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "现场试验",
+          "previous": "",
+          "basis": "Samsung 与 Intel 公布 CPU 型 AI vRAN 的现场试验结果；SoftBank 与 NVIDIA 公开 GPU 软件 PHY 的室外试验。尚无公开的规模商用部署。",
+          "evidence_ids": [
+            "e-2067040fec9cdb50683e0733",
+            "e-w-air"
+          ]
+        },
+        {
+          "curve": "产业落地",
+          "phase": "试点项目",
+          "previous": "",
+          "basis": "运营商（SoftBank）主导的室外试验与厂商联合现场试验，尚未披露付费商用客户。",
+          "evidence_ids": [
+            "e-w-air",
+            "e-2067040fec9cdb50683e0733"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "key_trends",
+      "index": 2,
+      "title": "光互连系统架构正在并行探索可插拔、近封装和共封装路径",
+      "priority": "中",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "",
+          "basis": "NVIDIA 已发布硅光 CPO 交换机产品；Sivers 获得面向 800G/1.6T 可插拔模块的激光器订单。NPO 仍处于架构定义阶段，未单独定位。",
+          "evidence_ids": [
+            "e-o-cpo-nvidia-20250318",
+            "e-07813a07f4ab38de7d0e085d"
+          ]
+        },
+        {
+          "curve": "产业落地",
+          "phase": "生态组建",
+          "previous": "",
+          "basis": "Open CPX MSA 定义可插拔 CPO 与 NPO 的通用形态；SENKO 与杰普特合作推进光纤到芯片量产检测，计划 OFC 2027 联合展示。",
+          "evidence_ids": [
+            "e-e854e30e4ae76d51d9ef653b",
+            "e-o-cpo-senko-jpt-20261221"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "key_trends",
+      "index": 3,
+      "title": "GPU 推理优化从固定通用内核转向搜索与模型特性协同",
+      "priority": "中",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "KernelForge 以开源智能体框架给出算子级加速；vLLM 稀疏内核为实验性且默认关闭。SGLang 在线 NVFP4 已进入正式版，但本项判断的“搜索与模型特性协同”整体仍以原型为主。",
+          "evidence_ids": [
+            "e-2c4e012764d1e285c9a96ef9",
+            "e-71a08b8dccf8bfe2a3da4ac9"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "major_topics",
+      "index": 0,
+      "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
+      "priority": "中",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "KV 搬运与分层缓存的组件已有正式产品（EFAv5、llm-d），但状态–算力–请求联合编排与跨层成本模型只见于 StarInfer、Handoff 等研究原型。",
+          "evidence_ids": [
+            "e-d5e8d0f5f53af1dfb8102226",
+            "e-470ae3b79587f43bb8f101c5"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "major_topics",
+      "index": 1,
+      "title": "通信 AI Scientist：自主搜索与真实实验闭环",
+      "priority": "低",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "证据是开源内核智能体、可复现仿真 notebook 与 O-RAN 测试床实验，均为实验室或开源原型，未见通信领域闭环自动实验的部署。",
+          "evidence_ids": [
+            "e-2c4e012764d1e285c9a96ef9",
+            "e-o-solver",
+            "e-3b766ca0beec4ed8ae84bbac"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "major_topics",
+      "index": 2,
+      "title": "AI 基础设施光电算网协同：从接口规格到系统生命周期",
+      "priority": "中",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "生态组建",
+          "previous": "",
+          "basis": "UALink 200G 1.0 规范由联盟批准；Open CPX MSA 定义光学接口形态。证据集中在规格与架构层，系统生命周期层面尚无公开部署证据。",
+          "evidence_ids": [
+            "e-8bff4427c697046b8f0d201b",
+            "e-e854e30e4ae76d51d9ef653b"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "clues",
+      "index": 0,
+      "title": "5G SRS 通感实验的瓶颈之一可能是 RF 链相位校准",
+      "priority": "低",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "UC San Diego 等在 O-RAN Split 7.2 测试床上用商用手机与 O-RU 验证 SRS 感知与相位校准。",
+          "evidence_ids": [
+            "e-3b766ca0beec4ed8ae84bbac"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "clues",
+      "index": 1,
+      "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
+      "priority": "低",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "现场试验",
+          "previous": "",
+          "basis": "Notre Dame 与 Celona 在美国现网对 CBRS 私网与相邻商用频段做现场干扰测量。",
+          "evidence_ids": [
+            "e-f99137abcc898b894d4d0e46"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "clues",
+      "index": 2,
+      "title": "5G 漫游后量子迁移可先从运营商边界切入",
+      "priority": "低",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "现场试验",
+          "previous": "",
+          "basis": "Ericsson 与 Telefónica Germany 在运营商实验室完成 SEPP 混合后量子 TLS 漫游 PoC，按本协议定义计为 PoC 阶段。",
+          "evidence_ids": [
+            "e-01b1c0fbc69f68fb5e90d0d5"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "clues",
+      "index": 3,
+      "title": "稀疏高纬卫星网络需要保障连通性与业务优先级",
+      "priority": "低",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原理探索",
+          "previous": "",
+          "basis": "本线索关注稀疏高纬 LEO 的连通性与优先级控制，直接证据 Sparc 为研究框架。",
+          "evidence_ids": [
+            "e-f0c5cf8eec70d71e4d2c0183"
+          ]
+        },
+        {
+          "curve": "产业落地",
+          "phase": "生态组建",
+          "previous": "",
+          "basis": "美国三家运营商的合资企业选定 AST SpaceMobile 为卫星直连伙伴，最终协议待签，AST 预计 2027 年起商用。",
+          "evidence_ids": [
+            "e-8978553a8ccbe4bd38c91713"
+          ]
+        }
+      ]
+    }
+  ]
+}
