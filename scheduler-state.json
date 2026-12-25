@@ -2,26 +2,43 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
-  "days": {},
+  "lease": {
+    "slot": "2026-12-24T19:59",
+    "owner": "manual-run-20261224-195931",
+    "role": "discovery",
+    "started_at": "2026-12-25T00:59:31.354579Z",
+    "deadline": "2026-12-25T01:09:31.354579Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "reconcile:issue129#issuecomment-8049046337"
+  },
+  "days": {
+    "2026-12-24": {
+      "reserved": 20,
+      "slots": [
+        "2026-12-24T19:59"
+      ]
+    }
+  },
   "cooldown_until": null,
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T00:06:18.976Z",
+  "updated_at": "2026-12-25T00:59:31.354579Z",
   "rounds": [],
   "coverage": {},
   "next_cursor": "reconcile:issue129#issuecomment-8049046337",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "trial": {
     "kind": "manual",
-    "authorization": "manual-20261224-1909-trial",
-    "allowed_slot": "2026-12-24T19:09",
-    "status": "armed",
-    "max_requests": 20,
+    "authorization": "manual-20261224-195931-direct",
+    "allowed_slot": "2026-12-24T19:59",
+    "status": "in_progress",
     "auto_retry": false,
-    "scope": "one checkpoint recovery and one bounded work unit; no bulk scanning; relock on close",
-    "supersedes_allowed_slot": "2026-12-25T07:00",
-    "requires_review_before_recurring": true
+    "max_requests": 20,
+    "scope": "direct one-shot checkpoint verification",
+    "supersedes_allowed_slot": "2026-12-24T19:09",
+    "requires_review_before_recurring": true,
+    "owner": "manual-run-20261224-195931"
   }
 }
