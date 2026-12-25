@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-25T07:50",
+    "owner": "manual-research-20261225-075006",
+    "role": "discovery",
+    "started_at": "2026-12-25T12:50:38Z",
+    "deadline": "2026-12-25T13:00:38Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -14,9 +23,10 @@
       ]
     },
     "2026-12-25": {
-      "reserved": 40,
+      "reserved": 60,
       "slots": [
-        "2026-12-25T00:28"
+        "2026-12-25T00:28",
+        "2026-12-25T07:50"
       ],
       "maintenance_reservations": [
         {
@@ -32,7 +42,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T12:50:06.949126Z",
+  "updated_at": "2026-12-25T12:50:38Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -151,10 +161,11 @@
     "kind": "manual",
     "authorization": "manual-research-20261225-075006",
     "allowed_slot": "2026-12-25T07:50",
-    "status": "armed",
+    "status": "in_progress",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "One user-authorized discovery sample before 10:00 recurring slot. Preserve prior relation backlog; no new intake unless all required quality and budget safeguards fit.",
-    "requires_review_before_recurring": true
+    "requires_review_before_recurring": true,
+    "owner": "manual-research-20261225-075006"
   }
 }
