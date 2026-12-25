@@ -74,6 +74,43 @@ def bucket(n,by):
         p=node.get('parent')
     return domain
 
+def validate_stages(stages,support):
+    require(isinstance(stages,list) and 1<=len(stages)<=3,'Each item must place itself on one to three stage curves')
+    require(len({s.get('curve') for s in stages if isinstance(s,dict)})==len(stages),'Stage curves must be distinct')
+    for st in stages:
+        require(isinstance(st,dict) and set(st)==STAGE and st['curve'] in STAGE_CURVES,'Invalid stage placement')
+        phases=STAGE_CURVES[st['curve']]
+        require(st['phase'] in phases and (st['previous']=='' or st['previous'] in phases),'Unknown stage phase')
+        text_field(st,'basis')
+        ids=st['evidence_ids']
+        require(isinstance(ids,list) and ids and all(isinstance(i,str) for i in ids) and len(ids)==len(set(ids)) and set(ids)<=set(support),
+                'Stage placement must cite its own supporting evidence')
+
+ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2})\.json')
+ADD_FIELDS={'version','agent','report','review_date','base_sha','method','items'}
+ADD_ITEM={'section','index','title','priority','stages'}
+
+def validate_addendum(report,add,base_sha,path):
+    """Append-only stage placement for a published v1 report; never edits the report itself."""
+    m=ADDENDUM.fullmatch(path)
+    require(m and isinstance(add,dict) and set(add)==ADD_FIELDS,'Invalid stage addendum fields')
+    require(add['version']==1 and add['agent']=='periodic-synthesis' and add['base_sha']==base_sha,'Invalid or stale stage addendum')
+    require(add['report']==f'synthesis/{m.group(1)}.json','Addendum must name the report it annotates')
+    require(report.get('version')==1,'Only v1 reports take a stage addendum; v2 reports carry stages themselves')
+    require(exact_date(add['review_date'])>=exact_date(report['review_date']),'Addendum cannot predate its report')
+    text_field(add,'method')
+    items=add['items'];require(isinstance(items,list) and items,'Addendum must place at least one item')
+    seen=set();highs=0
+    for it in items:
+        require(isinstance(it,dict) and set(it)==ADD_ITEM and it['section'] in SECTIONS,'Invalid addendum item')
+        rows=report[it['section']];idx=it['index']
+        require(isinstance(idx,int) and 0<=idx<len(rows) and rows[idx]['title']==it['title'],'Addendum item must match a report item exactly')
+        require((it['section'],idx) not in seen,'Duplicate addendum item');seen.add((it['section'],idx))
+        require(it['priority'] in PRIORITIES,'Priority must be 高, 中 or 低');highs+=it['priority']=='高'
+        validate_stages(it['stages'],rows[idx]['evidence_ids'])
+    require(highs<=MAX_HIGH,'At most two items per report may be high priority')
+    return len(items)
+
 def validate(reg,report,base_sha,path):
     require(isinstance(report,dict) and set(report)==FIELDS,'Invalid synthesis fields')
     require(report['version'] in (1,2) and report['agent']=='periodic-synthesis','Invalid synthesis author/version')
@@ -101,17 +138,7 @@ def validate(reg,report,base_sha,path):
                 require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
                 require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
                 highs+=item['priority']=='高'
-                stages=item['stages']
-                require(isinstance(stages,list) and 1<=len(stages)<=3,'Each item must place itself on one to three stage curves')
-                require(len({s.get('curve') for s in stages if isinstance(s,dict)})==len(stages),'Stage curves must be distinct')
-                for st in stages:
-                    require(isinstance(st,dict) and set(st)==STAGE and st['curve'] in STAGE_CURVES,'Invalid stage placement')
-                    phases=STAGE_CURVES[st['curve']]
-                    require(st['phase'] in phases and (st['previous']=='' or st['previous'] in phases),'Unknown stage phase')
-                    text_field(st,'basis')
-                    ids=st['evidence_ids']
-                    require(isinstance(ids,list) and ids and len(ids)==len(set(ids)) and set(ids)<=set(item['evidence_ids']),
-                            'Stage placement must cite its own supporting evidence')
+                validate_stages(item['stages'],item['evidence_ids'])
             for f in ('title','assessment','boundary','next_check'):text_field(item,f)
             title=normalized(item['title'])
             require(title and title not in names,'Duplicate synthesis title');names.add(title)
@@ -133,9 +160,9 @@ def validate(reg,report,base_sha,path):
     return sum(len(report[s]) for s in SECTIONS)
 
 def changed_paths(changes):
-    added=[p for status,p in changes if status=='A' and REPORT.fullmatch(p)]
+    added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p))]
     require(len(added)==1 and set(map(tuple,changes))=={('A',added[0]),('M','tree.html')},
-            'Synthesis PR must add exactly one report and update only the generated tree')
+            'Synthesis PR must add exactly one report or stage addendum and update only the generated tree')
     return added[0]
 
 def main():
@@ -143,9 +170,15 @@ def main():
     require(git('merge-base',base,'HEAD')==base,'Main is not ancestor of synthesis branch')
     changes=[line.split('\t',1) for line in git('diff','--name-status','--no-renames',base,'HEAD').splitlines()]
     path=changed_paths(changes)
-    if path.startswith('synthesis/baseline-'):
+    if path.startswith('synthesis/baseline-') and not ADDENDUM.fullmatch(path):
         old=git('ls-tree','-r','--name-only',base,'synthesis')
         require(not any(line.startswith('synthesis/baseline-') for line in old.splitlines()),'Baseline already exists')
+    if ADDENDUM.fullmatch(path):
+        add=json.loads((ROOT/path).read_text(encoding='utf-8'))
+        report=json.loads(git('show',f"{base}:{add.get('report','')}"))
+        count=validate_addendum(report,add,base,path)
+        print(f'Synthesis gate: {count} stage placements appended to {add["report"]}, exact base {base}; report unchanged.')
+        return
     registry=json.loads(git('show',f'{base}:registry.json'))
     report=json.loads((ROOT/path).read_text(encoding='utf-8'))
     count=validate(registry,report,base,path)

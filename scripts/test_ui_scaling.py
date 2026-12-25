@@ -466,7 +466,7 @@ if(rows.some(r=>r.state!=='risk'||r.week!==0))throw Error('stale growth must rea
                        "else if(route==='global'){S.mapView='graph';setPage('map',false,true)}","kids.slice(0,DIR_LIMIT)","order.slice(0,14)",
                        "['period','趋势研判',","esc(t.headline||t.title)","(PRIO[b.t.priority]||0)-(PRIO[a.t.priority]||0)||b.s.score-a.s.score",
                        "不代表置信度","<h4>下一步验证</h4>","边界与未证实部分",
-                       "function stageLandscape(r)","页面不会替报告推断阶段","stageQuadrant(rows,num)","这是研究方向，不是命题","function topicFocus(t)"):
+                       "function stageLandscape(r)","if(!placed.length)return ''","if(!staged.length)return ''","r.stage_addendum?","stageQuadrant(rows,num)","这是研究方向，不是命题","function topicFocus(t)"):
             self.assertIn(marker,workspace)
         data=output.split('<script id="data" type="application/json">',1)[1].split('</script>',1)[0]
         index=workspace[workspace.index('let indexCache=null;'):workspace.index('const EMPTY_STAT=')]

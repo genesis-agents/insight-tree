@@ -109,6 +109,15 @@ def rebuild():
     syntheses=[{'path':str(p.relative_to(ROOT)),**json.loads(p.read_text(encoding='utf-8'))}
                for p in sorted((ROOT/'synthesis').glob('*.json'))
                if re.fullmatch(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}',p.stem)]
+    by_path={x['path'].replace(chr(92),'/'):x for x in syntheses}
+    for p in sorted((ROOT/'synthesis'/'stages').glob('*.json')):
+        add=json.loads(p.read_text(encoding='utf-8'));target=by_path.get(add.get('report'))
+        if not target:continue
+        for it in add.get('items',[]):
+            rows=target.get(it['section'],[])
+            if 0<=it['index']<len(rows) and rows[it['index']]['title']==it['title']:
+                rows[it['index']].update(priority=it['priority'],stages=it['stages'])
+        target['stage_addendum']={'path':str(p.relative_to(ROOT)),'review_date':add['review_date'],'method':add['method'],'count':len(add.get('items',[]))}
     pages={'publications':json.loads((ROOT/'scripts'/'publication-history.json').read_text(encoding='utf-8')),'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
            'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}
