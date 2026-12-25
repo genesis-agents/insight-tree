@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-25T10:00",
-    "owner": "scheduled-discovery-20261225-1000",
-    "role": "discovery",
-    "started_at": "2026-12-25T15:03:48.805573Z",
-    "deadline": "2026-12-25T15:13:48.805573Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -43,7 +34,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-25T15:03:48.805573Z",
+  "updated_at": "2026-12-25T15:05:24.498282Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -122,6 +113,19 @@
       "ended_at": "2026-12-25T12:51:36Z",
       "outcome": "budget",
       "note": "User-authorized 07:50 one-time manual discovery before ordinary 10:00 slot; 6 preflight calls (scheduler ref/state, collector progress, global writer, live main, exact scheduler script) verified no active leases, no cooldown, main PR148 4d9c0ffb unchanged, current daily prior reserved40; manual armed and canonical reserve via exact non-force CAS, now reserved60. One actual new formal radar domain homepage opened independently: https://www.oiforum.com/, Hot Topics section OIF 1600ZR/1600ZR+ project lead plus 800G coherent/EEI/CEI/CMIS, dates and precise announcements not yet verified; record partial base only. Original Cloudflare relationship cursor preserved, OIF pending source check/audit recorded in coverage note, no new evidence/entity/semantic relation or research main PR, no 30/90/365 complete units. Actual collector ledger still empty at preflight, no claims of production 228 traversal or 10:00 execution before planned time. Total 20 planned including manual close verification and explicit operator review/restore CAS for user-authorized already-active 10:00 schedule, no retry; no 429 observed before close. User-authorized regular schedule stays subject to 20/slot, 80/day, final remaining20 reserved only by next normal slot."
+    },
+    {
+      "slot": "2026-12-25T10:00",
+      "owner": "scheduled-discovery-20261225-1000",
+      "role": "discovery",
+      "started_at": "2026-12-25T15:03:48.805573Z",
+      "deadline": "2026-12-25T15:13:48.805573Z",
+      "requests": 20,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:registry-base-d935f3eb580ff85458cdc749dc6efdd77d06cba9:source-recheck-next:global-writer-lease-before-protected-PR",
+      "ended_at": "2026-12-25T15:05:24.498282Z",
+      "outcome": "budget",
+      "note": "正式正常槽原子研究准入 CAS 成功，日预留由60升至80（不退款）。采集控制台账在准入前 version1、halted=false、lease=null、day=null、rounds=[]；未观察到采集器已完成任何域或429，不能确认实际遍历。全局写锁快照 lease=null，最后释放合并 SHA d935f3eb580ff85458cdc749dc6efdd77d06cba9。实时 main d935f3eb580ff85458cdc749dc6efdd77d06cba9 的 registry 核对：144节点、73已核实证据、189规范实体、64正式关系、硬重复0、未解析实体歧义0。PR #144 的证据和 PR #146 两个规范实体仍在 main，未重提 Issue #137/#145；Cloudflare One product-d15f2763e4640e7a -> uses -> Post-Quantum Cryptography tech-786b8dee6cdbe805 候选仍 ready，证据 e-5de8a6bf156e00477e08eb74 已核实且解析两端，当前无同三元组或该叶正式关系。当前 ONTOLOGY.md 与 relation-types.json 允许 product/technical_mechanism/documented_operation 角色契约；这是结构核验，不是本轮独立查源，本轮未重开原始公告。open PR 单页只有 #31（旧日志），未见该关系候选 PR。前序候选基线已过期；保留当前已读 main 快照及下一轮重新独立查源、核对最新基线、获取全局写租约后保护 PR 的准确断点。本轮无外部源扫描、新证据/实体/关系、业务 PR 或覆盖完成；写锁未取得或修改。16个已发生请求加3个结案CAS和1个预定读回，总20；截至结案计算未观察429，未重试。"
     }
   ],
   "coverage": {
@@ -149,7 +153,7 @@
       "updated_at": "2026-12-25T12:51:36Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:base-4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2:independent-review-2026-12-25:acquire-global-writer-lease-then-protected-relation-PR",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:registry-base-d935f3eb580ff85458cdc749dc6efdd77d06cba9:source-recheck-next:global-writer-lease-before-protected-PR",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
