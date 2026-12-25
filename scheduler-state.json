@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-24T19:59",
-    "owner": "manual-run-20261224-195931",
-    "role": "discovery",
-    "started_at": "2026-12-25T00:59:31.354579Z",
-    "deadline": "2026-12-25T01:09:31.354579Z",
-    "requests": 15,
-    "phase": "historical",
-    "cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 20,
@@ -22,10 +13,24 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-25T01:01:37.254909Z",
-  "rounds": [],
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2026-12-25T01:02:41.463348Z",
+  "rounds": [
+    {
+      "slot": "2026-12-24T19:59",
+      "owner": "manual-run-20261224-195931",
+      "role": "discovery",
+      "started_at": "2026-12-25T00:59:31.354579Z",
+      "deadline": "2026-12-25T01:09:31.354579Z",
+      "requests": 20,
+      "phase": "historical",
+      "cursor": "security:cloudflare-pqc-2026-02-23:verify-registry-dedup-and-intake",
+      "ended_at": "2026-12-25T01:02:41.463348Z",
+      "outcome": "completed",
+      "note": "一次性受控验收：真实 CAS 获取唯一租约；恢复 Issue #129 原断点；核对正式雷达227域；读取一条 Cloudflare 官方原始公告样本并记录 partial；UI同源状态中间读回成功；未将样本认定为全量历史覆盖，未提交新证据/实体。20为含最终核验在内的计划总调用数。未观察到429。旧 OIF lead-28-22 及其他安全候选仍待办。"
+    }
+  ],
   "coverage": {
     "cloudflare.com|0": {
       "domain": "cloudflare.com",
@@ -50,12 +55,13 @@
     "kind": "manual",
     "authorization": "manual-20261224-195931-direct",
     "allowed_slot": "2026-12-24T19:59",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "direct one-shot checkpoint verification",
     "supersedes_allowed_slot": "2026-12-24T19:09",
     "requires_review_before_recurring": true,
-    "owner": "manual-run-20261224-195931"
+    "owner": "manual-run-20261224-195931",
+    "outcome": "completed"
   }
 }
