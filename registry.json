@@ -4430,6 +4430,146 @@
       "entity_issues": []
     },
     {
+      "source_type": "arXiv 预印本论文",
+      "event_date": "2026-12-24",
+      "parent": "ai-operator-compiler",
+      "event_key": "torchspec-disaggregated-speculative-decode-training-20261224",
+      "title": "TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍",
+      "summary": "2026-12-24 提交的 arXiv 论文提出 TorchSpec，将目标模型推理与草稿模型训练分离为可独立扩缩的 GPU 池，以有界内存流式传递目标隐藏状态。已用其训练 Kimi-K3 的 EAGLE-3、DFlash2 与 DSpark 草稿，上下文最高 64K 且不把隐藏状态写入存储；单次 DSpark 训练处理约 21.8 亿 token、耗时 1.1K GPU 小时，DFlash2 服务吞吐在并发 1 时为非投机解码的 2.1 倍、并发 32 时为 1.16 倍。",
+      "source_url": "https://arxiv.org/abs/2612.40677",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://arxiv.org/abs/2612.40677",
+      "id": "e-295b63f4e4db8e3dbd464b19",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "TorchSpec",
+        "Kimi-K3",
+        "投机解码",
+        "草稿训练",
+        "DFlash2",
+        "DSpark",
+        "EAGLE-3"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [
+        "tech-decode"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "DSpark 单次训练规模",
+          "value": "约 21.8 亿 token / 1.1K GPU 小时",
+          "context": "Kimi-K3 草稿训练，作者自报"
+        },
+        {
+          "label": "DFlash2 服务吞吐",
+          "value": "并发 1 时 2.1 倍、并发 32 时 1.16 倍",
+          "context": "相对非投机解码，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "torchspec",
+            "mention": "TorchSpec",
+            "verification": "原文标题与摘要明确 TorchSpec 为分离目标推理与草稿训练的训练框架，名称与角色明确。",
+            "candidate": {
+              "name": "TorchSpec",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kimik3",
+            "mention": "Kimi-K3",
+            "verification": "原文摘要明确 Kimi-K3 为前沿目标模型，草稿在其 64K 上下文配置下训练。",
+            "candidate": {
+              "name": "Kimi-K3",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dflash2",
+            "mention": "DFlash2",
+            "verification": "原文摘要明确 DFlash2 为已训练发布的 Kimi-K3 草稿之一，并给出其服务吞吐倍数。",
+            "candidate": {
+              "name": "DFlash2",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "disagg",
+            "mention": "投机解码草稿训练",
+            "verification": "原文摘要明确该机制把目标推理与草稿训练拆到独立 GPU 池并流式传递目标状态。",
+            "candidate": {
+              "name": "分离式投机解码草稿训练",
+              "type": "concept",
+              "aliases": [
+                "投机解码草稿训练"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "标题与摘要中的投机解码明确指草稿提出、目标并行验证的解码机制，与字典 Decode 概念一致。",
+            "canonical_id": "tech-decode"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "torchspec",
+            "predicate": "implements",
+            "object": "disagg",
+            "statement": "TorchSpec 实现分离式投机解码草稿训练：目标推理与草稿训练分处独立 GPU 池，目标状态经有界内存流式传递。",
+            "boundary": "限论文原型与 Kimi-K3 配置，作者自报。",
+            "verification": "摘要明确 disaggregates target inference and draft training into independently sized GPU pools connected by a store that streams target states through bounded memory。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "research_prototype",
+              "source_locator": "arXiv 摘要 TorchSpec 设计句",
+              "predicate_reason": "原文证明框架实际实现该分离机制而非仅采用现成工具，故用 implements 表达软件实现技术机制。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 149,
+        "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2"
+      },
+      "path": "nodes/e-295b63f4e4db8e3dbd464b19.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "nokia-aureon-t3-hyperscale-optical-route-20260618",
       "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
       "parent": "o-dci",
@@ -6151,6 +6291,105 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "arXiv 预印本论文",
+      "event_date": "2026-12-24",
+      "parent": "sec-runtime-defense",
+      "event_key": "atlas-scope-agent-memory-authorization-20261224",
+      "title": "ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%",
+      "summary": "2026-12-24 提交的 arXiv 论文提出 ATLAS-Scope 授权控制面，把长期记忆内容与可执行权限分离：把记忆中经认证的委托编译为参数级授权收据，阻止摘要、合并、更新与重放等记忆派生过程放大权限，并在执行前调解敏感参数。十个模型与数据集面板、五种模型、两个授权基准及 AgentPoison、MINJA、FragFuse 三类攻击下，未授权工具调用成功率平均 0.84%，良性任务成功率 95.56%，八个面板未授权成功率为 0%。",
+      "source_url": "https://arxiv.org/abs/2612.40629",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://arxiv.org/abs/2612.40629",
+      "id": "e-6a72acb5c44da8692e9cf625",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ATLAS-Scope",
+        "智能体安全",
+        "长期记忆",
+        "工具调用授权",
+        "记忆投毒"
+      ],
+      "related": [
+        "sec-ai-native"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "未授权工具调用成功率",
+          "value": "平均 0.84%，八个面板为 0%",
+          "context": "十个模型与数据集面板、三类攻击，作者自报"
+        },
+        {
+          "label": "良性任务成功率",
+          "value": "95.56%",
+          "context": "同一评估设置，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "atlas",
+            "mention": "ATLAS-Scope",
+            "verification": "原文摘要明确 ATLAS-Scope 为分离记忆内容与可执行权限的授权控制面。",
+            "candidate": {
+              "name": "ATLAS-Scope",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "argauth",
+            "mention": "参数级授权",
+            "verification": "原文摘要明确其把经认证委托编译为参数级授权收据并调解敏感参数。",
+            "candidate": {
+              "name": "参数级工具调用授权",
+              "type": "concept",
+              "aliases": [
+                "参数级授权"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "atlas",
+            "predicate": "implements",
+            "object": "argauth",
+            "statement": "ATLAS-Scope 实现参数级工具调用授权，以授权收据约束敏感工具参数并阻止记忆派生放大权限。",
+            "boundary": "限论文基准设置，作者自报。",
+            "verification": "摘要明确 compiles authenticated delegations into argument-level authorization receipts and mediates sensitive arguments before execution。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "research_prototype",
+              "source_locator": "arXiv 摘要 ATLAS-Scope 机制句",
+              "predicate_reason": "原文证明系统实际实现参数级授权机制，故用 implements 表达软件实现安全机制。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 149,
+        "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2"
+      },
+      "path": "nodes/e-6a72acb5c44da8692e9cf625.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -8567,6 +8806,127 @@
       "entity_issues": []
     },
     {
+      "source_type": "厂商官方新闻稿",
+      "event_date": "2026-10-15",
+      "parent": "w-air",
+      "event_key": "verizon-ericsson-pre-standard-6g-outdoor-call-20261015",
+      "title": "Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖",
+      "summary": "Verizon 与 Ericsson 于 2026-10-15 宣布在加州 Concord 的 Verizon 商用网络站点完成 7 GHz 频段首个预标准 6G 外场通话。Ericsson 6G 概念验证套件完整部署于该站点，基站置于站点机房，用户设备置于约 12 英尺乘 8 英尺的移动小屋内，支持静止室外与室内射频配置，使用 400 MHz 载波的预标准 6G 协议栈，测试覆盖、吞吐、时延、稳定性与室外到室内穿透。",
+      "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+      "id": "e-afca875542e299df4d52457a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Verizon",
+        "Ericsson",
+        "6G",
+        "7 GHz",
+        "外场通话",
+        "预标准"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "org-aacca8bcb37aefa0",
+        "org-ericsson"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "载波带宽",
+          "value": "400 MHz",
+          "context": "预标准 6G 协议栈，7 GHz 频段，厂商新闻稿"
+        },
+        {
+          "label": "用户设备小屋",
+          "value": "约 12 英尺乘 8 英尺",
+          "context": "支持静止室外与室内射频配置，厂商新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ericsson",
+            "mention": "Ericsson",
+            "verification": "原文首段明确 Ericsson 为与 Verizon 共同宣布外场通话的一方并提供概念验证套件。",
+            "canonical_id": "org-ericsson"
+          },
+          {
+            "key": "verizon",
+            "mention": "Verizon",
+            "verification": "原文首段明确 Verizon 为商用站点所有方与共同宣布方。",
+            "canonical_id": "org-aacca8bcb37aefa0"
+          },
+          {
+            "key": "kit",
+            "mention": "6G 概念验证套件",
+            "verification": "原文明确 Ericsson 6G proof-of-concept kit 完整部署于 Verizon 商用站点并完成测试验证。",
+            "candidate": {
+              "name": "Ericsson 6G Proof-of-Concept Kit",
+              "type": "product",
+              "aliases": [
+                "6G 概念验证套件"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ericsson",
+            "predicate": "develops",
+            "object": "kit",
+            "statement": "Ericsson 研发并提供 6G 概念验证套件，部署于 Verizon 商用站点完成预标准外场通话验证。",
+            "boundary": "限预标准概念验证演示，非商用产品发布。",
+            "verification": "原文称 The Ericsson 6G proof-of-concept kit was fully deployed at the site, and test validation was completed。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "research_prototype",
+              "source_locator": "Ericsson 新闻稿套件部署段",
+              "predicate_reason": "原文明确套件为 Ericsson 自有概念验证设备并由其部署验证，属于组织研发产品原型的关系，故用 develops。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "既有节点为 Ericsson 2026-12-21 披露 3GPP 6G RAN 架构进展；本条为 2026-10-15 Verizon 与 Ericsson 在加州商用站点完成 7 GHz 预标准 6G 外场通话，主体组合、事件与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 149,
+        "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2"
+      },
+      "path": "nodes/e-afca875542e299df4d52457a.md",
+      "resolved_entities": [
+        {
+          "id": "org-aacca8bcb37aefa0",
+          "name": "Verizon",
+          "type": "organization",
+          "matched_aliases": [
+            "Verizon"
+          ]
+        },
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -10597,6 +10957,138 @@
           "type": "concept",
           "matched_aliases": [
             "硅光"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿",
+      "event_date": "2026-12-17",
+      "parent": "o-dci",
+      "event_key": "zayo-north-america-fiber-expansion-20261217",
+      "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场",
+      "summary": "Zayo 于 2026-12-17 宣布其光纤网络连接的 CPU、GPU 与数据中心容量居北美之首，称该位置来自既有网络、2026 年 5 月收购的 Crown Castle 城域光纤与新建长途路由，其中与 NVIDIA 合作建设超过 8,000 英里。公司正扩建 15,000 路由英里新光纤至 2030 年，由与 Corning 的长期光纤供应协议支持，622 英里 Umatilla-Prineville-Reno 路由已投入服务；其网络总计 210,000 路由英里、3,200 万光纤英里，连接北美 400 多个都会市场。",
+      "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america",
+      "id": "e-eb369291255846a7f4ca1681",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Zayo",
+        "光纤网络",
+        "数据中心互联",
+        "NVIDIA",
+        "Corning",
+        "Crown Castle"
+      ],
+      "related": [
+        "o-switch"
+      ],
+      "entities": [
+        "org-25840752b9e41b87",
+        "org-nvidia",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "扩建计划",
+          "value": "15,000 路由英里至 2030 年",
+          "context": "厂商宣布的扩建计划，Corning 长期供应协议支持，非已建成"
+        },
+        {
+          "label": "现有网络",
+          "value": "210,000 路由英里、3,200 万光纤英里、400 多个都会市场",
+          "context": "Zayo 公司介绍自述"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "zayo",
+            "mention": "Zayo",
+            "verification": "原文标题与首段明确 Zayo 为北美数字网络基础设施提供商与公告主体。",
+            "canonical_id": "org-25840752b9e41b87"
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "原文明确超过 8,000 英里长途路由与 NVIDIA 合作建设。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "corning",
+            "mention": "Corning",
+            "verification": "原文明确 15,000 路由英里扩建由与 Corning 的长期光纤供应协议支持。",
+            "candidate": {
+              "name": "Corning",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "crown",
+            "mention": "Crown Castle",
+            "verification": "原文明确 Zayo 于 2026 年 5 月收购 Crown Castle 的城域光纤。",
+            "candidate": {
+              "name": "Crown Castle",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "数据中心互联",
+            "verification": "摘要与标签中的数据中心互联明确指连接数据中心的光网络用途，与字典 DCI 概念一致。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文关系以收购整合、合作建设与供应协议为主，现有谓词不能准确表达企业收购与供应关系，强行用 uses 会误述机制，故本条不提取方向性关系，实体仅作身份登记。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-21aa1cbcea3487ebf8063488"
+        ],
+        "rationale": "既有节点为 Zayo 2026-12-04 发布 Flexible MOFN 托管光网络服务的产品事件；本条为 2026-12-17 的北美网络规模、收购整合与 15,000 路由英里扩建公告，事件与事实均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 149,
+        "base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2"
+      },
+      "path": "nodes/e-eb369291255846a7f4ca1681.md",
+      "resolved_entities": [
+        {
+          "id": "org-25840752b9e41b87",
+          "name": "Zayo",
+          "type": "organization",
+          "matched_aliases": [
+            "Zayo"
+          ]
+        },
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "数据中心互联",
+            "DCI"
           ]
         }
       ],
@@ -17442,10 +17934,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 36,
+        "pending": 40,
         "closed": 8,
-        "entity_candidates": 1,
-        "relation_candidates": 46,
+        "entity_candidates": 10,
+        "relation_candidates": 49,
         "trend_candidates": 4
       },
       "items": [
@@ -17696,6 +18188,84 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-295b63f4e4db8e3dbd464b19",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "torchspec",
+              "mention": "TorchSpec",
+              "verification": "原文标题与摘要明确 TorchSpec 为分离目标推理与草稿训练的训练框架，名称与角色明确。",
+              "candidate": {
+                "name": "TorchSpec",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "kimik3",
+              "mention": "Kimi-K3",
+              "verification": "原文摘要明确 Kimi-K3 为前沿目标模型，草稿在其 64K 上下文配置下训练。",
+              "candidate": {
+                "name": "Kimi-K3",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "dflash2",
+              "mention": "DFlash2",
+              "verification": "原文摘要明确 DFlash2 为已训练发布的 Kimi-K3 草稿之一，并给出其服务吞吐倍数。",
+              "candidate": {
+                "name": "DFlash2",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "disagg",
+              "mention": "投机解码草稿训练",
+              "verification": "原文摘要明确该机制把目标推理与草稿训练拆到独立 GPU 池并流式传递目标状态。",
+              "candidate": {
+                "name": "分离式投机解码草稿训练",
+                "type": "concept",
+                "aliases": [
+                  "投机解码草稿训练"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "torchspec",
+              "predicate": "implements",
+              "object": "disagg",
+              "statement": "TorchSpec 实现分离式投机解码草稿训练：目标推理与草稿训练分处独立 GPU 池，目标状态经有界内存流式传递。",
+              "boundary": "限论文原型与 Kimi-K3 配置，作者自报。",
+              "verification": "摘要明确 disaggregates target inference and draft training into independently sized GPU pools connected by a store that streams target states through bounded memory。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "research_prototype",
+                "source_locator": "arXiv 摘要 TorchSpec 设计句",
+                "predicate_reason": "原文证明框架实际实现该分离机制而非仅采用现成工具，故用 implements 表达软件实现技术机制。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-2b2fb65a6d9c0ccc5f14a416",
           "state": "pending",
           "entities": [],
@@ -17939,6 +18509,60 @@
               "state": "ready",
               "subject_id": "product-d15f2763e4640e7a",
               "object_id": "tech-786b8dee6cdbe805"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-6a72acb5c44da8692e9cf625",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "atlas",
+              "mention": "ATLAS-Scope",
+              "verification": "原文摘要明确 ATLAS-Scope 为分离记忆内容与可执行权限的授权控制面。",
+              "candidate": {
+                "name": "ATLAS-Scope",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "argauth",
+              "mention": "参数级授权",
+              "verification": "原文摘要明确其把经认证委托编译为参数级授权收据并调解敏感参数。",
+              "candidate": {
+                "name": "参数级工具调用授权",
+                "type": "concept",
+                "aliases": [
+                  "参数级授权"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "atlas",
+              "predicate": "implements",
+              "object": "argauth",
+              "statement": "ATLAS-Scope 实现参数级工具调用授权，以授权收据约束敏感工具参数并阻止记忆派生放大权限。",
+              "boundary": "限论文基准设置，作者自报。",
+              "verification": "摘要明确 compiles authenticated delegations into argument-level authorization receipts and mediates sensitive arguments before execution。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "research_prototype",
+                "source_locator": "arXiv 摘要 ATLAS-Scope 机制句",
+                "predicate_reason": "原文证明系统实际实现参数级授权机制，故用 implements 表达软件实现安全机制。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -18321,6 +18945,48 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-afca875542e299df4d52457a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "kit",
+              "mention": "6G 概念验证套件",
+              "verification": "原文明确 Ericsson 6G proof-of-concept kit 完整部署于 Verizon 商用站点并完成测试验证。",
+              "candidate": {
+                "name": "Ericsson 6G Proof-of-Concept Kit",
+                "type": "product",
+                "aliases": [
+                  "6G 概念验证套件"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ericsson",
+              "predicate": "develops",
+              "object": "kit",
+              "statement": "Ericsson 研发并提供 6G 概念验证套件，部署于 Verizon 商用站点完成预标准外场通话验证。",
+              "boundary": "限预标准概念验证演示，非商用产品发布。",
+              "verification": "原文称 The Ericsson 6G proof-of-concept kit was fully deployed at the site, and test validation was completed。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "research_prototype",
+                "source_locator": "Ericsson 新闻稿套件部署段",
+                "predicate_reason": "原文明确套件为 Ericsson 自有概念验证设备并由其部署验证，属于组织研发产品原型的关系，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-ericsson",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-b91cdd64878bf7f0f5f8a5fe",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -18625,6 +19291,39 @@
           "no_relation_reason": "NPO/CPO 共用技术构件不是因果、通用必要条件或同义关系；2D VCSEL NPO 模块图片并未提供独立测试条件，暂不将其泛化为正式采用关系。"
         },
         {
+          "id": "e-eb369291255846a7f4ca1681",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "corning",
+              "mention": "Corning",
+              "verification": "原文明确 15,000 路由英里扩建由与 Corning 的长期光纤供应协议支持。",
+              "candidate": {
+                "name": "Corning",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "crown",
+              "mention": "Crown Castle",
+              "verification": "原文明确 Zayo 于 2026 年 5 月收购 Crown Castle 的城域光纤。",
+              "candidate": {
+                "name": "Crown Castle",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文关系以收购整合、合作建设与供应协议为主，现有谓词不能准确表达企业收购与供应关系，强行用 uses 会误述机制，故本条不提取方向性关系，实体仅作身份登记。"
+        },
+        {
           "id": "e-f0c5cf8eec70d71e4d2c0183",
           "state": "pending",
           "entities": [],
@@ -18824,6 +19523,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
+        "e-6a72acb5c44da8692e9cf625",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
@@ -18870,13 +19570,131 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 67,
+      "verified_evidence": 71,
       "evidence_with_relations": 29,
       "entities_with_relations": 72,
       "trends_with_related_evidence_pending_review": 27,
       "trends_without_direct_evidence_links": 11
     },
     "review_queue": [
+      {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 11,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-eb369291255846a7f4ca1681",
+            "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场",
+            "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-17",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-21aa1cbcea3487ebf8063488",
+            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
+            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
+            "source_type": "运营商官方产品发布公告",
+            "event_date": "2026-12-04",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-4ada081877438011cdbc4ee5",
+            "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
+            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-04",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-2b2fb65a6d9c0ccc5f14a416",
+            "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
+            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-18",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-071a7ad4a0538da550b9400c",
+            "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
+            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
+            "source_type": "设备商官方技术说明",
+            "event_date": "2026-05-14",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-a98e5b510cb88f397b3170cb",
+            "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
+            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
+            "source_type": "运营商官方服务机制说明",
+            "event_date": "2025-10-17",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
@@ -19086,114 +19904,6 @@
             "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-16",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 10,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-21aa1cbcea3487ebf8063488",
-            "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
-            "source_url": "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/",
-            "source_type": "运营商官方产品发布公告",
-            "event_date": "2026-12-04",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-4ada081877438011cdbc4ee5",
-            "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络",
-            "source_url": "https://hotwirecommunications.com/in-the-news/hotwire-communications-selects-nokia-to-build-an-ai-fabric-ready-network-in-north-carolina",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-04",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-2b2fb65a6d9c0ccc5f14a416",
-            "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
-            "source_url": "https://www.nokia.com/newsroom/nokia-t3-broadband-and-aureon-partner-to-deploy-hyperscale-class-ai-connectivity-with-ultra-high-capacity-optical-network/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-06-18",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-071a7ad4a0538da550b9400c",
-            "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
-            "source_url": "https://www.ciena.com/insights/blog/2026/the-new-trends-in-managed-optical-fiber-networks-redefining-connectivity",
-            "source_type": "设备商官方技术说明",
-            "event_date": "2026-05-14",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-42ad5697a6e501960ecf7d7a",
-            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
-            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-16",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-a98e5b510cb88f397b3170cb",
-            "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
-            "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
-            "source_type": "运营商官方服务机制说明",
-            "event_date": "2025-10-17",
             "reasons": [
               "parent"
             ]
@@ -20620,6 +21330,18 @@
           "parent": "o-sip"
         },
         {
+          "id": "evt-85771c8de9d09212da201b5d91cc7d39",
+          "event_key": "verizon-ericsson-pre-standard-6g-outdoor-call-20261015",
+          "evidence_id": "e-afca875542e299df4d52457a",
+          "title": "Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖",
+          "event_date": "2026-10-15",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "w-air"
+        },
+        {
           "id": "evt-894b8fa6ef8230779c2abe980815ba45",
           "event_key": "ciena-mofn-architecture-technical-note-20260514",
           "evidence_id": "e-071a7ad4a0538da550b9400c",
@@ -20726,6 +21448,18 @@
           "source_type": "NVIDIA 官方版本说明",
           "checked_date": "2026-12-22",
           "parent": "n-kv2"
+        },
+        {
+          "id": "evt-9e7301a3b80999639fa3f39f71759ffa",
+          "event_key": "zayo-north-america-fiber-expansion-20261217",
+          "evidence_id": "e-eb369291255846a7f4ca1681",
+          "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场",
+          "event_date": "2026-12-17",
+          "date_precision": "day",
+          "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "o-dci"
         },
         {
           "id": "evt-9ed9bea67294b72b4b9cdc1056f368de",
@@ -20872,6 +21606,18 @@
           "parent": "o-sip"
         },
         {
+          "id": "evt-c7ed76aceb4241d27404c01ad97136f3",
+          "event_key": "atlas-scope-agent-memory-authorization-20261224",
+          "evidence_id": "e-6a72acb5c44da8692e9cf625",
+          "title": "ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.40629",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-25",
+          "parent": "sec-runtime-defense"
+        },
+        {
           "id": "evt-d206384c03f448c1d76d2e424654ff98",
           "event_key": "att-tmobile-verizon-jv-ast-spacemobile-d2d-20261221",
           "evidence_id": "e-8978553a8ccbe4bd38c91713",
@@ -21002,6 +21748,18 @@
           "source_type": "厂商官方技术博客",
           "checked_date": "2026-12-23",
           "parent": "n-intel"
+        },
+        {
+          "id": "evt-e64a67122ecd2f471dde80f1e41ba899",
+          "event_key": "torchspec-disaggregated-speculative-decode-training-20261224",
+          "evidence_id": "e-295b63f4e4db8e3dbd464b19",
+          "title": "TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.40677",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-25",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-ea2c9ad3e3ea3f449f272e35bc8bf6c4",
@@ -22712,6 +23470,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-56bf9d3eb08a41fc950d7374e91bac81",
+          "kind": "semantic_enrichment",
+          "target_id": "e-eb369291255846a7f4ca1681",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-6488e3662f77797447895c829e3f5b9f",
           "kind": "semantic_enrichment",
           "target_id": "e-0f1b24afbbae4bd95e5fc1a3",
@@ -22840,6 +23606,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-c634b2c74c97f5d05c238620dd8d43a8",
+          "kind": "semantic_enrichment",
+          "target_id": "e-afca875542e299df4d52457a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-c64cad15830908622901ed5e04affec0",
           "kind": "semantic_enrichment",
           "target_id": "e-88e6d2430e56e5470bc9bb2a",
@@ -22872,9 +23646,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-d36088703ec6ad78aac17462e099c34b",
+          "kind": "semantic_enrichment",
+          "target_id": "e-6a72acb5c44da8692e9cf625",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e422998fb7dc4fc1107c16c764a44f69",
+          "kind": "semantic_enrichment",
+          "target_id": "e-295b63f4e4db8e3dbd464b19",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -23184,6 +23974,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
+            "e-eb369291255846a7f4ca1681",
             "e-88e6d2430e56e5470bc9bb2a",
             "e-21aa1cbcea3487ebf8063488",
             "e-3fca8079600546da742aff41",
@@ -23541,15 +24332,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 67,
+        "events": 71,
         "active_assertion_anchors": 62,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 52,
-        "tasks": 107,
+        "tasks": 111,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "0d5534cf45e3efbe3743a92023daffe498851912fd0b43991c7047a010e74807"
+      "snapshot": "fb5edc0435ea3e1659fe53ccb5f8af9cf70f9ad6b5c1df0f1c8c4011a7f76ded"
     }
   }
 }
