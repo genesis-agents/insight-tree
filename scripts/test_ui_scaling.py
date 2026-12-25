@@ -458,7 +458,7 @@ if(rows.some(r=>r.state!=='risk'||r.week!==0))throw Error('stale growth must rea
         import re
         labels=re.findall(r"\['\w+','([^']+)','([^']+)','\w+'\]",workspace[workspace.index('const PAGE='):workspace.index('const S=')])
         self.assertEqual(len(labels),9)
-        for marker in ("pageSlice('propN',TR.propositions,6)","pageSlice('candN',TR.candidates,4)","pageSlice('clusterN',cl,10)","pageSlice('legacyN',","pageSlice('metricN',rows,12)","pts.slice(-60)","c.evidence_ids.slice(-20)","不同对象的点不连线","不是事实、关系或趋势"):
+        for marker in ("pageSlice('propN',TR.propositions,6)","pageSlice('candN',TR.candidates,4)","pageSlice('clusterN',cl,10)","pageSlice('legacyN',","pageSlice('metricN',rows,12)","pts.slice(-60)","c.evidence_ids.slice(-20)","不同对象的点不连线","不是事实、关系或趋势","emergingPanel(D.pages.syntheses?.[0],6,","items.slice(0,limit)","section('追踪中的命题'"):
             self.assertIn(marker,workspace)
         self.assertTrue(all(len(name)==4 and len(group)==4 for name,group in labels),labels)
         for marker in ("case 'evidence':if(N.has(value))go('#node/'+value)","case 'entity':if(E.has(value))go('#entity/'+value)",

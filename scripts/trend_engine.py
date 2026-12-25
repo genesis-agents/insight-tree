@@ -138,7 +138,9 @@ def validate_proposition(n, by, indicator_ids):
 def validate_candidate(path, c, by, indicator_ids):
     pre = path + ': '
     require(re.fullmatch(r'trends/candidates/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json', path), pre + 'bad candidate file name')
-    require(set(c) == CAND_FIELDS and c['version'] == 1, pre + 'fields must be ' + ','.join(sorted(CAND_FIELDS)))
+    require(CAND_FIELDS <= set(c) <= CAND_FIELDS | {'headline'} and c['version'] == 1, pre + 'fields must be ' + ','.join(sorted(CAND_FIELDS)) + ' (+ optional headline)')
+    if 'headline' in c:
+        require(isinstance(c['headline'], str) and 6 <= len(c['headline'].strip()) <= 36, pre + 'headline must be 6-36 characters')
     iso(c['created'], pre + 'created')
     require(c['parent'] in by and by[c['parent']]['kind'] in {'domain', 'branch', 'trend'}, pre + 'parent must exist')
     cl = c['cluster']
@@ -192,7 +194,7 @@ def clusters(rows, by, kids, ents, asof):
     # 1) Structural: a scope label (legacy direction / branch / domain) whose own
     #    direct verified signals are not attached to any approved proposition.
     for nid, n in by.items():
-        if n['kind'] not in {'trend', 'branch', 'domain'} or n.get('proposition'):
+        if n['kind'] not in {'trend', 'branch'} or n.get('proposition'):
             continue
         L = [c for c in kids.get(nid, []) if c['id'] in in_window]
         if qualifies(L):
@@ -280,6 +282,10 @@ def append_guard(root):
     base = git('merge-base', 'HEAD', 'refs/remotes/origin/main').strip()
     changes = [l.split('\t') for l in git('diff', '--no-renames', '--name-status', base, 'HEAD').splitlines()]
     for st, path in changes:
+        if path.startswith('trends/candidates/') and st == 'M':
+            old = json.loads(git('show', base + ':' + path)); new = json.loads((root / path).read_text(encoding='utf-8'))
+            require('headline' not in old and {k: v for k, v in new.items() if k != 'headline'} == old, 'candidate files are append-only (only adding a headline is allowed): ' + path)
+            continue
         if path.startswith(('trends/candidates/', 'metrics/observations/')):
             require(st == 'A', 'append-only file changed: ' + path)
         if path == 'metrics/indicators.json' and st == 'M':
