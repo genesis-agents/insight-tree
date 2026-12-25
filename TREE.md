@@ -8,6 +8,7 @@
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
+        - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
@@ -25,6 +26,7 @@
   - [网络安全](nodes/security.md) · 结构
     - [AI 原生与应用网络安全](nodes/sec-ai-native.md) · 结构
       - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
+        - [ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%](nodes/e-6a72acb5c44da8692e9cf625.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
@@ -52,6 +54,7 @@
           - [Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离](nodes/e-a98e5b510cb88f397b3170cb.md) · 已核实
           - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
           - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
+          - [Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场](nodes/e-eb369291255846a7f4ca1681.md) · 已核实
           - [Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交](nodes/e-21aa1cbcea3487ebf8063488.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
@@ -76,6 +79,7 @@
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
           - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
+        - [Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖](nodes/e-afca875542e299df4d52457a.md) · 已核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
         - [从参数优化到空口结构发现](nodes/w-design.md) · 待核实
           - [判定“发现”还是“优化”](nodes/q-w-discover.md) · 待研究
