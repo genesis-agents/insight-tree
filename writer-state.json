@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ui-menu",
+    "branch": "ui/merge-trend-menu",
+    "base_sha": "6a1dfb95be47a95093a58bbb336a5650e06c83e7",
+    "acquired_at": "2026-12-25T23:54:15.793151+00:00"
+  },
   "last_release": {
     "owner": "claude-ui-emerging",
     "branch": "ui/emerging-signals-on-home",
