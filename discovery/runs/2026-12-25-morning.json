@@ -1,0 +1,229 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-25",
+ "scan_base_sha": "4d9c0ffb3fe219fc0595decb17b0c1a3f930f2e2",
+ "base_sha": "d1ba2672f27b6e2df78ac328cb60c957f422bc2b",
+ "queries": [
+  {
+   "id": "q-open",
+   "lane": "open",
+   "group": "research",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "AI agent tool authorization memory poisoning defense December 2026 paper",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.40629"
+   ],
+   "candidate_ids": [
+    "atlas-scope"
+   ],
+   "notes": "开放入口由智能体长期记忆授权约束切入，命中 ATLAS-Scope 并回 arXiv 原文核实；同题 TMA-NM 仅见二手摘要未打开，留待后续班次。"
+  },
+  {
+   "id": "q-industry",
+   "lane": "industry",
+   "group": "optical-wan",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "data center fiber network expansion announcement December 2026 North America operator",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/?utm_source=distillintelligence.com&utm_medium=referral&utm_campaign=news_directory"
+   ],
+   "candidate_ids": [
+    "zayo-expansion"
+   ],
+   "notes": "industry 按 radar 轮转选 optical-wan 组（唯一到期种子域 everstream.net 昨晚已查、品牌停用）；命中 Zayo 官方新闻稿并打开原文核实。"
+  },
+  {
+   "id": "q-science",
+   "lane": "science",
+   "group": "compute",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "speculative decoding draft model training inference acceleration paper December 2026 arxiv",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.40677",
+    "https://arxiv.org/abs/2612.40521",
+    "https://arxiv.org/abs/2612.40254"
+   ],
+   "candidate_ids": [
+    "torchspec",
+    "plateautree",
+    "vecd-moe",
+    "tango-realtime",
+    "quickgamebench",
+    "tracecraft",
+    "google-nmr"
+   ],
+   "notes": "science 面向 AI 推理算子与编译分支；当日早报 8 条逐条判定：TorchSpec/PlateauTree/VECD-MoE/ATLAS-Scope 入库，Tango-Realtime/QuickGameBench/TraceCraft/Google NMR 为模型/智能体/应用不入树并计数。检索另见 SpeCo/FuseSpec 等投机解码论文，未打开原文，留待后续班次按预算续查。"
+  },
+  {
+   "id": "q-historical",
+   "lane": "historical",
+   "group": "wireless",
+   "window_days": 90,
+   "from": "2026-09-26",
+   "to": "2026-11-24",
+   "query": "6G wireless field trial outdoor call 2026 Ericsson Verizon announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development"
+   ],
+   "candidate_ids": [
+    "verizon-ericsson-6g"
+   ],
+   "notes": "historical 选 wireless 组 90 日桶（31-90 日区间）；Verizon/Ericsson 6G 外场通话为 coverage 待审项，打开 Ericsson 官方新闻稿核实日期、频段与配置后入库。coverage 显示各组 30/90/365 昨日均已有 completed 样本，本班为早间增量复核。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "torchspec",
+   "title": "TorchSpec 分离式投机解码草稿训练",
+   "source_url": "https://arxiv.org/abs/2612.40677",
+   "event_date": "2026-12-24",
+   "event_key": "torchspec-disaggregated-speculative-decode-training-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实后经 Issue #149 入库，PR #150 合入。",
+   "node_id": "e-295b63f4e4db8e3dbd464b19",
+   "upload_issue": 149,
+   "merge_pr": 150,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "plateautree",
+   "title": "PlateauTree 昇腾草稿树投机解码",
+   "source_url": "https://arxiv.org/abs/2612.40521",
+   "event_date": "2026-12-24",
+   "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实；首轮 held_semantic，补 semantic_review 后经 Issue #152 入库，PR #153 合入（PR #151 因同 Issue 回执文件已存在被 quality 守卫拒绝，关闭后换新 Issue 重交）。",
+   "node_id": "e-fc8b2fc28c1b22ed593247f1",
+   "upload_issue": 152,
+   "merge_pr": 153,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "vecd-moe",
+   "title": "VECD-MoE 在线误差补偿",
+   "source_url": "https://arxiv.org/abs/2612.40254",
+   "event_date": "2026-12-24",
+   "event_key": "vecd-moe-online-error-compensation-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实；首轮 held_semantic，补 semantic_review 后经 Issue #152 入库，PR #153 合入。",
+   "node_id": "e-4f483ac1f20633d8ac54019e",
+   "upload_issue": 152,
+   "merge_pr": 153,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "atlas-scope",
+   "title": "ATLAS-Scope 智能体记忆授权控制面",
+   "source_url": "https://arxiv.org/abs/2612.40629",
+   "event_date": "2026-12-24",
+   "event_key": "atlas-scope-agent-memory-authorization-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实后经 Issue #149 入库，PR #150 合入，挂 sec-runtime-defense。",
+   "node_id": "e-6a72acb5c44da8692e9cf625",
+   "upload_issue": 149,
+   "merge_pr": 150,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "zayo-expansion",
+   "title": "Zayo 北美光纤规模与 15,000 路由英里扩建",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+   "event_date": "2026-12-17",
+   "event_key": "zayo-north-america-fiber-expansion-20261217",
+   "disposition": "published",
+   "reason": "Zayo 官方新闻稿核实后经 Issue #149 入库，PR #150 合入；与 12-04 Flexible MOFN 发布为不同事件。",
+   "node_id": "e-eb369291255846a7f4ca1681",
+   "upload_issue": 149,
+   "merge_pr": 150,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "verizon-ericsson-6g",
+   "title": "Verizon 与 Ericsson 7 GHz 预标准 6G 外场通话",
+   "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
+   "event_date": "2026-10-15",
+   "event_key": "verizon-ericsson-pre-standard-6g-outdoor-call-20261015",
+   "disposition": "published",
+   "reason": "Ericsson 官方新闻稿核实后经 Issue #149 入库，PR #150 合入；历史补全，预标准概念验证非商用发布。",
+   "node_id": "e-afca875542e299df4d52457a",
+   "upload_issue": 149,
+   "merge_pr": 150,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "tango-realtime",
+   "title": "Tango-Realtime 全双工模型（当日早报）",
+   "source_url": "https://arxiv.org/abs/2612.40543",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "模型发布条目，不属通信/网络/AI 基础设施/网络安全入树范围，早报分类计数不入。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "quickgamebench",
+   "title": "QuickGameBench 实时智能体基准（当日早报）",
+   "source_url": "https://arxiv.org/abs/2612.40075",
+   "event_date": "2026-12-23",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "智能体评测基准条目，不入树，早报分类计数不入。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "tracecraft",
+   "title": "TraceCraft 智能体轨迹后训练（当日早报）",
+   "source_url": "https://arxiv.org/abs/2612.40269",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "智能体训练数据条目，不入树，早报分类计数不入。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "google-nmr",
+   "title": "Google Research NMR 智能科学家工作流（当日早报）",
+   "source_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "event_date": "2026-12-23",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "AI 科学应用条目，不入树，早报分类计数不入。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "limitations": "单班预算内四路各 1 次检索、打开原文 6 页；science 检索另见 SpeCo/FuseSpec 等投机解码论文与 open 路 TMA-NM 未打开原文，留待后续班次。实体新增 10 个（Issue #154/PR #155），关系新增 2 条 source_documented（PR #156）。公开反馈 Issue #99/#102/#117/#129 仍开放，本班未新建反馈；#129 所指网络安全主干已入树，结案审计留待后续。无新机构域名需信源准入（arxiv.org/zayo.com/ericsson.com 均为既有种子域）。"
+}
