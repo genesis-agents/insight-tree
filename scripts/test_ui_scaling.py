@@ -5,6 +5,123 @@ ROOT=Path(__file__).resolve().parents[1]
 TEMPLATE=(ROOT/'scripts/tree-template.html').read_text()
 class UIScalingTest(unittest.TestCase):
     @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_page_workspace_sections_keyboard_and_memory(self):
+        expected={
+            'growth':['新增知识','增长分析','入库审计'],
+            'synthesis':['关键趋势','研究机会与线索','证据与审核'],
+            'sources':['正式信源','遍历与回溯','准入审核'],
+            'reviews':['趋势研判','研究议题','审核队列'],
+            'ontology':['关系与溯源','事件与断言','研究任务','质量与规范'],
+            'agents':['接入与提交','入库历史','知识接口']}
+        for page,labels in expected.items():
+            m=re.search(r"opsWorkspace\([^,]+,'"+page+r"',\[(.*?)\]\](?:,|\))",TEMPLATE)
+            self.assertIsNotNone(m,page)
+            self.assertEqual(re.findall(r"\['[^']+','([^']+)'\]",m.group(1)+']'),labels,page)
+        js=TEMPLATE[TEMPLATE.index('const opsPaneSelection='):TEMPLATE.index('function opsStats(')]
+        self.assertNotIn('fetch(',js)
+        fixture=r'''class Element{
+  constructor(tag,text,cls){this.tag=tag;this.textContent=text;this.className=cls;this.children=[];this.attrs={};this.hidden=false;this.focused=false}
+  append(...items){this.children.push(...items)} setAttribute(k,v){this.attrs[k]=v} focus(){this.focused=true}
+}
+const el=(...args)=>new Element(...args);
+'''
+        probe=r'''const root=el('div'),tabs=[['a','A'],['b','B'],['c','C']];
+let work=opsWorkspace(root,'test',tabs);
+let bar=root.children[0].children[0],buttons=bar.children;
+function selected(id){
+  if(Object.values(work.panels).filter(p=>!p.hidden).length!==1||work.panels[id].hidden)throw Error('unexpected panel');
+  const b=buttons.find(b=>b.attrs['aria-selected']==='true');
+  if(!b||b.attrs['aria-controls']!==work.panels[id].id||b.tabIndex!==0||buttons.filter(x=>x.tabIndex===0).length!==1)throw Error('ARIA mismatch');
+}
+selected('a');buttons[1].onclick();selected('b');
+let prevented=false;buttons[1].onkeydown({key:'ArrowRight',preventDefault(){prevented=true}});selected('c');
+if(!prevented||!buttons[2].focused)throw Error('keyboard navigation');
+const next=el('div');work=opsWorkspace(next,'test',tabs);buttons=next.children[0].children[0].children;selected('c');
+const forced=el('div');work=opsWorkspace(forced,'test',tabs,{force:'a'});buttons=forced.children[0].children[0].children;selected('a');
+'''
+        subprocess.run(['node','-'],input=fixture+js+probe,text=True,check=True,timeout=15)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_public_ui_reads_serial_and_shared_circuit(self):
+        source=TEMPLATE[TEMPLATE.index('const sourceCatalog='):TEMPLATE.index('function renderOperations(')]
+        review=TEMPLATE[TEMPLATE.index('async function publicQueue('):TEMPLATE.index('function structureHistory(')]
+        fixture=r'''const repoApi='https://api.github.com/repos/genesis-agents/insight-tree',repoUrl='https://github.com/genesis-agents/insight-tree';
+let calls=0,active=0,peak=0,limit=false;
+async function fetch(url,options){
+  calls++;active++;peak=Math.max(peak,active);
+  if(options.credentials!=='omit')throw Error('authenticated UI request');
+  await new Promise(r=>setTimeout(r,5));
+  if(limit){active--;return {ok:false,status:429}}
+  return {ok:true,headers:{get:()=>''},json:async()=>{await new Promise(r=>setTimeout(r,5));active--;return []}};
+}
+class Element{constructor(t,txt,c){this.children=[];this.textContent=txt;this.disabled=false;this.attrs={}}
+append(...x){this.children.push(...x)} setAttribute(k,v){this.attrs[k]=v} replaceChildren(...x){this.children=x}}
+const el=(...args)=>new Element(...args),opsLink=(...args)=>el('a',args[0]);
+'''
+        probe=r'''(async()=>{
+  await Promise.all([sourceJson('a'),publicQueue('/pulls'),sourceJson('b')]);
+  if(peak!==1||calls!==3)throw Error('parallel UI reads');
+  limit=true;
+  const results=await Promise.allSettled([sourceJson('limit'),publicQueue('/issues'),sourceJson('later')]);
+  if(calls!==4||!sourceCatalog.rateLimited||results.some(x=>x.status!=='rejected'))throw Error('circuit did not stop queued requests');
+  const card=el('div');renderReviewQueue(card);
+  if(!card.children[0].children[0].disabled)throw Error('review refresh should remain disabled');
+  await sourceLoad({reset:true});await sourceLoadScheduler();await sourceLoadDailyCollector();
+  if(calls!==4)throw Error('request retried after limit');
+})().catch(e=>{console.error(e);process.exit(1)});
+'''
+        subprocess.run(['node','-'],input=fixture+source+review+probe,text=True,check=True,timeout=15)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_workspace_navigation_hierarchy_and_route_memory(self):
+        header=TEMPLATE[TEMPLATE.index('<header>'):TEMPLATE.index('</header>')]
+        groups=re.findall(r'data-nav-group="([a-z]+)"',header)
+        children=re.findall(r'data-nav-children="([a-z]+)"',header)
+        pages=re.findall(r'data-nav-page="([^"]+)"',header)
+        self.assertEqual(groups,['knowledge','insights','governance','system'])
+        self.assertEqual(children,groups)
+        self.assertEqual(pages,['tree','#ontology','#growth','#synthesis','#sources','#reviews','#agents'])
+        self.assertEqual(len(re.findall(r'data-nav-page=',header)),7)
+        self.assertIn('target="_blank" rel="noopener noreferrer" class="nav-external"',header)
+        js=TEMPLATE[TEMPLATE.index('const workspaceDefaults='):TEMPLATE.index('function applyRoute()')]
+        self.assertNotIn('fetch(',js)
+        pre=r'''
+class NavElement{
+  constructor(field,value){this.dataset={[field]:value};this.attrs={};this.hidden=false;this.href=''}
+  setAttribute(k,v){this.attrs[k]=v}
+  removeAttribute(k){delete this.attrs[k]}
+}
+const primary=['knowledge','insights','governance','system'].map(v=>new NavElement('navGroup',v));
+const submenu=primary.map(a=>new NavElement('navChildren',a.dataset.navGroup));
+const pages=['tree','#ontology','#growth','#synthesis','#sources','#reviews','#agents'].map(v=>new NavElement('navPage',v));
+const document={querySelectorAll(q){return ({'[data-nav-group]':primary,'[data-nav-children]':submenu,'[data-nav-page]':pages})[q]}};
+'''
+        probe=r'''
+function assertRoute(hash,g,p){
+  syncWorkspaceNavigation(hash);
+  if(primary.filter(x=>x.attrs['aria-current']==='location').length!==1)throw Error('multiple current groups');
+  if(submenu.filter(x=>!x.hidden).length!==1)throw Error('multiple visible submenu');
+  if(pages.filter(x=>x.attrs['aria-current']==='page').length!==1)throw Error('multiple current pages');
+  if(primary.find(x=>x.attrs['aria-current']==='location').dataset.navGroup!==g)throw Error('group '+hash);
+  if(submenu.find(x=>!x.hidden).dataset.navChildren!==g)throw Error('wrong submenu '+hash);
+  if(pages.find(x=>x.attrs['aria-current']==='page').dataset.navPage!==p)throw Error('wrong page '+hash);
+}
+for(const route of ['#node/root','#node/ai-compute-memory','#entity/tech-kvdn','#entity-history/tech-kvdn','#entity-updates/tech-kvdn','#graph/root','#global',''])assertRoute(route,'knowledge','tree');
+assertRoute('#entity/tech-kvdn','knowledge','tree');
+assertRoute('#growth','insights','#growth');
+assertRoute('#synthesis','insights','#synthesis');
+assertRoute('#sources','governance','#sources');
+assertRoute('#reviews','governance','#reviews');
+assertRoute('#agents','system','#agents');
+if(primary.find(x=>x.dataset.navGroup==='knowledge').href!=='#entity/tech-kvdn')throw Error('knowledge deep link lost');
+if(primary.find(x=>x.dataset.navGroup==='insights').href!=='#synthesis')throw Error('insights last route lost');
+if(primary.find(x=>x.dataset.navGroup==='governance').href!=='#reviews')throw Error('governance last route lost');
+assertRoute('#ontology','knowledge','#ontology');
+assertRoute('#ontology/relations','knowledge','#ontology');
+assertRoute('#global','knowledge','tree');
+'''
+        subprocess.run(['node','-'],input=pre+js+probe,text=True,check=True,timeout=15)
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
     def test_source_management_projection_and_render(self):
         self.assertIn('data-ops="#sources">信源管理',TEMPLATE)
         self.assertIn("else if(hash==='#sources')sourcesPage(p)",TEMPLATE)

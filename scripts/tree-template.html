@@ -57,8 +57,63 @@
 /* Source management uses the same compact operations-page visual language. */
 .source-top-actions{margin-bottom:16px}.source-note{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--muted);font-size:12px;margin:0 0 14px}.source-warning{padding:10px 13px;border:1px solid #e4c99d;background:#fff7e8;border-radius:7px;color:#845a23;margin:10px 0 14px}.source-matrix-wrap{overflow:auto}.source-matrix{width:100%;border-collapse:collapse;min-width:700px}.source-matrix th,.source-matrix td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}.source-matrix th{font-size:12px;color:var(--muted);background:#f5f8fa}.source-matrix td:nth-child(2){font-weight:650;white-space:nowrap}.source-domain-link{font:inherit;font-weight:650;color:var(--blue);background:none;border:0;padding:0;text-align:left;cursor:pointer}.source-domain-link:hover{text-decoration:underline}.source-meter{height:6px;width:min(100px,100%);background:#e7edf2;border-radius:6px;overflow:hidden}.source-meter i{display:block;height:100%;background:#428669;border-radius:6px}.source-small{display:block;color:var(--muted);white-space:nowrap}.source-list-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,0.35fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.source-list-row:last-child{border-bottom:0}.source-list-row h4{font-size:15px;margin:0}.source-list-row .ops-actions{margin-top:7px}.source-row-meta{display:flex;align-items:flex-end;flex-direction:column;gap:5px;color:var(--muted);font-variant-numeric:tabular-nums}.source-verification{margin-top:8px;color:var(--muted)}.source-verification summary{cursor:pointer;color:var(--blue);font-size:12px}@media(max-width:600px){.source-list-row{grid-template-columns:1fr;gap:6px}.source-row-meta{align-items:flex-start;flex-direction:row;flex-wrap:wrap}.source-list-row .ops-actions{gap:5px}}
 
+
+/* Two-level navigation: stable workspaces above their immediate pages. */
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(465px,40vw,630px));gap:11px 24px;padding:16px 28px 0;align-items:center}
+.headerstats{width:100%;min-width:0}
+.workspace-nav{grid-column:1/-1;min-width:0}
+.nav.nav-primary{gap:4px;margin:0;flex-wrap:wrap;font-size:14px;align-items:stretch;min-width:0;border-bottom:1px solid var(--line)}
+.nav-primary a{display:flex;align-items:center;justify-content:center;position:relative;color:#526b7f;font-weight:600;padding:8px 21px 9px;min-height:40px;border-radius:7px 7px 0 0;border-bottom:3px solid transparent;white-space:nowrap;text-decoration:none}
+.nav-primary a:hover{background:#f2f6fa;text-decoration:none;color:#234e71}
+.nav-primary a[aria-current="location"]{color:#194e7e;background:#edf4fa;border-bottom-color:#245f93;font-weight:730}
+.nav-secondary{min-height:44px;display:flex;align-items:center;padding:0 12px;background:#f7fafc;border-bottom:1px solid #edf2f5;border-radius:0 0 5px 5px}
+.nav-children{display:flex;align-items:center;gap:17px;min-width:0;flex-wrap:wrap}
+.nav-children a{display:inline-flex;align-items:center;color:#556d81;text-decoration:none;white-space:nowrap;padding:7px 10px;min-height:35px;border-radius:5px;font-size:13px;font-weight:550}
+.nav-children a:hover{background:#e6eff7;color:#194e7e;text-decoration:none}
+.nav-children a[aria-current="page"]{color:#194e7e;background:#e3edf6;font-weight:700}
+.nav-children .nav-external{margin-left:2px;border-left:1px solid var(--line);border-radius:0;padding-left:17px;color:var(--muted)}
+.nav-primary a:focus-visible,.nav-children a:focus-visible{outline:2px solid #245f93;outline-offset:-2px}
+@media(max-width:1000px){header{grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:10px 22px;padding:14px 20px 0}.nav-primary a{padding-left:16px;padding-right:16px}}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr);padding:14px 14px 0;gap:10px}.nav.nav-primary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}.nav-primary a{min-width:0;padding:7px 2px 8px;font-size:13px;min-height:38px}.nav-secondary{padding:0 5px;min-height:41px}.nav-children{gap:8px}.nav-children a{font-size:12px;padding:6px 8px}.nav-children .nav-external{padding-left:12px}}
+
+/* One consistent within-page navigation contract for all operations pages. */
+.ops-workspace{min-width:0;margin:14px 0 0}
+.ops-section-tabs{display:flex;flex-wrap:wrap;gap:3px;border-bottom:1px solid var(--line);margin:0 0 14px;padding:0 0 0 1px}
+.ops-section-tab{appearance:none;background:transparent;color:#536b7d;border:0;border-bottom:3px solid transparent;border-radius:6px 6px 0 0;padding:9px 16px 8px;min-height:40px;cursor:pointer;font:inherit;font-size:13px;font-weight:600}
+.ops-section-tab:hover{background:#edf4fa;color:#194e7e}
+.ops-section-tab[aria-selected="true"]{background:#edf4fa;border-bottom-color:#245f93;color:#194e7e;font-weight:700}
+.ops-section-tab:focus-visible{outline:2px solid #245f93;outline-offset:-3px}
+.ops-section-panel{min-width:0;display:flex;flex-direction:column;gap:14px}
+.ops-section-panel>.ops-card,.ops-section-panel>.ops-grid,.ops-section-panel>.ops-block,.ops-section-panel>.growth-audit,.ops-section-panel>.insight-audit{margin-bottom:0}
+.ops-section-panel[hidden]{display:none!important}
+@media(max-width:760px){.ops-section-tabs{gap:0}.ops-section-tab{padding:8px 10px;min-height:38px;font-size:12px}.ops-section-panel{gap:12px}}
 </style></head><body>
-<header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p><nav class="nav"><a id="navTree" href="#node/root">洞察树</a><a href="#growth" data-ops="#growth">每日增长</a><a href="#sources" data-ops="#sources">信源管理</a><a href="#synthesis" data-ops="#synthesis">周期洞察</a><a href="#reviews" data-ops="#reviews">趋势审核</a><a href="#ontology" data-ops="#ontology">科研本体</a><a href="#agents" data-ops="#agents">Agent 接入</a><a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener">GitHub 仓库 ↗</a></nav></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div></header>
+<header><div><h1>Research Ontology · 洞察演进树</h1><p>公开证据、科研语义与可验证研究判断</p></div><div class="headerstats" aria-label="知识库统计"><div><strong id="total">—</strong><span>知识节点</span></div><div><strong id="verified">—</strong><span>已核验证据</span></div><div><strong id="trends">—</strong><span>研究议题</span></div><div><strong id="entityTotal">—</strong><span>规范实体</span></div><div><strong id="relationTotal">—</strong><span>语义关系</span></div><div><strong id="dups">—</strong><span>硬重复校验</span></div></div><div class="workspace-nav">
+  <nav class="nav nav-primary" aria-label="一级导航">
+    <a href="#node/root" data-nav-group="knowledge" aria-current="location">知识库</a>
+    <a href="#growth" data-nav-group="insights">研究洞察</a>
+    <a href="#sources" data-nav-group="governance">研究治理</a>
+    <a href="#agents" data-nav-group="system">系统运维</a>
+  </nav>
+  <div class="nav-secondary">
+    <nav class="nav-children" data-nav-children="knowledge" aria-label="知识库导航">
+      <a id="navTree" href="#node/root" data-nav-page="tree" aria-current="page">洞察树</a>
+      <a href="#ontology" data-ops="#ontology" data-nav-page="#ontology">科研本体</a>
+    </nav>
+    <nav class="nav-children" data-nav-children="insights" aria-label="研究洞察导航" hidden>
+      <a href="#growth" data-nav-page="#growth" data-ops="#growth">每日增长</a>
+      <a href="#synthesis" data-nav-page="#synthesis" data-ops="#synthesis">周期洞察</a>
+    </nav>
+    <nav class="nav-children" data-nav-children="governance" aria-label="研究治理导航" hidden>
+      <a href="#sources" data-nav-page="#sources" data-ops="#sources">信源管理</a>
+      <a href="#reviews" data-nav-page="#reviews" data-ops="#reviews">趋势审核</a>
+    </nav>
+    <nav class="nav-children" data-nav-children="system" aria-label="系统运维导航" hidden>
+      <a href="#agents" data-nav-page="#agents" data-ops="#agents">Agent 接入</a>
+      <a href="https://github.com/genesis-agents/insight-tree" target="_blank" rel="noopener noreferrer" class="nav-external">GitHub 仓库 ↗</a>
+    </nav>
+  </div>
+</div></header>
 <div class="shell" id="mainShell"><section class="panel"><div class="viewbar"><button id="treeMode" aria-pressed="true">树视图</button><button id="graphMode" aria-pressed="false">实体图谱</button><button id="globalMode" aria-pressed="false">全局图谱</button></div><div class="bar" id="sidebarbar"><input id="search" placeholder="搜索技术、实体、信源…" aria-label="搜索洞察"><select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>已核实</option><option>待核实</option><option>待研究</option></select><button id="expand">展开</button><button id="collapse">收起</button></div><a id="recentStructureLink" href="#growth" class="recent-structure-link" hidden></a><div id="tree"></div></section><section class="panel detail" id="detail"></section></div>
 <section id="globalView" hidden aria-label="全局知识图谱">
   <div class="global-header">
@@ -113,7 +168,28 @@ $('entityTotal').textContent=entities.length;$('total').textContent=ns.length;$(
 function route(hash){if(location.hash!==hash)location.hash=hash;else applyRoute()}
 function select(id){if(by.has(id))route('#node/'+id)}
 function selectEntity(id){if(entityBy.has(id))route('#entity/'+id)}
-function applyRoute(){publicationRefresh=null;const previousMode=mode,hash=location.hash,opsHash=/^#ontology\/[a-z0-9_-]+$/.test(hash)?'#ontology':hash,isOps=Object.hasOwn(operationsRoutes,opsHash);$('operationsView').hidden=!isOps;for(const a of document.querySelectorAll('.nav a[data-ops],#navTree')){if(isOps?a.dataset.ops===opsHash:a.id==='navTree')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}if(isOps){mode='operations';document.body.classList.remove('split-workspace');$('mainShell').hidden=true;$('globalView').hidden=true;renderOperations(opsHash);window.scrollTo(0,0);return}if(location.hash==='#global'){document.body.classList.remove('split-workspace');mode='global';$('mainShell').hidden=true;$('globalView').hidden=false;renderGlobal();window.scrollTo(0,0);return}document.body.classList.add('split-workspace');$('mainShell').hidden=false;$('globalView').hidden=true;const m=location.hash.match(/^#(node|entity|entity-history|entity-updates|graph)\/([a-z0-9_-]+)$/);if(m&&m[1].startsWith('entity')&&entityBy.has(m[2])){mode='graph';activeEntity=m[2];activeEntityView=m[1]==='entity-history'?'history':m[1]==='entity-updates'?'updates':'graph'}else{mode=m&&m[1]==='graph'?'graph':'tree';activeEntity=null;if(m&&by.has(m[2])){selected=m[2];revealTreePath()}for(let p=selected;p;p=by.get(p)?.parent)opened.add(p)}if(previousMode!==mode)$('search').value='';else if(activeEntity){const e=entityBy.get(activeEntity),q=$('search').value.trim().toLowerCase();if(q&&![e.name,e.id,...(e.aliases||[])].join(' ').toLowerCase().includes(q))$('search').value=''}render();showDetail();$('detail').scrollTop=0;revealSelectedTreeItem();window.scrollTo(0,0)}
+const workspaceDefaults={knowledge:'#node/root',insights:'#growth',governance:'#sources',system:'#agents'};
+const workspaceLast={...workspaceDefaults};
+function workspaceContext(hash){
+  if(/^#ontology(?:\/[a-z0-9_-]+)?$/.test(hash))return {group:'knowledge',page:'#ontology',route:hash};
+  if(hash==='#growth'||hash==='#synthesis')return {group:'insights',page:hash,route:hash};
+  if(hash==='#sources'||hash==='#reviews')return {group:'governance',page:hash,route:hash};
+  if(hash==='#agents')return {group:'system',page:hash,route:hash};
+  const deep=hash==='#global'||/^#(?:node|entity|entity-history|entity-updates|graph)\/[a-z0-9_-]+$/.test(hash);
+  return {group:'knowledge',page:'tree',route:deep?hash:'#node/root'};
+}
+function syncWorkspaceNavigation(hash){
+  const context=workspaceContext(hash);workspaceLast[context.group]=context.route;
+  for(const a of document.querySelectorAll('[data-nav-group]')){
+    const group=a.dataset.navGroup;a.href=workspaceLast[group]||workspaceDefaults[group];
+    if(group===context.group)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+  }
+  for(const nav of document.querySelectorAll('[data-nav-children]'))nav.hidden=nav.dataset.navChildren!==context.group;
+  for(const a of document.querySelectorAll('[data-nav-page]')){
+    if(a.dataset.navPage===context.page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+}
+function applyRoute(){publicationRefresh=null;const previousMode=mode,hash=location.hash,opsHash=/^#ontology\/[a-z0-9_-]+$/.test(hash)?'#ontology':hash,isOps=Object.hasOwn(operationsRoutes,opsHash);$('operationsView').hidden=!isOps;syncWorkspaceNavigation(hash);if(isOps){mode='operations';document.body.classList.remove('split-workspace');$('mainShell').hidden=true;$('globalView').hidden=true;renderOperations(opsHash);window.scrollTo(0,0);return}if(location.hash==='#global'){document.body.classList.remove('split-workspace');mode='global';$('mainShell').hidden=true;$('globalView').hidden=false;renderGlobal();window.scrollTo(0,0);return}document.body.classList.add('split-workspace');$('mainShell').hidden=false;$('globalView').hidden=true;const m=location.hash.match(/^#(node|entity|entity-history|entity-updates|graph)\/([a-z0-9_-]+)$/);if(m&&m[1].startsWith('entity')&&entityBy.has(m[2])){mode='graph';activeEntity=m[2];activeEntityView=m[1]==='entity-history'?'history':m[1]==='entity-updates'?'updates':'graph'}else{mode=m&&m[1]==='graph'?'graph':'tree';activeEntity=null;if(m&&by.has(m[2])){selected=m[2];revealTreePath()}for(let p=selected;p;p=by.get(p)?.parent)opened.add(p)}if(previousMode!==mode)$('search').value='';else if(activeEntity){const e=entityBy.get(activeEntity),q=$('search').value.trim().toLowerCase();if(q&&![e.name,e.id,...(e.aliases||[])].join(' ').toLowerCase().includes(q))$('search').value=''}render();showDetail();$('detail').scrollTop=0;revealSelectedTreeItem();window.scrollTo(0,0)}
 function showDetail(){if(activeEntity)entityDetail(activeEntity);else details()}
 function entityLink(x){const e=entityBy.get(x.id)||x,a=el('a',e.name+' ↗','entitylink');a.href='#entity/'+e.id;a.title='查看实体及关联图谱：'+e.name;return a}
 function entityList(){const holder=$('tree'),q=$('search').value.trim().toLowerCase();holder.replaceChildren();const types={organization:'组织',project:'项目',concept:'概念',technology:'技术',product:'产品',standard:'标准'};const values=entities.filter(e=>[e.name,e.id,...(e.aliases||[])].join(' ').toLowerCase().includes(q)).sort((a,b)=>(entityNodes.get(b.id)?.length||0)-(entityNodes.get(a.id)?.length||0)||a.name.localeCompare(b.name));const list=pagedList(holder,values,e=>{const a=el('a',undefined,e.id===activeEntity?'active':'');a.href='#entity/'+e.id;const name=el('span');name.append(el('strong',e.name),el('small',' · '+(types[e.type]||e.type)));a.append(name,el('small',(entityNodes.get(e.id)?.length||0)+' 节点'));return a;},{size:20,empty:'没有匹配实体。'});list.className='entitylist';}
@@ -416,7 +492,30 @@ function pagedList(parent,values,renderItem,{size=8,empty='没有符合条件的
   prev.onclick=()=>{if(page>0){page--;draw()}};next.onclick=()=>{if((page+1)*size<values.length){page++;draw()}};draw();return body;
 }
 function opsCard(title){const c=el('section',undefined,'panel ops-card');c.append(el('h3',title));return c}
-function opsHeading(title,desc){const h=el('div',undefined,'ops-heading'),t=el('div');t.append(el('h2',title),el('p',desc));h.append(t,opsLink('返回洞察树','#node/'+selected));return h}
+function opsHeading(title,desc){const h=el('div',undefined,'ops-heading'),t=el('div');t.append(el('h2',title));if(desc)t.append(el('p',desc));h.append(t);return h}
+const opsPaneSelection=Object.create(null);
+function opsWorkspace(parent,key,sections,{force=null}={}){
+  const frame=el('div',undefined,'ops-workspace'),tabs=el('div',undefined,'ops-section-tabs'),panels=Object.create(null),buttons=Object.create(null);
+  tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','本页功能切换');frame.append(tabs);
+  const names=sections.map(x=>x[0]);
+  function select(id,focus=false){
+    if(!panels[id])return;
+    opsPaneSelection[key]=id;
+    for(const name of names){const active=name===id;panels[name].hidden=!active;buttons[name].setAttribute('aria-selected',String(active));buttons[name].tabIndex=active?0:-1}
+    if(focus)buttons[id].focus?.();
+  }
+  for(const [id,label] of sections){
+    const b=el('button',label,'ops-section-tab'),panel=el('section',undefined,'ops-section-panel');
+    b.id='ops-tab-'+key+'-'+id;panel.id='ops-pane-'+key+'-'+id;
+    b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-controls',panel.id);
+    panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>select(id);
+    b.onkeydown=e=>{const i=names.indexOf(id);let next=null;if(e.key==='ArrowRight')next=names[(i+1)%names.length];else if(e.key==='ArrowLeft')next=names[(i+names.length-1)%names.length];else if(e.key==='Home')next=names[0];else if(e.key==='End')next=names[names.length-1];if(next){e.preventDefault();select(next,true)}};
+    panels[id]=panel;buttons[id]=b;tabs.append(b);frame.append(panel)
+  }
+  parent.append(frame);select(force&&panels[force]?force:panels[opsPaneSelection[key]]?opsPaneSelection[key]:names[0]);
+  return {panels,select}
+}
 function opsStats(items){const b=el('div',undefined,'ops-stats');for(const [value,label] of items){const c=el('div',undefined,'ops-stat');c.append(el('strong',String(value)),el('span',label));b.append(c)}return b}
 function opsGrid(){const grid=el('div',undefined,'ops-grid'),left=el('div'),right=el('div');grid.append(left,right);return [grid,left,right]}
 function opsSelect(label,options){const s=el('select');s.setAttribute('aria-label',label);for(const [value,text] of options){const o=el('option',text);o.value=value;s.append(o)}return s}
@@ -561,8 +660,9 @@ function growthPage(p){
     const caption=el('div',undefined,'growth-caption');caption.append(el('h3',range?(range===1?end:start+' 至 '+end):'全部已核对合入记录'),el('span','按 PR 实际合入 main 日期统计（多伦多）；不等于事件或核实日期。','tiny'));output.append(caption);
     const metrics=el('div',undefined,'growth-metrics');for(const [v,l] of [[es.length,'新增证据叶节点'],[ents.length,'新增规范实体'],[rels.length,'新增显式关系'],[st.filter(x=>x.n.kind==='theme').length,'新增主干'],[st.filter(x=>x.n.kind==='domain').length,'新增领域'],[st.filter(x=>x.n.kind==='branch').length,'新增分支']]){const c=el('div',undefined,'growth-metric');c.append(el('strong','+'+v),el('span',l));metrics.append(c)}output.append(metrics);
     if(pending.length){const notice=el('div',undefined,'ops-actions'),retry=el('button','核对更多合入日期','ops-action');retry.disabled=publicationBusy;retry.onclick=()=>syncPublicationDates(true);notice.append(el('p',pending.length+' 条批次记录合入日期尚未核对，未计入统计。','warning'),retry);output.append(notice)}
-    output.append(structureGrowthCard(st,es,{caption:range?start+' — '+end:'全部已核对合入记录',unknown:pending.filter(x=>x.n&&structureKinds.has(x.n.kind)).length}));
-    const [grid,left,right]=opsGrid();output.append(grid);
+    const work=opsWorkspace(output,'growth',[['knowledge','新增知识'],['overview','增长分析'],['audit','入库审计']]),sections=work.panels;
+    sections.overview.append(structureGrowthCard(st,es,{caption:range?start+' — '+end:'全部已核对合入记录',unknown:pending.filter(x=>x.n&&structureKinds.has(x.n.kind)).length}));
+    const [grid,left,right]=opsGrid();sections.knowledge.append(grid);
     const newEvidence=opsCard('本期证据 · 技术发生了什么');
     if(!es.length)newEvidence.append(el('div','本期暂无合入日期已核对的新证据。','growth-empty'));
     else{
@@ -572,32 +672,35 @@ function growthPage(p){
     left.append(newEvidence);
     const relCard=opsCard('本期新增关系 · 技术机制如何关联');
     if(!rels.length)relCard.append(el('p','本期暂无新发布的显式关系。','empty'));else pagedList(relCard,rels.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')),x=>{const r=x.r,row=el('div',undefined,'growth-evidence'),line=el('div',undefined,'history-links');line.append(semanticLink(r.subject),el('span',' → '+(semanticTypes[r.predicate]?.label||r.predicate)+' → ','semantic-predicate'),semanticLink(r.object));row.append(line,el('p',r.statement),el('p','核实边界：'+r.boundary,'tiny'));const l=el('div',undefined,'history-links');l.append(publicationLink(x.publication));for(const id of r.evidence_ids.slice(0,3))l.append(opsLink('证据','#node/'+id));l.append(opsLink('溯源','#ontology/'+r.subject));row.append(l);return row;},{size:6});left.append(relCard);
-    const rhythm=opsCard('近7日增长节奏'),palette=['#2c719f','#539485','#7861a9','#a67534'],chart=el('div',undefined,'growth-bars'),days=Array.from({length:7},(_,i)=>offset(end,i-6)),dayCounts=days.map(d=>[allEvidence.filter(x=>agentMatch(x)&&x.date===d).length,allEntities.filter(x=>agentMatch(x)&&x.date===d).length,allRelations.filter(x=>agentMatch(x)&&x.date===d).length,allStructures.filter(x=>agentMatch(x)&&x.date===d).length]),max=Math.max(1,...dayCounts.map(c=>c.reduce((a,b)=>a+b,0)));for(let i=0;i<days.length;i++){const vals=dayCounts[i],col=el('div',undefined,'growth-day'),stack=el('div',undefined,'growth-stack');col.title=days[i]+'：证据 '+vals[0]+' / 实体 '+vals[1]+' / 关系 '+vals[2]+' / 结构 '+vals[3];col.append(el('strong',String(vals.reduce((a,b)=>a+b,0))));for(let j=0;j<4;j++){const bar=el('i');bar.style.height=String(vals[j]/max*86)+'px';bar.style.background=palette[j];stack.append(bar)}col.append(stack,el('span',days[i].slice(5)));chart.append(col)}const legend=el('div',undefined,'growth-chart-legend');['证据','实体','关系','结构'].forEach((x,i)=>{const t=el('span'),b=el('b');b.style.background=palette[i];t.append(b,document.createTextNode(x));legend.append(t)});rhythm.append(chart,legend);right.append(rhythm);
-    const focus=opsCard('本期证据集中在哪些领域'),counts=new Map();for(const x of es){const key=domainName(x.n.id);counts.set(key,(counts.get(key)||0)+1)}if(!counts.size)focus.append(el('p','无新增证据可归类。','empty'));else pagedList(focus,[...counts].sort((a,b)=>b[1]-a[1]),([label,n])=>{const r=el('div',undefined,'growth-topic'),track=el('span',undefined,'track'),bar=el('i');bar.style.width=(n/es.length*100)+'%';track.append(bar);r.append(el('span',label),track,el('strong',String(n)));return r;},{size:6});right.append(focus);
+    const rhythm=opsCard('近7日增长节奏'),palette=['#2c719f','#539485','#7861a9','#a67534'],chart=el('div',undefined,'growth-bars'),days=Array.from({length:7},(_,i)=>offset(end,i-6)),dayCounts=days.map(d=>[allEvidence.filter(x=>agentMatch(x)&&x.date===d).length,allEntities.filter(x=>agentMatch(x)&&x.date===d).length,allRelations.filter(x=>agentMatch(x)&&x.date===d).length,allStructures.filter(x=>agentMatch(x)&&x.date===d).length]),max=Math.max(1,...dayCounts.map(c=>c.reduce((a,b)=>a+b,0)));for(let i=0;i<days.length;i++){const vals=dayCounts[i],col=el('div',undefined,'growth-day'),stack=el('div',undefined,'growth-stack');col.title=days[i]+'：证据 '+vals[0]+' / 实体 '+vals[1]+' / 关系 '+vals[2]+' / 结构 '+vals[3];col.append(el('strong',String(vals.reduce((a,b)=>a+b,0))));for(let j=0;j<4;j++){const bar=el('i');bar.style.height=String(vals[j]/max*86)+'px';bar.style.background=palette[j];stack.append(bar)}col.append(stack,el('span',days[i].slice(5)));chart.append(col)}const legend=el('div',undefined,'growth-chart-legend');['证据','实体','关系','结构'].forEach((x,i)=>{const t=el('span'),b=el('b');b.style.background=palette[i];t.append(b,document.createTextNode(x));legend.append(t)});rhythm.append(chart,legend);sections.overview.append(rhythm);
+    const focus=opsCard('本期证据集中在哪些领域'),counts=new Map();for(const x of es){const key=domainName(x.n.id);counts.set(key,(counts.get(key)||0)+1)}if(!counts.size)focus.append(el('p','无新增证据可归类。','empty'));else pagedList(focus,[...counts].sort((a,b)=>b[1]-a[1]),([label,n])=>{const r=el('div',undefined,'growth-topic'),track=el('span',undefined,'track'),bar=el('i');bar.style.width=(n/es.length*100)+'%';track.append(bar);r.append(el('span',label),track,el('strong',String(n)));return r;},{size:6});sections.overview.append(focus);
     const entCard=opsCard('本期新增实体 · 可继续追踪什么');if(!ents.length)entCard.append(el('p','本期暂无新规范实体。','empty'));else pagedList(entCard,ents.slice().sort((a,b)=>a.e.type.localeCompare(b.e.type)||a.e.name.localeCompare(b.e.name)),x=>{const row=el('div',undefined,'growth-row');row.append(el('span',names[x.e.type]||x.e.type,'badge'),entityLink(x.e),publicationLink(x.publication));const anchor=x.e.evidence?.[0];if(anchor&&by.has(anchor.node_id))row.append(opsLink('来源证据','#node/'+anchor.node_id));return row;},{size:10});right.append(entCard);
-    const review=opsCard('待完善的知识');const c=enrichment.counts;review.append(el('p',(c.legacy_unreviewed||0)+' 条历史证据尚无完整源内审查清单；'+(c.pending||0)+' 条语料含未结案候选。','tiny'),opsLink('查看语义审查与缺口','#ontology'));right.append(review);
+    const review=opsCard('待完善的知识');const c=enrichment.counts;review.append(el('p',(c.legacy_unreviewed||0)+' 条历史证据尚无完整源内审查清单；'+(c.pending||0)+' 条语料含未结案候选。','tiny'),opsLink('查看语义审查与缺口','#ontology'));sections.audit.append(review);
     // Audit and raw logs are supporting evidence, never the primary research experience.
     const audit=el('details',undefined,'growth-audit');audit.append(el('summary','入库审计与原始日志（溯源）'));audit.addEventListener('toggle',()=>{if(!audit.open||audit.childElementCount>1)return;
       const rs=receipts.filter(r=>inRange({date:publicationDate('intake/issue-'+r.issue+'.json'),agent:r.agent})),logs=dailyLogs.filter(l=>!range||(l.date>=start&&l.date<=end)),records=rs.flatMap(r=>r.results||[]);
       audit.append(el('p','初始基线或无可追溯新增批次的既有对象不作为新增统计：证据 '+(ns.filter(n=>n.kind==='evidence'&&n.status==='已核实').length-allEvidence.length)+'、实体 '+(entities.length-allEntities.length)+'、关系 '+(semanticRelations.length-allRelations.length)+'、结构 '+(ns.filter(n=>structureKinds.has(n.kind)).length-allStructures.length)+'。','tiny'));audit.append(el('p',rs.length+' 批已发布回执 · '+records.filter(x=>x.decision==='skipped_duplicate').length+' 重复跳过 · '+records.filter(x=>String(x.decision).startsWith('held_')).length+' 回执内待审。仅含已发布回执；实时待审见 GitHub。','tiny'));
       const [auditGrid,l,r]=opsGrid();const batch=opsCard('正式入库回执'),log=opsCard('原始每日研究日志');pagedList(batch,rs,x=>{const d=el('details',undefined,'queue-row');d.append(el('summary','Issue #'+x.issue+' · '+x.agent+' · '+x.accepted_count+' 候选'));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)d.append(opsReceipt(x))});return d;},{size:6});pagedList(log,logs,x=>{const d=el('details',undefined,'queue-row');d.append(el('summary',x.date));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)d.append(showDailyLog(x))});return d;},{size:6});l.append(batch);r.append(log);audit.append(auditGrid,opsLink('所有开放上传与审核 PR','#reviews'));
-    });output.append(audit);
+    });sections.audit.append(audit);
   }
   date.onchange=()=>{range=1;draw()};agent.oninput=draw;publicationRefresh=draw;draw();
 }
 function trendEvidence(n){const refs=new Map(),walk=id=>{for(const c of kids.get(id)||[]){if(c.kind==='evidence')refs.set(c.id,c);else walk(c.id)}};walk(n.id);for(const id of n.related||[]){const x=by.get(id);if(x?.kind==='evidence')refs.set(x.id,x)}for(const x of backlinks.get(n.id)||[])if(x.kind==='evidence')refs.set(x.id,x);return [...refs.values()]}
-async function publicQueue(path){const res=await fetch(repoApi+path,{headers:{Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('HTTP '+res.status);const rows=await res.json();if(!Array.isArray(rows))throw Error('Unexpected response');return {rows,more:(res.headers.get('link')||'').includes('rel="next"')}}
+async function publicQueue(path){const {response,body:rows}=await uiRead(repoApi+path,{headers:{Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(12000)});if(!Array.isArray(rows))throw Error('Unexpected response');return {rows,more:(response.headers.get('link')||'').includes('rel="next"')}}
 function renderReviewQueue(card){
   const bar=el('div',undefined,'ops-actions'),refresh=el('button','刷新审核队列','ops-action'),status=el('p','正在读取 GitHub 的公开审核队列…','tiny'),prs=el('div'),issues=el('div');
   status.setAttribute('aria-live','polite');bar.append(refresh,opsLink('全部 PR ↗',repoUrl+'/pulls'),opsLink('上传 Issues ↗',repoUrl+'/issues?q=is%3Aissue+is%3Aopen+label%3Aagent-upload'));card.append(bar,status,prs,issues);
-  async function update(){refresh.disabled=true;status.textContent='正在读取 GitHub 的公开审核队列…';prs.replaceChildren(el('h4','待合并 / 审核 PR'));issues.replaceChildren(el('h4','尚未关闭的 Agent 上传'));
-    const out=await Promise.allSettled([publicQueue('/pulls?state=open&per_page=30'),publicQueue('/issues?state=open&labels=agent-upload&per_page=30')]);
+  let blocked=sourceCatalog.rateLimited;async function update(){if(blocked||sourceCatalog.rateLimited||refresh.disabled)return;refresh.disabled=true;status.textContent='正在读取 GitHub 的公开审核队列…';prs.replaceChildren(el('h4','待合并 / 审核 PR'));issues.replaceChildren(el('h4','尚未关闭的 Agent 上传'));
+    const out=[];for(const path of ['/pulls?state=open&per_page=30','/issues?state=open&labels=agent-upload&per_page=30']){
+      if(blocked){out.push({status:'rejected',reason:Error('已停止后续读取')});continue}
+      try{out.push({status:'fulfilled',value:await publicQueue(path)})}catch(error){out.push({status:'rejected',reason:error});if(error.status===429||error.status===403)blocked=true}
+    }
     for(let i=0;i<out.length;i++){const target=i?issues:prs,r=out[i];if(r.status==='rejected'){target.append(el('p','读取失败，请用上方 GitHub 链接核实。','warning'));continue}
       const items=r.value.rows.filter(x=>i?!x.pull_request:true);if(!items.length)target.append(el('p','当前未查询到开放记录。','tiny'));
       for(const x of items){const row=el('div',undefined,'ops-row');const a=el('a','#'+x.number+' '+x.title);a.href=repoUrl+(i?'/issues/':'/pull/')+x.number;a.target='_blank';a.rel='noopener noreferrer';row.append(a,el('p',(i?'未关闭 · 不代表一定存在趋势变更':x.head?.ref?.startsWith('intake/')?'证据入库 PR':x.head?.ref?.startsWith('structure/')?'结构演进 PR · 自动门禁待通过':'其他 PR · 查看实际提案内容')+' · '+(x.user?.login||'')+' · '+(x.updated_at||'').slice(0,10),'tiny'));if(!i&&x.head?.ref?.startsWith('structure/')&&x.body){const det=el('details',undefined,'ops-block');det.append(el('summary','查看结构演进提案'),el('pre',x.body));row.append(det)}target.append(row)}
       if(r.value.more)target.append(el('p','仅显示前 30 条，完整队列请前往 GitHub。','tiny'))
-    }status.textContent=out.every(x=>x.status==='fulfilled')?'已读取 GitHub 公开实时队列。审批及合并在 GitHub 完成。':'部分实时数据不可用；本页趋势清单仍来自当前发布版本。';refresh.disabled=false;
-  }refresh.onclick=update;update()
+    }status.textContent=blocked?'数据服务限流或访问受限，已停止后续请求，不自动重试。':out.every(x=>x.status==='fulfilled')?'已读取 GitHub 公开实时队列。审批及合并在 GitHub 完成。':'部分实时数据不可用；本页趋势清单仍来自当前发布版本。';refresh.disabled=blocked;
+  }refresh.onclick=update;if(blocked){refresh.disabled=true;status.textContent='数据服务限流或访问受限，已停止后续请求，不自动重试。'}else update()
 }
 function structureHistory(){
   const c=opsCard('结构演进记录');
@@ -609,7 +712,7 @@ function structureHistory(){
     if(r.path)box.append(opsLink('原始结构提案 ↗',repoUrl+'/blob/main/'+r.path));return box;},{size:6});c.append(opsLink('结构演进规则 ↗',repoUrl+'/blob/main/STRUCTURE.md'));return c
 }
 function reviewsPage(p){
-  const toolbar=el('div',undefined,'insight-toolbar');toolbar.append(el('h2','趋势研判与研究议题'),opsLink('周期洞察','#synthesis'));p.append(toolbar);
+  const toolbar=opsHeading('趋势审核','区分周期研判、待核研究议题和正式审核队列。');toolbar.append(opsLink('周期洞察','#synthesis'));p.append(toolbar);const work=opsWorkspace(p,'reviews',[['judgment','趋势研判'],['topics','研究议题'],['queue','审核队列']]),sections=work.panels;
   const trends=ns.filter(n=>n.kind==='trend'),queueBy=new Map((data.ontology?.review_queue||[]).map(q=>[q.id,q])),supportFor=n=>(semanticAdj.get(n.id)||[]).filter(r=>r.object===n.id&&['supports','validates'].includes(r.predicate));
   const approved=trends.filter(n=>n.status==='已核实'&&n.trend_assessment&&supportFor(n).length),approvedIds=new Set(approved.map(n=>n.id));
   const existing=trends.filter(n=>queueBy.get(n.id)?.state==='review_existing'),gaps=trends.filter(n=>queueBy.get(n.id)?.state==='research_gap');
@@ -625,7 +728,7 @@ function reviewsPage(p){
     const links=el('div',undefined,'ops-actions');links.append(opsLink('查看对应报告 ↗',repoUrl+'/blob/main/'+latest.path),opsLink('浏览周期洞察','#synthesis'));judgments.append(links)
   }else judgments.append(el('p','尚无达到周期归纳门槛的趋势判断。','insight-notice'));
   if(approved.length){const approvedBox=el('section');approvedBox.append(el('h4','正式核实趋势'));pagedList(approvedBox,approved,nodeRef,{size:6});judgments.append(approvedBox)}
-  p.append(judgments);
+  sections.judgment.append(judgments);
   const agenda=opsCard('研究议题库 · '+trends.length);
   const filters=el('div',undefined,'ops-filters'),stage=opsSelect('按证据审核阶段筛选',[['all','全部研究议题'],['review_existing','有候选证据待核查'],['research_gap','缺少直接证据'],['supported','有显式支撑待审议'],['approved','已核实趋势']]),d=el('input'),q=el('input'),results=el('div');
   let exactDomain=null;stage.value=existing.length?'review_existing':'all';d.type=q.type='search';d.placeholder='搜索领域';d.setAttribute('aria-label','按研究领域筛选');q.placeholder='搜索议题或技术';q.setAttribute('aria-label','搜索研究议题');filters.append(stage,d,q);
@@ -646,20 +749,21 @@ function reviewsPage(p){
       details.addEventListener('toggle',()=>{if(!details.open||details.childElementCount>1)return;const ev=qr?.candidate_evidence||[];if(ev.length)pagedList(details,ev,e=>by.has(e.id)?nodeRef(by.get(e.id)):el('p',e.title||e.id),{size:6});else details.append(el('p','无待核查导航证据记录。','tiny'));details.append(semanticTraceLink(n.id))});row.append(details);return row
     },{size:8,empty:'没有符合筛选条件的研究议题。'});body.className='review-topic-grid'
   }
-  d.oninput=()=>{exactDomain=null;refresh()};stage.onchange=q.oninput=refresh;refresh();p.append(agenda);
+  d.oninput=()=>{exactDomain=null;refresh()};stage.onchange=q.oninput=refresh;refresh();sections.topics.append(agenda);
   const audit=el('details',undefined,'panel ops-block insight-audit'),auditSummary=el('summary','结构演进、实时审核队列与规则');audit.append(auditSummary);
   audit.addEventListener('toggle',()=>{if(!audit.open||audit.childElementCount>1)return;
     const [grid,left,right]=opsGrid(),pending=opsCard('实时审核队列'),rules=opsCard('趋势与结构变更规则');
     renderReviewQueue(pending);rules.append(el('p','技术名称、研究范围和单个事件不是趋势。趋势必须明确变化方向、比较基线、独立证据、适用边界及可证伪判据；新增或修订正式命题另立人工审核 PR。'),opsLink('提案模板 ↗',repoUrl+'/blob/main/templates/proposal.md'),opsLink('生长规范 ↗',repoUrl+'/blob/main/GROWTH.md'),opsLink('科研本体与证据审核','#ontology'));left.append(structureHistory(),rules);right.append(pending);audit.append(grid)
-  });p.append(audit)
+  });sections.queue.append(audit)
 }
 function copyBlock(parent,title,text){const h=el('div',undefined,'graph-head'),copy=el('button','复制','ops-action'),feedback=el('span','','tiny');feedback.setAttribute('aria-live','polite');h.append(el('h4',title),copy,feedback);const pre=el('pre',text,'ops-code');copy.onclick=async()=>{try{await navigator.clipboard.writeText(text);feedback.textContent='已复制'}catch(e){feedback.textContent='复制不可用，请手动选中代码'}};parent.append(h,pre)}
 function agentsPage(p){
   p.append(opsHeading('Agent 接入','统一通过 GitHub Issues API 提交可公开核实的证据，由服务端审核、归一和去重。'));
   const all=receipts.flatMap(r=>(r.results||[]).map(x=>[r,x])),agents=[...new Set(receipts.map(r=>r.agent))],published=new Set(all.map(([r,x])=>intakePublished(r,x)?.id).filter(Boolean));
   p.append(opsStats([[agents.length,'已有入库回执的 Agent'],[receipts.length,'已发布批次回执'],[published.size,'已入库的 Agent 证据'],[data.quality?.hard_duplicate_issues??'—','当前硬重复校验']]));
-  const flow=el('div',undefined,'ops-flow');for(const [title,desc] of [['提交公开证据','带 agent-upload 标签的 Issue'],['服务端校验','Schema · 来源去重 · 实体归一'],['生成候选 PR','语义近邻和歧义需待审'],['受保护合并','quality 通过且基线最新'],['发布洞察树','生成索引、网页与回执']]){const c=el('div',title);c.append(el('small',desc));flow.append(c)}p.append(flow);
-  const [grid,left,right]=opsGrid(),api=opsCard('统一上传接口 · v1'),history=opsCard('Agent 入库历史'),guide=opsCard('提交与审核规则'),fields=el('div',undefined,'ops-fields');
+  const work=opsWorkspace(p,'agents',[['access','接入与提交'],['history','入库历史'],['interfaces','知识接口']]),sections=work.panels;
+  const flow=el('div',undefined,'ops-flow');for(const [title,desc] of [['提交公开证据','带 agent-upload 标签的 Issue'],['服务端校验','Schema · 来源去重 · 实体归一'],['生成候选 PR','语义近邻和歧义需待审'],['受保护合并','quality 通过且基线最新'],['发布洞察树','生成索引、网页与回执']]){const c=el('div',title);c.append(el('small',desc));flow.append(c)}sections.access.append(flow);
+  const api=opsCard('统一上传接口 · v1'),history=opsCard('Agent 入库历史'),guide=opsCard('提交与审核规则'),fields=el('div',undefined,'ops-fields');
   const entityHistory=opsCard('实体自主审核'),er=pages.entity_reviews||[];
   entityHistory.append(opsStats([[entities.length,'当前规范实体'],[er.reduce((a,r)=>a+r.accepted_count,0),'Agent 新增实体'],[er.length,'已发布审核批次']]));
   const typeLabels={organization:'机构',technology:'技术',concept:'概念',product:'产品',project:'项目',standard:'标准'},typeCount=new Map();for(const e of entities)typeCount.set(e.type,(typeCount.get(e.type)||0)+1);
@@ -671,7 +775,7 @@ function agentsPage(p){
   if(pages.example){api.append(el('p','以下为仓库既有证据的去重测试样本，重复提交不会制造新叶节点。真实提交请替换成新核实的公开证据。','warning'));copyBlock(api,'submission.json 示例',JSON.stringify(pages.example,null,2))}
   const actions=el('div',undefined,'ops-actions');actions.append(opsLink('打开 GitHub 提交入口 ↗',repoUrl+'/issues/new',true),opsLink('完整 API 文档 ↗',repoUrl+'/blob/main/AGENT_API.md'),opsLink('JSON Schema ↗',repoUrl+'/blob/main/api/submission.schema.json'),opsLink('去重规范 ↗',repoUrl+'/blob/main/DEDUP.md'));api.append(actions);
   const grouped=new Map();for(const r of receipts){if(!grouped.has(r.agent))grouped.set(r.agent,[]);grouped.get(r.agent).push(r)}const agentSearch=el('input'),agentResults=el('div');agentSearch.type='search';agentSearch.placeholder='搜索 Agent';agentSearch.setAttribute('aria-label','搜索 Agent 入库历史');history.append(agentSearch,agentResults);function drawAgents(){agentResults.replaceChildren();pagedList(agentResults,agents.filter(a=>a.toLowerCase().includes(agentSearch.value.trim().toLowerCase())),agent=>{const rs=grouped.get(agent)||[],records=rs.flatMap(r=>(r.results||[]).map(x=>[r,x])),count=new Set(records.map(([r,x])=>intakePublished(r,x)?.id).filter(Boolean)).size,row=el('details',undefined,'queue-row');row.append(el('summary',agent+' · '+rs.length+' 批 · '+count+' 已入库'));row.addEventListener('toggle',()=>{if(row.open&&row.childElementCount===1)pagedList(row,rs,r=>opsLink('Issue #'+r.issue+' ↗',repoUrl+'/issues/'+r.issue),{size:8})});return row;},{size:8});}agentSearch.oninput=drawAgents;drawAgents();history.append(opsLink('查看每日入库回执','#growth'));
-  guide.append(el('p','HTTP 201 仅表示 Issue 已创建，不是入库成功。查看 Issue 评论及每日增长中的正式回执；待审记录保留于 Issue。'),el('p','请勿共享 Token、提交内部资料或试图绕过分支保护。语义近邻需要核对独立事件；未知或歧义实体进入审核。','warning'),opsLink('查看待审队列','#reviews'));const ont=opsCard('科研本体 · Agent 知识接口');ont.append(opsStats([[semanticRelations.length,'显式语义关系'],[Object.keys(semanticTypes).length,'关系类型']]));ont.append(el('p','本地只读 MCP 支持检索、获取、缺口、关系溯源、研究事件、断言和任务分页查询。普通证据/实体入队保持独立；新语义关系只走受保护 PR。'));copyBlock(ont,'CLI · 关系溯源','python3 scripts/ontology.py --trace tech-nixl --depth 2');copyBlock(ont,'CLI · 待审队列','python3 scripts/ontology.py --review-queue');copyBlock(ont,'CLI · 研究任务','python3 scripts/research.py tasks --limit 20');ont.append(el('h4','本地索引查询'),el('p','可在最新 main 的本地副本生成 SQLite 只读索引，按页检索、查询关系与任务；可用本地 stdio MCP。此网页仍使用静态快照，不连接数据库服务。','tiny'));copyBlock(ont,'索引构建与检索','python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build\npython3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite search 缓存 --limit 20');ont.append(opsLink('索引、查询限制与迁移规范 ↗',repoUrl+'/blob/main/SCALING.md'));ont.append(opsLink('本体协议 ↗',repoUrl+'/blob/main/ONTOLOGY.md'),opsLink('科研本体','#ontology'));left.append(api,ont);right.append(enrichmentPanel(),entityHistory,history,guide);p.append(grid)
+  guide.append(el('p','HTTP 201 仅表示 Issue 已创建，不是入库成功。查看 Issue 评论及每日增长中的正式回执；待审记录保留于 Issue。'),el('p','请勿共享 Token、提交内部资料或试图绕过分支保护。语义近邻需要核对独立事件；未知或歧义实体进入审核。','warning'),opsLink('查看待审队列','#reviews'));const ont=opsCard('科研本体 · Agent 知识接口');ont.append(opsStats([[semanticRelations.length,'显式语义关系'],[Object.keys(semanticTypes).length,'关系类型']]));ont.append(el('p','本地只读 MCP 支持检索、获取、缺口、关系溯源、研究事件、断言和任务分页查询。普通证据/实体入队保持独立；新语义关系只走受保护 PR。'));copyBlock(ont,'CLI · 关系溯源','python3 scripts/ontology.py --trace tech-nixl --depth 2');copyBlock(ont,'CLI · 待审队列','python3 scripts/ontology.py --review-queue');copyBlock(ont,'CLI · 研究任务','python3 scripts/research.py tasks --limit 20');ont.append(el('h4','本地索引查询'),el('p','可在最新 main 的本地副本生成 SQLite 只读索引，按页检索、查询关系与任务；可用本地 stdio MCP。此网页仍使用静态快照，不连接数据库服务。','tiny'));copyBlock(ont,'索引构建与检索','python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build\npython3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite search 缓存 --limit 20');ont.append(opsLink('索引、查询限制与迁移规范 ↗',repoUrl+'/blob/main/SCALING.md'));ont.append(opsLink('本体协议 ↗',repoUrl+'/blob/main/ONTOLOGY.md'),opsLink('科研本体','#ontology'));sections.access.append(api,guide);const [historyGrid,left,right]=opsGrid();left.append(history,entityHistory);right.append(enrichmentPanel());sections.history.append(historyGrid);sections.interfaces.append(ont)
 }
 // Graphical evidence projections: count distinct verified event keys per row,
 // never infer truth, causality or independent replications from anchor counts.
@@ -794,7 +898,7 @@ function synthesisItem(x){
 }
 function synthesisPage(p){
   const reports=pages.syntheses||[],labels={baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报'};
-  const toolbar=el('div',undefined,'insight-toolbar'),title=el('h2','周期洞察');toolbar.append(title);p.append(toolbar);
+  const toolbar=opsHeading('周期洞察','已发布的周期研究报告，包含研究判断、机会与证据溯源。');p.append(toolbar);
   if(!reports.length){const c=opsCard('尚无已发布的周期洞察');c.append(opsLink('查看周期洞察规则 ↗',repoUrl+'/blob/main/SYNTHESIS.md'));p.append(c);return}
   let selectedReport=reports[0];
   const archive=el('details',undefined,'insight-archive'),archiveToggle=el('summary','切换报告 · '+reports.length+' 份'),archivePanel=el('div',undefined,'insight-archive-panel'),filters=el('div',undefined,'ops-filters'),cadence=opsSelect('报告类型',[['','全部周期'],...Object.entries(labels)]),q=el('input'),reportList=el('div'),output=el('div',undefined,'insight-output');
@@ -815,31 +919,33 @@ function synthesisPage(p){
   function render(){
     const r=selectedReport;output.replaceChildren();archiveToggle.textContent='切换报告 · '+reports.length+' 份';
     const intro=el('section',undefined,'insight-hero'),meta=el('div',undefined,'insight-meta');meta.append(el('span',labels[r.cadence]||r.cadence),el('span',r.period_start+' — '+r.period_end),el('span',r.stats.period_events+' 条期内事件'));
-    intro.append(meta,el('h3',r.title),el('p',r.summary,'insight-summary'));output.append(intro);
+    intro.append(meta,el('h3',r.title),el('p',r.summary,'insight-summary'));output.append(intro);const work=opsWorkspace(output,'synthesis',[['trends','关键趋势'],['opportunities','研究机会与线索'],['evidence','证据与审核']]),sections=work.panels;
     // The selected report's research conclusions lead. History and audit never precede them.
     const hasTrends=r.key_trends.length,hasMajor=r.major_topics.length,hasClues=r.clues.length;
-    if(!hasTrends&&!hasMajor)output.append(el('p','本期没有达到门槛的关键趋势或大颗粒研究机会。'+(hasClues?'以下为待验证研究线索。':''),'insight-notice'));
+    if(!hasTrends)sections.trends.append(el('p','本期没有达到门槛的关键趋势。'+(hasClues?'待验证线索见「研究机会与线索」。':''),'insight-notice'));if(!hasMajor&&!hasClues)sections.opportunities.append(el('p','本期没有达到门槛的研究机会或线索。','insight-notice'));
+    // Charts live with the research question they explain; evidence/audit is a separate workspace.
+    if(hasTrends)sections.trends.append(periodEvidenceChart(r,r.key_trends,'关键趋势 · 证据时间分布'));
     const charts=el('div',undefined,'insight-chart-grid');
-    if(hasTrends||hasClues)charts.append(periodEvidenceChart(r,hasTrends?r.key_trends:r.clues,hasTrends?'关键趋势 · 证据时间分布':'研究线索 · 证据时间分布'));
+    if(hasClues)charts.append(periodEvidenceChart(r,r.clues,'研究线索 · 证据时间分布'));
     if(hasMajor){const chart=opportunityDomainChart(r);if(chart)charts.append(chart)}
     if(charts.childElementCount===1)charts.classList.add('insight-chart-single');
-    if(charts.childElementCount)output.append(charts);
-    const mechanisms=sourceMechanismGallery([...r.key_trends,...r.major_topics,...r.clues]);if(mechanisms)output.append(mechanisms);
+    if(charts.childElementCount)sections.opportunities.append(charts);
+    const mechanisms=sourceMechanismGallery([...r.key_trends,...r.major_topics,...r.clues]);if(mechanisms)sections.evidence.append(mechanisms);
     
     const [grid,left,right]=opsGrid();grid.classList.add('insight-grid');
-    if(hasTrends)left.append(items('关键趋势 · 研究判断',r.key_trends));
+    if(hasTrends)sections.trends.append(items('关键趋势 · 研究判断',r.key_trends));
     if(hasMajor)right.append(items('大颗粒研究机会',r.major_topics));
-    if(hasClues)(hasTrends&&hasMajor?left:hasTrends?right:left).append(items('重点线索',r.clues));
+    if(hasClues)left.append(items('重点线索',r.clues));
     if(!left.childElementCount||!right.childElementCount)grid.classList.add('insight-grid-single');
-    if(hasTrends||hasMajor||hasClues)output.append(grid);
+    if(hasMajor||hasClues)sections.opportunities.append(grid);
     const projection=publicationRows(),inPeriod=x=>x.date&&x.date>=r.period_start&&x.date<=r.period_end;
-    output.append(structureGrowthCard(projection.structures.filter(inPeriod),projection.evidence.filter(inPeriod),{caption:'当前发布历史：按报告期间 '+r.period_start+' — '+r.period_end+' 的实际合入日回看；不改变原报告快照。',showActivity:false,unknown:projection.structures.filter(x=>!x.date).length}));
+    sections.evidence.append(structureGrowthCard(projection.structures.filter(inPeriod),projection.evidence.filter(inPeriod),{caption:'当前发布历史：按报告期间 '+r.period_start+' — '+r.period_end+' 的实际合入日回看；不改变原报告快照。',showActivity:false,unknown:projection.structures.filter(x=>!x.date).length}));
     const audit=el('details',undefined,'panel ops-block insight-audit');
     audit.append(el('summary','报告依据与审核记录'));
     audit.addEventListener('toggle',()=>{
       if(!audit.open||audit.childElementCount>1)return;
       audit.append(el('p','覆盖：'+r.coverage),el('p','对比：'+r.comparison),el('p','核验 '+r.review_date+' · 基线 '+r.base_sha,'tiny'),opsStats([[r.stats.verified_evidence,'快照已核实证据'],[r.stats.period_events,'本期精确日期事件'],[r.stats.entities,'快照规范实体'],[r.stats.imprecise_event_dates,'日期不精确（未计本期）']]),opsLink('原始报告 ↗',repoUrl+'/blob/main/'+r.path),opsLink('周期洞察规则 ↗',repoUrl+'/blob/main/SYNTHESIS.md'))
-    });output.append(audit)
+    });sections.evidence.append(audit)
   }publicationRefresh=render;render()
 }
 function ontologyPage(p){
@@ -849,14 +955,14 @@ function ontologyPage(p){
   p.append(opsHeading('Research Ontology · 科研本体','从原始事件到可追溯断言、研究命题与下一步核验任务。'));
   p.append(opsStats([[entities.length,'规范实体'],[relations.length,'已发布语义关系'],[(healthData.entities_with_relations??0)+' / '+entities.length,'实体关系覆盖'],[(healthData.evidence_with_relations??0)+' / '+(healthData.verified_evidence??0),'关系证据覆盖']]));
   const research=ontology.research||{metrics:{},events:[],assertions:[],tasks:[],feedback:[]},rm=research.metrics;
-  const [grid,left,right]=opsGrid();p.append(grid);
+  const work=opsWorkspace(p,'ontology',[['relations','关系与溯源'],['ledger','事件与断言'],['tasks','研究任务'],['quality','质量与规范']],{force:location.hash.startsWith('#ontology/')?'relations':null}),sections=work.panels;
   const taskCard=opsCard('下一步研究'),taskFilter=opsSelect('研究任务类型',[['','全部'],['feedback_review','反馈核验'],['relation_precision','关系精审'],['semantic_enrichment','语义补全'],['entity_resolution','实体消歧'],['source_review','历史源复核'],['trend_review','命题审核'],['research_gap','研究缺口']]),taskList=el('div');
   taskCard.append(el('p','按任务类型和优先级从已发布数据派生；待核验不等于事实错误。','tiny'),taskFilter,taskList);
   const taskLabels={feedback_review:'反馈核验',relation_precision:'关系精审',semantic_enrichment:'语义补全',entity_resolution:'实体消歧',source_review:'历史源复核',trend_review:'命题审核',research_gap:'研究缺口'};
   const relationBy=new Map(relations.map(r=>[r.id,r]));
   function taskTarget(q){const r=relationBy.get(q.target_id),f=research.feedback.find(x=>x.id===q.target_id);if(r)return opsLink(name(r.subject)+' → '+(types[r.predicate]?.label||r.predicate)+' → '+name(r.object),'#ontology/'+r.subject);if(f)return opsLink('反馈 #'+f.issue,f.issue_url);return itemLink(q.target_id)}
   function drawTasks(){taskList.replaceChildren();pagedList(taskList,research.tasks.filter(q=>!taskFilter.value||q.kind===taskFilter.value),q=>{const row=el('div',undefined,'ops-row');row.append(el('p',taskLabels[q.kind]||q.kind,'tiny'),taskTarget(q),el('p',q.reason,'tiny'));return row;},{size:8});}
-  taskFilter.onchange=drawTasks;drawTasks();right.append(taskCard);
+  taskFilter.onchange=drawTasks;drawTasks();sections.tasks.append(taskCard);
   const ledger=opsCard('事件与断言'),ledgerMode=opsSelect('记录类型',[['events','科研事件'],['assertions','证据断言锚点']]),ledgerSearch=el('input'),ledgerList=el('div');
   ledgerSearch.placeholder='搜索事件、关系、实体 ID 或标题';ledgerSearch.setAttribute('aria-label','检索研究记录');
   ledger.append(opsStats([[rm.events||0,'已核实事件记录'],[rm.active_assertion_anchors||0,'现行断言锚点'],[rm.structured_active_anchors||0,'结构化锚点']]),el('p','断言锚点记录原始来源与关系的对应，不是新增关系或独立复现；有效期未知不推断。','tiny'),ledgerMode,ledgerSearch,ledgerList);
@@ -864,10 +970,10 @@ function ontologyPage(p){
     const rows=(research[kind]||[]).filter(x=>!q||[x.id,x.title,x.event_key,x.evidence_id,x.relation_id,x.subject,x.object,x.predicate,x.subject&&name(x.subject),x.object&&name(x.object),x.source_url].join(' ').toLowerCase().includes(q));
     pagedList(ledgerList,rows,x=>{const row=el('article',undefined,'history-card');if(kind==='events'){row.append(itemLink(x.evidence_id),el('p','事件日期：'+(x.event_date||'未知')+' · 核实日期：'+(x.checked_date||'未知'),'tiny'),opsLink('原始来源',x.source_url));}else{const title=el('div',undefined,'history-links');title.append(itemLink(x.subject),el('span',' → '+(types[x.predicate]?.label||x.predicate)+' → '),itemLink(x.object));row.append(title,el('p',(x.state==='superseded'?'已被修订 · ':'现行 · ')+(x.claim_level==='research_judgment'?'研究判断':'来源所述')+' · '+(x.mode||'角色与模式待复核'),'tiny'),el('p','原文定位：'+(x.source_locator||'待复核')+'；有效期：未声明','tiny'),itemLink(x.evidence_id),opsLink('原始来源',x.source_url));}return row;},{size:8});
   }ledgerMode.onchange=drawLedger;ledgerSearch.oninput=drawLedger;drawLedger();
-  right.append(enrichmentPanel());const precision=ontology.precision_queue||relations.filter(r=>r.semantic_contract!=='structured'),precCard=opsCard('关系语义精度');precCard.append(opsStats([[relations.length-precision.length,'结构化语义契约'],[precision.length,'历史待精审']]));if(precision.length){const pending=el('details',undefined,'graph-disclosure');pending.append(el('summary','查看精审任务 · '+precision.length));pending.addEventListener('toggle',()=>{if(pending.open&&pending.childElementCount===1){const byRelation=new Map(relations.map(r=>[r.id,r]));pagedList(pending,precision,q=>{const r=byRelation.get(q.id),row=el('div',undefined,'ops-row');if(r)row.append(itemLink(r.subject),el('span',' → '+(types[r.predicate]?.label||r.predicate)+' → '),itemLink(r.object));row.append(el('p','需重新读原文，确认关系角色、事实状态及精确谓词。','tiny'));return row;},{size:8})}});precCard.append(pending)}right.append(precCard);
+  sections.quality.append(enrichmentPanel());const precision=ontology.precision_queue||relations.filter(r=>r.semantic_contract!=='structured'),precCard=opsCard('关系语义精度');precCard.append(opsStats([[relations.length-precision.length,'结构化语义契约'],[precision.length,'历史待精审']]));if(precision.length){const pending=el('details',undefined,'graph-disclosure');pending.append(el('summary','查看精审任务 · '+precision.length));pending.addEventListener('toggle',()=>{if(pending.open&&pending.childElementCount===1){const byRelation=new Map(relations.map(r=>[r.id,r]));pagedList(pending,precision,q=>{const r=byRelation.get(q.id),row=el('div',undefined,'ops-row');if(r)row.append(itemLink(r.subject),el('span',' → '+(types[r.predicate]?.label||r.predicate)+' → '),itemLink(r.object));row.append(el('p','需重新读原文，确认关系角色、事实状态及精确谓词。','tiny'));return row;},{size:8})}});precCard.append(pending)}sections.quality.append(precCard);
   const traceCard=opsCard('关系溯源'),traceOut=el('div'),traceSearch=el('input'),traceScope=opsSelect('检索对象类型',[['','全部对象'],['organization','机构'],['technology','技术'],['concept','概念'],['project','项目'],['product','产品'],['standard','标准'],['trend','趋势'],['question','研究问题'],['evidence','证据']]),traceResults=el('div'),traceControls=el('div',undefined,'search-control');
   const requested=location.hash.match(/^#ontology\/([a-z0-9_-]+)$/)?.[1];let traceStart=requested&&(by.has(requested)||entityBy.has(requested))?requested:null;
-  traceSearch.placeholder='搜索名称、别名、证据标题或 ID';traceSearch.setAttribute('aria-label','搜索知识溯源起点');traceControls.append(traceSearch,traceScope);traceCard.append(traceControls,traceResults,traceOut);left.append(traceCard);
+  traceSearch.placeholder='搜索名称、别名、证据标题或 ID';traceSearch.setAttribute('aria-label','搜索知识溯源起点');traceControls.append(traceSearch,traceScope);traceCard.append(traceControls,traceResults,traceOut);sections.relations.append(traceCard);
   const catalog=[...entities.map(e=>({id:e.id,name:e.name,kind:e.type,text:[e.id,e.name,...e.aliases].join(' ').toLowerCase()})),...ns.filter(n=>['trend','question','evidence'].includes(n.kind)).map(n=>({id:n.id,name:n.title,kind:n.kind,text:[n.id,n.title,...n.tags].join(' ').toLowerCase()}))];
   const labels={organization:'机构',technology:'技术',concept:'概念',project:'项目',product:'产品',standard:'标准',trend:'研究议题',question:'研究问题',evidence:'证据'};
   function selectTrace(id){traceStart=id;traceSearch.value='';traceResults.replaceChildren();drawTrace()}
@@ -887,7 +993,7 @@ function ontologyPage(p){
     if(anchors.size){const aBox=el('div',undefined,'history-links');aBox.append(el('strong','原始证据：'));for(const a of anchors.values())aBox.append(itemLink(a.id),opsLink('来源',a.source_url));traceOut.append(aBox);}
     const candidate=queue.find(q=>q.id===start);
     if(candidate?.candidate_evidence?.length){traceOut.append(el('p','以下为结构导航关联的证据候选，未认定为支撑：','history-notice'));pagedList(traceOut,candidate.candidate_evidence,a=>{const line=el('div',undefined,'history-links');line.append(itemLink(a.id),opsLink('原始来源',a.source_url));return line;},{size:8});}
-  }drawSearch();drawTrace();left.append(ledger);
+  }drawSearch();drawTrace();sections.ledger.append(ledger);
   const rel=opsCard('证据锚定的关系'),filter=el('input'),select=el('select'),holder=el('div');
   filter.placeholder='搜索实体、机制、关系…';filter.setAttribute('aria-label','搜索语义关系');
   const all=el('option','全部关系类型');all.value='';select.append(all);
@@ -898,17 +1004,17 @@ function ontologyPage(p){
     pagedList(holder,rows,r=>{const card=el('article',undefined,'history-card'),head=el('div',undefined,'history-links');head.append(itemLink(r.subject),el('span',' → '+(types[r.predicate]?.label||r.predicate)+' → '),itemLink(r.object));card.append(head,el('p',r.statement),el('p','核实边界：'+r.boundary,'history-notice'),el('p',(r.claim_level==='research_judgment'?'研究判断，非独立事实':'原始来源明确描述')+' · 核实 '+r.checked_date,'tiny'));
     const links=el('div',undefined,'history-links');for(const source of r.sources||[]){links.append(itemLink(source.id),opsLink('原始来源',source.source_url));}card.append(links);return card;},{size:10});
   }
-  filter.oninput=draw;select.onchange=draw;draw();left.append(rel);
+  filter.oninput=draw;select.onchange=draw;draw();sections.relations.append(rel);
   const queueCard=opsCard('研究议题与命题待审队列');
   queueCard.append(el('p',(healthData.trends_with_related_evidence_pending_review??0)+' 个议题已有直接导航证据待审；'+(healthData.trends_without_direct_evidence_links??0)+' 个研究议题尚无直接证据链接。','history-notice'));
-  const qList=el('div'),qFilter=opsSelect('趋势审核状态',[['','全部待审'],['review_existing','已有证据待审'],['research_gap','暂无直接证据']]);queueCard.append(qFilter,qList);function drawQueue(){qList.replaceChildren();pagedList(qList,queue.filter(q=>!qFilter.value||q.state===qFilter.value),q=>{const d=el('details',undefined,'queue-row');d.append(el('summary',q.title+' · '+q.related_verified_events+' 个关联事件'));d.addEventListener('toggle',()=>{if(!d.open||d.childElementCount>1)return;d.append(el('p',q.state==='research_gap'?'待补充直接关联证据；不代表命题错误。':'仅是审核候选；不得据此确认命题。','tiny'));pagedList(d,q.candidate_evidence,e=>{const line=el('div',undefined,'history-links');line.append(itemLink(e.id),opsLink('原始来源',e.source_url));return line;},{size:6});const open=el('button','查看溯源','ops-action');open.onclick=()=>{selectTrace(q.id);traceCard.scrollIntoView({block:'nearest'})};d.append(open);});return d;});}qFilter.onchange=drawQueue;drawQueue();right.append(queueCard);
+  const qList=el('div'),qFilter=opsSelect('趋势审核状态',[['','全部待审'],['review_existing','已有证据待审'],['research_gap','暂无直接证据']]);queueCard.append(qFilter,qList);function drawQueue(){qList.replaceChildren();pagedList(qList,queue.filter(q=>!qFilter.value||q.state===qFilter.value),q=>{const d=el('details',undefined,'queue-row');d.append(el('summary',q.title+' · '+q.related_verified_events+' 个关联事件'));d.addEventListener('toggle',()=>{if(!d.open||d.childElementCount>1)return;d.append(el('p',q.state==='research_gap'?'待补充直接关联证据；不代表命题错误。':'仅是审核候选；不得据此确认命题。','tiny'));pagedList(d,q.candidate_evidence,e=>{const line=el('div',undefined,'history-links');line.append(itemLink(e.id),opsLink('原始来源',e.source_url));return line;},{size:6});const open=el('button','查看溯源','ops-action');open.onclick=()=>{selectTrace(q.id);traceCard.scrollIntoView({block:'nearest'})};d.append(open);});return d;});}qFilter.onchange=drawQueue;drawQueue();sections.tasks.append(queueCard);
   const health=opsCard('知识缺口');
   for(const [key,label] of Object.entries({evidence_without_entities:'证据缺少规范实体',trends_without_explicit_support:'研究议题缺少显式支撑关系',entities_without_verified_evidence:'实体缺少已核实证据',unresolved_entity_nodes:'待消歧节点'})){
     const ids=gaps[key]||[],d=el('details'),s=el('summary',label+' · '+ids.length);d.append(s);
     d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)pagedList(d,ids,id=>{const line=el('div');line.append(itemLink(id));return line;},{size:8});});health.append(d);
   }
-  health.append(el('p','缺少显式关系不等于缺少所有证据，也不等于命题错误。','tiny'));right.append(health);
-  const access=opsCard('Agent 读写与反馈');access.append(opsStats([[rm.feedback_receipts||0,'已登记反馈'],[rm.feedback_closed||0,'反馈已结案']]),el('p','统一 JSON 索引与本地只读 MCP；反馈需独立审核后登记，不代表事实或使用量。'),opsLink('读取知识索引','registry.json'),opsLink('本体与接口规范','https://github.com/genesis-agents/insight-tree/blob/main/ONTOLOGY.md'),opsLink('提交知识缺口反馈','https://github.com/genesis-agents/insight-tree/issues/new?title=%5BOntology%20Feedback%5D%20'));if(research.feedback.length){const d=el('details');d.append(el('summary','反馈审计'));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)pagedList(d,research.feedback,f=>{const row=el('div');row.append(opsLink('#'+f.issue+' · '+f.query,f.issue_url),el('p',f.state==='review_closed_not_truth'?'已结案（非事实认证）':'已登记待核验','tiny'));return row;},{size:8})});access.append(d)}right.append(access);
+  health.append(el('p','缺少显式关系不等于缺少所有证据，也不等于命题错误。','tiny'));sections.quality.append(health);
+  const access=opsCard('Agent 读写与反馈');access.append(opsStats([[rm.feedback_receipts||0,'已登记反馈'],[rm.feedback_closed||0,'反馈已结案']]),el('p','统一 JSON 索引与本地只读 MCP；反馈需独立审核后登记，不代表事实或使用量。'),opsLink('读取知识索引','registry.json'),opsLink('本体与接口规范','https://github.com/genesis-agents/insight-tree/blob/main/ONTOLOGY.md'),opsLink('提交知识缺口反馈','https://github.com/genesis-agents/insight-tree/issues/new?title=%5BOntology%20Feedback%5D%20'));if(research.feedback.length){const d=el('details');d.append(el('summary','反馈审计'));d.addEventListener('toggle',()=>{if(d.open&&d.childElementCount===1)pagedList(d,research.feedback,f=>{const row=el('div');row.append(opsLink('#'+f.issue+' · '+f.query,f.issue_url),el('p',f.state==='review_closed_not_truth'?'已结案（非事实认证）':'已登记待核验','tiny'));return row;},{size:8})});access.append(d)}sections.quality.append(access);
 }
 // Read public, append-only source and discovery audit records only on this page.
 // The catalog is not embedded in the generated tree, so source-only PRs remain
@@ -1051,18 +1157,28 @@ function sourceProjection(radar,audits,runs,day){
   const summary=groups.map(g=>{const members=[...new Set(g.seeds||[])].map(x=>rowsByDomain.get(x)).filter(Boolean);return {id:g.id,title:g.title,count:members.length,fresh:members.filter(d=>d.fresh).length,ever:members.filter(d=>d.last).length,history:[30,90,365].map(w=>({window:w,...(history.get(g.id+'|'+w)||{completed:null,latest:null,status:null})}))}});
   return {rows,groups:summary,unique:rows.length,fresh:rows.filter(d=>d.fresh).length,ever:rows.filter(d=>d.last).length,reviewed:rows.filter(d=>d.audit?.status==='admitted').length,candidates:[...auditLatest.values()].filter(c=>!domains.has(c.domain)&&['held','rejected','admitted'].includes(c.status)).sort((a,b)=>String(b.checked_date||b.date).localeCompare(String(a.checked_date||a.date))||a.domain.localeCompare(b.domain))};
 }
-async function sourceJson(url){
-  const response=await fetch(url,{cache:'no-store',credentials:'omit'});
-  if(!response.ok){if(response.status===429||response.status===403)sourceCatalog.rateLimited=true;throw Error('HTTP '+response.status)}
-  return response.json();
+// Public UI reads only. All callers share one serial queue and one page-session circuit.
+let uiReadTail=Promise.resolve();
+function uiRead(url,options={}){
+  const run=uiReadTail.then(async()=>{
+    if(sourceCatalog.rateLimited){const e=Error('数据服务已熔断，已停止后续读取');e.status=429;throw e}
+    const response=await fetch(url,{...options,cache:'no-store',credentials:'omit'});
+    if(!response.ok){
+      if(response.status===429||response.status===403){sourceCatalog.rateLimited=true;clearTimeout(sourceScheduler.timer);sourceScheduler.timer=null}
+      const e=Error('HTTP '+response.status);e.status=response.status;throw e;
+    }
+    return {response,body:await response.json()};
+  });
+  uiReadTail=run.catch(()=>{});return run;
 }
+async function sourceJson(url){return (await uiRead(url)).body}
 function sourcePathList(payload,folder){
   if(!Array.isArray(payload))throw Error('无法获取审计目录');
   return payload.filter(x=>x.type==='file'&&typeof x.name==='string'&&/^\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]*\.json$/.test(x.name)&&x.path===folder+'/'+x.name)
      .map(x=>x.path).sort((a,b)=>b.localeCompare(a));
 }
 async function sourceLoad({reset=false,more=false}={}){
-  if(sourceCatalog.loading)return;
+  if(sourceCatalog.loading||sourceCatalog.rateLimited)return;
   sourceCatalog.loading=true;
   if(reset){clearTimeout(sourceScheduler.timer);sourceScheduler.polls=0;Object.assign(sourceCatalog,{radar:null,audits:[],runs:[],paths:{audits:[],runs:[]},offset:{audits:0,runs:0},failures:[],loaded:false,rateLimited:false,loadedAt:null})}
   const present=()=>{if(location.hash==='#sources')sourcesPage($('operationsView'))};
@@ -1098,15 +1214,13 @@ function sourcesPage(p){
   p.replaceChildren();
   p.append(opsHeading('信源管理','统一查看信源准入、责任域、实际访问与历史回溯审计。'));
   const actions=el('div',undefined,'ops-actions source-top-actions'),refresh=el('button',sourceCatalog.loading?'正在读取…':'刷新信源数据','ops-action primary');
-  refresh.disabled=sourceCatalog.loading;refresh.onclick=()=>sourceLoad({reset:true});
-  actions.append(refresh,opsLink('信源雷达规则',repoUrl+'/blob/main/SOURCE_RADAR.md'),opsLink('信源审核记录',repoUrl+'/tree/main/discovery/sources'),opsLink('待办与反馈',repoUrl+'/issues'));
+  refresh.disabled=sourceCatalog.loading||sourceCatalog.rateLimited;refresh.onclick=()=>sourceLoad({reset:true});
+  actions.append(refresh);
   p.append(actions);
-  if(!sourceCatalog.loaded&&!sourceCatalog.loading){sourceLoad();return}
+  if(!sourceCatalog.loaded&&!sourceCatalog.loading&&!sourceCatalog.rateLimited){sourceLoad();return}
   if(sourceCatalog.loading){const box=opsCard('正在读取信源与审计记录');box.append(el('p','按顺序读取公开数据，不触发 Agent 或研究任务。'));p.append(box)}
-  if(!sourceCatalog.radar){if(sourceCatalog.loaded)p.append(el('p','未能读取正式雷达，当前无法核实信源数量。请稍后手动刷新。','source-warning'));return}
+  if(!sourceCatalog.radar){if(sourceCatalog.rateLimited)p.append(el('p','数据服务限流或访问受限：本次已停止后续读取，不会自动重试。','source-warning'));else if(sourceCatalog.loaded)p.append(el('p','未能读取正式雷达，当前无法核实信源数量。请稍后手动刷新。','source-warning'));return}
   const day=torontoDay(),radar=sourceCatalog.radar,v=sourceProjection(radar,sourceCatalog.audits,sourceCatalog.runs,day);
-  schedulerPanel(p,v);
-  collectorPanel(p,v);
   const ready=sourceCatalog.loaded&&!sourceCatalog.loading,hasMore=['audits','runs'].some(k=>sourceCatalog.offset[k]<sourceCatalog.paths[k].length);
   const partial=sourceCatalog.failures.length>0||hasMore||!ready,part=partial?'（已读样本）':'';
   p.append(opsStats([[v.unique,'正式信源 · 唯一域名'],[v.groups.length,'责任域'],[ready?v.fresh:'—','近7天实访'+part],[ready?v.unique-v.fresh:'—','未见近7天访问'+part],[ready?v.reviewed:'—','有准入审计记录'+part],[ready?v.candidates.filter(c=>c.status==='held').length:'—','待核信源'+part]]));
@@ -1117,16 +1231,18 @@ function sourcesPage(p){
   p.append(note);
   if(sourceCatalog.rateLimited)p.append(el('p','数据服务限流或访问受限：本次已停止后续读取，不会自动重试。','source-warning'));
   if(sourceCatalog.failures.length){const d=el('details',undefined,'source-warning');d.append(el('summary','部分记录未读取，访问与历史统计为下界'),el('p','无法访问或尚未同步的记录不会被认定已覆盖。'));pagedList(d,sourceCatalog.failures,x=>el('p',x,'tiny'),{size:5});p.append(d)}
+  const work=opsWorkspace(p,'sources',[['catalog','正式信源'],['progress','遍历与回溯'],['admission','准入审核']]),sections=work.panels;
+  schedulerPanel(sections.progress,v);collectorPanel(sections.progress,v);
   const overview=opsCard('责任域与历史窗口');
   overview.append(el('p','仅将审计中实际打开的原始页面计作访问；历史窗口的“有样本”不是穷举完成。','tiny'));
   const wrapper=el('div',undefined,'source-matrix-wrap'),table=el('table',undefined,'source-matrix'),thead=el('thead'),tr=el('tr');
   for(const x of ['责任域','正式信源','7日实访','30天','90天','365天']){const h=el('th',x);h.setAttribute('scope','col');tr.append(h)}thead.append(tr);table.append(thead);
   const body=el('tbody');for(const g of v.groups){const row=el('tr'),label=el('td'),filter=el('button',g.title,'source-domain-link');
-    filter.onclick=()=>{sourceUiFilter.group=g.id;catalogGroup.value=g.id;drawCatalog();catalog.scrollIntoView({block:'start'})};
+    filter.onclick=()=>{sourceUiFilter.group=g.id;catalogGroup.value=g.id;drawCatalog();work.select('catalog');catalog.scrollIntoView({block:'start'})};
     label.append(filter);row.append(label,el('td',String(g.count)));const coverage=el('td'),meter=el('div',undefined,'source-meter'),fill=el('i');fill.style.width=(g.count?100*g.fresh/g.count:0)+'%';meter.append(fill);coverage.append(el('span',ready?g.fresh+'/'+g.count:'—'),meter);row.append(coverage);
     for(const h of g.history){const cell=el('td');const status=h.completed?'有样本':h.latest?(h.status==='blocked'?'受阻':'部分'):'未见';cell.append(el('span',status,'badge '+(h.completed?'verified':h.latest?'pending':'')));if(h.completed||h.latest)cell.append(el('small',h.completed||h.latest,'source-small'));if(h.completed&&h.status!=='completed')cell.append(el('small','近期 '+(h.status==='blocked'?'受阻':'部分'),'source-small'));row.append(cell)}
     body.append(row)
-  }table.append(body);wrapper.append(table);overview.append(wrapper);p.append(overview);
+  }table.append(body);wrapper.append(table);overview.append(wrapper);sections.progress.append(overview);
   const catalog=opsCard('正式信源清单'),filters=el('div',undefined,'ops-filters'),search=el('input');
   search.type='search';search.placeholder='搜索域名、来源标题、责任域…';search.setAttribute('aria-label','搜索信源');search.value=sourceUiFilter.query;
   const names=new Map(v.groups.map(g=>[g.id,g.title])),catalogGroup=opsSelect('信源责任域',[['','全部责任域'],...v.groups.map(g=>[g.id,g.title])]),catalogStatus=opsSelect('访问状态',[['','全部访问状态'],['fresh','近7天已访问'],['due','超过7天'],['unseen','未见访问记录'],['reviewed','有准入审计']]);
@@ -1144,7 +1260,7 @@ function sourcesPage(p){
       return row},{size:15,empty:'没有符合条件的信源。'});
   }
   search.oninput=drawCatalog;catalogGroup.onchange=drawCatalog;catalogStatus.onchange=drawCatalog;drawCatalog();
-  p.append(catalog);
+  sections.catalog.append(catalog);
   const [grid,queueColumn,logColumn]=opsGrid(),queue=opsCard('信源审核队列'),queueFilter=opsSelect('审核状态',[['held','待核实'],['rejected','未准入'],['admitted','准入记录待同步'],['','全部']]),queueRows=el('div');
   queueFilter.value=sourceUiFilter.auditStatus;queue.append(el('p','只显示已登记在正式信源审计中的候选；尚未登记的线索请查看 GitHub 待办。','tiny'),queueFilter,queueRows);
   function drawQueue(){sourceUiFilter.auditStatus=queueFilter.value;queueRows.replaceChildren();const rows=v.candidates.filter(c=>!queueFilter.value||c.status===queueFilter.value);pagedList(queueRows,rows,c=>{const x=el('div',undefined,'ops-row');x.append(el('h4',c.domain),el('p',(names.get(c.group)||c.group)+' · '+(c.checked_date||c.date),'tiny'),el('p',c.verification||'暂无审核说明'),el('p',c.next_check?'下一步：'+c.next_check:'准入记录与当前雷达需进一步核对','tiny'),opsLink('查看原始审核',repoUrl+'/blob/main/'+c.path));return x},{size:8,empty:'已读审计中没有该状态的信源。'})}
@@ -1152,8 +1268,8 @@ function sourcesPage(p){
   const logs=opsCard('最近审计记录');
   const records=[...sourceCatalog.runs.map(x=>({...x,type:'发现/回溯'})),...sourceCatalog.audits.map(x=>({...x,type:'信源审核'}))].sort((a,b)=>String(b.data.date).localeCompare(String(a.data.date))||b.path.localeCompare(a.path));
   pagedList(logs,records,r=>{const x=el('div',undefined,'ops-row');x.append(el('h4',r.path.split('/').pop().replace(/\.json$/,'')),el('p',r.type+' · '+r.data.date+' · '+(r.type==='信源审核'?(r.data.candidates||[]).length+' 个候选':(r.data.queries||[]).length+' 次查询、'+(r.data.candidates||[]).length+' 个线索'),'tiny'),opsLink('查看审计',repoUrl+'/blob/main/'+r.path));return x},{size:8,empty:'尚无已读取的审计记录。'});
-  logColumn.append(logs);p.append(grid);
-  const rules=opsCard('准入与管理规则');rules.append(el('p','本页面为只读管理与审核入口。新增、迁移及拒绝通过原有 Source Admission 保护流程；打开此页不执行 Agent、不修改雷达或知识库。'),opsLink('查看雷达原始数据','discovery/radar.json'),opsLink('审核流程',repoUrl+'/blob/main/SOURCE_RADAR.md'),opsLink('发现及历史审计',repoUrl+'/tree/main/discovery/runs'));p.append(rules);
+  logColumn.append(logs);sections.admission.append(grid);
+  const rules=opsCard('准入与管理规则');rules.append(el('p','本页面为只读管理与审核入口。新增、迁移及拒绝通过原有 Source Admission 保护流程；打开此页不执行 Agent、不修改雷达或知识库。'),opsLink('查看雷达原始数据','discovery/radar.json'),opsLink('审核流程',repoUrl+'/blob/main/SOURCE_RADAR.md'),opsLink('发现及历史审计',repoUrl+'/tree/main/discovery/runs'));rules.append(opsLink('信源审核记录',repoUrl+'/tree/main/discovery/sources'),opsLink('待办与反馈',repoUrl+'/issues'));sections.admission.append(rules);
 }
 
 function renderOperations(hash){const p=$('operationsView');p.replaceChildren();if(hash==='#growth')growthPage(p);else if(hash==='#reviews')reviewsPage(p);else if(hash==='#synthesis')synthesisPage(p);else if(hash==='#ontology')ontologyPage(p);else if(hash==='#sources')sourcesPage(p);else agentsPage(p)}

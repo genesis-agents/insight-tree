@@ -12,6 +12,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Enforce exclusive protected-main write admission
+        if: github.ref_name != 'main' && !startsWith(github.ref_name, 'control/')
+        run: python3 scripts/write_lease.py check --ref "$GITHUB_REF_NAME"
       - name: Validate evidence identity, entity registry and generated tree
         run: |
           python3 scripts/test_dedup.py
@@ -21,6 +24,7 @@ jobs:
           python3 scripts/test_synthesis_guard.py
           python3 scripts/test_discovery_guard.py
           python3 scripts/test_source_guard.py
+          python3 scripts/test_write_lease.py
           python3 scripts/test_scheduler_state.py
           python3 scripts/test_source_daily.py
           python3 -m unittest discover -s scripts -p test_ui_scaling.py
