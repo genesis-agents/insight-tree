@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-trends-approve",
+    "branch": "trends/approve-2026-12-25",
+    "base_sha": "91c1c5c084be10f35833204d6897b31b914ed1ee",
+    "acquired_at": "2026-12-26T05:00:40.144460+00:00"
+  },
   "last_release": {
     "owner": "claude-trends-cand",
     "branch": "trends/candidates-2026-12-25-b",
