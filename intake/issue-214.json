@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "issue": 214,
+  "base_sha": "ff7313b98ac068ceda0955346efee640f3f76b7e",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-0a52ba949465d704a45a60b0",
+      "event_key": "vllm-release-0-36-0-20261225",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-c44bd06533fb5bacb728c4f1",
+          "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+          "score": 0.393,
+          "title_similarity": 0.382,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105"
+        },
+        {
+          "id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "score": 0.37,
+          "title_similarity": 0.31,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-v1-ga-20260312"
+        }
+      ],
+      "resolved_entities": [
+        "org-nvidia",
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-448afa0de3b15b69129e8bbe",
+      "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "duplicate entity candidate or mention not a candidate alias"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-5abba90b18557cab50ea147f",
+      "event_key": "ruapps-o-ru-rf-edge-intelligence-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-6ae6315ef818c054"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "candidate relation domain/range mismatch"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-175f8ca8a40ec601746d2909",
+      "event_key": "terraflow-ai-infrastructure-center-excellence-20261208",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-8404fc9e9c942bd9d79bc14d",
+      "event_key": "pqc-tls13-authentication-overhead-localization-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "reason": "submitted entity hint not independently resolved from context"
+        },
+        {
+          "id": "tech-96dffd307f7b4bcc",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    }
+  ]
+}

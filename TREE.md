@@ -24,6 +24,7 @@
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
         - [Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案](nodes/e-57e1be1d2632667eb37ac04b.md) · 已核实
+        - [TerraFlow Energy 联合 Dell、NVIDIA、WWT 与 DG Matrix 规划 AI 基础设施卓越中心：250 MWh 钒液流电池配固态变压器](nodes/e-175f8ca8a40ec601746d2909.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
