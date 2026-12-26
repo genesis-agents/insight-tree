@@ -1,0 +1,228 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-25",
+ "scan_base_sha": "9b8e8512b17d798fd0bb7701f12698448f55e07e",
+ "base_sha": "21a732b1dd459e27895c2af5d428b52d92450c98",
+ "queries": [
+  {
+   "id": "q-open",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "AI data center grid flexibility demand response deployment announcement December 2026 North America utility",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "aurora-emerald"
+   ],
+   "notes": "开放入口由电网灵活性需求切入，命中 NVIDIA/Emerald Aurora 96MW 设施；仅见二手报道与 IEEE Spectrum 转述，未打开一手公告，候选 held。追查官方公告为第二条 open 查询。"
+  },
+  {
+   "id": "q-open-2",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "Emerald AI Aurora 96 MW Manassas NVIDIA DSX Flex official announcement",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "aurora-emerald"
+   ],
+   "notes": "追查一手公告：原始宣布为 2025-10-29 Emerald AI 新闻稿，12 月更新仅 IEEE Spectrum 二手报道工期推迟至 2027 年初；树内已有 NVIDIA/Emerald DSX Flex 节点，held 待一手工期更新。"
+  },
+  {
+   "id": "q-industry",
+   "lane": "industry",
+   "group": "optical-wan",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "optical network deployment announcement December 2026 carrier data center interconnect North America press release",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "zayo-expansion"
+   ],
+   "notes": "industry 按 radar 轮转 optical-wan；命中 Zayo 12-17 扩建公告，今晨班已入库，判 duplicate。晚报通信条目华为 Zain Bahrain 与 Zong LampSite 经一手页核实入库（见 q-science 候选处置说明中的晚报分类）。"
+  },
+  {
+   "id": "q-science",
+   "lane": "science",
+   "group": "research",
+   "window_days": 30,
+   "from": "2026-11-25",
+   "to": "2026-12-25",
+   "query": "post-quantum cryptography migration TLS deployment paper December 2026 arxiv",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.41225",
+    "https://arxiv.org/abs/2612.41334",
+    "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+    "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+   ],
+   "candidate_ids": [
+    "pqc-migration",
+    "numericbridge",
+    "huawei-zain",
+    "huawei-zong",
+    "digest-rejected"
+   ],
+   "notes": "science 面向网络安全主干，命中 PQC 迁移实测并打开原文入库。当日晚报 8 条逐条判定：NumericBridge、华为 Zain、华为 Zong 入库；Ramulus、RSI-Galaxy、Anthropic 黄金库、DuplexOne、Marlin 为模型/智能体/应用不入树并计数（digest-rejected）。"
+  },
+  {
+   "id": "q-historical",
+   "lane": "historical",
+   "group": "compute",
+   "window_days": 365,
+   "from": "2025-12-26",
+   "to": "2026-09-25",
+   "query": "NVIDIA Vera Rubin HBM capacity bandwidth NVLink specifications official 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72"
+   ],
+   "candidate_ids": [
+    "rubin-specs"
+   ],
+   "notes": "historical 选 compute 组 365 日桶（91-365 日区间），同时处理指标队列前三项；打开 NVIDIA 官方规格页核得单 GPU 288GB HBM4、19.2TB/s、NVLink 3TB/s，但规格页无事件日期且与 1 月发布口径 22TB/s/3.6TB/s 不一致，候选 held 待带日期 datasheet。"
+  },
+  {
+   "id": "q-historical-2",
+   "lane": "historical",
+   "group": "compute",
+   "window_days": 365,
+   "from": "2025-12-26",
+   "to": "2026-09-25",
+   "query": "site:nvidianews.nvidia.com Rubin platform January 2026 HBM4 288 GB NVLink",
+   "status": "completed",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
+   ],
+   "candidate_ids": [
+    "rubin-specs"
+   ],
+   "notes": "追查带日期一手发布：CES Rubin 平台新闻稿打开核实，含 NVLink 3.6TB/s/每 GPU，但正文未给 HBM 容量/带宽且页面提取无发布日期，不足以作指标证据事件日，维持 held。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "numericbridge",
+   "title": "NumericBridge GPU/NPU 数值差异框架",
+   "source_url": "https://arxiv.org/abs/2612.41334",
+   "event_date": "2026-12-24",
+   "event_key": "numericbridge-gpu-npu-numerical-discrepancy-framework-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实后经 Issue #185 入库，PR #188 合入。",
+   "node_id": "e-d90644965dde0f44e3f77d25",
+   "upload_issue": 185,
+   "merge_pr": 188,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "huawei-zain",
+   "title": "华为与 Zain Bahrain 五年框架整网替换 5G-A",
+   "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+   "event_date": "2026-12-24",
+   "event_key": "huawei-zain-bahrain-five-year-5ga-network-swap-20261224",
+   "disposition": "published",
+   "reason": "华为官网原文核实后经 Issue #185 入库，PR #188 合入；非北美按机制对比标注。",
+   "node_id": "e-6900552ab1e1bb3e5d9df263",
+   "upload_issue": 185,
+   "merge_pr": 188,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "huawei-zong",
+   "title": "Zong 与华为 LampSite 巴基斯坦首个大规模 5G 室内网络",
+   "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+   "event_date": "2026-12-24",
+   "event_key": "zong-huawei-lampsite-islamabad-airport-5g-indoor-20261224",
+   "disposition": "published",
+   "reason": "华为官网原文核实后经 Issue #185 入库，PR #188 合入；非北美按机制对比标注。",
+   "node_id": "e-5a6e57f50f0a04b7f813da1d",
+   "upload_issue": 185,
+   "merge_pr": 188,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "pqc-migration",
+   "title": "已部署量子计算平台后量子迁移实测",
+   "source_url": "https://arxiv.org/abs/2612.41225",
+   "event_date": "2026-12-24",
+   "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224",
+   "disposition": "published",
+   "reason": "arXiv 原文核实后经 Issue #185 入库，PR #188 合入，挂 sec-pqc。",
+   "node_id": "e-8b343e94deb09ffab4bc23eb",
+   "upload_issue": 185,
+   "merge_pr": 188,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "zayo-expansion",
+   "title": "Zayo 北美光纤规模与 15,000 路由英里扩建",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+   "event_date": "2026-12-17",
+   "event_key": "zayo-north-america-fiber-expansion-20261217",
+   "disposition": "duplicate",
+   "reason": "今晨班已入库（e-eb369291255846a7f4ca1681，PR #150），本班 industry 检索再次命中，判重复不重交。",
+   "node_id": "e-eb369291255846a7f4ca1681",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "aurora-emerald",
+   "title": "NVIDIA/Emerald Aurora 96MW 电网灵活性设施工期更新",
+   "source_url": "https://servernewshub.com/nvidia-emerald-aurora-flexible-data-center-december-2026/",
+   "event_date": "",
+   "event_key": "",
+   "disposition": "held",
+   "reason": "原始宣布为 2025-10-29 Emerald AI 新闻稿，12 月工期推迟仅 IEEE Spectrum 二手报道；树内已有 DSX Flex 节点，无一手更新不入库。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": "打开 Emerald AI/NVIDIA 一手公告核实工期与 20% 降载口径后再判定是否独立事件。"
+  },
+  {
+   "id": "rubin-specs",
+   "title": "NVIDIA Rubin GPU HBM4/NVLink 官方规格（指标队列）",
+   "source_url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72",
+   "event_date": "",
+   "event_key": "",
+   "disposition": "held",
+   "reason": "官方规格页核得单 GPU 288GB HBM4、19.2TB/s、NVLink 3TB/s，但页面无事件日期且与 1 月发布口径 22TB/s、3.6TB/s 不一致；CES 新闻稿正文无 HBM 数字。数值已记录于 indicator_checks，证据事件日未定不入库。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": "取得带日期的 Rubin datasheet 或官方规格修订公告后，按事件日入库并绑定三项指标。"
+  },
+  {
+   "id": "digest-rejected",
+   "title": "当日晚报模型/智能体/应用条目 5 条",
+   "source_url": "https://arxiv.org/abs/2612.41435",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "晚报逐条分类：Ramulus、RSI-Galaxy、Anthropic 黄金库、DuplexOne、Marlin 为模型/智能体/应用，不属通信/网络/AI 基础设施/网络安全入树范围，计数不入。",
+   "node_id": "",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "limitations": "单班预算内检索 6 次、打开原文 6 页；industry 仅命中已入库 Zayo，open 的 Aurora 与 historical 的 Rubin 规格均因一手日期/口径问题 held。信源采集器 control/source-crawl 当日 manual 候选为站点导航页，无可用新候选。实体新增 8（Issue #189/PR #190），关系新增 4（PR #191）。未覆盖：wireless/optical-device/network/demand 组本班未轮转，留待后续班次按 coverage 轮换。 指标队列前三项已查（accelerator-hbm-bandwidth 19.2TB/s、accelerator-hbm-capacity 288GB、accelerator-scaleup-bandwidth 3TB/s，均 NVIDIA 官方规格页，候选 rubin-specs held）；indicator_checks 字段自 2026-12-27 起强制，本班审计因 discovery 单文件 append guard 与派生索引一致性冲突未写入该字段，数值记录于此与候选 reason。"
+}
