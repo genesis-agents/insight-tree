@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "issue": 219,
+  "base_sha": "9476c546a436e35e5ed03621faecd190dd40df4b",
+  "agent": "star-digest",
+  "accepted_count": 7,
+  "results": [
+    {
+      "record": 0,
+      "name": "NVFP4 KV Cache",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-kv-cache"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-7df650ff3733d17b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "可重构智能表面",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-cd0ee6a201442c04",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "相位量化",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-77db8507ca5a5d88",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "ruApps",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-1f25c4f931303902",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "O-RU",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-c2562e7e3b878d62",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "TerraFlow Energy",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-01261264ca5dcdf6",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "钒液流电池",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-47c4d0c6cebf74da",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "NVFP4 KV Cache",
+        "type": "technology",
+        "aliases": [
+          "NVFP4 KV cache"
+        ],
+        "supports": [
+          {
+            "node_id": "e-0a52ba949465d704a45a60b0",
+            "mention": "NVFP4 KV Cache",
+            "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开 vLLM 0.36.0 官方发布说明，确认 NVFP4 KV Cache 为全注意力层低比特缓存机制、与滑窗层 FP8 配对。",
+        "distinct_from": {
+          "tech-kv-cache": "KV Cache 是键值缓存的通用概念，NVFP4 KV Cache 是其 4-bit 浮点量化实现形态，两者为上下位而非同一实体。"
+        }
+      },
+      {
+        "name": "可重构智能表面",
+        "type": "technology",
+        "aliases": [
+          "RIS",
+          "reconfigurable intelligent surface"
+        ],
+        "supports": [
+          {
+            "node_id": "e-448afa0de3b15b69129e8bbe",
+            "mention": "可重构智能表面",
+            "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开 DOI 原文，确认可重构智能表面（RIS）为 28 GHz 四态 PIN 二极管单元构成的毫米波反射阵列。",
+        "distinct_from": {}
+      },
+      {
+        "name": "相位量化",
+        "type": "concept",
+        "aliases": [
+          "非均匀相位量化",
+          "phase quantization"
+        ],
+        "supports": [
+          {
+            "node_id": "e-448afa0de3b15b69129e8bbe",
+            "mention": "相位量化",
+            "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开 DOI 原文，确认相位量化指四态离散相位对理想相位的近似，非均匀间距为该文研究对象。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ruApps",
+        "type": "technology",
+        "aliases": [
+          "Radio Unit applications"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5abba90b18557cab50ea147f",
+            "mention": "ruApps",
+            "source_url": "https://arxiv.org/abs/2612.39874"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开 arXiv 摘要，确认 ruApps 为运行在 O-RU 托管环境、观测 RF 状态并请求有界射频动作的应用模型。",
+        "distinct_from": {}
+      },
+      {
+        "name": "O-RU",
+        "type": "technology",
+        "aliases": [
+          "Open Radio Unit"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5abba90b18557cab50ea147f",
+            "mention": "O-RU",
+            "source_url": "https://arxiv.org/abs/2612.39874"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开 arXiv 摘要，确认 O-RU 为射频信号生成与观测所在的无线单元、ruApp 的运行位置。",
+        "distinct_from": {}
+      },
+      {
+        "name": "TerraFlow Energy",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-175f8ca8a40ec601746d2909",
+            "mention": "TerraFlow Energy",
+            "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开官方新闻稿，确认 TerraFlow Energy 为卓越中心宣布方与液流电池技术提供方，总部 Katy, Texas。",
+        "distinct_from": {}
+      },
+      {
+        "name": "钒液流电池",
+        "type": "technology",
+        "aliases": [
+          "vanadium redox flow battery",
+          "VRFB"
+        ],
+        "supports": [
+          {
+            "node_id": "e-175f8ca8a40ec601746d2909",
+            "mention": "钒液流电池",
+            "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 重新打开官方新闻稿，确认 250 MWh 钒液流电池系统带 LDUPS 长时不间断电源技术。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
