@@ -1,6 +1,6 @@
 ---
 id: "e-o-cpo-senko-jpt-20261221"
-parent: "o-cpo"
+parent: "o-cpo-volume"
 kind: "evidence"
 title: "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测"
 status: "已核实"

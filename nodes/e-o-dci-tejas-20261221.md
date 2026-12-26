@@ -1,6 +1,6 @@
 ---
 id: "e-o-dci-tejas-20261221"
-parent: "o-dci"
+parent: "o-dci-100t"
 kind: "evidence"
 title: "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路"
 status: "已核实"
