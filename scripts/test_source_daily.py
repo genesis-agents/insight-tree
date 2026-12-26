@@ -82,4 +82,11 @@ class LateCron(unittest.TestCase):
         t=lambda h,m=0:datetime(2026,12,25,h,m,tzinfo=TZ)
         self.assertIsNone(due_slot(t(6,59)))
         self.assertEqual([due_slot(t(7,44)),due_slot(t(12,44)),due_slot(t(17,52)),due_slot(t(23,10))],["07:00","10:00","16:00","16:00"])
+class ManualRun(unittest.TestCase):
+    def test_manual_slot_once_per_day_within_daily_cap(self):
+        from source_daily import admit, initial, Hold
+        domains=["a.org","b.org","c.org"]
+        s=initial();admit(s,domains,"2026-12-26","manual","m1");s["lease"]=None
+        with self.assertRaises(Hold):admit(s,domains,"2026-12-26","manual","m2")
+        self.assertEqual(s["day"]["slots"],["manual"])
 if __name__=="__main__":unittest.main()
