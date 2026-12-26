@@ -49,7 +49,9 @@ def domains_from_radar(radar):
 
 def admit(state,domains,day,slot,owner,pilot=False):
     if state["halted"] or state["lease"] is not None: raise Hold("halted or occupied")
-    if not pilot and (slot not in [f"{h:02d}:00" for h in HOURS]): raise Hold("not a scheduled slot")
+    # "manual" is an operator-triggered run (workflow_dispatch): recorded under its own name,
+    # at most once per day, and it uses one of the same four daily slots and budget.
+    if not pilot and slot!="manual" and (slot not in [f"{h:02d}:00" for h in HOURS]): raise Hold("not a scheduled slot")
     if not state["day"] or state["day"]["date"]!=day:
         state["day"]={"date":day,"targets":domains,"attempts":{},"slots":[],"reserved":0}
     d=state["day"]
@@ -260,7 +262,7 @@ def git_persist(root,state,queue_path,queue):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--radar",required=True);p.add_argument("--state-dir",required=True)
-    p.add_argument("--pilot");args=p.parse_args()
+    p.add_argument("--pilot");p.add_argument("--manual",action="store_true");args=p.parse_args()
     radar=domains_from_radar(json.loads(Path(args.radar).read_text()));root=Path(args.state_dir)
     now=datetime.now(TZ);day=now.date().isoformat();slot=due_slot(now)
     if args.pilot:
@@ -271,6 +273,7 @@ def main():
         print(json.dumps({"pilot":domain,"round":s["rounds"][-1],"attempt":s["day"]["attempts"].get(domain)},ensure_ascii=False))
         if s["halted"] or s["rounds"][-1]["attempted"]!=1 or s["day"]["attempts"][domain]["status"] not in ("accessed","unchanged"):raise SystemExit(1)
         return
+    if args.manual:slot="manual"
     if slot is None:print("before the first Toronto source collection slot; no source HTTP");return
     state=json.loads((root/"collector-state.json").read_text())
     # Freeze the day's target set; new admitted domains enter the next day.
