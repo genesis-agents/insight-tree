@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-synthesis-hype-baseline",
+    "branch": "synthesis/hype-baseline-2026-12-23",
+    "base_sha": "8082ae1a3211c758724a5cb292006f62560e0f5e",
+    "acquired_at": "2026-12-26T04:26:40.802043+00:00"
+  },
   "last_release": {
     "owner": "claude-ui-hype-labels",
     "branch": "ui/hype-labels",
