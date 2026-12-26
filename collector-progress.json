@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 113,
+    "requests": 125,
     "cap": 171,
-    "cursor": "huawei.com"
+    "cursor": "ietf.org"
   },
   "day": {
     "date": "2026-12-26",
@@ -930,6 +930,33 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 3
+      },
+      "huggingface.co": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ibm.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "iea.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "ieee.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 202",
+        "requests": 2
+      },
+      "ietf.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -966,5 +993,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:06:19.701152Z"
+  "updated_at": "2026-12-26T21:07:21.397934Z"
 }
