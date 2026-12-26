@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 0,
+    "requests": 13,
     "cap": 171,
-    "cursor": "cyrusone.com"
+    "cursor": "deepspeed.ai"
   },
   "day": {
     "date": "2026-12-26",
@@ -649,6 +649,36 @@
         "status": "blocked",
         "reason": "content HTTP 403",
         "requests": 2
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "d-matrix.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "databricks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "deepspeed.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -685,5 +715,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T20:56:26.525111Z"
+  "updated_at": "2026-12-26T20:57:29.558588Z"
 }
