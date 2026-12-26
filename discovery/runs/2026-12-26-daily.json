@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "agent": "daily-research",
+  "cadence": "daily",
+  "date": "2026-12-26",
+  "scan_base_sha": "64163adecf60b8272a90698bdb279525d4294f5c",
+  "base_sha": "a4826ffd6dd23b181d1c3699ca4b3731a3b269ee",
+  "queries": [
+    {
+      "id": "mkt-wireless-d2d",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "satellite direct-to-device delay OR acquisition OR FCC December 2026; docs.fcc.gov Globalstar Amazon Kuiper transfer of control",
+      "status": "completed",
+      "opened_urls": [
+        "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt"
+      ],
+      "candidate_ids": [
+        "amzn-gsat"
+      ],
+      "notes": "命中 Amazon–Globalstar 执照转让命令；SpaceX DA 26-1078 已在库，FCC 26-71 为规则提案不是市场事实。"
+    },
+    {
+      "id": "mkt-wireless-exits",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "Open RAN OR private 5G vendor layoffs OR restructuring OR exits business November 2026",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [],
+      "notes": "结果多为 2022–2025 旧事或已入库的 Nokia 专网出售，无新事实。"
+    },
+    {
+      "id": "mkt-wireless-equatys",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "Lynk Global OR Skylo OR Viasat direct-to-device announcement November 2026; Equatys Space42 joint venture 160 satellites",
+      "status": "partial",
+      "opened_urls": [
+        "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+      ],
+      "candidate_ids": [
+        "equatys"
+      ],
+      "notes": "Viasat 投资者页面 403，只有媒体线索，候选暂缓。"
+    },
+    {
+      "id": "mkt-optical",
+      "lane": "market",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "co-packaged optics order OR acquisition OR backlog December 2026; Ciena fiscal fourth quarter 2026 results",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+      ],
+      "candidate_ids": [
+        "ciena-q4"
+      ],
+      "notes": "CPO 方向只有已入库的 Lumentum 与分析文章；Ciena 财报为新事实。"
+    },
+    {
+      "id": "mkt-network-ai-eth",
+      "lane": "market",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "AI networking Ethernet switch revenue quarter results December 2026; Credo fiscal second quarter 2027 results",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+        "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
+      ],
+      "candidate_ids": [
+        "arista-q3",
+        "credo-q2"
+      ],
+      "notes": "市场总量数字只见于二手报道，未采用。"
+    },
+    {
+      "id": "mkt-network-startups",
+      "lane": "market",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "DPU OR SmartNIC OR scale-up switch startup acquired OR raises funding November 2026",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [],
+      "notes": "窗口内无一手来源的新事件。"
+    },
+    {
+      "id": "mkt-security",
+      "lane": "market",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "post-quantum OR zero trust security startup acquisition announced December 2026; IonQ to acquire Elisity",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526419609/ionq-ex99_1.htm"
+      ],
+      "candidate_ids": [
+        "ionq-elisity"
+      ],
+      "notes": "安全方向按 network 组记录；IonQ 交割状态的线索未打开原文，未记录。"
+    },
+    {
+      "id": "exp-scaleup",
+      "lane": "market",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "UALink switch silicon sampling customers December 2026; Astera Labs third quarter 2026 results; Ethernet scale-up switch ESUN volume",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+        "https://www.delloro.com/newsroom/ai-back-end-ethernet-sales-3q-2026/"
+      ],
+      "candidate_ids": [
+        "astera-q3"
+      ],
+      "notes": "期望核查 prop:n-scaleup-eth；Dell'Oro 为分析机构线索，不作证据。"
+    },
+    {
+      "id": "exp-airan",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "operator vRAN AI-RAN commercial sites December 2026; Verizon Samsung vRAN Xeon 6 commercial sites; Ericsson AI RAN commercial sites",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+        "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/"
+      ],
+      "candidate_ids": [
+        "ericsson-airan",
+        "vz-samsung"
+      ],
+      "notes": "期望核查 prop:w-ai-ran-cpu 与 GPU 软件 PHY 缺口。"
+    },
+    {
+      "id": "exp-cpo",
+      "lane": "market",
+      "group": "optical-device",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "co-packaged optics volume shipments December 2026 Spectrum-X Photonics Quantum-X; Coherent fiscal first quarter 2027 CPO",
+      "status": "partial",
+      "opened_urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+        "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+      ],
+      "candidate_ids": [
+        "coherent-photonlink"
+      ],
+      "notes": "期望核查 prop:o-cpo-volume：NVIDIA 财报无 CPO 表述，Coherent 只有电话会转述，无新一手事实。"
+    },
+    {
+      "id": "exp-kvdn",
+      "lane": "market",
+      "group": "compute",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "KV cache offload storage product launch November 2026; Hammerspace Data System KV cache; Supermicro KV cache solution IBM NVIDIA",
+      "status": "completed",
+      "opened_urls": [
+        "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+        "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia"
+      ],
+      "candidate_ids": [
+        "hammerspace",
+        "supermicro-kv"
+      ],
+      "notes": "期望核查 KVDN 缺口；Tensormesh 融资线索原文不可达。"
+    },
+    {
+      "id": "exp-cbrs",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-12-26",
+      "query": "FCC CBRS order 2026 power levels 3.55 GHz; GN Docket 17-258 2026 order",
+      "status": "completed",
+      "opened_urls": [
+        "https://docs.fcc.gov/public/attachments/DA-26-945A1.txt"
+      ],
+      "candidate_ids": [],
+      "notes": "期望核查 CBRS 缺口：仅见 2026-09-08 的豁免令（窗口外、与功率无关），无新事实。"
+    },
+    {
+      "id": "open-power",
+      "lane": "open",
+      "group": "facility",
+      "window_days": 30,
+      "from": "2026-11-26",
+      "to": "2026-12-26",
+      "query": "how are AI data centers getting power faster December 2026 utility large load tariff approved commission",
+      "status": "partial",
+      "opened_urls": [
+        "https://puc.colorado.gov/news"
+      ],
+      "candidate_ids": [
+        "co-puc"
+      ],
+      "notes": "由“供电如何加速”宽问题进入，命中科罗拉多大负荷电价；官网 403，暂缓。另试 800 VDC、跨地域推理成本两个入口，窗口内无一手新事。"
+    },
+    {
+      "id": "industry-ercot",
+      "lane": "industry",
+      "group": "facility",
+      "window_days": 30,
+      "from": "2026-11-26",
+      "to": "2026-12-26",
+      "query": "ERCOT December 2026 large load data center report; EIA December 2026 STEO",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+        "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php"
+      ],
+      "candidate_ids": [
+        "ercot"
+      ],
+      "notes": "直接打开低覆盖信源 ercot.com 与 eia.gov；EIA 无数据中心专项数字，未提交。"
+    },
+    {
+      "id": "industry-ntia",
+      "lane": "industry",
+      "group": "wireless",
+      "window_days": 30,
+      "from": "2026-11-26",
+      "to": "2026-12-26",
+      "query": "NTIA December 2026 announcement spectrum 7 GHz; Ethernet Alliance December 2026; GSMA December 2026",
+      "status": "partial",
+      "opened_urls": [
+        "https://www.ntia.gov/sites/default/files/2026-12/7-ghz-fact-sheet.pdf",
+        "https://www.ntia.gov/sites/default/files/2026-12/7-ghz-study-report-executive-summary.pdf",
+        "https://ethernetalliance.org/news/press-releases/"
+      ],
+      "candidate_ids": [
+        "ntia-7ghz"
+      ],
+      "notes": "NTIA 文本已核对但缺精确日期；Ethernet Alliance 最新为 9 月 ECOC 演示，GSMA 最新为非北美论坛，均无新事。"
+    },
+    {
+      "id": "science-arxiv",
+      "lane": "science",
+      "group": "research",
+      "window_days": 30,
+      "from": "2026-11-26",
+      "to": "2026-12-26",
+      "query": "arXiv cs.NI / cs.DC recent: measured LLM inference network KV cache, GPU power telemetry, cross-region training",
+      "status": "completed",
+      "opened_urls": [
+        "https://arxiv.org/list/cs.NI/recent",
+        "https://arxiv.org/list/cs.DC/recent",
+        "https://arxiv.org/abs/2612.40458",
+        "https://arxiv.org/abs/2612.38030",
+        "https://arxiv.org/abs/2612.39967"
+      ],
+      "candidate_ids": [
+        "rivus",
+        "gpu-power",
+        "cost-wide"
+      ],
+      "notes": "光学方向（eess.SP）未找到带实测结果的新论文。"
+    },
+    {
+      "id": "historical-90",
+      "lane": "historical",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-09-27",
+      "to": "2026-11-25",
+      "query": "Arista third quarter 2026 results AI networking; Cisco first quarter fiscal 2027 results AI infrastructure hyperscale",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+        "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx"
+      ],
+      "candidate_ids": [
+        "arista-q3",
+        "cisco-q1"
+      ],
+      "notes": "31–90 日桶回溯；Arista 同时被市场路径命中，只记一条候选。"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "amzn-gsat",
+      "title": "FCC DA 26-1160 批准 Amazon 受让 Globalstar 执照",
+      "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+      "event_date": "2026-10-27",
+      "event_key": "fcc-da-26-1160-amazon-globalstar-transfer-20261027",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-e9236de18ed25c5e5b7946b1",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "ciena-q4",
+      "title": "Ciena FY26 Q4 财报",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "event_date": "2026-12-10",
+      "event_key": "ciena-fy2026-q4-results-20261210",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-e32808120d4db0d372a5feaa",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "arista-q3",
+      "title": "Arista Q3 2026 财报与 Etherlink SU-144",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "event_date": "2026-11-03",
+      "event_key": "arista-q3-2026-results-etherlink-su144-20261103",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-04b5d45af1e6fe6028b6ee13",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "credo-q2",
+      "title": "Credo FY27 Q2 财报",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+      "event_date": "2026-12-01",
+      "event_key": "credo-fy2027-q2-results-20261201",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-623b39b71cc769727be98a3b",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "ionq-elisity",
+      "title": "IonQ 收购 Elisity",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526419609/ionq-ex99_1.htm",
+      "event_date": "2026-10-12",
+      "event_key": "ionq-to-acquire-elisity-20261012",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-0647524e5e0bb6d4cc3dc817",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "ercot",
+      "title": "ERCOT 数据中心影响报告与 Batch Zero",
+      "source_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+      "event_date": "2026-12-10",
+      "event_key": "ercot-data-center-impact-batch-zero-report-20261210",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-44a3a7587444562d448ac4a7",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "rivus",
+      "title": "Rivus 远端 CPU KV 缓存",
+      "source_url": "https://arxiv.org/abs/2612.40458",
+      "event_date": "2026-12-24",
+      "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-fcba3834e3508050619769a9",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "gpu-power",
+      "title": "GPU 功率感知时间超分辨率",
+      "source_url": "https://arxiv.org/abs/2612.38030",
+      "event_date": "2026-12-22",
+      "event_key": "gpu-power-temporal-super-resolution-llm-inference-20261222",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-834785e0db04aa299dc339f8",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "cisco-q1",
+      "title": "Cisco FY27 Q1 财报",
+      "source_url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+      "event_date": "2026-11-12",
+      "event_key": "cisco-fy2027-q1-results-20261112",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-c2eabddef42b1a401de8bc44",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "astera-q3",
+      "title": "Astera Labs Q3 2026 财报与 Scorpio X 量产",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+      "event_date": "2026-11-03",
+      "event_key": "astera-labs-q3-2026-results-scorpio-x-volume-20261103",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-592b203ed43f7f2011bb1f6f",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "ericsson-airan",
+      "title": "Ericsson AI RAN 6 万站点",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "event_date": "2026-12-11",
+      "event_key": "ericsson-ai-ran-live-60000-sites-20261211",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-a4de66cea520476845100b4b",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "vz-samsung",
+      "title": "Verizon 与 Samsung Xeon 6 vRAN 商用站点",
+      "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+      "event_date": "2026-12-10",
+      "event_key": "verizon-samsung-xeon6-vran-commercial-sites-20261210",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-592ec3119273aa43b72c1122",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "hammerspace",
+      "title": "Hammerspace Data System KV 缓存存储",
+      "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+      "event_date": "2026-11-17",
+      "event_key": "hammerspace-data-system-kv-cache-tier0-20261117",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-bb4d7efd13eaab2b6cf6b50d",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "supermicro-kv",
+      "title": "Supermicro/IBM/NVIDIA KV 缓存方案",
+      "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+      "event_date": "2026-11-05",
+      "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105",
+      "disposition": "published",
+      "reason": "打开一手来源逐字核对日期、数字与原话后，经 Issue #210 入库，PR #211 合入。",
+      "node_id": "e-c44bd06533fb5bacb728c4f1",
+      "upload_issue": 210,
+      "merge_pr": 211,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "ntia-7ghz",
+      "title": "NTIA 7 GHz 研究报告：7125–7400 MHz 共 275 MHz 指定用于全功率商用授权",
+      "source_url": "https://www.ntia.gov/sites/default/files/2026-12/7-ghz-study-report-executive-summary.pdf",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "已下载两份 NTIA PDF 并本地提取文本，核对 275 MHz、7125–7400 MHz、全功率商用授权与入口时间原文；但 PDF 内没有发布日期，精确日期只见于媒体线索，入库要求精确事件日，暂不提交。",
+      "gap_issue": null,
+      "next_check": "查 NTIA 新闻稿或 FCC 同期 NPRM 原文确定发布日期后入库。"
+    },
+    {
+      "id": "equatys",
+      "title": "Space42 与 Viasat 正式成立 Equatys 卫星直连合资并授予至多 26 亿美元卫星合同",
+      "source_url": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "只有行业媒体线索，Viasat 投资者页面返回 403，未找到一手公告。",
+      "gap_issue": null,
+      "next_check": "查 Space42 或 Viasat 官网新闻稿、Viasat 8-K。"
+    },
+    {
+      "id": "co-puc",
+      "title": "科罗拉多 PUC 通过 Xcel 大负荷电价",
+      "source_url": "https://puc.colorado.gov/news",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "官网返回 403，书面决定尚未发布，仅有媒体与倡导组织线索。",
+      "gap_issue": null,
+      "next_check": "书面决定发布后打开 PUC 案卷 26AL-0137E 原文。"
+    },
+    {
+      "id": "cost-wide",
+      "title": "The Cost of Going Wide：跨地域 LLM 训练的减速与出口流量成本",
+      "source_url": "https://arxiv.org/abs/2612.39967",
+      "event_date": "2026-12-23",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "已打开摘要并核对数字，但结果为模型推算而非实测，暂不作为证据提交。",
+      "gap_issue": null,
+      "next_check": "决定是否以“模型推算”边界入库，或等待实测验证。"
+    },
+    {
+      "id": "coherent-photonlink",
+      "title": "Coherent PhotonLink 第二个锚定客户与 2027 年 3 月季度超 1 亿美元预期",
+      "source_url": "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "只见于搜索摘要中的电话会转述（未打开转述原页）；已打开的 Coherent 财报新闻稿转载中没有 CPO 表述。",
+      "gap_issue": null,
+      "next_check": "获取 Coherent 电话会文字稿或 8-K 原文后核对。"
+    }
+  ],
+  "expectation_checks": [
+    {
+      "item": "prop:n-scaleup-eth",
+      "outcome": "找到事实",
+      "opened_urls": [
+        "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm"
+      ],
+      "candidate_ids": [
+        "astera-q3",
+        "arista-q3"
+      ],
+      "note": "没有厂商公告专用 UALink 交换量产（支持命题前半）；Arista 发布以太网纵向扩展机架架构（支持）；但当前大规模量产的纵向扩展交换是 Astera 的专用 fabric 交换，Orion 明确为 PCIe 交换 fabric，对“以太网为主”构成部分反例。"
+    },
+    {
+      "item": "prop:w-ai-ran-cpu",
+      "outcome": "找到事实",
+      "opened_urls": [
+        "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+        "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions"
+      ],
+      "candidate_ids": [
+        "vz-samsung",
+        "ericsson-airan"
+      ],
+      "note": "Verizon 上线 CPU 原生 AI vRAN 商用站点但未给数量；Ericsson 称专用芯片 AI RAN 超过 6 万商用站点，是命题“CPU 还是 GPU”二分之外的第三条路线，需维护者判断是否修订命题。"
+    },
+    {
+      "item": "prop:o-cpo-volume",
+      "outcome": "无新事实",
+      "opened_urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+        "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+      ],
+      "candidate_ids": [],
+      "note": "NVIDIA Q3 FY27 财报与 Coherent Q1 FY27 财报原文均无 CPO 量产或收入表述；Coherent PhotonLink 只见于电话会转述，暂缓。"
+    },
+    {
+      "item": "gap:baseline-2026-12-23:major_topics:0",
+      "outcome": "找到事实",
+      "opened_urls": [
+        "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+        "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia"
+      ],
+      "candidate_ids": [
+        "hammerspace",
+        "supermicro-kv"
+      ],
+      "note": "KV 缓存分层出现带出货时间的商用存储产品与厂商联合方案，可作为 KVDN 期望定位依据（产品发布、尚无规模部署）。"
+    },
+    {
+      "item": "gap:baseline-2026-12-23:clues:1",
+      "outcome": "无新事实",
+      "opened_urls": [
+        "https://docs.fcc.gov/public/attachments/DA-26-945A1.txt"
+      ],
+      "candidate_ids": [],
+      "note": "2026-10 至 12 月未见 FCC CBRS 功率或拍卖相关命令；唯一打开的 CBRS 豁免令发布于 2026-09-08 且与功率无关。"
+    },
+    {
+      "item": "gap:weekly-2026-12-20:clues:0",
+      "outcome": "无新事实",
+      "opened_urls": [
+        "https://www.nokia.com/newsroom/nokia-accelerates-ai-ran-adoption-as-global-operators-embrace-ai-native-network-evolution-on-nvidia-platforms/"
+      ],
+      "candidate_ids": [],
+      "note": "窗口内未见 GPU 软件 PHY 的新商用部署或厂商退出；Nokia 的 AI-RAN 试验汇总发布于 2026-09-16，在窗口外。Ericsson 专用芯片 6 万站点是唯一相关的反向信号。"
+    }
+  ],
+  "limitations": "搜索结果只是有限样本，不代表全网召回。本轮首次按新机制运行：market 路径 12 条查询，覆盖无线、光、网络、安全（安全归在 network 组），窗口 90 天，并处理期望核查队列 6 项。窗口内没有发现新的“退出、推迟、裁员”类回落信号，不代表不存在。指标采集队列本轮未处理（2026-12-27 起强制）。Viasat、Colorado PUC、Nokia 官网对自动访问返回 403；NTIA 两份 PDF 没有印发布日期。部分页面（Wedbush 转载的 Business Wire 稿）为分发渠道转载，已核对来源行。"
+}

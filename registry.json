@@ -34631,26 +34631,6 @@
         "last_outcome": null
       },
       {
-        "id": "gap:baseline-2026-12-23:clues:1",
-        "kind": "期望定位缺口",
-        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:0",
-        "kind": "期望定位缺口",
-        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "gap:baseline-2026-12-23:major_topics:1",
         "kind": "期望定位缺口",
         "title": "通信 AI Scientist：自主搜索与真实实验闭环",
@@ -34691,16 +34671,6 @@
         "last_outcome": null
       },
       {
-        "id": "gap:weekly-2026-12-20:clues:0",
-        "kind": "期望定位缺口",
-        "title": "无线 GPU 软件 PHY 的可迁移性需要独立负载与场景验证",
-        "node": null,
-        "reason": "weekly-2026-12-20 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "gap:weekly-2026-12-20:clues:1",
         "kind": "期望定位缺口",
         "title": "可微光子设计需要把制造偏差纳入独立验证器",
@@ -34717,26 +34687,6 @@
         "node": null,
         "reason": "weekly-2026-12-20 中这一项还没有可放上期望曲线的公开事实",
         "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "prop:n-scaleup-eth",
-        "kind": "命题检验",
-        "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
-        "node": "n-scaleup-eth",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内无厂商公告专用 UALink 交换芯片量产出货并点名客户，且至少 2 家厂商发布或出货面向纵向扩展的以太网交换芯片。 推翻：期限内至少 1 家厂商公告专用 UALink 交换芯片量产出货，并点名客户或部署系统。",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "prop:o-cpo-volume",
-        "kind": "命题检验",
-        "title": "纵向扩展 NPO/CPO 在 2027 年底前进入量产出货",
-        "node": "o-cpo-volume",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内至少一家厂商公告纵向扩展 NPO 或 CPO 量产出货并点名客户或系统，或在财报中单列 NPO/CPO 收入。 推翻：期限内相关厂商仍只披露订单承诺、样片或预量产，没有量产出货或单列收入。",
         "last_checked": null,
         "last_outcome": null
       },
@@ -34781,14 +34731,64 @@
         "last_outcome": null
       },
       {
+        "id": "gap:baseline-2026-12-23:clues:1",
+        "kind": "期望定位缺口",
+        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:0",
+        "kind": "期望定位缺口",
+        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:weekly-2026-12-20:clues:0",
+        "kind": "期望定位缺口",
+        "title": "无线 GPU 软件 PHY 的可迁移性需要独立负载与场景验证",
+        "node": null,
+        "reason": "weekly-2026-12-20 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:n-scaleup-eth",
+        "kind": "命题检验",
+        "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
+        "node": "n-scaleup-eth",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内无厂商公告专用 UALink 交换芯片量产出货并点名客户，且至少 2 家厂商发布或出货面向纵向扩展的以太网交换芯片。 推翻：期限内至少 1 家厂商公告专用 UALink 交换芯片量产出货，并点名客户或部署系统。",
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "prop:o-cpo-volume",
+        "kind": "命题检验",
+        "title": "纵向扩展 NPO/CPO 在 2027 年底前进入量产出货",
+        "node": "o-cpo-volume",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内至少一家厂商公告纵向扩展 NPO 或 CPO 量产出货并点名客户或系统，或在财报中单列 NPO/CPO 收入。 推翻：期限内相关厂商仍只披露订单承诺、样片或预量产，没有量产出货或单列收入。",
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新事实"
+      },
+      {
         "id": "prop:w-ai-ran-cpu",
         "kind": "命题检验",
         "title": "AI-RAN 规模商用由 CPU 原生路线先实现",
         "node": "w-ai-ran-cpu",
         "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
         "look_for": "成立：期限内至少 1 家运营商公开 CPU 原生 AI vRAN 不少于 100 个站点或区域级商用部署，且没有运营商公开 GPU 型 AI-RAN 达到同等规模。 推翻：期限内有运营商公开 GPU 型 AI-RAN 不少于 100 个站点的商用部署，早于或同时于任何 CPU 原生方案的同等规模部署。",
-        "last_checked": null,
-        "last_outcome": null
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到事实"
       }
     ],
     "rules": {
