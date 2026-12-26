@@ -1,16 +1,11 @@
 {
   "version": 1,
-  "lease": {
+  "lease": null,
+  "last_release": {
     "owner": "claude-stage-curve",
     "branch": "ui/stage-curve-clean",
-    "base_sha": "9b8e8512b17d798fd0bb7701f12698448f55e07e",
-    "acquired_at": "2026-12-26T01:27:44.661066+00:00"
-  },
-  "last_release": {
-    "owner": "claude-live-reads",
-    "branch": "fix/live-ledger-reads",
     "merged": true,
-    "merge_commit": "9b8e8512b17d798fd0bb7701f12698448f55e07e",
-    "closed_at": "2026-12-26T01:20:13Z"
+    "merge_commit": "c7a20b3f201ea2d90c032fa72908023d813ec15a",
+    "closed_at": "2026-12-26T01:28:26Z"
   }
 }
