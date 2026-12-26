@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 93,
+    "requests": 103,
     "cap": 171,
-    "cursor": "consoleconnect.com"
+    "cursor": "crowncastle.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -609,6 +609,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "corning.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "credosemi.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "crowncastle.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -631,5 +660,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T17:00:54.437260Z"
+  "updated_at": "2026-12-26T17:01:50.350390Z"
 }
