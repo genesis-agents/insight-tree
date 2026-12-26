@@ -4282,6 +4282,141 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源项目官方发布说明（GitHub Release）",
+      "checked_date": "2026-12-26",
+      "event_key": "vllm-release-0-36-0-20261225",
+      "title": "vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache",
+      "parent": "ai-operator-compiler",
+      "event_date": "2026-12-25",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "summary": "vLLM 0.36.0 正式发布，含 1,055 次提交与 427 名贡献者。新版支持 Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper SM90 原生 FP8-KV Attention（FlashAttention 4）与全注意力 NVFP4 KV Cache，并提供 CUDA、ROCm、CPU 与 XPU 构建产物。",
+      "source_key": "url:https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "id": "e-0a52ba949465d704a45a60b0",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "vLLM",
+        "Qwen4 MoE",
+        "NVFP4 KV Cache",
+        "FP8-KV Attention",
+        "AMD ROCm",
+        "Intel XPU"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [
+        "org-nvidia",
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "提交数",
+          "value": "1,055 次提交",
+          "context": "v0.36.0 发布说明，427 名贡献者含 107 名新贡献者"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "发布页标题与正文明确 vLLM 为该开源推理项目的正式版本发布主体。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "发布说明明确 Qwen4 MoE 跨 NVIDIA 硬件线支持，NVIDIA 为既有规范机构。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "nvfp4kv",
+            "mention": "NVFP4 KV Cache",
+            "verification": "发布说明明确 NVFP4 KV Cache 用于全注意力层、与滑窗层 FP8 配对，是本版新增的缓存机制。",
+            "candidate": {
+              "name": "NVFP4 KV Cache",
+              "type": "technology",
+              "aliases": [
+                "NVFP4 KV cache"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "发布说明明确 NVFP4 KV Cache 为全注意力缓存机制，KV Cache 为既有规范概念。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "vllm",
+            "predicate": "implements",
+            "object": "nvfp4kv",
+            "statement": "vLLM 0.36.0 实现全注意力 NVFP4 KV Cache 并与滑窗层 FP8 配对。",
+            "boundary": "限 0.36.0 发布说明所述配置，未独立复现精度与性能。",
+            "verification": "发布说明 Attention、KV cache 与 speculative decoding 条目明确列出该实现。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Release Highlights 的 Attention 与 KV cache 条目",
+              "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-n-dynamo"
+        ],
+        "rationale": "近邻一为 Supermicro/IBM/NVIDIA 共享 KV 缓存存储方案（2026-11-05），近邻二为 NVIDIA Dynamo 相关叶；本条为 vLLM 0.36.0 软件版本发布（2026-12-25），主体、机制、来源与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 214,
+        "base_sha": "e5f41a8aea78ff120119f40e53f3ee4e817fdc73"
+      },
+      "path": "nodes/e-0a52ba949465d704a45a60b0.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "astera-orion-compute-agnostic-rack-20261012",
       "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
       "parent": "n-scaleup-eth",
@@ -6486,6 +6621,109 @@
       "entity_issues": []
     },
     {
+      "source_type": "期刊论文（Scientific Journal of University of Benghazi）",
+      "checked_date": "2026-12-26",
+      "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225",
+      "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
+      "parent": "w-air",
+      "event_date": "2026-12-25",
+      "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
+      "summary": "论文以 28 GHz 四态 PIN 二极管可重构智能表面（RIS）单元为例，实测相位状态为 −18°、19°、33° 与 145°，跨度 163° 且间距非均匀。最近邻量化下 RMS 误差由理想均匀模型的 26.0° 升至 45.9°；81 单元在两种 NLoS 几何下频谱效率分别为理想无损均匀量化参考的 36.85% 与 77.16%，绝对值 1.2740 与 7.7107 bps/Hz。",
+      "source_key": "url:https://doi.org/10.37376/sjuob.v39i2.8075",
+      "id": "e-448afa0de3b15b69129e8bbe",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "可重构智能表面",
+        "RIS 毫米波",
+        "相位量化",
+        "PIN 二极管",
+        "28 GHz"
+      ],
+      "related": [
+        "w-mimo"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "RMS 量化误差",
+          "value": "45.9°",
+          "context": "实用四态设计，理想均匀模型为 26.0°，最近邻量化分析"
+        },
+        {
+          "label": "81 单元频谱效率占比",
+          "value": "36.85% 与 77.16%",
+          "context": "相对理想无损均匀量化参考，两种 NLoS 几何仿真"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ris",
+            "mention": "可重构智能表面",
+            "verification": "摘要明确可重构智能表面（RIS）为 28 GHz 四态 PIN 二极管单元构成的毫米波反射阵列。",
+            "candidate": {
+              "name": "可重构智能表面",
+              "type": "technology",
+              "aliases": [
+                "RIS",
+                "reconfigurable intelligent surface"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "phaseq",
+            "mention": "相位量化",
+            "verification": "摘要明确相位量化指四态离散相位对连续理想相位的近似，其非均匀间距是本文研究对象。",
+            "candidate": {
+              "name": "相位量化",
+              "type": "concept",
+              "aliases": [
+                "非均匀相位量化",
+                "phase quantization"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ris",
+            "predicate": "implements",
+            "object": "phaseq",
+            "statement": "该 28 GHz RIS 单元实现 −18°/19°/33°/145° 的非均匀四态相位量化。",
+            "boundary": "限论文所述 PIN 二极管单元设计与仿真条件。",
+            "verification": "摘要明确给出四态相位值与 163° 跨度，证明该实现形态。",
+            "semantics": {
+              "subject_role": "hardware",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "摘要四态相位与 RMS 误差段落",
+              "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 214,
+        "base_sha": "e5f41a8aea78ff120119f40e53f3ee4e817fdc73"
+      },
+      "path": "nodes/e-448afa0de3b15b69129e8bbe.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-10",
       "checked_date": "2026-12-26",
       "parent": "ai-facility-energy",
@@ -7679,6 +7917,119 @@
           "type": "technology",
           "matched_aliases": [
             "LampSite"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "arXiv 预印本论文",
+      "checked_date": "2026-12-26",
+      "event_key": "ruapps-o-ru-rf-edge-intelligence-20261223",
+      "title": "ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出",
+      "parent": "w-arch",
+      "event_date": "2026-12-23",
+      "source_url": "https://arxiv.org/abs/2612.39874",
+      "summary": "论文把 Open Compute Project 提出的 Radio Unit applications（ruApps）发展为 O-RU 托管环境中的受治理应用模型：应用在射频单元本地观测 RF 状态、本地处理并请求有界射频动作，覆盖能效、RF 态势感知、校准、感知与 Massive MIMO 处理。数字预失真案例显示，导出 16-bit I/Q 过采样发射波形需每发射链 15.7 Gb/s，四路压缩下行流为 6.85 Gb/s。",
+      "source_key": "url:https://arxiv.org/abs/2612.39874",
+      "id": "e-5abba90b18557cab50ea147f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ruApps",
+        "O-RU",
+        "射频边缘智能",
+        "数字预失真",
+        "Massive MIMO"
+      ],
+      "related": [
+        "w-ai-ran"
+      ],
+      "entities": [
+        "tech-6ae6315ef818c054"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "I/Q 导出带宽",
+          "value": "15.7 Gb/s",
+          "context": "每发射链 16-bit I/Q 过采样波形，解析案例；四路压缩下行 6.85 Gb/s"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ruapps",
+            "mention": "ruApps",
+            "verification": "摘要明确 ruApps 为运行在 O-RU 托管环境、观测 RF 状态并请求有界射频动作的应用模型。",
+            "candidate": {
+              "name": "ruApps",
+              "type": "technology",
+              "aliases": [
+                "Radio Unit applications"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "oru",
+            "mention": "O-RU",
+            "verification": "摘要明确 O-RU 为射频信号生成与观测所在的无线单元，是 ruApp 的运行位置。",
+            "candidate": {
+              "name": "O-RU",
+              "type": "technology",
+              "aliases": [
+                "Open Radio Unit"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mmimo",
+            "mention": "Massive MIMO",
+            "verification": "摘要明确 Massive MIMO 处理为 ruApp 用例之一，为既有规范技术。",
+            "canonical_id": "tech-6ae6315ef818c054"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ruapps",
+            "predicate": "implements",
+            "object": "oru",
+            "statement": "ruApps 在 O-RU 托管环境中实现 RF 状态本地观测、处理与有界射频动作请求。",
+            "boundary": "限论文提出的参考架构与解析案例，非已采纳规范或商用部署。",
+            "verification": "摘要明确 ruApp 在 O-RU 托管环境执行并使用获批平台服务。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "research_prototype",
+              "source_locator": "arXiv 摘要应用模型定义句",
+              "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 214,
+        "base_sha": "e5f41a8aea78ff120119f40e53f3ee4e817fdc73"
+      },
+      "path": "nodes/e-5abba90b18557cab50ea147f.md",
+      "resolved_entities": [
+        {
+          "id": "tech-6ae6315ef818c054",
+          "name": "Massive MIMO",
+          "type": "technology",
+          "matched_aliases": [
+            "Massive MIMO"
           ]
         }
       ],
@@ -23257,10 +23608,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 67,
+        "pending": 70,
         "closed": 23,
-        "entity_candidates": 57,
-        "relation_candidates": 56,
+        "entity_candidates": 62,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -23468,6 +23819,48 @@
               "state": "ready",
               "subject_id": "org-b652e109ac0596b1",
               "object_id": "standard-3eb75c4cb7d84ed5"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-0a52ba949465d704a45a60b0",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "nvfp4kv",
+              "mention": "NVFP4 KV Cache",
+              "verification": "发布说明明确 NVFP4 KV Cache 用于全注意力层、与滑窗层 FP8 配对，是本版新增的缓存机制。",
+              "candidate": {
+                "name": "NVFP4 KV Cache",
+                "type": "technology",
+                "aliases": [
+                  "NVFP4 KV cache"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "vllm",
+              "predicate": "implements",
+              "object": "nvfp4kv",
+              "statement": "vLLM 0.36.0 实现全注意力 NVFP4 KV Cache 并与滑窗层 FP8 配对。",
+              "boundary": "限 0.36.0 发布说明所述配置，未独立复现精度与性能。",
+              "verification": "发布说明 Attention、KV cache 与 speculative decoding 条目明确列出该实现。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Release Highlights 的 Attention 与 KV cache 条目",
+                "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
+              },
+              "state": "entity_pending",
+              "subject_id": "project-ec8207a3dde607f7",
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -24025,6 +24418,64 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-448afa0de3b15b69129e8bbe",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ris",
+              "mention": "可重构智能表面",
+              "verification": "摘要明确可重构智能表面（RIS）为 28 GHz 四态 PIN 二极管单元构成的毫米波反射阵列。",
+              "candidate": {
+                "name": "可重构智能表面",
+                "type": "technology",
+                "aliases": [
+                  "RIS",
+                  "reconfigurable intelligent surface"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "phaseq",
+              "mention": "相位量化",
+              "verification": "摘要明确相位量化指四态离散相位对连续理想相位的近似，其非均匀间距是本文研究对象。",
+              "candidate": {
+                "name": "相位量化",
+                "type": "concept",
+                "aliases": [
+                  "非均匀相位量化",
+                  "phase quantization"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ris",
+              "predicate": "implements",
+              "object": "phaseq",
+              "statement": "该 28 GHz RIS 单元实现 −18°/19°/33°/145° 的非均匀四态相位量化。",
+              "boundary": "限论文所述 PIN 二极管单元设计与仿真条件。",
+              "verification": "摘要明确给出四态相位值与 163° 跨度，证明该实现形态。",
+              "semantics": {
+                "subject_role": "hardware",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "摘要四态相位与 RMS 误差段落",
+                "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-44a3a7587444562d448ac4a7",
           "state": "pending",
           "entities": [
@@ -24215,6 +24666,62 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-5abba90b18557cab50ea147f",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ruapps",
+              "mention": "ruApps",
+              "verification": "摘要明确 ruApps 为运行在 O-RU 托管环境、观测 RF 状态并请求有界射频动作的应用模型。",
+              "candidate": {
+                "name": "ruApps",
+                "type": "technology",
+                "aliases": [
+                  "Radio Unit applications"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "oru",
+              "mention": "O-RU",
+              "verification": "摘要明确 O-RU 为射频信号生成与观测所在的无线单元，是 ruApp 的运行位置。",
+              "candidate": {
+                "name": "O-RU",
+                "type": "technology",
+                "aliases": [
+                  "Open Radio Unit"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ruapps",
+              "predicate": "implements",
+              "object": "oru",
+              "statement": "ruApps 在 O-RU 托管环境中实现 RF 状态本地观测、处理与有界射频动作请求。",
+              "boundary": "限论文提出的参考架构与解析案例，非已采纳规范或商用部署。",
+              "verification": "摘要明确 ruApp 在 O-RU 托管环境执行并使用获批平台服务。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "research_prototype",
+                "source_locator": "arXiv 摘要应用模型定义句",
+                "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -25987,6 +26494,7 @@
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
+        "e-448afa0de3b15b69129e8bbe",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
@@ -26047,7 +26555,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 113,
+      "verified_evidence": 116,
       "evidence_with_relations": 35,
       "entities_with_relations": 82,
       "trends_with_related_evidence_pending_review": 35,
@@ -26549,8 +27057,18 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "related_verified_events": 8,
+        "related_verified_events": 9,
         "candidate_evidence": [
+          {
+            "id": "e-5abba90b18557cab50ea147f",
+            "title": "ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出",
+            "source_url": "https://arxiv.org/abs/2612.39874",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
           {
             "id": "e-3b766ca0beec4ed8ae84bbac",
             "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
@@ -26841,6 +27359,74 @@
             "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-mimo",
+        "title": "极致 MIMO 与连续覆盖",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-448afa0de3b15b69129e8bbe",
+            "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
+            "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
+            "source_type": "期刊论文（Scientific Journal of University of Benghazi）",
+            "event_date": "2026-12-25",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-6900552ab1e1bb3e5d9df263",
+            "title": "华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换",
+            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-5a6e57f50f0a04b7f813da1d",
+            "title": "华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d779c48c530416b328988429",
+            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
+            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+            "source_type": "厂商官方新闻稿（Ericsson）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
             "reasons": [
               "related"
             ]
@@ -27201,64 +27787,6 @@
             "event_date": "2026-10-20",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-mimo",
-        "title": "极致 MIMO 与连续覆盖",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-6900552ab1e1bb3e5d9df263",
-            "title": "华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换",
-            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-24",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-5a6e57f50f0a04b7f813da1d",
-            "title": "华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍",
-            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-24",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d779c48c530416b328988429",
-            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
-            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-85f3e7bc5ced21cf21b4c4b3",
-            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
-            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
-            "source_type": "厂商官方新闻稿（Ericsson）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -28446,6 +28974,18 @@
           "parent": "n-fabric"
         },
         {
+          "id": "evt-7ad66c7caf97dfa9d54e4c2ef066057f",
+          "event_key": "vllm-release-0-36-0-20261225",
+          "evidence_id": "e-0a52ba949465d704a45a60b0",
+          "title": "vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache",
+          "event_date": "2026-12-25",
+          "date_precision": "day",
+          "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "source_type": "开源项目官方发布说明（GitHub Release）",
+          "checked_date": "2026-12-26",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
           "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318",
           "evidence_id": "e-o-cpo-nvidia-20250318",
@@ -29082,6 +29622,18 @@
           "parent": "n-intel"
         },
         {
+          "id": "evt-e4ca13e71678f2219b607369156d14d5",
+          "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225",
+          "evidence_id": "e-448afa0de3b15b69129e8bbe",
+          "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
+          "event_date": "2026-12-25",
+          "date_precision": "day",
+          "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
+          "source_type": "期刊论文（Scientific Journal of University of Benghazi）",
+          "checked_date": "2026-12-26",
+          "parent": "w-air"
+        },
+        {
           "id": "evt-e64a67122ecd2f471dde80f1e41ba899",
           "event_key": "torchspec-disaggregated-speculative-decode-training-20261224",
           "evidence_id": "e-295b63f4e4db8e3dbd464b19",
@@ -29092,6 +29644,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-25",
           "parent": "ai-operator-compiler"
+        },
+        {
+          "id": "evt-e784c11bffc05f3a9c76b63b67e4fa4a",
+          "event_key": "ruapps-o-ru-rf-edge-intelligence-20261223",
+          "evidence_id": "e-5abba90b18557cab50ea147f",
+          "title": "ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.39874",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-26",
+          "parent": "w-arch"
         },
         {
           "id": "evt-ea2c9ad3e3ea3f449f272e35bc8bf6c4",
@@ -31138,6 +31702,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-753b868c1dc23d22cf1fc8d47c2fa3bc",
+          "kind": "semantic_enrichment",
+          "target_id": "e-0a52ba949465d704a45a60b0",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-78f6e5b7f678179b570f9398bf2288f1",
           "kind": "semantic_enrichment",
           "target_id": "e-07813a07f4ab38de7d0e085d",
@@ -31237,6 +31809,14 @@
           "id": "task-a3a0619910a40d7ff426d5a738cd4b7a",
           "kind": "semantic_enrichment",
           "target_id": "e-4ada081877438011cdbc4ee5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-a5b65554e6244a8b0d626990782ea69b",
+          "kind": "semantic_enrichment",
+          "target_id": "e-448afa0de3b15b69129e8bbe",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -31397,6 +31977,14 @@
           "id": "task-e97afdea6d569b28d61cfdb761571bf5",
           "kind": "semantic_enrichment",
           "target_id": "e-44a3a7587444562d448ac4a7",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-ecc1d22049be58fae8f98866a280b9c7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5abba90b18557cab50ea147f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -31711,6 +32299,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-5abba90b18557cab50ea147f",
             "e-3b766ca0beec4ed8ae84bbac",
             "e-w-6g-ran-ericsson-20261221",
             "e-a4de66cea520476845100b4b",
@@ -31999,6 +32588,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-448afa0de3b15b69129e8bbe",
             "e-6900552ab1e1bb3e5d9df263",
             "e-5a6e57f50f0a04b7f813da1d",
             "e-d779c48c530416b328988429",
@@ -32199,19 +32789,19 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 113,
+        "events": 116,
         "active_assertion_anchors": 68,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 58,
-        "tasks": 145,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "92c4447181dc006745fa35edb344a50311a8d40f88c12ae539bd7c82304732b0"
+      "snapshot": "2c5a1a9722ebcc2f54b92ae58e863e7fe8d60022ebc5047e75d57cf566ded43d"
     }
   },
   "trends": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "propositions": [
       {
         "id": "n-scaleup-eth",
@@ -32246,7 +32836,7 @@
           0,
           3
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32283,7 +32873,7 @@
           0,
           3
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32321,7 +32911,7 @@
           0,
           1
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32358,7 +32948,7 @@
           0,
           1
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32395,7 +32985,7 @@
           0,
           1
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32435,7 +33025,7 @@
           0,
           4
         ],
-        "days_to_horizon": 372,
+        "days_to_horizon": 371,
         "verdict": null,
         "state": "追踪中"
       },
@@ -32473,7 +33063,7 @@
           0,
           1
         ],
-        "days_to_horizon": 738,
+        "days_to_horizon": 737,
         "verdict": null,
         "state": "追踪中"
       }
@@ -32714,7 +33304,7 @@
         "kind": "node",
         "id": "w-arch",
         "title": "无线网络架构",
-        "signals": 9,
+        "signals": 10,
         "publishers": 6,
         "organizations": [
           "org-1a99ed672ed4cbae",
@@ -32736,7 +33326,7 @@
           0,
           0,
           0,
-          9
+          10
         ],
         "evidence_ids": [
           "e-c596ea01893fe07357c99198",
@@ -32746,6 +33336,7 @@
           "e-8978553a8ccbe4bd38c91713",
           "e-w-6g-ran-ericsson-20261221",
           "e-f0c5cf8eec70d71e4d2c0183",
+          "e-5abba90b18557cab50ea147f",
           "e-5a6e57f50f0a04b7f813da1d",
           "e-6900552ab1e1bb3e5d9df263"
         ],
@@ -32794,8 +33385,8 @@
         "kind": "entity",
         "id": "tech-6ae6315ef818c054",
         "title": "Massive MIMO",
-        "signals": 4,
-        "publishers": 4,
+        "signals": 5,
+        "publishers": 5,
         "organizations": [
           "org-27b8bd373dace457",
           "org-2ab6d53e717a0e0d",
@@ -32814,13 +33405,43 @@
           0,
           1,
           0,
-          3
+          4
         ],
         "evidence_ids": [
           "e-acde3a753a27125fd5da21cc",
           "e-85f3e7bc5ced21cf21b4c4b3",
           "e-d779c48c530416b328988429",
+          "e-5abba90b18557cab50ea147f",
           "e-6900552ab1e1bb3e5d9df263"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "signals": 6,
+        "publishers": 2,
+        "organizations": [
+          "org-nvidia"
+        ],
+        "first": "2026-12-23",
+        "last": "2026-12-25",
+        "quarters": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-d90644965dde0f44e3f77d25",
+          "e-fc8b2fc28c1b22ed593247f1",
+          "e-0a52ba949465d704a45a60b0"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -34635,7 +35256,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2025-04-08",
-        "age_days": 625,
+        "age_days": 626,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "watch": [
@@ -34657,7 +35278,7 @@
         "state": "单时点",
         "cadence": "标准周期",
         "last": "2025-04-08",
-        "age_days": 625,
+        "age_days": 626,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "UALink、NVLink、ESUN/SUE 规范或官方发布中的每通道速率。",
         "watch": [
@@ -34679,7 +35300,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-03-19",
-        "age_days": 280,
+        "age_days": 281,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "watch": [
@@ -34701,7 +35322,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-07-22",
-        "age_days": 155,
+        "age_days": 156,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "watch": [
@@ -34723,7 +35344,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-03",
-        "age_days": 21,
+        "age_days": 22,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "watch": [
@@ -34745,7 +35366,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-17",
-        "age_days": 7,
+        "age_days": 8,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "watch": [
@@ -34767,7 +35388,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-12-21",
-        "age_days": 3,
+        "age_days": 4,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "watch": [
@@ -34789,7 +35410,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-21",
-        "age_days": 3,
+        "age_days": 4,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "watch": [
