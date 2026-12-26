@@ -873,7 +873,7 @@ function judgmentCard(t,tab,i,r){
  const detail=open?'<dl class="tr-doc">'+(t.headline&&t.headline!==t.title?'<dt>完整表述</dt><dd>'+esc(t.title)+'</dd>':'')+
   '<dt>判断</dt><dd>'+esc(str(t.assessment))+'</dd>'+(t.implication?'<dt>意味着什么</dt><dd>'+esc(str(t.implication))+'</dd>':'')+(t.signals?'<dt>看什么信号</dt><dd>'+esc(str(t.signals))+'</dd>':'')+
   '<dt>下一步</dt><dd>'+esc(str(t.next_check))+'</dd><dt>还不能说的</dt><dd>'+esc(str(t.boundary))+'</dd>'+
-  ((t.stages||[]).length?'<dt>所处阶段</dt><dd>'+t.stages.map(st=>esc(st.curve+'：'+st.phase+(st.previous&&st.previous!==st.phase?'（上期 '+st.previous+'）':'')+'。依据：'+st.basis)).join('<br>')+'</dd>':'')+
+  ((t.stages||[]).length?'<dt>所处阶段</dt><dd>'+t.stages.map(st=>esc(st.curve+'：'+st.phase+(st.previous&&st.previous!==st.phase?'（上期 '+st.previous+'）':'')+'。依据：'+st.basis)).join('<br>')+'</dd>':'')+(t.hype_gap?'<dt>期望定位缺口</dt><dd>'+esc(t.hype_gap)+'</dd>':'')+
   '<dt>证据 '+ev.length+'</dt><dd><ul class="tr-ev">'+trEvidence(ev.map(n=>n.id))+'</ul></dd>'+
   ((t.counter_evidence_ids||[]).length?'<dt>反证</dt><dd><ul class="tr-ev">'+trEvidence(t.counter_evidence_ids)+'</ul></dd>':'')+
   ((t.related_ids||[]).filter(id=>N.has(id)).length?'<dt>相关方向</dt><dd>'+(t.related_ids||[]).filter(id=>N.has(id)).map(id=>'<button class="tr-link inline" data-action="mapNode" data-value="'+esc(id)+'">'+esc(N.get(id).title)+'</button>').join('，')+'</dd>':'')+'</dl>':'';

@@ -34,6 +34,9 @@ MAX_HIGH=2
 HEADLINE_MAX=36
 # v3 items also carry `short`: the name drawn beside the item's dot on the stage curves.
 ITEM_V3=ITEM_V2|{'short'}
+# From HYPE_FROM, every high/medium v3 item must be located on the expectation curve, or say in
+# `hype_gap` which public fact is missing, so the hype cycle is never silently empty.
+HYPE_FROM=date(2026,12,27)
 SHORT_MAX=24  # display width: a CJK character counts 2, other characters 1 (so at most 12 Chinese characters)
 
 def display_width(s):
@@ -171,7 +174,8 @@ def validate(reg,report,base_sha,path,newly=None):
         items=report[section]
         require(isinstance(items,list) and len(items)<=limit,f'Too many {section}')
         for item in items:
-            require(isinstance(item,dict) and set(item)==fields,'Invalid synthesis item fields')
+            gap=report['version']>=3 and isinstance(item,dict) and 'hype_gap' in item
+            require(isinstance(item,dict) and set(item)==(fields|{'hype_gap'} if gap else fields),'Invalid synthesis item fields')
             if report['version']>=2:
                 for f in ('headline','implication','signals'):text_field(item,f)
                 require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
@@ -179,6 +183,12 @@ def validate(reg,report,base_sha,path,newly=None):
                 require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
                 highs+=item['priority']=='高'
                 validate_stages(item['stages'],item['evidence_ids'])
+                hyped=any(st['curve']=='市场预期' for st in item['stages'])
+                if gap:
+                    text_field(item,'hype_gap')
+                    require(not hyped,'hype_gap is only for items not located on the expectation curve')
+                if report['version']>=3 and review_day>=HYPE_FROM and item['priority'] in ('高','中'):
+                    require(hyped or gap,'High/medium items must be located on the expectation curve (市场预期) or state the missing public fact in hype_gap')
             for f in ('title','assessment','boundary','next_check'):text_field(item,f)
             title=normalized(item['title'])
             require(title and title not in names,'Duplicate synthesis title');names.add(title)
