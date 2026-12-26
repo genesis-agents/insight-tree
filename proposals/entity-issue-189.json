@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "issue": 189,
+  "base_sha": "db684f4a95c604eadfc2c9d568fab1db31fe1647",
+  "agent": "star-digest",
+  "accepted_count": 8,
+  "results": [
+    {
+      "record": 0,
+      "name": "NumericBridge",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-2461b1ec0b8574dc",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "跨硬件数值差异",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-fc7de74689aef1a3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Huawei",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-b81c8201acfc7639",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Zain Bahrain",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-e8d21ba25e3fae48",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Zong",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-2976e152ef2a14ca",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Huawei LampSite",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-e0566dba3500003c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "ML-DSA",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-919975ec4001295d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "FIPS 204",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-ba13f10ffb4c9980",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "NumericBridge",
+        "type": "project",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d90644965dde0f44e3f77d25",
+            "mention": "NumericBridge",
+            "source_url": "https://arxiv.org/abs/2612.41334"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "2026-12-25 打开 arXiv 原文核实：NumericBridge 为诊断与缓解 GPU/NPU 栈间数值差异的开源框架，标题与摘要名称一致。",
+        "distinct_from": {}
+      },
+      {
+        "name": "跨硬件数值差异",
+        "type": "concept",
+        "aliases": [
+          "数值差异",
+          "numerical discrepancies"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d90644965dde0f44e3f77d25",
+            "mention": "数值差异",
+            "source_url": "https://arxiv.org/abs/2612.41334"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确数值差异指模型跨 GPU 与 NPU 栈迁移时预测与参数更新的变化。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Huawei",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-6900552ab1e1bb3e5d9df263",
+            "mention": "Huawei",
+            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year"
+          },
+          {
+            "node_id": "e-5a6e57f50f0a04b7f813da1d",
+            "mention": "Huawei",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "华为官网两篇新闻稿明确 Huawei 为整网替换框架与 LampSite 室内系统的设备与服务提供方。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Zain Bahrain",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-6900552ab1e1bb3e5d9df263",
+            "mention": "Zain Bahrain",
+            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文明确 Zain Bahrain 为巴林运营商、整网替换的网络业主与五年框架签署方。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Zong",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-5a6e57f50f0a04b7f813da1d",
+            "mention": "Zong",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文明确 Zong 为巴基斯坦运营商、中国移动子公司与机场 5G 室内网络运营业主。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Huawei LampSite",
+        "type": "technology",
+        "aliases": [
+          "LampSite"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5a6e57f50f0a04b7f813da1d",
+            "mention": "LampSite",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文明确 LampSite 为华为三频集成 pRRU 数字室内系统，已在伊斯兰堡国际机场商用部署。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ML-DSA",
+        "type": "technology",
+        "aliases": [
+          "ML-DSA-65"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8b343e94deb09ffab4bc23eb",
+            "mention": "ML-DSA-65",
+            "source_url": "https://arxiv.org/abs/2612.41225"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确 ML-DSA-65 用于服务器自读事实的后量子签名证明，属 FIPS 204 算法。",
+        "distinct_from": {
+          "tech-16e7fcb5f951c374": "ML-KEM 是密钥封装机制，ML-DSA 是数字签名算法，功能与标准不同。"
+        }
+      },
+      {
+        "name": "FIPS 204",
+        "type": "standard",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-8b343e94deb09ffab4bc23eb",
+            "mention": "FIPS 204",
+            "source_url": "https://arxiv.org/abs/2612.41225"
+          }
+        ],
+        "checked_date": "2026-12-25",
+        "verification": "原文摘要明确 ML-DSA 由 FIPS 204 标准化，证明可由任意 FIPS 204 实现校验。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
