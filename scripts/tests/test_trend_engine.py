@@ -114,5 +114,29 @@ class Engine(unittest.TestCase):
         self.assertIn('超过季度更新周期', indicator_queue(view, date(2026, 12, 27))[0]['reason'])
 
 
+    def test_expectation_queue_feeds_daily_market_checks(self):
+        rows = tree([{'id': 'new-t', 'parent': 'o-dci', 'kind': 'trend', 'title': 'T',
+                      'proposition': {**PROP, 'approval': {'date': '2026-12-25', 'basis': 'human review'}}},
+                     ev(9, 'new-t', '2026-12-21', 'e.com')])
+        (self.root / 'synthesis' / 'stages').mkdir(parents=True)
+        old = {'evidence_ids': ['e-1'], 'curve': '市场预期', 'phase': '期望升温'}
+        rep = {'cadence': 'weekly', 'review_date': '2026-12-28',
+               'key_trends': [{'title': 'placed', 'priority': '高', 'stages': [{**old, 'evidence_ids': ['e-3']}]},
+                              {'title': 'stale', 'priority': '中', 'stages': [old]}],
+               'major_topics': [{'title': 'gap', 'priority': '中', 'hype_gap': 'look for orders'}],
+               'clues': [{'title': 'low', 'priority': '低'}, {'title': 'addendum', 'priority': '高'}]}
+        self.write('synthesis/weekly-2026-12-27.json', rep)
+        self.write('synthesis/weekly-2026-12-20.json', {**rep, 'review_date': '2026-12-21', 'key_trends': [], 'clues': [], 'major_topics': [{'title': 'superseded'}]})
+        self.write('synthesis/stages/weekly-2026-12-27.hype.json', {'items': [{'section': 'clues', 'index': 1, 'stage': {**old, 'evidence_ids': ['e-3']}}]})
+        q = {x['id']: x for x in build(self.root, rows)['expectation_queue']}
+        self.assertEqual(set(q), {'prop:new-t', 'stale:weekly-2026-12-27:key_trends:1', 'gap:weekly-2026-12-27:major_topics:0'})
+        self.assertEqual(q['gap:weekly-2026-12-27:major_topics:0']['look_for'], 'look for orders')
+        (self.root / 'discovery' / 'runs').mkdir(parents=True)
+        self.write('discovery/runs/2026-12-28-x.json', {'date': '2026-12-28', 'expectation_checks': [{'item': 'gap:weekly-2026-12-27:major_topics:0', 'outcome': '无新事实'}]})
+        order = [x['id'] for x in build(self.root, rows)['expectation_queue']]
+        self.assertEqual(order[-1], 'gap:weekly-2026-12-27:major_topics:0')
+        self.assertEqual(order[0], 'stale:weekly-2026-12-27:key_trends:1')
+
+
 if __name__ == '__main__':
     unittest.main()
