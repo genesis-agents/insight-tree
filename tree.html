@@ -571,9 +571,6 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .sc-pt:hover circle,.sc-pt:focus-visible circle{stroke:var(--ink)}.sc-pt:focus{outline:none}
 .sc-prev{fill:none;stroke:var(--dim);stroke-width:2;stroke-dasharray:3 2}
 .sc-move{fill:none;stroke:var(--dim);stroke-width:1.5;stroke-dasharray:4 3}.sc-arrowhead{fill:var(--dim)}
-.sc-legend{list-style:none;margin:12px 0 4px;padding:10px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:6px 18px}
-.sc-legend button{display:grid;grid-template-columns:auto 1fr;gap:0 8px;text-align:left;width:100%;padding:4px 0;color:var(--ink)}
-.sc-legend button:hover .sc-lt{color:var(--accent)}
 .sc-lt{font-size:var(--fs-sm);font-weight:600}.sc-ls{grid-column:2;font-size:var(--fs-xs);color:var(--muted)}.sc-ls em{font-style:normal;color:var(--dim)}
 .sc-num{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:50%;color:#fff;font-size:11px;font-weight:700;padding:0 4px}
 .sc-wait{margin-top:10px}
@@ -587,7 +584,7 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .sq-items{display:flex;flex-direction:column;gap:4px;margin-top:8px}
 .sq-items button{display:flex;gap:8px;align-items:center;text-align:left;font-size:var(--fs-sm);color:var(--ink);padding:2px 0}
 .sq-items button:hover{color:var(--accent)}
-@media(max-width:760px){.sq-grid{grid-template-columns:minmax(0,1fr)}.sc-legend{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.sq-grid{grid-template-columns:minmax(0,1fr)}}
 .rt-focus{display:block;margin-top:4px;color:var(--ink-2);line-height:1.5}.rt-focus b{color:var(--ink);font-weight:600}.rt-gap{display:block;margin-top:4px;color:var(--warn,#c27a12)}.rt-warn{margin:10px 0 4px;font-size:var(--fs-sm);line-height:1.7}
 @media(max-width:1180px){.rf-layout{grid-template-columns:minmax(0,1fr)}.rf-rail{position:static;max-height:none;overflow:visible}}
 @media(max-width:680px){.rf-hero{padding:18px 16px}.rf-hero h1{font-size:var(--fs-xl)}.rf-card{padding:16px}.rf-stats{gap:10px 22px}.rf-toolbar .filter,.rf-toolbar select.filter{flex:1 1 100%;min-width:0}.rf-domains,.rf-sub,.rf-ents{grid-template-columns:minmax(0,1fr)}.side-collapse{display:none}}
@@ -682,11 +679,6 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .sc-pt:hover .sc-dot,.sc-pt:focus-visible .sc-dot{stroke:var(--ink)}
 .sc-phase{font-size:13px;fill:var(--dim)}.sc-phase.on{fill:var(--ink);font-weight:600}
 .sc-empty{font-size:13px;fill:var(--dim)}
-.sc-cols{display:grid;gap:0;margin:8px 0 4px;border-top:1px solid var(--line)}
-.sc-col{padding:8px 10px 10px;border-left:1px solid var(--line);min-width:0}.sc-col:first-child{border-left:0;padding-left:0}
-.sc-colh{font-size:var(--fs-sm);color:var(--dim);margin-bottom:6px}.sc-col.on .sc-colh{color:var(--ink);font-weight:600}
-.sc-item{display:block;width:100%;text-align:left;padding:3px 0;font-size:var(--fs-sm);color:var(--ink);line-height:1.45}
-.sc-item:hover{color:var(--accent-ink);text-decoration:underline}
 .sc-n{color:var(--muted);font-weight:600;margin-right:6px}
 .sc-num,.sc-num.judg,.sc-num.ring,.sc-num.warn{background:none;color:var(--muted);font-weight:600;min-width:1.6em;border-radius:0;padding:0;place-items:start}
 .sc-name{font-weight:600}
@@ -910,13 +902,6 @@ function stageOf(t,curve){return (t.stages||[]).find(s=>s.curve===curve)}
 // the curve inside its phase, named by a label beside it (de-overlapped, with a leader line).
 function shortTitle(t){if(typeof t.short==='string'&&t.short.trim())return t.short.trim();const s=String(t.headline||t.title||'');const c=s.split(/[：:]/)[0];if(c.length>=2&&c.length<=18&&c!==s)return c;return s.length>16?s.slice(0,15)+'…':s}
 function textWidth(s,size){let w=0;for(const ch of s)w+=/[\u0000-\u00ff]/.test(ch)?size*.56:size;return w}
-function stageColumns([name,desc,tone,phases],rows,num){
- const placed=rows.map(x=>[x,stageOf(x.t,name)]).filter(([,s])=>s&&phases.includes(s.phase));
- if(!placed.length)return '';
- const cols=phases.map(p=>placed.filter(([,s])=>s.phase===p));
- return '<div class="sc-panel"><div class="sc-head"><b class="sc-name">'+name+'</b><span class="small">'+esc(desc)+'</span><span class="small sc-count">'+placed.length+' 项</span></div><div class="sc-cols" style="grid-template-columns:repeat('+phases.length+',minmax(0,1fr))">'+
-  phases.map((p,i)=>'<div class="sc-col'+(cols[i].length?' on':'')+'"><div class="sc-colh">'+esc(p)+'</div>'+cols[i].map(([x,s])=>{const n=num.get(x.t);return '<button class="sc-item" data-action="openInsight" data-value="'+S.report+'|'+x.tab+'|'+x.i+'" title="'+esc(n+'. '+(x.t.headline||x.t.title)+'\n'+name+' · '+s.phase+(s.previous&&s.previous!==s.phase?'（上期 '+s.previous+'）':'')+'\n依据：'+s.basis)+'"><span class="sc-n">'+n+'</span>'+esc(shortTitle(x.t))+(s.previous&&s.previous!==s.phase?' <span class="muted">← '+esc(s.previous)+'</span>':'')+'</button>'}).join('')+'</div>').join('')+'</div></div>'
-}
 function curvePanel([name,desc,tone,phases,ts,f],rows,num){
  const W=1200,H=360,L=56,Rr=24,T=24,B=46,X=t=>L+t*(W-L-Rr),Y=v=>T+(1-v)*(H-T-B),FS=13;
  let d='';for(let k=0;k<=160;k++){const t=k/160;d+=(k?'L':'M')+X(t).toFixed(1)+' '+Y(f(t)).toFixed(1)}
@@ -943,10 +928,8 @@ function curvePanel([name,desc,tone,phases,ts,f],rows,num){
 function stageLandscape(r){
  const {rows,num}=stageNumbers(r),staged=rows.filter(x=>(x.t.stages||[]).length);
  if(!staged.length)return '';
- const legend=staged.length?'<ol class="sc-legend">'+staged.map(x=>'<li><button data-action="openInsight" data-value="'+S.report+'|'+x.tab+'|'+x.i+'"><span class="sc-num '+SYN_KIND[x.tab][3]+'">'+num.get(x.t)+'</span><span class="sc-lt">'+esc(x.t.headline||x.t.title)+'</span><span class="sc-ls">'+x.t.stages.map(s=>esc(s.curve+' · '+s.phase)+(s.previous&&s.previous!==s.phase?' <em>← '+esc(s.previous)+'</em>':'')).join('　')+'</span></button></li>').join('')+'</ol>':'';
- const src=r.stage_addendum?'阶段定位来自 '+esc(r.stage_addendum.review_date)+' 发布的阶段补注（只追加，不改原报告）：'+esc(r.stage_addendum.method):'位置由周期报告逐项声明并附依据与证据。',
-  note=staged.length?'<p class="rf-foot rf-note">'+src+' 属于研究判断；每个点的依据与证据见悬停提示和各项卡片。曲线形状只是示意，不表示数值；同一阶段内的先后顺序不代表进度差异。'+(staged.length<rows.length?' 另有 '+(rows.length-staged.length)+' 项证据不足以定位，未画出。':'')+'</p>':'<div class="callout sc-wait">本报告为 v1 契约，没有逐项声明所处阶段，因此曲线上暂无定位点——页面不会替报告推断阶段。自 2026-12-26 起的周期报告按 SYNTHESIS.md v2 为每项标注曲线、阶段、依据与证据后，点会出现在这里，并显示与上期相比的移动。</div>';
- return '<section class="sj-section sc-wrap" id="sj-stages"><div class="sj-section-head"><h2>阶段全景</h2><span class="small">期望曲线看预期处在哪个位置；技术成熟和产业落地看走到了第几步</span></div><div class="rf-card sc-card"><svg width="0" height="0" style="position:absolute"><defs><marker id="scArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="sc-arrowhead"/></marker></defs></svg>'+[STAGE_CURVES[2]].map(c=>curvePanel(c,rows,num)).join('')+STAGE_CURVES.slice(0,2).map(c=>stageColumns(c,rows,num)).join('')+legend+note+'</div>'+stageQuadrant(rows,num)+'</section>'
+ const hyped=rows.filter(x=>stageOf(x.t,'市场预期')).length,hypeNote='<p class="rf-foot rf-note">曲线上的点只来自周期报告对「市场预期」的逐项定位，每个点都须有公开可核实的依据（发布或投资密度、推迟或撤回、指标未达预期等），不按舆论热度推断；依据不足的项不画。本期 '+rows.length+' 项中 '+hyped+' 项已定位。曲线形状只是示意，不表示数值。各项的技术成熟与产业落地阶段见各项卡片。'+(r.stage_addendum?' 本期阶段补注（'+esc(r.stage_addendum.review_date)+'）的说明：'+esc(r.stage_addendum.method):'')+'</p>';
+ return '<section class="sj-section sc-wrap" id="sj-stages"><div class="sj-section-head"><h2>阶段全景</h2><span class="small">各项判断在期望曲线（Hype Cycle）上的位置</span></div><div class="rf-card sc-card"><svg width="0" height="0" style="position:absolute"><defs><marker id="scArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="sc-arrowhead"/></marker></defs></svg>'+curvePanel(STAGE_CURVES[2],rows,num)+hypeNote+'</div></section>'+stageQuadrant(rows,num)
 }
 function stageQuadrant(rows,num){
  const pts=rows.map(x=>{const s=stageOf(x.t,'技术成熟')||stageOf(x.t,'产业落地');if(!s||!x.t.priority)return null;const c=STAGE_CURVES.find(c=>c[0]===s.curve),i=c[3].indexOf(s.phase);return i<0?null:{x,late:i>=2,high:x.t.priority==='高'}}).filter(Boolean);
