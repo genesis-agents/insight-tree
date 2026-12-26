@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-26T16:00",
-    "owner": "scheduled-structure-20261226-1600",
-    "role": "structure",
-    "started_at": "2026-12-26T21:00:44Z",
-    "deadline": "2026-12-26T21:10:44Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -52,7 +43,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-26T21:00:44Z",
+  "updated_at": "2026-12-26T21:02:45Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -183,6 +174,19 @@
       "ended_at": "2026-12-26T18:03:36Z",
       "outcome": "budget",
       "note": "研究CAS准入成功。最新采集台账确认2026-12-26已真实冻结248域、仅10:00槽57尝试（33元数据样本、10未变化、7partial、7blocked），107独立HTTP、481未核实候选、191域未尝试，lease=null/halted=false；每日容量228，实际冻结248，静态至少20域容量缺口，未扩容/触发/重跑。读取实际候选队列 candidates/2026-12-26/1000-daily.json：481记录均无日期提示、来自7域，主要导航/产品/元数据线索，不能视为事件。单一industry/collector候选核验：Celestica key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4 的2026-01-21博客仅为视频系列介绍和总体能力声明，不能形成独立技术事件；从原文链接进一步实际打开2026-11-12 SC26会前文章，识别具体DS6000 102.4Tb scale-up/DS6010及AMD Helios资格、DS5000/6000 800G/1.6T scale-out RoCEv2候选，厂商公开声明而非部署或性能验证，尚需官方规格、AMD/OCP资料并完成事件/实体语义去重，held。精确URL比对未见库中Celestica证据，非全量去重。最新 main 26476720ade82e72f96fadc237a2a68c8e910bed registry已核实195节点、117证据、204实体、68关系；保留已有Cloudflare、OIF断点。无业务写锁/主干PR、新增证据实体关系、完整窗口或四路全量查询。16个已发生请求+3个结案CAS+1个预定读回=20。未观察429。"
+    },
+    {
+      "slot": "2026-12-26T16:00",
+      "owner": "scheduled-structure-20261226-1600",
+      "role": "structure",
+      "started_at": "2026-12-26T21:00:44Z",
+      "deadline": "2026-12-26T21:10:44Z",
+      "requests": 20,
+      "phase": "structure",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
+      "ended_at": "2026-12-26T21:02:45Z",
+      "outcome": "budget",
+      "note": "本轮为每周结构角色首次接管的独立结构审视工作单元，实际CAS准入。依据当前 main 26476720ade82e72f96fadc237a2a68c8e910bed 的STRUCTURE.md v2、DISCOVERY.md、registry，对18个技术分支按全部后代已核实证据计算密度：ai-hbm-packaging 0条；ai-grid-workload-orchestration、n-discovery、o-discovery、w-energy各1条；其余至少2条（非直接子节点计数）。低覆盖优先补证而不是空建分类。open 审计一次宽检索与一次CNCF原始白皮书打开，所述异构GPU资源、节点/机架拓扑感知放置、gang scheduling、弹性、I/O、功率成本及故障域约束显示潜在跨域研究问题“资源与拓扑感知AI作业编排”。现有 n-fabric 涵盖集群网络数据面、n-kvdn 涵盖推理状态迁移、n-intel 涵盖网络原生控制/设备、ai-grid-workload-orchestration 涵盖电力约束闭环、ai-operator-compiler 涵盖芯片内部算子/数据流；暂且可在现有节点related关联，不认定新类别。CNCF (November目录，精确日期未核实；非近7日确切事件)只是单一机构技术指南，未满足分支至少2个独立机构/域、不同事件、日期、同父近邻/开放提案等门槛；held，后续核验日期及第二独立原始技术资料、实际开放提案和真实审计后决定，无新增节点或PR，未完成全部结构审计路径、未重跑覆盖。研究台账仍保留Cloudflare、OIF、Celestica游标；结构角色本周待续，周期角色未执行。独立采集状态仅预检快照：2026-12-26冻结248域、67尝试（40样本、11未变化、9partial、7blocked），13:00槽持有已明确正在工作的独立租约，28请求、游标digitalrealty.com，非halt/未知租约；未干扰、未轮询或声称完成该槽。实际main已有195节点、117核实证据、204规范实体和68关系，无本轮新增长。16外部请求已发生＋3结案CAS＋1预定读回=20；今日预留80/80；未观察429、没有业务写锁或主干写入。"
     }
   ],
   "coverage": {
@@ -224,9 +228,16 @@
       "to": "2026-12-24",
       "note": "仅打开2026-11-12厂商原文（https://www.celestica.com/blog/article/celestica-at-sc26-from-open-architecture-to-rack-scale-operational-advantage），在冻结90日内，尚未核查全档案、分页和实际覆盖边界或语义去重；partial。",
       "updated_at": "2026-12-26T18:03:36Z"
+    },
+    "cncf.io|0": {
+      "domain": "cncf.io",
+      "window": 0,
+      "status": "partial",
+      "note": "2026-12-26 结构角色 open 审计 query=AI infrastructure large model training deployment bottlenecks new system architecture December 2026 research power connectivity scheduling data movement December 19 26（最近7日目标2026-12-19—26，搜索结果包含更早资料）。实际打开CNCF原始白皮书 https://www.cncf.io/wp-content/uploads/2026/11/02_4Resource-and-Infrastructure-Challenges_CNCF_Whitepaper.pdf#page=7，页5、7、9、10涉及节点和机架拓扑、GPU资源异构、gang scheduling/弹性、I/O以及功率和成本约束的联动；页10强调RDMA/网络拓扑与作业放置，页11讨论故障域权衡。该技术指南未提供可归属具体事件的确切发布日期（路径为2026/11，不能当事件日），内容为架构挑战与建议而非实测。held：需精确发布日期、第二独立机构/不同原始域的实际机制与事件、查当前结构同父近邻和开放提案后才考虑新增分支。不是采集覆盖；无完整日期窗口。",
+      "updated_at": "2026-12-26T21:02:45Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
