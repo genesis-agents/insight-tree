@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-src-manual",
+    "branch": "fix/source-collector-manual-run",
+    "base_sha": "c5d2b1e616d8a0785c245e99550c5db61be492dc",
+    "acquired_at": "2026-12-26T01:06:03.588698+00:00"
+  },
   "last_release": {
     "owner": "claude-src-fix",
     "branch": "fix/source-collector-late-slots",
