@@ -75,8 +75,14 @@ def candidate(record, nodes):
         if not n['visual']['items']:raise ValueError('empty visual')
     n['metrics']=[]
     for m in array(record.get('metrics',[]),'metrics',12):
-        if not isinstance(m,dict) or set(m)!={'label','value','context'}:raise ValueError('invalid metric')
-        n['metrics'].append({k:string(m[k],k,1000) for k in ('label','value','context')})
+        if not isinstance(m,dict) or not {'label','value','context'}<=set(m):raise ValueError('invalid metric')
+        out={k:string(m[k],k,1000) for k in ('label','value','context')}
+        if set(m)-{'label','value','context'}:
+            from trend_engine import metric_binding
+            cat=json.loads((ROOT/'metrics/indicators.json').read_text(encoding='utf-8'))['indicators']
+            b=metric_binding(m,{i['id'] for i in cat},'metric '+out['label'])
+            out.update({k:b[k] for k in sorted(set(b)-{'label','value','context'})})
+        n['metrics'].append(out)
     review=record.get('semantic_review',{})
     if not isinstance(review,dict) or set(review)-{'matched_ids','rationale'}:raise ValueError('invalid semantic_review')
     if 'ontology_review' in record:n['ontology_review']=record['ontology_review']

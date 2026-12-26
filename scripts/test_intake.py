@@ -111,4 +111,14 @@ class TestIntake(unittest.TestCase):
         self.assertEqual([x['decision'] for x in r['results']],['accepted_candidate','skipped_duplicate'])
         self.assertEqual(len(r['accepted']),1)
         self.assertEqual(r['accepted'][0]['kind'],'evidence')
+    def test_metric_can_bind_to_indicator(self):
+        p=next(n['id'] for n in ROWS if n['kind']=='domain' and '无线' in n['title'])
+        m={'label':'数据中心季度营收','value':'89.0B 美元','context':'官方新闻稿','indicator':'accelerator-dc-revenue','number':89.0,'basis':'财报披露','subject':'Vendor DC','as_of':'2026-07-26'}
+        n=record(title='synthetic zqxw bound metric',summary='zqxw metric binding example',parent=p,event_key='synthetic-zqxw-metric-20261222',source_url='https://example.org/synthetic-metric',ontology_review=ontology_manifest(),insight='Research judgement',research='Verification question',metrics=[m])
+        r=run(n)
+        self.assertEqual(r['results'][0]['decision'],'accepted_candidate')
+        self.assertEqual(r['accepted'][0]['metrics'][0]['indicator'],'accelerator-dc-revenue')
+        for bad in ({'number':90},{'indicator':'nope'},{'basis':'guess'}):
+            r=run(record(**{**n,'metrics':[{**m,**bad}],'event_key':'synthetic-zqxw-metric-bad','source_url':'https://example.org/synthetic-bad'}))
+            self.assertEqual(r['results'][0]['decision'],'rejected')
 if __name__=='__main__':unittest.main(verbosity=2)

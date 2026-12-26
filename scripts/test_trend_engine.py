@@ -1,7 +1,8 @@
 import json, tempfile, unittest
 from copy import deepcopy
 from pathlib import Path
-from trend_engine import build, LEGACY_DIRECTIONS
+from datetime import date
+from trend_engine import build, LEGACY_DIRECTIONS, NUM
 
 PROP = {'claim': 'Operators deliver managed dedicated optical networks to AI campuses', 'actors': ['Zayo'],
         'mechanism': 'Bundled fiber, optics and operations', 'horizon': '2027-12-31',
@@ -86,6 +87,29 @@ class Engine(unittest.TestCase):
         for bad in ({'value': 8}, {'metric_label': 'Other'}, {'evidence_id': 'e-1'}, {'basis': 'guess'}):
             self.write('metrics/observations/2026-12-25-a.json', {'version': 1, 'agent': 'a', 'review_date': '2026-12-25', 'items': [{**obs, **bad}]})
             with self.assertRaises(ValueError): build(self.root, tree())
+
+    def test_leaf_metric_binding_lands_on_indicator_and_queue_rotates(self):
+        rows = tree()
+        e2 = next(r for r in rows if r['id'] == 'e-2')
+        m = dict(e2['metrics'][0])
+        e2['metrics'].append({**m, 'label': 'Cap2', 'indicator': 'link-cap', 'number': float(NUM.findall(m['value'])[0]),
+                              'basis': '厂商自报', 'subject': 'Op', 'as_of': '2026-04-30'})
+        out = build(self.root, rows)
+        ind = out['indicators'][0]
+        self.assertEqual([(o['date'], o['file']) for o in ind['observations']], [('2026-04-30', 'leaf')])
+        self.assertEqual(out['indicator_queue'][0]['state'], '单时点')
+        bad = deepcopy(rows); bad_m = next(r for r in bad if r['id'] == 'e-2')['metrics'][-1]; bad_m['number'] = 999
+        with self.assertRaises(ValueError): build(self.root, bad)
+        bad = deepcopy(rows); next(r for r in bad if r['id'] == 'e-2')['metrics'][-1].pop('basis')
+        with self.assertRaises(ValueError): build(self.root, bad)
+
+    def test_queue_puts_least_recently_checked_first(self):
+        from trend_engine import indicator_queue
+        view = [{'id': x, 'name': x, 'watch': [], 'cadence': '季度', 'coverage': {'state': '未覆盖', 'last': None}} for x in ('a', 'b')]
+        q = indicator_queue(view, date(2026, 12, 27), {'a': {'date': '2026-12-26', 'outcome': '无新数值'}})
+        self.assertEqual([x['id'] for x in q], ['b', 'a'])
+        view = [{'id': 'c', 'name': 'c', 'watch': [], 'cadence': '季度', 'coverage': {'state': '时间序列', 'last': '2026-01-01'}}]
+        self.assertIn('超过季度更新周期', indicator_queue(view, date(2026, 12, 27))[0]['reason'])
 
 
 if __name__ == '__main__':

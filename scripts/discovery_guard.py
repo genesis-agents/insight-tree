@@ -11,6 +11,9 @@ from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LANES = {"open","industry","science","historical"}
+# From this date every daily run must work the indicator collection queue (TRENDS.md).
+INDICATOR_FROM = dt.date(2026,12,27)
+INDICATOR_OUTCOMES = {"找到数值","无新数值","来源不可达"}
 STATES = {"published","submitted","duplicate","held","rejected"}
 SHA = re.compile(r"^[0-9a-f]{40}$")
 IDENT = re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$")
@@ -137,7 +140,36 @@ def validate(run, radar, registry=None, root=None):
     require(used==ids,"every candidate must link to actual query")
     required=LANES if cadence in {"daily","manual"} else {"open","industry"}
     require(required<=lanes,"missing independent search lanes")
+    checks=run.get("indicator_checks")
+    if checks is not None or (cadence=="daily" and day>=INDICATOR_FROM):
+        queue=((registry or {}).get("trends") or {}).get("indicator_queue")
+        catalog=None
+        if root is not None and (root/"metrics"/"indicators.json").exists():
+            catalog={i["id"] for i in load(root/"metrics"/"indicators.json")["indicators"]}
+        validate_indicator_checks(checks,ids,queue,catalog)
     return True
+
+def validate_indicator_checks(checks,candidate_ids,queue=None,catalog=None):
+    """Each daily run records which queued indicators it actually looked for, the pages it
+    opened and the outcome. "Nothing new" is a valid, recorded outcome; skipping is not."""
+    require(isinstance(checks,list) and len(checks)<=30,"indicator_checks must be a bounded list")
+    seen=set()
+    for c in checks:
+        require(isinstance(c,dict) and set(c)=={"indicator","outcome","opened_urls","candidate_ids","note"},"indicator check fields: indicator,outcome,opened_urls,candidate_ids,note")
+        require(isinstance(c["indicator"],str) and c["indicator"] not in seen,"duplicate or invalid indicator check")
+        seen.add(c["indicator"])
+        if catalog is not None: require(c["indicator"] in catalog,f"unknown indicator {c['indicator']}")
+        require(c["outcome"] in INDICATOR_OUTCOMES,"indicator outcome must be 找到数值/无新数值/来源不可达")
+        require(isinstance(c["opened_urls"],list) and 1<=len(c["opened_urls"])<=20,"indicator check must list the pages actually opened")
+        for link in c["opened_urls"]: url(link)
+        refs=c["candidate_ids"]
+        require(isinstance(refs,list) and all(x in candidate_ids for x in refs),"indicator check references unknown candidates")
+        require(c["outcome"]!="找到数值" or refs,"a found value must link to the evidence candidate that carries it")
+        require(nonempty(c["note"]),"indicator check note required")
+    if queue is not None:
+        due={q["id"] for q in queue}
+        need=min(3,len(due))
+        require(len(seen&due)>=need,f"daily run must check at least {need} indicators from registry.trends.indicator_queue")
 
 def read_runs(root):
     radar=load(root/"discovery"/"radar.json")

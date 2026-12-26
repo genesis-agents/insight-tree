@@ -57,5 +57,28 @@ class Discovery(unittest.TestCase):
         r=fixture(); r["candidates"][0]["disposition"]="duplicate";r["candidates"][0].pop("node_id")
         with self.assertRaises(ValueError): validate(r,RADAR,REG)
 
+class IndicatorChecks(unittest.TestCase):
+    def daily(self):
+        r=fixture(); r["cadence"]="daily"; r["date"]="2026-12-27"
+        for q in r["queries"]: q["to"]="2026-12-27"; q["from"]="2025-12-27" if q["lane"]=="historical" else "2026-11-27"
+        return r
+    def check(self,i,outcome="无新数值",refs=()):
+        return {"indicator":i,"outcome":outcome,"opened_urls":["https://example.org/ir"],"candidate_ids":list(refs),"note":"looked at the latest release"}
+    REGQ={"nodes":[NODE],"trends":{"indicator_queue":[{"id":"a"},{"id":"b"},{"id":"c"},{"id":"d"}]}}
+    def test_daily_run_must_work_the_queue(self):
+        r=self.daily()
+        with self.assertRaises(ValueError): validate(r,RADAR,self.REGQ)
+        r["indicator_checks"]=[self.check("a"),self.check("b")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.REGQ)
+        r["indicator_checks"].append(self.check("c","找到数值",["c1"]))
+        self.assertTrue(validate(r,RADAR,self.REGQ))
+    def test_found_value_needs_candidate_and_pages(self):
+        r=self.daily(); r["indicator_checks"]=[self.check("a"),self.check("b"),self.check("c","找到数值")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.REGQ)
+        r["indicator_checks"][2]=self.check("c"); r["indicator_checks"][1]["opened_urls"]=[]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.REGQ)
+    def test_older_runs_unaffected(self):
+        self.assertTrue(validate(fixture(),RADAR,self.REGQ))
+
 if __name__=="__main__":
     unittest.main()

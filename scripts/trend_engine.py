@@ -31,6 +31,31 @@ VERDICTS = {'成立', '推翻', '延期', '部分成立'}
 BASIS = {'标准规定', '厂商规格', '厂商自报', '厂商宣布计划', '独立实测', '监管文件', '财报披露', '论文自报'}
 CLUSTER_DAYS, RECENT_DAYS, MIN_SIGNALS = 730, 180, 3
 NUM = re.compile(r'\d+(?:\.\d+)?')
+# How often a new value is normally published. An indicator is due for collection when it has
+# no value, only one date, or its newest value is older than this many days.
+CADENCE = {'季度': 100, '代际': 450, '发布': 90, '标准周期': 540, '年度': 400, '事件': 180}
+BIND = {'indicator', 'number', 'basis', 'subject'}
+
+
+def stated(value, number):
+    return float(number) in [float(x) for x in NUM.findall(value.replace(',', '').replace('，', ''))]
+
+
+def metric_binding(m, indicator_ids, where):
+    """A leaf metric may name the indicator it measures; then the value lands on that indicator
+    automatically once the leaf is merged. The number must appear literally in the metric text."""
+    extra = set(m) - {'label', 'value', 'context'}
+    if not extra:
+        return None
+    require(extra in (BIND, BIND | {'as_of'}), where + ': metric binding needs indicator, number, basis, subject (as_of optional)')
+    require(m['indicator'] in indicator_ids, where + ': unknown indicator ' + str(m['indicator']))
+    require(isinstance(m['number'], (int, float)) and not isinstance(m['number'], bool), where + ': number must be numeric')
+    require(stated(m['value'], m['number']), where + f': number {m["number"]:g} not stated in metric "{m["value"]}"')
+    require(m['basis'] in BASIS, where + ': basis must be one of ' + '/'.join(sorted(BASIS)))
+    text(m['subject'], where + ' subject', 2)
+    if 'as_of' in m:
+        iso(m['as_of'], where + ' as_of')
+    return m
 
 
 def require(ok, message):
@@ -70,7 +95,11 @@ def load_indicators(root, by):
     require(cat.get('version') == 1 and isinstance(cat.get('indicators'), list), 'metrics/indicators.json: invalid catalog')
     seen = set()
     for i in cat['indicators']:
-        require(set(i) == {'id', 'name', 'unit', 'definition', 'anchor', 'comparability', 'watch'}, 'indicator fields mismatch: ' + str(i.get('id')))
+        base = {'id', 'name', 'unit', 'definition', 'anchor', 'comparability', 'watch'}
+        require(base <= set(i) <= base | {'cadence', 'collect'}, 'indicator fields mismatch: ' + str(i.get('id')))
+        require(i.get('cadence', '事件') in CADENCE, 'indicator cadence must be one of ' + '/'.join(CADENCE) + ': ' + i['id'])
+        if 'collect' in i:
+            text(i['collect'], 'indicator collect', 8)
         require(re.fullmatch(r'[a-z0-9][a-z0-9-]{2,63}', i['id']) and i['id'] not in seen, 'invalid/duplicate indicator id ' + str(i['id']))
         seen.add(i['id'])
         text(i['name'], 'indicator name', 4); text(i['definition'], 'indicator definition', 12); text(i['comparability'], 'indicator comparability', 8)
@@ -90,16 +119,61 @@ def load_indicators(root, by):
             m = next((m for m in e.get('metrics', []) if m['label'] == o['metric_label']), None)
             require(m is not None, path + ': metric label not on evidence ' + o['evidence_id'])
             require(isinstance(o['value'], (int, float)) and not isinstance(o['value'], bool), path + ': value must be numeric')
-            literal = ('%g' % o['value'])
-            stated = [float(x) for x in NUM.findall(m['value'].replace(',', '').replace('，', ''))]
-            require(float(o['value']) in stated, path + f': value {literal} not stated in metric "{m["value"]}"')
+            require(stated(m['value'], o['value']), path + f': value {o["value"]:g} not stated in metric "{m["value"]}"')
             require(o['basis'] in BASIS, path + ': basis must be one of ' + '/'.join(sorted(BASIS)))
             text(o['subject'], path + ' subject', 2)
             k = (o['indicator'], o['evidence_id'], o['subject'])
             require(k not in keys, path + ': duplicate observation ' + str(k))
             keys.add(k)
             obs.append({**o, 'date': e['event_date'], 'file': path, 'context': m['context']})
+    for e in sorted((n for n in by.values() if verified(n)), key=lambda n: n['id']):
+        for m in e.get('metrics', []):
+            b = metric_binding(m, seen, 'Evidence ' + e['id'] + ' metric ' + m['label'])
+            if not b:
+                continue
+            k = (b['indicator'], e['id'], b['subject'])
+            if k in keys:
+                continue
+            keys.add(k)
+            obs.append({'indicator': b['indicator'], 'evidence_id': e['id'], 'metric_label': m['label'], 'value': b['number'],
+                        'subject': b['subject'], 'basis': b['basis'], 'date': b.get('as_of', e['event_date']), 'file': 'leaf', 'context': m['context']})
     return cat['indicators'], obs
+
+
+def indicator_checks(root):
+    """Latest recorded collection attempt per indicator, from immutable discovery runs."""
+    last = {}
+    for _, r in load_json_dir(root, 'discovery/runs'):
+        for c in r.get('indicator_checks') or []:
+            k = c.get('indicator')
+            if isinstance(k, str) and (k not in last or r.get('date', '') >= last[k]['date']):
+                last[k] = {'date': r.get('date', ''), 'outcome': c.get('outcome', '')}
+    return last
+
+
+def indicator_queue(view, asof, checks=None):
+    """Collection tasks for the daily agents: what is missing or stale, and where to look.
+    Within a state, indicators checked longest ago come first, so no item starves."""
+    checks = checks or {}
+    rank = {'未覆盖': 0, '单时点': 1, '时间序列': 2}
+    out = []
+    for i in view:
+        c, cad = i['coverage'], i.get('cadence', '事件')
+        due = CADENCE[cad]
+        age = (asof - date.fromisoformat(c['last'])).days if c['last'] else None
+        if c['state'] == '未覆盖':
+            why = '还没有任何数值'
+        elif c['state'] == '单时点':
+            why = '只有一个时点，需要补上一代/上一期或等下一期'
+        elif age is not None and age > due:
+            why = f'最新数值距今 {age} 天，超过{cad}更新周期（{due} 天）'
+        else:
+            continue
+        ck = checks.get(i['id'], {})
+        out.append({'id': i['id'], 'name': i['name'], 'state': c['state'], 'cadence': cad, 'last': c['last'], 'age_days': age,
+                    'reason': why, 'collect': i.get('collect', ''), 'watch': i['watch'],
+                    'last_checked': ck.get('date'), 'last_outcome': ck.get('outcome')})
+    return sorted(out, key=lambda x: (rank[x['state']], x['last_checked'] or '', -(x['age_days'] or 0), x['id']))
 
 
 def indicator_view(indicators, obs):
@@ -270,7 +344,8 @@ def build(root, rows):
     return {'as_of': asof.isoformat(), 'propositions': sorted(props, key=lambda p: p['days_to_horizon']),
             'candidates': sorted(candidates, key=lambda c: c['path'], reverse=True),
             'clusters': cl, 'legacy_directions': legacy,
-            'indicators': indicator_view(indicators, obs),
+            'indicators': (view := indicator_view(indicators, obs)),
+            'indicator_queue': indicator_queue(view, asof, indicator_checks(root)),
             'rules': {'cluster_days': CLUSTER_DAYS, 'recent_days': RECENT_DAYS, 'min_signals': MIN_SIGNALS}}
 
 
