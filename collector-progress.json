@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 107,
+    "requests": 119,
     "cap": 171,
-    "cursor": "coherent.com"
+    "cursor": "cornell.edu"
   },
   "day": {
     "date": "2026-12-25",
@@ -555,6 +555,35 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "colt.net": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "consoleconnect.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -563,5 +592,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:16:31.066567Z"
+  "updated_at": "2026-12-26T01:17:37.751864Z"
 }
