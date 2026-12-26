@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 197,
+    "canonical_entity_count": 204,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2978,6 +2978,120 @@
           "source_url": "https://arxiv.org/abs/2612.41225"
         }
       ]
+    },
+    {
+      "id": "tech-7df650ff3733d17b",
+      "name": "NVFP4 KV Cache",
+      "type": "technology",
+      "aliases": [
+        "NVFP4 KV Cache",
+        "NVFP4 KV cache"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-0a52ba949465d704a45a60b0",
+          "mention": "NVFP4 KV Cache",
+          "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+        }
+      ]
+    },
+    {
+      "id": "tech-cd0ee6a201442c04",
+      "name": "可重构智能表面",
+      "type": "technology",
+      "aliases": [
+        "可重构智能表面",
+        "RIS",
+        "reconfigurable intelligent surface"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-448afa0de3b15b69129e8bbe",
+          "mention": "可重构智能表面",
+          "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075"
+        }
+      ]
+    },
+    {
+      "id": "concept-77db8507ca5a5d88",
+      "name": "相位量化",
+      "type": "concept",
+      "aliases": [
+        "相位量化",
+        "非均匀相位量化",
+        "phase quantization"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-448afa0de3b15b69129e8bbe",
+          "mention": "相位量化",
+          "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075"
+        }
+      ]
+    },
+    {
+      "id": "tech-1f25c4f931303902",
+      "name": "ruApps",
+      "type": "technology",
+      "aliases": [
+        "ruApps",
+        "Radio Unit applications"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5abba90b18557cab50ea147f",
+          "mention": "ruApps",
+          "source_url": "https://arxiv.org/abs/2612.39874"
+        }
+      ]
+    },
+    {
+      "id": "tech-c2562e7e3b878d62",
+      "name": "O-RU",
+      "type": "technology",
+      "aliases": [
+        "O-RU",
+        "Open Radio Unit"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5abba90b18557cab50ea147f",
+          "mention": "O-RU",
+          "source_url": "https://arxiv.org/abs/2612.39874"
+        }
+      ]
+    },
+    {
+      "id": "org-01261264ca5dcdf6",
+      "name": "TerraFlow Energy",
+      "type": "organization",
+      "aliases": [
+        "TerraFlow Energy"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-175f8ca8a40ec601746d2909",
+          "mention": "TerraFlow Energy",
+          "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/"
+        }
+      ]
+    },
+    {
+      "id": "tech-47c4d0c6cebf74da",
+      "name": "钒液流电池",
+      "type": "technology",
+      "aliases": [
+        "钒液流电池",
+        "vanadium redox flow battery",
+        "VRFB"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-175f8ca8a40ec601746d2909",
+          "mention": "钒液流电池",
+          "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -4405,6 +4519,15 @@
           ]
         },
         {
+          "id": "tech-7df650ff3733d17b",
+          "name": "NVFP4 KV Cache",
+          "type": "technology",
+          "matched_aliases": [
+            "NVFP4 KV Cache",
+            "NVFP4 KV cache"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -4622,11 +4745,27 @@
       "path": "nodes/e-175f8ca8a40ec601746d2909.md",
       "resolved_entities": [
         {
+          "id": "org-01261264ca5dcdf6",
+          "name": "TerraFlow Energy",
+          "type": "organization",
+          "matched_aliases": [
+            "TerraFlow Energy"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-47c4d0c6cebf74da",
+          "name": "钒液流电池",
+          "type": "technology",
+          "matched_aliases": [
+            "钒液流电池"
           ]
         }
       ],
@@ -6720,7 +6859,26 @@
         "base_sha": "e5f41a8aea78ff120119f40e53f3ee4e817fdc73"
       },
       "path": "nodes/e-448afa0de3b15b69129e8bbe.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-77db8507ca5a5d88",
+          "name": "相位量化",
+          "type": "concept",
+          "matched_aliases": [
+            "非均匀相位量化",
+            "相位量化"
+          ]
+        },
+        {
+          "id": "tech-cd0ee6a201442c04",
+          "name": "可重构智能表面",
+          "type": "technology",
+          "matched_aliases": [
+            "可重构智能表面",
+            "RIS"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -8025,11 +8183,28 @@
       "path": "nodes/e-5abba90b18557cab50ea147f.md",
       "resolved_entities": [
         {
+          "id": "tech-1f25c4f931303902",
+          "name": "ruApps",
+          "type": "technology",
+          "matched_aliases": [
+            "Radio Unit applications",
+            "ruApps"
+          ]
+        },
+        {
           "id": "tech-6ae6315ef818c054",
           "name": "Massive MIMO",
           "type": "technology",
           "matched_aliases": [
             "Massive MIMO"
+          ]
+        },
+        {
+          "id": "tech-c2562e7e3b878d62",
+          "name": "O-RU",
+          "type": "technology",
+          "matched_aliases": [
+            "O-RU"
           ]
         }
       ],
@@ -23726,7 +23901,7 @@
         "legacy_unreviewed": 23,
         "pending": 71,
         "closed": 23,
-        "entity_candidates": 62,
+        "entity_candidates": 55,
         "relation_candidates": 60,
         "trend_candidates": 4
       },
@@ -23943,22 +24118,7 @@
         {
           "id": "e-0a52ba949465d704a45a60b0",
           "state": "pending",
-          "entities": [
-            {
-              "key": "nvfp4kv",
-              "mention": "NVFP4 KV Cache",
-              "verification": "发布说明明确 NVFP4 KV Cache 用于全注意力层、与滑窗层 FP8 配对，是本版新增的缓存机制。",
-              "candidate": {
-                "name": "NVFP4 KV Cache",
-                "type": "technology",
-                "aliases": [
-                  "NVFP4 KV cache"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "vllm",
@@ -23974,9 +24134,9 @@
                 "source_locator": "Release Highlights 的 Attention 与 KV cache 条目",
                 "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "project-ec8207a3dde607f7",
-              "object_id": null
+              "object_id": "tech-7df650ff3733d17b"
             }
           ],
           "trend_candidates": [],
@@ -24012,35 +24172,7 @@
         {
           "id": "e-175f8ca8a40ec601746d2909",
           "state": "pending",
-          "entities": [
-            {
-              "key": "terraflow",
-              "mention": "TerraFlow Energy",
-              "verification": "新闻稿明确 TerraFlow Energy 为该卓越中心的宣布方与液流电池技术提供方。",
-              "candidate": {
-                "name": "TerraFlow Energy",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "vrfb",
-              "mention": "钒液流电池",
-              "verification": "新闻稿明确 250 MWh 钒液流电池系统带 LDUPS 长时不间断电源技术。",
-              "candidate": {
-                "name": "钒液流电池",
-                "type": "technology",
-                "aliases": [
-                  "vanadium redox flow battery",
-                  "VRFB"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "terraflow",
@@ -24056,9 +24188,9 @@
                 "source_locator": "新闻稿 VRFB 与 LDUPS 段落",
                 "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-01261264ca5dcdf6",
+              "object_id": "tech-47c4d0c6cebf74da"
             }
           ],
           "trend_candidates": [],
@@ -24536,38 +24668,7 @@
         {
           "id": "e-448afa0de3b15b69129e8bbe",
           "state": "pending",
-          "entities": [
-            {
-              "key": "ris",
-              "mention": "可重构智能表面",
-              "verification": "摘要明确可重构智能表面（RIS）为 28 GHz 四态 PIN 二极管单元构成的毫米波反射阵列。",
-              "candidate": {
-                "name": "可重构智能表面",
-                "type": "technology",
-                "aliases": [
-                  "RIS",
-                  "reconfigurable intelligent surface"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "phaseq",
-              "mention": "相位量化",
-              "verification": "摘要明确相位量化指四态离散相位对连续理想相位的近似，其非均匀间距是本文研究对象。",
-              "candidate": {
-                "name": "相位量化",
-                "type": "concept",
-                "aliases": [
-                  "非均匀相位量化",
-                  "phase quantization"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ris",
@@ -24583,9 +24684,9 @@
                 "source_locator": "摘要四态相位与 RMS 误差段落",
                 "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-cd0ee6a201442c04",
+              "object_id": "concept-77db8507ca5a5d88"
             }
           ],
           "trend_candidates": [],
@@ -24788,36 +24889,7 @@
         {
           "id": "e-5abba90b18557cab50ea147f",
           "state": "pending",
-          "entities": [
-            {
-              "key": "ruapps",
-              "mention": "ruApps",
-              "verification": "摘要明确 ruApps 为运行在 O-RU 托管环境、观测 RF 状态并请求有界射频动作的应用模型。",
-              "candidate": {
-                "name": "ruApps",
-                "type": "technology",
-                "aliases": [
-                  "Radio Unit applications"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "oru",
-              "mention": "O-RU",
-              "verification": "摘要明确 O-RU 为射频信号生成与观测所在的无线单元，是 ruApp 的运行位置。",
-              "candidate": {
-                "name": "O-RU",
-                "type": "technology",
-                "aliases": [
-                  "Open Radio Unit"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ruapps",
@@ -24833,9 +24905,9 @@
                 "source_locator": "arXiv 摘要应用模型定义句",
                 "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-1f25c4f931303902",
+              "object_id": "tech-c2562e7e3b878d62"
             }
           ],
           "trend_candidates": [],
@@ -26637,7 +26709,6 @@
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
-        "e-448afa0de3b15b69129e8bbe",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
