@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 25,
+    "requests": 37,
     "cap": 171,
-    "cursor": "amplitechgroup.com"
+    "cursor": "arista.com"
   },
   "day": {
     "date": "2026-12-25",
@@ -357,6 +357,33 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "anritsu.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "anthropic.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -365,5 +392,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:09:17.203930Z"
+  "updated_at": "2026-12-26T01:10:20.703272Z"
 }
