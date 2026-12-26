@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-src-fix",
+    "branch": "fix/source-collector-late-slots",
+    "base_sha": "3332033e76af97eb5fbfedf7e2ba8035a24f6eac",
+    "acquired_at": "2026-12-26T00:54:16.603283+00:00"
+  },
   "last_release": {
     "owner": "claude-ind-autogrow",
     "branch": "candidate/indicator-autogrowth",
