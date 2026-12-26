@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-25",
+ "base_sha": "009d21881e514f51fc7010aa9c5ded98685bfcc1",
+ "limitations": "晚间班新机构域名 1 个：实际打开官方新闻稿核实身份后准入 wireless 组；准入不算访问覆盖，历史扫描另行轮转。",
+ "candidates": [
+  {
+   "domain": "huawei.com",
+   "group": "wireless",
+   "role": "无线与光网络设备商官方新闻发布",
+   "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+   "title": "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network",
+   "verification": "2026-12-25 实际打开 huawei.com 官方新闻稿两篇（Zain Bahrain 5G-A 整网框架、Zong LampSite 室内 5G），核对发布主体为 Huawei、技术范围为 5G-A 无线与室内分布，与 wireless 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-25",
+   "query": "当日晚报通信条目一手源核实（华为官网）",
+   "status": "admitted"
+  }
+ ]
+}
