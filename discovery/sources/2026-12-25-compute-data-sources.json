@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "kind": "incremental",
+  "agent": "claude-code-source-admission",
+  "date": "2026-12-25",
+  "base_sha": "de16cae0cc0de42718e81102ceada1f223f410c9",
+  "limitations": "应用户要求补充 AI 算力、模型、芯片/存储出货、电力与网络测量类信源 20 个候选：19 个实际打开首页与同域实质页面后准入，ferc.gov 因拦截暂挂。分析/汇总机构（Epoch AI、SemiAnalysis、TrendForce、Dell'Oro、LightCounting、TeleGeography、GSMA、AI Index）只作检索线索，不作证据主信源；准入不算访问覆盖，历史窗口另行轮转。",
+  "candidates": [
+    {
+      "domain": "epoch.ai",
+      "group": "compute",
+      "role": "AI 算力、模型与数据中心趋势研究机构（数据库与研究）；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://epoch.ai/data-insights/company-spending-breakdown",
+      "title": "Compute accounts for the majority of expenses of AI companies",
+      "verification": "2026-12-25 实际打开 epoch.ai 首页与 Data Insight（2026-02-04），自述为研究 AI 趋势与治理的研究机构，内容 CC BY 免费；覆盖 AI 芯片销量、数据中心、模型参数与训练算力数据库。",
+      "checked_date": "2026-12-25",
+      "query": "AI compute model parameters training data datacenter dataset research institute",
+      "status": "admitted"
+    },
+    {
+      "domain": "semianalysis.com",
+      "group": "compute",
+      "role": "半导体与 AI 供应链独立研究分析公司；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://semianalysis.com/accelerator-hbm-model/",
+      "title": "Accelerator & HBM Model: AI Chip Shipments & Supply Data",
+      "verification": "2026-12-25 实际打开 semianalysis.com 首页、About 与 Accelerator & HBM Model 页，自述为覆盖半导体与 AI 供应链的独立研究分析公司；部分内容与机构模型付费。页面 HTML 中出现 staging/test 主机名链接，未影响主域身份。",
+      "checked_date": "2026-12-25",
+      "query": "AI accelerator HBM shipments supply chain analysis",
+      "status": "admitted"
+    },
+    {
+      "domain": "top500.org",
+      "group": "compute",
+      "role": "全球超算榜单原始发布方（Rmax/Rpeak/功耗/核数）",
+      "source_url": "https://top500.org/lists/top500/2026/11/",
+      "title": "November 2026 | TOP500",
+      "verification": "2026-12-25 实际打开 top500.org 与 2026 年 11 月榜单页，榜单表格可见；半年一期的原始排名数据。",
+      "checked_date": "2026-12-25",
+      "query": "supercomputer list November 2026 Rmax power",
+      "status": "admitted"
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "group": "compute",
+      "role": "模型与推理 API 的独立测评机构（自有方法学的能力/成本/速度指数）",
+      "source_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2",
+      "verification": "2026-12-25 实际打开首页与 2026-12-21 文章页；指数为其自有方法学测评，引用时须注明口径。",
+      "checked_date": "2026-12-25",
+      "query": "independent LLM benchmark cost speed index",
+      "status": "admitted"
+    },
+    {
+      "domain": "chipsandcheese.com",
+      "group": "compute",
+      "role": "CPU/GPU 微架构深度实测与分析（Substack）",
+      "source_url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "AMD’s Venice SoC: Navigating the Data Canals",
+      "verification": "2026-12-25 实际打开同域文章（2026-12-20）；微架构测量与分析，测量值须注明测试条件。",
+      "checked_date": "2026-12-25",
+      "query": "microarchitecture measurement memory bandwidth latency",
+      "status": "admitted"
+    },
+    {
+      "domain": "trendforce.com",
+      "group": "compute",
+      "role": "存储/半导体市场研究机构（HBM、DRAM、AI 服务器出货）；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+      "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
+      "verification": "2026-12-25 实际打开 TrendForce 新闻中心稿（URL 日期 2026-12-24）；新闻稿免费，数据库需会员。",
+      "checked_date": "2026-12-25",
+      "query": "HBM DRAM AI server shipment market research",
+      "status": "admitted"
+    },
+    {
+      "domain": "servethehome.com",
+      "group": "network",
+      "role": "服务器、存储与网络硬件上手评测媒体",
+      "source_url": "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/",
+      "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner - ServeTheHome",
+      "verification": "2026-12-25 实际打开同域评测（2026-12-24）；上手实测类媒体，规格须回到厂商原始文档核对。",
+      "checked_date": "2026-12-25",
+      "query": "server switch NIC hands-on review",
+      "status": "admitted"
+    },
+    {
+      "domain": "ethernetalliance.org",
+      "group": "network",
+      "role": "以太网产业联盟（以太网速率路线图）",
+      "source_url": "https://ethernetalliance.org/technology/ethernet-roadmap/",
+      "title": "2026 Ethernet Roadmap - Ethernet Alliance",
+      "verification": "2026-12-25 实际打开 2026 Ethernet Roadmap 页；产业联盟而非标准组织，标准节点以 IEEE 802.3 为准。",
+      "checked_date": "2026-12-25",
+      "query": "Ethernet roadmap port speed 1.6T",
+      "status": "admitted"
+    },
+    {
+      "domain": "openrouter.ai",
+      "group": "demand",
+      "role": "模型路由平台的 token 用量排行（平台内数据）",
+      "source_url": "https://openrouter.ai/rankings",
+      "title": "LLM Rankings | OpenRouter",
+      "verification": "2026-12-25 实际打开 rankings 页（周 token 用量）；仅代表该平台用户，存在样本偏差，不代表全市场。",
+      "checked_date": "2026-12-25",
+      "query": "LLM token usage weekly ranking demand",
+      "status": "admitted"
+    },
+    {
+      "domain": "delloro.com",
+      "group": "demand",
+      "role": "电信、数据中心与企业网络市场研究机构；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://www.delloro.com/newsroom/6g-ran-market-forecast-2035/",
+      "title": "6G RAN Market to Approach $30 Billion by 2035",
+      "verification": "2026-12-25 实际打开同域新闻稿（2026-12-22）；新闻稿免费，完整报告付费。",
+      "checked_date": "2026-12-25",
+      "query": "telecom RAN optical transport data center switch market share",
+      "status": "admitted"
+    },
+    {
+      "domain": "ntia.gov",
+      "group": "wireless",
+      "role": "美国商务部国家电信与信息管理局（频谱与宽带政策）",
+      "source_url": "https://www.ntia.gov/blog/2026/assistant-secretary-roth-one-year-results-ntia",
+      "title": "Assistant Secretary Roth: One Year of Results at NTIA | National Telecommunications and Information Administration",
+      "verification": "2026-12-25 实际打开 www.ntia.gov 与 2026-08-20 页面；北美频谱政策原始发布方。",
+      "checked_date": "2026-12-25",
+      "query": "US spectrum policy NTIA",
+      "status": "admitted"
+    },
+    {
+      "domain": "ookla.com",
+      "group": "wireless",
+      "role": "众包网络速率实测与分析",
+      "source_url": "https://www.ookla.com/articles/assessing-the-land-grab-in-the-u-s-fiber-market",
+      "title": "Assessing the 'Land Grab' in the U.S. Fiber Market: Who’s Next? | Ookla®",
+      "verification": "2026-12-25 实际打开同域文章（2026-09-28）；首页提示 Accenture 收购 Ookla，所有权可能变化，部分数据为商业产品。",
+      "checked_date": "2026-12-25",
+      "query": "mobile fixed network speed measurement",
+      "status": "admitted"
+    },
+    {
+      "domain": "gsma.com",
+      "group": "wireless",
+      "role": "移动运营商行业协会（移动经济与 5G 渗透）；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/",
+      "title": "The Mobile Economy 2026 - The Mobile Economy",
+      "verification": "2026-12-25 实际打开 The Mobile Economy 2026 页（2026-03-02）；头条统计免费，GSMA Intelligence 数据需订阅。",
+      "checked_date": "2026-12-25",
+      "query": "mobile economy 5G adoption subscribers",
+      "status": "admitted"
+    },
+    {
+      "domain": "lightcounting.com",
+      "group": "optical-device",
+      "role": "光器件与光模块市场研究机构；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://www.lightcounting.com/report/december-2026-quarterly-market-update-384",
+      "title": "LightCounting :: December 2026 Quarterly Market Update",
+      "verification": "2026-12-25 实际打开 2026 年 12 月季度更新页；仅摘要公开，报告付费。",
+      "checked_date": "2026-12-25",
+      "query": "optical transceiver market shipments",
+      "status": "admitted"
+    },
+    {
+      "domain": "telegeography.com",
+      "group": "optical-wan",
+      "role": "电信网络、海缆与国际带宽研究机构；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://resources.telegeography.com/mergers-acquisitions-december-2026",
+      "title": "M&A Monthly: December 2026",
+      "verification": "2026-12-25 实际打开同域 resources 页（2026-12-16）；主域跳转 www2；核心数据库需订阅。",
+      "checked_date": "2026-12-25",
+      "query": "submarine cable international bandwidth",
+      "status": "admitted"
+    },
+    {
+      "domain": "eia.gov",
+      "group": "facility",
+      "role": "美国能源信息署（电力统计原始数据）",
+      "source_url": "https://www.eia.gov/electricity/monthly/",
+      "title": "Electric Power Monthly - U.S. Energy Information Administration (EIA)",
+      "verification": "2026-12-25 实际打开 Electric Power Monthly（2026-12-22 发布）；命令行请求返回 403，自动采集可能受阻，需记录为 blocked 而非重置新鲜度。",
+      "checked_date": "2026-12-25",
+      "query": "US electricity consumption data center power",
+      "status": "admitted"
+    },
+    {
+      "domain": "pjm.com",
+      "group": "facility",
+      "role": "美国最大区域电网运营商（容量市场与负荷预测）",
+      "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+      "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+      "verification": "2026-12-25 实际打开 pjm.com 首页新闻列表与 2026-12-22 新闻稿 PDF（200）；PDF 文本未能抽取，标题与日期取自首页列表。",
+      "checked_date": "2026-12-25",
+      "query": "data center load forecast capacity auction",
+      "status": "admitted"
+    },
+    {
+      "domain": "ercot.com",
+      "group": "facility",
+      "role": "德州电网可靠性委员会（数据中心影响报告）",
+      "source_url": "https://www.ercot.com/about/legal/data-center-impact-report",
+      "title": "Data Center Impact Report",
+      "verification": "2026-12-25 实际打开 ERCOT 数据中心影响报告页（ERCOT Report on Data Center State and Community Impacts）；页面未显示发布日期。",
+      "checked_date": "2026-12-25",
+      "query": "large load interconnection data center Texas",
+      "status": "admitted"
+    },
+    {
+      "domain": "hai.stanford.edu",
+      "group": "research",
+      "role": "斯坦福 HAI 的 AI Index 年度报告（独立发布渠道）；属分析/汇总机构，仅作开放检索线索，数字须回到原始来源（财报、厂商规格、模型卡、监管文件）核实后才可入证据或指标",
+      "source_url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "title": "The 2026 AI Index Report | Stanford HAI",
+      "verification": "2026-12-25 实际打开 2026 AI Index 页；hai.stanford.edu 为斯坦福大学下的独立研究所发布渠道，报告汇编大量第三方数据。",
+      "checked_date": "2026-12-25",
+      "query": "AI Index annual report indicators",
+      "status": "admitted"
+    },
+    {
+      "domain": "ferc.gov",
+      "group": "facility",
+      "verification": "2026-12-25 尝试打开 ferc.gov 首页与新闻页，均被 Cloudflare 质询拦截（403），未看到页面内容，身份未经页面核实。",
+      "checked_date": "2026-12-25",
+      "query": "FERC large load interconnection order data center",
+      "status": "held",
+      "next_check": "换用可访问的 FERC eLibrary 或官方 RSS 页面实际打开后再审；不可用前不准入。"
+    }
+  ]
+}
