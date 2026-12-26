@@ -113,6 +113,7 @@ def rebuild():
                if re.fullmatch(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}',p.stem)]
     by_path={x['path'].replace(chr(92),'/'):x for x in syntheses}
     for p in sorted((ROOT/'synthesis'/'stages').glob('*.json')):
+        if p.name.endswith('.hype.json'):continue
         add=json.loads(p.read_text(encoding='utf-8'));target=by_path.get(add.get('report'))
         if not target:continue
         for it in add.get('items',[]):
@@ -120,6 +121,15 @@ def rebuild():
             if 0<=it['index']<len(items) and items[it['index']]['title']==it['title']:
                 items[it['index']].update(priority=it['priority'],stages=it['stages'],**({'short':it['short']} if it.get('short') else {}))
         target['stage_addendum']={'path':str(p.relative_to(ROOT)),'review_date':add['review_date'],'method':add['method'],'count':len(add.get('items',[]))}
+    # Expectation-curve addenda (*.hype.json) append one 市场预期 placement per item after stage addenda.
+    for p in sorted((ROOT/'synthesis'/'stages').glob('*.hype.json')):
+        add=json.loads(p.read_text(encoding='utf-8'));target=by_path.get(add.get('report'))
+        if not target:continue
+        for it in add.get('items',[]):
+            items=target.get(it['section'],[])
+            if 0<=it['index']<len(items) and items[it['index']]['title']==it['title']:
+                row=items[it['index']];row['stages']=[s for s in row.get('stages',[]) if s.get('curve')!='市场预期']+[it['stage']]
+        target['hype_addendum']={'path':str(p.relative_to(ROOT)),'review_date':add['review_date'],'method':add['method'],'count':len(add.get('items',[]))}
     pages={'publications':json.loads((ROOT/'scripts'/'publication-history.json').read_text(encoding='utf-8')),'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),
            'required_fields':json.loads((ROOT/'api'/'submission.schema.json').read_text(encoding='utf-8'))['properties']['records']['items']['required']}

@@ -928,7 +928,7 @@ function curvePanel([name,desc,tone,phases,ts,f],rows,num){
 function stageLandscape(r){
  const {rows,num}=stageNumbers(r),staged=rows.filter(x=>(x.t.stages||[]).length);
  if(!staged.length)return '';
- const hyped=rows.filter(x=>stageOf(x.t,'市场预期')).length,hypeNote='<p class="rf-foot rf-note">曲线上的点只来自周期报告对「市场预期」的逐项定位，每个点都须有公开可核实的依据（发布或投资密度、推迟或撤回、指标未达预期等），不按舆论热度推断；依据不足的项不画。本期 '+rows.length+' 项中 '+hyped+' 项已定位。曲线形状只是示意，不表示数值。各项的技术成熟与产业落地阶段见各项卡片。'+(r.stage_addendum?' 本期阶段补注（'+esc(r.stage_addendum.review_date)+'）的说明：'+esc(r.stage_addendum.method):'')+'</p>';
+ const hyped=rows.filter(x=>stageOf(x.t,'市场预期')).length,hypeNote='<p class="rf-foot rf-note">曲线上的点只来自周期报告对「市场预期」的逐项定位，每个点都须有公开可核实的依据（发布或投资密度、推迟或撤回、指标未达预期等），不按舆论热度推断；依据不足的项不画。本期 '+rows.length+' 项中 '+hyped+' 项已定位。曲线形状只是示意，不表示数值。各项的技术成熟与产业落地阶段见各项卡片。'+(r.hype_addendum?' 期望定位来自 '+esc(r.hype_addendum.review_date)+' 发布的市场预期补注（只追加，不改原报告）：'+esc(r.hype_addendum.method):r.stage_addendum?' 本期阶段补注（'+esc(r.stage_addendum.review_date)+'）的说明：'+esc(r.stage_addendum.method):'')+'</p>';
  return '<section class="sj-section sc-wrap" id="sj-stages"><div class="sj-section-head"><h2>阶段全景</h2><span class="small">各项判断在期望曲线（Hype Cycle）上的位置</span></div><div class="rf-card sc-card"><svg width="0" height="0" style="position:absolute"><defs><marker id="scArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="sc-arrowhead"/></marker></defs></svg>'+curvePanel(STAGE_CURVES[2],rows,num)+hypeNote+'</div></section>'+stageQuadrant(rows,num)
 }
 function stageQuadrant(rows,num){

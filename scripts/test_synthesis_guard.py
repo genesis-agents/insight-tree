@@ -3,7 +3,7 @@ from pathlib import Path
 from trend_guard import validate_trend_claims
 from copy import deepcopy
 from datetime import date
-from synthesis_guard import validate, changed_paths, snapshot_stats, validate_addendum
+from synthesis_guard import validate, changed_paths, snapshot_stats, validate_addendum, validate_hype_addendum
 
 NODES=[{'id':'root','kind':'root','parent':None},
        {'id':'domain','kind':'domain','parent':'root'},
@@ -138,6 +138,33 @@ class SynthesisTests(unittest.TestCase):
     def test_empty_allowed(self):
         p=deepcopy(REPORT);p['key_trends']=[]
         self.assertEqual(validate(R,p,'base',PATH),0)
+class HypeAddendumTests(unittest.TestCase):
+    def setUp(self):
+        self.report=deepcopy(REPORT);self.report['version']=1;self.report['key_trends']=[dict(ITEM_V1)]
+        self.path='synthesis/stages/weekly-2026-12-27.hype.json'
+        self.add={'version':1,'agent':'periodic-synthesis','report':PATH,'review_date':'2026-12-28','base_sha':'base','method':'Placed from launch density',
+                  'items':[{'section':'key_trends','index':0,'title':'Research judgment',
+                            'stage':{'curve':'市场预期','phase':'期望升温','previous':'','basis':'Two vendors launched products','evidence_ids':['e-1','e-2']}}]}
+    def test_valid_any_version(self):
+        self.assertEqual(validate_hype_addendum(self.report,self.add,'base',self.path),1)
+        v3=deepcopy(REPORT);self.assertEqual(validate_hype_addendum(v3,self.add,'base',self.path),1)
+    def test_scope(self):
+        self.assertEqual(changed_paths([('A',self.path),('M','tree.html')]),self.path)
+        with self.assertRaises(ValueError):changed_paths([('A',self.path),('A','synthesis/stages/weekly-2026-12-27.json'),('M','tree.html')])
+    def test_rejects(self):
+        for key,val in (('base_sha','other'),('report','synthesis/weekly-2026-12-20.json'),('review_date','2026-12-27'),('method','')):
+            a=deepcopy(self.add);a[key]=val
+            with self.assertRaises(ValueError):validate_hype_addendum(self.report,a,'base',self.path)
+        for patch in ({'curve':'技术成熟','phase':'现场试验'},{'phase':'爆发'},{'evidence_ids':['e-3']},{'basis':''}):
+            a=deepcopy(self.add);a['items'][0]['stage'].update(patch)
+            with self.assertRaises(ValueError,msg=str(patch)):validate_hype_addendum(self.report,a,'base',self.path)
+        a=deepcopy(self.add);a['items'][0]['title']='Other'
+        with self.assertRaises(ValueError):validate_hype_addendum(self.report,a,'base',self.path)
+        a=deepcopy(self.add);a['items'].append(deepcopy(a['items'][0]))
+        with self.assertRaises(ValueError):validate_hype_addendum(self.report,a,'base',self.path)
+        placed=deepcopy(REPORT);del placed['key_trends'][0]['hype_gap']
+        placed['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'萌芽','previous':'','basis':'First launch','evidence_ids':['e-1']})
+        with self.assertRaises(ValueError):validate_hype_addendum(placed,self.add,'base',self.path)
 class StageAddendumTests(unittest.TestCase):
     def setUp(self):
         self.report=deepcopy(REPORT);self.report['version']=1;self.report['key_trends']=[dict(ITEM_V1)]

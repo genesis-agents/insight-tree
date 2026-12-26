@@ -134,6 +134,32 @@ def validate_addendum(report,add,base_sha,path):
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
     return len(items)
 
+HYPE_ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2})\.hype\.json')
+HYPE_ITEM={'section','index','title','stage'}
+
+def validate_hype_addendum(report,add,base_sha,path):
+    """Append-only expectation-curve (市场预期) placement for a published report of any version.
+
+    One file per report. Each placement cites the item's own verified evidence; items the
+    report already placed on the expectation curve cannot be re-placed here."""
+    m=HYPE_ADDENDUM.fullmatch(path)
+    require(m and isinstance(add,dict) and set(add)==ADD_FIELDS,'Invalid expectation addendum fields')
+    require(add['version']==1 and add['agent']=='periodic-synthesis' and add['base_sha']==base_sha,'Invalid or stale expectation addendum')
+    require(add['report']==f'synthesis/{m.group(1)}.json','Expectation addendum must name the report it annotates')
+    require(exact_date(add['review_date'])>=exact_date(report['review_date']),'Addendum cannot predate its report')
+    text_field(add,'method')
+    items=add['items'];require(isinstance(items,list) and items,'Expectation addendum must place at least one item')
+    seen=set()
+    for it in items:
+        require(isinstance(it,dict) and set(it)==HYPE_ITEM and it['section'] in SECTIONS,'Invalid expectation addendum item')
+        rows=report[it['section']];idx=it['index']
+        require(isinstance(idx,int) and 0<=idx<len(rows) and rows[idx]['title']==it['title'],'Addendum item must match a report item exactly')
+        require((it['section'],idx) not in seen,'Duplicate addendum item');seen.add((it['section'],idx))
+        require(isinstance(it['stage'],dict) and it['stage'].get('curve')=='市场预期','Expectation addendum places only the 市场预期 curve')
+        require(not any(st.get('curve')=='市场预期' for st in rows[idx].get('stages',[])),'Item is already on the expectation curve')
+        validate_stages([it['stage']],rows[idx]['evidence_ids'])
+    return len(items)
+
 def validate_triage(reg,report,newly):
     """v3: explicit disposition of every newly ingested leaf and every open signal cluster."""
     cited={i for s in SECTIONS for it in report[s] for i in it['evidence_ids']+it['counter_evidence_ids']}
@@ -223,7 +249,7 @@ def newly_ingested(base,reg,review_date):
     return ids(reg)-ids(old)
 
 def changed_paths(changes):
-    added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p))]
+    added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p) or HYPE_ADDENDUM.fullmatch(p))]
     require(len(added)==1 and set(map(tuple,changes))=={('A',added[0]),('M','tree.html')},
             'Synthesis PR must add exactly one report or stage addendum and update only the generated tree')
     return added[0]
@@ -233,6 +259,12 @@ def main():
     require(git('merge-base',base,'HEAD')==base,'Main is not ancestor of synthesis branch')
     changes=[line.split('\t',1) for line in git('diff','--name-status','--no-renames',base,'HEAD').splitlines()]
     path=changed_paths(changes)
+    if HYPE_ADDENDUM.fullmatch(path):
+        add=json.loads((ROOT/path).read_text(encoding='utf-8'))
+        report=json.loads(git('show',f"{base}:{add.get('report','')}"))
+        count=validate_hype_addendum(report,add,base,path)
+        print(f'Synthesis gate: {count} expectation-curve placements appended to {add["report"]}, exact base {base}; report unchanged.')
+        return
     if path.startswith('synthesis/baseline-') and not ADDENDUM.fullmatch(path):
         old=git('ls-tree','-r','--name-only',base,'synthesis')
         require(not any(line.startswith('synthesis/baseline-') for line in old.splitlines()),'Baseline already exists')
