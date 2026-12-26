@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-scripts-layout",
+    "branch": "maint/scripts-layout",
+    "base_sha": "4a90f0465541cf8f7a2badc9a0541fe79128f78c",
+    "acquired_at": "2026-12-26T04:33:22.724137+00:00"
+  },
   "last_release": {
     "owner": "claude-synthesis-hype-baseline",
     "branch": "synthesis/hype-baseline-2026-12-23",
