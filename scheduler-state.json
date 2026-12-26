@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-26T07:00",
-    "owner": "scheduled-discovery-20261226-0700",
-    "role": "discovery",
-    "started_at": "2026-12-26T11:58:39Z",
-    "deadline": "2026-12-26T12:08:39Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:registry-base-d935f3eb580ff85458cdc749dc6efdd77d06cba9:source-recheck-next:global-writer-lease-before-protected-PR"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -49,7 +40,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-26T11:58:39Z",
+  "updated_at": "2026-12-26T12:00:22Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -141,6 +132,19 @@
       "ended_at": "2026-12-25T15:05:24.498282Z",
       "outcome": "budget",
       "note": "正式正常槽原子研究准入 CAS 成功，日预留由60升至80（不退款）。采集控制台账在准入前 version1、halted=false、lease=null、day=null、rounds=[]；未观察到采集器已完成任何域或429，不能确认实际遍历。全局写锁快照 lease=null，最后释放合并 SHA d935f3eb580ff85458cdc749dc6efdd77d06cba9。实时 main d935f3eb580ff85458cdc749dc6efdd77d06cba9 的 registry 核对：144节点、73已核实证据、189规范实体、64正式关系、硬重复0、未解析实体歧义0。PR #144 的证据和 PR #146 两个规范实体仍在 main，未重提 Issue #137/#145；Cloudflare One product-d15f2763e4640e7a -> uses -> Post-Quantum Cryptography tech-786b8dee6cdbe805 候选仍 ready，证据 e-5de8a6bf156e00477e08eb74 已核实且解析两端，当前无同三元组或该叶正式关系。当前 ONTOLOGY.md 与 relation-types.json 允许 product/technical_mechanism/documented_operation 角色契约；这是结构核验，不是本轮独立查源，本轮未重开原始公告。open PR 单页只有 #31（旧日志），未见该关系候选 PR。前序候选基线已过期；保留当前已读 main 快照及下一轮重新独立查源、核对最新基线、获取全局写租约后保护 PR 的准确断点。本轮无外部源扫描、新证据/实体/关系、业务 PR 或覆盖完成；写锁未取得或修改。16个已发生请求加3个结案CAS和1个预定读回，总20；截至结案计算未观察429，未重试。"
+    },
+    {
+      "slot": "2026-12-26T07:00",
+      "owner": "scheduled-discovery-20261226-0700",
+      "role": "discovery",
+      "started_at": "2026-12-26T11:58:39Z",
+      "deadline": "2026-12-26T12:08:39Z",
+      "requests": 20,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-ff7313b98ac068ceda0955346efee640f3f76b7e:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR",
+      "ended_at": "2026-12-26T12:00:22Z",
+      "outcome": "budget",
+      "note": "正式研究准入成功。最新 main 快照 ff7313b98ac068ceda0955346efee640f3f76b7e（独立已有写锁最后释放指向此合并）registry 实核 190节点、112已核实证据、197规范实体、68正式关系，硬重复及未解析实体歧义均0。本轮未造成这些既有增长。证据 e-5de8a6bf156e00477e08eb74 核实状态、Cloudflare One 与 Appliance 规范实体均在 main；候选 product-d15f2763e4640e7a|uses|tech-786b8dee6cdbe805 仍 ready，未发现相同关系，稳定ID r-02c7c2ab6763c176c4634f1a。已独立重开原始官方公告，开头明确将 PQ 加密集成至主要网络配置，2025/2026 WAN段落明确新增 IPsec 和 Appliance，结尾称平台可用；受限于厂商声明，不支持具体算法、客户生产部署或实际性能。正式类型字典 uses 允许 product/technical_mechanism/documented_operation；源明确产品采用连接保护机制，不是计算平台、研发参与、依赖或特殊标准实现。拟关系 source_documented、source_locator 应为该证据ID映射原始公告上述章节。全局写锁预检空闲，但本轮无足够预算取得写锁、生成测试并保护合入 PR、验证与释放，不写业务通道。采集器最新可核验台账为 2026-12-25，唯 manual 槽已完成，228冻结目标中57尝试（37 accessed metadata sample、16 partial、4 blocked）、138请求、1700未核实候选，剩171域无当日尝试；lease=null、halted=false，非429，不能认作研究覆盖或例行四槽遍历完成。当前日期采集尚未核验。该工作单元仅做断点源核验，未打开其他候选，未新增证据/实体/关系，未提交业务PR及完整历史窗口；保留审计原断点与新增源核实。16请求已发生 +3结案CAS+1预定读回=20，未观察429；不自动重试。"
     }
   ],
   "coverage": {
@@ -148,8 +152,8 @@
       "domain": "cloudflare.com",
       "window": 0,
       "status": "partial",
-      "note": "PR #144 的正式证据和 PR #146 的两个正式规范实体均在 PR #148 生产基线中核实。2026-12-25 重新打开原始公告，证据关联候选 relation ready；未创建新证据或实体，未穷举域。",
-      "updated_at": "2026-12-25T05:30:12Z"
+      "note": "2026-12-26 原始官方公告独立阅读（2026-02-23，https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/），核对公告开头、WAN增量段落及可用性结尾。源支持 Cloudflare One 已集成 PQC 的产品能力，新增 WAN IPsec 与 Appliance 场景；不证明具体标准算法、客户部署实测或性能。当前主干 ff7313b98ac068ceda0955346efee640f3f76b7e 下已有证据与两个正式产品实体，不重提，关系依然待入库。不构成日域枚举。",
+      "updated_at": "2026-12-26T12:00:22Z"
     },
     "cloudflare.com|365": {
       "domain": "cloudflare.com",
@@ -157,8 +161,8 @@
       "status": "partial",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "note": "同一原始公告（2026-02-23）重读、复核合并回执与已发布实体；只有既有样本，不构成历史窗口全覆盖。",
-      "updated_at": "2026-12-25T05:30:12Z"
+      "note": "本轮独立重读 2026-02-23 官方公告原始正文，落在冻结365天窗；仅此样本，未穷举或覆盖30/90窗。",
+      "updated_at": "2026-12-26T12:00:22Z"
     },
     "oiforum.com|0": {
       "domain": "oiforum.com",
@@ -168,7 +172,7 @@
       "updated_at": "2026-12-25T12:51:36Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:registry-base-d935f3eb580ff85458cdc749dc6efdd77d06cba9:source-recheck-next:global-writer-lease-before-protected-PR",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-ff7313b98ac068ceda0955346efee640f3f76b7e:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
