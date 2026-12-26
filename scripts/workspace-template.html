@@ -671,6 +671,14 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .gc-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-4px}
 .ic-line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
 .ic-queue{margin:4px 0 16px;font-size:var(--fs-sm);color:var(--ink-2)}.ic-queue summary{cursor:pointer;color:var(--ink)}.ic-queue ol{margin:8px 0 0;padding-left:22px;line-height:1.9}
+.sc-panel svg{max-height:170px}
+.sc-curve,.sc-curve.judg,.sc-curve.ok,.sc-curve.risk{stroke:var(--line-strong);stroke-width:2}
+.sc-dot{fill:var(--accent);stroke:var(--surface);stroke-width:2}
+.sc-pt text{font-size:14px;font-weight:600;fill:var(--accent-ink);pointer-events:none}
+.sc-pt:hover text,.sc-pt:focus-visible text{fill:var(--ink);text-decoration:underline}
+.sc-phase{font-size:13px;fill:var(--dim)}.sc-phase.on{fill:var(--ink-2);font-weight:500}
+.sc-num,.sc-num.judg,.sc-num.ring,.sc-num.warn{background:none;color:var(--muted);font-weight:600;min-width:1.6em;border-radius:0;padding:0;place-items:start}
+.sc-name{font-weight:600}
 </style></head>
 <body>
 <aside class="side" id="side"><div class="brand"><div class="mark" id="brandMark"></div><div class="brandcopy"><b>洞察树</b><small>INSIGHT TREE</small></div><button class="side-collapse" id="desktopToggle" data-action="toggleNav" aria-label="折叠侧栏" aria-expanded="true" title="折叠侧栏（[）"></button></div><nav id="navigation" aria-label="主导航"></nav><div class="side-footer"><button class="theme-toggle" id="themeToggle" data-action="theme"></button><div class="row" style="gap:7px"><span class="dot"></span><b>公开知识快照</b></div><span id="snapshotMeta">只读 · 不触发研究任务</span></div></aside>
@@ -888,15 +896,17 @@ function stageNumbers(r){
 }
 function stageOf(t,curve){return (t.stages||[]).find(s=>s.curve===curve)}
 function curvePanel([name,desc,tone,phases,ts,f],rows,num){
- const W=900,H=176,L=36,Rr=16,T=14,B=40,X=t=>L+t*(W-L-Rr),Y=v=>T+(1-v)*(H-T-B);
+ // Plain stage curve: thin neutral line, one small dot per occupied stage, the item numbers above it.
+ const W=1200,H=150,L=40,Rr=40,T=34,B=30,X=t=>L+t*(W-L-Rr),Y=v=>T+(1-v)*(H-T-B);
  let d='';for(let k=0;k<=120;k++){const t=k/120;d+=(k?'L':'M')+X(t).toFixed(1)+' '+Y(f(t)).toFixed(1)}
  const placed=rows.map(x=>[x,stageOf(x.t,name)]).filter(([,s])=>s&&phases.includes(s.phase));
  if(!placed.length)return '';
- const slot=new Map(),marks=placed.map(([x,s])=>{const p=phases.indexOf(s.phase),k=slot.get(p)||0;slot.set(p,k+1);const t=ts[p]+(k%2?1:-1)*Math.ceil(k/2)*.028;return {x,s,t}});
- const bands=phases.map((p,i)=>{const a=i?(ts[i-1]+ts[i])/2:0,b=i<phases.length-1?(ts[i]+ts[i+1])/2:1;return '<rect class="sc-band'+(i%2?' alt':'')+'" x="'+X(a).toFixed(1)+'" y="'+T+'" width="'+(X(b)-X(a)).toFixed(1)+'" height="'+(H-T-B)+'"/><text class="sc-phase'+(slot.has(i)?' on':'')+'" x="'+X(ts[i]).toFixed(1)+'" y="'+(H-B+18)+'" text-anchor="middle">'+esc(p)+'</text>'}).join('');
- const moves=marks.filter(m=>m.s.previous&&phases.includes(m.s.previous)&&m.s.previous!==m.s.phase).map(m=>{const t0=ts[phases.indexOf(m.s.previous)];return '<circle class="sc-prev" cx="'+X(t0).toFixed(1)+'" cy="'+Y(f(t0)).toFixed(1)+'" r="7"><title>上期：'+esc(m.s.previous)+'</title></circle><path class="sc-move" d="M'+X(t0).toFixed(1)+' '+Y(f(t0)).toFixed(1)+' L'+X(m.t).toFixed(1)+' '+Y(f(m.t)).toFixed(1)+'" marker-end="url(#scArrow)"/>'}).join('');
- const dots=marks.map(m=>{const cx=X(m.t).toFixed(1),cy=Y(f(m.t)).toFixed(1),n=num.get(m.x.t);return '<g class="sc-pt '+SYN_KIND[m.x.tab][3]+'" data-action="openInsight" data-value="'+S.report+'|'+m.x.tab+'|'+m.x.i+'" tabindex="0" role="button" aria-label="'+esc(n+' '+(m.x.t.headline||m.x.t.title)+' · '+name+' · '+m.s.phase)+'"><title>'+esc(n+'. '+(m.x.t.headline||m.x.t.title)+'\n'+name+' · '+m.s.phase+(m.s.previous&&m.s.previous!==m.s.phase?'（上期 '+m.s.previous+'）':'')+'\n依据：'+m.s.basis)+'</title><circle cx="'+cx+'" cy="'+cy+'" r="11"/><text x="'+cx+'" y="'+(+cy+4)+'" text-anchor="middle">'+n+'</text></g>'}).join('');
- return '<div class="sc-panel"><div class="sc-head"><b class="sc-name '+tone+'">'+name+'</b><span class="small">'+esc(desc)+'</span><span class="small sc-count">'+marks.length+' 项</span></div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(name)+'曲线与各项所处阶段">'+bands+'<path class="sc-curve '+tone+'" d="'+d+'"/>'+moves+dots+'</svg></div>'
+ const by=new Map();for(const [x,s] of placed){const p=phases.indexOf(s.phase);if(!by.has(p))by.set(p,[]);by.get(p).push([x,s])}
+ const axis=phases.map((p,i)=>'<text class="sc-phase'+(by.has(i)?' on':'')+'" x="'+X(ts[i]).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle">'+esc(p)+'</text>').join('');
+ const moves=placed.filter(([,s])=>s.previous&&phases.includes(s.previous)&&s.previous!==s.phase).map(([,s])=>{const a=ts[phases.indexOf(s.previous)],b=ts[phases.indexOf(s.phase)];return '<path class="sc-move" d="M'+X(a).toFixed(1)+' '+Y(f(a)).toFixed(1)+' L'+X(b).toFixed(1)+' '+Y(f(b)).toFixed(1)+'" marker-end="url(#scArrow)"><title>上期：'+esc(s.previous)+'</title></path>'}).join('');
+ const marks=[...by].map(([p,items])=>{const cx=X(ts[p]),cy=Y(f(ts[p])),gap=22,x0=cx-(items.length-1)*gap/2;
+  return '<circle class="sc-dot '+tone+'" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="5"/>'+items.map(([x,s],k)=>{const n=num.get(x.t);return '<g class="sc-pt" data-action="openInsight" data-value="'+S.report+'|'+x.tab+'|'+x.i+'" tabindex="0" role="button" aria-label="'+esc(n+' '+(x.t.headline||x.t.title)+' · '+name+' · '+s.phase)+'"><title>'+esc(n+'. '+(x.t.headline||x.t.title)+'\n'+name+' · '+s.phase+(s.previous&&s.previous!==s.phase?'（上期 '+s.previous+'）':'')+'\n依据：'+s.basis)+'</title><rect x="'+(x0+k*gap-10).toFixed(1)+'" y="'+(cy-30).toFixed(1)+'" width="20" height="20" fill="transparent"/><text x="'+(x0+k*gap).toFixed(1)+'" y="'+(cy-14).toFixed(1)+'" text-anchor="middle">'+n+'</text></g>'}).join('')}).join('');
+ return '<div class="sc-panel"><div class="sc-head"><b class="sc-name">'+name+'</b><span class="small">'+esc(desc)+'</span><span class="small sc-count">'+placed.length+' 项</span></div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(name)+'曲线与各项所处阶段"><path class="sc-curve" d="'+d+'"/>'+moves+marks+axis+'</svg></div>'
 }
 function stageLandscape(r){
  const {rows,num}=stageNumbers(r),staged=rows.filter(x=>(x.t.stages||[]).length);
