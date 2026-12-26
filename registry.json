@@ -4386,6 +4386,118 @@
       "entity_issues": []
     },
     {
+      "event_key": "terraflow-ai-infrastructure-center-excellence-20261208",
+      "checked_date": "2026-12-26",
+      "parent": "ai-modular-power-cooling",
+      "event_date": "2026-12-08",
+      "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
+      "title": "TerraFlow Energy 联合 Dell、NVIDIA、WWT 与 DG Matrix 规划 AI 基础设施卓越中心：250 MWh 钒液流电池配固态变压器",
+      "source_type": "厂商官方新闻稿（TerraFlow Energy）",
+      "summary": "TerraFlow Energy 2026-12-08 宣布规划 AI Infrastructure Center of Excellence，把 Dell AI Factory with NVIDIA、250 MWh 钒液流电池系统、智能电源管理与模块化数据中心基础设施集成为统一架构。TerraFlow 提供带 LDUPS 长时不间断电源技术的液流电池，DG Matrix 提供 Interport Flex 固态变压器，NVIDIA 提供加速计算与数字孪生，WWT 负责系统集成。",
+      "source_key": "url:https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with",
+      "id": "e-175f8ca8a40ec601746d2909",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "TerraFlow Energy",
+        "钒液流电池",
+        "Interport Flex",
+        "固态变压器",
+        "Dell AI Factory"
+      ],
+      "related": [
+        "ai-grid-workload-orchestration"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "储能规模",
+          "value": "250 MWh",
+          "context": "钒液流电池系统能量口径，公告未披露功率额定与 IT 负载"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "terraflow",
+            "mention": "TerraFlow Energy",
+            "verification": "新闻稿明确 TerraFlow Energy 为该卓越中心的宣布方与液流电池技术提供方。",
+            "candidate": {
+              "name": "TerraFlow Energy",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "vrfb",
+            "mention": "钒液流电池",
+            "verification": "新闻稿明确 250 MWh 钒液流电池系统带 LDUPS 长时不间断电源技术。",
+            "candidate": {
+              "name": "钒液流电池",
+              "type": "technology",
+              "aliases": [
+                "vanadium redox flow battery",
+                "VRFB"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nvidia2",
+            "mention": "NVIDIA",
+            "verification": "新闻稿明确 NVIDIA 提供加速计算与数字孪生能力，为既有规范机构。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "terraflow",
+            "predicate": "develops",
+            "object": "vrfb",
+            "statement": "TerraFlow Energy 开发带 LDUPS 技术的钒液流电池系统并用于该卓越中心规划。",
+            "boundary": "限厂商公告口径，中心为规划阶段、未投运。",
+            "verification": "新闻稿明确该液流电池系统为 TerraFlow 的专有 LDUPS 技术载体。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "新闻稿 VRFB 与 LDUPS 段落",
+              "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 214,
+        "base_sha": "ff7313b98ac068ceda0955346efee640f3f76b7e"
+      },
+      "path": "nodes/e-175f8ca8a40ec601746d2909.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "n-scaleup-eth",
       "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
       "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
@@ -23145,10 +23257,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 66,
+        "pending": 67,
         "closed": 23,
-        "entity_candidates": 55,
-        "relation_candidates": 55,
+        "entity_candidates": 57,
+        "relation_candidates": 56,
         "trend_candidates": 4
       },
       "items": [
@@ -23383,6 +23495,61 @@
               "state": "ready",
               "subject_id": "org-6f41ae374e276746",
               "object_id": "product-d569cef4f436fabe"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-175f8ca8a40ec601746d2909",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "terraflow",
+              "mention": "TerraFlow Energy",
+              "verification": "新闻稿明确 TerraFlow Energy 为该卓越中心的宣布方与液流电池技术提供方。",
+              "candidate": {
+                "name": "TerraFlow Energy",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "vrfb",
+              "mention": "钒液流电池",
+              "verification": "新闻稿明确 250 MWh 钒液流电池系统带 LDUPS 长时不间断电源技术。",
+              "candidate": {
+                "name": "钒液流电池",
+                "type": "technology",
+                "aliases": [
+                  "vanadium redox flow battery",
+                  "VRFB"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "terraflow",
+              "predicate": "develops",
+              "object": "vrfb",
+              "statement": "TerraFlow Energy 开发带 LDUPS 技术的钒液流电池系统并用于该卓越中心规划。",
+              "boundary": "限厂商公告口径，中心为规划阶段、未投运。",
+              "verification": "新闻稿明确该液流电池系统为 TerraFlow 的专有 LDUPS 技术载体。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "新闻稿 VRFB 与 LDUPS 段落",
+                "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -25880,7 +26047,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 112,
+      "verified_evidence": 113,
       "evidence_with_relations": 35,
       "entities_with_relations": 82,
       "trends_with_related_evidence_pending_review": 35,
@@ -28205,6 +28372,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-26",
           "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-68973ed1cd4160fb95693124068e9a02",
+          "event_key": "terraflow-ai-infrastructure-center-excellence-20261208",
+          "evidence_id": "e-175f8ca8a40ec601746d2909",
+          "title": "TerraFlow Energy 联合 Dell、NVIDIA、WWT 与 DG Matrix 规划 AI 基础设施卓越中心：250 MWh 钒液流电池配固态变压器",
+          "event_date": "2026-12-08",
+          "date_precision": "day",
+          "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
+          "source_type": "厂商官方新闻稿（TerraFlow Energy）",
+          "checked_date": "2026-12-26",
+          "parent": "ai-modular-power-cooling"
         },
         {
           "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
@@ -31175,6 +31354,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-e37bcc60eda3d65d08d350d7f9f85cb3",
+          "kind": "semantic_enrichment",
+          "target_id": "e-175f8ca8a40ec601746d2909",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e3fd91403461cc5825214e5815f9f46d",
           "kind": "semantic_enrichment",
           "target_id": "e-915c151227d89adedf0d9a9b",
@@ -32012,15 +32199,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 112,
+        "events": 113,
         "active_assertion_anchors": 68,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 58,
-        "tasks": 144,
+        "tasks": 145,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "e44419e5d44174057b9d7da6e030f974928987174be2d650aec6e165433337d3"
+      "snapshot": "92c4447181dc006745fa35edb344a50311a8d40f88c12ae539bd7c82304732b0"
     }
   },
   "trends": {
