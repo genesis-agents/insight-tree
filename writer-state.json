@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ind-autogrow",
+    "branch": "candidate/indicator-autogrowth",
+    "base_sha": "7d2682c474c2a6a0559d035cf9f016ddbeef7f7d",
+    "acquired_at": "2026-12-26T00:46:41.458574+00:00"
+  },
   "last_release": {
     "owner": "claude-ind-lines",
     "branch": "ui/indicator-lines",
