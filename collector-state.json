@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 83,
+    "requests": 93,
     "cap": 171,
-    "cursor": "cogentco.com"
+    "cursor": "consoleconnect.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -579,6 +579,36 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "colt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "consoleconnect.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -2671,12 +2701,12 @@
       ]
     },
     "computeexpresslink.org": {
-      "route_url": "https://computeexpresslink.org/",
+      "route_url": "https://computeexpresslink.org/comments/feed/",
       "preferred_url": "https://computeexpresslink.org/comments/feed/",
-      "route_kind": "page",
-      "digest": "4edd8eca4a15c63b6964aea5d6372a24dadc64e685e8e2bd3f93bc0d6f45037d",
+      "route_kind": "feed",
+      "digest": "9154b4f2721892949486924d2cf406f75cd8c3834ef7eb4b80640bf02b7dc6f9",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 15:40:42 GMT",
+      "modified": "Tue, 22 Dec 2026 23:12:44 GMT",
       "seen": [
         "d13765565a7ce2edccbd63bafc591da12d62bb283d593e8ea9de038c3c0c931d",
         "e07891cdc54b52d2f82dacc401465bab95bdb50fe46a7c652dc4267b80883a61",
@@ -2710,12 +2740,12 @@
       ]
     },
     "consoleconnect.com": {
-      "route_url": "https://www.consoleconnect.com/",
+      "route_url": "https://www.consoleconnect.com/comments/feed/",
       "preferred_url": "https://www.consoleconnect.com/comments/feed/",
-      "route_kind": "page",
-      "digest": "30bfb18e10beb15c55d659a3b132f9be8dc14b8a115122caa706a90dfde55bd3",
+      "route_kind": "feed",
+      "digest": "4ab713143fb96c3a8a637398b1ab716f20c1c1c05917c3871fc0120ebaa54682",
       "etag": null,
-      "modified": null,
+      "modified": "Thu, 17 Dec 2026 13:51:53 GMT",
       "seen": [
         "7a8c1fb4927ce4c2d40b44f7801e42178da5633b04375a3cfbedd5cfd905938a",
         "fbae73b76beba1d2f614099e5ebcd09b4e56c7f3d05fa87d871dd6d8c7bbb2cf",
@@ -3197,5 +3227,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:59:57.305726Z"
+  "updated_at": "2026-12-26T17:00:54.437260Z"
 }
