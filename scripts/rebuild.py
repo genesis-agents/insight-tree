@@ -118,7 +118,7 @@ def rebuild():
         for it in add.get('items',[]):
             items=target.get(it['section'],[])
             if 0<=it['index']<len(items) and items[it['index']]['title']==it['title']:
-                items[it['index']].update(priority=it['priority'],stages=it['stages'])
+                items[it['index']].update(priority=it['priority'],stages=it['stages'],**({'short':it['short']} if it.get('short') else {}))
         target['stage_addendum']={'path':str(p.relative_to(ROOT)),'review_date':add['review_date'],'method':add['method'],'count':len(add.get('items',[]))}
     pages={'publications':json.loads((ROOT/'scripts'/'publication-history.json').read_text(encoding='utf-8')),'syntheses':sorted(syntheses,key=lambda r:(r['period_end'],r['cadence']),reverse=True),'entity_reviews':sorted(entity_reviews,key=lambda r:r['issue'],reverse=True),'structures':structures,'logs':logs,'receipts':sorted(receipts,key=lambda r:r['issue'],reverse=True),
            'example':json.loads((ROOT/'api'/'example.json').read_text(encoding='utf-8')),

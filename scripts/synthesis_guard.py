@@ -32,6 +32,19 @@ TRIAGE={'纳入研判','并入既有判断','暂不纳入'}
 CLUSTER_DECISIONS={'提出候选命题','已有命题覆盖','暂不命题'}
 MAX_HIGH=2
 HEADLINE_MAX=36
+# v3 items also carry `short`: the name drawn beside the item's dot on the stage curves.
+ITEM_V3=ITEM_V2|{'short'}
+SHORT_MAX=24  # display width: a CJK character counts 2, other characters 1 (so at most 12 Chinese characters)
+
+def display_width(s):
+    return sum(1 if ord(ch)<0x2e80 else 2 for ch in s)
+
+def validate_short(value,headline,names):
+    require(isinstance(value,str) and value==value.strip() and value,'short must be a non-empty name')
+    require(display_width(value)<=SHORT_MAX,'short must fit 12 Chinese characters (24 display width)')
+    require(not value.endswith(('…','...','。','，','；')) and not any(c in value for c in '\r\n'),'short is a name, not a truncated sentence')
+    require(value!=headline.strip(),'short must be shorter than the headline, not a copy of it')
+    key=normalized(value);require(key not in names,'Duplicate short name in report');names.add(key)
 
 def exact_date(value):
     require(isinstance(value,str) and bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}',value)),'Full YYYY-MM-DD required')
@@ -94,7 +107,7 @@ def validate_stages(stages,support):
 
 ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2})\.json')
 ADD_FIELDS={'version','agent','report','review_date','base_sha','method','items'}
-ADD_ITEM={'section','index','title','priority','stages'}
+ADD_ITEM={'section','index','title','priority','stages'}  # optional 'short' (same rule as v3 items)
 
 def validate_addendum(report,add,base_sha,path):
     """Append-only stage placement for a published v1 report; never edits the report itself."""
@@ -106,9 +119,10 @@ def validate_addendum(report,add,base_sha,path):
     require(exact_date(add['review_date'])>=exact_date(report['review_date']),'Addendum cannot predate its report')
     text_field(add,'method')
     items=add['items'];require(isinstance(items,list) and items,'Addendum must place at least one item')
-    seen=set();highs=0
+    seen=set();highs=0;shorts=set()
     for it in items:
-        require(isinstance(it,dict) and set(it)==ADD_ITEM and it['section'] in SECTIONS,'Invalid addendum item')
+        require(isinstance(it,dict) and set(it) in (ADD_ITEM,ADD_ITEM|{'short'}) and it['section'] in SECTIONS,'Invalid addendum item')
+        if 'short' in it:validate_short(it['short'],it['title'],shorts)
         rows=report[it['section']];idx=it['index']
         require(isinstance(idx,int) and 0<=idx<len(rows) and rows[idx]['title']==it['title'],'Addendum item must match a report item exactly')
         require((it['section'],idx) not in seen,'Duplicate addendum item');seen.add((it['section'],idx))
@@ -141,8 +155,8 @@ def validate(reg,report,base_sha,path,newly=None):
     review_day=exact_date(report['review_date'])
     require(report['version']>=2 or review_day<V2_FROM,'Reports reviewed from 2026-12-26 must use synthesis contract v2')
     require(report['version']==3 or review_day<V3_FROM,'Reports reviewed from 2026-12-27 must use synthesis contract v3 (intake_triage, cluster_review)')
-    fields=ITEM_V2 if report['version']>=2 else ITEM
-    highs=0
+    fields=ITEM_V3 if report['version']>=3 else ITEM_V2 if report['version']>=2 else ITEM
+    highs=0;shorts=set()
     require(report['base_sha']==base_sha,'Stale synthesis base')
     m=REPORT.fullmatch(path)
     require(m and m.group(1)==report['cadence'] and m.group(2)==report['period_end'],'Report path/cadence mismatch')
@@ -161,6 +175,7 @@ def validate(reg,report,base_sha,path,newly=None):
             if report['version']>=2:
                 for f in ('headline','implication','signals'):text_field(item,f)
                 require(len(item['headline'].strip())<=HEADLINE_MAX,'Headline must state the judgment in at most 36 characters')
+                if report['version']>=3:validate_short(item['short'],item['headline'],shorts)
                 require(item['priority'] in PRIORITIES,'Priority must be 高, 中 or 低')
                 highs+=item['priority']=='高'
                 validate_stages(item['stages'],item['evidence_ids'])
