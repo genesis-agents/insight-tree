@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 80,
+    "requests": 92,
     "cap": 171,
-    "cursor": "gatech.edu"
+    "cursor": "groq.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -845,6 +845,36 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "gcore.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "groq.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -881,5 +911,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:03:26.541476Z"
+  "updated_at": "2026-12-26T21:04:27.716788Z"
 }
