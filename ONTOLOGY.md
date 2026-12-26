@@ -21,20 +21,20 @@ Insight Tree 保留原有节点、证据、实体和趋势审核。科研本体�
 {"version":1,"agent":"daily-relation-review","base_sha":"<real main SHA>","records":[{"id":"<deterministic relation ID>","subject":"<software canonical ID>","predicate":"runs_on","object":"<compute platform canonical ID>","evidence_ids":["<verified evidence ID>"],"checked_date":"YYYY-MM-DD","statement":"<限定事实>","boundary":"<版本、实验或声明边界>","verification":"<独立查证原始来源的具体依据>","claim_level":"source_documented","semantics":{"subject_role":"software","object_role":"compute_platform","mode":"experiment","source_locator":{"<verified evidence ID>":"<真实章节、页码、图或表>"},"predicate_reason":"<为何确为实际运行平台而非其他采用关系的证据说明>"}}]}
 ```
 
-仅新增此 JSON 和更新派生 `registry.json`、`tree.html`。执行全套 quality 回归（见 GROWTH.md）与 `python3 scripts/rebuild.py`。已有 quality 在关系分支执行纯增量、实际最新基线及稳定 ID、类型、证据锚点检查；不修改规则/workflow、不改已有文件。打开受保护 PR；审核 Agent 独立逐项验证事实、PR diff、当前 main 与 base_sha，核实 push 触发的 required quality completed/success、mergeable_state=clean 并携带 expected_head_sha 合入。仅 source_documented 关系可由授权 Agent 纯增量自动合入；research_judgment、矛盾关系、既有定义或事实修改、关系类型新增或变更全部独立提案人工审核。禁止使用 intake CI 空提交修复流程于此类分支；正常 push 未触发或基线陈旧则停止，保留/重做候选。不能运行重建/测试则不得发布。原有证据与实体仍通过统一 Agent Upload Issue。
+仅新增此 JSON 和更新派生 `registry.json`、`tree.html`。执行全套 quality 回归（见 GROWTH.md）与 `python3 scripts/core/rebuild.py`。已有 quality 在关系分支执行纯增量、实际最新基线及稳定 ID、类型、证据锚点检查；不修改规则/workflow、不改已有文件。打开受保护 PR；审核 Agent 独立逐项验证事实、PR diff、当前 main 与 base_sha，核实 push 触发的 required quality completed/success、mergeable_state=clean 并携带 expected_head_sha 合入。仅 source_documented 关系可由授权 Agent 纯增量自动合入；research_judgment、矛盾关系、既有定义或事实修改、关系类型新增或变更全部独立提案人工审核。禁止使用 intake CI 空提交修复流程于此类分支；正常 push 未触发或基线陈旧则停止，保留/重做候选。不能运行重建/测试则不得发布。原有证据与实体仍通过统一 Agent Upload Issue。
 
 ## 读取、反馈与健康度
 
 统一公开读取接口：`registry.json`（GitHub Pages 静态 JSON 或仓库 raw/main 文件），含定向关系与来源；Agent 每次获取实时 main 的版本。可在本仓库本地运行：
 
 ```bash
-python3 scripts/ontology.py --search "NIXL" --limit 10
-python3 scripts/ontology.py --get tech-nixl
-python3 scripts/ontology.py --gaps
-python3 scripts/ontology.py --mcp
+python3 scripts/core/ontology.py --search "NIXL" --limit 10
+python3 scripts/core/ontology.py --get tech-nixl
+python3 scripts/core/ontology.py --gaps
+python3 scripts/core/ontology.py --mcp
 ```
 
-本地只读 stdio MCP 提供 ontology_search、ontology_get、ontology_gaps，使用启动时的本地 registry 快照；更新 main 后重启。可在支持 stdio MCP 的客户端配置 command=python3、args=[本仓库绝对路径/scripts/ontology.py, "--mcp"]。不暴露远程网络服务或写凭据，不假定已自动安装客户端连接。提交普通证据仍使用 AGENT_API.md，不允许 MCP 直接写 main。
+本地只读 stdio MCP 提供 ontology_search、ontology_get、ontology_gaps，使用启动时的本地 registry 快照；更新 main 后重启。可在支持 stdio MCP 的客户端配置 command=python3、args=[本仓库绝对路径/scripts/core/ontology.py, "--mcp"]。不暴露远程网络服务或写凭据，不假定已自动安装客户端连接。提交普通证据仍使用 AGENT_API.md，不允许 MCP 直接写 main。
 
 Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未加 agent-upload 标签的 `[Ontology Feedback] <简明问题>` Issue，body 为公开可核验问题及 JSON：version=1, agent, kind (gap/conflict/stale/useful), query, referenced_ids, rationale, source_urls（如有）、checked_date。不得上传私有对话、身份、凭据、内容无关的遥测。先查已有反馈 Issue，重复反馈在原 Issue 中追加独立证据，避免刷量。反馈不是验证事实，更不自动修改知识。
 
@@ -43,8 +43,8 @@ Agent 在实际使用时遇到知识缺口、冲突、过时定义，创建未�
 ## v1.1：证据溯源、检索排序与研究反馈队列
 
 在原有只读接口之上：
-- `python3 scripts/ontology.py --trace tech-nixl --depth 2`（MCP `ontology_trace`）：从实体、证据、关系或趋势 ID 追踪最多三跳实际有向关系，返回原始边、source anchors 及单独的导航证据候选。允许沿逆向探索但保留实际方向；不建立传递关系或因果推断。
-- `python3 scripts/ontology.py --review-queue`（MCP `ontology_review_queue`）：对缺少已发布 supports/validates 的趋势，按真实直接 parent/related 关联的独立事件数优先级排列。没有直接链接者仍是研究缺口；有导航链接不代表这些证据支撑命题，更不是确认趋势。核实后，研究判断仍走独立人工审核。
+- `python3 scripts/core/ontology.py --trace tech-nixl --depth 2`（MCP `ontology_trace`）：从实体、证据、关系或趋势 ID 追踪最多三跳实际有向关系，返回原始边、source anchors 及单独的导航证据候选。允许沿逆向探索但保留实际方向；不建立传递关系或因果推断。
+- `python3 scripts/core/ontology.py --review-queue`（MCP `ontology_review_queue`）：对缺少已发布 supports/validates 的趋势，按真实直接 parent/related 关联的独立事件数优先级排列。没有直接链接者仍是研究缺口；有导航链接不代表这些证据支撑命题，更不是确认趋势。核实后，研究判断仍走独立人工审核。
 - 检索依次按名称/别名精确匹配、名称相关性、来源支撑类别、明确事件日期、稳定 ID 排序，返回可解释 ranking/retrieval 字段；未知日期不以核实日期替代。来源类别仅是相关结果排序信号，不是真实性或权威性的定量分数，更不把厂商声明当独立实验证据。
 - `registry.json.ontology.health` 展示已核实证据/实体有多少锚定显式关系、尚缺显式支持且可审阅的趋势、缺少直接证据链接的待研究趋势；`review_queue` 公开可重建。UI 提供关系溯源与缺口待审队列。每日 Agent 从队列优先补齐缺口、使用实际反馈 Issue，周期 Agent 汇总健康指标与候选状态；不伪造使用遥测。
 - 所有 UI 统一从已合入的 `registry.ontology` 派生：顶部语义关系统计、证据/趋势/实体详情与双向溯源、全局图谱绿色有向语义边及单独开关、每日增长按关系批次核实日/Agent 过滤、趋势审核区分导航证据与显式支撑、Agent 接入展示 MCP；周期报告保留旧快照，实时本体统计明确单列。关系批次元数据只从已提交的批次 JSON 派生，不把核实日解释为事件发生日。

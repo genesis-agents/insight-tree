@@ -1,0 +1,131 @@
+"""Deterministic scheduler state transitions. Transport must commit via Git ref CAS.
+
+No external requests are issued by this module. A GitHub-hosted dispatcher must
+count requests including admission and checkpoint writes and use a fresh head
+for each transition. A timeout does NOT authorize takeover.
+"""
+import sys as _sys, pathlib as _pl  # scripts/ is grouped into subfolders; make sibling groups importable
+_sys.path[:0] = [str(_pl.Path(__file__).resolve().parents[1] / _d) for _d in ('core', 'guards', 'pipeline', 'tests')]
+from copy import deepcopy
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+import argparse, json, re, sys
+
+TZ=ZoneInfo("America/Toronto")
+HOURS=(7,10,13,16)
+WINDOWS=(0,30,90,365)
+ROLES=("discovery","structure","synthesis")
+LIMIT=20
+MAX_DAILY=80
+
+class Hold(ValueError): pass
+
+def dt(s):
+    d=datetime.fromisoformat(s.replace("Z","+00:00"))
+    if d.tzinfo is None: raise Hold("timestamp must have timezone")
+    return d.astimezone(timezone.utc)
+
+def iso(d): return d.astimezone(timezone.utc).isoformat().replace("+00:00","Z")
+def initial(as_of):
+    date.fromisoformat(as_of)
+    return dict(version=1, as_of=as_of, mode="backfill", lease=None, days={},
+                cooldown_until=None, consecutive_429=0, halted=False, halt_reason=None,
+                updated_at=None, rounds=[], coverage={}, next_cursor=None,
+                checkpoint_issue="https://github.com/genesis-agents/insight-tree/issues/129")
+
+def reserve(s, *, slot, owner, role, now):
+    s=deepcopy(s); t=dt(now)
+    if s["version"]!=1 or s["halted"] or s["lease"]: raise Hold("held or active lease")
+    if s["cooldown_until"] and t<dt(s["cooldown_until"]): raise Hold("cooldown")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}",slot): raise Hold("invalid slot timestamp")
+    planned=datetime.fromisoformat(slot).replace(tzinfo=TZ)
+    trial=s.get("trial")
+    manual=False
+    if trial is not None:
+        if trial.get("status")!="armed" or trial.get("allowed_slot")!=slot or trial.get("auto_retry") is not False:
+            raise Hold("trial not armed for this exact slot")
+        manual=trial.get("kind")=="manual"
+        if manual and not re.fullmatch(r"manual-[a-z0-9-]{8,80}",trial.get("authorization","")):
+            raise Hold("missing one-time manual authorization")
+    if not manual and (planned.hour not in HOURS or planned.minute or planned.second or planned.microsecond):
+        raise Hold("not a scheduled slot")
+    if abs((t-planned.astimezone(timezone.utc)).total_seconds())>900: raise Hold("outside authorized slot")
+    if role not in ROLES or not re.fullmatch(r"[A-Za-z0-9_-]{8,128}",owner): raise Hold("invalid owner/role")
+    day=planned.date().isoformat()
+    b=s["days"].setdefault(day,{"reserved":0,"slots":[]})
+    if slot in b["slots"] or b["reserved"]+LIMIT>MAX_DAILY: raise Hold("slot or daily limit exhausted")
+    if any(x["owner"]==owner for x in s["rounds"]): raise Hold("duplicate owner")
+    b["slots"].append(slot); b["reserved"]+=LIMIT
+    s["lease"]={"slot":slot,"owner":owner,"role":role,"started_at":iso(t),
+                "deadline":iso(t+timedelta(minutes=10)),"requests":None,"phase":"admitted",
+                "cursor":s["next_cursor"]}
+    if trial is not None:
+        trial.update(status="in_progress",owner=owner)
+    s["updated_at"]=iso(t)
+    return s
+
+def progress(s, *, owner, now, requests, phase, cursor=None, units=()):
+    s=deepcopy(s); t=dt(now); l=s["lease"]
+    if not l or l["owner"]!=owner: raise Hold("stale owner")
+    if t<dt(l["started_at"]): raise Hold("time reversed")
+    if type(requests) is not int or not 0<=requests<=LIMIT or (l["requests"] is not None and requests<l["requests"]): raise Hold("bad request count")
+    if phase not in ("admitted","scan","historical","intake","structure","synthesis","checkpoint","verify"):
+        raise Hold("unknown phase")
+    if cursor is not None and (not isinstance(cursor,str) or len(cursor)>512): raise Hold("bad cursor")
+    # A late checkpoint is allowed, but not new active research past the deadline.
+    if t>dt(l["deadline"]) and phase not in ("checkpoint","verify"): raise Hold("deadline")
+    for u in units:
+        domain=u["domain"]; w=u["window"]; status=u["status"]
+        if not re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,63}",domain) or w not in WINDOWS or status not in ("partial","blocked","complete"): raise Hold("bad coverage unit")
+        if not isinstance(u.get("note"),str) or not u["note"].strip(): raise Hold("coverage lacks scope/limits")
+        if w:
+            end=date.fromisoformat(s["as_of"]); start=end-timedelta(days=w)
+            if u.get("from")!=start.isoformat() or u.get("to")!=end.isoformat(): raise Hold("incorrect frozen window")
+        if status=="complete":
+            if not u.get("enumeration_exhausted") or not re.fullmatch(r"discovery/runs/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json",u.get("audit_path","")):
+                raise Hold("complete requires exhausted accessible enumeration and published audit path")
+        key=domain+"|"+str(w)
+        # Never downgrade already verified completion in the same frozen campaign.
+        if s["coverage"].get(key,{}).get("status")=="complete" and status!="complete": continue
+        s["coverage"][key]={**u,"updated_at":iso(t)}
+    l.update(requests=requests,phase=phase,cursor=cursor)
+    s["next_cursor"]=cursor; s["updated_at"]=iso(t)
+    return s
+
+def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_seconds=0, previous_terminated=False):
+    s=deepcopy(s); t=dt(now); l=s["lease"]
+    if not l or l["owner"]!=owner: raise Hold("stale owner")
+    if t<dt(l["started_at"]): raise Hold("time reversed")
+    if requests is not None and (type(requests) is not int or not 0<=requests<=LIMIT or (l["requests"] is not None and requests<l["requests"])): raise Hold("bad request count")
+    if outcome not in ("completed","budget","paused","429","uncertain"): raise Hold("bad outcome")
+    if not isinstance(note,str) or not note.strip(): raise Hold("missing outcome detail")
+    if outcome in ("429","uncertain") and not previous_terminated: raise Hold("must confirm previous run terminated before recovery")
+    if outcome=="429":
+        n=s["consecutive_429"]+1; s["consecutive_429"]=n
+        if type(retry_after_seconds) is not int or retry_after_seconds<0: raise Hold("bad retry-after")
+        min_seconds=(1800,3600,7200)[min(n-1,2)]
+        s["cooldown_until"]=iso(t+timedelta(seconds=max(min_seconds,retry_after_seconds)))
+        if n>=3: s["halted"]=True; s["halt_reason"]="429"
+    elif outcome=="uncertain": s["halted"]=True; s["halt_reason"]="uncertain"
+    else: s["consecutive_429"]=0; s["cooldown_until"]=None
+    s["rounds"].append({**l,"requests":requests,"ended_at":iso(t),"outcome":outcome,"note":note,"cursor":cursor})
+    trial=s.get("trial")
+    if trial is not None:
+        if trial.get("status")!="in_progress" or trial.get("owner")!=owner: raise Hold("trial ownership mismatch")
+        trial.update(status="awaiting_review",outcome=outcome)
+        s["halted"]=True
+        s["halt_reason"]="trial_429" if outcome=="429" else "trial_complete" if outcome!="uncertain" else "uncertain"
+    s["lease"]=None; s["next_cursor"]=cursor; s["updated_at"]=iso(t)
+    return s
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("action",choices=["init","reserve","progress","close"])
+    p.add_argument("input",help="JSON arguments or '-' to read stdin")
+    args=p.parse_args()
+    payload=json.load(sys.stdin) if args.input=="-" else json.loads(args.input)
+    if args.action=="init": result=initial(**payload)
+    else:
+        state=payload.pop("state")
+        result={"reserve":reserve,"progress":progress,"close":close}[args.action](state,**payload)
+    print(json.dumps(result,ensure_ascii=False,indent=2))

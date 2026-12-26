@@ -7,7 +7,7 @@
 - 每日只处理新出现或之前漏检的公开可验证信息，优先北美无线、光、网络通信；不制造虚假增长。
 - 仅在本仓库操作；不写入其他仓库，不改可见性、不添加权限、不处理秘密。
 - 使用从当前 main 创建的唯一暂存分支，完成验证后仅通过受保护 PR 合入 main；不直接推送、不强制推送、不覆盖人工改动、不删除已存在节点。重大修正通过独立候选 PR 处理。纯新增结构必须通过 structure/ 分支和专门增量门禁。
-- 提交前验证 ID、父子层级、关联与来源唯一性，更新派生 TREE.md、registry.json 和 tree.html，记录 daily/YYYY-MM-DD.md。必须运行 scripts/test_dedup.py、scripts/dedup.py 和 scripts/rebuild.py；门禁失败不推进 main。
+- 提交前验证 ID、父子层级、关联与来源唯一性，更新派生 TREE.md、registry.json 和 tree.html，记录 daily/YYYY-MM-DD.md。必须运行 scripts/tests/test_dedup.py、scripts/core/dedup.py 和 scripts/core/rebuild.py；门禁失败不推进 main。
 - 每日先做来源/事件硬匹配，实体归一与语义候选审阅；同一事件补充真正独立的新佐证而不是新建节点；语义不清或实体歧义未解决，记录待审、不发布。
 - 证据叶需要完整的核实事实、验证边界、原始来源；有直接技术依据时增加结构化机制图、指标及条件，不编造图片或数值。
 - 多 Agent 并发遵循 DEDUP.md：唯一暂存分支、记录 Agent/基线 SHA、统一索引与事件键、合入前重新读取 HEAD；基线失效必须重新去重和生成，不盲目合并。
@@ -51,7 +51,7 @@
 ## 全局写入互斥（所有通道强制；不改变研究方法和事实审核）
 
 - `control/insight-write:writer-state.json` 是唯一主干写入准入台账。证据、实体、关系、本体、反馈、结构、周期报告、发现审计、信源准入、UI及维护 PR 均须通过此锁及原有全部质量门禁。研究调度租约和独立信源采集租约不代替写锁。仅控制分支的独立台账写入可在其各自原有规则下运行，不得直接推送 main。
-- 任何直接提案写入前从最新 main 取得基线，确定唯一 owner 和待写分支。用 `python3 scripts/write_lease.py acquire --owner <唯一owner> --ref <待写分支> --base <最新main SHA>` 原子准入；无本地 Git 时通过 GitHub 读取控制分支 ref H 与其唯一状态文件，在同一树上生成 acquire() 状态，创建父提交为 H 的提交，以非强制 fast-forward / expected_sha=H 更新控制 ref 并读回确认。失败、忙锁、陈旧基线、未知状态即停止写入并保留断点，不自动重试或过期接管。计入现有限流预算。
+- 任何直接提案写入前从最新 main 取得基线，确定唯一 owner 和待写分支。用 `python3 scripts/pipeline/write_lease.py acquire --owner <唯一owner> --ref <待写分支> --base <最新main SHA>` 原子准入；无本地 Git 时通过 GitHub 读取控制分支 ref H 与其唯一状态文件，在同一树上生成 acquire() 状态，创建父提交为 H 的提交，以非强制 fast-forward / expected_sha=H 更新控制 ref 并读回确认。失败、忙锁、陈旧基线、未知状态即停止写入并保留断点，不自动重试或过期接管。计入现有限流预算。
 - 统一 Issue 入库由可信服务端在候选非空且基线最新时获取租约，之后才能推候选分支、建立 PR；协调 Agent 不先抢占该动态分支的租约。提交 Issue 前确认全局锁空闲；若竞争失败，保留原 Issue 等明确授权后的合法槽处理，不反复贴标签，不创建平行 PR。一个 Agent 的多个写入任务必须串行。
 - 所有非 main / 非独立 control 分支的 required quality 首先拒绝无租约、分支不符、基线过期及非当前 main 后代的 PR；质量合格不是事实证明。合并前协调方重新核对 lease owner、分支、base、最新 main、准确 PR head、push quality 和适用的人工/独立来源审核，使用 expected_head_sha 进行受保护合并，不绕过规则。
 - 仅在确认 PR 已关闭且合并提交可由 main 验证（或未合并关闭并确认该写者终止）后，由持有者执行 `release()`，使用同一控制 ref 的 compare-and-swap 写入并读回。失败或不确定保持租约占用、记录明确断点。禁止自动接管过期租约、强制推送、伪造回执。下一 PR 须重新基于最新 main 取得新租约。此准入互斥不等价于账户级资源隔离；不得承诺绝无429。

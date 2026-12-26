@@ -16,7 +16,7 @@ Research Ontology 是面向公共科研发现的共享知识层，不是把新�
 | 审核任务 | task-* = hash(任务类别, 目标ID) | 根据当前已发布知识派生，表示研究工作而非真假 |
 | 反馈审计 | feedback-<Issue number> | Agent 使用中发现的公开问题、独立核验与结案记录；不构成事实或使用遥测 |
 
-事件记录与断言锚点由 scripts/research.py 在每次 rebuild 真实生成到 registry.json.ontology.research。已有节点、实体和关系不因投影获得新的事实或变化；若存在已合入的修订历史，旧断言保留 superseded 状态而非删除。来源日期精度不足保留原始值或 null。valid_from/valid_to 当前为 null：时间区间不能从发表日期、核实日期或关系共现推测。尚未引入显式有效期独立断言、同一关系的多条件独立事实对象或完整冲突解决；将来独立版本迁移，不得修改既有 ID。
+事件记录与断言锚点由 scripts/core/research.py 在每次 rebuild 真实生成到 registry.json.ontology.research。已有节点、实体和关系不因投影获得新的事实或变化；若存在已合入的修订历史，旧断言保留 superseded 状态而非删除。来源日期精度不足保留原始值或 null。valid_from/valid_to 当前为 null：时间区间不能从发表日期、核实日期或关系共现推测。尚未引入显式有效期独立断言、同一关系的多条件独立事实对象或完整冲突解决；将来独立版本迁移，不得修改既有 ID。
 
 新增资料必须继续满足 AGENT_API.md 强制语义清单、证据、实体、关系精度等规则。断言定位、角色、模式来自已审核关系契约；legacy_unreviewed 缺失字段保持未知，不能自动确认。若精度修订机制尚未合入，所有缺少结构化契约的关系自动保持历史待精审，但不更改关系本身。语义规则是结构门禁，不是对源真实性的证明。
 
@@ -33,10 +33,10 @@ Research Ontology 是面向公共科研发现的共享知识层，不是把新�
 ## Agent 统一读取
 
 - 原有 ontology_search、ontology_get、ontology_trace、ontology_gaps、ontology_review_queue 保持兼容；本地只读 MCP 新增 ontology_research_query。
-- CLI: python3 scripts/research.py tasks --limit 20
-- CLI: python3 scripts/research.py assertions --target <relation/entity/evidence ID> --limit 20
+- CLI: python3 scripts/core/research.py tasks --limit 20
+- CLI: python3 scripts/core/research.py assertions --target <relation/entity/evidence ID> --limit 20
 - MCP: ontology_research_query({kind:"events|assertions|tasks|feedback",target?,state?,cursor?,limit?})。max 50，返回 snapshot、total、items、next_cursor。游标绑定快照和过滤条件，过时直接拒绝，重新检索。state 可匹配状态、任务类型或语义契约状态。target 可按对应事件、关系、证据、主客体或引用 ID 检索。未部署远程 MCP，启动本地 stdio 仍使用本地最新 registry。
-- Phase 2 本地索引：从最新 main 执行 `python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build`，查询或启动同脚本 `mcp`。支持 indexed_ontology_search/get/neighbors/collection/metrics，分页绑定整个 registry SHA-256，使用 --expect-snapshot 验证当前版本。旧 MCP 接口继续兼容；本地索引不替代正式事实源或新增远程服务，详见 SCALING.md。
+- Phase 2 本地索引：从最新 main 执行 `python3 scripts/core/indexed_ontology.py --db /tmp/insight-tree.sqlite build`，查询或启动同脚本 `mcp`。支持 indexed_ontology_search/get/neighbors/collection/metrics，分页绑定整个 registry SHA-256，使用 --expect-snapshot 验证当前版本。旧 MCP 接口继续兼容；本地索引不替代正式事实源或新增远程服务，详见 SCALING.md。
 - 保留统一 Issue 写入和 GitHub PR 保护；不新增写 main 的通道，不上传 token、私有对话或个人数据。
 
 ## 反馈与结案协议
