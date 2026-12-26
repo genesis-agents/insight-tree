@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 37,
+    "requests": 46,
     "cap": 171,
-    "cursor": "arista.com"
+    "cursor": "ast-science.com"
   },
   "day": {
     "date": "2026-12-25",
@@ -384,6 +384,33 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "arm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "ashrae.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "ast-science.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -392,5 +419,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:10:20.703272Z"
+  "updated_at": "2026-12-26T01:11:09.090714Z"
 }
