@@ -659,6 +659,16 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .growth-banner{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:4px 2px 10px}
 .topic-summary{display:none}
 .spark i{border-radius:1px}
+.pulse-grid{gap:0;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line)}
+.loop,.loop:hover{border:0;border-radius:0;background:none;box-shadow:none;transform:none;padding:12px 16px 10px}
+.loop+.loop{border-left:1px solid var(--line)}
+.loop:hover .loop-top span:first-child{color:var(--accent-ink)}
+.loop-top{font-size:var(--fs-sm);color:var(--ink-2)}
+.loop-foot{border-top:0;padding-top:0}
+.gc{display:block;width:100%;height:56px;overflow:visible}
+.gc-line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.gc-base{stroke:var(--line-strong);stroke-width:1;vector-effect:non-scaling-stroke}
+.gc-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-4px}
 </style></head>
 <body>
 <aside class="side" id="side"><div class="brand"><div class="mark" id="brandMark"></div><div class="brandcopy"><b>洞察树</b><small>INSIGHT TREE</small></div><button class="side-collapse" id="desktopToggle" data-action="toggleNav" aria-label="折叠侧栏" aria-expanded="true" title="折叠侧栏（[）"></button></div><nav id="navigation" aria-label="主导航"></nav><div class="side-footer"><button class="theme-toggle" id="themeToggle" data-action="theme"></button><div class="row" style="gap:7px"><span class="dot"></span><b>公开知识快照</b></div><span id="snapshotMeta">只读 · 不触发研究任务</span></div></aside>
@@ -761,13 +771,24 @@ function growthLoops(){
   {key:'relation',no:3,name:'语义关系',cadence:'每日',max:3,dates:D.ontology.relations.map(r=>[r.checked_date,1]),total:D.ontology.relations.length,page:'ontology',basis:'按核实日'},
   {key:'structure',no:4,name:'技术结构',cadence:'每周',max:8,dates:structureDates,total:D.nodes.filter(n=>['theme','domain','branch'].includes(n.kind)).length,page:'map',basis:'按结构提案日'},
   {key:'synthesis',no:5,name:'周期研判',cadence:'每周',max:8,dates:reports.map(r=>[r.review_date,1]),total:reports.length,page:'period',basis:'按审视日'}];
- const rows=defs.map(d=>{const m=series(d.dates),spark=days.map(x=>m.get(x)||0),week=spark.slice(-7).reduce((a,b)=>a+b,0),last=[...m.keys()].filter(x=>x<=end).sort().pop()||'',age=last?Math.round((Date.parse(end)-Date.parse(last))/864e5):Infinity;
-  return {...d,spark,days,week,last,age,state:age<=d.max?'ok':age<=d.max*2?'warn':'risk'}});
+ const rows=defs.map(d=>{const m=series(d.dates),spark=days.map(x=>m.get(x)||0),cum=cumulative(m,d.total,end),week=spark.slice(-7).reduce((a,b)=>a+b,0),last=[...m.keys()].filter(x=>x<=end).sort().pop()||'',age=last?Math.round((Date.parse(end)-Date.parse(last))/864e5):Infinity;
+  return {...d,spark,days,cum,week,last,age,state:age<=d.max?'ok':age<=d.max*2?'warn':'risk'}});
  loopCache={end,rows};return rows}
+function cumulative(m,total,end){
+ const keys=[...m.keys()].filter(x=>x<=end).sort(),e=new Date(end+'T12:00:00Z'),s0=new Date(e);s0.setUTCDate(e.getUTCDate()-6);
+ let start=s0;if(keys[0]){const f=new Date(keys[0]+'T12:00:00Z');f.setUTCDate(f.getUTCDate()-1);if(f<start)start=f}const lim=new Date(e);lim.setUTCDate(e.getUTCDate()-180);if(start<lim)start=lim;
+ const startDay=start.toISOString().slice(0,10),dated=keys.reduce((a,k)=>a+m.get(k),0),before=keys.filter(k=>k<startDay).reduce((a,k)=>a+m.get(k),0);
+ let run=Math.max(0,total-dated)+before;const pts=[];for(const x=new Date(start);x<=e;x.setUTCDate(x.getUTCDate()+1)){const k=x.toISOString().slice(0,10);run+=m.get(k)||0;pts.push([k,run])}
+ return pts}
+function growthCurve(l){
+ const P=l.cum,W=200,H=56,n=P.length,top=Math.max(1,P[n-1][1]),x=i=>n<2?W:i/(n-1)*W,y=v=>H-2-v/top*(H-6);
+ const d=P.map(([,v],i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+ const hits=P.map(([k,v],i)=>'<rect x="'+Math.max(0,x(i)-W/(2*Math.max(1,n-1))).toFixed(1)+'" y="0" width="'+(W/Math.max(1,n-1)).toFixed(1)+'" height="'+H+'" fill="transparent"><title>'+k+' 累计 '+v+'</title></rect>').join('');
+ return '<svg class="gc" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="'+esc(l.name)+'累计曲线：'+P[0][0]+' '+P[0][1]+' 到 '+P[n-1][0]+' '+P[n-1][1]+'"><line x1="0" x2="'+W+'" y1="'+(H-2)+'" y2="'+(H-2)+'" class="gc-base"/><path d="'+d+'" class="gc-line"/>'+hits+'</svg><div class="gc-axis"><span>'+shortDate(P[0][0])+(P[0][1]?' · '+P[0][1]:'')+'</span><span>'+shortDate(P[n-1][0])+'</span></div>'}
 const LOOP_STATE={ok:'持续',warn:'放缓',risk:'停滞'};
-function loopCard(l){const peak=Math.max(1,...l.spark);return '<button class="loop" data-action="navigate" data-value="'+l.page+'" title="'+esc(l.name+' · '+l.basis+' · '+l.cadence+'生长')+'"><div class="loop-top"><span><span class="no">'+l.no+'</span>'+esc(l.name)+'</span><span class="loop-state '+l.state+'"><span class="sdot '+l.state+'"></span>'+LOOP_STATE[l.state]+'</span></div><div class="loop-num"><b>+'+l.week+'</b><span>近 7 天 · 累计 '+l.total+'</span></div><div class="spark" aria-hidden="true">'+l.spark.map((v,i)=>'<i class="'+(v?'on':'')+(i===l.spark.length-1?' today':'')+'" style="height:'+(v?Math.max(20,Math.round(v/peak*100)):7)+'%" title="'+l.days[i]+' +'+v+'"></i>').join('')+'</div><div class="loop-foot"><span>'+esc(l.cadence)+'生长</span><span>最近 '+(l.last?shortDate(l.last):'—')+'</span></div></button>'}
+function loopCard(l){return '<button class="loop" data-action="navigate" data-value="'+l.page+'" title="'+esc(l.name+' · '+l.basis+' · '+l.cadence+'更新')+'"><div class="loop-top"><span>'+esc(l.name)+'</span><span class="loop-state '+l.state+'">'+(l.state==='ok'?'':LOOP_STATE[l.state])+'</span></div><div class="loop-num"><b>'+l.total+'</b><span>近 7 天 +'+l.week+'</span></div>'+growthCurve(l)+'<div class="loop-foot"><span>'+esc(l.cadence)+'更新</span><span>最近 '+(l.last?shortDate(l.last):'—')+'</span></div></button>'}
 function howto(){const g=growthStats();return '<details class="howto"><summary>'+icon('info','sm')+'如何阅读</summary><div class="howto-body"><div class="legend" style="margin-bottom:8px"><span><span class="sdot ok"></span>已核实事实：有可打开的原始一手来源</span><span><span class="sdot judg"></span>研究判断：归纳与推断，不等于已证实趋势</span><span><span class="sdot warn"></span>待验证：证据不足或需人工审核</span><span><span class="sdot new"></span>新增：近 7 天确认合入</span></div>“核实日”是证据入库日期，“事件日”是事件实际发生日期；旧事件今天核实不代表今天发生。生长线的“持续”表示在约定节奏内有新增：每日线 2–3 天内、每周线 8 天内。“新增”标记'+publicationBoundary(g)+'。</div></details>'}
-function pulse(){const L=growthLoops(),live=L.filter(x=>x.state==='ok').length;return '<section class="pulse" aria-label="五条生长线"><div class="pulse-head"><div><h2>五条生长线 · '+live+'/'+L.length+' 持续</h2><div class="small">证据、实体、关系每天更新；技术结构和周期报告每周更新。柱条是近 14 天，深色表示当天有新增。</div></div>'+howto()+'</div><div class="pulse-grid">'+L.map(loopCard).join('')+'</div></section>'}
+function pulse(){const L=growthLoops(),live=L.filter(x=>x.state==='ok').length;return '<section class="pulse" aria-label="五条生长线"><div class="pulse-head"><div><h2>五条生长线 · '+live+'/'+L.length+' 持续</h2><div class="small">证据、实体、关系每天更新；技术结构和周期报告每周更新。曲线是累计数量，悬停看每天的数。</div></div>'+howto()+'</div><div class="pulse-grid">'+L.map(loopCard).join('')+'</div></section>'}
 function publicationBoundary(g){return '<span class="small">仅统计已确认合入'+(g.pending?' · '+g.pending+' 批发布日待核对（不计 New）':'')+'</span>'+(g.pending?' <a class="linkbtn" href="?advanced=1#growth">完整发布台账 ↗</a>':'')}
 const newMark=()=>'<span class="badge growth-new" title="近7天已确认合入">新增</span>';
 function isNewNode(id){const g=growthStats();return g.evidenceIds.has(id)||g.structureIds.has(id)}
