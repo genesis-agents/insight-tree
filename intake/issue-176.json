@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "issue": 176,
+  "base_sha": "9f3e8d0cea0f056c920765832f29377bb27cfdd0",
+  "agent": "daily-research",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-d5b9e54d3c9425e663c0f9de",
+      "event_key": "nvidia-fy2027-q3-results-20261117",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-67257e4a91868503f4bf3e45",
+      "event_key": "nvidia-fy2027-q2-results-20260826",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-d5b9e54d3c9425e663c0f9de",
+          "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
+          "score": 0.772,
+          "title_similarity": 0.697,
+          "shared_entities": [
+            "org-nvidia"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-fy2027-q3-results-20261117"
+        }
+      ],
+      "resolved_entities": [
+        "org-nvidia"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-92a6ddbcc22c931af906b426",
+      "event_key": "broadcom-tomahawk5-bcm78900-ships-20220816",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-33e145d5b538ea9f109a1d33",
+          "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+          "score": 0.497,
+          "title_similarity": 0.438,
+          "shared_entities": [],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "broadcom-tomahawk6-production-volume-20260312"
+        }
+      ],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-753f1ee74534d379bb6bdd31",
+      "event_key": "ieee-802.3df-2024-standard-approved-20240215",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-9435a4fd45d1b8afd6a14acf",
+          "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+          "score": 0.755,
+          "title_similarity": 0.864,
+          "shared_entities": [],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ieee-802.3dj-2026-standard-approved-20261209"
+        }
+      ],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

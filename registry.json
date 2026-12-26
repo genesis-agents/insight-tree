@@ -6712,6 +6712,83 @@
       "entity_issues": []
     },
     {
+      "parent": "ai-compute-memory",
+      "event_key": "nvidia-fy2027-q2-results-20260826",
+      "source_type": "厂商官方财报新闻稿",
+      "checked_date": "2026-12-25",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+      "title": "NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%",
+      "summary": "NVIDIA 于 2026-08-26 发布 2027 财年第二财季（截至 2026-07-26）财报：总营收 962 亿美元，数据中心营收 89.0B 美元，环比 +18%、同比 +117%。",
+      "event_date": "2026-08-26",
+      "source_key": "url:https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+      "id": "e-67257e4a91868503f4bf3e45",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NVIDIA",
+        "财报",
+        "数据中心营收",
+        "AI 加速器"
+      ],
+      "related": [
+        "n-scaleout"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "数据中心季度营收",
+          "value": "89.0B 美元（环比 +18%，同比 +117%）",
+          "context": "财季截至 2026-07-26，官方新闻稿"
+        },
+        {
+          "label": "总营收",
+          "value": "962 亿美元",
+          "context": "官方新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "新闻稿以 NVIDIA (NASDAQ: NVDA) 名义报告其财季营收，为报告主体本身。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d5b9e54d3c9425e663c0f9de"
+        ],
+        "rationale": "已逐项比较：匹配项为同批次 2027 财年第三财季（截至 2026-10-25，2026-11-17 发布，数据中心 107.6B 美元）；本条为第二财季（截至 2026-07-26，2026-08-26 发布，数据中心 89.0B 美元）。财季、发布日期、数值与新闻稿 URL 均不同，是独立的季度披露事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 176,
+        "base_sha": "9f3e8d0cea0f056c920765832f29377bb27cfdd0"
+      },
+      "path": "nodes/e-67257e4a91868503f4bf3e45.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "arXiv 预印本论文",
       "event_date": "2026-12-24",
       "parent": "sec-runtime-defense",
@@ -7029,6 +7106,122 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "parent": "n-scaleout",
+      "event_key": "ieee-802.3df-2024-standard-approved-20240215",
+      "source_type": "标准组织官方标准页",
+      "checked_date": "2026-12-25",
+      "source_url": "https://standards.ieee.org/ieee/802.3df/11107/",
+      "title": "IEEE SA 标准委员会批准 IEEE 802.3df-2024：800 Gb/s 以太网 MAC 与 400G/800G 物理层",
+      "summary": "IEEE SA 标准页显示 IEEE 802.3df-2024（以太网第 9 号修正案）于 2024-02-15 获标准委员会批准、2024-03-15 出版，新增 800 Gb/s MAC 参数以及 400 Gb/s、800 Gb/s 物理层与管理参数；状态 Active Standard。",
+      "event_date": "2024-02-15",
+      "source_key": "url:https://standards.ieee.org/ieee/802.3df/11107",
+      "id": "e-753f1ee74534d379bb6bdd31",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "IEEE 802.3df",
+        "800G 以太网",
+        "以太网标准",
+        "Scale-out"
+      ],
+      "related": [
+        "n-fabric"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "最高 MAC 速率",
+          "value": "0.8 Tb/s（800 Gb/s）",
+          "context": "官方标准标题"
+        },
+        {
+          "label": "标准批准日期",
+          "value": "2024-02-15",
+          "context": "IEEE SA 标准页 Board Approval"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ieeesa",
+            "mention": "IEEE SA",
+            "verification": "官方标准页由 IEEE Standards Association 发布，其标准委员会批准本修正案。",
+            "candidate": {
+              "name": "IEEE Standards Association",
+              "type": "organization",
+              "aliases": [
+                "IEEE SA"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "std3df",
+            "mention": "IEEE 802.3df",
+            "verification": "官方标准页标题与编号 IEEE 802.3df-2024 明确其为以太网第 9 号修正案，状态 Active Standard。",
+            "candidate": {
+              "name": "IEEE 802.3df",
+              "type": "standard",
+              "aliases": [
+                "IEEE 802.3df-2024",
+                "802.3df"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ethernet",
+            "mention": "以太网",
+            "verification": "标准页明确本修正案修正 IEEE Std 802.3 以太网标准并定义 800 Gb/s MAC 参数。",
+            "candidate": {
+              "name": "Ethernet",
+              "type": "technology",
+              "aliases": [
+                "以太网"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ieeesa",
+            "predicate": "publishes",
+            "object": "std3df",
+            "statement": "IEEE SA 标准委员会批准并出版 IEEE 802.3df-2024 为现行标准。",
+            "boundary": "限标准批准、出版与状态，不含产品符合性。",
+            "verification": "标准页 Board Approval 2024-02-15、Published 2024-03-15、Status Active Standard。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "standard",
+              "mode": "publication",
+              "source_locator": "IEEE SA 标准页 Board Approval / Published / Status 字段",
+              "predicate_reason": "主体为标准组织，客体为其批准并出版的正式标准，符合 publishes 的正式规范发布定义。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-9435a4fd45d1b8afd6a14acf"
+        ],
+        "rationale": "已逐项比较：既有叶为 IEEE 802.3dj-2026（第 13 号修正案，1.6 Tb/s MAC，2026-12-09 批准）；本条为 IEEE 802.3df-2024（第 9 号修正案，800 Gb/s MAC，2024-02-15 批准）。标准编号、速率、条款范围（169–173 vs 174–187）与批准日期均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 176,
+        "base_sha": "9f3e8d0cea0f056c920765832f29377bb27cfdd0"
+      },
+      "path": "nodes/e-753f1ee74534d379bb6bdd31.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -8264,6 +8457,121 @@
         "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
       },
       "path": "nodes/e-8ef1c5df8e7e20313cb874c4.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "parent": "n-scaleout",
+      "event_key": "broadcom-tomahawk5-bcm78900-ships-20220816",
+      "source_type": "厂商官方新闻稿",
+      "checked_date": "2026-12-25",
+      "source_url": "https://www.broadcom.com/company/news/product-releases/60456",
+      "title": "Broadcom 发布并出货 Tomahawk 5（BCM78900）：51.2 Tbps 单芯片以太网交换，512 路 100G PAM4 SerDes，5nm",
+      "summary": "Broadcom 2022-08-16 官方新闻稿宣布出货 StrataXGS Tomahawk 5 交换芯片系列：单颗单片器件提供 51.2 Tb/s 以太网交换容量，512 路 100G PAM4 SerDes，5nm 单片裸片，型号 BCM78900 当日面向全球客户供货。",
+      "event_date": "2022-08-16",
+      "source_key": "url:https://broadcom.com/company/news/product-releases/60456",
+      "id": "e-92a6ddbcc22c931af906b426",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Broadcom",
+        "Tomahawk 5",
+        "51.2T 交换芯片",
+        "SerDes",
+        "Scale-out"
+      ],
+      "related": [
+        "n-fabric"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "单芯片交换容量",
+          "value": "51.2 Tbps",
+          "context": "Broadcom 新闻稿正文"
+        },
+        {
+          "label": "SerDes",
+          "value": "512 × 100G PAM4",
+          "context": "Broadcom 新闻稿正文"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "broadcom",
+            "mention": "Broadcom",
+            "verification": "新闻稿以 Broadcom Inc. 名义发布，为 Tomahawk 5 的研发与供应商。",
+            "candidate": {
+              "name": "Broadcom",
+              "type": "organization",
+              "aliases": [
+                "Broadcom Inc."
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "th5",
+            "mention": "Tomahawk 5",
+            "verification": "新闻稿明确 StrataXGS Tomahawk 5（BCM78900）为本次出货的以太网交换芯片系列。",
+            "candidate": {
+              "name": "Broadcom Tomahawk 5",
+              "type": "product",
+              "aliases": [
+                "Tomahawk 5",
+                "BCM78900"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "serdes",
+            "mention": "SerDes",
+            "verification": "新闻稿明确芯片使用 512 路 100G PAM4 SerDes 作为物理 I/O。",
+            "candidate": {
+              "name": "SerDes",
+              "type": "technology",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "broadcom",
+            "predicate": "develops",
+            "object": "th5",
+            "statement": "Broadcom 研发并出货 Tomahawk 5 交换芯片系列。",
+            "boundary": "限厂商新闻稿自述，未披露客户与出货量。",
+            "verification": "新闻稿首段 Broadcom ... delivered the StrataXGS Tomahawk 5 switch series。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "Broadcom 新闻稿首段",
+              "predicate_reason": "主体为芯片厂商本身，原文明确其交付自研交换芯片系列，不是采用或供应关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-33e145d5b538ea9f109a1d33"
+        ],
+        "rationale": "已逐项比较：既有叶为 2026-03-12 Tomahawk 6（102.4 Tbps、100G/200G SerDes）量产公告；本条为 2022-08-16 Tomahawk 5（BCM78900，51.2 Tbps、512×100G SerDes、5nm）出货公告。产品代际、容量、事件日期与原始新闻稿均不同，是独立事件，非同一事件佐证。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 176,
+        "base_sha": "9f3e8d0cea0f056c920765832f29377bb27cfdd0"
+      },
+      "path": "nodes/e-92a6ddbcc22c931af906b426.md",
       "resolved_entities": [],
       "entity_issues": []
     },
@@ -10192,6 +10500,81 @@
           "type": "project",
           "matched_aliases": [
             "vLLM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "ai-compute-memory",
+      "event_key": "nvidia-fy2027-q3-results-20261117",
+      "source_type": "厂商官方财报新闻稿",
+      "checked_date": "2026-12-25",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
+      "summary": "NVIDIA 于 2026-11-17 发布 2027 财年第三财季（截至 2026-10-25）财报：总营收 1158 亿美元，数据中心营收 107.6B 美元，环比 +21%、同比 +110%。",
+      "event_date": "2026-11-17",
+      "source_key": "url:https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "id": "e-d5b9e54d3c9425e663c0f9de",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NVIDIA",
+        "财报",
+        "数据中心营收",
+        "AI 加速器"
+      ],
+      "related": [
+        "n-scaleout"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "数据中心季度营收",
+          "value": "107.6B 美元（环比 +21%，同比 +110%）",
+          "context": "财季截至 2026-10-25，官方新闻稿"
+        },
+        {
+          "label": "总营收",
+          "value": "1158 亿美元",
+          "context": "官方新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "新闻稿以 NVIDIA (NASDAQ: NVDA) 名义报告其财季营收，为报告主体本身。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 176,
+        "base_sha": "9f3e8d0cea0f056c920765832f29377bb27cfdd0"
+      },
+      "path": "nodes/e-d5b9e54d3c9425e663c0f9de.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
           ]
         }
       ],
@@ -19010,10 +19393,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 43,
-        "closed": 11,
-        "entity_candidates": 13,
-        "relation_candidates": 52,
+        "pending": 45,
+        "closed": 13,
+        "entity_candidates": 19,
+        "relation_candidates": 54,
         "trend_candidates": 4
       },
       "items": [
@@ -19665,6 +20048,14 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-67257e4a91868503f4bf3e45",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
+        },
+        {
           "id": "e-6a72acb5c44da8692e9cf625",
           "state": "pending",
           "entities": [
@@ -19739,6 +20130,77 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-753f1ee74534d379bb6bdd31",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ieeesa",
+              "mention": "IEEE SA",
+              "verification": "官方标准页由 IEEE Standards Association 发布，其标准委员会批准本修正案。",
+              "candidate": {
+                "name": "IEEE Standards Association",
+                "type": "organization",
+                "aliases": [
+                  "IEEE SA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "std3df",
+              "mention": "IEEE 802.3df",
+              "verification": "官方标准页标题与编号 IEEE 802.3df-2024 明确其为以太网第 9 号修正案，状态 Active Standard。",
+              "candidate": {
+                "name": "IEEE 802.3df",
+                "type": "standard",
+                "aliases": [
+                  "IEEE 802.3df-2024",
+                  "802.3df"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ethernet",
+              "mention": "以太网",
+              "verification": "标准页明确本修正案修正 IEEE Std 802.3 以太网标准并定义 800 Gb/s MAC 参数。",
+              "candidate": {
+                "name": "Ethernet",
+                "type": "technology",
+                "aliases": [
+                  "以太网"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ieeesa",
+              "predicate": "publishes",
+              "object": "std3df",
+              "statement": "IEEE SA 标准委员会批准并出版 IEEE 802.3df-2024 为现行标准。",
+              "boundary": "限标准批准、出版与状态，不含产品符合性。",
+              "verification": "标准页 Board Approval 2024-02-15、Published 2024-03-15、Status Active Standard。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "standard",
+                "mode": "publication",
+                "source_locator": "IEEE SA 标准页 Board Approval / Published / Status 字段",
+                "predicate_reason": "主体为标准组织，客体为其批准并出版的正式标准，符合 publishes 的正式规范发布定义。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-82c1c76b43e420446caa5a47",
@@ -19931,6 +20393,75 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "现有关系类型中 publishes 的客体须为标准、技术、概念或项目且仅限发布作品或规范；监管命令对频段的分配与拍卖安排不是发布技术或规范，也不是研发、采用或运行关系，原文无法用已登记谓词准确表达，故不建立关系。"
+        },
+        {
+          "id": "e-92a6ddbcc22c931af906b426",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "broadcom",
+              "mention": "Broadcom",
+              "verification": "新闻稿以 Broadcom Inc. 名义发布，为 Tomahawk 5 的研发与供应商。",
+              "candidate": {
+                "name": "Broadcom",
+                "type": "organization",
+                "aliases": [
+                  "Broadcom Inc."
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "th5",
+              "mention": "Tomahawk 5",
+              "verification": "新闻稿明确 StrataXGS Tomahawk 5（BCM78900）为本次出货的以太网交换芯片系列。",
+              "candidate": {
+                "name": "Broadcom Tomahawk 5",
+                "type": "product",
+                "aliases": [
+                  "Tomahawk 5",
+                  "BCM78900"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "serdes",
+              "mention": "SerDes",
+              "verification": "新闻稿明确芯片使用 512 路 100G PAM4 SerDes 作为物理 I/O。",
+              "candidate": {
+                "name": "SerDes",
+                "type": "technology",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "broadcom",
+              "predicate": "develops",
+              "object": "th5",
+              "statement": "Broadcom 研发并出货 Tomahawk 5 交换芯片系列。",
+              "boundary": "限厂商新闻稿自述，未披露客户与出货量。",
+              "verification": "新闻稿首段 Broadcom ... delivered the StrataXGS Tomahawk 5 switch series。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "Broadcom 新闻稿首段",
+                "predicate_reason": "主体为芯片厂商本身，原文明确其交付自研交换芯片系列，不是采用或供应关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-9435a4fd45d1b8afd6a14acf",
@@ -20289,6 +20820,14 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-d5b9e54d3c9425e663c0f9de",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
         },
         {
           "id": "e-d5e8d0f5f53af1dfb8102226",
@@ -20764,7 +21303,9 @@
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
+        "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
+        "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe"
       ],
@@ -20812,7 +21353,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 77,
+      "verified_evidence": 81,
       "evidence_with_relations": 31,
       "entities_with_relations": 75,
       "trends_with_related_evidence_pending_review": 27,
@@ -20940,6 +21481,124 @@
             "source_url": "https://www.lumen.com/blog/en-us/managed-backbone-fiber-innovation",
             "source_type": "运营商官方服务机制说明",
             "event_date": "2025-10-17",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "related_verified_events": 11,
+        "candidate_evidence": [
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d5b9e54d3c9425e663c0f9de",
+            "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+            "source_type": "厂商官方财报新闻稿",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-67257e4a91868503f4bf3e45",
+            "title": "NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+            "source_type": "厂商官方财报新闻稿",
+            "event_date": "2026-08-26",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-753f1ee74534d379bb6bdd31",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3df-2024：800 Gb/s 以太网 MAC 与 400G/800G 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3df/11107/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2024-02-15",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-92a6ddbcc22c931af906b426",
+            "title": "Broadcom 发布并出货 Tomahawk 5（BCM78900）：51.2 Tbps 单芯片以太网交换，512 路 100G PAM4 SerDes，5nm",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/60456",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2022-08-16",
             "reasons": [
               "parent"
             ]
@@ -21344,84 +22003,6 @@
             "event_date": "2024-12",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-scaleout",
-        "title": "Scale-out / AI 以太网",
-        "related_verified_events": 7,
-        "candidate_evidence": [
-          {
-            "id": "e-36a73e7707ac3599d2a0e1fc",
-            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
-            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-            "source_type": "云厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-9435a4fd45d1b8afd6a14acf",
-            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
-            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
-            "source_type": "标准组织官方标准页",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-0f1b24afbbae4bd95e5fc1a3",
-            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
-            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-33e145d5b538ea9f109a1d33",
-            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
-            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-03-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -22884,6 +23465,18 @@
           "parent": "w-ai-ran"
         },
         {
+          "id": "evt-bec76946cdac4872b57796c5375ab843",
+          "event_key": "nvidia-fy2027-q3-results-20261117",
+          "evidence_id": "e-d5b9e54d3c9425e663c0f9de",
+          "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
+          "event_date": "2026-11-17",
+          "date_precision": "day",
+          "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+          "source_type": "厂商官方财报新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "ai-compute-memory"
+        },
+        {
           "id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
           "event_key": "softbank-nvidia-aitras-outdoor-20251029",
           "evidence_id": "e-w-air",
@@ -22944,6 +23537,18 @@
           "parent": "o-sip"
         },
         {
+          "id": "evt-c7b40e29e4a7045ef3b77d5531b9fcf8",
+          "event_key": "ieee-802.3df-2024-standard-approved-20240215",
+          "evidence_id": "e-753f1ee74534d379bb6bdd31",
+          "title": "IEEE SA 标准委员会批准 IEEE 802.3df-2024：800 Gb/s 以太网 MAC 与 400G/800G 物理层",
+          "event_date": "2024-02-15",
+          "date_precision": "day",
+          "source_url": "https://standards.ieee.org/ieee/802.3df/11107/",
+          "source_type": "标准组织官方标准页",
+          "checked_date": "2026-12-25",
+          "parent": "n-scaleout"
+        },
+        {
           "id": "evt-c7ed76aceb4241d27404c01ad97136f3",
           "event_key": "atlas-scope-agent-memory-authorization-20261224",
           "evidence_id": "e-6a72acb5c44da8692e9cf625",
@@ -22954,6 +23559,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-25",
           "parent": "sec-runtime-defense"
+        },
+        {
+          "id": "evt-cc7b84859ad6204f6e76a846390fb770",
+          "event_key": "nvidia-fy2027-q2-results-20260826",
+          "evidence_id": "e-67257e4a91868503f4bf3e45",
+          "title": "NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%",
+          "event_date": "2026-08-26",
+          "date_precision": "day",
+          "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+          "source_type": "厂商官方财报新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "ai-compute-memory"
         },
         {
           "id": "evt-d206384c03f448c1d76d2e424654ff98",
@@ -23229,6 +23846,18 @@
           "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
           "source_type": "云厂商官方技术博客",
           "checked_date": "2026-12-22",
+          "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-fd20d314138d95b4307ed72313cf0fe0",
+          "event_key": "broadcom-tomahawk5-bcm78900-ships-20220816",
+          "evidence_id": "e-92a6ddbcc22c931af906b426",
+          "title": "Broadcom 发布并出货 Tomahawk 5（BCM78900）：51.2 Tbps 单芯片以太网交换，512 路 100G PAM4 SerDes，5nm",
+          "event_date": "2022-08-16",
+          "date_precision": "day",
+          "source_url": "https://www.broadcom.com/company/news/product-releases/60456",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
           "parent": "n-scaleout"
         }
       ],
@@ -24900,6 +25529,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-6f1da91d7ed207b63e6f37cc190d59b3",
+          "kind": "semantic_enrichment",
+          "target_id": "e-92a6ddbcc22c931af906b426",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-73fc3c23f258a3fdc93cd4b4acce95e7",
           "kind": "semantic_enrichment",
           "target_id": "e-071a7ad4a0538da550b9400c",
@@ -25071,6 +25708,14 @@
           "id": "task-d36088703ec6ad78aac17462e099c34b",
           "kind": "semantic_enrichment",
           "target_id": "e-6a72acb5c44da8692e9cf625",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-d9f1fb9074767ce5cdec42366f788a39",
+          "kind": "semantic_enrichment",
+          "target_id": "e-753f1ee74534d379bb6bdd31",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -25519,11 +26164,15 @@
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
             "e-9435a4fd45d1b8afd6a14acf",
+            "e-d5b9e54d3c9425e663c0f9de",
             "e-n-uec-11-20261012",
             "e-0f1b24afbbae4bd95e5fc1a3",
+            "e-67257e4a91868503f4bf3e45",
             "e-33e145d5b538ea9f109a1d33",
             "e-8bff4427c697046b8f0d201b",
-            "e-o-cpo-nvidia-20250318"
+            "e-o-cpo-nvidia-20250318",
+            "e-753f1ee74534d379bb6bdd31",
+            "e-92a6ddbcc22c931af906b426"
           ]
         },
         {
@@ -25776,15 +26425,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 77,
+        "events": 81,
         "active_assertion_anchors": 64,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 54,
-        "tasks": 114,
+        "tasks": 116,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "6f17252be2abb2bb61b4b6ef714fc4c70856b14fcb6d9f1b79465096ef78bc52"
+      "snapshot": "867fc8445934127f1a8e1d23d181a90d5ce6611b0c6042e5ba02c78ef71d91a4"
     }
   },
   "trends": {
@@ -26436,7 +27085,7 @@
       {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
-        "signals": 4
+        "signals": 6
       },
       {
         "id": "n-scaleup",
