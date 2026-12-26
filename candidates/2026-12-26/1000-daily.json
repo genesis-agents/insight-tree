@@ -4225,6 +4225,19 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "crusoe.ai",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cummins.com",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
     }
   ]
 }
