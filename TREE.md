@@ -16,6 +16,8 @@
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
       - [Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s](nodes/e-d541cd30592eaed7e483cabd.md) · 已核实
+      - [NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%](nodes/e-d5b9e54d3c9425e663c0f9de.md) · 已核实
+      - [NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%](nodes/e-67257e4a91868503f4bf3e45.md) · 已核实
       - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
@@ -111,7 +113,9 @@
       - [AI 集群网络与互联](nodes/n-fabric.md) · 结构
         - [Scale-out / AI 以太网](nodes/n-scaleout.md) · 待核实
           - [AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联](nodes/e-36a73e7707ac3599d2a0e1fc.md) · 已核实
+          - [Broadcom 发布并出货 Tomahawk 5（BCM78900）：51.2 Tbps 单芯片以太网交换，512 路 100G PAM4 SerDes，5nm](nodes/e-92a6ddbcc22c931af906b426.md) · 已核实
           - [Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up](nodes/e-33e145d5b538ea9f109a1d33.md) · 已核实
+          - [IEEE SA 标准委员会批准 IEEE 802.3df-2024：800 Gb/s 以太网 MAC 与 400G/800G 物理层](nodes/e-753f1ee74534d379bb6bdd31.md) · 已核实
           - [IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层](nodes/e-9435a4fd45d1b8afd6a14acf.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
