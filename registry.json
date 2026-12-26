@@ -6430,6 +6430,112 @@
       "entity_issues": []
     },
     {
+      "parent": "w-arch",
+      "summary": "2026-12-24，Zong 与华为宣布在伊斯兰堡国际机场商用交付巴基斯坦首个大规模 5G 室内网络，采用华为 1.8GHz+2.1GHz+2.6GHz 三频集成 LampSite pRRU 数字室内系统。LampSite 提供 4T4R、小区可按需分裂扩容，简化光纤架构替代传统 DAS，航站楼深覆盖消除盲区；现场测试平均下行速率提升 10 倍。",
+      "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+      "event_key": "zong-huawei-lampsite-islamabad-airport-5g-indoor-20261224",
+      "title": "华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍",
+      "event_date": "2026-12-24",
+      "source_type": "厂商官方新闻稿",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+      "id": "e-5a6e57f50f0a04b7f813da1d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "华为",
+        "Zong",
+        "LampSite",
+        "5G 室内覆盖",
+        "pRRU",
+        "Huawei"
+      ],
+      "related": [
+        "w-mimo"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "平均下行速率",
+          "value": "提升 10 倍",
+          "context": "伊斯兰堡国际机场现场测试，厂商口径，未披露基线配置"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "huawei",
+            "mention": "Huawei",
+            "verification": "华为官网新闻稿明确华为为 LampSite 数字室内系统的提供方与合作交付方。",
+            "candidate": {
+              "name": "Huawei",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "zong",
+            "mention": "Zong",
+            "verification": "原文明确 Zong 为巴基斯坦运营商、中国移动子公司与该室内网络的运营业主。",
+            "candidate": {
+              "name": "Zong",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "lampsite",
+            "mention": "LampSite",
+            "verification": "原文明确 LampSite 为华为三频集成 pRRU 数字室内系统，本次在机场商用部署。",
+            "candidate": {
+              "name": "Huawei LampSite",
+              "type": "technology",
+              "aliases": [
+                "LampSite"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "zong",
+            "predicate": "uses",
+            "object": "lampsite",
+            "statement": "Zong 在伊斯兰堡国际机场商用部署华为 LampSite 三频 pRRU 数字室内系统提供 5G 室内覆盖。",
+            "boundary": "限该机场已交付部署，速率数字为厂商现场测试口径。",
+            "verification": "原文明确 Zong 采用 1.8G+2.1G+2.6G 三频集成 LampSite pRRU 并已商用交付。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "华为新闻稿技术方案段",
+              "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 185,
+        "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
+      },
+      "path": "nodes/e-5a6e57f50f0a04b7f813da1d.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-21",
       "parent": "sec-pqc",
       "checked_date": "2026-12-24",
@@ -6783,6 +6889,116 @@
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "w-arch",
+      "summary": "2026-12-24，华为与 Zain Bahrain 在深圳签署五年战略框架协议，华为将替换 Zain Bahrain 现有整网并升级至 5G-A，覆盖无线、核心网、传输、计费与托管服务全域，官方称其为 GCC 地区近十年最大整网替换项目。关键技术为双频 2.3GHz+C 波段 Massive MIMO AAU 与 FDD+TDD 载波聚合，配合 AI 智能运维，合作方向含用户体验分级、固定无线接入与企业专网，商业模式由流量变现转向体验变现。",
+      "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+      "event_key": "huawei-zain-bahrain-five-year-5ga-network-swap-20261224",
+      "title": "华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换",
+      "event_date": "2026-12-24",
+      "source_type": "厂商官方新闻稿",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+      "id": "e-6900552ab1e1bb3e5d9df263",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "华为",
+        "Zain Bahrain",
+        "5G-A",
+        "Massive MIMO",
+        "整网替换",
+        "Huawei"
+      ],
+      "related": [
+        "w-mimo"
+      ],
+      "entities": [
+        "tech-6ae6315ef818c054"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "框架期限",
+          "value": "五年",
+          "context": "2026-12-24 签署，厂商官方新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "huawei",
+            "mention": "Huawei",
+            "verification": "华为官网新闻稿明确华为为框架签署方与整网替换升级的设备与服务提供方。",
+            "candidate": {
+              "name": "Huawei",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "zain",
+            "mention": "Zain Bahrain",
+            "verification": "原文明确 Zain Bahrain 为巴林运营商、整网替换的网络业主与框架签署方。",
+            "candidate": {
+              "name": "Zain Bahrain",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mimo",
+            "mention": "Massive MIMO",
+            "verification": "原文明确双频 2.3GHz+C 波段 Massive MIMO AAU 为升级关键技术，与字典 Massive MIMO 概念一致。",
+            "canonical_id": "tech-6ae6315ef818c054"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "huawei",
+            "predicate": "develops",
+            "object": "mimo",
+            "statement": "华为研发并提供双频 2.3GHz+C 波段 Massive MIMO AAU，作为 Zain Bahrain 整网 5G-A 升级的关键射频技术。",
+            "boundary": "限本框架所列产品配置，部署为分阶段计划，厂商口径。",
+            "verification": "原文关键技术段明确 dual-band 2.3GHz + C-Band Massive MIMO AAU 由华为技术支撑升级。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "华为新闻稿关键技术段与 FAQ Q2",
+              "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 185,
+        "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
+      },
+      "path": "nodes/e-6900552ab1e1bb3e5d9df263.md",
+      "resolved_entities": [
+        {
+          "id": "tech-6ae6315ef818c054",
+          "name": "Massive MIMO",
+          "type": "technology",
+          "matched_aliases": [
+            "Massive MIMO"
           ]
         }
       ],
@@ -7836,6 +8052,158 @@
           "matched_aliases": [
             "direct-to-device",
             "卫星直连"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "sec-pqc",
+      "summary": "2026-12-24 提交的 arXiv 论文记录一个运行于托管云、使用 IBM Quantum 硬件的小型平台的部分后量子迁移。审计发现存储 API 密钥可由公开 JWT 头派生密钥解密、结果证书可伪造；修复为保险库主密钥加每用户 HKDF 子密钥的 AES-256-GCM，以及服务器自读事实上的 ML-DSA-65 证明，可由任意 FIPS 204 实现校验。远程就绪测量区分服务器支持与连接实际使用：单消息探针发现平台依赖的六个端点全部选择 X25519MLKEM768，12 次完成 TLS 1.3 握手中 11 次使用该混合组，平台自身出站连接的开源边缘运行时仅协商 X25519。",
+      "source_url": "https://arxiv.org/abs/2612.41225",
+      "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224",
+      "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+      "event_date": "2026-12-24",
+      "source_type": "arXiv 预印本论文",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://arxiv.org/abs/2612.41225",
+      "id": "e-8b343e94deb09ffab4bc23eb",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "后量子密码",
+        "ML-DSA",
+        "ML-KEM",
+        "TLS 1.3",
+        "X25519MLKEM768",
+        "TLS"
+      ],
+      "related": [
+        "sec-connectivity"
+      ],
+      "entities": [
+        "tech-16e7fcb5f951c374",
+        "tech-786b8dee6cdbe805",
+        "tech-96dffd307f7b4bcc"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "混合密钥交换协商",
+          "value": "11/12 次 TLS 1.3 握手使用 X25519MLKEM768",
+          "context": "六个依赖端点单消息探针全部选择该组，作者自报"
+        },
+        {
+          "label": "ML-DSA 验证耗时",
+          "value": "中位 2.5–5.4 ms",
+          "context": "纯 JavaScript，一台笔记本三次运行，Ed25519 的 1.1–1.6 倍"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "pqc",
+            "mention": "后量子密码",
+            "verification": "原文标题与摘要明确该工作为已部署平台向 ML-KEM/ML-DSA 标准的后量子迁移，与字典后量子密码概念一致。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          },
+          {
+            "key": "mldsa",
+            "mention": "ML-DSA-65",
+            "verification": "摘要明确 ML-DSA-65 用于服务器自读事实的证明，属 FIPS 204 后量子签名算法。",
+            "candidate": {
+              "name": "ML-DSA",
+              "type": "technology",
+              "aliases": [
+                "ML-DSA-65"
+              ],
+              "distinct_from": {
+                "tech-16e7fcb5f951c374": "ML-KEM 是密钥封装机制，ML-DSA 是数字签名算法，功能与标准不同。"
+              }
+            }
+          },
+          {
+            "key": "mlkem",
+            "mention": "ML-KEM",
+            "verification": "摘要明确 X25519MLKEM768 为 TLS 1.3 混合密钥交换组，含 ML-KEM 组件，与字典 ML-KEM 一致。",
+            "canonical_id": "tech-16e7fcb5f951c374"
+          },
+          {
+            "key": "tls",
+            "mention": "TLS",
+            "verification": "摘要明确就绪测量对象为 TLS 1.3 握手实际协商的密钥交换组，与字典 TLS 一致。",
+            "canonical_id": "tech-96dffd307f7b4bcc"
+          },
+          {
+            "key": "fips204",
+            "mention": "FIPS 204",
+            "verification": "摘要明确 ML-DSA 由 FIPS 204 标准化，证明可由任意 FIPS 204 实现校验。",
+            "candidate": {
+              "name": "FIPS 204",
+              "type": "standard",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "mldsa",
+            "predicate": "implements",
+            "object": "fips204",
+            "statement": "该平台的 ML-DSA-65 证明实现 FIPS 204 签名标准，可由任意 FIPS 204 实现校验。",
+            "boundary": "限合成记录走通的生产代码路径，尚无真实硬件任务签名。",
+            "verification": "摘要明确 ML-DSA-65 attestations checkable by any FIPS 204 implementation。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "standard",
+              "mode": "documented_operation",
+              "source_locator": "arXiv 摘要迁移修复句",
+              "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-5ccd64236276a6b86dfb6baf"
+        ],
+        "rationale": "e-5ccd64236276a6b86dfb6baf 为 PQC 迁移工具真值台对 16 个服务的清单识别实测；e-01b1c0fbc69f68fb5e90d0d5 为 Ericsson 与 Telefónica Germany 量子安全 5G 漫游 PoC；e-5de8a6bf156e00477e08eb74 为 Cloudflare 后量子扩展至 WAN IPsec。本条为已部署量子计算平台自身的密钥存储修复、ML-DSA-65 证明与远程就绪探针，主体、机制与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 185,
+        "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
+      },
+      "path": "nodes/e-8b343e94deb09ffab4bc23eb.md",
+      "resolved_entities": [
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "name": "ML-KEM",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-KEM"
+          ]
+        },
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码",
+            "PQC"
+          ]
+        },
+        {
+          "id": "tech-96dffd307f7b4bcc",
+          "name": "Transport Layer Security",
+          "type": "technology",
+          "matched_aliases": [
+            "TLS"
           ]
         }
       ],
@@ -11303,6 +11671,106 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "parent": "ai-operator-compiler",
+      "summary": "2026-12-24 提交的 arXiv 论文提出 NumericBridge，一个开源框架，面向大模型在既有 GPU 与 NPU 软件栈之间迁移时预测与参数更新发生变化的问题。给定一条自然语言请求，智能体可自主适配双环境、运行实验、定位成因、实现并验证修复、起草上游 PR，覆盖推理、监督微调与强化学习。开放社区把共享案例扩展为可复用的测量、测试与修复；截至 2026 年 12 月，社区已记录 1,109 个案例、677 个问题与 279 个验证修复，向 21 个上游项目提交 45 个 PR/MR，其中 3 个已合并。",
+      "source_url": "https://arxiv.org/abs/2612.41334",
+      "event_key": "numericbridge-gpu-npu-numerical-discrepancy-framework-20261224",
+      "title": "NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复",
+      "event_date": "2026-12-24",
+      "source_type": "arXiv 预印本论文",
+      "checked_date": "2026-12-25",
+      "source_key": "url:https://arxiv.org/abs/2612.41334",
+      "id": "e-d90644965dde0f44e3f77d25",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NumericBridge",
+        "GPU",
+        "NPU",
+        "数值差异",
+        "跨硬件一致性"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "社区记录案例",
+          "value": "1,109 个案例",
+          "context": "截至 2026 年 12 月，作者自报"
+        },
+        {
+          "label": "验证修复",
+          "value": "279 个",
+          "context": "另有 677 个问题、45 个 PR/MR 至 21 个上游、3 个已合并，作者自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "numericbridge",
+            "mention": "NumericBridge",
+            "verification": "原文标题与摘要明确 NumericBridge 为诊断与缓解 GPU/NPU 栈间数值差异的开源框架。",
+            "candidate": {
+              "name": "NumericBridge",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "numconsistency",
+            "mention": "数值差异",
+            "verification": "摘要明确数值差异指模型跨 GPU 与 NPU 栈迁移时预测与参数更新的变化，是本框架处理的技术问题。",
+            "candidate": {
+              "name": "跨硬件数值差异",
+              "type": "concept",
+              "aliases": [
+                "数值差异",
+                "numerical discrepancies"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "numericbridge",
+            "predicate": "implements",
+            "object": "numconsistency",
+            "statement": "NumericBridge 实现跨 GPU 与 NPU 栈数值差异的自动诊断、修复与验证流程。",
+            "boundary": "限论文所述推理、监督微调与强化学习场景，作者自报。",
+            "verification": "摘要明确框架给定自然语言请求后自主适配双环境、定位成因、实现并验证修复。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "research_prototype",
+              "source_locator": "arXiv 摘要框架定义句",
+              "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 185,
+        "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
+      },
+      "path": "nodes/e-d90644965dde0f44e3f77d25.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -19393,10 +19861,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 45,
+        "pending": 49,
         "closed": 13,
-        "entity_candidates": 19,
-        "relation_candidates": 54,
+        "entity_candidates": 28,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -20013,6 +20481,72 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-5a6e57f50f0a04b7f813da1d",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "huawei",
+              "mention": "Huawei",
+              "verification": "华为官网新闻稿明确华为为 LampSite 数字室内系统的提供方与合作交付方。",
+              "candidate": {
+                "name": "Huawei",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "zong",
+              "mention": "Zong",
+              "verification": "原文明确 Zong 为巴基斯坦运营商、中国移动子公司与该室内网络的运营业主。",
+              "candidate": {
+                "name": "Zong",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "lampsite",
+              "mention": "LampSite",
+              "verification": "原文明确 LampSite 为华为三频集成 pRRU 数字室内系统，本次在机场商用部署。",
+              "candidate": {
+                "name": "Huawei LampSite",
+                "type": "technology",
+                "aliases": [
+                  "LampSite"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "zong",
+              "predicate": "uses",
+              "object": "lampsite",
+              "statement": "Zong 在伊斯兰堡国际机场商用部署华为 LampSite 三频 pRRU 数字室内系统提供 5G 室内覆盖。",
+              "boundary": "限该机场已交付部署，速率数字为厂商现场测试口径。",
+              "verification": "原文明确 Zong 采用 1.8G+2.1G+2.6G 三频集成 LampSite pRRU 并已商用交付。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "华为新闻稿技术方案段",
+                "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-5ccd64236276a6b86dfb6baf",
           "state": "closed",
           "entities": [],
@@ -20054,6 +20588,58 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
+        },
+        {
+          "id": "e-6900552ab1e1bb3e5d9df263",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "huawei",
+              "mention": "Huawei",
+              "verification": "华为官网新闻稿明确华为为框架签署方与整网替换升级的设备与服务提供方。",
+              "candidate": {
+                "name": "Huawei",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "zain",
+              "mention": "Zain Bahrain",
+              "verification": "原文明确 Zain Bahrain 为巴林运营商、整网替换的网络业主与框架签署方。",
+              "candidate": {
+                "name": "Zain Bahrain",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "huawei",
+              "predicate": "develops",
+              "object": "mimo",
+              "statement": "华为研发并提供双频 2.3GHz+C 波段 Massive MIMO AAU，作为 Zain Bahrain 整网 5G-A 升级的关键射频技术。",
+              "boundary": "限本框架所列产品配置，部署为分阶段计划，厂商口径。",
+              "verification": "原文关键技术段明确 dual-band 2.3GHz + C-Band Massive MIMO AAU 由华为技术支撑升级。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "华为新闻稿关键技术段与 FAQ Q2",
+                "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-6ae6315ef818c054"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-6a72acb5c44da8692e9cf625",
@@ -20316,6 +20902,62 @@
               "state": "type_review",
               "subject_id": "org-d78c885f62110165",
               "object_id": "tech-523964194daadaf3"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "mldsa",
+              "mention": "ML-DSA-65",
+              "verification": "摘要明确 ML-DSA-65 用于服务器自读事实的证明，属 FIPS 204 后量子签名算法。",
+              "candidate": {
+                "name": "ML-DSA",
+                "type": "technology",
+                "aliases": [
+                  "ML-DSA-65"
+                ],
+                "distinct_from": {
+                  "tech-16e7fcb5f951c374": "ML-KEM 是密钥封装机制，ML-DSA 是数字签名算法，功能与标准不同。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "fips204",
+              "mention": "FIPS 204",
+              "verification": "摘要明确 ML-DSA 由 FIPS 204 标准化，证明可由任意 FIPS 204 实现校验。",
+              "candidate": {
+                "name": "FIPS 204",
+                "type": "standard",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "mldsa",
+              "predicate": "implements",
+              "object": "fips204",
+              "statement": "该平台的 ML-DSA-65 证明实现 FIPS 204 签名标准，可由任意 FIPS 204 实现校验。",
+              "boundary": "限合成记录走通的生产代码路径，尚无真实硬件任务签名。",
+              "verification": "摘要明确 ML-DSA-65 attestations checkable by any FIPS 204 implementation。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "standard",
+                "mode": "documented_operation",
+                "source_locator": "arXiv 摘要迁移修复句",
+                "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
             }
           ],
           "trend_candidates": [],
@@ -20899,6 +21541,61 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-d90644965dde0f44e3f77d25",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "numericbridge",
+              "mention": "NumericBridge",
+              "verification": "原文标题与摘要明确 NumericBridge 为诊断与缓解 GPU/NPU 栈间数值差异的开源框架。",
+              "candidate": {
+                "name": "NumericBridge",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "numconsistency",
+              "mention": "数值差异",
+              "verification": "摘要明确数值差异指模型跨 GPU 与 NPU 栈迁移时预测与参数更新的变化，是本框架处理的技术问题。",
+              "candidate": {
+                "name": "跨硬件数值差异",
+                "type": "concept",
+                "aliases": [
+                  "数值差异",
+                  "numerical discrepancies"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "numericbridge",
+              "predicate": "implements",
+              "object": "numconsistency",
+              "statement": "NumericBridge 实现跨 GPU 与 NPU 栈数值差异的自动诊断、修复与验证流程。",
+              "boundary": "限论文所述推理、监督微调与强化学习场景，作者自报。",
+              "verification": "摘要明确框架给定自然语言请求后自主适配双环境、定位成因、实现并验证修复。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "research_prototype",
+                "source_locator": "arXiv 摘要框架定义句",
+                "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-dbaf909ea5fcbad7450a9d72",
           "state": "pending",
           "entities": [
@@ -21303,11 +22000,13 @@
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
+        "e-5a6e57f50f0a04b7f813da1d",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
-        "e-b91cdd64878bf7f0f5f8a5fe"
+        "e-b91cdd64878bf7f0f5f8a5fe",
+        "e-d90644965dde0f44e3f77d25"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -21353,7 +22052,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 81,
+      "verified_evidence": 85,
       "evidence_with_relations": 31,
       "entities_with_relations": 75,
       "trends_with_related_evidence_pending_review": 27,
@@ -22329,6 +23028,64 @@
         "state": "review_existing"
       },
       {
+        "id": "w-mimo",
+        "title": "极致 MIMO 与连续覆盖",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-6900552ab1e1bb3e5d9df263",
+            "title": "华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换",
+            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-5a6e57f50f0a04b7f813da1d",
+            "title": "华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d779c48c530416b328988429",
+            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
+            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-85f3e7bc5ced21cf21b4c4b3",
+            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
+            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
+            "source_type": "厂商官方新闻稿（Ericsson）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-autonomy",
         "title": "自治网络与网络智能体",
         "related_verified_events": 4,
@@ -22515,44 +23272,6 @@
             "event_date": "2026-05-20",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-mimo",
-        "title": "极致 MIMO 与连续覆盖",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-d779c48c530416b328988429",
-            "title": "Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验",
-            "source_url": "https://www.nokia.com/newsroom/nokia-and-airtel-africa-pioneer-new-technology-to-boost-mobile-network-capacity-in-zambia/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-85f3e7bc5ced21cf21b4c4b3",
-            "title": "Ericsson 向 KDDI 交付 AIR 3267 宽带 Massive MIMO 射频：600 MHz 瞬时带宽单机三载波",
-            "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
-            "source_type": "厂商官方新闻稿（Ericsson）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -23117,6 +23836,18 @@
           "parent": "ai-compute-memory"
         },
         {
+          "id": "evt-47de32eddc5d99cc93713b3c7cd0f125",
+          "event_key": "huawei-zain-bahrain-five-year-5ga-network-swap-20261224",
+          "evidence_id": "e-6900552ab1e1bb3e5d9df263",
+          "title": "华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "w-arch"
+        },
+        {
           "id": "evt-5091f8003a1ac0d05bcab44b51a4236e",
           "event_key": "tejas-powertel-long-haul-dci-link-20261221",
           "evidence_id": "e-o-dci-tejas-20261221",
@@ -23127,6 +23858,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-22",
           "parent": "o-dci"
+        },
+        {
+          "id": "evt-513d8806f2652795318efe0946838ea1",
+          "event_key": "numericbridge-gpu-npu-numerical-discrepancy-framework-20261224",
+          "evidence_id": "e-d90644965dde0f44e3f77d25",
+          "title": "NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.41334",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-25",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-542306965604e7709b89f67304d73d3c",
@@ -23199,6 +23942,18 @@
           "source_type": "厂商官方技术博客",
           "checked_date": "2026-12-23",
           "parent": "n-kvdn"
+        },
+        {
+          "id": "evt-6e153c307115314fe0ed04404a6cee8f",
+          "event_key": "zong-huawei-lampsite-islamabad-airport-5g-indoor-20261224",
+          "evidence_id": "e-5a6e57f50f0a04b7f813da1d",
+          "title": "华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "w-arch"
         },
         {
           "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
@@ -23763,6 +24518,18 @@
           "source_type": "厂商官方技术文章",
           "checked_date": "2026-12-23",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-ec1891b647818269c4d8de4dbfea3648",
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224",
+          "evidence_id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.41225",
+          "source_type": "arXiv 预印本论文",
+          "checked_date": "2026-12-25",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-ed6586219e71360985e698725068f07b",
@@ -25465,6 +26232,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-27c4fae63935a80b97248f8e24d8ff3c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-6900552ab1e1bb3e5d9df263",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-28f4dfc3be0f902233614caf8392c99f",
           "kind": "semantic_enrichment",
           "target_id": "e-3fca8079600546da742aff41",
@@ -25609,6 +26384,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-97bad324f10771e6eea3ca1179d3f405",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d90644965dde0f44e3f77d25",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-99526b1f6633ff46e289196864163a42",
           "kind": "semantic_enrichment",
           "target_id": "e-09dca9f505e9507929cb97cd",
@@ -25713,6 +26496,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-d9852512f88cb42e6f1ff35522ac1548",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5a6e57f50f0a04b7f813da1d",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-d9f1fb9074767ce5cdec42366f788a39",
           "kind": "semantic_enrichment",
           "target_id": "e-753f1ee74534d379bb6bdd31",
@@ -25772,6 +26563,14 @@
           "id": "task-fc3ea71bbe9e01a549851189e20d4490",
           "kind": "semantic_enrichment",
           "target_id": "e-33e145d5b538ea9f109a1d33",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-fdeb879664df870601687bbf2b8e5e2a",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8b343e94deb09ffab4bc23eb",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26234,6 +27033,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-6900552ab1e1bb3e5d9df263",
+            "e-5a6e57f50f0a04b7f813da1d",
             "e-d779c48c530416b328988429",
             "e-85f3e7bc5ced21cf21b4c4b3",
             "e-acde3a753a27125fd5da21cc"
@@ -26425,15 +27226,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 81,
+        "events": 85,
         "active_assertion_anchors": 64,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 54,
-        "tasks": 116,
+        "tasks": 120,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "867fc8445934127f1a8e1d23d181a90d5ce6611b0c6042e5ba02c78ef71d91a4"
+      "snapshot": "ac80f6fd26fa3d8d9a806cc6b94276ba0f5b942e8bbf3b34d16a59f0b0c038d5"
     }
   },
   "trends": {
@@ -26622,6 +27423,42 @@
       },
       {
         "kind": "node",
+        "id": "w-arch",
+        "title": "无线网络架构",
+        "signals": 6,
+        "publishers": 4,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-27c348ea4f724d9a",
+          "org-335280a486601e2d",
+          "org-3gpp",
+          "org-aacca8bcb37aefa0",
+          "org-d78c885f62110165",
+          "org-ericsson",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-12-21",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-8978553a8ccbe4bd38c91713",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-f0c5cf8eec70d71e4d2c0183",
+          "e-5a6e57f50f0a04b7f813da1d",
+          "e-6900552ab1e1bb3e5d9df263"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
         "signals": 5,
@@ -26651,40 +27488,6 @@
           "e-d5e8d0f5f53af1dfb8102226",
           "e-n-kv-llmd-tpu-20261222",
           "e-962bd363a12fcfc2238487d9"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "w-arch",
-        "title": "无线网络架构",
-        "signals": 4,
-        "publishers": 3,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-27c348ea4f724d9a",
-          "org-335280a486601e2d",
-          "org-3gpp",
-          "org-aacca8bcb37aefa0",
-          "org-d78c885f62110165",
-          "org-ericsson",
-          "org-f745a15153c4dacf"
-        ],
-        "first": "2026-12-21",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-8978553a8ccbe4bd38c91713",
-          "e-w-6g-ran-ericsson-20261221",
-          "e-f0c5cf8eec70d71e4d2c0183"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -26728,6 +27531,40 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-6ae6315ef818c054",
+        "title": "Massive MIMO",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-27b8bd373dace457",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-7f1372afe1651394",
+          "org-ericsson",
+          "org-nvidia"
+        ],
+        "first": "2026-05-20",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          1,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-85f3e7bc5ced21cf21b4c4b3",
+          "e-d779c48c530416b328988429",
+          "e-6900552ab1e1bb3e5d9df263"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
@@ -26755,39 +27592,6 @@
           "e-d7ffd49f5b17128dce3445b5",
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-6ae6315ef818c054",
-        "title": "Massive MIMO",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-27b8bd373dace457",
-          "org-2ab6d53e717a0e0d",
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-71a87c3cd36db8d4",
-          "org-7f1372afe1651394",
-          "org-ericsson",
-          "org-nvidia"
-        ],
-        "first": "2026-05-20",
-        "last": "2026-12-21",
-        "quarters": [
-          0,
-          1,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-acde3a753a27125fd5da21cc",
-          "e-85f3e7bc5ced21cf21b4c4b3",
-          "e-d779c48c530416b328988429"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -26890,6 +27694,35 @@
       },
       {
         "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-silicon-photonics",
         "title": "Silicon Photonics",
         "signals": 4,
@@ -26922,27 +27755,26 @@
       },
       {
         "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
+        "id": "tech-96dffd307f7b4bcc",
+        "title": "Transport Layer Security",
         "signals": 3,
-        "publishers": 3,
+        "publishers": 2,
         "organizations": [
           "org-27c348ea4f724d9a",
-          "org-738e22f0acab814c",
           "org-ericsson"
         ],
-        "first": "2026-02-23",
-        "last": "2026-12-21",
+        "first": "2026-12-21",
+        "last": "2026-12-24",
         "quarters": [
-          1,
           0,
           0,
-          2
+          0,
+          3
         ],
         "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
           "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf"
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -27034,6 +27866,32 @@
         "candidates": [
           "trends/candidates/2026-12-25-dci-mofn.json"
         ]
+      },
+      {
+        "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 3,
+        "publishers": 2,
+        "organizations": [
+          "org-738e22f0acab814c"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
       }
     ],
     "legacy_directions": [
