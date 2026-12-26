@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "issue": 185,
+  "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529",
+  "agent": "star-digest",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-d90644965dde0f44e3f77d25",
+      "event_key": "numericbridge-gpu-npu-numerical-discrepancy-framework-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-6900552ab1e1bb3e5d9df263",
+      "event_key": "huawei-zain-bahrain-five-year-5ga-network-swap-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-6ae6315ef818c054"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-5a6e57f50f0a04b7f813da1d",
+      "event_key": "zong-huawei-lampsite-islamabad-airport-5g-indoor-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-8b343e94deb09ffab4bc23eb",
+      "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.444,
+          "title_similarity": 0.185,
+          "shared_entities": [
+            "tech-16e7fcb5f951c374",
+            "tech-786b8dee6cdbe805",
+            "tech-96dffd307f7b4bcc"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "tech-16e7fcb5f951c374",
+        "tech-786b8dee6cdbe805",
+        "tech-96dffd307f7b4bcc"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

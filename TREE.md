@@ -7,6 +7,7 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
+        - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
@@ -35,6 +36,7 @@
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
+        - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
@@ -105,6 +107,8 @@
         - [Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通](nodes/e-01b1c0fbc69f68fb5e90d0d5.md) · 已核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
         - [加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度](nodes/e-f0c5cf8eec70d71e4d2c0183.md) · 已核实
+        - [华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换](nodes/e-6900552ab1e1bb3e5d9df263.md) · 已核实
+        - [华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍](nodes/e-5a6e57f50f0a04b7f813da1d.md) · 已核实
       - [无线能效与设备智能](nodes/w-energy.md) · 结构
         - [低功耗无线与节能](nodes/w-lowpower.md) · 待核实
         - [端侧、基站与边缘推理](nodes/w-edge.md) · 待核实
