@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-26T10:00",
-    "owner": "scheduled-discovery-20261226-1000",
-    "role": "discovery",
-    "started_at": "2026-12-26T14:59:59Z",
-    "deadline": "2026-12-26T15:09:59Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-ff7313b98ac068ceda0955346efee640f3f76b7e:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -50,7 +41,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-26T14:59:59Z",
+  "updated_at": "2026-12-26T15:02:09Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -155,6 +146,19 @@
       "ended_at": "2026-12-26T12:00:22Z",
       "outcome": "budget",
       "note": "正式研究准入成功。最新 main 快照 ff7313b98ac068ceda0955346efee640f3f76b7e（独立已有写锁最后释放指向此合并）registry 实核 190节点、112已核实证据、197规范实体、68正式关系，硬重复及未解析实体歧义均0。本轮未造成这些既有增长。证据 e-5de8a6bf156e00477e08eb74 核实状态、Cloudflare One 与 Appliance 规范实体均在 main；候选 product-d15f2763e4640e7a|uses|tech-786b8dee6cdbe805 仍 ready，未发现相同关系，稳定ID r-02c7c2ab6763c176c4634f1a。已独立重开原始官方公告，开头明确将 PQ 加密集成至主要网络配置，2025/2026 WAN段落明确新增 IPsec 和 Appliance，结尾称平台可用；受限于厂商声明，不支持具体算法、客户生产部署或实际性能。正式类型字典 uses 允许 product/technical_mechanism/documented_operation；源明确产品采用连接保护机制，不是计算平台、研发参与、依赖或特殊标准实现。拟关系 source_documented、source_locator 应为该证据ID映射原始公告上述章节。全局写锁预检空闲，但本轮无足够预算取得写锁、生成测试并保护合入 PR、验证与释放，不写业务通道。采集器最新可核验台账为 2026-12-25，唯 manual 槽已完成，228冻结目标中57尝试（37 accessed metadata sample、16 partial、4 blocked）、138请求、1700未核实候选，剩171域无当日尝试；lease=null、halted=false，非429，不能认作研究覆盖或例行四槽遍历完成。当前日期采集尚未核验。该工作单元仅做断点源核验，未打开其他候选，未新增证据/实体/关系，未提交业务PR及完整历史窗口；保留审计原断点与新增源核实。16请求已发生 +3结案CAS+1预定读回=20，未观察429；不自动重试。"
+    },
+    {
+      "slot": "2026-12-26T10:00",
+      "owner": "scheduled-discovery-20261226-1000",
+      "role": "discovery",
+      "started_at": "2026-12-26T14:59:59Z",
+      "deadline": "2026-12-26T15:09:59Z",
+      "requests": 20,
+      "phase": "scan",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit",
+      "ended_at": "2026-12-26T15:02:09Z",
+      "outcome": "budget",
+      "note": "研究CAS准入成功。一项 industry/optical-device 工作单元：从既有OIF线索实际做1次检索和1次原始官网正文打开。OIF 2024-01-30明确公告1600ZR+项目启动，补充2023-09的1600ZR项目，应区分项目启动与当前正式规范发布；超出冻结365窗，held待查后续官方进展及事件级去重，未计覆盖或正式发布。当前 main 26476720ade82e72f96fadc237a2a68c8e910bed registry核实 195节点、117证据、204规范实体、68正式关系，硬重复0、未解析实体歧义0。既有2026-09-09 OIF 1600ZR IA节点e-abcb0b2df097f7d13c7d4444不重复入库；Cloudflare关系 r-02c7c2ab6763c176c4634f1a 仍不在正式关系，enrichment ready，新的main基线已更新，但本轮未重新打开Cloudflare源且无写锁/业务PR。重大实测容量变化：当前main雷达269种子条目、248唯一域，比较昨日采集器冻结228域增加20域（huawei.com, ntia.gov, ookla.com, gsma.com, lightcounting.com, telegeography.com, servethehome.com, ethernetalliance.org, epoch.ai, semianalysis.com, top500.org, artificialanalysis.ai, chipsandcheese.com, trendforce.com, eia.gov, pjm.com, ercot.com, hai.stanford.edu, openrouter.ai, delloro.com）；容量缺口20，待正式采集日冻结核实；未经用户批准不扩大57/槽或重新触发。采集器仍仅2026-12-25 manual记录，57/228尝试，37样本、16partial、4blocked，1700待核实候选，lease=null/halted=false，今天自动槽未在台账显示，不宣称全覆盖。16请求已发生+3结案CAS+1预定读回=20。未做四路全量检索、真实完整30/90/365窗口、主干发现审计或业务入库；原始OIF线索及Cloudflare待入库断点保留。未观察429或自动重试。"
     }
   ],
   "coverage": {
@@ -178,11 +182,11 @@
       "domain": "oiforum.com",
       "window": 0,
       "status": "partial",
-      "note": "2026-12-25 operator-authorized actual official homepage access https://www.oiforum.com/ . Hot Topics lists 1600ZR and 1600ZR+ projects, 800G coherent, energy efficient interfaces, CEI-224G and CMIS. OIF describes 1600ZR as DCI multi-vendor interoperable 1600 Gbps power-optimized work; says 1600ZR+ started. Homepage lacks precise event dates, primary project document/announcement not yet opened, dedup not checked; held discovery lead only. Next: click official News / Current Work / Press Room and actual project announcement, identify dates/primary document, compare current registry, publish actual discovery audit before any completion count. No 30/90/365 enumeration.",
-      "updated_at": "2026-12-25T12:51:36Z"
+      "note": "2026-12-26 industry/optical-device 实际检索 query=site:oiforum.com \"1600ZR+\" OIF project launch meeting announcement 2025 2026；打开原始公告 https://www.oiforum.com/oif-launches-1600zr-coherent-optical-retimed-tx-linear-rx-optical-energy-efficient-interfaces-projects-and-common-management-interface-specification-white-paper-at-q1-2024-technical-and-mae-meeting/，发布日期2024-01-30；其Interoperable 1600ZR+项目在2024年1月16–18日会议启动，补充2023-09的1600ZR项目，目的引入更高性能ZR+应用模式，属于规范项目启动而非完成IA或产品实测。2026-09-09正式1600ZR IA已在main证据 e-abcb0b2df097f7d13c7d4444；不能混同为ZR+现行规范。当前registry未见相同公告URL，候选 held：超出冻结365日窗口，不算增量/历史单位完成；尚未完成事件级语义去重及最新ZR+规范进展核查。下一轮实际查官方技术页和后续正式IA/公告，按事件日期与历史审计核对；本轮只样本。",
+      "updated_at": "2026-12-26T15:02:09Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-ff7313b98ac068ceda0955346efee640f3f76b7e:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
