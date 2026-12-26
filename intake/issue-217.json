@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "issue": 217,
+  "base_sha": "e5f41a8aea78ff120119f40e53f3ee4e817fdc73",
+  "agent": "star-digest",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-0a52ba949465d704a45a60b0",
+      "event_key": "vllm-release-0-36-0-20261225",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-c44bd06533fb5bacb728c4f1",
+          "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+          "score": 0.393,
+          "title_similarity": 0.382,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105"
+        },
+        {
+          "id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "score": 0.37,
+          "title_similarity": 0.31,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-v1-ga-20260312"
+        }
+      ],
+      "resolved_entities": [
+        "org-nvidia",
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-448afa0de3b15b69129e8bbe",
+      "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-5abba90b18557cab50ea147f",
+      "event_key": "ruapps-o-ru-rf-edge-intelligence-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-6ae6315ef818c054"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-8404fc9e9c942bd9d79bc14d",
+      "event_key": "pqc-tls13-authentication-overhead-localization-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.414,
+          "title_similarity": 0.064,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805",
+            "tech-96dffd307f7b4bcc"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        },
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.4,
+          "title_similarity": 0.049,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805",
+            "tech-96dffd307f7b4bcc"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        },
+        {
+          "id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+          "score": 0.376,
+          "title_similarity": 0.092,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805",
+            "tech-96dffd307f7b4bcc"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-telefonica-germany-pqc-5g-roaming-sepp-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "tech-786b8dee6cdbe805",
+        "tech-96dffd307f7b4bcc"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
