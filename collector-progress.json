@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 13,
+    "requests": 28,
     "cap": 171,
-    "cursor": "deepspeed.ai"
+    "cursor": "digitalrealty.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -679,6 +679,34 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "dell.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "delloro.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "deltaww.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -715,5 +743,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T20:57:29.558588Z"
+  "updated_at": "2026-12-26T20:58:48.063049Z"
 }
