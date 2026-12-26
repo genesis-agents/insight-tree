@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 72,
+    "requests": 80,
     "cap": 171,
-    "cursor": "firstnet.gov"
+    "cursor": "gatech.edu"
   },
   "day": {
     "date": "2026-12-26",
@@ -818,6 +818,32 @@
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
+        "route": "page"
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "gatech.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
         "route": "page"
       }
     },
@@ -4841,6 +4867,44 @@
         "6f7a5a3d952a50f4a2226a52439abd49d2851cdf7681231b5a43d7a3db182861",
         "7b09b3e83fea8e0cc32e532578772a79c6101821134f833d67c75bc83ab06182"
       ]
+    },
+    "flexential.com": {},
+    "fortinet.com": {},
+    "fujikura.co.jp": {},
+    "furukawa.co.jp": {},
+    "gatech.edu": {
+      "route_url": "https://www.gatech.edu/",
+      "preferred_url": "https://www.gatech.edu/",
+      "route_kind": "page",
+      "digest": "10bb9d9fd59b5df4194f0da69fb976c99604a89eb1464e1467ead3ba9369be4d",
+      "etag": "\"1798048562\"",
+      "modified": "Wed, 23 Dec 2026 17:56:02 GMT",
+      "seen": [
+        "33d064cb1257e047c9a57c72b6eff67958c1889f3c3a039987eeafbefa5b3644",
+        "eebb8b573c09353e010f6c808d8b7483842874a1df27ed09f1ec6d2e8aac53bd",
+        "fb13073288c92468367957953559a88d76fc07c271f5559894d5cdf18afcad06",
+        "eaa3558297ed3e5ced6c6d1eaae0b5e294227741c455ef426e9d81dbcf6d70b1",
+        "1634bddbe33d3df014ae4178559db4d0c2fc7a327b218d4224ff2e375449bb13",
+        "8a2dedab35f58d26b413aad298fb9577939205f1deca4e4748890509196b496a",
+        "837ff25b67537cc2be8cd2fcc188dff2cf5fea3238014308aefe91fa2e6ea9c5",
+        "ec92a196d9d65aefc780183fda2dd3b19c3e254541fd76064d6a370c94ebce25",
+        "8814d01d33cccf0e4f558564a23922120f377085dc19e088980340fd8162a44b",
+        "1657e1133caf50b1c0270367fb33267fe52b56ca3b8ff42f4af2dce191b2381b",
+        "0512cefa70f9c095e8c2b4f757b41ebeb822ef334cf6d547de22b8a6a683340c",
+        "c9913ecd6970e6a95d7afe2098b84ba20a4c895dac7e1c2d6eb515977869507b",
+        "f8bf5190d3df7da4ba2fda08a5883a8a4814a9f47d662e698d956dcc5e507601",
+        "5f65f6ee90ec533b2bd645ca0c79628c3c34916f6e17489a50e54ac3ad0c09b1",
+        "ef6203fe2a7e95746aaf5ae60c57d5264a2850113902060c58787d527883c913",
+        "94fe3bee5555abe74caaa66269a8e099c856a232e832b4a7549edec302ea9b7d",
+        "e4ea8d147e5a4a422f142abcb0ed26d7359dfe8eac209692b41d5da0b16531d4",
+        "9af17ca7ea1d6a9ef7f22881bef04ac2c6f10f16b72182df568b9abb4a4b919c",
+        "e88e0fc0df74348adf46e61903dc39216b2793352f4f599abdcf611b76634f3d",
+        "43a42336336edd48b8547f24c6f61534fe219a4035731ed527896625ce1a324d",
+        "10d21eaff96281661745fd286e23710b57ac12a588362e48676d7d64cdb0e796",
+        "55406c4874a20996f3025969cdd795f3bcfd32ee4c21e9efb303b36c98cf6bce",
+        "f5b8b8aefadbdbb12eb3d26676139ce36924ae01621fc31c7749c0616392b14b",
+        "0405fdc352640712a54f35bd6951d55f0f5a6a877266608643a1b680305dfa05"
+      ]
     }
   },
   "rounds": [
@@ -4871,5 +4935,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:02:36.538152Z"
+  "updated_at": "2026-12-26T21:03:26.541476Z"
 }

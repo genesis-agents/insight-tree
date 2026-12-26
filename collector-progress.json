@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 72,
+    "requests": 80,
     "cap": 171,
-    "cursor": "firstnet.gov"
+    "cursor": "gatech.edu"
   },
   "day": {
     "date": "2026-12-26",
@@ -819,6 +819,32 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "gatech.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -855,5 +881,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:02:36.538152Z"
+  "updated_at": "2026-12-26T21:03:26.541476Z"
 }
