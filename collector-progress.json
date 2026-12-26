@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 70,
+    "requests": 81,
     "cap": 171,
-    "cursor": "broadcom.com"
+    "cursor": "carrier.com"
   },
   "day": {
     "date": "2026-12-25",
@@ -469,6 +469,33 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "cadence.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "camus.energy": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -477,5 +504,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:13:17.856610Z"
+  "updated_at": "2026-12-26T01:14:15.653093Z"
 }
