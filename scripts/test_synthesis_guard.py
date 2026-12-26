@@ -24,6 +24,7 @@ ITEM_V1=dict(ITEM)
 ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain',
              'stages':[{'curve':'技术成熟','phase':'现场试验','previous':'原型验证','basis':'Operator field trial disclosed','evidence_ids':['e-1']}]})
 ITEM['short']='Routing shift'
+ITEM['hype_gap']='No public launch or investment disclosures yet; check vendor filings next period'
 REPORT['version']=3;REPORT['intake_triage']=[];REPORT['cluster_review']=[]
 class ShortNameTests(unittest.TestCase):
     def test_v3_item_requires_short(self):
@@ -36,6 +37,20 @@ class ShortNameTests(unittest.TestCase):
     def test_short_twelve_chinese_ok(self):
         p=deepcopy(REPORT);p['key_trends'][0]['short']='推理状态分层与跨机架协同';validate(R,p,'base',PATH)
         p['key_trends'][0]['short']='AI-RAN 算力';validate(R,p,'base',PATH)
+class HypeGapTests(unittest.TestCase):
+    def test_high_medium_item_needs_hype_stage_or_gap(self):
+        p=deepcopy(REPORT);del p['key_trends'][0]['hype_gap']
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'期望升温','previous':'','basis':'Several vendors announced products this year','evidence_ids':['e-2']})
+        self.assertEqual(validate(R,p,'base',PATH),1)
+    def test_gap_must_be_text_and_not_with_hype_stage(self):
+        p=deepcopy(REPORT);p['key_trends'][0]['hype_gap']=' '
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+        p=deepcopy(REPORT);p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'萌芽','previous':'','basis':'First disclosures','evidence_ids':['e-1']})
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_low_priority_and_earlier_reports_exempt(self):
+        p=deepcopy(REPORT);del p['key_trends'][0]['hype_gap'];p['key_trends'][0]['priority']='低'
+        self.assertEqual(validate(R,p,'base',PATH),1)
 class TriageV3Tests(unittest.TestCase):
     def test_v3_required_from_2026_12_27(self):
         p=deepcopy(REPORT);p['version']=2;del p['intake_triage'];del p['cluster_review']
@@ -86,7 +101,7 @@ class SynthesisTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
         p=deepcopy(REPORT);s0=p['key_trends'][0]['stages'][0];p['key_trends'][0]['stages']=[s0,dict(s0)]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
-        p=deepcopy(REPORT);p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'预期顶峰','previous':'','basis':'Multiple vendor launches','evidence_ids':['e-1','e-2']})
+        p=deepcopy(REPORT);del p['key_trends'][0]['hype_gap'];p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'预期顶峰','previous':'','basis':'Multiple vendor launches','evidence_ids':['e-1','e-2']})
         self.assertEqual(validate(R,p,'base',PATH),1)
     def test_v2_priority_order_and_cap(self):
         low={**ITEM,'title':'Second','short':'Second','priority':'低','evidence_ids':['e-2','e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-2']}]}
