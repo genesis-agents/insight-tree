@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ui-hype-only",
+    "branch": "ui/hype-only",
+    "base_sha": "b8710599ffa3fc8025871333a42ec395a5248eb7",
+    "acquired_at": "2026-12-26T03:51:58.220653+00:00"
+  },
   "last_release": {
     "owner": "claude-source-admission",
     "branch": "source-admission/2026-12-25-compute-data-sources",
