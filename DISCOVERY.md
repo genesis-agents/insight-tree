@@ -44,7 +44,7 @@ daily/manual 必须记录四条路径（不能调用时如实记 blocked），�
 
 
 ## 指标补查（TRENDS.md）
-每次 discovery 从 registry `trends.indicators` 中覆盖状态为 `未覆盖` 或 `单时点` 的指标里轮换挑选，按其 `watch` 信源实际打开查找原文数值（含历史代际），先作为普通证据入库，再纯追加观测映射；查无结果也记入 discovery run，不制造数值。
+每次 daily discovery 先读取 registry `trends.indicator_queue`，从队首起至少处理 3 项（不足则全部）：按其 `collect` 说明与 `watch` 信源实际打开原始页面查找数值（含历史代际/上一期），找到的作为普通证据入库并在 `metrics` 上带 `indicator` 绑定；每项结果写入运行文件 `indicator_checks`（`indicator, outcome: 找到数值|无新数值|来源不可达, opened_urls, candidate_ids, note`）。自 2026-12-27 起缺少该字段的 daily 运行不能通过门禁。查无结果如实记录，不制造数值。
 
 ## 动态信源独立审核
 遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。

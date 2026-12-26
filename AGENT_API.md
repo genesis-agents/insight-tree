@@ -57,6 +57,8 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 
 ## 叶节点内容质量与实体图谱
 
+`metrics` 条目可选绑定指标：在 `label/value/context` 之外同时给出 `indicator`（metrics/indicators.json 中的 id）、`number`（数值，必须在 value 原文出现）、`basis`（来源等级）、`subject`（对象与口径），可选 `as_of`（数值所属日期，如财季截止日）。服务端校验不通过则整条拒绝；合入后自动成为指标观测点（TRENDS.md）。
+
 推荐每条新证据提供 `insight`（核心洞察，明确研究判断而非已核实事实）、`research`（研究机会与可验证问题），以及有来源的 `metrics` 和机制 `visual`。两个新增字段兼容 v1 既有 Agent。已归一实体自动在树视图中生成可点击的实体入口与双向图谱；共现只表示共同关联到知识节点。
 
 ## 结构演进（独立于证据入口）

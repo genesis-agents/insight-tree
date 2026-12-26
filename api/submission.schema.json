@@ -219,7 +219,44 @@
                   "type": "string",
                   "minLength": 1,
                   "maxLength": 4000
+                },
+                "indicator": {
+                  "type": "string",
+                  "description": "metrics/indicators.json 中的指标 id；填写后合入即自动成为该指标的观测点"
+                },
+                "number": {
+                  "type": "number",
+                  "description": "该指标单位下的数值，必须在 value 原文中出现"
+                },
+                "basis": {
+                  "type": "string",
+                  "enum": [
+                    "标准规定",
+                    "厂商规格",
+                    "厂商自报",
+                    "厂商宣布计划",
+                    "独立实测",
+                    "监管文件",
+                    "财报披露",
+                    "论文自报"
+                  ]
+                },
+                "subject": {
+                  "type": "string",
+                  "description": "数值对应的对象与口径，如 NVIDIA 数据中心分部（FY2027 Q3）"
+                },
+                "as_of": {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                  "description": "数值所属日期（如财季截止日），缺省为 event_date"
                 }
+              },
+              "dependentRequired": {
+                "indicator": [
+                  "number",
+                  "basis",
+                  "subject"
+                ]
               }
             }
           },

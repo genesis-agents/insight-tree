@@ -27246,6 +27246,8 @@
             "url": "https://nvidianews.nvidia.com/"
           }
         ],
+        "cadence": "代际",
+        "collect": "Broadcom/NVIDIA/Cisco/Marvell 新交换芯片发布或量产新闻稿中的单芯片 Tb/s；补历代（Tomahawk 3/4、Spectrum-4/6）。",
         "observations": [
           {
             "indicator": "switch-asic-capacity",
@@ -27296,6 +27298,8 @@
             "url": "https://standards.ieee.org/"
           }
         ],
+        "cadence": "标准周期",
+        "collect": "IEEE SA 标准页 Board Approval 日期与标题中的最高 MAC 速率；补 802.3bs（400G）等历代。",
         "observations": [
           {
             "indicator": "ethernet-max-rate",
@@ -27346,6 +27350,8 @@
             "url": "https://ultraethernet.org/"
           }
         ],
+        "cadence": "标准周期",
+        "collect": "UALink、NVLink、ESUN/SUE 规范或官方发布中的每通道速率。",
         "observations": [
           {
             "indicator": "scaleup-lane-rate",
@@ -27385,6 +27391,8 @@
             "url": "https://nvidianews.nvidia.com/"
           }
         ],
+        "cadence": "代际",
+        "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "observations": [
           {
             "indicator": "scaleup-domain-size",
@@ -27424,6 +27432,8 @@
             "url": "https://cloud.google.com/blog/"
           }
         ],
+        "cadence": "代际",
+        "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "observations": [
           {
             "indicator": "accelerator-scaleout-bandwidth",
@@ -27463,6 +27473,8 @@
             "url": "https://www.ciena.com/about/newsroom"
           }
         ],
+        "cadence": "代际",
+        "collect": "Ciena/Nokia/Cisco/Marvell 相干 DSP 或可插拔发布中的单波速率；区分规格与部署。",
         "observations": [
           {
             "indicator": "coherent-wave-rate",
@@ -27513,6 +27525,8 @@
             "url": "https://www.ciena.com/about/newsroom"
           }
         ],
+        "cadence": "事件",
+        "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "observations": [
           {
             "indicator": "optical-link-capacity",
@@ -27552,6 +27566,8 @@
             "url": "https://news.lumen.com/"
           }
         ],
+        "cadence": "事件",
+        "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "observations": [
           {
             "indicator": "ai-fiber-route-miles",
@@ -27591,6 +27607,8 @@
             "url": "https://docs.fcc.gov/"
           }
         ],
+        "cadence": "事件",
+        "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "observations": [
           {
             "indicator": "us-midband-spectrum",
@@ -27630,6 +27648,8 @@
             "url": "https://www.nokia.com/newsroom/"
           }
         ],
+        "cadence": "代际",
+        "collect": "设备商无线电产品规格中的瞬时带宽 / 载波带宽（MHz）。",
         "observations": [
           {
             "indicator": "radio-bandwidth",
@@ -27680,6 +27700,8 @@
             "url": "https://www.t-mobile.com/news"
           }
         ],
+        "cadence": "事件",
+        "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "observations": [
           {
             "indicator": "ai-ran-spectral-gain",
@@ -27741,6 +27763,8 @@
             "url": "https://ir.amd.com/"
           }
         ],
+        "cadence": "季度",
+        "collect": "每季财报新闻稿中 NVIDIA 数据中心、AMD Data Center、Broadcom AI 半导体营收原句；以 as_of 记财季截止日。",
         "observations": [
           {
             "indicator": "accelerator-dc-revenue",
@@ -27791,6 +27815,8 @@
             "url": "https://www.sec.gov/edgar/search/"
           }
         ],
+        "cadence": "事件",
+        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
         "observations": [],
         "coverage": {
           "points": 0,
@@ -27818,6 +27844,8 @@
             "url": "https://arxiv.org/"
           }
         ],
+        "cadence": "发布",
+        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
         "observations": [],
         "coverage": {
           "points": 0,
@@ -27845,6 +27873,8 @@
             "url": "https://msites.epri.com/dcflex"
           }
         ],
+        "cadence": "事件",
+        "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "observations": [
           {
             "indicator": "dc-flexible-load",
@@ -27866,6 +27896,676 @@
           "last": "2026-03-19",
           "state": "单时点"
         }
+      },
+      {
+        "id": "open-model-active-params",
+        "name": "开放权重模型激活参数量",
+        "unit": "十亿参数",
+        "definition": "开放权重 MoE 模型官方模型卡或技术报告公布的每 token 激活参数量；稠密模型激活参数等于总参数。",
+        "anchor": "ai-operator-compiler",
+        "comparability": "以官方模型卡为准；与总参数量一起看，单看激活参数不反映显存占用。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "cadence": "发布",
+        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "open-model-context",
+        "name": "开放权重模型上下文长度",
+        "unit": "千 token",
+        "definition": "开放权重模型官方模型卡公布的最大上下文长度。",
+        "anchor": "ai-operator-compiler",
+        "comparability": "官方声明的原生或扩展上下文需在 subject 注明；不同位置编码扩展方法不可直接比较有效长度。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "cadence": "发布",
+        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "open-model-train-tokens",
+        "name": "开放权重模型预训练数据量",
+        "unit": "万亿 token",
+        "definition": "开放权重模型官方技术报告或模型卡公布的预训练 token 数。",
+        "anchor": "ai-operator-compiler",
+        "comparability": "只收官方披露；是否含多轮 epoch、合成数据需在 subject 注明。",
+        "watch": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          },
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          }
+        ],
+        "cadence": "发布",
+        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "unit": "GB",
+        "definition": "GPU/加速器官方规格或发布新闻稿中单颗加速器的 HBM 容量。",
+        "anchor": "ai-hbm-packaging",
+        "comparability": "同厂商各代可比；双芯封装按官方单个产品口径，subject 注明。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "cadence": "代际",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "unit": "TB/s",
+        "definition": "GPU/加速器官方规格中单颗加速器的 HBM 内存带宽。",
+        "anchor": "ai-hbm-packaging",
+        "comparability": "官方峰值规格，非实测；同厂商各代可比。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "cadence": "代际",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "unit": "TB/s",
+        "definition": "官方规格中单颗加速器的 scale-up 互联（NVLink、Infinity Fabric、ICI 等）总带宽。",
+        "anchor": "n-scaleup",
+        "comparability": "按官方双向/单向口径原样记录并在 subject 注明；不同互联协议仅作趋势参照。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "cadence": "代际",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "ai-cluster-accelerators",
+        "name": "单个 AI 集群或部署的加速器数量",
+        "unit": "个加速器",
+        "definition": "运营方或厂商官方披露的单个集群、单个项目已部署或承诺的加速器数量。",
+        "anchor": "ai-compute-memory",
+        "comparability": "已部署、建设中与承诺口径不同，subject 必须注明；不收分析师估算。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "Meta Engineering",
+            "url": "https://engineering.fb.com/"
+          },
+          {
+            "name": "About Amazon",
+            "url": "https://www.aboutamazon.com/news"
+          }
+        ],
+        "cadence": "事件",
+        "collect": "运营方官方博客/新闻稿中的集群 GPU/TPU/Trainium 数量原句。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      },
+      {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "unit": "GW",
+        "definition": "官方公告中以吉瓦计的 AI 算力部署或采购承诺。",
+        "anchor": "ai-facility-energy",
+        "comparability": "承诺与已建成不同；多方公告同一协议只记一次，subject 注明对手方与期限。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          }
+        ],
+        "cadence": "事件",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "observations": [],
+        "coverage": {
+          "points": 0,
+          "subjects": 0,
+          "dates": 0,
+          "first": null,
+          "last": null,
+          "state": "未覆盖"
+        }
+      }
+    ],
+    "indicator_queue": [
+      {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-shipments",
+        "name": "AI 加速器出货量",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
+        "watch": [
+          {
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/edgar/search/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "ai-cluster-accelerators",
+        "name": "单个 AI 集群或部署的加速器数量",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "运营方官方博客/新闻稿中的集群 GPU/TPU/Trainium 数量原句。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "Meta Engineering",
+            "url": "https://engineering.fb.com/"
+          },
+          {
+            "name": "About Amazon",
+            "url": "https://www.aboutamazon.com/news"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-active-params",
+        "name": "开放权重模型激活参数量",
+        "state": "未覆盖",
+        "cadence": "发布",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-context",
+        "name": "开放权重模型上下文长度",
+        "state": "未覆盖",
+        "cadence": "发布",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-params",
+        "name": "开放权重大模型总参数量",
+        "state": "未覆盖",
+        "cadence": "发布",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-train-tokens",
+        "name": "开放权重模型预训练数据量",
+        "state": "未覆盖",
+        "cadence": "发布",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
+        "watch": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          },
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "scaleup-domain-size",
+        "name": "超节点单域加速器数量",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2025-04-08",
+        "age_days": 625,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
+        "watch": [
+          {
+            "name": "UALink 联盟",
+            "url": "https://ualinkconsortium.org/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "scaleup-lane-rate",
+        "name": "超节点互联单通道速率",
+        "state": "单时点",
+        "cadence": "标准周期",
+        "last": "2025-04-08",
+        "age_days": 625,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "UALink、NVLink、ESUN/SUE 规范或官方发布中的每通道速率。",
+        "watch": [
+          {
+            "name": "UALink 联盟",
+            "url": "https://ualinkconsortium.org/"
+          },
+          {
+            "name": "UEC 联盟",
+            "url": "https://ultraethernet.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "dc-flexible-load",
+        "name": "数据中心可调负载签约容量",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-03-19",
+        "age_days": 280,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
+        "watch": [
+          {
+            "name": "Google 博客",
+            "url": "https://blog.google/"
+          },
+          {
+            "name": "EPRI DCFlex",
+            "url": "https://msites.epri.com/dcflex"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "us-midband-spectrum",
+        "name": "美国新释放中频段频谱",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-07-22",
+        "age_days": 155,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
+        "watch": [
+          {
+            "name": "FCC 拍卖",
+            "url": "https://www.fcc.gov/auctions"
+          },
+          {
+            "name": "FCC 文件",
+            "url": "https://docs.fcc.gov/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "ai-ran-spectral-gain",
+        "name": "AI-RAN 频谱效率增益",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-03",
+        "age_days": 21,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
+        "watch": [
+          {
+            "name": "AI-RAN Alliance",
+            "url": "https://ai-ran.org/"
+          },
+          {
+            "name": "T-Mobile 新闻",
+            "url": "https://www.t-mobile.com/news"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "ai-fiber-route-miles",
+        "name": "面向 AI 的新建长途光纤路由里程",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-17",
+        "age_days": 7,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
+        "watch": [
+          {
+            "name": "Zayo 新闻",
+            "url": "https://www.zayo.com/newsroom/"
+          },
+          {
+            "name": "Lumen 新闻",
+            "url": "https://news.lumen.com/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-scaleout-bandwidth",
+        "name": "每加速器 scale-out 网络带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-12-21",
+        "age_days": 3,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
+        "watch": [
+          {
+            "name": "AWS EFA",
+            "url": "https://aws.amazon.com/hpc/efa/"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "optical-link-capacity",
+        "name": "单条长途/DCI 光链路容量",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-21",
+        "age_days": 3,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
+        "watch": [
+          {
+            "name": "Nokia 新闻",
+            "url": "https://www.nokia.com/newsroom/"
+          },
+          {
+            "name": "Ciena 新闻",
+            "url": "https://www.ciena.com/about/newsroom"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
       }
     ],
     "rules": {
