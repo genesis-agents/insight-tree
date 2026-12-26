@@ -6,7 +6,7 @@
 
 ```
 已核实信号 ──► 信号簇（自动） ──► 候选命题（Agent） ──► 命题（人工批准） ──► 追踪 / 结案（人工）
-   证据叶 + 指标观测        scripts/trend_engine.py      trends/candidates/        trend 节点 proposition      verdict
+   证据叶 + 指标观测        scripts/core/trend_engine.py      trends/candidates/        trend 节点 proposition      verdict
 ```
 
 | 阶段 | 由谁产生 | 存放 | 门禁 |
@@ -37,7 +37,7 @@
 ```
 
 - 领域名、技术名词（如“跨数据中心光互联”“相干光演进”）**不是命题**，只能作为范围标签。
-- `scripts/trend_engine.py` 冻结了 38 个历史方向（`LEGACY_DIRECTIONS`）；除此之外任何 trend 节点没有经人工批准的 `proposition` 都会使 rebuild 失败。历史方向在「命题追踪」页显示为“待命题化”，逐个拆分，每次拆分都是候选 PR。
+- `scripts/core/trend_engine.py` 冻结了 38 个历史方向（`LEGACY_DIRECTIONS`）；除此之外任何 trend 节点没有经人工批准的 `proposition` 都会使 rebuild 失败。历史方向在「命题追踪」页显示为“待命题化”，逐个拆分，每次拆分都是候选 PR。
 - 候选文件不含 `approval`；只有维护者明确批准后，才在独立候选 PR 中创建 trend 节点、写入 `approval` 并按需迁移证据父节点。Agent 不得自行填写批准。
 
 ### 3. 追踪与结案
@@ -66,6 +66,6 @@ rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度
 
 ## 四、门禁与分支
 
-- 候选与观测文件纯追加，路径变更由 `python3 scripts/trend_engine.py --append-guard` 在非 main 分支检查；内容校验在 rebuild 中执行（任何分支都会跑）。
+- 候选与观测文件纯追加，路径变更由 `python3 scripts/core/trend_engine.py --append-guard` 在非 main 分支检查；内容校验在 rebuild 中执行（任何分支都会跑）。
 - 候选命题 PR 使用 `trends/candidates-<date>` 分支，只新增候选 JSON 与生成的 registry.json、TREE.md、tree.html。观测映射使用 `metrics/obs-<date>` 分支。两者都须走写锁、latest main、required quality、expected_head_sha。
 - 命题节点创建、证据迁移、结案属于“重大趋势命题与既有结构修改”，只能是候选 PR，未经人工批准不得合并。

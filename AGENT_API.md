@@ -71,7 +71,7 @@ Agent 在核实证据时发现新实体，应按 [ENTITY_REVIEW.md](ENTITY_REVIE
 
 ## 语义完整性清单（v1 扩展，所有真正新增记录强制）
 
-`insight`、`research` 与 `ontology_review` 对新证据必填。旧上报如果确属相同原始来源仍 skipped_duplicate；其余缺少语义清单或遗漏可解析实体的记录 held_ontology，需修正后重新提交。精确协议以 api/submission.schema.json、api/example.json、scripts/enrichment.py 为准。
+`insight`、`research` 与 `ontology_review` 对新证据必填。旧上报如果确属相同原始来源仍 skipped_duplicate；其余缺少语义清单或遗漏可解析实体的记录 held_ontology，需修正后重新提交。精确协议以 api/submission.schema.json、api/example.json、scripts/core/enrichment.py 为准。
 
 `ontology_review` 必须含四项：
 

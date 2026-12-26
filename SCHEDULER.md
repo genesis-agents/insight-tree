@@ -8,7 +8,7 @@ credential is required. Only public technical state belongs on GitHub.
 ## Deployment and activation
 1. Reconnect GitHub with access limited to genesis-agents/insight-tree. Fetch
    actual main, compare the template changes against that exact baseline.
-2. Create a protected-main PR for scripts/scheduler_state.py, its tests,
+2. Create a protected-main PR for scripts/pipeline/scheduler_state.py, its tests,
    the template, source regression tests, and regenerated tree.html. Run the
    complete existing quality gate and the new scheduler test. Do not change
    or bypass branch protection. Confirm actual Pages deployment.
@@ -30,7 +30,7 @@ Use the shared Git ref control/insight-scheduler, never main.
 - Read ref head H and state from exactly H. If any prior run may still be live,
   state is unknown, not a configured slot, budget is exhausted or cooldown is
   in force, stop without research. Do NOT auto-expire a lease.
-- Generate next state using the verified main scripts/scheduler_state.py reserve() (run owner + Toronto slot + role). Never reconstruct an unverified state by model inference. Run only deterministic transition logic in cloud scratch; do not rely on a user computer.
+- Generate next state using the verified main scripts/pipeline/scheduler_state.py reserve() (run owner + Toronto slot + role). Never reconstruct an unverified state by model inference. Run only deterministic transition logic in cloud scratch; do not rely on a user computer.
 - Create tree from H's tree with only scheduler-state.json updated; create a
   commit whose sole parent is H. Atomically fast-forward control/insight-scheduler
   to that commit using update_ref(force=false, expected_sha=H). Different

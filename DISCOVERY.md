@@ -4,7 +4,7 @@
 发现面 (Discovery) 必须在现有树之外寻找信号；验证面 (Knowledge) 继续使用原有 AGENT_API / DEDUP / ENTITY_REVIEW / ONTOLOGY / STRUCTURE / SYNTHESIS 及分支保护。发现候选不是证据、实体、正式趋势或真实部署；未核实候选不能写入 nodes。严禁内部资料、个人资料、凭据。只限本仓库公开材料。
 
 ## 1. 每日执行顺序（替代旧的“先全量本体补齐，再做新发现”）
-1. 读 main 的 TREE、registry、radar.json、discovery/runs 最近记录与旧候选；运行 `python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD`（或等价读取计算）。记录真实基线。已有待合格入库 PR 仍优先尽快合入以避免陈旧；但必须先完成发现检索，不能让历史语义治理消耗全部发现额度。
+1. 读 main 的 TREE、registry、radar.json、discovery/runs 最近记录与旧候选；运行 `python3 scripts/guards/discovery_guard.py --coverage --as-of YYYY-MM-DD`（或等价读取计算）。记录真实基线。已有待合格入库 PR 仍优先尽快合入以避免陈旧；但必须先完成发现检索，不能让历史语义治理消耗全部发现额度。
 2. 四条独立检索路径，每次至少尝试一次，不以结果数量为目标：
    - open：不用已有节点名、标签、MOFN 或指定名词作为唯一入口；由 AI/通信客户需求、架构变化、部署约束等宽问题搜索，主动追查陌生术语、邻接领域、反例，至少一次来源/概念扩展，不受现有分类限制。
    - industry：扫描 source radar 中到期或低覆盖机构角色，兼顾运营商/光纤业主、客户/云、设备商、标准/产业联盟、部署/服务/融资/监管。至少一个具体原始网站/来源；二手材料只用于线索，不作为事实证据。
@@ -40,7 +40,7 @@
 ```
 daily/manual 必须记录四条路径（不能调用时如实记 blocked），历史路径须使用 30/90/365 日桶。audit 至少记录 open 和 industry 两条独立路径。每条候选必须被至少一条 query 引用；无候选时 notes 说明结果/限制。published 要求准确 node_id、event_key、源 URL 和日期匹配 verified registry，上传 Issue/PR 与对应 accepted_candidate 回执真实；duplicate 要求已核实 node_id；submitted 要有 upload_issue；held 要有 next_check；gap_issue 如有必须真实。记录发布状态是当时快照，后续通过新的 run 以同源/事件追踪，不能重写旧日志。数字由 guard CLI 按实际记录计算。门禁只验证结构、引用及纯新增，不能证明已真实尝试、来源正确或完全召回；Agent 仍须逐项查证。
 
-`python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD` 输出真实日志样本覆盖、未覆盖（含未曾实际打开的种子域）、历史桶、处置计数及仍未有后续结案候选。首次空日志是零覆盖，不产生虚假历史。单次 pilot 必须用非 MOFN 样本核实全链，并保留实际不能关闭的缺口；MOFN 仅为历史回归测试案例，不是主搜索词。
+`python3 scripts/guards/discovery_guard.py --coverage --as-of YYYY-MM-DD` 输出真实日志样本覆盖、未覆盖（含未曾实际打开的种子域）、历史桶、处置计数及仍未有后续结案候选。首次空日志是零覆盖，不产生虚假历史。单次 pilot 必须用非 MOFN 样本核实全链，并保留实际不能关闭的缺口；MOFN 仅为历史回归测试案例，不是主搜索词。
 
 
 ## 指标补查（TRENDS.md）

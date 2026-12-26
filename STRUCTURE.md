@@ -44,7 +44,7 @@
 
 示例仅为字段契约，不能直接提交。已有 v1 历史提案保留，今后新 PR 仅接收 v2。若新增 theme，应在同批包含至少两个 domain，各新增 domain 至少一个 branch，按分级事件数量/时间跨度规则提供来源。无任何近邻的 compared 可以为空对象。各节点 Markdown 的 summary 等必需字段符合 GROWTH.md，正文清楚描述定义、边界和研究问题。提案保留原始事实、类别判断、边界，不填写未经证实的指标。
 
-本地执行 `python3 scripts/test_dedup.py`、`python3 scripts/test_intake.py`、`python3 scripts/dedup.py`、`python3 scripts/rebuild.py` 和 `python3 scripts/test_structure_guard.py`。验证生成文件可独立重建；如无法执行必需检查，不发布。提交到独立分支并以 `[Structure Evolution]` 标题创建 PR；在描述中列出提案、新节点、来源、语义重复核验及边界。GitHub quality 对 structure/ 分支执行专门的纯新增校验，从 main 校验真实 base、文件范围、新增层级及提案源记录。合入前再次读取主分支 HEAD、PR head、完整 diff、push 触发的 quality（GitHub Actions app 15368）成功且 mergeable_state=clean；base 变化则保留陈旧 PR 记录，基于最新 main 重做语义比较和构建；绝不盲目合并。只有合格纯新增结构才通过带 expected_head_sha 的受保护 PR 合入，无需人工审核。严禁直接写 main、强推、修改分支保护、绕过门禁。未成功合入的 PR 保留队列，报告实际状态。合入后确认 main 包含新增节点和提案、Pages 发布成功并可打开结构演进记录；无法检查时说明。没有合格新节点则没有结构 PR，报告本次审视发现与理由。
+本地执行 `python3 scripts/tests/test_dedup.py`、`python3 scripts/tests/test_intake.py`、`python3 scripts/core/dedup.py`、`python3 scripts/core/rebuild.py` 和 `python3 scripts/tests/test_structure_guard.py`。验证生成文件可独立重建；如无法执行必需检查，不发布。提交到独立分支并以 `[Structure Evolution]` 标题创建 PR；在描述中列出提案、新节点、来源、语义重复核验及边界。GitHub quality 对 structure/ 分支执行专门的纯新增校验，从 main 校验真实 base、文件范围、新增层级及提案源记录。合入前再次读取主分支 HEAD、PR head、完整 diff、push 触发的 quality（GitHub Actions app 15368）成功且 mergeable_state=clean；base 变化则保留陈旧 PR 记录，基于最新 main 重做语义比较和构建；绝不盲目合并。只有合格纯新增结构才通过带 expected_head_sha 的受保护 PR 合入，无需人工审核。严禁直接写 main、强推、修改分支保护、绕过门禁。未成功合入的 PR 保留队列，报告实际状态。合入后确认 main 包含新增节点和提案、Pages 发布成功并可打开结构演进记录；无法检查时说明。没有合格新节点则没有结构 PR，报告本次审视发现与理由。
 
 站内趋势审核页展示尚未合入的结构 PR 和 main 中已发布的结构演进提案。自动记录不是人工批准，也不是技术结论。
 

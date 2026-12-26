@@ -33,7 +33,7 @@
 - 合并 Agent 重新打开原始来源，核实所有候选实体、别名、近邻判断和证据锚点；验证同仓库可信 Agent upload intake 工作流创建的 PR/Issue、回执、差异与当前 main HEAD；只合并回执可重放且有合格新增记录的 PR。
 - GitHub Actions 的 required quality 必须来自合规 push 事件。仅当可信、逐项审验且基线最新的 entity/issue-N-... 分支只有 dispatch 预检成功且 quality expected 时，允许用已授权 connector Git API 读取真实 head tree SHA，创建同 tree、旧 head 为唯一 parent 的 CI 空提交，带 expected_sha、force=false 更新该分支，绝不改 main。检查新 head 的 push quality completed/success、GitHub Actions integration、最新 base SHA、合并状态 clean，并以 expected_head_sha 正常 merge；检查失败、等待或合并拒绝则停。已有 push 检查不重复加提交。
 - 若基线陈旧且确认未合入，关闭陈旧 PR，记录原因并移除/重加原 Issue 的 agent-upload 标签重放。每次合入后重读 main。全部 accepted/skipped 才关闭 Issue；其余交给后续 Agent 重新核验。回执和 PR 为审计记录。
-- `scripts/entity_review.py --guard` 对 latest main 重放实体审核并验证纯新增差异，quality 同时校验派生索引。Agent 执行联网事实与语义审核，服务端规则不伪称独立事实验证模型。没有新核实实体不制造增长。
+- `scripts/pipeline/entity_review.py --guard` 对 latest main 重放实体审核并验证纯新增差异，quality 同时校验派生索引。Agent 执行联网事实与语义审核，服务端规则不伪称独立事实验证模型。没有新核实实体不制造增长。
 
 UI 顶部展示当前规范实体总数，Agent 接入页展示分类、已发布实体审核批次和新增数量。仅以 main 已合入的字典与回执计算，不将待审候选计入总数。
 

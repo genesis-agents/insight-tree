@@ -11,7 +11,7 @@
 - [节点查询索引](registry.json)
 - [生长与证据规范](GROWTH.md)
 - [每日增量日志](daily/)
-- [双循环发现与历史补全](DISCOVERY.md) · [信源雷达](discovery/radar.json) · [发现审计记录](discovery/runs/)；实际覆盖查询 `python3 scripts/discovery_guard.py --coverage --as-of YYYY-MM-DD`。
+- [双循环发现与历史补全](DISCOVERY.md) · [信源雷达](discovery/radar.json) · [发现审计记录](discovery/runs/)；实际覆盖查询 `python3 scripts/guards/discovery_guard.py --coverage --as-of YYYY-MM-DD`。
 - [周期洞察](https://genesis-agents.github.io/insight-tree/tree.html#synthesis) · [规则](SYNTHESIS.md)：每周、每月、每季度动态梳理关键趋势、重点线索与大颗粒机会。
 - [待审议趋势](proposals/)
 - [Agent 工作规则](AGENTS.md)
@@ -32,7 +32,7 @@
 ## 本地验证
 
 ```bash
-python3 scripts/rebuild.py
+python3 scripts/core/rebuild.py
 git diff -- TREE.md registry.json
 ```
 
@@ -41,12 +41,12 @@ git diff -- TREE.md registry.json
 ## 科研本体 · Genesis Research Ontology
 
 - [Research Ontology v1：事件、断言、知识缺口、反馈及自进化协议](RESEARCH_ONTOLOGY.md)
-- 本地快照分页：`python3 scripts/research.py tasks --limit 20`（MCP: ontology_research_query）。
-- [本地 SQLite 索引与规模验收](SCALING.md)：`python3 scripts/indexed_ontology.py --db /tmp/insight-tree.sqlite build`；支持查询、分页邻接、研究任务与 stdio MCP。网页仍为静态快照；尚未部署亿级在线查询服务。
+- 本地快照分页：`python3 scripts/core/research.py tasks --limit 20`（MCP: ontology_research_query）。
+- [本地 SQLite 索引与规模验收](SCALING.md)：`python3 scripts/core/indexed_ontology.py --db /tmp/insight-tree.sqlite build`；支持查询、分页邻接、研究任务与 stdio MCP。网页仍为静态快照；尚未部署亿级在线查询服务。
 
 - [语义关系、Agent 接口与自演进规则](ONTOLOGY.md)
 - [科研本体交互页](https://genesis-agents.github.io/insight-tree/tree.html#ontology)
-- 公开 `registry.json` 中的 `ontology` 字段提供关系类型、证据锚定关系与知识缺口；本地只读查询和 stdio MCP 由 `scripts/ontology.py` 提供。新关系只走独立受保护 PR。
+- 公开 `registry.json` 中的 `ontology` 字段提供关系类型、证据锚定关系与知识缺口；本地只读查询和 stdio MCP 由 `scripts/core/ontology.py` 提供。新关系只走独立受保护 PR。
 
 
 ## 动态信源独立审核

@@ -3,11 +3,11 @@
 ## 每日闭环
 
 1. 读取最新 main、registry.json、entities.json、相关父/兄弟节点及历史日志。把当日候选整理为 JSON 数组，至少包括 id、kind、title、summary、parent、tags、event_date、source_key、source_url、event_key、entities。event_key 以稳定主体、实际事件、日期或版本区分，不能只依据新闻标题或报道日期。
-2. 执行 `python3 scripts/dedup.py --candidates candidates.json`。在当前库、跨分支及当日候选之间比较：DOI、专利号、规范 URL（忽略跟踪参数）、事件标识、实体别名及上下文。规范化术语、同义词、跨语言词片段、实体交集与日期/父节点形成语义候选排序。
+2. 执行 `python3 scripts/core/dedup.py --candidates candidates.json`。在当前库、跨分支及当日候选之间比较：DOI、专利号、规范 URL（忽略跟踪参数）、事件标识、实体别名及上下文。规范化术语、同义词、跨语言词片段、实体交集与日期/父节点形成语义候选排序。
 3. 逐项检查输出。相同 source_key / URL：跳过重复报道；相同事件：只有独立且支持新事实的原始来源才能作为 additional_sources 填入既有节点，包含 source_key、source_url、claim、source_type、event_date，明确指标和适用条件；没有新事实则跳过。同一事件跨分支只建立 related 关系。
 4. 对语义候选及同领域邻近节点，研究 Agent 必须比较主体、实际机制、发布版本、独立事实、事件时间及原始来源，而不只比较文字。语义相近不代表同一事件；判断不清或实体歧义未解决则留在每日待审日志，禁止新增叶。新增叶须记录 dedup_review: decision=new_event、matched_ids、rationale；既有证据补充独立佐证记录 update_existing，保留原判据及历史。baseline_reviewed 仅用于初次迁移。
 5. 实体 registry 使用稳定 ID、规范名称、别名、类型、context。别名撞名时必须根据领域与证据语境消歧，不能仅因缩写一样自动合并；新实体仅根据可验证原始信息加入。不要将技术、项目、机构混为一体。
-6. 提交前运行 `python3 scripts/test_dedup.py`、`python3 scripts/dedup.py`、`python3 scripts/rebuild.py`；任何失败、缺少执行环境或检查未通过，保留暂存候选且不更新 main。输出硬重复数量、语义候选处理结果、重复跳过/补充佐证/待审数量。
+6. 提交前运行 `python3 scripts/tests/test_dedup.py`、`python3 scripts/core/dedup.py`、`python3 scripts/core/rebuild.py`；任何失败、缺少执行环境或检查未通过，保留暂存候选且不更新 main。输出硬重复数量、语义候选处理结果、重复跳过/补充佐证/待审数量。
 
 ## 叶节点详情约定
 
@@ -33,7 +33,7 @@
 
 GitHub Actions 的 Insight Tree quality gate 对 PR 与 main 的推送运行确定性审计及派生文件一致性检查。强制分支保护应要求 quality 状态检查且分支最新，不允许绕过。
 
-统一上传的具体协议见 [AGENT_API.md](AGENT_API.md)。服务端 intake 使用 scripts/intake.py 自动检查同源/同事件、语义候选与实体歧义，接受的候选只生成 PR，主树由每日合入者执行严格最新基线验证。
+统一上传的具体协议见 [AGENT_API.md](AGENT_API.md)。服务端 intake 使用 scripts/pipeline/intake.py 自动检查同源/同事件、语义候选与实体歧义，接受的候选只生成 PR，主树由每日合入者执行严格最新基线验证。
 
 新实体由 Agent 按 [ENTITY_REVIEW.md](ENTITY_REVIEW.md) 查证、比较全部现有实体并提交独立候选，由 Agent 再独立核验合入。别名碰撞不自动合并；相似度仅用于召回近邻，所有来源必须锚定已核实证据。
 
