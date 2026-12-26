@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-hype-curve",
+    "branch": "ui/hype-style-curves",
+    "base_sha": "c7a20b3f201ea2d90c032fa72908023d813ec15a",
+    "acquired_at": "2026-12-26T01:31:42.159596+00:00"
+  },
   "last_release": {
     "owner": "claude-stage-curve",
     "branch": "ui/stage-curve-clean",
