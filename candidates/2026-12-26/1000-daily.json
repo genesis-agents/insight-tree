@@ -2628,6 +2628,40 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ayarlabs.com",
+      "status": "blocked",
+      "reason": "robots HTTP 202",
+      "requests": 1
+    },
+    {
+      "domain": "azure.microsoft.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "bell.ca",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "berkeley.edu",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }

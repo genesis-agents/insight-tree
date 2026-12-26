@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 47,
+    "requests": 56,
     "cap": 171,
-    "cursor": "aureon.com"
+    "cursor": "berkeley.edu"
   },
   "day": {
     "date": "2026-12-26",
@@ -459,6 +459,35 @@
         "route": "page"
       },
       "aureon.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 202",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -1588,7 +1617,7 @@
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "f6f14bb3fc754d5f9cf63ec1ea1f3256bc27ee16bae32aee3fff4b39a95a39ec",
+      "digest": "c3c29a7ddc34bddd2b41232e85b622de384eb01341f416cfe6dc3f5b813e1bec",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1678,7 +1707,7 @@
       "route_url": "https://www.bell.ca/",
       "preferred_url": "https://www.bell.ca/",
       "route_kind": "page",
-      "digest": "44637c60b809300ba8a82e2deed421e8de639ebb7c097a8a788b686e74509469",
+      "digest": "ba83a4c4353a3a69f3e1832cb4636da98860839a32fcf03441797aed91ff1e3b",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1737,12 +1766,12 @@
       ]
     },
     "berkeley.edu": {
-      "route_url": "https://www.berkeley.edu/",
+      "route_url": "https://www.berkeley.edu/comments/feed/",
       "preferred_url": "https://www.berkeley.edu/comments/feed/",
-      "route_kind": "page",
-      "digest": "1f66cdf5599d9e176be1db2d2fb16b8fb3a409eb1025c85d4e8e0806d1e213dc",
-      "etag": null,
-      "modified": "Sat, 26 Dec 2026 01:11:53 GMT",
+      "route_kind": "feed",
+      "digest": "958e8f486f65800189bc09bd63d80e0198981cbe26ddcc7f6989a266f93e4b7c",
+      "etag": "W/\"033a1a8c4ea83cc54e001dca103044c3-gzip\"",
+      "modified": "Thu, 17 Dec 2026 21:08:02 GMT",
       "seen": [
         "1102d3d3a993bc1e527f940925e5367f04a51b48550ca160112baa5331849bf0",
         "1f39b417c26c933fb200aea49e4d44fa62e4dbc4196dc6324871984e8a752e88",
@@ -2934,5 +2963,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:56:50.973359Z"
+  "updated_at": "2026-12-26T16:57:37.950830Z"
 }

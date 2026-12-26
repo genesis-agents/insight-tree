@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 47,
+    "requests": 56,
     "cap": 171,
-    "cursor": "aureon.com"
+    "cursor": "berkeley.edu"
   },
   "day": {
     "date": "2026-12-26",
@@ -463,6 +463,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 202",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -485,5 +514,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:56:50.973359Z"
+  "updated_at": "2026-12-26T16:57:37.950830Z"
 }
