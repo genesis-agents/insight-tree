@@ -29203,84 +29203,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "accelerator-hbm-bandwidth",
-        "name": "单加速器 HBM 带宽",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格表中的 memory bandwidth TB/s。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-hbm-capacity",
-        "name": "单加速器 HBM 容量",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-scaleup-bandwidth",
-        "name": "单加速器 scale-up 互联带宽",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "accelerator-shipments",
         "name": "AI 加速器出货量",
         "state": "未覆盖",
@@ -29441,6 +29363,84 @@
         ],
         "last_checked": null,
         "last_outcome": null
+      },
+      {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-25",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-25",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "state": "未覆盖",
+        "cadence": "代际",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-25",
+        "last_outcome": "找到数值"
       },
       {
         "id": "scaleup-domain-size",
