@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "actions-51898813232-1",
+    "branch": "intake/issue-203-51898813232-1",
+    "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89",
+    "acquired_at": "2026-12-26T04:48:35.290889+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-scripts-layout",
     "branch": "maint/scripts-layout",
