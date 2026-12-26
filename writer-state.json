@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-metrics-backfill",
+    "branch": "metrics/obs-2026-12-25-backfill",
+    "base_sha": "058724e41ac59292a216462ebaa2663ccbe27af0",
+    "acquired_at": "2026-12-26T00:25:49.475718+00:00"
+  },
   "last_release": {
     "owner": "actions-51870224499-1",
     "branch": "intake/issue-176-51870224499-1",
