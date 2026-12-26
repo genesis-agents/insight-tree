@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 104,
+    "requests": 113,
     "cap": 171,
-    "cursor": "hitachienergy.com"
+    "cursor": "huawei.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -903,6 +903,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "hotchips.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotwirecommunications.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "huawei.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -5483,6 +5510,70 @@
         "04fa334355ff2edd19965ed8a7f04cd996706693d097ea0ebc9d980c75a1bedc",
         "dbba95a0f639d3ea714a9de7e6b94d828e007fb30f54362223f8d06a4eed627c"
       ]
+    },
+    "hotchips.org": {
+      "route_url": "https://hotchips.org/",
+      "preferred_url": "https://hotchips.org/",
+      "route_kind": "page",
+      "digest": "9dae54066159910214c2b4c08fc2514138a53969c0a4f307c71fc588f38ff7c7",
+      "etag": null,
+      "modified": "Sat, 19 Dec 2026 20:39:08 GMT",
+      "seen": [
+        "69a5f8ea9b4e297b814b1838e693e44fe503d0f87549a196c6ff573ead171558",
+        "5b98af69c281b3ec4f748a8bae08f4bdf37f3e2449b09c293a8f79f8c3ff0bac",
+        "2a57e6bc7bb3bb99f6c4cb29bff3227cec1f4e6512e0a8ac6963b875ad12abfd",
+        "c8fc47ad0e9b6fd6b45ed874b32c3d6271c584a64d4a6a5a81176dfc5b141a54",
+        "30decbad4bd357df18aeaa373e2f24bb1b8763173e2cefbbe0723521a08f2b15"
+      ]
+    },
+    "hotwirecommunications.com": {
+      "route_url": "https://hotwirecommunications.com/",
+      "preferred_url": "https://hotwirecommunications.com/",
+      "route_kind": "page",
+      "digest": "740bcd43581a6362c933726b091c8cfc07ba42cb60ff055719595af2f6b64c6b",
+      "etag": null,
+      "modified": "Fri, 18 Dec 2026 21:11:35 GMT",
+      "seen": [
+        "82943dc18a61ac74e910a8315e6e2bd3af4fad8d38ac41d3acfd52af90e4d4a1",
+        "281adf5e73cce9a3c45eca3d028beebe40d3bccfafdeeb8f167f6a73466c730f",
+        "6e695e1b4a026b6cf352abf825bd77f9bf9c4bc0d5e737a893537db689d5f888",
+        "534ebdb39a7aca7f0f5327dd315fad38e7ba2673412f18b1718d4d071d1377d7",
+        "d8d4e009679058beada7c9783ceb5a29e386762e4d1dc48551ba9efd623cb9ce",
+        "398f10d2a0cde2ad7d0c4ca4b6eb4638271c710c3767097cd2e8db16fcd3c53c",
+        "15f47a97fb64ca779b6d0f4994a67b9d805a9613f9d6ebdbb11643cb0a372a2e",
+        "9d5cb21d7989ce90dc78f30f7c4a34d049aff45b4493d02a384784297ac5db32",
+        "18eabf9ce7bee6539e56b06b06c48f5925fc9ba3a5627e95ac692cebd71d62c1",
+        "0172f6bae7c808f723a585b5835e655fbdd9cea4d56774751f6d0b3b0270f008",
+        "e71c632385bc793ed68293d6f9c075f40aa250a6c5c04d49eba7139a70e72d94",
+        "01db2dd1aea15a9a054c5bece1042afbc1f9631344e3cc432620f881d6d79834",
+        "5e45bb61081988a33fee16d742cdc0b7fa4dd3670aa519104326b3bb26afba49",
+        "f25352fadfdf22c16896c3a076c625215703d645b713cc1d6b4e87411263a1eb",
+        "b5f8682623f06a88ff349979b3a599bb1441c9318b4a2a857f9bdb36c3f915e2",
+        "db18995b1939d9300f1783f26b24d6ddae4a6dbdffdb20a138e1336fb4fd10d2",
+        "978b9ac7605db9ebf261c97f844bc7852b642f4d0fb8f915d6cfef1bb0067469",
+        "efddb7c1521959b2d087c229426a1e027e7ba6a77cb3d38edd8c89bf8d35dd08",
+        "e1df48edfe1b68826a94a3becdb13f516d1068a88b9022424dda1b5a022d6e50",
+        "e7d0d9efa15142e909ab38cd1eb3b5e308211cd42ae051f87429e05478037f45",
+        "ffddcb8a1d811d04ea32a21ff6c7b885398916d2e0490cc7ca6190d95c4d2e75",
+        "d26f9bd37b380a3466d283a00d48fb05fa1ed64d08c6b034ca0eca9e75f5850e",
+        "aa4923d142f48ef3709df1430192830a82e51e11038647fd8d1eb3b4f57fb156",
+        "4841e4fc5616faca7416bbabe863e2b9df03b5ebe8d58dae0bd2268adae03d89",
+        "a42175d109bf36ba7b43bda84d00e86ecd8f60792ae4c0d6207ffbd1156c573c",
+        "c234c6a254d9768f234975e3756158ed862fa540136e2a2ef26fcd8187b937d8",
+        "fec1a2fa4d0589cb8ebf7aa5f6a9265e8dd26b3ab9a32445d1018d93e531b131",
+        "34c1c988353f99fa89e84d3a1b056a99b642fa7e12888b4c1121db33504c8d5a",
+        "ae02de60bc5f1610622d920667d12ba141ec36522dca2297832d390c44ff4d5a",
+        "e4755d5614f1ccdb85f28c048fdbc267be908d53dd4c7b96c1e82447afff2f40",
+        "f3fe3532f5faa97ddb8d6eeee9050f237aa3400300f7db71887cedded2cf496a",
+        "751a2f1048bfd99905cf8178555cd30f0d3ef0a70cc92d3961cf0cf5f910c262",
+        "40bf7c810b9e8c2136b2d7461f6051a5509bbce9ea77846caee5ee13fa107513",
+        "07c3f3f2ae8a65ca6ea08bca1be80cd2d4f1a0242d56a934c2f89ac68ac59d5a"
+      ]
+    },
+    "hpca-conf.org": {},
+    "hpe.com": {},
+    "huawei.com": {
+      "preferred_url": "https://www.huawei.com/en/"
     }
   },
   "rounds": [
@@ -5513,5 +5604,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:05:30.865115Z"
+  "updated_at": "2026-12-26T21:06:19.701152Z"
 }

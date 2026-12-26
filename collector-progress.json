@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 104,
+    "requests": 113,
     "cap": 171,
-    "cursor": "hitachienergy.com"
+    "cursor": "huawei.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -903,6 +903,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "hotchips.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotwirecommunications.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "huawei.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -939,5 +966,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:05:30.865115Z"
+  "updated_at": "2026-12-26T21:06:19.701152Z"
 }
