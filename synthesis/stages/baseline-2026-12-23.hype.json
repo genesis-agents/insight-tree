@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "agent": "periodic-synthesis",
+  "report": "synthesis/baseline-2026-12-23.json",
+  "review_date": "2026-12-25",
+  "base_sha": "8082ae1a3211c758724a5cb292006f62560e0f5e",
+  "method": "逐项重读报告引用的已核实证据，只按其中的公开市场事实定位：仅有开源/实验室成果、无商业产品与投资→萌芽；多家主体在短期内相继发布产品、订单或商用就绪但尚无规模部署→期望升温；推迟、撤回、退出或指标未达预期才可定位到顶峰之后。KVDN、通信 AI Scientist、光电算网协同、SRS 通感、CBRS 干扰 5 项的证据中没有市场事实，不定位；UALink 专用交换退出、AST 商用时间推迟等新事实尚待核实入库，入库后可能改变相关定位。",
+  "items": [
+    {
+      "section": "key_trends",
+      "index": 0,
+      "title": "推理状态从单副本资源向分层、机架内及可用区内协同演进",
+      "short": "KV 推理状态分层",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "期望升温",
+        "previous": "",
+        "basis": "2026-12 两家主体相继公开面向分离推理与 KV 分层的正式产品或版本（AWS EFAv5 面向 Vera Rubin 实例、llm-d 1.0 三层 KV 缓存），发布密度上升；尚无规模部署数据，也未见推迟或撤回。",
+        "evidence_ids": [
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-n-kv-llmd-tpu-20261222"
+        ]
+      }
+    },
+    {
+      "section": "key_trends",
+      "index": 1,
+      "title": "AI-RAN 算力路线从专用 GPU 扩展至 CPU 原生 AI",
+      "short": "AI-RAN 算力",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "期望升温",
+        "previous": "",
+        "basis": "继 SoftBank/NVIDIA 2025-10 室外试验后，Samsung 与 Intel 于 2026-12 宣布 CPU 型 AI vRAN 商用就绪并给出现场试验数据；尚无规模部署或付费规模披露，也未见推迟或撤回。",
+        "evidence_ids": [
+          "e-2067040fec9cdb50683e0733",
+          "e-w-air"
+        ]
+      }
+    },
+    {
+      "section": "key_trends",
+      "index": 2,
+      "title": "光互连系统架构正在并行探索可插拔、近封装和共封装路径",
+      "short": "CPO/NPO 光互连",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "期望升温",
+        "previous": "",
+        "basis": "NVIDIA 2025-03 发布 CPO 交换机后，2026-12 Coherent、SENKO/杰普特与 Sivers 相继公布 NPO 架构、量产检测合作与激光器初始订单（580 万美元，2027 年认证放量仍是目标）；量产放量尚未披露，未见推迟或撤回。",
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-07813a07f4ab38de7d0e085d"
+        ]
+      }
+    },
+    {
+      "section": "key_trends",
+      "index": 3,
+      "title": "GPU 推理优化从固定通用内核转向搜索与模型特性协同",
+      "short": "GPU 内核搜索优化",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "萌芽",
+        "previous": "",
+        "basis": "公开事实只有开源项目与实验性功能（AMD KernelForge 开源、vLLM 稀疏内核默认关闭），尚未见商业产品、客户采用或投资披露。",
+        "evidence_ids": [
+          "e-2c4e012764d1e285c9a96ef9",
+          "e-71a08b8dccf8bfe2a3da4ac9"
+        ]
+      }
+    },
+    {
+      "section": "clues",
+      "index": 2,
+      "title": "5G 漫游后量子迁移可先从运营商边界切入",
+      "short": "5G 漫游抗量子",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "萌芽",
+        "previous": "",
+        "basis": "目前只有运营商实验室 PoC（Ericsson 与 Telefónica Germany，试验日 11 月 17 日），未见商用时间表、采购或部署披露。",
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5"
+        ]
+      }
+    },
+    {
+      "section": "clues",
+      "index": 3,
+      "title": "稀疏高纬卫星网络需要保障连通性与业务优先级",
+      "short": "LEO 卫星直连",
+      "stage": {
+        "curve": "市场预期",
+        "phase": "期望升温",
+        "previous": "",
+        "basis": "2026-12 美国三家运营商合资企业选定 AST SpaceMobile 为卫星直连伙伴（最终协议待签，AST 预计 2027 年商用），同期 Samsung 支持 NR-NTN 的 Exynos Modem 2700 量产；尚无商用服务。",
+        "evidence_ids": [
+          "e-8978553a8ccbe4bd38c91713",
+          "e-cbc79a76e59a7b23b78caae3"
+        ]
+      }
+    }
+  ]
+}
