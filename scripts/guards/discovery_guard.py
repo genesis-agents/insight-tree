@@ -12,7 +12,12 @@ import subprocess
 from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LANES = {"open","industry","science","historical"}
+LANES = {"open","industry","science","historical","market"}
+# From this date every daily/manual run must also search market facts (exits, delays,
+# acquisitions, regulation, results) and work the expectation queue (TRENDS.md).
+EXPECT_FROM = dt.date(2026,12,28)
+EXPECT_OUTCOMES = {"找到事实","无新事实","来源不可达"}
+MARKET_WINDOW = 90
 # From this date every daily run must work the indicator collection queue (TRENDS.md).
 INDICATOR_FROM = dt.date(2026,12,27)
 INDICATOR_OUTCOMES = {"找到数值","无新数值","来源不可达"}
@@ -130,6 +135,8 @@ def validate(run, radar, registry=None, root=None):
         require(type(days) is int and 1<=days<=3650,"window_days required")
         if lane=="historical":
             require(days in {30,90,365},"historical query must select a rotation bucket")
+        if lane=="market":
+            require(days<=MARKET_WINDOW,f"market query window must be at most {MARKET_WINDOW} days (incremental, not a re-sweep)")
         start,end=date(q.get("from")),date(q.get("to"))
         require(start<=end<=day and (day-start).days<=days+1,"query interval incompatible with bucket")
         opened=q.get("opened_urls")
@@ -140,7 +147,8 @@ def validate(run, radar, registry=None, root=None):
         require(q.get("status")!="blocked" or not refs,"blocked query cannot report reviewed candidates")
         used.update(refs)
     require(used==ids,"every candidate must link to actual query")
-    required=LANES if cadence in {"daily","manual"} else {"open","industry"}
+    base_lanes=LANES-{"market"}
+    required=(LANES if day>=EXPECT_FROM else base_lanes) if cadence in {"daily","manual"} else {"open","industry"}
     require(required<=lanes,"missing independent search lanes")
     checks=run.get("indicator_checks")
     if checks is not None or (cadence=="daily" and day>=INDICATOR_FROM):
@@ -149,7 +157,33 @@ def validate(run, radar, registry=None, root=None):
         if root is not None and (root/"metrics"/"indicators.json").exists():
             catalog={i["id"] for i in load(root/"metrics"/"indicators.json")["indicators"]}
         validate_indicator_checks(checks,ids,queue,catalog)
+    expect=run.get("expectation_checks")
+    if expect is not None or (cadence=="daily" and day>=EXPECT_FROM):
+        queue=((registry or {}).get("trends") or {}).get("expectation_queue")
+        validate_expectation_checks(expect,ids,queue)
     return True
+
+def validate_expectation_checks(checks,candidate_ids,queue=None):
+    """Each daily run looks for new public facts on queued expectation items (proposition
+    criteria, report hype gaps, stale market positions). "Nothing new" is a valid outcome."""
+    require(isinstance(checks,list) and len(checks)<=30,"expectation_checks must be a bounded list")
+    seen=set()
+    for c in checks:
+        require(isinstance(c,dict) and set(c)=={"item","outcome","opened_urls","candidate_ids","note"},"expectation check fields: item,outcome,opened_urls,candidate_ids,note")
+        require(isinstance(c["item"],str) and c["item"].strip() and c["item"] not in seen,"duplicate or invalid expectation item")
+        seen.add(c["item"])
+        require(c["outcome"] in EXPECT_OUTCOMES,"expectation outcome must be 找到事实/无新事实/来源不可达")
+        require(isinstance(c["opened_urls"],list) and 1<=len(c["opened_urls"])<=20,"expectation check must list the pages actually opened")
+        for link in c["opened_urls"]: url(link)
+        refs=c["candidate_ids"]
+        require(isinstance(refs,list) and all(x in candidate_ids for x in refs),"expectation check references unknown candidates")
+        require(c["outcome"]!="找到事实" or refs,"a found fact must link to the evidence candidate that carries it")
+        require(nonempty(c["note"]),"expectation check note required")
+    if queue is not None:
+        due={q["id"] for q in queue}
+        require(seen<=due,"expectation checks must name items from registry.trends.expectation_queue")
+        need=min(3,len(due))
+        require(len(seen)>=need,f"daily run must check at least {need} items from registry.trends.expectation_queue")
 
 def validate_indicator_checks(checks,candidate_ids,queue=None,catalog=None):
     """Each daily run records which queued indicators it actually looked for, the pages it

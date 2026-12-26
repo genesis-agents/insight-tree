@@ -38,13 +38,24 @@
   "limitations":"实际未覆盖区域/工具/索引/历史范围及后续计划"
 }
 ```
-daily/manual 必须记录四条路径（不能调用时如实记 blocked），历史路径须使用 30/90/365 日桶。audit 至少记录 open 和 industry 两条独立路径。每条候选必须被至少一条 query 引用；无候选时 notes 说明结果/限制。published 要求准确 node_id、event_key、源 URL 和日期匹配 verified registry，上传 Issue/PR 与对应 accepted_candidate 回执真实；duplicate 要求已核实 node_id；submitted 要有 upload_issue；held 要有 next_check；gap_issue 如有必须真实。记录发布状态是当时快照，后续通过新的 run 以同源/事件追踪，不能重写旧日志。数字由 guard CLI 按实际记录计算。门禁只验证结构、引用及纯新增，不能证明已真实尝试、来源正确或完全召回；Agent 仍须逐项查证。
+daily/manual 必须记录四条路径（2026-12-28 起加 market 共五条；不能调用时如实记 blocked），历史路径须使用 30/90/365 日桶。audit 至少记录 open 和 industry 两条独立路径。每条候选必须被至少一条 query 引用；无候选时 notes 说明结果/限制。published 要求准确 node_id、event_key、源 URL 和日期匹配 verified registry，上传 Issue/PR 与对应 accepted_candidate 回执真实；duplicate 要求已核实 node_id；submitted 要有 upload_issue；held 要有 next_check；gap_issue 如有必须真实。记录发布状态是当时快照，后续通过新的 run 以同源/事件追踪，不能重写旧日志。数字由 guard CLI 按实际记录计算。门禁只验证结构、引用及纯新增，不能证明已真实尝试、来源正确或完全召回；Agent 仍须逐项查证。
 
 `python3 scripts/guards/discovery_guard.py --coverage --as-of YYYY-MM-DD` 输出真实日志样本覆盖、未覆盖（含未曾实际打开的种子域）、历史桶、处置计数及仍未有后续结案候选。首次空日志是零覆盖，不产生虚假历史。单次 pilot 必须用非 MOFN 样本核实全链，并保留实际不能关闭的缺口；MOFN 仅为历史回归测试案例，不是主搜索词。
 
 
 ## 指标补查（TRENDS.md）
 每次 daily discovery 先读取 registry `trends.indicator_queue`，从队首起至少处理 3 项（不足则全部）：按其 `collect` 说明与 `watch` 信源实际打开原始页面查找数值（含历史代际/上一期），找到的作为普通证据入库并在 `metrics` 上带 `indicator` 绑定；每项结果写入运行文件 `indicator_checks`（`indicator, outcome: 找到数值|无新数值|来源不可达, opened_urls, candidate_ids, note`）。自 2026-12-27 起缺少该字段的 daily 运行不能通过门禁。查无结果如实记录，不制造数值。
+
+## 市场事实路径与期望核查（2026-12-28 起强制）
+技术检索只能回答“做出了什么”，回答不了“期望在升还是在降”。截至 2026-12-25 的 356 条发现查询里，几乎没有一条查退出、推迟、并购、监管或财报，这类事实只能靠人工专项补录。为此，发现面增加第五条路径并接上期望核查队列：
+
+- **market 路径**：daily/manual 运行必须至少有一条 `lane: "market"` 查询，`window_days` 不超过 90（只查增量，不做全量回扫）。按无线、光、网络、安全轮换，查：产品线退出或业务出售、上线或商用推迟、并购与大额融资、监管授权或否决、财报中的订单、承诺与收入。以公司公告、SEC/监管文件、财报原文为准；媒体与分析机构只作线索。结果先与 registry 去重，已有同一事件的不再提交。
+- **期望核查**：读取 `registry.trends.expectation_queue`，从队首起至少处理 3 项（不足则全部）。队列由 rebuild 自动生成，内容包括：
+  - 已批准且未结案的命题：查是否出现满足成立或推翻判据的新事实；
+  - 各类周期报告最新一期中，还没放上期望曲线的项：按 `hype_gap` 写的方向查；
+  - 已经定位、但依据距今超过 120 天的项。
+- **记录方式**：每项结果写入运行文件 `expectation_checks`，字段为 `item, outcome: 找到事实|无新事实|来源不可达, opened_urls, candidate_ids, note`。找到的事实按 AGENT_API 作为普通证据入库，并在 `candidate_ids` 里关联。
+- **门禁**：自 2026-12-28 起，缺 market 路径、缺 `expectation_checks`、或核查数不足的 daily 运行，不能通过门禁。查无结果如实记录，不从媒体热度或记忆推断期望。
 
 ## 动态信源独立审核
 遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。

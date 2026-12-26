@@ -32,6 +32,8 @@ CAND_FIELDS = {'version', 'agent', 'created', 'parent', 'cluster', 'proposition'
 VERDICTS = {'成立', '推翻', '延期', '部分成立'}
 BASIS = {'标准规定', '厂商规格', '厂商自报', '厂商宣布计划', '独立实测', '监管文件', '财报披露', '论文自报'}
 CLUSTER_DAYS, RECENT_DAYS, MIN_SIGNALS = 730, 180, 3
+# A market-expectation position older than this needs a fresh look for exits, delays, deals, rules or results.
+STALE_DAYS = 120
 NUM = re.compile(r'\d+(?:\.\d+)?')
 # How often a new value is normally published. An indicator is due for collection when it has
 # no value, only one date, or its newest value is older than this many days.
@@ -151,6 +153,73 @@ def indicator_checks(root):
             if isinstance(k, str) and (k not in last or r.get('date', '') >= last[k]['date']):
                 last[k] = {'date': r.get('date', ''), 'outcome': c.get('outcome', '')}
     return last
+
+
+def expectation_checks(root):
+    """Latest recorded market-fact check per expectation item, from immutable discovery runs."""
+    last = {}
+    for _, r in load_json_dir(root, 'discovery/runs'):
+        for c in r.get('expectation_checks') or []:
+            k = c.get('item')
+            if isinstance(k, str) and (k not in last or r.get('date', '') >= last[k]['date']):
+                last[k] = {'date': r.get('date', ''), 'outcome': c.get('outcome', '')}
+    return last
+
+
+REPORT_FILE = re.compile(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}\.json')
+REPORT_SECTIONS = ('key_trends', 'major_topics', 'clues')
+
+
+def expectation_queue(root, by, props, asof, checks=None):
+    """Market-fact tasks for the daily agents, so expectation positions grow from the daily loop
+    instead of a one-off manual sweep:
+      - every approved, open proposition: look for facts meeting its confirm/refute criteria;
+      - each non-low item of the newest report of each cadence with no market-expectation position yet
+        (neither in the report nor in its hype addendum); its hype_gap text says what to look for;
+      - each placed item whose position rests only on evidence older than STALE_DAYS.
+    Items checked longest ago come first, so nothing starves."""
+    checks = checks or {}
+    out = []
+    for p in props:
+        if p.get('verdict'):
+            continue
+        out.append({'id': 'prop:' + p['id'], 'kind': '命题检验', 'title': p['title'], 'node': p['id'],
+                    'reason': '核查是否出现满足成立或推翻判据的新公开事实（期限 ' + p['horizon'] + '）',
+                    'look_for': '成立：' + p['confirm'] + ' 推翻：' + p['refute']})
+    reports = [(rel, r) for rel, r in load_json_dir(root, 'synthesis') if REPORT_FILE.fullmatch(rel.split('/')[-1])]
+    latest = {}
+    for rel, r in reports:  # the newest report of each cadence; older ones are superseded
+        k = r.get('cadence', rel.split('/')[-1].split('-')[0])
+        if k not in latest or (r.get('review_date', ''), rel) > (latest[k][1].get('review_date', ''), latest[k][0]):
+            latest[k] = (rel, r)
+    for rel, r in sorted(latest.values()):
+        stem = rel.split('/')[-1][:-5]
+        placed = {}
+        hp = root / 'synthesis' / 'stages' / (stem + '.hype.json')
+        if hp.exists():
+            placed = {(x['section'], x['index']): x['stage'] for x in json.loads(hp.read_text(encoding='utf-8')).get('items', [])}
+        for sec in REPORT_SECTIONS:
+            for i, it in enumerate(r.get(sec) or []):
+                if it.get('priority') == '低' and not it.get('hype_gap'):
+                    continue
+                title = it.get('short') or it.get('title', '')
+                st = placed.get((sec, i)) or next((x for x in it.get('stages') or [] if x.get('curve') == '市场预期'), None)
+                if not st:
+                    out.append({'id': f'gap:{stem}:{sec}:{i}', 'kind': '期望定位缺口', 'title': title, 'node': None,
+                                'reason': stem + ' 中这一项还没有可放上期望曲线的公开事实',
+                                'look_for': it.get('hype_gap') or '能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露'})
+                    continue
+                ds = [by[e]['event_date'] for e in st.get('evidence_ids', []) if e in by and by[e].get('event_date')]
+                age = (asof - date.fromisoformat(max(ds))).days if ds else None
+                if age is None or age > STALE_DAYS:
+                    out.append({'id': f'stale:{stem}:{sec}:{i}', 'kind': '期望依据过旧', 'title': title, 'node': None,
+                                'reason': f'当前定位“{st.get("phase", "")}”的依据最新距今 {age} 天' if age is not None else '当前定位没有带日期的依据',
+                                'look_for': '退出、推迟、并购、监管、财报等能说明期望升降的新公开事实'})
+    for x in out:
+        ck = checks.get(x['id'], {})
+        x['last_checked'] = ck.get('date'); x['last_outcome'] = ck.get('outcome')
+    kind = {'期望定位缺口': 0, '期望依据过旧': 1, '命题检验': 2}
+    return sorted(out, key=lambda x: (x['last_checked'] or '', kind[x['kind']], x['id']))
 
 
 def indicator_queue(view, asof, checks=None):
@@ -348,6 +417,7 @@ def build(root, rows):
             'clusters': cl, 'legacy_directions': legacy,
             'indicators': (view := indicator_view(indicators, obs)),
             'indicator_queue': indicator_queue(view, asof, indicator_checks(root)),
+            'expectation_queue': expectation_queue(root, by, props, asof, expectation_checks(root)),
             'rules': {'cluster_days': CLUSTER_DAYS, 'recent_days': RECENT_DAYS, 'min_signals': MIN_SIGNALS}}
 
 

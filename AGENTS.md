@@ -45,6 +45,8 @@
 依 [DISCOVERY.md](DISCOVERY.md) 先独立开放发现、产业/科研信源扫描、30/90/365 日轮换回溯，随后用现有验证治理机制。每轮实际搜索和候选处置进入独立纯追加 discovery/run- PR；不计为知识增长。周度结构和周期 Agent 独立查外部缺口，保留未核实候选与真实审计，不把候选当事实。不改变原有保护规则及审核权限。
 
 
+每日发现自 2026-12-28 起须包含 market 检索路径，覆盖退出、推迟、并购、监管和财报，窗口不超过 90 天且与库内去重；同时须处理 `registry.trends.expectation_queue` 至少 3 项，结果记入 `expectation_checks`（见 DISCOVERY.md）。期望曲线定位与命题检验依赖这些每日积累的原始事实，不依赖临时人工专项检索。
+
 ## 动态信源独立审核
 遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。
 

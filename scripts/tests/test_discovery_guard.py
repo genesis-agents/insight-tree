@@ -82,5 +82,37 @@ class IndicatorChecks(unittest.TestCase):
     def test_older_runs_unaffected(self):
         self.assertTrue(validate(fixture(),RADAR,self.REGQ))
 
+class MarketLaneAndExpectations(unittest.TestCase):
+    QREG={"nodes":[NODE],"trends":{"indicator_queue":[],"expectation_queue":[{"id":"prop:a"},{"id":"gap:b"},{"id":"stale:c"},{"id":"prop:d"}]}}
+    def daily(self,market=True):
+        r=fixture(); r["cadence"]="daily"; r["date"]="2026-12-28"; r["indicator_checks"]=[]
+        for q in r["queries"]: q["to"]="2026-12-28"; q["from"]="2025-12-28" if q["lane"]=="historical" else "2026-11-28"
+        if market:
+            r["queries"].append({"id":"market","lane":"market","group":"optical","window_days":30,"from":"2026-11-28","to":"2026-12-28",
+                "query":"optical acquisition OR delay OR exit 2026","status":"completed","opened_urls":[],"candidate_ids":[],"notes":"no new fact in sample"})
+        return r
+    def check(self,i,outcome="无新事实",refs=()):
+        return {"item":i,"outcome":outcome,"opened_urls":["https://example.org/ir"],"candidate_ids":list(refs),"note":"looked at latest filings"}
+    def test_daily_run_needs_market_lane_and_three_checks(self):
+        r=self.daily(market=False); r["expectation_checks"]=[self.check("prop:a"),self.check("gap:b"),self.check("stale:c")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+        r=self.daily()
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+        r["expectation_checks"]=[self.check("prop:a"),self.check("gap:b")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+        r["expectation_checks"].append(self.check("stale:c","找到事实",["c1"]))
+        self.assertTrue(validate(r,RADAR,self.QREG))
+    def test_found_fact_needs_candidate_and_known_item(self):
+        r=self.daily(); r["expectation_checks"]=[self.check("prop:a"),self.check("gap:b"),self.check("stale:c","找到事实")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+        r["expectation_checks"][2]=self.check("prop:zzz")
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+    def test_market_window_is_incremental(self):
+        r=self.daily(); r["queries"][-1]["window_days"]=365; r["queries"][-1]["from"]="2025-12-28"
+        r["expectation_checks"]=[self.check("prop:a"),self.check("gap:b"),self.check("stale:c")]
+        with self.assertRaises(ValueError): validate(r,RADAR,self.QREG)
+    def test_runs_before_start_unaffected(self):
+        self.assertTrue(validate(fixture(),RADAR,self.QREG))
+
 if __name__=="__main__":
     unittest.main()
