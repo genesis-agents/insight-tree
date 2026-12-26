@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ui-curves",
+    "branch": "ui/growth-curves",
+    "base_sha": "375df6c8ca9c5fa9efdc61b709b169d0020d02bc",
+    "acquired_at": "2026-12-26T00:19:54.977142+00:00"
+  },
   "last_release": {
     "owner": "claude-ui-plain2",
     "branch": "ui/plain-everywhere",
