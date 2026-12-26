@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ui-inspector",
+    "branch": "ui/research-inspector-sticky",
+    "base_sha": "64163adecf60b8272a90698bdb279525d4294f5c",
+    "acquired_at": "2026-12-26T05:11:38.116120+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-expect",
     "branch": "maint/expectation-queue",
