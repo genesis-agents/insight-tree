@@ -4212,6 +4212,188 @@
       "entity_issues": []
     },
     {
+      "parent": "n-scaleup",
+      "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
+      "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
+      "source_type": "SEC Form 425 备案（财报电话会议文字稿）",
+      "event_date": "2026-12-01",
+      "checked_date": "2026-12-25",
+      "summary": "Marvell 在 2026-12-01 第三财季（FY2027 Q3）财报电话会上表示，其头部客户已明确转向基于以太网的纵向扩展（scale-up）架构、远离专用 UALink 交换芯片，公司认为专用 UAL 交换芯片已不再有市场，并将 UAL 工程团队转投以太网，对原计划采用 UAL 协议的客户改以 UAL over Ethernet 方案支持。",
+      "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+      "source_key": "url:https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+      "id": "e-1c1705d32c94bf85bdbec373",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "UALink",
+        "以太网",
+        "Scale-up",
+        "Marvell"
+      ],
+      "related": [
+        "n-fabric"
+      ],
+      "entities": [
+        "org-b9a87b6de6ee1b7f",
+        "tech-ualink"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "mrvl",
+            "mention": "Marvell",
+            "verification": "文字稿为 Marvell Technology 自身财报电话会，由其管理层陈述客户决策与产品路线，Form 425 由 Marvell 备案。",
+            "canonical_id": "org-b9a87b6de6ee1b7f"
+          },
+          {
+            "key": "ual",
+            "mention": "UALink",
+            "verification": "文字稿中的 UAL / dedicated UAL switches 即 Ultra Accelerator Link 纵向互连协议及其专用交换芯片，与既有 UALink 概念为同一对象。",
+            "canonical_id": "tech-ualink"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文是厂商对市场与自身产品路线的判断（停止专用 UALink 交换、转向以太网），已登记谓词无法准确表达“退出某产品路线”，不建立方向性关系以免误写为研发或采用。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-1c1705d32c94bf85bdbec373.md",
+      "resolved_entities": [
+        {
+          "id": "org-b9a87b6de6ee1b7f",
+          "name": "Marvell Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "Marvell"
+          ]
+        },
+        {
+          "id": "tech-ualink",
+          "name": "UALink",
+          "type": "concept",
+          "matched_aliases": [
+            "UALink"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "sec-pqc",
+      "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+      "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203",
+      "source_type": "政府机构官方声明",
+      "event_date": "2026-12-03",
+      "checked_date": "2026-12-25",
+      "summary": "NIST 于 2026-12-03 发布声明，称正在评估现行量子脆弱加密标准是否充分，并将很快发布修订后、更激进且强调后量子密码部署的弃用时间表；声明提到 Anthropic 与 NSA 近期报告凸显迁移的紧迫性，并表示 NIST 评估了 Anthropic 报告的研究结果后仍对其后量子密码标准的安全性有信心。",
+      "source_url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "source_key": "url:https://nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "id": "e-1dfa569964c0647af3779200",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NIST",
+        "后量子密码",
+        "PQC",
+        "NSA",
+        "Anthropic"
+      ],
+      "related": [],
+      "entities": [
+        "tech-786b8dee6cdbe805"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nist",
+            "mention": "NIST",
+            "verification": "声明由美国国家标准与技术研究院后量子密码项目发布。",
+            "candidate": {
+              "name": "National Institute of Standards and Technology",
+              "type": "organization",
+              "aliases": [
+                "NIST"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pqc",
+            "mention": "后量子密码",
+            "verification": "声明讨论 post-quantum cryptography（PQC）标准与部署，与既有 Post-Quantum Cryptography 概念一致。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          },
+          {
+            "key": "nsa",
+            "mention": "NSA",
+            "verification": "声明称 NSA 近期报告凸显迁移需求，NSA 为美国国家安全局。",
+            "candidate": {
+              "name": "National Security Agency",
+              "type": "organization",
+              "aliases": [
+                "NSA"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "anth",
+            "mention": "Anthropic",
+            "verification": "声明称评估了 Anthropic 报告的研究结果，Anthropic 为 AI 公司。",
+            "candidate": {
+              "name": "Anthropic",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文是监管机构对标准与时间表的表态，“将发布更激进的弃用时间表”尚未发布，已登记谓词不适合表达计划中的政策调整；NIST 与 Anthropic、NSA 之间仅为引用关系，不构成研发或采用，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-5ccd64236276a6b86dfb6baf"
+        ],
+        "rationale": "本条是 NIST 2026-12-03 关于将发布更激进弃用时间表的官方声明；e-5ccd6423 是 2026-12-21 PQC 迁移工具真值台实测研究，发布主体、事件类型与日期均不同，只共享后量子密码概念，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-1dfa569964c0647af3779200.md",
+      "resolved_entities": [
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码",
+            "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "summary": "Intel 2026-12-22 官方页称 Samsung 商用就绪的 AI vRAN 运行于 Intel Xeon 6 SoC，AI 与无线接入加速集成于同一 CPU，运营商可在承载网络负载的同一服务器上运行 AI 推理与训练，无需另加 AI 硬件；Samsung 与 Intel 现场试验中 CPU 型 AI 无线功能带来平均约 20% 下行吞吐提升，视距小区上行覆盖平均改善 69%。",
       "parent": "w-ai-ran",
       "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
@@ -4875,6 +5057,73 @@
       "entity_issues": []
     },
     {
+      "parent": "sec-runtime-defense",
+      "title": "F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权",
+      "event_key": "f5-to-acquire-zenity-20261203",
+      "source_type": "公司官网收购说明页",
+      "event_date": "2026-12-03",
+      "checked_date": "2026-12-25",
+      "summary": "F5 官网收购说明页显示，F5 计划收购 Zenity（引用 F5 2026-12-03 新闻稿）；Zenity 将智能体可观测、AI 安全态势管理（AI SPM）与智能体授权结合，依据身份、权限与任务上下文治理智能体行为，并提供用于调查可疑技能的智能体沙箱，交易完成后并入 F5 平台。",
+      "source_url": "https://www.f5.com/zenity",
+      "source_key": "url:https://f5.com/zenity",
+      "id": "e-2a83a69dd980f1033c0dc40d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "F5, Inc.",
+        "Zenity",
+        "智能体安全",
+        "AI SPM"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "f5",
+            "mention": "F5, Inc.",
+            "verification": "官网页面由 F5, Inc. 发布并说明交易安排，F5 为计划收购方。",
+            "candidate": {
+              "name": "F5, Inc.",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "zen",
+            "mention": "Zenity",
+            "verification": "页面称 Zenity 提供智能体可观测、AI SPM 与智能体授权，为被收购方。",
+            "candidate": {
+              "name": "Zenity",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-2a83a69dd980f1033c0dc40d.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_key": "nokia-aureon-t3-hyperscale-optical-route-20260618",
       "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署",
       "parent": "o-dci",
@@ -5314,6 +5563,119 @@
           "type": "product",
           "matched_aliases": [
             "FlexConnect"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "o-ocs",
+      "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+      "event_key": "ipronics-one-oasis-networks-portugal-deployment-202611",
+      "source_type": "公司新闻稿（GlobeNewswire 分发）",
+      "event_date": "2026-12-09",
+      "checked_date": "2026-12-25",
+      "summary": "iPronics 于 2026-12-09 发布新闻稿称，Oasis Networks 已于 2026 年 11 月在其葡萄牙暗光纤网络中部署 iPronics ONE；公司同时任命运营副总裁以推进高量产，并称正与主要超大规模云厂商接洽。",
+      "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+      "source_key": "url:https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+      "id": "e-362826c558e046ae7a7c5388",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "iPronics",
+        "iPronics ONE",
+        "Oasis Networks",
+        "光路交换"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ipr",
+            "mention": "iPronics",
+            "verification": "新闻稿发布方为 iPronics，为可编程硅光光路交换设备公司，iPronics ONE 为其产品。",
+            "candidate": {
+              "name": "iPronics",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "one",
+            "mention": "iPronics ONE",
+            "verification": "新闻稿明确 iPronics ONE 为 iPronics 的光路交换产品，已在实网部署。",
+            "candidate": {
+              "name": "iPronics ONE",
+              "type": "product",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sip",
+            "mention": "硅光",
+            "verification": "标题称 iPronics ONE 为硅光光路交换机，新闻稿介绍 iPronics 基于可编程硅光芯片，与既有硅光（silicon photonics）概念一致。",
+            "canonical_id": "tech-silicon-photonics"
+          },
+          {
+            "key": "oasis",
+            "mention": "Oasis Networks",
+            "verification": "新闻稿称 Oasis Networks 在其葡萄牙暗光纤网络部署 iPronics ONE，为网络运营方。",
+            "candidate": {
+              "name": "Oasis Networks",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "oasis",
+            "predicate": "uses",
+            "object": "one",
+            "statement": "Oasis Networks 在其葡萄牙暗光纤网络中部署使用 iPronics ONE。",
+            "boundary": "限 2026 年 11 月在葡萄牙暗光纤网络的部署，不含规模、性能与其他网络。",
+            "verification": "新闻稿原文 In November, Oasis Networks deployed iPronics ONE across its dark-fiber network in Portugal.",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "iPronics 2026-12-09 新闻稿正文",
+              "predicate_reason": "原文明确运营商在限定网络场景中部署该产品，属于在明确场景中采用产品，非研发、运行平台或标准关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-362826c558e046ae7a7c5388.md",
+      "resolved_entities": [
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "硅光"
           ]
         }
       ],
@@ -7611,6 +7973,93 @@
       "entity_issues": []
     },
     {
+      "parent": "sec-runtime-defense",
+      "title": "CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用",
+      "event_key": "crowdstrike-to-acquire-dreadnode-20261103",
+      "source_type": "公司新闻稿",
+      "event_date": "2026-11-03",
+      "checked_date": "2026-12-25",
+      "summary": "CrowdStrike 于 2026-11-03 宣布将收购自动化 AI 安全测试公司 Dreadnode；其测试对驱动企业 AI 的模型、智能体推理循环、应用和 MCP 服务器运行 100 多种已知攻击策略，包括越狱、提示注入和面向智能体的多轮攻击；自动化 AI 安全测试将在 CrowdStrike FY2027 第四季度正式可用，价格未披露。",
+      "source_url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/",
+      "source_key": "url:https://crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust",
+      "id": "e-7c64d7d26390da4bff724495",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "CrowdStrike",
+        "Dreadnode",
+        "AI 安全测试",
+        "MCP",
+        "智能体安全"
+      ],
+      "related": [],
+      "entities": [
+        "standard-4e9d1c3edd7305ea"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "crwd",
+            "mention": "CrowdStrike",
+            "verification": "新闻稿由 CrowdStrike 发布，为收购方。",
+            "candidate": {
+              "name": "CrowdStrike",
+              "type": "organization",
+              "aliases": [
+                "CrowdStrike Holdings"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dn",
+            "mention": "Dreadnode",
+            "verification": "新闻稿称 Dreadnode 为自动化 AI 安全测试公司，为被收购方。",
+            "candidate": {
+              "name": "Dreadnode",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mcp",
+            "mention": "MCP",
+            "verification": "新闻稿所述 MCP servers 即 Model Context Protocol 服务器，与既有 Model Context Protocol 标准一致。",
+            "canonical_id": "standard-4e9d1c3edd7305ea"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为收购公告与产品描述；收购无对应谓词，Dreadnode 测试 MCP 服务器属于测试对象关系，已登记谓词中没有“测试/评估”类型，不能写成 uses，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-7c64d7d26390da4bff724495.md",
+      "resolved_entities": [
+        {
+          "id": "standard-4e9d1c3edd7305ea",
+          "name": "Model Context Protocol",
+          "type": "standard",
+          "matched_aliases": [
+            "MCP"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-11-30",
       "source_type": "运营商原始正式商用发布",
       "parent": "n-fabric",
@@ -9016,6 +9465,183 @@
       "entity_issues": []
     },
     {
+      "parent": "sec-connectivity",
+      "title": "CrowdStrike 宣布全股票收购 Zscaler：企业价值约 439 亿美元，进入网络安全与零信任市场",
+      "event_key": "crowdstrike-to-acquire-zscaler-20261123",
+      "source_type": "联合新闻稿（Zscaler 官网）",
+      "event_date": "2026-11-23",
+      "checked_date": "2026-12-25",
+      "summary": "CrowdStrike 与 Zscaler 于 2026-11-23 宣布，CrowdStrike 将以全股票方式收购 Zscaler：每股 Zscaler 换 1.135 股 CrowdStrike，企业价值约 439 亿美元，较 2026-11-20 收盘价溢价约 34%，预计在 CrowdStrike FY2028 下半年完成；新闻稿称借此进入网络安全这一最大的单一细分市场。",
+      "source_url": "https://www.zscaler.com/press/crowdstrike-acquire-zscaler-bringing-network-security-and-zero-trust-falcon-platform",
+      "source_key": "url:https://zscaler.com/press/crowdstrike-acquire-zscaler-bringing-network-security-and-zero-trust-falcon-platform",
+      "id": "e-8f518bb6e4183958096d6c86",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "CrowdStrike",
+        "Zscaler",
+        "零信任",
+        "网络安全"
+      ],
+      "related": [
+        "sec-runtime-defense"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "crwd",
+            "mention": "CrowdStrike",
+            "verification": "联合新闻稿中 CrowdStrike Holdings 为收购方。",
+            "candidate": {
+              "name": "CrowdStrike",
+              "type": "organization",
+              "aliases": [
+                "CrowdStrike Holdings"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "zs",
+            "mention": "Zscaler",
+            "verification": "联合新闻稿中 Zscaler, Inc. 为被收购方，提供 Zero Trust Exchange 平台。",
+            "candidate": {
+              "name": "Zscaler",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-8f518bb6e4183958096d6c86.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "parent": "o-cpo",
+      "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
+      "event_key": "lumentum-fy27-q1-npo-cpo-win-ocs-20261102",
+      "source_type": "公司财报新闻稿",
+      "event_date": "2026-11-02",
+      "checked_date": "2026-12-25",
+      "summary": "Lumentum 于 2026-11-02 公布 FY2027 第一季度（截至 2026-09-26）业绩：营收 12.6 亿美元，同比增长 136.5%；本季获得第二个大型 NPO/CPO 订单，背后采购承诺超过 50 亿美元；称光路交换需求可见度近月显著扩大，可能成为数十亿美元年收入业务。",
+      "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "source_key": "url:https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "id": "e-915c151227d89adedf0d9a9b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lumentum",
+        "CPO",
+        "NPO",
+        "光路交换"
+      ],
+      "related": [
+        "o-ocs"
+      ],
+      "entities": [
+        "tech-6eeb227b3937488f",
+        "tech-cpo"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "FY27 Q1 营收",
+          "value": "12.6 亿美元（同比 +136.5%）",
+          "context": "Lumentum 财报新闻稿"
+        },
+        {
+          "label": "NPO/CPO 采购承诺",
+          "value": "超过 50 亿美元",
+          "context": "第二个大型 NPO/CPO 订单"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lite",
+            "mention": "Lumentum",
+            "verification": "财报新闻稿由 Lumentum 发布（Source: Lumentum），陈述其本季订单与业务展望。",
+            "candidate": {
+              "name": "Lumentum",
+              "type": "organization",
+              "aliases": [
+                "Lumentum Holdings"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "cpo",
+            "mention": "CPO",
+            "verification": "新闻稿 NPO/CPO 中的 CPO 指共封装光学，与既有 Co-Packaged Optics 概念同一。",
+            "canonical_id": "tech-cpo"
+          },
+          {
+            "key": "npo",
+            "mention": "NPO",
+            "verification": "新闻稿 NPO/CPO 中的 NPO 指近封装光学，与既有 Near-Packaged Optics 同一。",
+            "canonical_id": "tech-6eeb227b3937488f"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文只说明 Lumentum 获得 NPO/CPO 订单与采购承诺，未说明其研发或实现具体 CPO/NPO 机制，也未点名客户，无法建立有原文依据的方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "本条是 Lumentum 2026-11-02 财报披露的订单与采购承诺；e-e854e30e 是 Coherent 2026-12-22 对 NPO 架构定位的技术博文，e-o-cpo-nvidia 是 NVIDIA 2025-03-18 发布 CPO 交换机，主体、事件与日期均不同，只共享 CPO/NPO 概念，属于独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-915c151227d89adedf0d9a9b.md",
+      "resolved_entities": [
+        {
+          "id": "tech-6eeb227b3937488f",
+          "name": "Near-Packaged Optics",
+          "type": "technology",
+          "matched_aliases": [
+            "NPO"
+          ]
+        },
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "n-scaleout",
       "event_key": "broadcom-tomahawk5-bcm78900-ships-20220816",
       "source_type": "厂商官方新闻稿",
@@ -9482,6 +10108,84 @@
       "entity_issues": []
     },
     {
+      "parent": "o-device",
+      "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+      "event_key": "marvell-lumentum-combination-announced-20261102",
+      "source_type": "公司新闻稿（投资者关系网站）",
+      "event_date": "2026-11-02",
+      "checked_date": "2026-12-25",
+      "summary": "Marvell 与 Lumentum 于 2026-11-02 宣布以全股票方式合并：每股 Lumentum 换 4.500 股 Marvell，Lumentum 隐含企业价值 1150 亿美元（约每股 1132 美元，溢价约 23.9%），预计 2028 年上半年完成；新闻稿称 Lumentum 的激光器、光模块与光路交换能力将增强合并后公司服务纵向扩展与 scale-in 市场的能力。",
+      "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+      "source_key": "url:https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+      "id": "e-962cbf119bca6d05f82e5942",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Marvell",
+        "Lumentum",
+        "光路交换",
+        "光互连"
+      ],
+      "related": [
+        "o-cpo",
+        "o-ocs"
+      ],
+      "entities": [
+        "org-b9a87b6de6ee1b7f"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "mrvl",
+            "mention": "Marvell",
+            "verification": "新闻稿发布方之一，Marvell Technology 为收购方，换股以 Marvell 普通股支付。",
+            "canonical_id": "org-b9a87b6de6ee1b7f"
+          },
+          {
+            "key": "lite",
+            "mention": "Lumentum",
+            "verification": "新闻稿发布于 Lumentum 投资者网站，Lumentum Holdings 为被合并方，提供激光器、光模块与光路交换产品。",
+            "candidate": {
+              "name": "Lumentum",
+              "type": "organization",
+              "aliases": [
+                "Lumentum Holdings"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-962cbf119bca6d05f82e5942.md",
+      "resolved_entities": [
+        {
+          "id": "org-b9a87b6de6ee1b7f",
+          "name": "Marvell Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "Marvell"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
       "source_type": "厂商官方技术博客",
       "summary": "Cloudflare 2026-12-23 官方博客称，其 Workers AI 把分词、视觉编码、预填充与解码拆为独立可扩缩服务（TEPD 分离），先在 DeepSeek-V4.1-Flash-1214 部署上线：生产流量切换后 p95 首 token 延迟下降 51.9%（10.31 秒降至 4.96 秒），提示词吞吐提升 24.2%，预填充队列 p99 等待减半；分词服务纯 CPU 运行，四个单 GPU 编码副本支撑整个生产部署，分词与编码服务基于 vLLM 入口，KV 缓存经 Mooncake 跨 pod 共享，并以 KV 缓存感知路由跳过已缓存前缀的重复图像编码。",
@@ -9757,6 +10461,100 @@
           "type": "concept",
           "matched_aliases": [
             "预填充"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "w-arch",
+      "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
+      "event_key": "ast-spacemobile-q3-2026-results-20261109",
+      "source_type": "SEC 8-K 附件（业绩新闻稿）",
+      "event_date": "2026-11-09",
+      "checked_date": "2026-12-25",
+      "summary": "AST SpaceMobile 于 2026-11-09 公布 2026 年三季度业绩：目标 2026 年底前在美国等主要市场激活间歇性全国卫星直连服务，力争 2027 年中约 45 颗 BlueBird 卫星在轨；BlueBird 14–16 于 2026 年 9 月运抵卡纳维拉尔角，仍在等待 SpaceX 确认发射日期；前九个月资本开支约 11.5 亿美元，维持 1.5–2.0 亿美元收入指引。",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+      "id": "e-a8efab6ffd25211bf6079aee",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "AST SpaceMobile",
+        "卫星直连",
+        "BlueBird",
+        "SpaceX"
+      ],
+      "related": [
+        "w-spectrum"
+      ],
+      "entities": [
+        "org-d78c885f62110165",
+        "tech-523964194daadaf3"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ast",
+            "mention": "AST SpaceMobile",
+            "verification": "8-K 附件由 AST SpaceMobile, Inc. 发布，陈述其自身服务、卫星与财务状况。",
+            "canonical_id": "org-d78c885f62110165"
+          },
+          {
+            "key": "d2d",
+            "mention": "卫星直连",
+            "verification": "附件所述 BlueBird 星座为面向普通手机的天基蜂窝宽带，即卫星直连手机服务，与既有 Direct-to-device satellite connectivity 概念一致。",
+            "canonical_id": "tech-523964194daadaf3"
+          },
+          {
+            "key": "spx",
+            "mention": "SpaceX",
+            "verification": "附件称 BlueBird 14–16 等待 SpaceX 确认发射日期，SpaceX 为其发射服务提供方。",
+            "candidate": {
+              "name": "SpaceX",
+              "type": "organization",
+              "aliases": [
+                "Space Exploration Technologies"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文仅说明卫星等待 SpaceX 确认发射日期和服务目标，没有明确的研发、实现或采用关系；把“等待发射”写成依赖关系会超出原文，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-8978553a8ccbe4bd38c91713"
+        ],
+        "rationale": "本条是 AST SpaceMobile 2026-11-09 的三季度业绩披露（服务目标、卫星数量、发射状态、资本开支）；e-8978553a 是 2026-12-21 美国三家运营商合资企业选定 AST 为卫星直连伙伴的合作公告，发布主体、事件类型与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-a8efab6ffd25211bf6079aee.md",
+      "resolved_entities": [
+        {
+          "id": "org-d78c885f62110165",
+          "name": "AST SpaceMobile",
+          "type": "organization",
+          "matched_aliases": [
+            "AST SpaceMobile"
+          ]
+        },
+        {
+          "id": "tech-523964194daadaf3",
+          "name": "Direct-to-device satellite connectivity",
+          "type": "technology",
+          "matched_aliases": [
+            "卫星直连"
           ]
         }
       ],
@@ -10685,6 +11483,85 @@
       "entity_issues": []
     },
     {
+      "parent": "w-arch",
+      "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+      "event_key": "nokia-enterprise-campus-edge-sale-aurelius-20261013",
+      "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
+      "event_date": "2026-10-13",
+      "checked_date": "2026-12-25",
+      "summary": "Nokia 于 2026-10-13 宣布拟将企业园区边缘（Enterprise Campus Edge）业务出售给 AURELIUS；该业务被称为专网领域的公认领导者，服务近 900 家制造、矿业、物流、机场、港口与发电等行业客户，交易预计 2027 年上半年完成。",
+      "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
+      "source_key": "url:https://telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449",
+      "id": "e-c596ea01893fe07357c99198",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Nokia",
+        "AURELIUS",
+        "专网",
+        "企业无线"
+      ],
+      "related": [
+        "w-spectrum"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nok",
+            "mention": "Nokia",
+            "verification": "新闻稿由 Nokia 发布，为出售方，Enterprise Campus Edge 为其业务单元。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "aur",
+            "mention": "AURELIUS",
+            "verification": "新闻稿称 Enterprise Campus Edge 业务的买方为 AURELIUS（AURELIUS Group），为欧洲投资与企业重组机构。",
+            "candidate": {
+              "name": "AURELIUS",
+              "type": "organization",
+              "aliases": [
+                "AURELIUS Group"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-42ad5697a6e501960ecf7d7a"
+        ],
+        "rationale": "本条是 Nokia 2026-10-13 出售企业园区边缘（专网）业务给 AURELIUS 的公告；e-42ad5697 是 Nokia 2026-03-16 发布 AI 光传输架构的产品公告，属于光通信领域，事件类型、业务对象与日期均不同，仅共享 Nokia 主体，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-c596ea01893fe07357c99198.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-22",
       "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
       "summary": "Samsung Semiconductor 官方产品页显示 Exynos Modem 2700 已量产：4nm 工艺、支持 3GPP Release 19 与 NR-NTN、LTE D2C，NB-IoT NTN 接收由 2Rx 提升至 4Rx，内置 mNPU 做 AI 辅助信号处理，封装尺寸最多缩小 16%。",
@@ -10832,6 +11709,108 @@
           "matched_aliases": [
             "3GPP Release 19",
             "3GPP R19"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "w-spectrum",
+      "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+      "event_key": "fcc-da-26-1078-spacex-d2d-constellation-20261006",
+      "source_type": "FCC 局级命令（DA 26-1078）",
+      "event_date": "2026-10-06",
+      "checked_date": "2026-12-25",
+      "summary": "FCC 空间局与无线电信局于 2026-10-06 发布 DA 26-1078，对 SpaceX 最多 15,000 颗低轨卫星的卫星直连星座申请\"部分批准、部分推迟并附条件\"；条件要求 SpaceX 在 SpaceX–EchoStar 交易第二步完成前不得在 2 GHz MSS/AWS-4、AWS-H 与 AWS-3 频段开始运营，并须在 2032-10-07 前发射一半、2035-10-07 前发射全部获批卫星。",
+      "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+      "source_key": "url:https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+      "id": "e-cce08ead73a5c8ed2839002b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FCC",
+        "SpaceX",
+        "EchoStar",
+        "卫星直连",
+        "频谱"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "tech-523964194daadaf3"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "fcc",
+            "mention": "FCC",
+            "verification": "命令由美国联邦通信委员会空间局与无线电信局发布，为监管机构。",
+            "candidate": {
+              "name": "Federal Communications Commission",
+              "type": "organization",
+              "aliases": [
+                "FCC"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "spx",
+            "mention": "SpaceX",
+            "verification": "命令处置对象为 SpaceX（Space Exploration Holdings）的卫星直连星座申请。",
+            "candidate": {
+              "name": "SpaceX",
+              "type": "organization",
+              "aliases": [
+                "Space Exploration Technologies"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "echo",
+            "mention": "EchoStar",
+            "verification": "命令条件 3 以 SpaceX–EchoStar 交易第二步完成为运营前提，EchoStar 为交易对方。",
+            "candidate": {
+              "name": "EchoStar",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "d2d",
+            "mention": "卫星直连",
+            "verification": "命令授权的星座用于直连手机服务，与既有卫星直连概念一致。",
+            "canonical_id": "tech-523964194daadaf3"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为监管授权及附条件，已登记谓词没有“授权/许可”关系；运营须待交易完成属于监管条件而非技术依赖，写成 depends_on 会误导，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-cce08ead73a5c8ed2839002b.md",
+      "resolved_entities": [
+        {
+          "id": "tech-523964194daadaf3",
+          "name": "Direct-to-device satellite connectivity",
+          "type": "technology",
+          "matched_aliases": [
+            "卫星直连"
           ]
         }
       ],
@@ -12169,6 +13148,94 @@
           "type": "concept",
           "matched_aliases": [
             "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "w-arch",
+      "title": "Rocket Lab 完成收购 Iridium：每股 27 美元现金加 0.4 股，Iridium 服务含卫星直连",
+      "event_key": "rocket-lab-completes-iridium-acquisition-20261217",
+      "source_type": "SEC 8-K 附件（新闻稿）",
+      "event_date": "2026-12-17",
+      "checked_date": "2026-12-25",
+      "summary": "Rocket Lab 于 2026-12-17 宣布已完成对 Iridium Communications 的收购，Iridium 每股转换为 27.00 美元现金加 0.4000 股 Rocket Lab 普通股；新闻稿称 Iridium 网络向超过 262 万活跃用户提供包括卫星直连在内的服务。",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm",
+      "id": "e-dc29a268c7324ee8939eabde",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Rocket Lab",
+        "Iridium",
+        "卫星直连",
+        "并购"
+      ],
+      "related": [],
+      "entities": [
+        "tech-523964194daadaf3"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "rklb",
+            "mention": "Rocket Lab",
+            "verification": "8-K 附件由 Rocket Lab Corporation 发布，为收购方。",
+            "candidate": {
+              "name": "Rocket Lab",
+              "type": "organization",
+              "aliases": [
+                "Rocket Lab Corporation"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "irdm",
+            "mention": "Iridium",
+            "verification": "附件称被收购方为 Iridium Communications Inc.，卫星通信运营商。",
+            "candidate": {
+              "name": "Iridium Communications",
+              "type": "organization",
+              "aliases": [
+                "Iridium"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "d2d",
+            "mention": "卫星直连",
+            "verification": "附件列出 Iridium 服务包括 Direct-to-Device (D2D)，即卫星直连设备服务。",
+            "canonical_id": "tech-523964194daadaf3"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-dc29a268c7324ee8939eabde.md",
+      "resolved_entities": [
+        {
+          "id": "tech-523964194daadaf3",
+          "name": "Direct-to-device satellite connectivity",
+          "type": "technology",
+          "matched_aliases": [
+            "卫星直连"
           ]
         }
       ],
@@ -13679,6 +14746,162 @@
           "type": "concept",
           "matched_aliases": [
             "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "w-ai-ran",
+      "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
+      "event_key": "softbank-nokia-ai-ran-commercial-network-trial-2027-20261020",
+      "source_type": "公司新闻稿",
+      "event_date": "2026-10-20",
+      "checked_date": "2026-12-25",
+      "summary": "SoftBank 于 2026-10-20 宣布与 Nokia 约定于 2027 年在 SoftBank 商用网络上开展 AI-RAN 现场试验，在 SoftBank 的 AITRAS 平台上部署 Nokia anyRAN 软件，计算基础设施基于 NVIDIA Aerial RAN Computer MGX 2U Short。SoftBank 在 2025-10-29 的新闻稿中曾表示目标\"自 2026 年起\"将 AITRAS 引入其商用网络。",
+      "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
+      "source_key": "url:https://softbank.jp/en/corp/news/press/sbkk/2026/20261020_01",
+      "id": "e-fff172352e9764356a52954a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "SoftBank",
+        "Nokia",
+        "AI-RAN",
+        "AITRAS",
+        "anyRAN",
+        "NVIDIA"
+      ],
+      "related": [],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "org-nvidia",
+        "org-softbank",
+        "product-7aafe6db14783285",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-25",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "sb",
+            "mention": "SoftBank",
+            "verification": "新闻稿由 SoftBank Corp. 发布，为商用网络运营方与试验主体。",
+            "canonical_id": "org-softbank"
+          },
+          {
+            "key": "nok",
+            "mention": "Nokia",
+            "verification": "新闻稿称与 Nokia 约定开展试验，并部署 Nokia anyRAN 软件。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "nv",
+            "mention": "NVIDIA",
+            "verification": "新闻稿称 AITRAS 计算基础设施基于 NVIDIA Aerial RAN Computer MGX 2U Short 硬件。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "aitras",
+            "mention": "AITRAS",
+            "verification": "新闻稿明确 AITRAS 为 SoftBank 的 AI-RAN 平台，与既有 AITRAS 产品实体一致。",
+            "canonical_id": "product-7aafe6db14783285"
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "新闻稿主题为 AI-RAN 现场试验，即在无线接入网中融合 AI 计算，与既有 AI-RAN 概念一致。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "新闻稿所述 anyRAN 为 Nokia 的无线接入网（RAN）软件，RAN 即无线接入网，与既有概念一致。",
+            "canonical_id": "tech-ran"
+          },
+          {
+            "key": "anyran",
+            "mention": "anyRAN",
+            "verification": "新闻稿称 anyRAN 为 Nokia 的软件，将部署在 AITRAS 平台上。",
+            "candidate": {
+              "name": "Nokia anyRAN",
+              "type": "product",
+              "aliases": [
+                "anyRAN"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文中 anyRAN 部署在 AITRAS 上是 2027 年才进行的计划试验配置，尚未实际运行；runs_on 只适用于已记录、实验或生产中的运行，不适用计划状态，因此本条不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "本条是 SoftBank 与 Nokia 2026-10-20 约定 2027 年在商用网络开展试验的新协议；e-w-air 是 2025-10-29 SoftBank/NVIDIA 在 NVIDIA 园区的室外试验，e-dbaf909e 是 2026-12-03 T-Mobile 商用网络承载真实流量，e-w-air-alliance 是 AI-RAN Alliance 方向说明，主体组合、事件与日期都不同，为独立事件；本条引用 e-w-air 来源的原话仅作时间对照。"
+      },
+      "ingestion": {
+        "agent": "claude-market-signals",
+        "issue": 203,
+        "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89"
+      },
+      "path": "nodes/e-fff172352e9764356a52954a.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "org-softbank",
+          "name": "SoftBank",
+          "type": "organization",
+          "matched_aliases": [
+            "SoftBank"
+          ]
+        },
+        {
+          "id": "product-7aafe6db14783285",
+          "name": "AITRAS",
+          "type": "product",
+          "matched_aliases": [
+            "AITRAS"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
           ]
         }
       ],
@@ -20200,10 +21423,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 45,
-        "closed": 17,
-        "entity_candidates": 19,
-        "relation_candidates": 54,
+        "pending": 57,
+        "closed": 18,
+        "entity_candidates": 41,
+        "relation_candidates": 55,
         "trend_candidates": 4
       },
       "items": [
@@ -20374,6 +21597,63 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-1c1705d32c94bf85bdbec373",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文是厂商对市场与自身产品路线的判断（停止专用 UALink 交换、转向以太网），已登记谓词无法准确表达“退出某产品路线”，不建立方向性关系以免误写为研发或采用。"
+        },
+        {
+          "id": "e-1dfa569964c0647af3779200",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "nist",
+              "mention": "NIST",
+              "verification": "声明由美国国家标准与技术研究院后量子密码项目发布。",
+              "candidate": {
+                "name": "National Institute of Standards and Technology",
+                "type": "organization",
+                "aliases": [
+                  "NIST"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "nsa",
+              "mention": "NSA",
+              "verification": "声明称 NSA 近期报告凸显迁移需求，NSA 为美国国家安全局。",
+              "candidate": {
+                "name": "National Security Agency",
+                "type": "organization",
+                "aliases": [
+                  "NSA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "anth",
+              "mention": "Anthropic",
+              "verification": "声明称评估了 Anthropic 报告的研究结果，Anthropic 为 AI 公司。",
+              "candidate": {
+                "name": "Anthropic",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文是监管机构对标准与时间表的表态，“将发布更激进的弃用时间表”尚未发布，已登记谓词不适合表达计划中的政策调整；NIST 与 Anthropic、NSA 之间仅为引用关系，不构成研发或采用，因此不建立方向性关系。"
+        },
+        {
           "id": "e-2067040fec9cdb50683e0733",
           "state": "closed",
           "entities": [],
@@ -20494,6 +21774,39 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-2a83a69dd980f1033c0dc40d",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "f5",
+              "mention": "F5, Inc.",
+              "verification": "官网页面由 F5, Inc. 发布并说明交易安排，F5 为计划收购方。",
+              "candidate": {
+                "name": "F5, Inc.",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "zen",
+              "mention": "Zenity",
+              "verification": "页面称 Zenity 提供智能体可观测、AI SPM 与智能体授权，为被收购方。",
+              "candidate": {
+                "name": "Zenity",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
         },
         {
           "id": "e-2b2fb65a6d9c0ccc5f14a416",
@@ -20617,6 +21930,70 @@
             }
           ],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-362826c558e046ae7a7c5388",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ipr",
+              "mention": "iPronics",
+              "verification": "新闻稿发布方为 iPronics，为可编程硅光光路交换设备公司，iPronics ONE 为其产品。",
+              "candidate": {
+                "name": "iPronics",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "one",
+              "mention": "iPronics ONE",
+              "verification": "新闻稿明确 iPronics ONE 为 iPronics 的光路交换产品，已在实网部署。",
+              "candidate": {
+                "name": "iPronics ONE",
+                "type": "product",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "oasis",
+              "mention": "Oasis Networks",
+              "verification": "新闻稿称 Oasis Networks 在其葡萄牙暗光纤网络部署 iPronics ONE，为网络运营方。",
+              "candidate": {
+                "name": "Oasis Networks",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "oasis",
+              "predicate": "uses",
+              "object": "one",
+              "statement": "Oasis Networks 在其葡萄牙暗光纤网络中部署使用 iPronics ONE。",
+              "boundary": "限 2026 年 11 月在葡萄牙暗光纤网络的部署，不含规模、性能与其他网络。",
+              "verification": "新闻稿原文 In November, Oasis Networks deployed iPronics ONE across its dark-fiber network in Portugal.",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "iPronics 2026-12-09 新闻稿正文",
+                "predicate_reason": "原文明确运营商在限定网络场景中部署该产品，属于在明确场景中采用产品，非研发、运行平台或标准关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -21026,6 +22403,41 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-7c64d7d26390da4bff724495",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "crwd",
+              "mention": "CrowdStrike",
+              "verification": "新闻稿由 CrowdStrike 发布，为收购方。",
+              "candidate": {
+                "name": "CrowdStrike",
+                "type": "organization",
+                "aliases": [
+                  "CrowdStrike Holdings"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "dn",
+              "mention": "Dreadnode",
+              "verification": "新闻稿称 Dreadnode 为自动化 AI 安全测试公司，为被收购方。",
+              "candidate": {
+                "name": "Dreadnode",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为收购公告与产品描述；收购无对应谓词，Dreadnode 测试 MCP 服务器属于测试对象关系，已登记谓词中没有“测试/评估”类型，不能写成 uses，因此不建立方向性关系。"
+        },
+        {
           "id": "e-82c1c76b43e420446caa5a47",
           "state": "pending",
           "entities": [],
@@ -21224,6 +22636,64 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "现有关系类型中 publishes 的客体须为标准、技术、概念或项目且仅限发布作品或规范；监管命令对频段的分配与拍卖安排不是发布技术或规范，也不是研发、采用或运行关系，原文无法用已登记谓词准确表达，故不建立关系。"
+        },
+        {
+          "id": "e-8f518bb6e4183958096d6c86",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "crwd",
+              "mention": "CrowdStrike",
+              "verification": "联合新闻稿中 CrowdStrike Holdings 为收购方。",
+              "candidate": {
+                "name": "CrowdStrike",
+                "type": "organization",
+                "aliases": [
+                  "CrowdStrike Holdings"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "zs",
+              "mention": "Zscaler",
+              "verification": "联合新闻稿中 Zscaler, Inc. 为被收购方，提供 Zero Trust Exchange 平台。",
+              "candidate": {
+                "name": "Zscaler",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+        },
+        {
+          "id": "e-915c151227d89adedf0d9a9b",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lite",
+              "mention": "Lumentum",
+              "verification": "财报新闻稿由 Lumentum 发布（Source: Lumentum），陈述其本季订单与业务展望。",
+              "candidate": {
+                "name": "Lumentum",
+                "type": "organization",
+                "aliases": [
+                  "Lumentum Holdings"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文只说明 Lumentum 获得 NPO/CPO 订单与采购承诺，未说明其研发或实现具体 CPO/NPO 机制，也未点名客户，无法建立有原文依据的方向性关系。"
         },
         {
           "id": "e-92a6ddbcc22c931af906b426",
@@ -21438,6 +22908,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-962cbf119bca6d05f82e5942",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lite",
+              "mention": "Lumentum",
+              "verification": "新闻稿发布于 Lumentum 投资者网站，Lumentum Holdings 为被合并方，提供激光器、光模块与光路交换产品。",
+              "candidate": {
+                "name": "Lumentum",
+                "type": "organization",
+                "aliases": [
+                  "Lumentum Holdings"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+        },
+        {
           "id": "e-9a5685a750a3733ac422f1a5",
           "state": "pending",
           "entities": [],
@@ -21453,6 +22946,29 @@
             }
           ],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-a8efab6ffd25211bf6079aee",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "spx",
+              "mention": "SpaceX",
+              "verification": "附件称 BlueBird 14–16 等待 SpaceX 确认发射日期，SpaceX 为其发射服务提供方。",
+              "candidate": {
+                "name": "SpaceX",
+                "type": "organization",
+                "aliases": [
+                  "Space Exploration Technologies"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文仅说明卫星等待 SpaceX 确认发射日期和服务目标，没有明确的研发、实现或采用关系；把“等待发射”写成依赖关系会超出原文，因此不建立方向性关系。"
         },
         {
           "id": "e-a98e5b510cb88f397b3170cb",
@@ -21614,6 +23130,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-c596ea01893fe07357c99198",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "aur",
+              "mention": "AURELIUS",
+              "verification": "新闻稿称 Enterprise Campus Edge 业务的买方为 AURELIUS（AURELIUS Group），为欧洲投资与企业重组机构。",
+              "candidate": {
+                "name": "AURELIUS",
+                "type": "organization",
+                "aliases": [
+                  "AURELIUS Group"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+        },
+        {
           "id": "e-cbc79a76e59a7b23b78caae3",
           "state": "pending",
           "entities": [],
@@ -21643,6 +23182,55 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-cce08ead73a5c8ed2839002b",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fcc",
+              "mention": "FCC",
+              "verification": "命令由美国联邦通信委员会空间局与无线电信局发布，为监管机构。",
+              "candidate": {
+                "name": "Federal Communications Commission",
+                "type": "organization",
+                "aliases": [
+                  "FCC"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "spx",
+              "mention": "SpaceX",
+              "verification": "命令处置对象为 SpaceX（Space Exploration Holdings）的卫星直连星座申请。",
+              "candidate": {
+                "name": "SpaceX",
+                "type": "organization",
+                "aliases": [
+                  "Space Exploration Technologies"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "echo",
+              "mention": "EchoStar",
+              "verification": "命令条件 3 以 SpaceX–EchoStar 交易第二步完成为运营前提，EchoStar 为交易对方。",
+              "candidate": {
+                "name": "EchoStar",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为监管授权及附条件，已登记谓词没有“授权/许可”关系；运营须待交易完成属于监管条件而非技术依赖，写成 depends_on 会误导，因此不建立方向性关系。"
         },
         {
           "id": "e-d541cd30592eaed7e483cabd",
@@ -21780,6 +23368,43 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-dc29a268c7324ee8939eabde",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "rklb",
+              "mention": "Rocket Lab",
+              "verification": "8-K 附件由 Rocket Lab Corporation 发布，为收购方。",
+              "candidate": {
+                "name": "Rocket Lab",
+                "type": "organization",
+                "aliases": [
+                  "Rocket Lab Corporation"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "irdm",
+              "mention": "Iridium",
+              "verification": "附件称被收购方为 Iridium Communications Inc.，卫星通信运营商。",
+              "candidate": {
+                "name": "Iridium Communications",
+                "type": "organization",
+                "aliases": [
+                  "Iridium"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
         },
         {
           "id": "e-e18fd34e3b49d769b93a2363",
@@ -22038,6 +23663,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-fff172352e9764356a52954a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "anyran",
+              "mention": "anyRAN",
+              "verification": "新闻稿称 anyRAN 为 Nokia 的软件，将部署在 AITRAS 平台上。",
+              "candidate": {
+                "name": "Nokia anyRAN",
+                "type": "product",
+                "aliases": [
+                  "anyRAN"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文中 anyRAN 部署在 AITRAS 上是 2027 年才进行的计划试验配置，尚未实际运行；runs_on 只适用于已记录、实验或生产中的运行，不适用计划状态，因此本条不建立方向性关系。"
+        },
+        {
           "id": "e-n-dynamo-disaggregation",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -22140,10 +23788,12 @@
     },
     "gaps": {
       "evidence_without_entities": [
+        "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
+        "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe"
@@ -22192,17 +23842,17 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 85,
+      "verified_evidence": 98,
       "evidence_with_relations": 35,
       "entities_with_relations": 82,
-      "trends_with_related_evidence_pending_review": 27,
-      "trends_without_direct_evidence_links": 11
+      "trends_with_related_evidence_pending_review": 28,
+      "trends_without_direct_evidence_links": 10
     },
     "review_queue": [
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "related_verified_events": 12,
+        "related_verified_events": 13,
         "candidate_evidence": [
           {
             "id": "e-o-dci-tejas-20261221",
@@ -22239,6 +23889,16 @@
             "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
             "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
             "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
             "event_date": "2026-12-09",
             "reasons": [
               "related"
@@ -22762,7 +24422,7 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "related_verified_events": 8,
+        "related_verified_events": 9,
         "candidate_evidence": [
           {
             "id": "e-3b766ca0beec4ed8ae84bbac",
@@ -22805,6 +24465,16 @@
             ]
           },
           {
+            "id": "e-fff172352e9764356a52954a",
+            "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-10-20",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
             "id": "e-09dca9f505e9507929cb97cd",
             "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
             "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
@@ -22840,6 +24510,172 @@
             "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
             "source_type": "联盟白皮书",
             "event_date": "2024-12",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "related_verified_events": 8,
+        "candidate_evidence": [
+          {
+            "id": "e-e854e30e4ae76d51d9ef653b",
+            "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
+            "source_type": "厂商官方技术博客（Coherent）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-senko-jpt-20261221",
+            "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
+            "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-962cbf119bca6d05f82e5942",
+            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+            "source_type": "公司新闻稿（投资者关系网站）",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-915c151227d89adedf0d9a9b",
+            "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+            "source_type": "公司财报新闻稿",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-1c1705d32c94bf85bdbec373",
+            "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
+            "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+            "source_type": "SEC Form 425 备案（财报电话会议文字稿）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
             "reasons": [
               "parent"
             ]
@@ -22910,142 +24746,6 @@
             "event_date": "2026-07-30",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-scaleup",
-        "title": "Scale-up / 超节点互联",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-0f1b24afbbae4bd95e5fc1a3",
-            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
-            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-33e145d5b538ea9f109a1d33",
-            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
-            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-03-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-e854e30e4ae76d51d9ef653b",
-            "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
-            "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
-            "source_type": "厂商官方技术博客（Coherent）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-o-cpo-senko-jpt-20261221",
-            "title": "SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测",
-            "source_url": "https://www.senko.com/senko-and-jpt-collaborate-to-advance-high-volume-manufacturing-of-fiber-to-chip-connectivity/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-d843efc125f297447c3db377",
-            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
-            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -23220,6 +24920,64 @@
             "event_date": "2026-05-20",
             "reasons": [
               "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-a8efab6ffd25211bf6079aee",
+            "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+            "source_type": "SEC 8-K 附件（业绩新闻稿）",
+            "event_date": "2026-11-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c596ea01893fe07357c99198",
+            "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+            "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
+            "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
+            "event_date": "2026-10-13",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-cce08ead73a5c8ed2839002b",
+            "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+            "source_type": "FCC 局级命令（DA 26-1078）",
+            "event_date": "2026-10-06",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8ef1c5df8e7e20313cb874c4",
+            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+            "source_type": "监管机构正式命令文本",
+            "event_date": "2026-07-22",
+            "reasons": [
+              "parent"
             ]
           }
         ],
@@ -23418,6 +25176,44 @@
         "state": "review_existing"
       },
       {
+        "id": "o-ocs",
+        "title": "光路交换与 AI 集群",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-962cbf119bca6d05f82e5942",
+            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+            "source_type": "公司新闻稿（投资者关系网站）",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-915c151227d89adedf0d9a9b",
+            "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+            "source_type": "公司财报新闻稿",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-test",
         "title": "网络仿真与自主实验闭环",
         "related_verified_events": 2,
@@ -23524,34 +25320,6 @@
             "event_date": "2024-12",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8ef1c5df8e7e20313cb874c4",
-            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
-            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
-            "source_type": "监管机构正式命令文本",
-            "event_date": "2026-07-22",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -23709,13 +25477,6 @@
         "state": "research_gap"
       },
       {
-        "id": "o-ocs",
-        "title": "光路交换与 AI 集群",
-        "related_verified_events": 0,
-        "candidate_evidence": [],
-        "state": "research_gap"
-      },
-      {
         "id": "w-design",
         "title": "从参数优化到空口结构发现",
         "related_verified_events": 0,
@@ -23772,6 +25533,30 @@
           "parent": "o-hcf"
         },
         {
+          "id": "evt-065ba6555d409398fb89d658c2ca8671",
+          "event_key": "nokia-enterprise-campus-edge-sale-aurelius-20261013",
+          "evidence_id": "e-c596ea01893fe07357c99198",
+          "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+          "event_date": "2026-10-13",
+          "date_precision": "day",
+          "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
+          "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
+          "checked_date": "2026-12-25",
+          "parent": "w-arch"
+        },
+        {
+          "id": "evt-08078529c1735c2d4a3f04eeae5e8e29",
+          "event_key": "f5-to-acquire-zenity-20261203",
+          "evidence_id": "e-2a83a69dd980f1033c0dc40d",
+          "title": "F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权",
+          "event_date": "2026-12-03",
+          "date_precision": "day",
+          "source_url": "https://www.f5.com/zenity",
+          "source_type": "公司官网收购说明页",
+          "checked_date": "2026-12-25",
+          "parent": "sec-runtime-defense"
+        },
+        {
           "id": "evt-0866c2d737c450748b4786903c8e2c6d",
           "event_key": "emerald-nvidia-svp-flexible-load-demonstration-20260915",
           "evidence_id": "e-c1af66c1f7bd0b4860e67fb8",
@@ -23806,6 +25591,18 @@
           "source_type": "厂商官方技术新闻稿",
           "checked_date": "2026-12-23",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-106f913c195124e9bb6400df8eb0710e",
+          "event_key": "marvell-lumentum-combination-announced-20261102",
+          "evidence_id": "e-962cbf119bca6d05f82e5942",
+          "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+          "event_date": "2026-11-02",
+          "date_precision": "day",
+          "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+          "source_type": "公司新闻稿（投资者关系网站）",
+          "checked_date": "2026-12-25",
+          "parent": "o-device"
         },
         {
           "id": "evt-14b2bcb48bb6d89a57a32204d6e8cd87",
@@ -24060,6 +25857,18 @@
           "parent": "sec-pqc"
         },
         {
+          "id": "evt-6175b9404174a80ef9d1287c237bbe6d",
+          "event_key": "softbank-nokia-ai-ran-commercial-network-trial-2027-20261020",
+          "evidence_id": "e-fff172352e9764356a52954a",
+          "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
+          "event_date": "2026-10-20",
+          "date_precision": "day",
+          "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
+          "source_type": "公司新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "w-ai-ran"
+        },
+        {
           "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
           "event_key": "amd-kernelforge-open-source-20261221",
           "evidence_id": "e-2c4e012764d1e285c9a96ef9",
@@ -24094,6 +25903,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-25",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-71c46d89c41246861b83b5ab4af2cfa3",
+          "event_key": "crowdstrike-to-acquire-zscaler-20261123",
+          "evidence_id": "e-8f518bb6e4183958096d6c86",
+          "title": "CrowdStrike 宣布全股票收购 Zscaler：企业价值约 439 亿美元，进入网络安全与零信任市场",
+          "event_date": "2026-11-23",
+          "date_precision": "day",
+          "source_url": "https://www.zscaler.com/press/crowdstrike-acquire-zscaler-bringing-network-security-and-zero-trust-falcon-platform",
+          "source_type": "联合新闻稿（Zscaler 官网）",
+          "checked_date": "2026-12-25",
+          "parent": "sec-connectivity"
         },
         {
           "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
@@ -24216,6 +26037,18 @@
           "parent": "n-autonomy"
         },
         {
+          "id": "evt-96ab70f4863cd12e2478fce07801b39e",
+          "event_key": "fcc-da-26-1078-spacex-d2d-constellation-20261006",
+          "evidence_id": "e-cce08ead73a5c8ed2839002b",
+          "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+          "event_date": "2026-10-06",
+          "date_precision": "day",
+          "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+          "source_type": "FCC 局级命令（DA 26-1078）",
+          "checked_date": "2026-12-25",
+          "parent": "w-spectrum"
+        },
+        {
           "id": "evt-999b83c2fd3244e696b3e045799f3576",
           "event_key": "google-data-center-demand-response-contract-20260319",
           "evidence_id": "e-2701672d804aadf91a348dae",
@@ -24324,6 +26157,18 @@
           "parent": "w-edge"
         },
         {
+          "id": "evt-a93580da1ce1bdb10465ee441193ae78",
+          "event_key": "ast-spacemobile-q3-2026-results-20261109",
+          "evidence_id": "e-a8efab6ffd25211bf6079aee",
+          "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
+          "event_date": "2026-11-09",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+          "source_type": "SEC 8-K 附件（业绩新闻稿）",
+          "checked_date": "2026-12-25",
+          "parent": "w-arch"
+        },
+        {
           "id": "evt-a965789fa9b7e72ec1858ef2932834ec",
           "event_key": "coherent-npo-architecture-position-20261222",
           "evidence_id": "e-e854e30e4ae76d51d9ef653b",
@@ -24360,6 +26205,18 @@
           "parent": "w-ai-ran"
         },
         {
+          "id": "evt-bd20219823d1bdc5fe1764e68a957ab6",
+          "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
+          "evidence_id": "e-1c1705d32c94bf85bdbec373",
+          "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
+          "event_date": "2026-12-01",
+          "date_precision": "day",
+          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+          "source_type": "SEC Form 425 备案（财报电话会议文字稿）",
+          "checked_date": "2026-12-25",
+          "parent": "n-scaleup"
+        },
+        {
           "id": "evt-bec76946cdac4872b57796c5375ab843",
           "event_key": "nvidia-fy2027-q3-results-20261117",
           "evidence_id": "e-d5b9e54d3c9425e663c0f9de",
@@ -24370,6 +26227,18 @@
           "source_type": "厂商官方财报新闻稿",
           "checked_date": "2026-12-25",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-bed582dcfd4b539a5a8cbc82f9904e69",
+          "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203",
+          "evidence_id": "e-1dfa569964c0647af3779200",
+          "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+          "event_date": "2026-12-03",
+          "date_precision": "day",
+          "source_url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "source_type": "政府机构官方声明",
+          "checked_date": "2026-12-25",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
@@ -24600,6 +26469,18 @@
           "parent": "n-autonomy"
         },
         {
+          "id": "evt-e28a727352d1f94e00780a7d1d6f527f",
+          "event_key": "ipronics-one-oasis-networks-portugal-deployment-202611",
+          "evidence_id": "e-362826c558e046ae7a7c5388",
+          "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+          "event_date": "2026-12-09",
+          "date_precision": "day",
+          "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+          "source_type": "公司新闻稿（GlobeNewswire 分发）",
+          "checked_date": "2026-12-25",
+          "parent": "o-ocs"
+        },
+        {
           "id": "evt-e38483b300a511b599de7beeba71f44c",
           "event_key": "cloudflare-ebpf-udp-flood-realtime-20261222",
           "evidence_id": "e-f8a23a4c24b2069a2e5bdda8",
@@ -24708,6 +26589,18 @@
           "parent": "ai-grid-workload-orchestration"
         },
         {
+          "id": "evt-f35c67fc5417d88992b091026177ecab",
+          "event_key": "crowdstrike-to-acquire-dreadnode-20261103",
+          "evidence_id": "e-7c64d7d26390da4bff724495",
+          "title": "CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用",
+          "event_date": "2026-11-03",
+          "date_precision": "day",
+          "source_url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/",
+          "source_type": "公司新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "sec-runtime-defense"
+        },
+        {
           "id": "evt-f4a4108a258232126377fc7c063e3be0",
           "event_key": "vecd-moe-online-error-compensation-20261224",
           "evidence_id": "e-4f483ac1f20633d8ac54019e",
@@ -24744,6 +26637,18 @@
           "parent": "n-kv2"
         },
         {
+          "id": "evt-f705f91ea4d2e1e24fc499a74d1c1aa3",
+          "event_key": "lumentum-fy27-q1-npo-cpo-win-ocs-20261102",
+          "evidence_id": "e-915c151227d89adedf0d9a9b",
+          "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
+          "event_date": "2026-11-02",
+          "date_precision": "day",
+          "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+          "source_type": "公司财报新闻稿",
+          "checked_date": "2026-12-25",
+          "parent": "o-cpo"
+        },
+        {
           "id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
           "event_key": "aws-efav5-nitro-technical-blog-20261221",
           "evidence_id": "e-36a73e7707ac3599d2a0e1fc",
@@ -24766,6 +26671,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-25",
           "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-fd26f5f3e23d99ac283f2371aa0f012b",
+          "event_key": "rocket-lab-completes-iridium-acquisition-20261217",
+          "evidence_id": "e-dc29a268c7324ee8939eabde",
+          "title": "Rocket Lab 完成收购 Iridium：每股 27 美元现金加 0.4 股，Iridium 服务含卫星直连",
+          "event_date": "2026-12-17",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm",
+          "source_type": "SEC 8-K 附件（新闻稿）",
+          "checked_date": "2026-12-25",
+          "parent": "w-arch"
         }
       ],
       "assertions": [
@@ -26428,6 +28345,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-0636efaae8e41a602920be9789780a4f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-dc29a268c7324ee8939eabde",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-08eaad3204b07a9645f9618de1691a44",
           "kind": "semantic_enrichment",
           "target_id": "e-2b2fb65a6d9c0ccc5f14a416",
@@ -26444,9 +28369,33 @@
           "referenced_ids": []
         },
         {
+          "id": "task-12b4b50dc47ef6eeaf17f4bf5f8323aa",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2a83a69dd980f1033c0dc40d",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-1656147e42dac958255ecf929b8d57bb",
+          "kind": "semantic_enrichment",
+          "target_id": "e-962cbf119bca6d05f82e5942",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-282bbd39e35dcd3f8408e749dbd44826",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c596ea01893fe07357c99198",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26492,9 +28441,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3f96bb2509447111afd39fd3c91c3859",
+          "kind": "semantic_enrichment",
+          "target_id": "e-1dfa569964c0647af3779200",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-51653d8add1ad3708a139eeea05af5e5",
           "kind": "semantic_enrichment",
           "target_id": "e-c1af66c1f7bd0b4860e67fb8",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
+          "kind": "semantic_enrichment",
+          "target_id": "e-fff172352e9764356a52954a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26543,6 +28508,14 @@
           "id": "task-791ec11ee138c57c35a63acb55cff00f",
           "kind": "semantic_enrichment",
           "target_id": "e-e69b0cf5471056e2980f6b7c",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-7d711ccd95b56f2481e16df57fa073ba",
+          "kind": "semantic_enrichment",
+          "target_id": "e-a8efab6ffd25211bf6079aee",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26716,9 +28689,33 @@
           "referenced_ids": []
         },
         {
+          "id": "task-e3fd91403461cc5825214e5815f9f46d",
+          "kind": "semantic_enrichment",
+          "target_id": "e-915c151227d89adedf0d9a9b",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e422998fb7dc4fc1107c16c764a44f69",
           "kind": "semantic_enrichment",
           "target_id": "e-295b63f4e4db8e3dbd464b19",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e72e6b541317610865ed3bb36c46e147",
+          "kind": "semantic_enrichment",
+          "target_id": "e-7c64d7d26390da4bff724495",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e8709828b1df0c2996f4ab5bcf088fad",
+          "kind": "semantic_enrichment",
+          "target_id": "e-362826c558e046ae7a7c5388",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26732,9 +28729,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-f3b23fed50be51e7bcaa5acfa8f97e57",
+          "kind": "semantic_enrichment",
+          "target_id": "e-cce08ead73a5c8ed2839002b",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
           "kind": "semantic_enrichment",
           "target_id": "e-9435a4fd45d1b8afd6a14acf",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f79fe1197fc5a0f76013aee1b59e56cf",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8f518bb6e4183958096d6c86",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -26989,6 +29002,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-d5e8d0f5f53af1dfb8102226",
+            "e-1c1705d32c94bf85bdbec373",
             "e-n-uec-11-20261012",
             "e-0f1b24afbbae4bd95e5fc1a3",
             "e-33e145d5b538ea9f109a1d33",
@@ -27006,6 +29020,8 @@
             "e-e854e30e4ae76d51d9ef653b",
             "e-07813a07f4ab38de7d0e085d",
             "e-o-cpo-senko-jpt-20261221",
+            "e-962cbf119bca6d05f82e5942",
+            "e-915c151227d89adedf0d9a9b",
             "e-d843efc125f297447c3db377",
             "e-d7ffd49f5b17128dce3445b5",
             "e-o-cpo-nvidia-20250318"
@@ -27022,6 +29038,7 @@
             "e-2067040fec9cdb50683e0733",
             "e-w-6g-ran-ericsson-20261221",
             "e-dbaf909ea5fcbad7450a9d72",
+            "e-fff172352e9764356a52954a",
             "e-09dca9f505e9507929cb97cd",
             "e-acde3a753a27125fd5da21cc",
             "e-w-air",
@@ -27049,6 +29066,7 @@
             "e-eb369291255846a7f4ca1681",
             "e-88e6d2430e56e5470bc9bb2a",
             "e-9435a4fd45d1b8afd6a14acf",
+            "e-362826c558e046ae7a7c5388",
             "e-21aa1cbcea3487ebf8063488",
             "e-3fca8079600546da742aff41",
             "e-4ada081877438011cdbc4ee5",
@@ -27089,6 +29107,9 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-f99137abcc898b894d4d0e46",
+            "e-a8efab6ffd25211bf6079aee",
+            "e-c596ea01893fe07357c99198",
+            "e-cce08ead73a5c8ed2839002b",
             "e-8ef1c5df8e7e20313cb874c4"
           ]
         },
@@ -27226,6 +29247,18 @@
             "e-d779c48c530416b328988429",
             "e-85f3e7bc5ced21cf21b4c4b3",
             "e-acde3a753a27125fd5da21cc"
+          ]
+        },
+        {
+          "id": "task-d239bc71a619e89ad0d423bbf2fdc85b",
+          "kind": "trend_review",
+          "target_id": "o-ocs",
+          "priority": 30,
+          "reason": "复核现有导航证据，不等于支持命题。",
+          "referenced_ids": [
+            "e-362826c558e046ae7a7c5388",
+            "e-962cbf119bca6d05f82e5942",
+            "e-915c151227d89adedf0d9a9b"
           ]
         },
         {
@@ -27402,27 +29435,19 @@
           "priority": 40,
           "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
           "referenced_ids": []
-        },
-        {
-          "id": "task-f4b672006a4125a0c9c126fd79794b60",
-          "kind": "research_gap",
-          "target_id": "o-ocs",
-          "priority": 40,
-          "reason": "寻找真实独立证据，不因缺少证据认定命题错误。",
-          "referenced_ids": []
         }
       ],
       "feedback": [],
       "metrics": {
-        "events": 85,
+        "events": 98,
         "active_assertion_anchors": 68,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 58,
-        "tasks": 116,
+        "tasks": 128,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "4767ba56b191cae77f87d5bb45507f90ea3249ec76717935cd0f0526d8a5865c"
+      "snapshot": "4ae99bbdb9a75dcb94b6784154593aa7424d90240a5bf4358b226f631e696805"
     }
   },
   "trends": {
@@ -27567,12 +29592,13 @@
         "kind": "node",
         "id": "w-arch",
         "title": "无线网络架构",
-        "signals": 6,
-        "publishers": 4,
+        "signals": 9,
+        "publishers": 6,
         "organizations": [
           "org-1a99ed672ed4cbae",
           "org-27c348ea4f724d9a",
           "org-2976e152ef2a14ca",
+          "org-2ab6d53e717a0e0d",
           "org-335280a486601e2d",
           "org-3gpp",
           "org-aacca8bcb37aefa0",
@@ -27582,15 +29608,18 @@
           "org-ericsson",
           "org-f745a15153c4dacf"
         ],
-        "first": "2026-12-21",
+        "first": "2026-10-13",
         "last": "2026-12-24",
         "quarters": [
           0,
           0,
           0,
-          6
+          9
         ],
         "evidence_ids": [
+          "e-c596ea01893fe07357c99198",
+          "e-a8efab6ffd25211bf6079aee",
+          "e-dc29a268c7324ee8939eabde",
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-8978553a8ccbe4bd38c91713",
           "e-w-6g-ran-ericsson-20261221",
@@ -27721,48 +29750,11 @@
         "candidates": []
       },
       {
-        "kind": "entity",
-        "id": "tech-airan",
-        "title": "AI-RAN",
-        "signals": 5,
-        "publishers": 5,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-2ab6d53e717a0e0d",
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-71a87c3cd36db8d4",
-          "org-96eebba49dbbf422",
-          "org-b652e109ac0596b1",
-          "org-ericsson",
-          "org-nvidia",
-          "org-softbank"
-        ],
-        "first": "2025-10-29",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          2,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-w-air",
-          "e-acde3a753a27125fd5da21cc",
-          "e-09dca9f505e9507929cb97cd",
-          "e-dbaf909ea5fcbad7450a9d72",
-          "e-2067040fec9cdb50683e0733"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
         "kind": "node",
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
-        "signals": 4,
-        "publishers": 4,
+        "signals": 5,
+        "publishers": 5,
         "organizations": [
           "org-3b2cd13bc3dc957e",
           "org-832e91e5a273d861",
@@ -27778,11 +29770,12 @@
           1,
           0,
           0,
-          2
+          3
         ],
         "evidence_ids": [
           "e-o-cpo-nvidia-20250318",
           "e-d7ffd49f5b17128dce3445b5",
+          "e-915c151227d89adedf0d9a9b",
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b"
         ],
@@ -27794,8 +29787,8 @@
         "kind": "entity",
         "id": "tech-cpo",
         "title": "Co-Packaged Optics (CPO)",
-        "signals": 4,
-        "publishers": 4,
+        "signals": 5,
+        "publishers": 5,
         "organizations": [
           "org-3b2cd13bc3dc957e",
           "org-832e91e5a273d861",
@@ -27811,11 +29804,12 @@
           1,
           0,
           0,
-          2
+          3
         ],
         "evidence_ids": [
           "e-o-cpo-nvidia-20250318",
           "e-d7ffd49f5b17128dce3445b5",
+          "e-915c151227d89adedf0d9a9b",
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b"
         ],
@@ -27827,7 +29821,7 @@
         "kind": "node",
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 4,
+        "signals": 5,
         "publishers": 4,
         "organizations": [
           "org-1a99ed672ed4cbae",
@@ -27844,13 +29838,107 @@
           0,
           1,
           0,
-          2
+          3
         ],
         "evidence_ids": [
           "e-w-air",
           "e-09dca9f505e9507929cb97cd",
+          "e-fff172352e9764356a52954a",
           "e-dbaf909ea5fcbad7450a9d72",
           "e-2067040fec9cdb50683e0733"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-523964194daadaf3",
+        "title": "Direct-to-device satellite connectivity",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-aacca8bcb37aefa0",
+          "org-d78c885f62110165",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-10-06",
+        "last": "2026-12-21",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-cce08ead73a5c8ed2839002b",
+          "e-a8efab6ffd25211bf6079aee",
+          "e-dc29a268c7324ee8939eabde",
+          "e-8978553a8ccbe4bd38c91713"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 5,
+        "publishers": 4,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-1dfa569964c0647af3779200",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-silicon-photonics",
+        "title": "Silicon Photonics",
+        "signals": 5,
+        "publishers": 5,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-e972546000b214f3",
+          "org-ef05ef74122c50e1",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-362826c558e046ae7a7c5388",
+          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -27886,15 +29974,13 @@
         "candidates": []
       },
       {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
+        "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
         "signals": 4,
         "publishers": 3,
         "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-738e22f0acab814c",
-          "org-ericsson"
+          "org-738e22f0acab814c"
         ],
         "first": "2026-02-23",
         "last": "2026-12-24",
@@ -27906,41 +29992,9 @@
         ],
         "evidence_ids": [
           "e-5de8a6bf156e00477e08eb74",
-          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-1dfa569964c0647af3779200",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-silicon-photonics",
-        "title": "Silicon Photonics",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-e972546000b214f3",
-          "org-ef05ef74122c50e1",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          1,
-          1,
-          1
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -27968,6 +30022,34 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-6f41ae374e276746",
+          "org-b9a87b6de6ee1b7f",
+          "org-dfea28ea0ac3566c"
+        ],
+        "first": "2025-04-08",
+        "last": "2026-12-01",
+        "quarters": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-8bff4427c697046b8f0d201b",
+          "e-0f1b24afbbae4bd95e5fc1a3",
+          "e-1c1705d32c94bf85bdbec373"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -28004,6 +30086,30 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [],
+        "first": "2026-11-03",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-6a72acb5c44da8692e9cf625"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-kvdn",
         "title": "KV Distribution Network",
@@ -28025,6 +30131,33 @@
           "e-n-patent",
           "e-9a5685a750a3733ac422f1a5",
           "e-e18fd34e3b49d769b93a2363"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "signals": 3,
+        "publishers": 2,
+        "organizations": [
+          "org-59564408be4194dd",
+          "org-bb34f29d3f439433"
+        ],
+        "first": "2026-07-22",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-f99137abcc898b894d4d0e46"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -28059,32 +30192,6 @@
         "candidates": [
           "trends/candidates/2026-12-25-dci-mofn.json"
         ]
-      },
-      {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 3,
-        "publishers": 2,
-        "organizations": [
-          "org-738e22f0acab814c"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
       }
     ],
     "legacy_directions": [
@@ -28141,7 +30248,7 @@
       {
         "id": "n-scaleup",
         "title": "Scale-up / 超节点互联",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "n-test",
@@ -28176,7 +30283,7 @@
       {
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
-        "signals": 4
+        "signals": 5
       },
       {
         "id": "o-dci",
@@ -28211,7 +30318,7 @@
       {
         "id": "o-ocs",
         "title": "光路交换与 AI 集群",
-        "signals": 0
+        "signals": 1
       },
       {
         "id": "o-physics",
@@ -28226,7 +30333,7 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 4
+        "signals": 5
       },
       {
         "id": "w-core",
@@ -28256,7 +30363,7 @@
       {
         "id": "w-spectrum",
         "title": "频谱与新频段",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "w-test",

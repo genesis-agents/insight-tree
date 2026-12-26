@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "issue": 203,
+  "base_sha": "c09e94269acdb9d94bd5e20c986c87a9e6058a89",
+  "agent": "claude-market-signals",
+  "accepted_count": 13,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-1c1705d32c94bf85bdbec373",
+      "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-b9a87b6de6ee1b7f",
+        "tech-ualink"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-962cbf119bca6d05f82e5942",
+      "event_key": "marvell-lumentum-combination-announced-20261102",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-b9a87b6de6ee1b7f"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-915c151227d89adedf0d9a9b",
+      "event_key": "lumentum-fy27-q1-npo-cpo-win-ocs-20261102",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-e854e30e4ae76d51d9ef653b",
+          "title": "Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性",
+          "score": 0.446,
+          "title_similarity": 0.127,
+          "shared_entities": [
+            "tech-6eeb227b3937488f",
+            "tech-cpo"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "coherent-npo-architecture-position-20261222"
+        },
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.353,
+          "title_similarity": 0.19,
+          "shared_entities": [
+            "tech-cpo"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        }
+      ],
+      "resolved_entities": [
+        "tech-6eeb227b3937488f",
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-362826c558e046ae7a7c5388",
+      "event_key": "ipronics-one-oasis-networks-portugal-deployment-202611",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-silicon-photonics"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-a8efab6ffd25211bf6079aee",
+      "event_key": "ast-spacemobile-q3-2026-results-20261109",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-8978553a8ccbe4bd38c91713",
+          "title": "AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴",
+          "score": 0.454,
+          "title_similarity": 0.329,
+          "shared_entities": [
+            "org-d78c885f62110165",
+            "tech-523964194daadaf3"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "att-tmobile-verizon-jv-ast-spacemobile-d2d-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "org-d78c885f62110165",
+        "tech-523964194daadaf3"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-dc29a268c7324ee8939eabde",
+      "event_key": "rocket-lab-completes-iridium-acquisition-20261217",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-523964194daadaf3"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 6,
+      "candidate_id": "e-c596ea01893fe07357c99198",
+      "event_key": "nokia-enterprise-campus-edge-sale-aurelius-20261013",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-42ad5697a6e501960ecf7d7a",
+          "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+          "score": 0.36,
+          "title_similarity": 0.148,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nokia-application-optimized-optical-portfolio-20260316"
+        }
+      ],
+      "resolved_entities": [
+        "org-2ab6d53e717a0e0d"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 7,
+      "candidate_id": "e-fff172352e9764356a52954a",
+      "event_key": "softbank-nokia-ai-ran-commercial-network-trial-2027-20261020",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "score": 0.668,
+          "title_similarity": 0.586,
+          "shared_entities": [
+            "org-nvidia",
+            "org-softbank",
+            "product-7aafe6db14783285",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029"
+        },
+        {
+          "id": "e-dbaf909ea5fcbad7450a9d72",
+          "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+          "score": 0.536,
+          "title_similarity": 0.349,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d",
+            "org-nvidia",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203"
+        },
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.386,
+          "title_similarity": 0.37,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        }
+      ],
+      "resolved_entities": [
+        "org-2ab6d53e717a0e0d",
+        "org-nvidia",
+        "org-softbank",
+        "product-7aafe6db14783285",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 7,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 8,
+      "candidate_id": "e-cce08ead73a5c8ed2839002b",
+      "event_key": "fcc-da-26-1078-spacex-d2d-constellation-20261006",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-523964194daadaf3"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 9,
+      "candidate_id": "e-8f518bb6e4183958096d6c86",
+      "event_key": "crowdstrike-to-acquire-zscaler-20261123",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 10,
+      "candidate_id": "e-7c64d7d26390da4bff724495",
+      "event_key": "crowdstrike-to-acquire-dreadnode-20261103",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "standard-4e9d1c3edd7305ea"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 11,
+      "candidate_id": "e-2a83a69dd980f1033c0dc40d",
+      "event_key": "f5-to-acquire-zenity-20261203",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 12,
+      "candidate_id": "e-1dfa569964c0647af3779200",
+      "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.454,
+          "title_similarity": 0.098,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
