@@ -1,7 +1,7 @@
 ---
 event_key: "astera-orion-compute-agnostic-rack-20261012"
 title: "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构"
-parent: "n-scaleup"
+parent: "n-scaleup-eth"
 source_url: "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale"
 event_date: "2026-10-12"
 summary: "Orion 参考设计可选择不同 GPU/CPU，基于开放标准的 scale-up fabric 设计每pod最多连接160加速器，配套 COSMOS 管理与遥测。"

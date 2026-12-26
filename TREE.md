@@ -45,11 +45,12 @@
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
         - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
-          - [Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性](nodes/e-e854e30e4ae76d51d9ef653b.md) · 已核实
+          - [纵向扩展 NPO/CPO 在 2027 年底前进入量产出货](nodes/o-cpo-volume.md) · 待核实
+            - [Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性](nodes/e-e854e30e4ae76d51d9ef653b.md) · 已核实
+            - [Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入](nodes/e-915c151227d89adedf0d9a9b.md) · 已核实
+            - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
           - [Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s](nodes/e-d7ffd49f5b17128dce3445b5.md) · 已核实
-          - [Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入](nodes/e-915c151227d89adedf0d9a9b.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
-          - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
@@ -62,13 +63,17 @@
           - [iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署](nodes/e-362826c558e046ae7a7c5388.md) · 已核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
-          - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
-          - [Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络](nodes/e-4ada081877438011cdbc4ee5.md) · 已核实
-          - [Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离](nodes/e-a98e5b510cb88f397b3170cb.md) · 已核实
-          - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
-          - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
-          - [Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场](nodes/e-eb369291255846a7f4ca1681.md) · 已核实
-          - [Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交](nodes/e-21aa1cbcea3487ebf8063488.md) · 已核实
+          - [AI 园区驱动北美新建长途光纤路由，而非扩容旧路由](nodes/o-dci-longhaul.md) · 待核实
+            - [Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场](nodes/e-eb369291255846a7f4ca1681.md) · 已核实
+          - [DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合](nodes/o-dci-lean.md) · 待核实
+            - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
+            - [Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络](nodes/e-4ada081877438011cdbc4ee5.md) · 已核实
+          - [北美运营商从卖暗纤转向交付托管专用光网络 MOFN](nodes/o-dci-mofn.md) · 待核实
+            - [Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离](nodes/e-a98e5b510cb88f397b3170cb.md) · 已核实
+            - [Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交](nodes/e-21aa1cbcea3487ebf8063488.md) · 已核实
+          - [新建 AI DCI 线路以 C+L 与 1.2T 单波为基线](nodes/o-dci-100t.md) · 待核实
+            - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
+            - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
@@ -104,12 +109,13 @@
           - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
+          - [AI-RAN 规模商用由 CPU 原生路线先实现](nodes/w-ai-ran-cpu.md) · 待核实
+            - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
+            - [SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS](nodes/e-fff172352e9764356a52954a.md) · 已核实
+            - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
-          - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
-          - [SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS](nodes/e-fff172352e9764356a52954a.md) · 已核实
-          - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期](nodes/e-a8efab6ffd25211bf6079aee.md) · 已核实
@@ -135,9 +141,10 @@
           - [IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层](nodes/e-9435a4fd45d1b8afd6a14acf.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
-          - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实
-          - [Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网](nodes/e-1c1705d32c94bf85bdbec373.md) · 已核实
-          - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
+          - [纵向扩展交换以以太网为主，专用 UALink 交换难量产](nodes/n-scaleup-eth.md) · 待核实
+            - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实
+            - [Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网](nodes/e-1c1705d32c94bf85bdbec373.md) · 已核实
+            - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
           - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
         - [AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通](nodes/e-82c1c76b43e420446caa5a47.md) · 已核实
