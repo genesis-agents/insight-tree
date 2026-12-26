@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 0,
+    "requests": 12,
     "cap": 171,
-    "cursor": "3gpp.org"
+    "cursor": "acm.org"
   },
   "day": {
     "date": "2026-12-25",
@@ -301,12 +301,40 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "3gpp.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "abb.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "acacia-inc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "accelink.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      }
+    },
     "slots": [
       "manual"
     ],
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:07:08.761161Z"
+  "updated_at": "2026-12-26T01:08:09.131470Z"
 }
