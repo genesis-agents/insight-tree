@@ -149,9 +149,10 @@ def validate_hype_addendum(report,add,base_sha,path):
     require(exact_date(add['review_date'])>=exact_date(report['review_date']),'Addendum cannot predate its report')
     text_field(add,'method')
     items=add['items'];require(isinstance(items,list) and items,'Expectation addendum must place at least one item')
-    seen=set()
+    seen=set();shorts=set()
     for it in items:
-        require(isinstance(it,dict) and set(it)==HYPE_ITEM and it['section'] in SECTIONS,'Invalid expectation addendum item')
+        require(isinstance(it,dict) and set(it) in (HYPE_ITEM,HYPE_ITEM|{'short'}) and it['section'] in SECTIONS,'Invalid expectation addendum item')
+        if 'short' in it:validate_short(it['short'],it['title'],shorts)
         rows=report[it['section']];idx=it['index']
         require(isinstance(idx,int) and 0<=idx<len(rows) and rows[idx]['title']==it['title'],'Addendum item must match a report item exactly')
         require((it['section'],idx) not in seen,'Duplicate addendum item');seen.add((it['section'],idx))

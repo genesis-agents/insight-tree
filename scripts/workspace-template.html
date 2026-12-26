@@ -911,11 +911,13 @@ function curvePanel([name,desc,tone,phases,ts,f],rows,num){
  const by=new Map();for(const [x,s] of placed){const p=phases.indexOf(s.phase);if(!by.has(p))by.set(p,[]);by.get(p).push([x,s])}
  const marks=[];for(const [p,items] of by){const a=edge(p),b=edge(p+1);items.forEach(([x,s],k)=>{const t=a+(b-a)*(k+1)/(items.length+1);marks.push({x,s,t,cx:X(t),cy:Y(f(t)),rise:f(Math.min(1,t+.02))>=f(t)})})}
  marks.sort((m,n)=>m.cx-n.cx);
- const boxes=[],hit=(b)=>boxes.some(o=>b.x1<o.x2+6&&o.x1<b.x2+6&&b.y1<o.y2+2&&o.y1<b.y2+2);
- const labels=marks.map(m=>{const n=num.get(m.x.t),label=n+'  '+shortTitle(m.x.t),w=textWidth(label,FS);
-  let right=m.cx+10+w<=W-Rr,x1=right?m.cx+10:m.cx-10-w,dir=m.rise?1:-1,base=m.rise?m.cy+FS+6:m.cy-8,b;
-  for(let k=0;k<24;k++){const y=base+dir*k*(FS+5);b={x1,x2:x1+w,y1:y-FS,y2:y+3,y};if(b.y1<T||b.y2>H-B){dir=-dir;base=m.rise?m.cy-8:m.cy+FS+6;continue}if(!hit(b))break}
-  boxes.push(b);return {m,n,label,b,right}});
+ // Label placement: nearest free slot (right or left of the dot, stepping up/down) that overlaps no other label, no dot and no part of the curve.
+ const cps=[];for(let k=0;k<=240;k++){const t=k/240;cps.push([X(t),Y(f(t))])}
+ const boxes=[],cost=b=>(b.x1>=L+4&&b.x2<=W-Rr&&b.y1>=T&&b.y2<=H-B-4?0:1e6)+1e3*boxes.filter(o=>b.x1<o.x2+6&&o.x1<b.x2+6&&b.y1<o.y2+3&&o.y1<b.y2+3).length+100*marks.filter(o=>o.cx>b.x1-6&&o.cx<b.x2+6&&o.cy>b.y1-6&&o.cy<b.y2+6).length+cps.filter(([x,y])=>x>b.x1-3&&x<b.x2+3&&y>b.y1-3&&y<b.y2+3).length;
+ const labels=marks.map(m=>{const n=num.get(m.x.t),label=n+'  '+shortTitle(m.x.t),w=textWidth(label,FS),slots=[];
+  for(let k=0;k<=40;k++)for(const dy of k?[k,-k]:[0])for(const right of m.rise?[true,false]:[false,true]){const y=m.cy+FS/2+dy*(FS/2+2),x1=right?m.cx+10:m.cx-10-w;slots.push({x1,x2:x1+w,y1:y-FS,y2:y+3,y,right})}
+  let b=slots[0],best=Infinity;for(const c of slots){const v=cost(c);if(v<best){best=v;b=c;if(!v)break}}
+  boxes.push(b);return {m,n,label,b,right:b.right}});
  const divs=phases.slice(1).map((_,i)=>'<line class="sc-div" x1="'+X(edge(i+1)).toFixed(1)+'" x2="'+X(edge(i+1)).toFixed(1)+'" y1="'+T+'" y2="'+(H-B)+'"/>').join('');
  const axis='<line class="sc-axis" x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+(H-B)+'"/><line class="sc-axis" x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-Rr)+'" y2="'+(H-B)+'" marker-end="url(#scArrow)"/><text class="sc-axt" transform="translate('+(L-14)+','+((T+H-B)/2)+') rotate(-90)" text-anchor="middle">'+(tone==='risk'?'预期':tone==='ok'?'落地程度':'成熟度')+'</text><text class="sc-axt" x="'+(W-Rr)+'" y="'+(H-B+36)+'" text-anchor="end">时间</text>';
  const ph=phases.map((p,i)=>'<text class="sc-phase'+(by.has(i)?' on':'')+'" x="'+X((edge(i)+edge(i+1))/2).toFixed(1)+'" y="'+(H-B+20)+'" text-anchor="middle">'+esc(p)+'</text>').join('');

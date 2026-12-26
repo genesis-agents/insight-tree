@@ -145,6 +145,10 @@ class HypeAddendumTests(unittest.TestCase):
         self.add={'version':1,'agent':'periodic-synthesis','report':PATH,'review_date':'2026-12-28','base_sha':'base','method':'Placed from launch density',
                   'items':[{'section':'key_trends','index':0,'title':'Research judgment',
                             'stage':{'curve':'市场预期','phase':'期望升温','previous':'','basis':'Two vendors launched products','evidence_ids':['e-1','e-2']}}]}
+    def test_optional_short(self):
+        a=deepcopy(self.add);a['items'][0]['short']='Launch wave';self.assertEqual(validate_hype_addendum(self.report,a,'base',self.path),1)
+        a['items'][0]['short']='x'*30
+        with self.assertRaises(ValueError):validate_hype_addendum(self.report,a,'base',self.path)
     def test_valid_any_version(self):
         self.assertEqual(validate_hype_addendum(self.report,self.add,'base',self.path),1)
         v3=deepcopy(REPORT);self.assertEqual(validate_hype_addendum(v3,self.add,'base',self.path),1)
