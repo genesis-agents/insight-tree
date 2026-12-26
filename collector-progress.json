@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "acm.org"
+    "cursor": "amplitechgroup.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -349,6 +349,36 @@
         "status": "blocked",
         "reason": "content HTTP 403",
         "requests": 3
+      },
+      "ai-ran.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -371,5 +401,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:53:25.908122Z"
+  "updated_at": "2026-12-26T16:54:19.068836Z"
 }

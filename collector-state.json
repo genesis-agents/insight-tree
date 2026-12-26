@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "acm.org"
+    "cursor": "amplitechgroup.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -349,6 +349,36 @@
         "status": "blocked",
         "reason": "content HTTP 403",
         "requests": 3
+      },
+      "ai-ran.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -516,7 +546,7 @@
       "route_url": "https://www.akamai.com/",
       "preferred_url": "https://www.akamai.com/",
       "route_kind": "page",
-      "digest": "da803d024e22792b3127ba786896f6068d51a052d8ae3e139b2812cf7c83f9b2",
+      "digest": "32eb43438aef594e27e0c8d4f38221c86bbc1b5f7a88d1c5aed6df3b1650c3a0",
       "etag": null,
       "modified": null,
       "seen": [
@@ -606,7 +636,7 @@
       "route_url": "https://aligneddc.com/",
       "preferred_url": "https://aligneddc.com/",
       "route_kind": "page",
-      "digest": "8162ca6793745be431c7d4eedf2566831ab7c29b9020404ee059c52f15fe42cd",
+      "digest": "a887b6d7949e8e18a186b15ed9c1f46f71b79b4a6f63aac04d445dab234a6c0f",
       "etag": null,
       "modified": null,
       "seen": [
@@ -654,15 +684,102 @@
       ]
     },
     "amd.com": {
-      "preferred_url": "https://www.amd.com/en.html"
+      "preferred_url": "https://www.amd.com/en.html",
+      "route_url": "https://www.amd.com/en.html",
+      "route_kind": "page",
+      "digest": "1c933617991362b8972b49686a7165d2bf8838a421759f1bee791321dffdfad9",
+      "etag": null,
+      "modified": "Sat, 26 Dec 2026 10:58:31 GMT",
+      "seen": [
+        "160d5c372b76b0ffeca2cc1f6a752e86a615803000637467a4d84c7c2c307724",
+        "e7c4af095482faf699070dce86dd8ce846622026988725914cdf1982f0f07060",
+        "8140a278ef17b872b99722df3138d8c0b3d4be7ce6e0510733d5f5603dc5d14a",
+        "26de465809f08818c6747155ecbbad15b8bebe166752d111de210afbb7295bd4",
+        "38aa35257def66299030a4c554950d1698cfc485df3c77359859738a5cfa8154",
+        "3db92cfecbf5f72fe4ee9432a206222d24d9f6f66e33f328e0dc75a773e6b1a6",
+        "930a11a13a0eaaf377914e08593dc4334b971910c7b83a861f44fa4e2da1618d",
+        "4655b4c08230c33ea3cf9d4bf42af4554bb3f309c72e571ec5412da94c714682",
+        "5270c1ef1ea9adaebd25d34e5d8e1e6468f9b58101ccdf1da1c4f730278840b8",
+        "97c5d44cb7f3d16a995aebb51dba1c6a3f2e2c6aca268532540fac483e324a11",
+        "b6603c4221aab75cec0c8b7a119440c03560af88be12cd832828818a2c6cac39",
+        "27c7b9f883229ba47fd8d71864908b8b030e3a5f7423b7190ed0769f1b0efc30",
+        "8d902b038fba395fd37d5a92f58ae097ef66412cacd3a54346584bebab855637",
+        "ddd043685b1abc61a578f0c05dec12baf012bbf058bd4a99b5f6e142296cd340",
+        "ec6c4fb0a9c2b1e606a01cc7c3eb3592d3c131c99da2cb98fd5aa1d26c13ed2c",
+        "5f4cdda508f8d29fa8227c1e205427bd2d025dac3701f676c4d7f1b6e4c09884",
+        "2ff175cc0838d6be7b051f84438472062d3b1f91ab5a43f38fd50fd0f59e9f91",
+        "a4eddbf3f4d4c80f5a59b38c27c0947d6b8cd027e2e6b0f489ad974d561412bf",
+        "ccc6a613e1c54170ead5a31bc475454afb5597503b6a879b6f672a1dfa498912",
+        "2da368b57dae88cb20dfce7ff2c91d741409c831d02060cb310a4afd66d27daf",
+        "f0cad48a87fcc5b5cf8d9e30ecb29da8bf377da8691092c63f81f3a8fb8001cc",
+        "657cde44bd6e13014fecc52cea3f1c062fdef65d64a9ad689b9bb27a730bb2a8",
+        "ed825ca5bb6a2169e5dc10d0a5265eb512aed9614808b81457945bc6b69f90d0",
+        "7b6b633b78da5dd829c13cb6fa642309b88d25c489d1a171b30f413880e44d5b",
+        "9d19378abbc7cb08a6859866ebeadde8a29ee44d892e7065e684c8baac782bce",
+        "3a6bd810596443b0cdc16001f66a0e725eb66b511283c5f779c521ebab1c158b",
+        "75c5adb33243ca2f995451bda05e24b42c5725a00f05bb004c914e72bc00b2cc",
+        "393812ca14922bb380ccd8be2edbce85033d87f84a381896697dcfe636d43451",
+        "eb5e67cc24c477e936152a5d0e94e73c9c5dc396c384001810e1d3d35b382eb7",
+        "342e725c71a004c8995b83be01508ad86ce7956098c9a4e993bc765be298a6db",
+        "2c1b34fc5ead3f73adecc20c7b5e16a9a6b118c82a2fffb25fa2a13c75a7f13b",
+        "718c635c3de676cf9bc1d775bb095ee750b1825b15ba601dfd9b44557bcd3301",
+        "468bb21d912c91449c6209819dee127105457ce66853399e3a42f1382300020a",
+        "2073475713ec556d688a7b1828a05b1d347cb1b405d0aa0e11c563ee36f0fd3d",
+        "22606563fea20860eb9a4d2436dd793453f115b531f19bfefb3f4c3c53119f73",
+        "3f65bd190818e3ccea889981fd867d3301db78c81107cfc0452f38e9014a4051",
+        "8c47447afb83a910e969067fce4cb647ad2960e7f082c03e1400c46ecc9db967",
+        "7353530316c6a6c9afc6e9eb0d859d63913ee13afbc48581ecccb67f34afd827",
+        "762705b083be29faca0fb5b0f6255f0340e4e408a239b06928c12ecb9a95fc17",
+        "65ab4956f13459093fc8c09dbe71c35cd1908baef2c2f02755a53dc39926586a",
+        "85a7fd9b85003a55710110761556eaa84759845296e1e659eb9103db8c5a867e",
+        "0412d0b58d653413ca95fe88dc5b2cc1ac4bd0ab612a80a241a1ec4f11e0639a",
+        "506d8b2548f0888a3fa8ad70c5eca5ae1c0ca1381b0bf1ba7f14f467806e98f3",
+        "d9d9d75f638da87533e1e8571563db870f9abae65d7e5ba29fcf89b2a95b206b",
+        "67cdfe923ceb1eccd2c0275f959790c32424acdc6881fa2c74f36ff183823950",
+        "5ff10b02638d162c8b298b9e9642d041847ced2246091b2c5adfacc83eefc495",
+        "4ae144bb3e756088b0e297d0c7dd19ab6c9476e0ba3b2aebc3bb757657c680f2",
+        "837d65b2d54a9ab79f4daba208b053036e27bf160585260ea7be0d62a15f2cc0",
+        "dd630e84dd24dff4dfe0c32a45056dec9be722a9d503e7fae95aac8e53c96af7",
+        "69a8e881a7785fefad0887b4e7d544a7d5d90b4862a0a4603cc08d95ea9504ab",
+        "29270490006c2c03249ccc5cb8b6d1d80d83dd370cfad7c996dd332d7f9266b7",
+        "d53a2463b9e95d1286e49fbde4ad23dbcd8a736572bc60f17520a76f11d74942",
+        "9fc9ee4936a471364dc7a5816b8dce63f1e848461e9bb45a25ed90c6becbc283",
+        "ce3410f6994bf3c8c5e1ab03e4571dd2dd990cf14cb5206629d53e3498d274e1",
+        "7170a3a981599305dd7214f9ac8ea6ab3791bf91cf867d169ff354abf9a8aeeb",
+        "02cce3cfc6239b1ff4e513b5cab52dceb98e70dc9008655e3a2ed17a316d7161",
+        "3cae5b43f6e6e9da2552dc8226453c768f9580d6fe9984b4212088ab4d3e6592",
+        "faef5ec338de1a3b1b215952cdeb5959eb9fca80db35994457d3351e5004fb21",
+        "c2c0135e53f0a37ec252b0c646ede8fcd4dafa9f0642d2f0a5da17c82d8c34d8",
+        "e19de5a3f05e96e6a838e8d2d3482f5253acb43f9b702a43816983c15ac5ec75",
+        "f7800654eba4656630d407db870e2ef840475df6a078b176b15293ad5027128e",
+        "0d07cb982567ca677c86027b936f400449cdf48750a330093103b6f4a46a1e93",
+        "2990e8a8e633bad6974e2217b869e32ec4734009241974cf14f14e8e81acf7e6",
+        "0d473c7ff82290bd1e031b7281d9239e8d0815a386b5b1198ace1c19e9b26be7",
+        "a122d842e4cc254f9b68847849dcbc895297603c2550a09c7e31fff6bb5563f0",
+        "98b186b4064080f31d59b18091b36a7a74d0ff477fd17723f6f3fda1dfe1606b",
+        "d6516056b8fe2bd5430348255e7cc3cbf845575cea77a84be16ddf4c8050eb41",
+        "e10bf179583f6910d33233a142a03a70e5fb45b8a10ceeebed6eb1eab956efb1",
+        "51f73eeda76b37808a693641095e22bb8a7192ee117109e624e9df4d59ebe1fc",
+        "912067d000ef7013ac3f1fe168dc2aae990de6ef431484ecb8c5b8104f9ef073",
+        "c7f5c44e4122471291367b3b9801b0349a00301d2420f19c5b2bfa266557b4a6",
+        "bfb0ffd817e31c4c5746bb509cc153ebae1f56ba0bf9ab4ba6cb977b69d9c650",
+        "5ab059c93f6134baebf3f01148dfdd1b2481b7aaa23e635c8a423ed5f6e03545",
+        "03329079af1652c6d5aca32bdcf1ee0665e270d4797c304362cba74822f51176",
+        "2a106e7344dfefa5fcb04f1c0d5a5acd0126784a647d6e18d98a248470661348",
+        "d3724a3ec251edeb952f4e58cb65b8eddb08a1c810c15435145195a4652d1b68",
+        "af7fff2beda328e4a00a650203ec563780d4a13fdd2f69e9a8758524b60dff18",
+        "8c429a05dddb67adf644a747279f9788662ea87f21f9efc763b7d9ff46e50bfd",
+        "c2965e83f7a9af0c7ab689f094c333ce00c87b5af7e6c4fc48c0ce728f2a067e",
+        "ebe283520bcc3e5420a1e84f755a706be69c80267a7a45e6c48ad53e4cde1916"
+      ]
     },
     "amplitechgroup.com": {
-      "route_url": "https://www.amplitechgroup.com/",
+      "route_url": "https://www.amplitechgroup.com/comments/feed/",
       "preferred_url": "https://www.amplitechgroup.com/comments/feed/",
-      "route_kind": "page",
-      "digest": "a3f67e4843358756ae151f2c7f94d5acc62cc05e93b4f6b9d5f7aae6845d90f8",
+      "route_kind": "feed",
+      "digest": "30c05e96e4e4511624713f3f2dc0a9cc6d3cc34f056171f13e21801e784c5a68",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 15:19:54 GMT",
+      "modified": "Fri, 18 Dec 2026 20:35:14 GMT",
       "seen": [
         "58addcb0a553a3d041ab3cc77c6f22862f1b7bcdb99e348ce999df0573b39223",
         "9065089d508d69adca8a2d3ce8656f904cb58cbfab27b46c55bac59c11b5a9bb",
@@ -2482,5 +2599,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:53:25.908122Z"
+  "updated_at": "2026-12-26T16:54:19.068836Z"
 }
