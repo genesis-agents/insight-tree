@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 81,
+    "requests": 94,
     "cap": 171,
-    "cursor": "carrier.com"
+    "cursor": "cisco.com"
   },
   "day": {
     "date": "2026-12-25",
@@ -496,6 +496,35 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 3
+      },
+      "caterpillar.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "ciena.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "cisco.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -504,5 +533,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:14:15.653093Z"
+  "updated_at": "2026-12-26T01:15:23.819892Z"
 }
