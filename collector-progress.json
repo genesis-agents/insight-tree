@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 64,
+    "requests": 74,
     "cap": 171,
-    "cursor": "canada.ca"
+    "cursor": "chipsandcheese.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -520,6 +520,36 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "carrier.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "chipsandcheese.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -542,5 +572,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:58:18.808006Z"
+  "updated_at": "2026-12-26T16:59:10.840649Z"
 }
