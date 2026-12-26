@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 38,
+    "requests": 47,
     "cap": 171,
-    "cursor": "asplos-conference.org"
+    "cursor": "aureon.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -434,6 +434,35 @@
         "status": "blocked",
         "reason": "robots HTTP 415",
         "requests": 1
+      },
+      "ast-science.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "asteralabs.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "atis.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "att.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aureon.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -456,5 +485,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:55:54.311304Z"
+  "updated_at": "2026-12-26T16:56:50.973359Z"
 }
