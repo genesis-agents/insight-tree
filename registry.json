@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 189,
+    "canonical_entity_count": 197,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -2847,6 +2847,135 @@
           "node_id": "e-4f483ac1f20633d8ac54019e",
           "mention": "VECD-MoE",
           "source_url": "https://arxiv.org/abs/2612.40254"
+        }
+      ]
+    },
+    {
+      "id": "project-2461b1ec0b8574dc",
+      "name": "NumericBridge",
+      "type": "project",
+      "aliases": [
+        "NumericBridge"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d90644965dde0f44e3f77d25",
+          "mention": "NumericBridge",
+          "source_url": "https://arxiv.org/abs/2612.41334"
+        }
+      ]
+    },
+    {
+      "id": "concept-fc7de74689aef1a3",
+      "name": "跨硬件数值差异",
+      "type": "concept",
+      "aliases": [
+        "跨硬件数值差异",
+        "数值差异",
+        "numerical discrepancies"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d90644965dde0f44e3f77d25",
+          "mention": "数值差异",
+          "source_url": "https://arxiv.org/abs/2612.41334"
+        }
+      ]
+    },
+    {
+      "id": "org-b81c8201acfc7639",
+      "name": "Huawei",
+      "type": "organization",
+      "aliases": [
+        "Huawei"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6900552ab1e1bb3e5d9df263",
+          "mention": "Huawei",
+          "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year"
+        },
+        {
+          "node_id": "e-5a6e57f50f0a04b7f813da1d",
+          "mention": "Huawei",
+          "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+        }
+      ]
+    },
+    {
+      "id": "org-e8d21ba25e3fae48",
+      "name": "Zain Bahrain",
+      "type": "organization",
+      "aliases": [
+        "Zain Bahrain"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6900552ab1e1bb3e5d9df263",
+          "mention": "Zain Bahrain",
+          "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year"
+        }
+      ]
+    },
+    {
+      "id": "org-2976e152ef2a14ca",
+      "name": "Zong",
+      "type": "organization",
+      "aliases": [
+        "Zong"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5a6e57f50f0a04b7f813da1d",
+          "mention": "Zong",
+          "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+        }
+      ]
+    },
+    {
+      "id": "tech-e0566dba3500003c",
+      "name": "Huawei LampSite",
+      "type": "technology",
+      "aliases": [
+        "Huawei LampSite",
+        "LampSite"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5a6e57f50f0a04b7f813da1d",
+          "mention": "LampSite",
+          "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g"
+        }
+      ]
+    },
+    {
+      "id": "tech-919975ec4001295d",
+      "name": "ML-DSA",
+      "type": "technology",
+      "aliases": [
+        "ML-DSA",
+        "ML-DSA-65"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b343e94deb09ffab4bc23eb",
+          "mention": "ML-DSA-65",
+          "source_url": "https://arxiv.org/abs/2612.41225"
+        }
+      ]
+    },
+    {
+      "id": "standard-ba13f10ffb4c9980",
+      "name": "FIPS 204",
+      "type": "standard",
+      "aliases": [
+        "FIPS 204"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b343e94deb09ffab4bc23eb",
+          "mention": "FIPS 204",
+          "source_url": "https://arxiv.org/abs/2612.41225"
         }
       ]
     }
@@ -6532,7 +6661,32 @@
         "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
       },
       "path": "nodes/e-5a6e57f50f0a04b7f813da1d.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-2976e152ef2a14ca",
+          "name": "Zong",
+          "type": "organization",
+          "matched_aliases": [
+            "Zong"
+          ]
+        },
+        {
+          "id": "org-b81c8201acfc7639",
+          "name": "Huawei",
+          "type": "organization",
+          "matched_aliases": [
+            "Huawei"
+          ]
+        },
+        {
+          "id": "tech-e0566dba3500003c",
+          "name": "Huawei LampSite",
+          "type": "technology",
+          "matched_aliases": [
+            "LampSite"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -6993,6 +7147,22 @@
       },
       "path": "nodes/e-6900552ab1e1bb3e5d9df263.md",
       "resolved_entities": [
+        {
+          "id": "org-b81c8201acfc7639",
+          "name": "Huawei",
+          "type": "organization",
+          "matched_aliases": [
+            "Huawei"
+          ]
+        },
+        {
+          "id": "org-e8d21ba25e3fae48",
+          "name": "Zain Bahrain",
+          "type": "organization",
+          "matched_aliases": [
+            "Zain Bahrain"
+          ]
+        },
         {
           "id": "tech-6ae6315ef818c054",
           "name": "Massive MIMO",
@@ -8182,6 +8352,14 @@
       "path": "nodes/e-8b343e94deb09ffab4bc23eb.md",
       "resolved_entities": [
         {
+          "id": "standard-ba13f10ffb4c9980",
+          "name": "FIPS 204",
+          "type": "standard",
+          "matched_aliases": [
+            "FIPS 204"
+          ]
+        },
+        {
           "id": "tech-16e7fcb5f951c374",
           "name": "ML-KEM",
           "type": "technology",
@@ -8196,6 +8374,15 @@
           "matched_aliases": [
             "后量子密码",
             "PQC"
+          ]
+        },
+        {
+          "id": "tech-919975ec4001295d",
+          "name": "ML-DSA",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-DSA-65",
+            "ML-DSA"
           ]
         },
         {
@@ -11770,7 +11957,24 @@
         "base_sha": "d96ff9450298c7a5784dcb47c93e700472ed0529"
       },
       "path": "nodes/e-d90644965dde0f44e3f77d25.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-fc7de74689aef1a3",
+          "name": "跨硬件数值差异",
+          "type": "concept",
+          "matched_aliases": [
+            "数值差异"
+          ]
+        },
+        {
+          "id": "project-2461b1ec0b8574dc",
+          "name": "NumericBridge",
+          "type": "project",
+          "matched_aliases": [
+            "NumericBridge"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -19863,7 +20067,7 @@
         "legacy_unreviewed": 23,
         "pending": 49,
         "closed": 13,
-        "entity_candidates": 28,
+        "entity_candidates": 19,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -20483,46 +20687,7 @@
         {
           "id": "e-5a6e57f50f0a04b7f813da1d",
           "state": "pending",
-          "entities": [
-            {
-              "key": "huawei",
-              "mention": "Huawei",
-              "verification": "华为官网新闻稿明确华为为 LampSite 数字室内系统的提供方与合作交付方。",
-              "candidate": {
-                "name": "Huawei",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "zong",
-              "mention": "Zong",
-              "verification": "原文明确 Zong 为巴基斯坦运营商、中国移动子公司与该室内网络的运营业主。",
-              "candidate": {
-                "name": "Zong",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "lampsite",
-              "mention": "LampSite",
-              "verification": "原文明确 LampSite 为华为三频集成 pRRU 数字室内系统，本次在机场商用部署。",
-              "candidate": {
-                "name": "Huawei LampSite",
-                "type": "technology",
-                "aliases": [
-                  "LampSite"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "zong",
@@ -20538,9 +20703,9 @@
                 "source_locator": "华为新闻稿技术方案段",
                 "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-2976e152ef2a14ca",
+              "object_id": "tech-e0566dba3500003c"
             }
           ],
           "trend_candidates": [],
@@ -20592,32 +20757,7 @@
         {
           "id": "e-6900552ab1e1bb3e5d9df263",
           "state": "pending",
-          "entities": [
-            {
-              "key": "huawei",
-              "mention": "Huawei",
-              "verification": "华为官网新闻稿明确华为为框架签署方与整网替换升级的设备与服务提供方。",
-              "candidate": {
-                "name": "Huawei",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "zain",
-              "mention": "Zain Bahrain",
-              "verification": "原文明确 Zain Bahrain 为巴林运营商、整网替换的网络业主与框架签署方。",
-              "candidate": {
-                "name": "Zain Bahrain",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "huawei",
@@ -20633,8 +20773,8 @@
                 "source_locator": "华为新闻稿关键技术段与 FAQ Q2",
                 "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "org-b81c8201acfc7639",
               "object_id": "tech-6ae6315ef818c054"
             }
           ],
@@ -20910,36 +21050,7 @@
         {
           "id": "e-8b343e94deb09ffab4bc23eb",
           "state": "pending",
-          "entities": [
-            {
-              "key": "mldsa",
-              "mention": "ML-DSA-65",
-              "verification": "摘要明确 ML-DSA-65 用于服务器自读事实的证明，属 FIPS 204 后量子签名算法。",
-              "candidate": {
-                "name": "ML-DSA",
-                "type": "technology",
-                "aliases": [
-                  "ML-DSA-65"
-                ],
-                "distinct_from": {
-                  "tech-16e7fcb5f951c374": "ML-KEM 是密钥封装机制，ML-DSA 是数字签名算法，功能与标准不同。"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "fips204",
-              "mention": "FIPS 204",
-              "verification": "摘要明确 ML-DSA 由 FIPS 204 标准化，证明可由任意 FIPS 204 实现校验。",
-              "candidate": {
-                "name": "FIPS 204",
-                "type": "standard",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "mldsa",
@@ -20955,9 +21066,9 @@
                 "source_locator": "arXiv 摘要迁移修复句",
                 "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-919975ec4001295d",
+              "object_id": "standard-ba13f10ffb4c9980"
             }
           ],
           "trend_candidates": [],
@@ -21543,35 +21654,7 @@
         {
           "id": "e-d90644965dde0f44e3f77d25",
           "state": "pending",
-          "entities": [
-            {
-              "key": "numericbridge",
-              "mention": "NumericBridge",
-              "verification": "原文标题与摘要明确 NumericBridge 为诊断与缓解 GPU/NPU 栈间数值差异的开源框架。",
-              "candidate": {
-                "name": "NumericBridge",
-                "type": "project",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "numconsistency",
-              "mention": "数值差异",
-              "verification": "摘要明确数值差异指模型跨 GPU 与 NPU 栈迁移时预测与参数更新的变化，是本框架处理的技术问题。",
-              "candidate": {
-                "name": "跨硬件数值差异",
-                "type": "concept",
-                "aliases": [
-                  "数值差异",
-                  "numerical discrepancies"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "numericbridge",
@@ -21587,9 +21670,9 @@
                 "source_locator": "arXiv 摘要框架定义句",
                 "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-2461b1ec0b8574dc",
+              "object_id": "concept-fc7de74689aef1a3"
             }
           ],
           "trend_candidates": [],
@@ -22000,13 +22083,11 @@
       "evidence_without_entities": [
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
-        "e-5a6e57f50f0a04b7f813da1d",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
-        "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-d90644965dde0f44e3f77d25"
+        "e-b91cdd64878bf7f0f5f8a5fe"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -27377,6 +27458,45 @@
     "clusters": [
       {
         "kind": "node",
+        "id": "w-arch",
+        "title": "无线网络架构",
+        "signals": 6,
+        "publishers": 4,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-27c348ea4f724d9a",
+          "org-2976e152ef2a14ca",
+          "org-335280a486601e2d",
+          "org-3gpp",
+          "org-aacca8bcb37aefa0",
+          "org-b81c8201acfc7639",
+          "org-d78c885f62110165",
+          "org-e8d21ba25e3fae48",
+          "org-ericsson",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-12-21",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-8978553a8ccbe4bd38c91713",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-f0c5cf8eec70d71e4d2c0183",
+          "e-5a6e57f50f0a04b7f813da1d",
+          "e-6900552ab1e1bb3e5d9df263"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "o-dci",
         "title": "跨数据中心光互联",
         "signals": 7,
@@ -27423,42 +27543,6 @@
       },
       {
         "kind": "node",
-        "id": "w-arch",
-        "title": "无线网络架构",
-        "signals": 6,
-        "publishers": 4,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-27c348ea4f724d9a",
-          "org-335280a486601e2d",
-          "org-3gpp",
-          "org-aacca8bcb37aefa0",
-          "org-d78c885f62110165",
-          "org-ericsson",
-          "org-f745a15153c4dacf"
-        ],
-        "first": "2026-12-21",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-8978553a8ccbe4bd38c91713",
-          "e-w-6g-ran-ericsson-20261221",
-          "e-f0c5cf8eec70d71e4d2c0183",
-          "e-5a6e57f50f0a04b7f813da1d",
-          "e-6900552ab1e1bb3e5d9df263"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
         "signals": 5,
@@ -27488,6 +27572,42 @@
           "e-d5e8d0f5f53af1dfb8102226",
           "e-n-kv-llmd-tpu-20261222",
           "e-962bd363a12fcfc2238487d9"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-6ae6315ef818c054",
+        "title": "Massive MIMO",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-27b8bd373dace457",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-7f1372afe1651394",
+          "org-b81c8201acfc7639",
+          "org-e8d21ba25e3fae48",
+          "org-ericsson",
+          "org-nvidia"
+        ],
+        "first": "2026-05-20",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          1,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-85f3e7bc5ced21cf21b4c4b3",
+          "e-d779c48c530416b328988429",
+          "e-6900552ab1e1bb3e5d9df263"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -27525,40 +27645,6 @@
           "e-09dca9f505e9507929cb97cd",
           "e-dbaf909ea5fcbad7450a9d72",
           "e-2067040fec9cdb50683e0733"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-6ae6315ef818c054",
-        "title": "Massive MIMO",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-27b8bd373dace457",
-          "org-2ab6d53e717a0e0d",
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-71a87c3cd36db8d4",
-          "org-7f1372afe1651394",
-          "org-ericsson",
-          "org-nvidia"
-        ],
-        "first": "2026-05-20",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          1,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-acde3a753a27125fd5da21cc",
-          "e-85f3e7bc5ced21cf21b4c4b3",
-          "e-d779c48c530416b328988429",
-          "e-6900552ab1e1bb3e5d9df263"
         ],
         "covered_by": [],
         "state": "待命题化",
