@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 28,
+    "requests": 41,
     "cap": 171,
-    "cursor": "digitalrealty.com"
+    "cursor": "eia.gov"
   },
   "day": {
     "date": "2026-12-26",
@@ -707,6 +707,34 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "dish.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "eaton.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "echostar.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ecoc2026.org": {
+        "status": "partial",
+        "reason": "content HTTP 302",
+        "requests": 3
+      },
+      "eia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -743,5 +771,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T20:58:48.063049Z"
+  "updated_at": "2026-12-26T20:59:56.524563Z"
 }
