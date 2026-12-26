@@ -902,7 +902,7 @@ function stageNumbers(r){
 function stageOf(t,curve){return (t.stages||[]).find(s=>s.curve===curve)}
 // Hype-cycle style: one curve with axes, dashed phase dividers, every item a dot spread along
 // the curve inside its phase, named by a label beside it (de-overlapped, with a leader line).
-function shortTitle(t){const s=String(t.headline||t.title||'');const c=s.split(/[：:]/)[0];if(c.length>=2&&c.length<=18&&c!==s)return c;return s.length>16?s.slice(0,15)+'…':s}
+function shortTitle(t){if(typeof t.short==='string'&&t.short.trim())return t.short.trim();const s=String(t.headline||t.title||'');const c=s.split(/[：:]/)[0];if(c.length>=2&&c.length<=18&&c!==s)return c;return s.length>16?s.slice(0,15)+'…':s}
 function textWidth(s,size){let w=0;for(const ch of s)w+=/[\u0000-\u00ff]/.test(ch)?size*.56:size;return w}
 function curvePanel([name,desc,tone,phases,ts,f],rows,num){
  const W=1200,H=360,L=56,Rr=24,T=24,B=46,X=t=>L+t*(W-L-Rr),Y=v=>T+(1-v)*(H-T-B),FS=13;

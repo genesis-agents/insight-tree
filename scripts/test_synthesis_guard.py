@@ -23,7 +23,19 @@ REPORT={'version':1,'agent':'periodic-synthesis','cadence':'weekly','period_star
 ITEM_V1=dict(ITEM)
 ITEM.update({'priority':'高','headline':'Mechanism shifts','implication':'Changes routing decisions','signals':'Confirm: field test; refute: no gain',
              'stages':[{'curve':'技术成熟','phase':'现场试验','previous':'原型验证','basis':'Operator field trial disclosed','evidence_ids':['e-1']}]})
+ITEM['short']='Routing shift'
 REPORT['version']=3;REPORT['intake_triage']=[];REPORT['cluster_review']=[]
+class ShortNameTests(unittest.TestCase):
+    def test_v3_item_requires_short(self):
+        p=deepcopy(REPORT);del p['key_trends'][0]['short']
+        with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_short_rules(self):
+        for bad in ('','推理状态从单副本资源向分层协同演进','KV 缓存分层…',ITEM['headline']):
+            p=deepcopy(REPORT);p['key_trends'][0]['short']=bad
+            with self.assertRaises(ValueError,msg=bad):validate(R,p,'base',PATH)
+    def test_short_twelve_chinese_ok(self):
+        p=deepcopy(REPORT);p['key_trends'][0]['short']='推理状态分层与跨机架协同';validate(R,p,'base',PATH)
+        p['key_trends'][0]['short']='AI-RAN 算力';validate(R,p,'base',PATH)
 class TriageV3Tests(unittest.TestCase):
     def test_v3_required_from_2026_12_27(self):
         p=deepcopy(REPORT);p['version']=2;del p['intake_triage'];del p['cluster_review']
@@ -77,11 +89,11 @@ class SynthesisTests(unittest.TestCase):
         p=deepcopy(REPORT);p['key_trends'][0]['stages'].append({'curve':'市场预期','phase':'预期顶峰','previous':'','basis':'Multiple vendor launches','evidence_ids':['e-1','e-2']})
         self.assertEqual(validate(R,p,'base',PATH),1)
     def test_v2_priority_order_and_cap(self):
-        low={**ITEM,'title':'Second','priority':'低','evidence_ids':['e-2','e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-2']}]}
+        low={**ITEM,'title':'Second','short':'Second','priority':'低','evidence_ids':['e-2','e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-2']}]}
         p=deepcopy(REPORT);p['key_trends']=[low,ITEM]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
         p['key_trends']=[ITEM,low];self.assertEqual(validate(R,p,'base',PATH),2)
-        p['key_trends']=[ITEM,{**low,'priority':'高'}];p['clues']=[{**ITEM,'title':'Third','evidence_ids':['e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-3']}]}]
+        p['key_trends']=[ITEM,{**low,'priority':'高'}];p['clues']=[{**ITEM,'title':'Third','short':'Third','evidence_ids':['e-3'],'stages':[{'curve':'技术成熟','phase':'原型验证','previous':'','basis':'Prototype disclosed','evidence_ids':['e-3']}]}]
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
     def test_bad_scope(self):
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html')]),PATH)
@@ -98,7 +110,7 @@ class SynthesisTests(unittest.TestCase):
         p=deepcopy(REPORT);p['key_trends'][0]['evidence_ids']=['e-1']
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
     def test_cross_branch(self):
-        p=deepcopy(REPORT);p['major_topics']=[{**ITEM,'title':'Major','evidence_ids':['e-1','e-2','e-3']}]
+        p=deepcopy(REPORT);p['major_topics']=[{**ITEM,'title':'Major','short':'Major','evidence_ids':['e-1','e-2','e-3']}]
         self.assertEqual(validate(R,p,'base',PATH),2)
         r=deepcopy(R);r['nodes'][-1]['parent']='a'
         with self.assertRaises(ValueError):validate(r,p,'base',PATH)
