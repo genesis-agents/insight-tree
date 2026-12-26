@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-26T13:00",
+    "owner": "scheduled-discovery-20261226-1300",
+    "role": "discovery",
+    "started_at": "2026-12-26T18:01:55Z",
+    "deadline": "2026-12-26T18:11:55Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -30,10 +39,11 @@
       ]
     },
     "2026-12-26": {
-      "reserved": 40,
+      "reserved": 60,
       "slots": [
         "2026-12-26T07:00",
-        "2026-12-26T10:00"
+        "2026-12-26T10:00",
+        "2026-12-26T13:00"
       ]
     }
   },
@@ -41,7 +51,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-26T15:02:09Z",
+  "updated_at": "2026-12-26T18:01:55Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
