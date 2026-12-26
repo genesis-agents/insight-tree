@@ -75,4 +75,11 @@ class DailyTest(unittest.TestCase):
         self.assertIsNone(safe_url("https://x@example.com/a","example.com"))
         self.assertIsNone(safe_url("http://example.com/a","example.com"))
         self.assertEqual(safe_url("https://www.example.com/a?x=1#y","example.com"),"https://www.example.com/a")
+class LateCron(unittest.TestCase):
+    def test_late_run_takes_latest_slot_of_the_day(self):
+        from datetime import datetime
+        from source_daily import due_slot, TZ
+        t=lambda h,m=0:datetime(2026,12,25,h,m,tzinfo=TZ)
+        self.assertIsNone(due_slot(t(6,59)))
+        self.assertEqual([due_slot(t(7,44)),due_slot(t(12,44)),due_slot(t(17,52)),due_slot(t(23,10))],["07:00","10:00","16:00","16:00"])
 if __name__=="__main__":unittest.main()

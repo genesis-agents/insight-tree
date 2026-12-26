@@ -2,7 +2,7 @@ name: Independent daily source collector
 on:
   # UTC candidates for 07:17,10:17,13:17,16:17 Toronto in either DST offset.
   schedule:
-    - cron: '17 11,12,14,15,17,18,20,21 * * *'
+    - cron: '17 11-23,0-4 * * *'
   push:
     branches: ['scheduler/source-daily-*']
     paths: ['scripts/source_daily.py', '.github/workflows/source-daily.yml']

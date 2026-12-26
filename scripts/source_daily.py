@@ -18,6 +18,12 @@ from zoneinfo import ZoneInfo
 
 TZ=ZoneInfo("America/Toronto")
 HOURS=(7,10,13,16)
+
+def due_slot(now):
+    """GitHub cron often fires 30+ minutes late or skips runs. A late run takes the most recent
+    slot of the same Toronto day; admit() still refuses a slot that has already run."""
+    past=[h for h in HOURS if h<=now.hour]
+    return f"{past[-1]:02d}:00" if past else None
 BATCH=57
 DOMAIN_CAP=3
 SLOT_CAP=BATCH*DOMAIN_CAP
@@ -256,7 +262,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--radar",required=True);p.add_argument("--state-dir",required=True)
     p.add_argument("--pilot");args=p.parse_args()
     radar=domains_from_radar(json.loads(Path(args.radar).read_text()));root=Path(args.state_dir)
-    now=datetime.now(TZ);day=now.date().isoformat();slot=f"{now.hour:02d}:00"
+    now=datetime.now(TZ);day=now.date().isoformat();slot=due_slot(now)
     if args.pilot:
         if args.pilot not in radar:raise Hold("pilot not in formal radar")
         s=initial();domain=args.pilot
@@ -265,7 +271,7 @@ def main():
         print(json.dumps({"pilot":domain,"round":s["rounds"][-1],"attempt":s["day"]["attempts"].get(domain)},ensure_ascii=False))
         if s["halted"] or s["rounds"][-1]["attempted"]!=1 or s["day"]["attempts"][domain]["status"] not in ("accessed","unchanged"):raise SystemExit(1)
         return
-    if now.hour not in HOURS:print("outside Toronto source collection slots; no source HTTP");return
+    if slot is None:print("before the first Toronto source collection slot; no source HTTP");return
     state=json.loads((root/"collector-state.json").read_text())
     # Freeze the day's target set; new admitted domains enter the next day.
     if state.get("day") and state["day"]["date"]==day:radar=state["day"]["targets"]
