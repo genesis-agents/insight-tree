@@ -36,7 +36,7 @@
   - 市场预期（期望曲线）：萌芽 → 期望升温 → 预期顶峰 → 回调低谷 → 理性爬坡 → 稳定成熟。只能依据公开可核实的事实（如发布/投资密度、推迟或撤回、指标未达预期），不得以舆论热度或主观感受定位；依据不足就不放这条曲线。
   - **期望定位不得静默缺席**（2026-12-27 起的 v3 报告）：每个「高」「中」优先级项要么放上市场预期曲线，要么写 `hype_gap`：具体缺哪类公开事实（例如「未见 2026 年内多家厂商的产品发布或投资公告」「未见推迟、撤回或指标未达预期的公开披露」），以及下一期去哪里找。市场预期的依据同样必须是本项 evidence_ids 中已核实入库的证据；缺少市场类事实时，应在每日发现中把对应的发布、投资、推迟或撤回作为原始来源核实入库，不从媒体热度、二手汇总或记忆推断。`hype_gap` 只用于没有放上市场预期曲线的项。
   - **阶段补注**：v1 报告不改写。周期 Agent 可为已发布的 v1 报告纯追加 `synthesis/stages/<同名>.json`（字段 version、agent、report、review_date、base_sha、method、items；每项 section、index、title 与原报告逐字一致，并给 priority 与 stages），走独立 `synthesis/` 分支，只新增这一文件并更新 tree.html。证据不足以定位的项不写入，页面也不画。
-  - **市场预期补注**：任何版本的已发布报告都可以纯追加一份 `synthesis/stages/<同名>.hype.json`（字段同阶段补注：version、agent、report、review_date、base_sha、method、items；每项 section、index、title 与原报告逐字一致，`stage` 为一条 `市场预期` 定位，字段 curve、phase、previous、basis、evidence_ids），走独立 `synthesis/` 分支，只新增这一文件并更新 tree.html。依据只能引用该项已核实的支撑证据；原报告已在期望曲线上定位的项不得重复定位；证据不足的项不写入。
+  - **市场预期补注**：任何版本的已发布报告都可以纯追加一份 `synthesis/stages/<同名>.hype.json`（字段同阶段补注：version、agent、report、review_date、base_sha、method、items；每项 section、index、title 与原报告逐字一致，`stage` 为一条 `市场预期` 定位，字段 curve、phase、previous、basis、evidence_ids；可选 `short`，规则同 v3 短名），走独立 `synthesis/` 分支，只新增这一文件并更新 tree.html。依据只能引用该项已核实的支撑证据；原报告已在期望曲线上定位的项不得重复定位；证据不足的项不写入。
   - 阶段相对上期的移动必须来自新的证据；页面画出空心圈与箭头表示移动，曲线形状只是示意，不表示数值。
 - assessment 只写证据比较与机制判断，不重复 implication；boundary、next_check 规则不变。
 
