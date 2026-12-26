@@ -65,9 +65,9 @@
       "crusoe.ai",
       "cummins.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "3gpp.org"
+    "cursor": "acm.org"
   },
   "day": {
     "date": "2026-12-26",
@@ -321,7 +321,36 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "3gpp.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "acacia-inc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "accelink.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      }
+    },
     "slots": [
       "10:00"
     ],
@@ -332,9 +361,9 @@
       "route_url": "https://www.3gpp.org/",
       "preferred_url": "https://www.3gpp.org/",
       "route_kind": "page",
-      "digest": "c73cdec58d9549176056434461646f9d7e55730e9bc86a97b3881b7cddddf0b9",
+      "digest": "f90dd7828e4bd250e5f0a7fae55ee35c22bc538eb0c834891fb16870ad9463eb",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 01:07:22 GMT",
+      "modified": "Sat, 26 Dec 2026 16:52:43 GMT",
       "seen": [
         "40133b8c44eeec4f2df47848bc2b81095c6d0f3c6bd0435b450c62531d73c166",
         "146f9ade822b5fbd1e3db5016d4dfefd9f02a2054bf46545d6ac2e25cf7d0dac",
@@ -419,15 +448,21 @@
       ]
     },
     "abb.com": {
-      "preferred_url": "https://www.abb.com/global/en"
+      "preferred_url": "https://www.abb.com/global/en",
+      "route_url": "https://www.abb.com/global/en",
+      "route_kind": "page",
+      "digest": "29c2118a22f79e97d06e39092c4fbdd76db836dbbd9c9425d8b7000bfada07b6",
+      "etag": "\"5dd7-6637f6981ef6f-gzip\"",
+      "modified": "Sat, 26 Dec 2026 01:32:22 GMT",
+      "seen": []
     },
     "acacia-inc.com": {
-      "route_url": "https://acacia-inc.com/",
+      "route_url": "https://acacia-inc.com/comments/feed/",
       "preferred_url": "https://acacia-inc.com/comments/feed/",
-      "route_kind": "page",
-      "digest": "5d7ce0f99393940ff26a9c238c4d40f4bb1d80a6ebe32367655156024ea84605",
-      "etag": null,
-      "modified": "Fri, 25 Dec 2026 20:38:22 GMT",
+      "route_kind": "feed",
+      "digest": "ada3092752248641bae33fb72def455f4fef1d18de522f4040264a75d96d8c82",
+      "etag": "W/\"f5c5cec7ca757e925d3dba13627bfb81\"",
+      "modified": "Tue, 22 Dec 2026 17:01:02 GMT",
       "seen": [
         "a9ac6d89a5755387ba9e26b110356a592d005f9eda9598bbf9752f5e3f0c40ed",
         "7e134a3d5d081e95cf254390209480c63e2604bc66ee9238052438136ddd2a9f",
@@ -2447,5 +2482,5 @@
       "queue_path": "candidates/2026-12-25/manual-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T16:52:35.985733Z"
+  "updated_at": "2026-12-26T16:53:25.908122Z"
 }

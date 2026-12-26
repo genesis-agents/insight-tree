@@ -4,5 +4,39 @@
   "slot": "10:00",
   "role": "source-collector",
   "candidates": [],
-  "attempts": []
+  "attempts": [
+    {
+      "domain": "3gpp.org",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "abb.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "acacia-inc.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "accelink.com",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
+    },
+    {
+      "domain": "acm.org",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 3
+    }
+  ]
 }
