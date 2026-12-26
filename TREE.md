@@ -32,17 +32,22 @@
     - [AI 原生与应用网络安全](nodes/sec-ai-native.md) · 结构
       - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
         - [ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%](nodes/e-6a72acb5c44da8692e9cf625.md) · 已核实
+        - [CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用](nodes/e-7c64d7d26390da4bff724495.md) · 已核实
+        - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
+        - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
         - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
+      - [CrowdStrike 宣布全股票收购 Zscaler：企业价值约 439 亿美元，进入网络安全与零信任市场](nodes/e-8f518bb6e4183958096d6c86.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
         - [CPO / 光 I/O](nodes/o-cpo.md) · 待核实
           - [Coherent 将近封装光学 NPO 定位为独立架构：光学引擎靠近主芯片并保留可维护性](nodes/e-e854e30e4ae76d51d9ef653b.md) · 已核实
           - [Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s](nodes/e-d7ffd49f5b17128dce3445b5.md) · 已核实
+          - [Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入](nodes/e-915c151227d89adedf0d9a9b.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
           - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
@@ -50,9 +55,11 @@
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
           - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
+        - [Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成](nodes/e-962cbf119bca6d05f82e5942.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
         - [光路交换与 AI 集群](nodes/o-ocs.md) · 待核实
+          - [iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署](nodes/e-362826c558e046ae7a7c5388.md) · 已核实
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
           - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
@@ -85,6 +92,7 @@
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
           - [FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段](nodes/e-8ef1c5df8e7e20313cb874c4.md) · 已核实
+          - [FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营](nodes/e-cce08ead73a5c8ed2839002b.md) · 已核实
           - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
         - [Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖](nodes/e-afca875542e299df4d52457a.md) · 已核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
@@ -100,12 +108,16 @@
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
+          - [SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS](nodes/e-fff172352e9764356a52954a.md) · 已核实
           - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
+        - [AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期](nodes/e-a8efab6ffd25211bf6079aee.md) · 已核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
         - [Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通](nodes/e-01b1c0fbc69f68fb5e90d0d5.md) · 已核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
+        - [Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成](nodes/e-c596ea01893fe07357c99198.md) · 已核实
+        - [Rocket Lab 完成收购 Iridium：每股 27 美元现金加 0.4 股，Iridium 服务含卫星直连](nodes/e-dc29a268c7324ee8939eabde.md) · 已核实
         - [加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度](nodes/e-f0c5cf8eec70d71e4d2c0183.md) · 已核实
         - [华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换](nodes/e-6900552ab1e1bb3e5d9df263.md) · 已核实
         - [华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络：LampSite 三频 pRRU 4T4R，伊斯兰堡国际机场实测平均下行速率提升 10 倍](nodes/e-5a6e57f50f0a04b7f813da1d.md) · 已核实
@@ -124,6 +136,7 @@
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
           - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实
+          - [Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网](nodes/e-1c1705d32c94bf85bdbec373.md) · 已核实
           - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
           - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
