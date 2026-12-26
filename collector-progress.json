@@ -65,9 +65,9 @@
       "cyrusone.com",
       "d-matrix.ai"
     ],
-    "requests": 46,
+    "requests": 57,
     "cap": 171,
-    "cursor": "ast-science.com"
+    "cursor": "aws.amazon.com"
   },
   "day": {
     "date": "2026-12-25",
@@ -411,6 +411,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "asteralabs.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "atis.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "att.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "aureon.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aws.amazon.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -419,5 +448,5 @@
     "reserved": 171
   },
   "rounds": [],
-  "updated_at": "2026-12-26T01:11:09.090714Z"
+  "updated_at": "2026-12-26T01:12:09.202316Z"
 }
