@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-trends-cand",
+    "branch": "trends/candidates-2026-12-25-b",
+    "base_sha": "c6855fc9590c8b9b151c05cc6f83c9a4f0e07fca",
+    "acquired_at": "2026-12-26T04:58:12.444353+00:00"
+  },
   "last_release": {
     "owner": "actions-51898813232-1",
     "branch": "intake/issue-203-51898813232-1",
