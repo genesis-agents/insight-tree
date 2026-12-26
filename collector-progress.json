@@ -2,73 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52007482854-1",
-    "slot": "13:00",
-    "started_at": "2026-12-26T20:56:26.525088Z",
-    "selected": [
-      "cyrusone.com",
-      "d-matrix.ai",
-      "darpa.mil",
-      "databricks.com",
-      "deepspeed.ai",
-      "dell.com",
-      "delloro.com",
-      "deltaww.com",
-      "digitalocean.com",
-      "digitalrealty.com",
-      "dish.com",
-      "eaton.com",
-      "echostar.com",
-      "ecoc2026.org",
-      "eia.gov",
-      "energy.gov",
-      "epoch.ai",
-      "epri.com",
-      "equinix.com",
-      "ercot.com",
-      "ericsson.com",
-      "etched.com",
-      "ethernetalliance.org",
-      "everstream.net",
-      "exfo.com",
-      "f5.com",
-      "fcc.gov",
-      "fiberlight.com",
-      "fireworks.ai",
-      "firstnet.gov",
-      "flexential.com",
-      "fortinet.com",
-      "fujikura.co.jp",
-      "furukawa.co.jp",
-      "gatech.edu",
-      "gcore.com",
-      "gevernova.com",
-      "github.com",
-      "google.com",
-      "groq.com",
-      "gsma.com",
-      "gtt.net",
-      "hai.stanford.edu",
-      "hamamatsu.com",
-      "hitachienergy.com",
-      "hotchips.org",
-      "hotwirecommunications.com",
-      "hpca-conf.org",
-      "hpe.com",
-      "huawei.com",
-      "huggingface.co",
-      "ibm.com",
-      "iea.org",
-      "ieee.org",
-      "ietf.org",
-      "illinois.edu",
-      "imec-int.com"
-    ],
-    "requests": 125,
-    "cap": 171,
-    "cursor": "ietf.org"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-26",
     "targets": [
@@ -957,6 +891,16 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "illinois.edu": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "imec-int.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -991,7 +935,20 @@
       "attempted": 57,
       "candidates": 481,
       "queue_path": "candidates/2026-12-26/1000-daily.json"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "13:00",
+      "owner": "gh-52007482854-1",
+      "started_at": "2026-12-26T20:56:26.525088Z",
+      "ended_at": "2026-12-26T21:07:42.473062Z",
+      "outcome": "completed",
+      "requests": 129,
+      "target": 57,
+      "attempted": 57,
+      "candidates": 1808,
+      "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:07:21.397934Z"
+  "updated_at": "2026-12-26T21:07:42.473085Z"
 }

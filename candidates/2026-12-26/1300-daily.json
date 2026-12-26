@@ -14832,6 +14832,18 @@
       "reason": "metadata sample; truncated",
       "requests": 3,
       "route": "page"
+    },
+    {
+      "domain": "illinois.edu",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "imec-int.com",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
     }
   ]
 }
