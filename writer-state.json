@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-synthesis-hype-gap",
+    "branch": "synthesis-contract/hype-gap",
+    "base_sha": "da69f911b6230d08d83108a0c3c325123c3c94b6",
+    "acquired_at": "2026-12-26T03:53:36.111223+00:00"
+  },
   "last_release": {
     "owner": "claude-ui-hype-only",
     "branch": "ui/hype-only",
