@@ -18,6 +18,7 @@ LANES = {"open","industry","science","historical","market"}
 EXPECT_FROM = dt.date(2026,12,28)
 EXPECT_OUTCOMES = {"找到事实","无新事实","来源不可达"}
 MARKET_WINDOW = 90
+DERIVED = {"registry.json","TREE.md","tree.html"}
 # From this date every daily run must work the indicator collection queue (TRENDS.md).
 INDICATOR_FROM = dt.date(2026,12,27)
 INDICATOR_OUTCOMES = {"找到数值","无新数值","来源不可达"}
@@ -262,11 +263,15 @@ def git(*args):
 
 def append_guard():
     base=git("rev-parse","refs/remotes/origin/main")
-    changes=git("diff","--name-status",base+"...HEAD").splitlines()
-    require(len(changes)==1,"discovery run must make exactly one change")
-    fields=changes[0].split("\t")
-    require(len(fields)==2 and fields[0]=="A","discovery run must be append-only")
-    path=pathlib.PurePosixPath(fields[1])
+    changes=[c.split("\t") for c in git("diff","--name-status","--no-renames",base+"...HEAD").splitlines()]
+    # A run adds exactly one audit file. Its indicator/expectation checks feed the queues in the
+    # generated registry, so the regenerated registry.json / TREE.md / tree.html may change too;
+    # the quality gate rebuilds them and fails on any difference, so they cannot carry hand edits.
+    added=[c for c in changes if len(c)==2 and c[0]=="A"]
+    rest=[c for c in changes if c not in added]
+    require(len(added)==1,"discovery run must add exactly one audit file")
+    require(all(len(c)==2 and c[0]=="M" and c[1] in DERIVED for c in rest),"discovery run may otherwise only update the generated registry.json, TREE.md and tree.html")
+    path=pathlib.PurePosixPath(added[0][1])
     require(str(path.parent)=="discovery/runs" and FILE.fullmatch(path.name),"invalid run path")
     require(git("merge-base",base,"HEAD")==base,"discovery branch must derive from latest main")
     run=load(ROOT/path)
