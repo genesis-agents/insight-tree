@@ -17664,6 +17664,37 @@
         }
       },
       {
+        "id": "r-25f0f3460f8e42361ebd82a0",
+        "subject": "tech-919975ec4001295d",
+        "predicate": "implements",
+        "object": "standard-ba13f10ffb4c9980",
+        "evidence_ids": [
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "已部署平台的 ML-DSA-65 证明实现 FIPS 204 签名标准，可由任意 FIPS 204 实现校验。",
+        "boundary": "限合成记录走通的生产代码路径，尚无真实硬件任务签名。",
+        "verification": "2026-12-25 打开 arXiv 原始摘要页核实 ML-DSA-65 证明与 FIPS 204 互校验表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "standard",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-8b343e94deb09ffab4bc23eb": "arXiv 摘要迁移修复句"
+          },
+          "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
+        },
+        "sources": [
+          {
+            "id": "e-8b343e94deb09ffab4bc23eb",
+            "source_url": "https://arxiv.org/abs/2612.41225",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-26836a3885a9b8a33f6f63b2",
         "subject": "tech-49fcb268ee7041c8",
         "predicate": "uses",
@@ -17909,6 +17940,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-45af265f7a4983bb5b6b80e4",
+        "subject": "org-2976e152ef2a14ca",
+        "predicate": "uses",
+        "object": "tech-e0566dba3500003c",
+        "evidence_ids": [
+          "e-5a6e57f50f0a04b7f813da1d"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "Zong 在伊斯兰堡国际机场商用部署 Huawei LampSite 三频 pRRU 数字室内系统提供 5G 室内覆盖。",
+        "boundary": "限该机场已交付部署，速率数字为厂商现场测试口径。",
+        "verification": "2026-12-25 打开华为官网原文核实三频配置与商用交付表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "production",
+          "source_locator": {
+            "e-5a6e57f50f0a04b7f813da1d": "华为新闻稿技术方案段"
+          },
+          "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
+        },
+        "sources": [
+          {
+            "id": "e-5a6e57f50f0a04b7f813da1d",
+            "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-45c9a32ebd44c241afe452d2",
         "subject": "org-88a1a75812a05316",
         "predicate": "develops",
@@ -17944,6 +18006,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-4739c3c556fd3230245acfe4",
+        "subject": "org-b81c8201acfc7639",
+        "predicate": "develops",
+        "object": "tech-6ae6315ef818c054",
+        "evidence_ids": [
+          "e-6900552ab1e1bb3e5d9df263"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "Huawei 研发并提供双频 2.3GHz+C 波段 Massive MIMO AAU，作为 Zain Bahrain 整网 5G-A 升级的关键射频技术。",
+        "boundary": "限本框架所列产品配置，部署为分阶段计划，厂商口径。",
+        "verification": "2026-12-25 打开华为官网原文核实关键技术段与 FAQ。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-6900552ab1e1bb3e5d9df263": "华为新闻稿关键技术段与 FAQ Q2"
+          },
+          "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-6900552ab1e1bb3e5d9df263",
+            "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-47b1d984a50e10bd0841a738",
@@ -18186,6 +18279,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-5e47bd041fd7be52ecbe0631",
+        "subject": "project-2461b1ec0b8574dc",
+        "predicate": "implements",
+        "object": "concept-fc7de74689aef1a3",
+        "evidence_ids": [
+          "e-d90644965dde0f44e3f77d25"
+        ],
+        "checked_date": "2026-12-25",
+        "statement": "NumericBridge 实现跨 GPU 与 NPU 栈数值差异的自动诊断、修复与验证流程。",
+        "boundary": "限论文所述推理、监督微调与强化学习场景，作者自报，未经独立复现。",
+        "verification": "2026-12-25 打开 arXiv 原始摘要页核实框架定义与社区计数。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-d90644965dde0f44e3f77d25": "arXiv 摘要框架定义句"
+          },
+          "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
+        },
+        "sources": [
+          {
+            "id": "e-d90644965dde0f44e3f77d25",
+            "source_url": "https://arxiv.org/abs/2612.41334",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-60904164d7b6952bffca516b",
@@ -19370,6 +19494,17 @@
         ]
       },
       {
+        "path": "ontology/relations/2026-12-25-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-25",
+        "relation_ids": [
+          "r-5e47bd041fd7be52ecbe0631",
+          "r-4739c3c556fd3230245acfe4",
+          "r-45af265f7a4983bb5b6b80e4",
+          "r-25f0f3460f8e42361ebd82a0"
+        ]
+      },
+      {
         "path": "ontology/relations/2026-12-25-morning.json",
         "agent": "star-digest",
         "checked_date": "2026-12-25",
@@ -20065,10 +20200,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 49,
-        "closed": 13,
+        "pending": 45,
+        "closed": 17,
         "entity_candidates": 19,
-        "relation_candidates": 58,
+        "relation_candidates": 54,
         "trend_candidates": 4
       },
       "items": [
@@ -20686,28 +20821,9 @@
         },
         {
           "id": "e-5a6e57f50f0a04b7f813da1d",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "zong",
-              "predicate": "uses",
-              "object": "lampsite",
-              "statement": "Zong 在伊斯兰堡国际机场商用部署华为 LampSite 三频 pRRU 数字室内系统提供 5G 室内覆盖。",
-              "boundary": "限该机场已交付部署，速率数字为厂商现场测试口径。",
-              "verification": "原文明确 Zong 采用 1.8G+2.1G+2.6G 三频集成 LampSite pRRU 并已商用交付。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "technical_mechanism",
-                "mode": "production",
-                "source_locator": "华为新闻稿技术方案段",
-                "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
-              },
-              "state": "ready",
-              "subject_id": "org-2976e152ef2a14ca",
-              "object_id": "tech-e0566dba3500003c"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -20756,28 +20872,9 @@
         },
         {
           "id": "e-6900552ab1e1bb3e5d9df263",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "huawei",
-              "predicate": "develops",
-              "object": "mimo",
-              "statement": "华为研发并提供双频 2.3GHz+C 波段 Massive MIMO AAU，作为 Zain Bahrain 整网 5G-A 升级的关键射频技术。",
-              "boundary": "限本框架所列产品配置，部署为分阶段计划，厂商口径。",
-              "verification": "原文关键技术段明确 dual-band 2.3GHz + C-Band Massive MIMO AAU 由华为技术支撑升级。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "hardware",
-                "mode": "development",
-                "source_locator": "华为新闻稿关键技术段与 FAQ Q2",
-                "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
-              },
-              "state": "ready",
-              "subject_id": "org-b81c8201acfc7639",
-              "object_id": "tech-6ae6315ef818c054"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -21049,28 +21146,9 @@
         },
         {
           "id": "e-8b343e94deb09ffab4bc23eb",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "mldsa",
-              "predicate": "implements",
-              "object": "fips204",
-              "statement": "该平台的 ML-DSA-65 证明实现 FIPS 204 签名标准，可由任意 FIPS 204 实现校验。",
-              "boundary": "限合成记录走通的生产代码路径，尚无真实硬件任务签名。",
-              "verification": "摘要明确 ML-DSA-65 attestations checkable by any FIPS 204 implementation。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "standard",
-                "mode": "documented_operation",
-                "source_locator": "arXiv 摘要迁移修复句",
-                "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
-              },
-              "state": "ready",
-              "subject_id": "tech-919975ec4001295d",
-              "object_id": "standard-ba13f10ffb4c9980"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -21653,28 +21731,9 @@
         },
         {
           "id": "e-d90644965dde0f44e3f77d25",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "numericbridge",
-              "predicate": "implements",
-              "object": "numconsistency",
-              "statement": "NumericBridge 实现跨 GPU 与 NPU 栈数值差异的自动诊断、修复与验证流程。",
-              "boundary": "限论文所述推理、监督微调与强化学习场景，作者自报。",
-              "verification": "摘要明确框架给定自然语言请求后自主适配双环境、定位成因、实现并验证修复。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "research_prototype",
-                "source_locator": "arXiv 摘要框架定义句",
-                "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
-              },
-              "state": "ready",
-              "subject_id": "project-2461b1ec0b8574dc",
-              "object_id": "concept-fc7de74689aef1a3"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -22134,8 +22193,8 @@
     },
     "health": {
       "verified_evidence": 85,
-      "evidence_with_relations": 31,
-      "entities_with_relations": 75,
+      "evidence_with_relations": 35,
+      "entities_with_relations": 82,
       "trends_with_related_evidence_pending_review": 27,
       "trends_without_direct_evidence_links": 11
     },
@@ -25271,6 +25330,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-74231fbb617cbbf88aa5673063889fe4",
+          "relation_id": "r-25f0f3460f8e42361ebd82a0",
+          "event_id": "evt-ec1891b647818269c4d8de4dbfea3648",
+          "evidence_id": "e-8b343e94deb09ffab4bc23eb",
+          "subject": "tech-919975ec4001295d",
+          "predicate": "implements",
+          "object": "standard-ba13f10ffb4c9980",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "arXiv 摘要迁移修复句",
+          "source_url": "https://arxiv.org/abs/2612.41225",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-25",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-743092688fe2b895ba65296b8609546f",
           "relation_id": "r-d25bab91c383588bf2f1fa49",
           "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
@@ -25426,6 +25505,46 @@
           "source_url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-and-kddi-to-boost-5g-performance-with-ai-ready-world-first-wideband-massive-mimo-radio",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-87f28d437d461c5e904ab41b427dba41",
+          "relation_id": "r-4739c3c556fd3230245acfe4",
+          "event_id": "evt-47de32eddc5d99cc93713b3c7cd0f125",
+          "evidence_id": "e-6900552ab1e1bb3e5d9df263",
+          "subject": "org-b81c8201acfc7639",
+          "predicate": "develops",
+          "object": "tech-6ae6315ef818c054",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "华为新闻稿关键技术段与 FAQ Q2",
+          "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-25",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-880d4efef42d452812864644393bed8a",
+          "relation_id": "r-45af265f7a4983bb5b6b80e4",
+          "event_id": "evt-6e153c307115314fe0ed04404a6cee8f",
+          "evidence_id": "e-5a6e57f50f0a04b7f813da1d",
+          "subject": "org-2976e152ef2a14ca",
+          "predicate": "uses",
+          "object": "tech-e0566dba3500003c",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "华为新闻稿技术方案段",
+          "source_url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-25",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -25951,6 +26070,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-e0f869b5d617b58dd0c9517e8f9abdde",
+          "relation_id": "r-5e47bd041fd7be52ecbe0631",
+          "event_id": "evt-513d8806f2652795318efe0946838ea1",
+          "evidence_id": "e-d90644965dde0f44e3f77d25",
+          "subject": "project-2461b1ec0b8574dc",
+          "predicate": "implements",
+          "object": "concept-fc7de74689aef1a3",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "arXiv 摘要框架定义句",
+          "source_url": "https://arxiv.org/abs/2612.41334",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-25",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-e0ff1046800881802b31b79d613a261d",
           "relation_id": "r-5426ad088e60be7f7cf2e6b8",
           "event_id": "evt-ddeedd34225ffe086cdd426260ddcf8e",
@@ -26313,14 +26452,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-27c4fae63935a80b97248f8e24d8ff3c",
-          "kind": "semantic_enrichment",
-          "target_id": "e-6900552ab1e1bb3e5d9df263",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-28f4dfc3be0f902233614caf8392c99f",
           "kind": "semantic_enrichment",
           "target_id": "e-3fca8079600546da742aff41",
@@ -26465,14 +26596,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-97bad324f10771e6eea3ca1179d3f405",
-          "kind": "semantic_enrichment",
-          "target_id": "e-d90644965dde0f44e3f77d25",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-99526b1f6633ff46e289196864163a42",
           "kind": "semantic_enrichment",
           "target_id": "e-09dca9f505e9507929cb97cd",
@@ -26577,14 +26700,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-d9852512f88cb42e6f1ff35522ac1548",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5a6e57f50f0a04b7f813da1d",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-d9f1fb9074767ce5cdec42366f788a39",
           "kind": "semantic_enrichment",
           "target_id": "e-753f1ee74534d379bb6bdd31",
@@ -26644,14 +26759,6 @@
           "id": "task-fc3ea71bbe9e01a549851189e20d4490",
           "kind": "semantic_enrichment",
           "target_id": "e-33e145d5b538ea9f109a1d33",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-fdeb879664df870601687bbf2b8e5e2a",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8b343e94deb09ffab4bc23eb",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -27308,14 +27415,14 @@
       "feedback": [],
       "metrics": {
         "events": 85,
-        "active_assertion_anchors": 64,
+        "active_assertion_anchors": 68,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 54,
-        "tasks": 120,
+        "structured_active_anchors": 58,
+        "tasks": 116,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "ac80f6fd26fa3d8d9a806cc6b94276ba0f5b942e8bbf3b34d16a59f0b0c038d5"
+      "snapshot": "4767ba56b191cae77f87d5bb45507f90ea3249ec76717935cd0f0526d8a5865c"
     }
   },
   "trends": {

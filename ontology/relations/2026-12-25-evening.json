@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "93b49b48d41186d3c457e7164a552ee6270fb1f4",
+ "records": [
+  {
+   "id": "r-5e47bd041fd7be52ecbe0631",
+   "subject": "project-2461b1ec0b8574dc",
+   "predicate": "implements",
+   "object": "concept-fc7de74689aef1a3",
+   "evidence_ids": [
+    "e-d90644965dde0f44e3f77d25"
+   ],
+   "checked_date": "2026-12-25",
+   "statement": "NumericBridge 实现跨 GPU 与 NPU 栈数值差异的自动诊断、修复与验证流程。",
+   "boundary": "限论文所述推理、监督微调与强化学习场景，作者自报，未经独立复现。",
+   "verification": "2026-12-25 打开 arXiv 原始摘要页核实框架定义与社区计数。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "research_prototype",
+    "source_locator": {
+     "e-d90644965dde0f44e3f77d25": "arXiv 摘要框架定义句"
+    },
+    "predicate_reason": "原文证明该软件实际实现了数值差异诊断修复机制，故用 implements 而非泛化 uses 或共现关联。"
+   }
+  },
+  {
+   "id": "r-4739c3c556fd3230245acfe4",
+   "subject": "org-b81c8201acfc7639",
+   "predicate": "develops",
+   "object": "tech-6ae6315ef818c054",
+   "evidence_ids": [
+    "e-6900552ab1e1bb3e5d9df263"
+   ],
+   "checked_date": "2026-12-25",
+   "statement": "Huawei 研发并提供双频 2.3GHz+C 波段 Massive MIMO AAU，作为 Zain Bahrain 整网 5G-A 升级的关键射频技术。",
+   "boundary": "限本框架所列产品配置，部署为分阶段计划，厂商口径。",
+   "verification": "2026-12-25 打开华为官网原文核实关键技术段与 FAQ。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "hardware",
+    "mode": "development",
+    "source_locator": {
+     "e-6900552ab1e1bb3e5d9df263": "华为新闻稿关键技术段与 FAQ Q2"
+    },
+    "predicate_reason": "原文明确该 Massive MIMO AAU 为华为提供的自有射频产品技术，属于组织研发硬件的关系，故用 develops 而非部署类 uses。"
+   }
+  },
+  {
+   "id": "r-45af265f7a4983bb5b6b80e4",
+   "subject": "org-2976e152ef2a14ca",
+   "predicate": "uses",
+   "object": "tech-e0566dba3500003c",
+   "evidence_ids": [
+    "e-5a6e57f50f0a04b7f813da1d"
+   ],
+   "checked_date": "2026-12-25",
+   "statement": "Zong 在伊斯兰堡国际机场商用部署 Huawei LampSite 三频 pRRU 数字室内系统提供 5G 室内覆盖。",
+   "boundary": "限该机场已交付部署，速率数字为厂商现场测试口径。",
+   "verification": "2026-12-25 打开华为官网原文核实三频配置与商用交付表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "production",
+    "source_locator": {
+     "e-5a6e57f50f0a04b7f813da1d": "华为新闻稿技术方案段"
+    },
+    "predicate_reason": "原文证明运营商已在生产网络中实际采用该数字室内系统，故用 uses 并标 production，而非计划或共现。"
+   }
+  },
+  {
+   "id": "r-25f0f3460f8e42361ebd82a0",
+   "subject": "tech-919975ec4001295d",
+   "predicate": "implements",
+   "object": "standard-ba13f10ffb4c9980",
+   "evidence_ids": [
+    "e-8b343e94deb09ffab4bc23eb"
+   ],
+   "checked_date": "2026-12-25",
+   "statement": "已部署平台的 ML-DSA-65 证明实现 FIPS 204 签名标准，可由任意 FIPS 204 实现校验。",
+   "boundary": "限合成记录走通的生产代码路径，尚无真实硬件任务签名。",
+   "verification": "2026-12-25 打开 arXiv 原始摘要页核实 ML-DSA-65 证明与 FIPS 204 互校验表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "standard",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-8b343e94deb09ffab4bc23eb": "arXiv 摘要迁移修复句"
+    },
+    "predicate_reason": "原文证明该签名机制按 FIPS 204 标准实际运行并可互校验，故用 implements 而非泛化关联。"
+   }
+  }
+ ]
+}
