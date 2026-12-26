@@ -29455,6 +29455,37 @@
     "propositions": [],
     "candidates": [
       {
+        "path": "trends/candidates/2026-12-25-scaleup-ethernet.json",
+        "version": 1,
+        "headline": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
+        "agent": "periodic-synthesis",
+        "created": "2026-12-25",
+        "parent": "n-scaleup",
+        "cluster": {
+          "kind": "node",
+          "id": "n-scaleup"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，没有交换芯片厂商公开宣布专用 UALink 交换芯片量产出货并点名客户；新发布的加速器纵向扩展交换以以太网（含 UAL over Ethernet）为主。",
+          "actors": [
+            "Marvell",
+            "UALink Consortium",
+            "Astera Labs"
+          ],
+          "mechanism": "头部客户为复用以太网的生态、供应链与运维工具，选择在以太网上承载纵向扩展语义，专用协议交换芯片失去出货规模与厂商投入。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内无厂商公告专用 UALink 交换芯片量产出货并点名客户，且至少 2 家厂商发布或出货面向纵向扩展的以太网交换芯片。",
+          "refute": "期限内至少 1 家厂商公告专用 UALink 交换芯片量产出货，并点名客户或部署系统。",
+          "indicators": []
+        },
+        "evidence_ids": [
+          "e-8bff4427c697046b8f0d201b",
+          "e-1c1705d32c94bf85bdbec373",
+          "e-0f1b24afbbae4bd95e5fc1a3"
+        ],
+        "rationale": "UALink 1.0 规范于 2025-04 发布；2026-12-01 Marvell 以客户决策为由称专用 UAL 交换已无市场、团队转投以太网；Astera Labs Orion 以模块化机架互联为主线。规范发布后的厂商实际投入方向，构成“专用协议交换是否还能量产”的可检验问题。"
+      },
+      {
         "path": "trends/candidates/2026-12-25-dci-mofn.json",
         "version": 1,
         "headline": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
@@ -29585,6 +29616,72 @@
           "e-o-dci-tejas-20261221"
         ],
         "rationale": "Aureon 线路初始设计 100 Tb/s、可扩展 400 Tb/s，采用 Super C/L 与 ICE7 1.2T 相干；Tejas 长途 DCI 仍以 400G/800G 波长达到 7 Tbps 以上。两者构成「新建线路是否以 C+L 与 1.2T 级单波为基线」的正反对照。"
+      },
+      {
+        "path": "trends/candidates/2026-12-25-cpo-npo-volume.json",
+        "version": 1,
+        "headline": "纵向扩展 NPO/CPO 在 2027 年底前进入量产出货",
+        "agent": "periodic-synthesis",
+        "created": "2026-12-25",
+        "parent": "o-cpo",
+        "cluster": {
+          "kind": "node",
+          "id": "o-cpo"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，面向加速器纵向扩展的 NPO 或 CPO 光学出现点名客户或系统的量产出货，或至少一家光器件厂商在财报中单独披露该类收入。",
+          "actors": [
+            "Lumentum",
+            "Marvell",
+            "Coherent",
+            "SENKO"
+          ],
+          "mechanism": "纵向扩展域扩大到多机架后，铜缆距离与功耗受限，光学需靠近交换与计算芯片；大额采购承诺与供应链量产检测工艺推进为出货铺路。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内至少一家厂商公告纵向扩展 NPO 或 CPO 量产出货并点名客户或系统，或在财报中单列 NPO/CPO 收入。",
+          "refute": "期限内相关厂商仍只披露订单承诺、样片或预量产，没有量产出货或单列收入。",
+          "indicators": []
+        },
+        "evidence_ids": [
+          "e-915c151227d89adedf0d9a9b",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-o-cpo-senko-jpt-20261221"
+        ],
+        "rationale": "Lumentum 获逾 50 亿美元 NPO/CPO 采购承诺（2026-11-02）；Coherent 把 NPO 定位为独立架构（2026-12-22）；SENKO 与杰普特推进光纤到芯片量产检测（2026-12-21）；而 Marvell 称其纵向扩展光学收入目前接近零、仍在预量产。承诺与出货之间的落差可在期限内检验。"
+      },
+      {
+        "path": "trends/candidates/2026-12-25-ai-ran-cpu-first.json",
+        "version": 1,
+        "headline": "AI-RAN 规模商用由 CPU 原生路线先实现",
+        "agent": "periodic-synthesis",
+        "created": "2026-12-25",
+        "parent": "w-ai-ran",
+        "cluster": {
+          "kind": "node",
+          "id": "w-ai-ran"
+        },
+        "proposition": {
+          "claim": "至 2027-12-31，最先公开达到规模商用（单一运营商不少于 100 个站点或区域级部署）的 AI-RAN 方案是 CPU 原生 AI vRAN，GPU 加速 AI-RAN 在运营商商用网络中仍停留在试验或少量站点。",
+          "actors": [
+            "T-Mobile",
+            "SoftBank",
+            "Nokia",
+            "NVIDIA",
+            "Samsung",
+            "Intel"
+          ],
+          "mechanism": "CPU 原生方案沿用现有 vRAN 服务器与运维体系，单站成本与功耗增量小；GPU 方案需新增加速硬件并依赖 AI 负载带来收益，运营商的商用验证周期更长。",
+          "horizon": "2027-12-31",
+          "confirm": "期限内至少 1 家运营商公开 CPU 原生 AI vRAN 不少于 100 个站点或区域级商用部署，且没有运营商公开 GPU 型 AI-RAN 达到同等规模。",
+          "refute": "期限内有运营商公开 GPU 型 AI-RAN 不少于 100 个站点的商用部署，早于或同时于任何 CPU 原生方案的同等规模部署。",
+          "indicators": []
+        },
+        "evidence_ids": [
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-2067040fec9cdb50683e0733",
+          "e-fff172352e9764356a52954a"
+        ],
+        "rationale": "T-Mobile 以 GPU 平台在少数商用站点承载真实流量（2026-12-03）；Samsung 与 Intel 宣布 CPU 原生 AI vRAN 商用就绪（2026-12-22）；SoftBank 与 Nokia 的 GPU 平台商用网络试验定在 2027 年，晚于其 2025 年“自 2026 年起引入商用网络”的表述。两条路线的商用时间顺序可在期限内检验。"
       }
     ],
     "clusters": [
@@ -29780,8 +29877,10 @@
           "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
+        "state": "候选待批",
+        "candidates": [
+          "trends/candidates/2026-12-25-cpo-npo-volume.json"
+        ]
       },
       {
         "kind": "entity",
@@ -29848,8 +29947,10 @@
           "e-2067040fec9cdb50683e0733"
         ],
         "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
+        "state": "候选待批",
+        "candidates": [
+          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
+        ]
       },
       {
         "kind": "entity",
@@ -30052,8 +30153,10 @@
           "e-1c1705d32c94bf85bdbec373"
         ],
         "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
+        "state": "候选待批",
+        "candidates": [
+          "trends/candidates/2026-12-25-scaleup-ethernet.json"
+        ]
       },
       {
         "kind": "entity",
