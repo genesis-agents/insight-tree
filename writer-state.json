@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-dg",
+    "branch": "maint/discovery-derived-files",
+    "base_sha": "3906dcb07dfb2c5b2afd6956a553b4e9826ec35f",
+    "acquired_at": "2026-12-26T05:25:19.549838+00:00"
+  },
   "last_release": {
     "owner": "actions-51902183509-1",
     "branch": "intake/issue-210-51902183509-1",
