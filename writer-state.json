@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-live-reads",
+    "branch": "fix/live-ledger-reads",
+    "base_sha": "b9d7f1ee5871b86c92d906db8349628f349768db",
+    "acquired_at": "2026-12-26T01:19:30.810207+00:00"
+  },
   "last_release": {
     "owner": "claude-src-manual",
     "branch": "fix/source-collector-manual-run",
