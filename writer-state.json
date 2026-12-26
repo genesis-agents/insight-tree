@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-short-name",
+    "branch": "synthesis-contract/short-name",
+    "base_sha": "8b190917b2c9ad9b514f4369d725d31cdd0ba707",
+    "acquired_at": "2026-12-26T01:35:07.690238+00:00"
+  },
   "last_release": {
     "owner": "claude-hype-curve",
     "branch": "ui/hype-style-curves",
