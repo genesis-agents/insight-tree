@@ -65,9 +65,9 @@
       "illinois.edu",
       "imec-int.com"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "ercot.com"
+    "cursor": "exfo.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -763,6 +763,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "ericsson.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "etched.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "ethernetalliance.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "everstream.net": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "exfo.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -799,5 +826,5 @@
       "queue_path": "candidates/2026-12-26/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:00:47.340230Z"
+  "updated_at": "2026-12-26T21:01:39.658392Z"
 }
