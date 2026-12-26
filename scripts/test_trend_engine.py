@@ -81,6 +81,8 @@ class Engine(unittest.TestCase):
         self.write('metrics/observations/2026-12-25-a.json', {'version': 1, 'agent': 'a', 'review_date': '2026-12-25', 'items': [obs]})
         ind = build(self.root, tree())['indicators'][0]
         self.assertEqual((ind['coverage']['state'], ind['observations'][0]['date']), ('单时点', '2026-05-14'))
+        self.write('metrics/observations/2026-12-25-a.json', {'version': 1, 'agent': 'a', 'review_date': '2026-12-25', 'items': [{**obs, 'value': 7.0}]})
+        self.assertEqual(build(self.root, tree())['indicators'][0]['coverage']['state'], '单时点')
         for bad in ({'value': 8}, {'metric_label': 'Other'}, {'evidence_id': 'e-1'}, {'basis': 'guess'}):
             self.write('metrics/observations/2026-12-25-a.json', {'version': 1, 'agent': 'a', 'review_date': '2026-12-25', 'items': [{**obs, **bad}]})
             with self.assertRaises(ValueError): build(self.root, tree())
