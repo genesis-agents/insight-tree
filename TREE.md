@@ -26,6 +26,8 @@
         - [Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案](nodes/e-57e1be1d2632667eb37ac04b.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
+      - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
+      - [GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%](nodes/e-834785e0db04aa299dc339f8.md) · 已核实
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实
       - [NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排](nodes/e-c1af66c1f7bd0b4860e67fb8.md) · 已核实
   - [网络安全](nodes/security.md) · 结构
@@ -41,6 +43,7 @@
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
         - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
       - [CrowdStrike 宣布全股票收购 Zscaler：企业价值约 439 亿美元，进入网络安全与零信任市场](nodes/e-8f518bb6e4183958096d6c86.md) · 已核实
+      - [IonQ 宣布以至多 13 亿美元全股票收购零信任安全公司 Elisity，结合后量子密码与量子密钥分发](nodes/e-0647524e5e0bb6d4cc3dc817.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构
     - [光通信](nodes/optical.md) · 结构
       - [光器件与集成光子](nodes/o-device.md) · 结构
@@ -88,6 +91,7 @@
           - [OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里](nodes/e-abcb0b2df097f7d13c7d4444.md) · 已核实
         - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
           - [Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量](nodes/e-88e6d2430e56e5470bc9bb2a.md) · 已核实
+        - [Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元](nodes/e-e32808120d4db0d372a5feaa.md) · 已核实
         - [Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构](nodes/e-42ad5697a6e501960ecf7d7a.md) · 已核实
     - [无线通信](nodes/wireless.md) · 结构
       - [6G 空口与物理层](nodes/w-air.md) · 结构
@@ -96,6 +100,7 @@
           - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
+          - [FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统](nodes/e-e9236de18ed25c5e5b7946b1.md) · 已核实
           - [FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段](nodes/e-8ef1c5df8e7e20313cb874c4.md) · 已核实
           - [FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营](nodes/e-cce08ead73a5c8ed2839002b.md) · 已核实
           - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
@@ -113,7 +118,9 @@
             - [Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%](nodes/e-2067040fec9cdb50683e0733.md) · 已核实
             - [SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS](nodes/e-fff172352e9764356a52954a.md) · 已核实
             - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
+            - [Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍](nodes/e-592ec3119273aa43b72c1122.md) · 已核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
+          - [Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构](nodes/e-a4de66cea520476845100b4b.md) · 已核实
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
@@ -137,17 +144,21 @@
           - [AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联](nodes/e-36a73e7707ac3599d2a0e1fc.md) · 已核实
           - [Broadcom 发布并出货 Tomahawk 5（BCM78900）：51.2 Tbps 单芯片以太网交换，512 路 100G PAM4 SerDes，5nm](nodes/e-92a6ddbcc22c931af906b426.md) · 已核实
           - [Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up](nodes/e-33e145d5b538ea9f109a1d33.md) · 已核实
+          - [Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元](nodes/e-623b39b71cc769727be98a3b.md) · 已核实
           - [IEEE SA 标准委员会批准 IEEE 802.3df-2024：800 Gb/s 以太网 MAC 与 400G/800G 物理层](nodes/e-753f1ee74534d379bb6bdd31.md) · 已核实
           - [IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层](nodes/e-9435a4fd45d1b8afd6a14acf.md) · 已核实
           - [UEC 发布 Ultra Ethernet Specification 1.1](nodes/e-n-uec-11-20261012.md) · 已核实
         - [Scale-up / 超节点互联](nodes/n-scaleup.md) · 待核实
           - [纵向扩展交换以以太网为主，专用 UALink 交换难量产](nodes/n-scaleup-eth.md) · 待核实
+            - [Arista 2026 年三季度营收 36.6 亿美元同比增长 58.5%，发布以太网纵向扩展机架架构 Etherlink SU-144](nodes/e-04b5d45af1e6fe6028b6ee13.md) · 已核实
             - [Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构](nodes/e-0f1b24afbbae4bd95e5fc1a3.md) · 已核实
             - [Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网](nodes/e-1c1705d32c94bf85bdbec373.md) · 已核实
             - [UALink 200G 1.0 正式发布：超节点开放互联规范](nodes/e-8bff4427c697046b8f0d201b.md) · 已核实
+          - [Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线](nodes/e-592b203ed43f7f2011bb1f6f.md) · 已核实
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
           - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
         - [AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通](nodes/e-82c1c76b43e420446caa5a47.md) · 已核实
+        - [Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元](nodes/e-c2eabddef42b1a401de8bc44.md) · 已核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
@@ -162,10 +173,13 @@
           - [Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）](nodes/e-470ae3b79587f43bb8f101c5.md) · 已核实
           - [NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布](nodes/e-n-dynamo.md) · 已核实
           - [NVIDIA Dynamo：分离推理与 NIXL KV 传输](nodes/e-n-dynamo-disaggregation.md) · 已核实
+          - [Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍](nodes/e-fcba3834e3508050619769a9.md) · 已核实
           - [UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输](nodes/e-d5e8d0f5f53af1dfb8102226.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
         - [Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒](nodes/e-9a5685a750a3733ac422f1a5.md) · 已核实
+        - [Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货](nodes/e-bb4d7efd13eaab2b6cf6b50d.md) · 已核实
         - [RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO](nodes/e-e18fd34e3b49d769b93a2363.md) · 已核实
+        - [Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍](nodes/e-c44bd06533fb5bacb728c4f1.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
         - [从网络优化到协议机制发现](nodes/n-protocol.md) · 待核实
         - [网络世界模型](nodes/n-world.md) · 待核实

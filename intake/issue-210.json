@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "issue": 210,
+  "base_sha": "0e9c7b846251c09c845930640288f92db5f65937",
+  "agent": "daily-research",
+  "accepted_count": 14,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-e9236de18ed25c5e5b7946b1",
+      "event_key": "fcc-da-26-1160-amazon-globalstar-transfer-20261027",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-cce08ead73a5c8ed2839002b",
+          "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+          "score": 0.421,
+          "title_similarity": 0.169,
+          "shared_entities": [
+            "tech-523964194daadaf3"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "fcc-da-26-1078-spacex-d2d-constellation-20261006"
+        }
+      ],
+      "resolved_entities": [
+        "tech-523964194daadaf3"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e32808120d4db0d372a5feaa",
+      "event_key": "ciena-fy2026-q4-results-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-1db9e4de9eaff213",
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-04b5d45af1e6fe6028b6ee13",
+      "event_key": "arista-q3-2026-results-etherlink-su144-20261103",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-623b39b71cc769727be98a3b",
+      "event_key": "credo-fy2027-q2-results-20261201",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-e32808120d4db0d372a5feaa",
+          "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+          "score": 0.354,
+          "title_similarity": 0.419,
+          "shared_entities": [],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ciena-fy2026-q4-results-20261210"
+        }
+      ],
+      "resolved_entities": [
+        "org-credo"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-0647524e5e0bb6d4cc3dc817",
+      "event_key": "ionq-to-acquire-elisity-20261012",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-1dfa569964c0647af3779200",
+          "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+          "score": 0.386,
+          "title_similarity": 0.142,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203"
+        }
+      ],
+      "resolved_entities": [
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-44a3a7587444562d448ac4a7",
+      "event_key": "ercot-data-center-impact-batch-zero-report-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 6,
+      "candidate_id": "e-fcba3834e3508050619769a9",
+      "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-kv-llmd-tpu-20261222",
+          "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+          "score": 0.394,
+          "title_similarity": 0.283,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "llm-d-tpu-three-tier-kv-cache-20261222"
+        },
+        {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "score": 0.361,
+          "title_similarity": 0.139,
+          "shared_entities": [
+            "project-2bdf5932925584b9",
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "project-2bdf5932925584b9",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 7,
+      "candidate_id": "e-834785e0db04aa299dc339f8",
+      "event_key": "gpu-power-temporal-super-resolution-llm-inference-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 8,
+      "candidate_id": "e-c2eabddef42b1a401de8bc44",
+      "event_key": "cisco-fy2027-q1-results-20261112",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 9,
+      "candidate_id": "e-592b203ed43f7f2011bb1f6f",
+      "event_key": "astera-labs-q3-2026-results-scorpio-x-volume-20261103",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-0f1b24afbbae4bd95e5fc1a3",
+          "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+          "score": 0.408,
+          "title_similarity": 0.342,
+          "shared_entities": [
+            "org-6f41ae374e276746",
+            "product-d569cef4f436fabe"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "astera-orion-compute-agnostic-rack-20261012"
+        }
+      ],
+      "resolved_entities": [
+        "org-6f41ae374e276746",
+        "product-d569cef4f436fabe",
+        "tech-ualink"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 10,
+      "candidate_id": "e-a4de66cea520476845100b4b",
+      "event_key": "ericsson-ai-ran-live-60000-sites-20261211",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.533,
+          "title_similarity": 0.605,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        },
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.474,
+          "title_similarity": 0.306,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        },
+        {
+          "id": "e-dbaf909ea5fcbad7450a9d72",
+          "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+          "score": 0.426,
+          "title_similarity": 0.307,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203"
+        },
+        {
+          "id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "score": 0.416,
+          "title_similarity": 0.299,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029"
+        },
+        {
+          "id": "e-afca875542e299df4d52457a",
+          "title": "Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖",
+          "score": 0.363,
+          "title_similarity": 0.367,
+          "shared_entities": [
+            "org-ericsson"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "verizon-ericsson-pre-standard-6g-outdoor-call-20261015"
+        }
+      ],
+      "resolved_entities": [
+        "org-ericsson",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 11,
+      "candidate_id": "e-592ec3119273aa43b72c1122",
+      "event_key": "verizon-samsung-xeon6-vran-commercial-sites-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-2067040fec9cdb50683e0733",
+          "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+          "score": 0.54,
+          "title_similarity": 0.364,
+          "shared_entities": [
+            "product-4e0dc8d389a9aa41",
+            "tech-06f5812e58c9ed63",
+            "tech-airan",
+            "tech-d8e9cc6cd06afaa2",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "samsung-intel-ai-vran-xeon6-20261222"
+        }
+      ],
+      "resolved_entities": [
+        "org-aacca8bcb37aefa0",
+        "product-4e0dc8d389a9aa41",
+        "tech-06f5812e58c9ed63",
+        "tech-airan",
+        "tech-d8e9cc6cd06afaa2",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 6,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 12,
+      "candidate_id": "e-bb4d7efd13eaab2b6cf6b50d",
+      "event_key": "hammerspace-data-system-kv-cache-tier0-20261117",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 13,
+      "candidate_id": "e-c44bd06533fb5bacb728c4f1",
+      "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-dynamo",
+          "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+          "score": 0.521,
+          "title_similarity": 0.276,
+          "shared_entities": [
+            "org-nvidia",
+            "project-nvidia-dynamo",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-v1-ga-20260312"
+        },
+        {
+          "id": "e-n-patent",
+          "title": "NVIDIA US20260228135A1：KV 逐出与跨数据中心数据平面披露",
+          "score": 0.423,
+          "title_similarity": 0.289,
+          "shared_entities": [
+            "org-nvidia",
+            "tech-kv-cache",
+            "tech-kvdn"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-us20260228135a1-20260806"
+        },
+        {
+          "id": "e-n-dynamo-disaggregation",
+          "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+          "score": 0.399,
+          "title_similarity": 0.24,
+          "shared_entities": [
+            "org-nvidia",
+            "project-nvidia-dynamo",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-dynamo-disaggregated-serving-nixl-documentation"
+        },
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.379,
+          "title_similarity": 0.363,
+          "shared_entities": [
+            "org-nvidia"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        },
+        {
+          "id": "e-36a73e7707ac3599d2a0e1fc",
+          "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+          "score": 0.375,
+          "title_similarity": 0.127,
+          "shared_entities": [
+            "org-nvidia",
+            "project-nvidia-dynamo",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "aws-efav5-nitro-technical-blog-20261221"
+        },
+        {
+          "id": "e-bb4d7efd13eaab2b6cf6b50d",
+          "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
+          "score": 0.371,
+          "title_similarity": 0.322,
+          "shared_entities": [
+            "tech-kv-cache",
+            "tech-kvdn"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "hammerspace-data-system-kv-cache-tier0-20261117"
+        },
+        {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "score": 0.353,
+          "title_similarity": 0.212,
+          "shared_entities": [
+            "tech-kv-cache",
+            "tech-kvdn"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223"
+        },
+        {
+          "id": "e-n-kv-llmd-tpu-20261222",
+          "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+          "score": 0.352,
+          "title_similarity": 0.233,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "llm-d-tpu-three-tier-kv-cache-20261222"
+        }
+      ],
+      "resolved_entities": [
+        "org-nvidia",
+        "project-nvidia-dynamo",
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 6,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

@@ -3492,6 +3492,180 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-11-03",
+      "checked_date": "2026-12-26",
+      "parent": "n-scaleup-eth",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "title": "Arista 2026 年三季度营收 36.6 亿美元同比增长 58.5%，发布以太网纵向扩展机架架构 Etherlink SU-144",
+      "source_type": "SEC 8-K 附件（财报新闻稿）",
+      "summary": "Arista 于 2026-11-03 公布 2026 年三季度业绩：营收 36.6 亿美元，同比增长 58.5%；本季宣布面向纵向扩展与横向扩展 AI 网络的开放以太网机架级架构，其中 Etherlink SU-144 单跳支持每机架最多 144 个加速器；四季度营收指引 39–40 亿美元。",
+      "event_key": "arista-q3-2026-results-etherlink-su144-20261103",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "id": "e-04b5d45af1e6fe6028b6ee13",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Arista",
+        "Etherlink SU-144",
+        "Scale-up",
+        "财报"
+      ],
+      "related": [
+        "n-fabric",
+        "n-scaleout"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "Q3 2026 营收",
+          "value": "36.6 亿美元（同比 +58.5%）",
+          "context": "Arista 财报新闻稿"
+        },
+        {
+          "label": "SU-144 单机架加速器数",
+          "value": "最多 144 个（单跳）",
+          "context": "Arista 架构发布"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "anet",
+            "mention": "Arista",
+            "verification": "新闻稿由 Arista Networks 发布，陈述其业绩与架构发布。",
+            "candidate": {
+              "name": "Arista Networks",
+              "type": "organization",
+              "aliases": [
+                "Arista"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "su144",
+            "mention": "Etherlink SU-144",
+            "verification": "新闻稿称 Etherlink SU-144 为 Arista 的以太网纵向扩展机架架构，单跳支持最多 144 个加速器。",
+            "candidate": {
+              "name": "Arista Etherlink SU-144",
+              "type": "product",
+              "aliases": [
+                "Etherlink SU-144"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文仅在财报中列出架构发布，未说明研发方式、部署对象或运行平台；“发布”也可能被误读为出货，因此只登记实体，不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-04b5d45af1e6fe6028b6ee13.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-10-12",
+      "checked_date": "2026-12-26",
+      "parent": "sec-connectivity",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526419609/ionq-ex99_1.htm",
+      "title": "IonQ 宣布以至多 13 亿美元全股票收购零信任安全公司 Elisity，结合后量子密码与量子密钥分发",
+      "source_type": "SEC 8-K 附件（新闻稿）",
+      "summary": "IonQ 于 2026-10-12 宣布将以全股票方式收购零信任安全公司 Elisity，交易价值至多 13 亿美元（含至多 1.5 亿美元业绩对赌），预计 2026 年第四季度完成；新闻稿称将 Elisity 的零信任能力与 IonQ 的后量子密码和量子密钥分发能力结合，Elisity 拥有 100 多个全球客户部署。",
+      "event_key": "ionq-to-acquire-elisity-20261012",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/0001824920/000119312526419609/ionq-ex99_1.htm",
+      "id": "e-0647524e5e0bb6d4cc3dc817",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "IonQ",
+        "Elisity",
+        "零信任",
+        "后量子密码",
+        "并购"
+      ],
+      "related": [
+        "sec-pqc"
+      ],
+      "entities": [
+        "tech-786b8dee6cdbe805"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ionq",
+            "mention": "IonQ",
+            "verification": "新闻稿由 IonQ 发布，为收购方，提供后量子密码与量子密钥分发能力。",
+            "candidate": {
+              "name": "IonQ",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "elis",
+            "mention": "Elisity",
+            "verification": "新闻稿称 Elisity, Inc. 为零信任安全公司，为被收购方。",
+            "candidate": {
+              "name": "Elisity",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pqc",
+            "mention": "后量子密码",
+            "verification": "新闻稿所述 post-quantum cryptography (PQC) 与既有后量子密码概念一致。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为收购公告，已登记谓词中没有收购关系；IonQ 具备后量子能力是公司自述，未说明具体研发或实现对象，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-1dfa569964c0647af3779200"
+        ],
+        "rationale": "本条是 IonQ 2026-10-12 宣布收购 Elisity 的公司公告；e-1dfa5699 是 NIST 2026-12-03 关于后量子弃用时间表的声明，发布主体、事件类型与日期均不同，仅共享后量子密码概念。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-0647524e5e0bb6d4cc3dc817.md",
+      "resolved_entities": [
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护",
       "parent": "o-dci-lean",
       "event_key": "ciena-mofn-architecture-technical-note-20260514",
@@ -6200,6 +6374,77 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-10",
+      "checked_date": "2026-12-26",
+      "parent": "ai-facility-energy",
+      "source_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+      "title": "ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电",
+      "source_type": "电网运营机构新闻稿",
+      "summary": "ERCOT 于 2026-12-10 发布数据中心州与社区影响报告及 Batch Zero 核查报告：分析了 400 多个数据中心开发商提交的近 56,000 个数据点，结论是 252 个大负荷（峰值 166,798 MW）中 234 个（155,555 MW）符合条件；此前互联队列跟踪约 474,000 MW 大负荷、约九成为数据中心与加密挖矿；ERCOT 已暂停 Batch Zero 研究及 75 MW 以上数据中心和加密挖矿设施的新通电，计划 2027 年 1 月恢复 Batch Zero 研究。",
+      "event_key": "ercot-data-center-impact-batch-zero-report-20261210",
+      "source_key": "url:https://ercot.com/news/release/12102026-ercot-publishes-data",
+      "id": "e-44a3a7587444562d448ac4a7",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ERCOT",
+        "数据中心",
+        "大负荷",
+        "电网"
+      ],
+      "related": [
+        "ai-grid-workload-orchestration"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "Batch Zero 合格大负荷",
+          "value": "234 个，155,555 MW",
+          "context": "ERCOT 新闻稿"
+        },
+        {
+          "label": "大负荷互联队列",
+          "value": "约 474,000 MW",
+          "context": "ERCOT 新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ercot",
+            "mention": "ERCOT",
+            "verification": "新闻稿由德州电力可靠性委员会 ERCOT 发布，为电网运营机构。",
+            "candidate": {
+              "name": "Electric Reliability Council of Texas",
+              "type": "organization",
+              "aliases": [
+                "ERCOT"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为电网运营机构发布的核查数据与暂停决定，不涉及技术研发、采用或运行平台关系，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-44a3a7587444562d448ac4a7.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "中国电信云计算研究院与复旦大学的 Handoff 将 KV Cache 跨模型迁移分解为逐层复用、发送端/接收端投影或重算，通过实测代价和任务质量门限离线规划。这是北美跨模型状态网络研究的必要国际比较，而非北美成果。",
       "source_url": "https://arxiv.org/abs/2612.34363",
       "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
@@ -6798,6 +7043,282 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-11-03",
+      "checked_date": "2026-12-26",
+      "parent": "n-scaleup",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+      "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
+      "source_type": "SEC 8-K 附件（财报新闻稿）",
+      "summary": "Astera Labs 于 2026-11-03 公布 2026 年三季度业绩：营收 5.849 亿美元创纪录，环比增长 49%、同比增长 154%；增长由 Scorpio X 系列 320 通道 fabric 交换的量产带动，Scorpio 已进入大规模量产并成为按收入计最大的产品线；Orion 机架架构的高基数 320 通道 PCIe 交换 fabric 可从每 pod 8 个扩展到 160 个加速器；UALink 2.0 仅出现在前瞻性表述中。",
+      "event_key": "astera-labs-q3-2026-results-scorpio-x-volume-20261103",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+      "id": "e-592b203ed43f7f2011bb1f6f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Astera Labs",
+        "Scorpio X",
+        "Scale-up",
+        "财报",
+        "UALink"
+      ],
+      "related": [
+        "n-scaleup-eth"
+      ],
+      "entities": [
+        "org-6f41ae374e276746",
+        "product-d569cef4f436fabe",
+        "tech-ualink"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "Q3 2026 营收",
+          "value": "5.849 亿美元（同比 +154%）",
+          "context": "Astera Labs 财报新闻稿"
+        },
+        {
+          "label": "Orion 每 pod 加速器数",
+          "value": "8 至 160 个",
+          "context": "Astera Labs 财报新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "alab",
+            "mention": "Astera Labs",
+            "verification": "新闻稿由 Astera Labs 发布，陈述其业绩与产品量产状态。",
+            "canonical_id": "org-6f41ae374e276746"
+          },
+          {
+            "key": "orion",
+            "mention": "Orion",
+            "verification": "新闻稿所述 Orion 机架架构与既有 Astera Labs Orion 产品实体一致。",
+            "canonical_id": "product-d569cef4f436fabe"
+          },
+          {
+            "key": "ual",
+            "mention": "UALink",
+            "verification": "新闻稿前瞻性表述中的 UALink 2.0 即 UALink 纵向互连规范。",
+            "canonical_id": "tech-ualink"
+          },
+          {
+            "key": "scx",
+            "mention": "Scorpio X",
+            "verification": "新闻稿称 Scorpio X-Series 320-lane fabric switch 为 Astera Labs 的交换产品，已大规模量产。",
+            "candidate": {
+              "name": "Astera Labs Scorpio X-Series",
+              "type": "product",
+              "aliases": [
+                "Scorpio X",
+                "Scorpio X-Series"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为财报新闻稿，Scorpio X 量产与 Orion 架构为公司自述，未说明部署客户或运行平台；UALink 仅为前瞻性表述，不能写成实现或采用，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-0f1b24afbbae4bd95e5fc1a3"
+        ],
+        "rationale": "本条是 Astera Labs 2026-11-03 季度业绩与 Scorpio X 量产状态；e-0f1b24af 是 2026-10 Orion 参考架构发布，同一公司但事件类型（财报与量产 vs 架构发布）与日期不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-592b203ed43f7f2011bb1f6f.md",
+      "resolved_entities": [
+        {
+          "id": "org-6f41ae374e276746",
+          "name": "Astera Labs",
+          "type": "organization",
+          "matched_aliases": [
+            "Astera Labs"
+          ]
+        },
+        {
+          "id": "product-d569cef4f436fabe",
+          "name": "Astera Labs Orion",
+          "type": "product",
+          "matched_aliases": [
+            "Orion"
+          ]
+        },
+        {
+          "id": "tech-ualink",
+          "name": "UALink",
+          "type": "concept",
+          "matched_aliases": [
+            "UALink"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-10",
+      "checked_date": "2026-12-26",
+      "parent": "w-ai-ran-cpu",
+      "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+      "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
+      "source_type": "公司新闻稿",
+      "summary": "Samsung 于 2026-12-10 宣布与 Verizon 在其现网成功上线使用 Samsung 虚拟化 RAN 的商用站点，硬件为最多 72 核的 Intel Xeon 6 SoC，小区容量提升 2.5 倍、每瓦性能提升 1.75 倍，并启用 AI 上下行信道分类与 AI 链路自适应等功能。",
+      "event_key": "verizon-samsung-xeon6-vran-commercial-sites-20261210",
+      "source_key": "url:https://samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran",
+      "id": "e-592ec3119273aa43b72c1122",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Verizon",
+        "Samsung AI vRAN",
+        "Intel Xeon 6 SoC",
+        "vRAN",
+        "AI-RAN",
+        "RAN"
+      ],
+      "related": [
+        "w-ai-ran"
+      ],
+      "entities": [
+        "org-aacca8bcb37aefa0",
+        "product-4e0dc8d389a9aa41",
+        "tech-06f5812e58c9ed63",
+        "tech-airan",
+        "tech-d8e9cc6cd06afaa2",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "小区容量",
+          "value": "提升 2.5 倍",
+          "context": "Samsung 新闻稿，厂商口径"
+        },
+        {
+          "label": "每瓦性能",
+          "value": "提升 1.75 倍",
+          "context": "Samsung 新闻稿，厂商口径"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vz",
+            "mention": "Verizon",
+            "verification": "新闻稿称在 Verizon 现网上线商用站点，Verizon 为运营商。",
+            "canonical_id": "org-aacca8bcb37aefa0"
+          },
+          {
+            "key": "svran",
+            "mention": "Samsung AI vRAN",
+            "verification": "新闻稿所述 Samsung 虚拟化 RAN 及其 AI 功能，与既有 Samsung AI vRAN 实体一致。",
+            "canonical_id": "tech-d8e9cc6cd06afaa2"
+          },
+          {
+            "key": "xeon",
+            "mention": "Intel Xeon 6 SoC",
+            "verification": "新闻稿称硬件为最多 72 核的 Intel Xeon 6 SoC，与既有产品实体一致。",
+            "canonical_id": "product-4e0dc8d389a9aa41"
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "新闻稿所述在 vRAN 中启用 AI 信道分类与 AI 链路自适应，属于在无线接入网中融合 AI 推理，与既有 AI-RAN 概念一致。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "新闻稿所述 virtualized RAN 属于无线接入网，RAN 即无线接入网。",
+            "canonical_id": "tech-ran"
+          },
+          {
+            "key": "vran",
+            "mention": "vRAN",
+            "verification": "新闻稿所述 virtualized RAN 即虚拟化无线接入网。",
+            "canonical_id": "tech-06f5812e58c9ed63"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文说明站点使用 Samsung vRAN 与 Intel Xeon 6 SoC，但未分别陈述软件与硬件的运行关系；既有库中同类关系已由 Intel 公告证据记录，本条不重复建立，避免同一关系被不同口径重复计数。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "rationale": "本条是 2026-12-10 Samsung 宣布与 Verizon 在现网上线商用站点；e-2067040f 是 2026-12-22 Intel 发布的 Samsung AI vRAN 商用就绪与现场试验结果，发布方、事件内容（运营商站点上线 vs 产品就绪与试验数据）与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-592ec3119273aa43b72c1122.md",
+      "resolved_entities": [
+        {
+          "id": "org-aacca8bcb37aefa0",
+          "name": "Verizon",
+          "type": "organization",
+          "matched_aliases": [
+            "Verizon"
+          ]
+        },
+        {
+          "id": "product-4e0dc8d389a9aa41",
+          "name": "Intel Xeon 6 SoC",
+          "type": "product",
+          "matched_aliases": [
+            "Intel Xeon 6 SoC"
+          ]
+        },
+        {
+          "id": "tech-06f5812e58c9ed63",
+          "name": "Virtualized Radio Access Network",
+          "type": "technology",
+          "matched_aliases": [
+            "vRAN"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-d8e9cc6cd06afaa2",
+          "name": "Samsung AI vRAN",
+          "type": "technology",
+          "matched_aliases": [
+            "Samsung AI vRAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "akamai-ai-grid-inference-orchestration-20260316",
       "title": "Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面",
       "parent": "n-wa",
@@ -7328,6 +7849,77 @@
           "matched_aliases": [
             "后量子密码",
             "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-01",
+      "checked_date": "2026-12-26",
+      "parent": "n-scaleout",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+      "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
+      "source_type": "SEC 8-K 附件（财报新闻稿）",
+      "summary": "Credo 于 2026-12-01 公布 2027 财年第二季度业绩：营收 5.402 亿美元，环比增长 12.8%、同比增长 101.5%；第三季度营收指引 6.45–6.55 亿美元；公司称其全谱系连接策略面向前端、横向扩展、纵向扩展与 scale-in 连接市场。",
+      "event_key": "credo-fy2027-q2-results-20261201",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+      "id": "e-623b39b71cc769727be98a3b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Credo",
+        "财报",
+        "AI 互连"
+      ],
+      "related": [
+        "n-scaleup"
+      ],
+      "entities": [
+        "org-credo"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "FY27 Q2 营收",
+          "value": "5.402 亿美元（同比 +101.5%）",
+          "context": "Credo 财报新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "credo",
+            "mention": "Credo",
+            "verification": "新闻稿由 Credo Technology 发布，陈述其自身业绩与指引。",
+            "canonical_id": "org-credo"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-e32808120d4db0d372a5feaa"
+        ],
+        "rationale": "本条是 Credo 2026-12-01 的 FY27 Q2 财报；e-e3280812 是同批提交的 Ciena 2026-12-10 FY26 Q4 财报，公司、财季与日期均不同，只是同为财报类事件，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-623b39b71cc769727be98a3b.md",
+      "resolved_entities": [
+        {
+          "id": "org-credo",
+          "name": "Credo",
+          "type": "organization",
+          "matched_aliases": [
+            "Credo"
           ]
         }
       ],
@@ -8276,6 +8868,70 @@
           "type": "concept",
           "matched_aliases": [
             "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-22",
+      "checked_date": "2026-12-26",
+      "parent": "ai-facility-energy",
+      "source_url": "https://arxiv.org/abs/2612.38030",
+      "title": "GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%",
+      "source_type": "arXiv 预印本",
+      "summary": "arXiv 2026-12-22 论文提出在运行时由 NVML 遥测与 vLLM 请求日志重建最高 20 Hz 的 GPU 功率轨迹：功率估计误差降低 71%（MAE 4.05 W 对比原始 NVML 13.79 W），单请求能耗归因误差降低 89%（14.3% 降至 1.55%），在闭环功率封顶中越限检出率 64%，原始 NVML 为 42%。",
+      "event_key": "gpu-power-temporal-super-resolution-llm-inference-20261222",
+      "source_key": "url:https://arxiv.org/abs/2612.38030",
+      "id": "e-834785e0db04aa299dc339f8",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "GPU 功率",
+        "NVML",
+        "vLLM",
+        "能耗计量"
+      ],
+      "related": [
+        "ai-grid-workload-orchestration"
+      ],
+      "entities": [
+        "project-ec8207a3dde607f7"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "论文使用 vLLM 请求日志重建功率轨迹，与既有 vLLM 项目一致。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "论文只把 vLLM 请求日志作为输入数据，未说明方法依赖或运行在 vLLM 之上，写成 uses 或 runs_on 会超出原文，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-834785e0db04aa299dc339f8.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
           ]
         }
       ],
@@ -10467,6 +11123,113 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-11",
+      "checked_date": "2026-12-26",
+      "parent": "w-ai-ran",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+      "source_type": "公司新闻稿",
+      "summary": "Ericsson 于 2026-12-11 发布新闻稿称，其 AI RAN 已在商用客户网络的 6 万多个站点运行，并有 15 个以上 AI RAN 商用部署与现场试验，覆盖北美、亚洲、欧洲与中东的运营商；推理能力运行在带扩展 AI 推理能力的 Ericsson Silicon 上，基于 Ericsson 多核架构（EMCA）。",
+      "event_key": "ericsson-ai-ran-live-60000-sites-20261211",
+      "source_key": "url:https://ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "id": "e-a4de66cea520476845100b4b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Ericsson",
+        "AI-RAN",
+        "RAN",
+        "专用芯片"
+      ],
+      "related": [
+        "w-ai-ran-cpu"
+      ],
+      "entities": [
+        "org-ericsson",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "AI RAN 商用站点",
+          "value": "超过 60,000 个",
+          "context": "Ericsson 新闻稿，厂商汇总口径"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "eric",
+            "mention": "Ericsson",
+            "verification": "新闻稿由 Ericsson 发布，陈述其 AI RAN 部署与芯片。",
+            "canonical_id": "org-ericsson"
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "新闻稿所述 AI RAN 即在无线接入网中融合 AI 推理，与既有 AI-RAN 概念一致。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "新闻稿所述 AI RAN 部署在运营商无线接入网中，RAN 即无线接入网。",
+            "canonical_id": "tech-ran"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文只给出厂商汇总的部署站点与芯片，未点名运营商或说明具体运行平台映射；Ericsson Silicon 未登记为实体，写成 runs_on 缺少可核对的客体，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-afca875542e299df4d52457a",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "本条是 Ericsson 2026-12-11 公布 AI RAN 商用站点规模；e-w-6g-ran-ericsson 是 6G RAN 架构进展，e-afca8755 是 Verizon/Ericsson 7 GHz 外场通话，e-dbaf909e 是 T-Mobile 商用站点，e-w-air 与 e-w-air-alliance 为 SoftBank 试验与联盟方向，主体、事件与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-a4de66cea520476845100b4b.md",
+      "resolved_entities": [
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI RAN",
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "w-arch",
       "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
       "event_key": "ast-spacemobile-q3-2026-results-20261109",
@@ -11274,6 +12037,99 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-11-17",
+      "checked_date": "2026-12-26",
+      "parent": "n-kvdn",
+      "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+      "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
+      "source_type": "公司新闻稿（Business Wire 分发）",
+      "summary": "Hammerspace 于 2026-11-17 发布 Data System：其 KV 缓存存储用 Tier 0 把集群内服务器本地 NVMe 统一成共享的高性能上下文存储；OFP 存储系统现可报价，2027 年上半年出货，公司称每机架单元写吞吐 390 GB/s。",
+      "event_key": "hammerspace-data-system-kv-cache-tier0-20261117",
+      "source_key": "url:https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+      "id": "e-bb4d7efd13eaab2b6cf6b50d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Hammerspace",
+        "KV Cache",
+        "存储",
+        "Tier 0",
+        "KVDN"
+      ],
+      "related": [
+        "n-kv2"
+      ],
+      "entities": [
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "hs",
+            "mention": "Hammerspace",
+            "verification": "新闻稿发布方为 Hammerspace，为数据存储软件公司。",
+            "candidate": {
+              "name": "Hammerspace",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvdn",
+            "mention": "KVDN",
+            "verification": "产品把集群内 KV 缓存汇成共享上下文存储，属于推理状态在集群内分发与共享的 KV 分发网络范畴，与既有 KVDN 概念一致。",
+            "canonical_id": "tech-kvdn"
+          },
+          {
+            "key": "kv",
+            "mention": "KV Cache",
+            "verification": "新闻稿所述 KV cache storage 即推理 KV 缓存存储，与既有 KV Cache 概念一致。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为产品发布，说明产品提供 KV 缓存存储能力；已登记谓词中“实现”需要可核对的机制细节，新闻稿仅为功能描述，且产品尚未出货，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-bb4d7efd13eaab2b6cf6b50d.md",
+      "resolved_entities": [
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache",
+            "KV 缓存"
+          ]
+        },
+        {
+          "id": "tech-kvdn",
+          "name": "KV Distribution Network",
+          "type": "concept",
+          "matched_aliases": [
+            "KVDN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-09-15",
       "source_type": "设备商官方技术演示披露",
       "parent": "ai-facility-energy",
@@ -11477,6 +12333,228 @@
           "matched_aliases": [
             "NVIDIA DSX Flex",
             "DSX Flex"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-11-12",
+      "checked_date": "2026-12-26",
+      "parent": "n-fabric",
+      "source_url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+      "title": "Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元",
+      "source_type": "公司财报新闻稿（投资者关系网站）",
+      "summary": "Cisco 于 2026-11-12 公布 2027 财年第一季度（截至 2026-10-24）业绩：营收 185 亿美元创纪录，同比增长 24%，网络产品增长 43%；公司将来自超大规模云厂商的 2027 财年 AI 基础设施收入预期上调至 90 亿美元，为 2026 财年的两倍以上；CEO 称处于多年网络超级周期的早期。",
+      "event_key": "cisco-fy2027-q1-results-20261112",
+      "source_key": "url:https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+      "id": "e-c2eabddef42b1a401de8bc44",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Cisco",
+        "财报",
+        "AI 网络"
+      ],
+      "related": [
+        "n-scaleout"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "FY27 Q1 营收",
+          "value": "185 亿美元（同比 +24%）",
+          "context": "Cisco 财报新闻稿"
+        },
+        {
+          "label": "FY27 超大规模云 AI 基础设施收入预期",
+          "value": "90 亿美元",
+          "context": "Cisco 财报新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "csco",
+            "mention": "Cisco",
+            "verification": "新闻稿由 Cisco Systems 发布，陈述其自身业绩与预期。",
+            "candidate": {
+              "name": "Cisco Systems",
+              "type": "organization",
+              "aliases": [
+                "Cisco"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-c2eabddef42b1a401de8bc44.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-11-05",
+      "checked_date": "2026-12-26",
+      "parent": "n-kvdn",
+      "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+      "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+      "source_type": "公司新闻稿",
+      "summary": "Supermicro 于 2026-11-05 宣布联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案，组合 Supermicro 全闪存服务器、IBM Storage Scale、NVIDIA Dynamo 与 NVIDIA Spectrum-X 以太网交换；联合测试中，在 1200 亿参数模型与 130,000 token 提示下首 token 时延最多快 56 倍。",
+      "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105",
+      "source_key": "url:https://supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+      "id": "e-c44bd06533fb5bacb728c4f1",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Supermicro",
+        "IBM",
+        "NVIDIA Dynamo",
+        "KV Cache",
+        "KVDN"
+      ],
+      "related": [
+        "n-kv2"
+      ],
+      "entities": [
+        "org-nvidia",
+        "project-nvidia-dynamo",
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "首 token 时延加速",
+          "value": "最多 56 倍（130,000 token 提示）",
+          "context": "Supermicro 新闻稿，厂商联合测试"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "smci",
+            "mention": "Supermicro",
+            "verification": "新闻稿由 Supermicro 发布，为方案提供方。",
+            "candidate": {
+              "name": "Super Micro Computer",
+              "type": "organization",
+              "aliases": [
+                "Supermicro"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ibm",
+            "mention": "IBM",
+            "verification": "新闻稿称方案使用 IBM Storage Scale，IBM 为合作方。",
+            "candidate": {
+              "name": "IBM",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nv",
+            "mention": "NVIDIA",
+            "verification": "新闻稿称方案使用 NVIDIA Dynamo 与 Spectrum-X 交换，NVIDIA 为合作方。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "dyn",
+            "mention": "NVIDIA Dynamo",
+            "verification": "新闻稿所述 NVIDIA Dynamo 与既有 NVIDIA Dynamo 项目一致。",
+            "canonical_id": "project-nvidia-dynamo"
+          },
+          {
+            "key": "kvdn",
+            "mention": "KVDN",
+            "verification": "方案提供跨节点共享的 KV 缓存层，属于推理状态在集群内分发与共享的 KV 分发网络范畴，与既有 KVDN 概念一致。",
+            "canonical_id": "tech-kvdn"
+          },
+          {
+            "key": "kv",
+            "mention": "KV Cache",
+            "verification": "新闻稿所述共享 KV cache 存储与既有 KV Cache 概念一致。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文列出方案组件，但未说明各组件之间的运行或依赖关系，也没有新的研发主体；组件清单不足以支持 uses 或 runs_on 的方向性陈述，因此不建立关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-n-dynamo",
+          "e-n-dynamo-disaggregation",
+          "e-n-kv-llmd-tpu-20261222",
+          "e-n-patent",
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "本条是 Supermicro 2026-11-05 联合 IBM 与 NVIDIA 推出 KV 缓存存储方案；相邻条目分别是 NVIDIA Dynamo 发布与分离推理、KV 相关专利、NVIDIA CPO 交换机、AWS EFAv5、Cloudflare 分离推理、llm-d TPU 三层 KV，以及同批提交的 Hammerspace 2026-11-17 存储产品发布，均非同一主体组合与事件，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-c44bd06533fb5bacb728c4f1.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "project-nvidia-dynamo",
+          "name": "NVIDIA Dynamo",
+          "type": "project",
+          "matched_aliases": [
+            "NVIDIA Dynamo",
+            "Dynamo"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache",
+            "KV 缓存"
+          ]
+        },
+        {
+          "id": "tech-kvdn",
+          "name": "KV Distribution Network",
+          "type": "concept",
+          "matched_aliases": [
+            "KVDN"
           ]
         }
       ],
@@ -13397,6 +14475,96 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-10",
+      "checked_date": "2026-12-26",
+      "parent": "o-transport",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+      "source_type": "SEC 8-K 附件（财报新闻稿）",
+      "summary": "Ciena 于 2026-12-10 公布 2026 财年第四季度业绩：季度营收 18.0 亿美元，同比增长 33%；全年营收 64.7 亿美元，同比增长 36%；公司称订单与积压创纪录，将 2027 财年营收指引上调至 86 亿美元（±2 亿美元），同时计提了高于预期的过剩与陈旧库存费用。",
+      "event_key": "ciena-fy2026-q4-results-20261210",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+      "id": "e-e32808120d4db0d372a5feaa",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Ciena",
+        "财报",
+        "光传输",
+        "数据中心互联"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [
+        "org-1db9e4de9eaff213",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "FY26 Q4 营收",
+          "value": "18.0 亿美元（同比 +33%）",
+          "context": "Ciena 财报新闻稿"
+        },
+        {
+          "label": "FY27 营收指引",
+          "value": "86 亿美元 ±2 亿美元",
+          "context": "Ciena 财报新闻稿"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ciena",
+            "mention": "Ciena",
+            "verification": "新闻稿由 Ciena Corporation 发布，陈述其自身业绩与指引。",
+            "canonical_id": "org-1db9e4de9eaff213"
+          },
+          {
+            "key": "dci",
+            "mention": "数据中心互联",
+            "verification": "本条标签“数据中心互联”指 Ciena 所服务的数据中心互联光传输市场，与既有 DCI 概念一致。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-e32808120d4db0d372a5feaa.md",
+      "resolved_entities": [
+        {
+          "id": "org-1db9e4de9eaff213",
+          "name": "Ciena",
+          "type": "organization",
+          "matched_aliases": [
+            "Ciena"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "数据中心互联"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
       "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
       "source_type": "arXiv 预印本论文",
@@ -13917,6 +15085,110 @@
           "type": "concept",
           "matched_aliases": [
             "硅光"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-10-27",
+      "checked_date": "2026-12-26",
+      "parent": "w-spectrum",
+      "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+      "title": "FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统",
+      "source_type": "FCC 局级命令（DA 26-1160）",
+      "summary": "FCC 空间局、工程技术办公室与国际事务办公室于 2026-10-27 发布 DA 26-1160，批准 Globalstar 向 Amazon 转让执照与控制权的申请；命令称 Amazon 计划利用 Globalstar 的 MSS 频谱（1610–1626.5 MHz 上行、2483.5–2500 MHz 下行）与卫星基础设施部署全球卫星直连系统。",
+      "event_key": "fcc-da-26-1160-amazon-globalstar-transfer-20261027",
+      "source_key": "url:https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+      "id": "e-e9236de18ed25c5e5b7946b1",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FCC",
+        "Amazon",
+        "Globalstar",
+        "卫星直连",
+        "频谱"
+      ],
+      "related": [
+        "w-arch"
+      ],
+      "entities": [
+        "tech-523964194daadaf3"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "fcc",
+            "mention": "FCC",
+            "verification": "命令由美国联邦通信委员会空间局等发布，为监管机构。",
+            "candidate": {
+              "name": "Federal Communications Commission",
+              "type": "organization",
+              "aliases": [
+                "FCC"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "amzn",
+            "mention": "Amazon",
+            "verification": "命令中受让方为 Amazon（Amazon.com），计划部署全球卫星直连系统。",
+            "candidate": {
+              "name": "Amazon",
+              "type": "organization",
+              "aliases": [
+                "Amazon.com"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "gsat",
+            "mention": "Globalstar",
+            "verification": "命令中转让方为 Globalstar，持有 MSS 频谱与卫星基础设施。",
+            "candidate": {
+              "name": "Globalstar",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "d2d",
+            "mention": "卫星直连",
+            "verification": "命令所述 global D2D system 即卫星直连设备系统，与既有卫星直连概念一致。",
+            "canonical_id": "tech-523964194daadaf3"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为监管授权与执照转让，已登记谓词没有“授权/收购”关系；计划部署属于未实施的意图，不能写成 uses 或 develops，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-cce08ead73a5c8ed2839002b"
+        ],
+        "rationale": "本条是 FCC 2026-10-27 批准 Globalstar 向 Amazon 转让执照的 DA 26-1160；e-cce08ead 是 2026-10-06 对 SpaceX 星座申请的 DA 26-1078，申请人、命令编号、频段与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-e9236de18ed25c5e5b7946b1.md",
+      "resolved_entities": [
+        {
+          "id": "tech-523964194daadaf3",
+          "name": "Direct-to-device satellite connectivity",
+          "type": "technology",
+          "matched_aliases": [
+            "卫星直连"
           ]
         }
       ],
@@ -14746,6 +16018,116 @@
           "type": "concept",
           "matched_aliases": [
             "解码"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-24",
+      "checked_date": "2026-12-26",
+      "parent": "n-kv2",
+      "source_url": "https://arxiv.org/abs/2612.40458",
+      "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+      "source_type": "arXiv 预印本",
+      "summary": "Rivus（arXiv 2026-12-24）把 KV 缓存放在远端 CPU 内存并经 RDMA 提供给 GPU：消除 PagedAttention 造成的 RDMA 传输碎片，并按层把远端传输与预填充计算重叠，以按时完成所需的最低带宽调度传输；在 16K–128K 前缀上达到本地 GPU 性能的 95.4%–99.7%，相比 Mooncake、LMCache、FlexKV 首 token 时延最多降低 19.9 倍。",
+      "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224",
+      "source_key": "url:https://arxiv.org/abs/2612.40458",
+      "id": "e-fcba3834e3508050619769a9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "KV Cache",
+        "RDMA",
+        "Rivus",
+        "Mooncake"
+      ],
+      "related": [
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-2bdf5932925584b9",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "kv",
+            "mention": "KV Cache",
+            "verification": "论文研究对象为推理 KV 缓存，与既有 KV Cache 概念一致。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "mc",
+            "mention": "Mooncake",
+            "verification": "论文以 Mooncake 作为对比基线之一，与既有 Mooncake 项目实体一致。",
+            "canonical_id": "project-2bdf5932925584b9"
+          },
+          {
+            "key": "pf",
+            "mention": "预填充",
+            "verification": "论文把远端 KV 传输与预填充（prefill）计算重叠，与既有 Prefill 概念一致。",
+            "canonical_id": "tech-prefill"
+          },
+          {
+            "key": "rivus",
+            "mention": "Rivus",
+            "verification": "论文提出的远端 CPU 内存 KV 缓存服务系统。",
+            "candidate": {
+              "name": "Rivus",
+              "type": "project",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "论文中 Mooncake 只是对比基线，不是 Rivus 的依赖或演进来源；Rivus 的机制是研究原型，摘要未说明运行平台，因此不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-9a5685a750a3733ac422f1a5",
+          "e-n-kv-llmd-tpu-20261222"
+        ],
+        "rationale": "本条是 2026-12-24 Rivus 论文（远端 CPU 内存经 RDMA 提供 KV 缓存）；e-n-kv-llmd-tpu 是 llm-d 在 TPU 上的三层 KV 缓存发布，e-9a5685a7 是 Cloudflare 多模态分离推理生产上线，主体、机制与日期均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "daily-research",
+        "issue": 210,
+        "base_sha": "0e9c7b846251c09c845930640288f92db5f65937"
+      },
+      "path": "nodes/e-fcba3834e3508050619769a9.md",
+      "resolved_entities": [
+        {
+          "id": "project-2bdf5932925584b9",
+          "name": "Mooncake",
+          "type": "project",
+          "matched_aliases": [
+            "Mooncake"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache",
+            "KV 缓存"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "预填充"
           ]
         }
       ],
@@ -21763,9 +23145,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 57,
-        "closed": 18,
-        "entity_candidates": 41,
+        "pending": 66,
+        "closed": 23,
+        "entity_candidates": 55,
         "relation_candidates": 55,
         "trend_candidates": 4
       },
@@ -21784,6 +23166,76 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-04b5d45af1e6fe6028b6ee13",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "anet",
+              "mention": "Arista",
+              "verification": "新闻稿由 Arista Networks 发布，陈述其业绩与架构发布。",
+              "candidate": {
+                "name": "Arista Networks",
+                "type": "organization",
+                "aliases": [
+                  "Arista"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "su144",
+              "mention": "Etherlink SU-144",
+              "verification": "新闻稿称 Etherlink SU-144 为 Arista 的以太网纵向扩展机架架构，单跳支持最多 144 个加速器。",
+              "candidate": {
+                "name": "Arista Etherlink SU-144",
+                "type": "product",
+                "aliases": [
+                  "Etherlink SU-144"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文仅在财报中列出架构发布，未说明研发方式、部署对象或运行平台；“发布”也可能被误读为出货，因此只登记实体，不建立方向性关系。"
+        },
+        {
+          "id": "e-0647524e5e0bb6d4cc3dc817",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ionq",
+              "mention": "IonQ",
+              "verification": "新闻稿由 IonQ 发布，为收购方，提供后量子密码与量子密钥分发能力。",
+              "candidate": {
+                "name": "IonQ",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "elis",
+              "mention": "Elisity",
+              "verification": "新闻稿称 Elisity, Inc. 为零信任安全公司，为被收购方。",
+              "candidate": {
+                "name": "Elisity",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为收购公告，已登记谓词中没有收购关系；IonQ 具备后量子能力是公司自述，未说明具体研发或实现对象，因此不建立方向性关系。"
         },
         {
           "id": "e-071a7ad4a0538da550b9400c",
@@ -22406,6 +23858,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-44a3a7587444562d448ac4a7",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "ercot",
+              "mention": "ERCOT",
+              "verification": "新闻稿由德州电力可靠性委员会 ERCOT 发布，为电网运营机构。",
+              "candidate": {
+                "name": "Electric Reliability Council of Texas",
+                "type": "organization",
+                "aliases": [
+                  "ERCOT"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为电网运营机构发布的核查数据与暂停决定，不涉及技术研发、采用或运行平台关系，因此不建立方向性关系。"
+        },
+        {
           "id": "e-470ae3b79587f43bb8f101c5",
           "state": "closed",
           "entities": [],
@@ -22510,6 +23985,38 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-592b203ed43f7f2011bb1f6f",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "scx",
+              "mention": "Scorpio X",
+              "verification": "新闻稿称 Scorpio X-Series 320-lane fabric switch 为 Astera Labs 的交换产品，已大规模量产。",
+              "candidate": {
+                "name": "Astera Labs Scorpio X-Series",
+                "type": "product",
+                "aliases": [
+                  "Scorpio X",
+                  "Scorpio X-Series"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为财报新闻稿，Scorpio X 量产与 Orion 架构为公司自述，未说明部署客户或运行平台；UALink 仅为前瞻性表述，不能写成实现或采用，因此不建立方向性关系。"
+        },
+        {
+          "id": "e-592ec3119273aa43b72c1122",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文说明站点使用 Samsung vRAN 与 Intel Xeon 6 SoC，但未分别陈述软件与硬件的运行关系；既有库中同类关系已由 Intel 公告证据记录，本条不重复建立，避免同一关系被不同口径重复计数。"
+        },
+        {
           "id": "e-5a5396b544689ba3370a0018",
           "state": "pending",
           "entities": [],
@@ -22578,6 +24085,14 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-623b39b71cc769727be98a3b",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
         },
         {
           "id": "e-67257e4a91868503f4bf3e45",
@@ -22828,6 +24343,14 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-834785e0db04aa299dc339f8",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "论文只把 vLLM 请求日志作为输入数据，未说明方法依赖或运行在 vLLM 之上，写成 uses 或 runs_on 会超出原文，因此不建立方向性关系。"
         },
         {
           "id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -23288,6 +24811,14 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-a4de66cea520476845100b4b",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文只给出厂商汇总的部署站点与芯片，未点名运营商或说明具体运行平台映射；Ericsson Silicon 未登记为实体，写成 runs_on 缺少可核对的客体，因此不建立方向性关系。"
+        },
+        {
           "id": "e-a8efab6ffd25211bf6079aee",
           "state": "pending",
           "entities": [
@@ -23425,6 +24956,27 @@
           "trend_candidates": []
         },
         {
+          "id": "e-bb4d7efd13eaab2b6cf6b50d",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "hs",
+              "mention": "Hammerspace",
+              "verification": "新闻稿发布方为 Hammerspace，为数据存储软件公司。",
+              "candidate": {
+                "name": "Hammerspace",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为产品发布，说明产品提供 KV 缓存存储能力；已登记谓词中“实现”需要可核对的机制细节，新闻稿仅为功能描述，且产品尚未出货，因此不建立方向性关系。"
+        },
+        {
           "id": "e-c1af66c1f7bd0b4860e67fb8",
           "state": "pending",
           "entities": [],
@@ -23468,6 +25020,64 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-c2eabddef42b1a401de8bc44",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "csco",
+              "mention": "Cisco",
+              "verification": "新闻稿由 Cisco Systems 发布，陈述其自身业绩与预期。",
+              "candidate": {
+                "name": "Cisco Systems",
+                "type": "organization",
+                "aliases": [
+                  "Cisco"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
+        },
+        {
+          "id": "e-c44bd06533fb5bacb728c4f1",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "smci",
+              "mention": "Supermicro",
+              "verification": "新闻稿由 Supermicro 发布，为方案提供方。",
+              "candidate": {
+                "name": "Super Micro Computer",
+                "type": "organization",
+                "aliases": [
+                  "Supermicro"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ibm",
+              "mention": "IBM",
+              "verification": "新闻稿称方案使用 IBM Storage Scale，IBM 为合作方。",
+              "candidate": {
+                "name": "IBM",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文列出方案组件，但未说明各组件之间的运行或依赖关系，也没有新的研发主体；组件清单不足以支持 uses 或 runs_on 的方向性陈述，因此不建立关系。"
         },
         {
           "id": "e-c596ea01893fe07357c99198",
@@ -23783,6 +25393,14 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-e32808120d4db0d372a5feaa",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
+        },
+        {
           "id": "e-e40d5f24784852c4c2cc85d4",
           "state": "pending",
           "entities": [],
@@ -23889,6 +25507,55 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": "NPO/CPO 共用技术构件不是因果、通用必要条件或同义关系；2D VCSEL NPO 模块图片并未提供独立测试条件，暂不将其泛化为正式采用关系。"
+        },
+        {
+          "id": "e-e9236de18ed25c5e5b7946b1",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fcc",
+              "mention": "FCC",
+              "verification": "命令由美国联邦通信委员会空间局等发布，为监管机构。",
+              "candidate": {
+                "name": "Federal Communications Commission",
+                "type": "organization",
+                "aliases": [
+                  "FCC"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "amzn",
+              "mention": "Amazon",
+              "verification": "命令中受让方为 Amazon（Amazon.com），计划部署全球卫星直连系统。",
+              "candidate": {
+                "name": "Amazon",
+                "type": "organization",
+                "aliases": [
+                  "Amazon.com"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "gsat",
+              "mention": "Globalstar",
+              "verification": "命令中转让方为 Globalstar，持有 MSS 频谱与卫星基础设施。",
+              "candidate": {
+                "name": "Globalstar",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为监管授权与执照转让，已登记谓词没有“授权/收购”关系；计划部署属于未实施的意图，不能写成 uses 或 develops，因此不建立方向性关系。"
         },
         {
           "id": "e-eb369291255846a7f4ca1681",
@@ -24001,6 +25668,27 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-fcba3834e3508050619769a9",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "rivus",
+              "mention": "Rivus",
+              "verification": "论文提出的远端 CPU 内存 KV 缓存服务系统。",
+              "candidate": {
+                "name": "Rivus",
+                "type": "project",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "论文中 Mooncake 只是对比基线，不是 Rivus 的依赖或演进来源；Rivus 的机制是研究原型，摘要未说明运行平台，因此不建立方向性关系。"
         },
         {
           "id": "e-fff172352e9764356a52954a",
@@ -24128,15 +25816,18 @@
     },
     "gaps": {
       "evidence_without_entities": [
+        "e-04b5d45af1e6fe6028b6ee13",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
+        "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
-        "e-b91cdd64878bf7f0f5f8a5fe"
+        "e-b91cdd64878bf7f0f5f8a5fe",
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -24189,7 +25880,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 98,
+      "verified_evidence": 112,
       "evidence_with_relations": 35,
       "entities_with_relations": 82,
       "trends_with_related_evidence_pending_review": 35,
@@ -24199,7 +25890,7 @@
       {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
-        "related_verified_events": 11,
+        "related_verified_events": 14,
         "candidate_evidence": [
           {
             "id": "e-36a73e7707ac3599d2a0e1fc",
@@ -24222,11 +25913,41 @@
             ]
           },
           {
+            "id": "e-623b39b71cc769727be98a3b",
+            "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
             "id": "e-d5b9e54d3c9425e663c0f9de",
             "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
             "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
             "source_type": "厂商官方财报新闻稿",
             "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c2eabddef42b1a401de8bc44",
+            "title": "Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元",
+            "source_url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+            "source_type": "公司财报新闻稿（投资者关系网站）",
+            "event_date": "2026-11-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-04b5d45af1e6fe6028b6ee13",
+            "title": "Arista 2026 年三季度营收 36.6 亿美元同比增长 58.5%，发布以太网纵向扩展机架架构 Etherlink SU-144",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-11-03",
             "reasons": [
               "related"
             ]
@@ -24317,8 +26038,18 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "related_verified_events": 10,
+        "related_verified_events": 13,
         "candidate_evidence": [
+          {
+            "id": "e-fcba3834e3508050619769a9",
+            "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+            "source_url": "https://arxiv.org/abs/2612.40458",
+            "source_type": "arXiv 预印本",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "parent"
+            ]
+          },
           {
             "id": "e-e40d5f24784852c4c2cc85d4",
             "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
@@ -24395,6 +26126,26 @@
             "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
             "source_type": "云厂商官方技术博客",
             "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-bb4d7efd13eaab2b6cf6b50d",
+            "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
+            "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+            "source_type": "公司新闻稿（Business Wire 分发）",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c44bd06533fb5bacb728c4f1",
+            "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+            "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-11-05",
             "reasons": [
               "related"
             ]
@@ -24629,6 +26380,172 @@
         "state": "review_existing"
       },
       {
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "related_verified_events": 8,
+        "candidate_evidence": [
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-6g-ran-ericsson-20261221",
+            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-a4de66cea520476845100b4b",
+            "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+            "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-592ec3119273aa43b72c1122",
+            "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
+            "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-09dca9f505e9507929cb97cd",
+            "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-08",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-air",
+            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "source_type": "运营商官方试验公告",
+            "event_date": "2025-10-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-e32808120d4db0d372a5feaa",
+            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
         "related_verified_events": 6,
@@ -24697,66 +26614,66 @@
         "state": "review_existing"
       },
       {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
         "related_verified_events": 6,
         "candidate_evidence": [
           {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-623b39b71cc769727be98a3b",
+            "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-592b203ed43f7f2011bb1f6f",
+            "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-11-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
             "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-9435a4fd45d1b8afd6a14acf",
-            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
-            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
-            "source_type": "标准组织官方标准页",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-362826c558e046ae7a7c5388",
-            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
-            "source_type": "公司新闻稿（GlobeNewswire 分发）",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-42ad5697a6e501960ecf7d7a",
-            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
-            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-16",
+            "event_date": "2026-03-11",
             "reasons": [
               "related"
             ]
@@ -24765,66 +26682,66 @@
         "state": "review_existing"
       },
       {
-        "id": "w-ai-ran",
-        "title": "AI-RAN 与 RAN 计算融合",
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
         "related_verified_events": 6,
         "candidate_evidence": [
           {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
             "source_type": "原始研究论文预印本（arXiv v1）",
             "event_date": "2026-12-22",
             "reasons": [
-              "related"
+              "parent"
             ]
           },
           {
-            "id": "e-w-6g-ran-ericsson-20261221",
-            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
-            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
-            "source_type": "厂商官方技术博客",
-            "event_date": "2026-12-21",
+            "id": "e-a8efab6ffd25211bf6079aee",
+            "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+            "source_type": "SEC 8-K 附件（业绩新闻稿）",
+            "event_date": "2026-11-09",
             "reasons": [
               "related"
             ]
           },
           {
-            "id": "e-09dca9f505e9507929cb97cd",
-            "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
-            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-06-08",
+            "id": "e-e9236de18ed25c5e5b7946b1",
+            "title": "FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统",
+            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+            "source_type": "FCC 局级命令（DA 26-1160）",
+            "event_date": "2026-10-27",
             "reasons": [
               "parent"
             ]
           },
           {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
+            "id": "e-c596ea01893fe07357c99198",
+            "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+            "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
+            "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
+            "event_date": "2026-10-13",
             "reasons": [
               "related"
             ]
           },
           {
-            "id": "e-w-air",
-            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
-            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
-            "source_type": "运营商官方试验公告",
-            "event_date": "2025-10-29",
+            "id": "e-cce08ead73a5c8ed2839002b",
+            "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+            "source_type": "FCC 局级命令（DA 26-1078）",
+            "event_date": "2026-10-06",
             "reasons": [
               "parent"
             ]
           },
           {
-            "id": "e-w-air-alliance",
-            "title": "AI-RAN Alliance：三类发展方向",
-            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
-            "source_type": "联盟白皮书",
-            "event_date": "2024-12",
+            "id": "e-8ef1c5df8e7e20313cb874c4",
+            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+            "source_type": "监管机构正式命令文本",
+            "event_date": "2026-07-22",
             "reasons": [
               "parent"
             ]
@@ -24885,6 +26802,64 @@
             "event_date": null,
             "reasons": [
               "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleup-eth",
+        "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-1c1705d32c94bf85bdbec373",
+            "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
+            "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+            "source_type": "SEC Form 425 备案（财报电话会议文字稿）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-592b203ed43f7f2011bb1f6f",
+            "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-11-03",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-04b5d45af1e6fe6028b6ee13",
+            "title": "Arista 2026 年三季度营收 36.6 亿美元同比增长 58.5%，发布以太网纵向扩展机架架构 Etherlink SU-144",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-11-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-0f1b24afbbae4bd95e5fc1a3",
+            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
+            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8bff4427c697046b8f0d201b",
+            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
+            "source_type": "产业联盟官方标准发布公告",
+            "event_date": "2025-04-08",
+            "reasons": [
+              "parent"
             ]
           }
         ],
@@ -25007,6 +26982,64 @@
         "state": "review_existing"
       },
       {
+        "id": "w-ai-ran-cpu",
+        "title": "AI-RAN 规模商用由 CPU 原生路线先实现",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-2067040fec9cdb50683e0733",
+            "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
+            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
+            "source_type": "厂商官方技术新闻稿",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-a4de66cea520476845100b4b",
+            "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+            "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-592ec3119273aa43b72c1122",
+            "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
+            "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-dbaf909ea5fcbad7450a9d72",
+            "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+            "source_url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
+            "source_type": "运营商官方新闻室博客",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-fff172352e9764356a52954a",
+            "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-10-20",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-mimo",
         "title": "极致 MIMO 与连续覆盖",
         "related_verified_events": 5,
@@ -25059,64 +27092,6 @@
             "event_date": "2026-05-20",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-a8efab6ffd25211bf6079aee",
-            "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
-            "source_type": "SEC 8-K 附件（业绩新闻稿）",
-            "event_date": "2026-11-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-c596ea01893fe07357c99198",
-            "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
-            "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
-            "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
-            "event_date": "2026-10-13",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-cce08ead73a5c8ed2839002b",
-            "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
-            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
-            "source_type": "FCC 局级命令（DA 26-1078）",
-            "event_date": "2026-10-06",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8ef1c5df8e7e20313cb874c4",
-            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
-            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
-            "source_type": "监管机构正式命令文本",
-            "event_date": "2026-07-22",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -25211,54 +27186,6 @@
             "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-16",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-scaleup",
-        "title": "Scale-up / 超节点互联",
-        "related_verified_events": 4,
-        "candidate_evidence": [
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-33e145d5b538ea9f109a1d33",
-            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
-            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-03-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
             "reasons": [
               "related"
             ]
@@ -25363,44 +27290,6 @@
         "state": "review_existing"
       },
       {
-        "id": "n-scaleup-eth",
-        "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-1c1705d32c94bf85bdbec373",
-            "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
-            "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
-            "source_type": "SEC Form 425 备案（财报电话会议文字稿）",
-            "event_date": "2026-12-01",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-0f1b24afbbae4bd95e5fc1a3",
-            "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
-            "source_url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-unveils-orion-compute-agnostic-rack-scale",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-10-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8bff4427c697046b8f0d201b",
-            "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
-            "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
-            "source_type": "产业联盟官方标准发布公告",
-            "event_date": "2025-04-08",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
         "id": "o-cpo-volume",
         "title": "纵向扩展 NPO/CPO 在 2027 年底前进入量产出货",
         "related_verified_events": 3,
@@ -25471,44 +27360,6 @@
             "event_date": "2026-11-02",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-ai-ran-cpu",
-        "title": "AI-RAN 规模商用由 CPU 原生路线先实现",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-2067040fec9cdb50683e0733",
-            "title": "Samsung AI vRAN 在 Intel Xeon 6 SoC 上商用：CPU 原生 AI 现场试验下行吞吐平均提升约 20%",
-            "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
-            "source_type": "厂商官方技术新闻稿",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-dbaf909ea5fcbad7450a9d72",
-            "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
-            "source_url": "https://www.t-mobile.com/news/network/t-mobile-brings-ai-ran-to-life-on-its-commercial-network",
-            "source_type": "运营商官方新闻室博客",
-            "event_date": "2026-12-03",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-fff172352e9764356a52954a",
-            "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
-            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
-            "source_type": "公司新闻稿",
-            "event_date": "2026-10-20",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -25948,6 +27799,18 @@
           "parent": "w-arch"
         },
         {
+          "id": "evt-0791eb177e7bd7775242ee6ea7f423dd",
+          "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224",
+          "evidence_id": "e-fcba3834e3508050619769a9",
+          "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.40458",
+          "source_type": "arXiv 预印本",
+          "checked_date": "2026-12-26",
+          "parent": "n-kv2"
+        },
+        {
           "id": "evt-08078529c1735c2d4a3f04eeae5e8e29",
           "event_key": "f5-to-acquire-zenity-20261203",
           "evidence_id": "e-2a83a69dd980f1033c0dc40d",
@@ -26006,6 +27869,18 @@
           "source_type": "公司新闻稿（投资者关系网站）",
           "checked_date": "2026-12-25",
           "parent": "o-device"
+        },
+        {
+          "id": "evt-118c7b711fea5706138d510c9b57ed44",
+          "event_key": "verizon-samsung-xeon6-vran-commercial-sites-20261210",
+          "evidence_id": "e-592ec3119273aa43b72c1122",
+          "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
+          "event_date": "2026-12-10",
+          "date_precision": "day",
+          "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+          "source_type": "公司新闻稿",
+          "checked_date": "2026-12-26",
+          "parent": "w-ai-ran-cpu"
         },
         {
           "id": "evt-14b2bcb48bb6d89a57a32204d6e8cd87",
@@ -26176,6 +28051,18 @@
           "parent": "ai-compute-memory"
         },
         {
+          "id": "evt-42294b42d3b78b107bad14e4a0375e25",
+          "event_key": "supermicro-ibm-nvidia-kv-cache-solution-20261105",
+          "evidence_id": "e-c44bd06533fb5bacb728c4f1",
+          "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+          "event_date": "2026-11-05",
+          "date_precision": "day",
+          "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+          "source_type": "公司新闻稿",
+          "checked_date": "2026-12-26",
+          "parent": "n-kvdn"
+        },
+        {
           "id": "evt-47de32eddc5d99cc93713b3c7cd0f125",
           "event_key": "huawei-zain-bahrain-five-year-5ga-network-swap-20261224",
           "evidence_id": "e-6900552ab1e1bb3e5d9df263",
@@ -26224,6 +28111,18 @@
           "parent": "n-scaleout"
         },
         {
+          "id": "evt-55bd2dc8058a5a4ca53a8eb052013a1c",
+          "event_key": "hammerspace-data-system-kv-cache-tier0-20261117",
+          "evidence_id": "e-bb4d7efd13eaab2b6cf6b50d",
+          "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
+          "event_date": "2026-11-17",
+          "date_precision": "day",
+          "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+          "source_type": "公司新闻稿（Business Wire 分发）",
+          "checked_date": "2026-12-26",
+          "parent": "n-kvdn"
+        },
+        {
           "id": "evt-586f1614149a1157e936013553a5b3a4",
           "event_key": "broadcom-tomahawk6-production-volume-20260312",
           "evidence_id": "e-33e145d5b538ea9f109a1d33",
@@ -26234,6 +28133,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-25",
           "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-59ef0cc31bddddcaff9cdd026f0e89f4",
+          "event_key": "ionq-to-acquire-elisity-20261012",
+          "evidence_id": "e-0647524e5e0bb6d4cc3dc817",
+          "title": "IonQ 宣布以至多 13 亿美元全股票收购零信任安全公司 Elisity，结合后量子密码与量子密钥分发",
+          "event_date": "2026-10-12",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526419609/ionq-ex99_1.htm",
+          "source_type": "SEC 8-K 附件（新闻稿）",
+          "checked_date": "2026-12-26",
+          "parent": "sec-connectivity"
         },
         {
           "id": "evt-59fb3d4790ac6d112a857698528b5ace",
@@ -26260,6 +28171,18 @@
           "parent": "sec-pqc"
         },
         {
+          "id": "evt-5c5c59c0649713c7f1e3958e403d161d",
+          "event_key": "fcc-da-26-1160-amazon-globalstar-transfer-20261027",
+          "evidence_id": "e-e9236de18ed25c5e5b7946b1",
+          "title": "FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统",
+          "event_date": "2026-10-27",
+          "date_precision": "day",
+          "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+          "source_type": "FCC 局级命令（DA 26-1160）",
+          "checked_date": "2026-12-26",
+          "parent": "w-spectrum"
+        },
+        {
           "id": "evt-6175b9404174a80ef9d1287c237bbe6d",
           "event_key": "softbank-nokia-ai-ran-commercial-network-trial-2027-20261020",
           "evidence_id": "e-fff172352e9764356a52954a",
@@ -26270,6 +28193,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-25",
           "parent": "w-ai-ran-cpu"
+        },
+        {
+          "id": "evt-66ddd7edc4ed1406ce362b5b138d4f28",
+          "event_key": "ericsson-ai-ran-live-60000-sites-20261211",
+          "evidence_id": "e-a4de66cea520476845100b4b",
+          "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+          "event_date": "2026-12-11",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+          "source_type": "公司新闻稿",
+          "checked_date": "2026-12-26",
+          "parent": "w-ai-ran"
         },
         {
           "id": "evt-69a7f505408f26d377c66d9d8f999b5b",
@@ -26318,6 +28253,18 @@
           "source_type": "联合新闻稿（Zscaler 官网）",
           "checked_date": "2026-12-25",
           "parent": "sec-connectivity"
+        },
+        {
+          "id": "evt-76ab2417fb84e840de0ec87bc87934b5",
+          "event_key": "cisco-fy2027-q1-results-20261112",
+          "evidence_id": "e-c2eabddef42b1a401de8bc44",
+          "title": "Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元",
+          "event_date": "2026-11-12",
+          "date_precision": "day",
+          "source_url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+          "source_type": "公司财报新闻稿（投资者关系网站）",
+          "checked_date": "2026-12-26",
+          "parent": "n-fabric"
         },
         {
           "id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
@@ -26414,6 +28361,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-22",
           "parent": "o-cpo-volume"
+        },
+        {
+          "id": "evt-9004a5888f294d2b2b7c978d0071cf06",
+          "event_key": "credo-fy2027-q2-results-20261201",
+          "evidence_id": "e-623b39b71cc769727be98a3b",
+          "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
+          "event_date": "2026-12-01",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+          "source_type": "SEC 8-K 附件（财报新闻稿）",
+          "checked_date": "2026-12-26",
+          "parent": "n-scaleout"
         },
         {
           "id": "evt-93d70c74d2e604bd91432a795be17d73",
@@ -26608,6 +28567,18 @@
           "parent": "w-ai-ran-cpu"
         },
         {
+          "id": "evt-b71c9dcb13c7c4faf912d3eebc79a46e",
+          "event_key": "arista-q3-2026-results-etherlink-su144-20261103",
+          "evidence_id": "e-04b5d45af1e6fe6028b6ee13",
+          "title": "Arista 2026 年三季度营收 36.6 亿美元同比增长 58.5%，发布以太网纵向扩展机架架构 Etherlink SU-144",
+          "event_date": "2026-11-03",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "source_type": "SEC 8-K 附件（财报新闻稿）",
+          "checked_date": "2026-12-26",
+          "parent": "n-scaleup-eth"
+        },
+        {
           "id": "evt-bd20219823d1bdc5fe1764e68a957ab6",
           "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
           "evidence_id": "e-1c1705d32c94bf85bdbec373",
@@ -26752,6 +28723,18 @@
           "parent": "w-arch"
         },
         {
+          "id": "evt-d536b02d41854a88f5cef9caadd66034",
+          "event_key": "ciena-fy2026-q4-results-20261210",
+          "evidence_id": "e-e32808120d4db0d372a5feaa",
+          "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+          "event_date": "2026-12-10",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+          "source_type": "SEC 8-K 附件（财报新闻稿）",
+          "checked_date": "2026-12-26",
+          "parent": "o-transport"
+        },
+        {
           "id": "evt-d9eed7d24f186f31fe1639074ed4401c",
           "event_key": "samsung-intel-ai-vran-xeon6-20261222",
           "evidence_id": "e-2067040fec9cdb50683e0733",
@@ -26762,6 +28745,18 @@
           "source_type": "厂商官方技术新闻稿",
           "checked_date": "2026-12-23",
           "parent": "w-ai-ran-cpu"
+        },
+        {
+          "id": "evt-da7f70ea195d7bf20f517fbe702fb448",
+          "event_key": "astera-labs-q3-2026-results-scorpio-x-volume-20261103",
+          "evidence_id": "e-592b203ed43f7f2011bb1f6f",
+          "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
+          "event_date": "2026-11-03",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+          "source_type": "SEC 8-K 附件（财报新闻稿）",
+          "checked_date": "2026-12-26",
+          "parent": "n-scaleup"
         },
         {
           "id": "evt-db0690694c59c5e40616a2157d9d694c",
@@ -26872,6 +28867,18 @@
           "parent": "n-autonomy"
         },
         {
+          "id": "evt-e13595c304fa18136fec0dda62746afb",
+          "event_key": "gpu-power-temporal-super-resolution-llm-inference-20261222",
+          "evidence_id": "e-834785e0db04aa299dc339f8",
+          "title": "GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.38030",
+          "source_type": "arXiv 预印本",
+          "checked_date": "2026-12-26",
+          "parent": "ai-facility-energy"
+        },
+        {
           "id": "evt-e28a727352d1f94e00780a7d1d6f527f",
           "event_key": "ipronics-one-oasis-networks-portugal-deployment-202611",
           "evidence_id": "e-362826c558e046ae7a7c5388",
@@ -26966,6 +28973,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-25",
           "parent": "ai-operator-compiler"
+        },
+        {
+          "id": "evt-ee6903739f40447101afc9479a19e473",
+          "event_key": "ercot-data-center-impact-batch-zero-report-20261210",
+          "evidence_id": "e-44a3a7587444562d448ac4a7",
+          "title": "ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电",
+          "event_date": "2026-12-10",
+          "date_precision": "day",
+          "source_url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+          "source_type": "电网运营机构新闻稿",
+          "checked_date": "2026-12-26",
+          "parent": "ai-facility-energy"
         },
         {
           "id": "evt-ef65f996f81b358ae519d6710de896d1",
@@ -28732,6 +30751,14 @@
           ]
         },
         {
+          "id": "task-001b47864c2882d4a0d3e702f68b4482",
+          "kind": "semantic_enrichment",
+          "target_id": "e-592b203ed43f7f2011bb1f6f",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0032fdd28a1f02baaeb95b9dd6564739",
           "kind": "semantic_enrichment",
           "target_id": "e-962bd363a12fcfc2238487d9",
@@ -28796,6 +30823,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-213f6bf6560224ae0a88338ba2c38759",
+          "kind": "semantic_enrichment",
+          "target_id": "e-fcba3834e3508050619769a9",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-282bbd39e35dcd3f8408e749dbd44826",
           "kind": "semantic_enrichment",
           "target_id": "e-c596ea01893fe07357c99198",
@@ -28852,6 +30887,22 @@
           "referenced_ids": []
         },
         {
+          "id": "task-445902be8d8660cee0b1bf33bb291cbe",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c2eabddef42b1a401de8bc44",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-4f73d6b7d1fb9aea8bf97afe1033fecf",
+          "kind": "semantic_enrichment",
+          "target_id": "e-bb4d7efd13eaab2b6cf6b50d",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-51653d8add1ad3708a139eeea05af5e5",
           "kind": "semantic_enrichment",
           "target_id": "e-c1af66c1f7bd0b4860e67fb8",
@@ -28879,6 +30930,14 @@
           "id": "task-695d66012c2a662d23df0953fdf58056",
           "kind": "semantic_enrichment",
           "target_id": "e-d7ffd49f5b17128dce3445b5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-6ef54c375ca5a4c3e1ca5122af7d6965",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e9236de18ed25c5e5b7946b1",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -29004,6 +31063,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-aaed034197845ff8e60c310f6ad97c0b",
+          "kind": "semantic_enrichment",
+          "target_id": "e-0647524e5e0bb6d4cc3dc817",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-b55121a430dc168e046f63f01100cd9e",
           "kind": "semantic_enrichment",
           "target_id": "e-4f483ac1f20633d8ac54019e",
@@ -29020,6 +31087,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-bf76b5d308dea326525ec3d839ce77a2",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c44bd06533fb5bacb728c4f1",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
@@ -29031,6 +31106,14 @@
           "id": "task-c432a2a1ec872d2d5b499987919f91e1",
           "kind": "semantic_enrichment",
           "target_id": "e-f0c5cf8eec70d71e4d2c0183",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c4a8b5f3670184e885b3e0eaa7d940de",
+          "kind": "semantic_enrichment",
+          "target_id": "e-04b5d45af1e6fe6028b6ee13",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -29119,6 +31202,14 @@
           "id": "task-e8709828b1df0c2996f4ab5bcf088fad",
           "kind": "semantic_enrichment",
           "target_id": "e-362826c558e046ae7a7c5388",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-e97afdea6d569b28d61cfdb761571bf5",
+          "kind": "semantic_enrichment",
+          "target_id": "e-44a3a7587444562d448ac4a7",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -29405,6 +31496,8 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-d5e8d0f5f53af1dfb8102226",
+            "e-623b39b71cc769727be98a3b",
+            "e-592b203ed43f7f2011bb1f6f",
             "e-n-uec-11-20261012",
             "e-33e145d5b538ea9f109a1d33",
             "e-d7ffd49f5b17128dce3445b5"
@@ -29433,6 +31526,8 @@
           "referenced_ids": [
             "e-3b766ca0beec4ed8ae84bbac",
             "e-w-6g-ran-ericsson-20261221",
+            "e-a4de66cea520476845100b4b",
+            "e-592ec3119273aa43b72c1122",
             "e-09dca9f505e9507929cb97cd",
             "e-acde3a753a27125fd5da21cc",
             "e-w-air",
@@ -29479,6 +31574,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-88e6d2430e56e5470bc9bb2a",
+            "e-e32808120d4db0d372a5feaa",
             "e-9435a4fd45d1b8afd6a14acf",
             "e-362826c558e046ae7a7c5388",
             "e-3fca8079600546da742aff41",
@@ -29539,6 +31635,7 @@
           "referenced_ids": [
             "e-f99137abcc898b894d4d0e46",
             "e-a8efab6ffd25211bf6079aee",
+            "e-e9236de18ed25c5e5b7946b1",
             "e-c596ea01893fe07357c99198",
             "e-cce08ead73a5c8ed2839002b",
             "e-8ef1c5df8e7e20313cb874c4"
@@ -29563,6 +31660,8 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-1c1705d32c94bf85bdbec373",
+            "e-592b203ed43f7f2011bb1f6f",
+            "e-04b5d45af1e6fe6028b6ee13",
             "e-0f1b24afbbae4bd95e5fc1a3",
             "e-8bff4427c697046b8f0d201b"
           ]
@@ -29615,7 +31714,10 @@
           "referenced_ids": [
             "e-36a73e7707ac3599d2a0e1fc",
             "e-9435a4fd45d1b8afd6a14acf",
+            "e-623b39b71cc769727be98a3b",
             "e-d5b9e54d3c9425e663c0f9de",
+            "e-c2eabddef42b1a401de8bc44",
+            "e-04b5d45af1e6fe6028b6ee13",
             "e-n-uec-11-20261012",
             "e-0f1b24afbbae4bd95e5fc1a3",
             "e-67257e4a91868503f4bf3e45",
@@ -29644,6 +31746,8 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-2067040fec9cdb50683e0733",
+            "e-a4de66cea520476845100b4b",
+            "e-592ec3119273aa43b72c1122",
             "e-dbaf909ea5fcbad7450a9d72",
             "e-fff172352e9764356a52954a"
           ]
@@ -29810,6 +31914,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-fcba3834e3508050619769a9",
             "e-e40d5f24784852c4c2cc85d4",
             "e-9a5685a750a3733ac422f1a5",
             "e-962bd363a12fcfc2238487d9",
@@ -29818,6 +31923,8 @@
             "e-d5e8d0f5f53af1dfb8102226",
             "e-470ae3b79587f43bb8f101c5",
             "e-36a73e7707ac3599d2a0e1fc",
+            "e-bb4d7efd13eaab2b6cf6b50d",
+            "e-c44bd06533fb5bacb728c4f1",
             "e-n-dynamo",
             "e-n-dynamo-disaggregation"
           ]
@@ -29905,15 +32012,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 98,
+        "events": 112,
         "active_assertion_anchors": 68,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 58,
-        "tasks": 135,
+        "tasks": 144,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "f80a5cf0f3db126c175b72cc1534125e28add907dfb1b52a3c6c5c343b0307dc"
+      "snapshot": "e44419e5d44174057b9d7da6e030f974928987174be2d650aec6e165433337d3"
     }
   },
   "trends": {
@@ -29941,15 +32048,16 @@
         "evidence_ids": [
           "e-8bff4427c697046b8f0d201b",
           "e-0f1b24afbbae4bd95e5fc1a3",
+          "e-04b5d45af1e6fe6028b6ee13",
           "e-1c1705d32c94bf85bdbec373"
         ],
-        "publishers": 3,
+        "publishers": 4,
         "last_signal": "2026-12-01",
         "quarters": [
           0,
           0,
           0,
-          2
+          3
         ],
         "days_to_horizon": 372,
         "verdict": null,
@@ -30129,15 +32237,16 @@
         "evidence_ids": [
           "e-fff172352e9764356a52954a",
           "e-dbaf909ea5fcbad7450a9d72",
+          "e-592ec3119273aa43b72c1122",
           "e-2067040fec9cdb50683e0733"
         ],
-        "publishers": 3,
+        "publishers": 4,
         "last_signal": "2026-12-22",
         "quarters": [
           0,
           0,
           0,
-          3
+          4
         ],
         "days_to_horizon": 372,
         "verdict": null,
@@ -30461,7 +32570,7 @@
         "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "signals": 5,
+        "signals": 6,
         "publishers": 3,
         "organizations": [
           "org-0cd06ce83ffbb471",
@@ -30475,19 +32584,20 @@
           "org-nvidia"
         ],
         "first": "2026-03-12",
-        "last": "2026-12-23",
+        "last": "2026-12-24",
         "quarters": [
           1,
           0,
           0,
-          4
+          5
         ],
         "evidence_ids": [
           "e-n-dynamo",
           "e-470ae3b79587f43bb8f101c5",
           "e-d5e8d0f5f53af1dfb8102226",
           "e-n-kv-llmd-tpu-20261222",
-          "e-962bd363a12fcfc2238487d9"
+          "e-962bd363a12fcfc2238487d9",
+          "e-fcba3834e3508050619769a9"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -30531,6 +32641,68 @@
       },
       {
         "kind": "entity",
+        "id": "tech-523964194daadaf3",
+        "title": "Direct-to-device satellite connectivity",
+        "signals": 5,
+        "publishers": 3,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-aacca8bcb37aefa0",
+          "org-d78c885f62110165",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-10-06",
+        "last": "2026-12-21",
+        "quarters": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-a8efab6ffd25211bf6079aee",
+          "e-dc29a268c7324ee8939eabde",
+          "e-8978553a8ccbe4bd38c91713"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 6,
+        "publishers": 5,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-1dfa569964c0647af3779200",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-cpo",
         "title": "Co-Packaged Optics (CPO)",
         "signals": 5,
@@ -30564,48 +32736,19 @@
         "candidates": []
       },
       {
-        "kind": "entity",
-        "id": "tech-523964194daadaf3",
-        "title": "Direct-to-device satellite connectivity",
-        "signals": 4,
-        "publishers": 3,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-aacca8bcb37aefa0",
-          "org-d78c885f62110165",
-          "org-f745a15153c4dacf"
-        ],
-        "first": "2026-10-06",
-        "last": "2026-12-21",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-cce08ead73a5c8ed2839002b",
-          "e-a8efab6ffd25211bf6079aee",
-          "e-dc29a268c7324ee8939eabde",
-          "e-8978553a8ccbe4bd38c91713"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
+        "kind": "node",
+        "id": "n-scaleout",
+        "title": "Scale-out / AI 以太网",
         "signals": 5,
-        "publishers": 4,
+        "publishers": 5,
         "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-738e22f0acab814c",
-          "org-ericsson"
+          "org-88a1a75812a05316",
+          "org-credo",
+          "org-nvidia",
+          "org-uec"
         ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
+        "first": "2026-03-12",
+        "last": "2026-12-21",
         "quarters": [
           1,
           0,
@@ -30613,11 +32756,40 @@
           4
         ],
         "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-1dfa569964c0647af3779200",
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
+          "e-33e145d5b538ea9f109a1d33",
+          "e-n-uec-11-20261012",
+          "e-623b39b71cc769727be98a3b",
+          "e-9435a4fd45d1b8afd6a14acf",
+          "e-36a73e7707ac3599d2a0e1fc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-kvdn",
+        "title": "KV Distribution Network",
+        "signals": 5,
+        "publishers": 5,
+        "organizations": [
+          "org-738e22f0acab814c",
+          "org-nvidia"
+        ],
+        "first": "2026-08-06",
+        "last": "2026-12-23",
+        "quarters": [
+          0,
+          0,
+          1,
+          4
+        ],
+        "evidence_ids": [
+          "e-n-patent",
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-e18fd34e3b49d769b93a2363"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -30658,28 +32830,55 @@
       },
       {
         "kind": "node",
-        "id": "n-scaleout",
-        "title": "Scale-out / AI 以太网",
+        "id": "n-kvdn",
+        "title": "KVDN 与推理状态网络",
         "signals": 4,
         "publishers": 4,
         "organizations": [
-          "org-88a1a75812a05316",
-          "org-nvidia",
-          "org-uec"
+          "org-738e22f0acab814c",
+          "org-nvidia"
         ],
-        "first": "2026-03-12",
-        "last": "2026-12-21",
+        "first": "2026-11-05",
+        "last": "2026-12-23",
         "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-e18fd34e3b49d769b93a2363"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "signals": 4,
+        "publishers": 2,
+        "organizations": [
+          "org-59564408be4194dd",
+          "org-bb34f29d3f439433"
+        ],
+        "first": "2026-07-22",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
           1,
-          0,
-          0,
           3
         ],
         "evidence_ids": [
-          "e-33e145d5b538ea9f109a1d33",
-          "e-n-uec-11-20261012",
-          "e-9435a4fd45d1b8afd6a14acf",
-          "e-36a73e7707ac3599d2a0e1fc"
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-f99137abcc898b894d4d0e46"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -30770,6 +32969,34 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-ualink",
+        "title": "UALink",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-6f41ae374e276746",
+          "org-b9a87b6de6ee1b7f",
+          "org-dfea28ea0ac3566c"
+        ],
+        "first": "2025-04-08",
+        "last": "2026-12-01",
+        "quarters": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-8bff4427c697046b8f0d201b",
+          "e-592b203ed43f7f2011bb1f6f",
+          "e-1c1705d32c94bf85bdbec373"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "sec-runtime-defense",
         "title": "智能攻击面与运行时主动防护",
@@ -30794,58 +33021,37 @@
         "candidates": []
       },
       {
-        "kind": "entity",
-        "id": "tech-kvdn",
-        "title": "KV Distribution Network",
+        "kind": "node",
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
         "signals": 3,
         "publishers": 3,
         "organizations": [
-          "org-738e22f0acab814c",
-          "org-nvidia"
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
         ],
-        "first": "2026-08-06",
-        "last": "2026-12-23",
+        "first": "2025-10-29",
+        "last": "2026-12-11",
         "quarters": [
           0,
-          0,
           1,
-          2
+          0,
+          1
         ],
         "evidence_ids": [
-          "e-n-patent",
-          "e-9a5685a750a3733ac422f1a5",
-          "e-e18fd34e3b49d769b93a2363"
+          "e-w-air",
+          "e-09dca9f505e9507929cb97cd",
+          "e-a4de66cea520476845100b4b"
         ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "signals": 3,
-        "publishers": 2,
-        "organizations": [
-          "org-59564408be4194dd",
-          "org-bb34f29d3f439433"
+        "covered_by": [
+          "w-ai-ran-cpu"
         ],
-        "first": "2026-07-22",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          1,
-          2
-        ],
-        "evidence_ids": [
-          "e-8ef1c5df8e7e20313cb874c4",
-          "e-cce08ead73a5c8ed2839002b",
-          "e-f99137abcc898b894d4d0e46"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
+        "state": "已有命题",
+        "candidates": [
+          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
+        ]
       },
       {
         "kind": "entity",
@@ -30905,7 +33111,7 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "signals": 5
+        "signals": 6
       },
       {
         "id": "n-kv3",
@@ -30930,12 +33136,12 @@
       {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
-        "signals": 6
+        "signals": 7
       },
       {
         "id": "n-scaleup",
         "title": "Scale-up / 超节点互联",
-        "signals": 3
+        "signals": 5
       },
       {
         "id": "n-test",
@@ -31020,7 +33226,7 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 5
+        "signals": 7
       },
       {
         "id": "w-core",
@@ -31050,7 +33256,7 @@
       {
         "id": "w-spectrum",
         "title": "频谱与新频段",
-        "signals": 3
+        "signals": 4
       },
       {
         "id": "w-test",
