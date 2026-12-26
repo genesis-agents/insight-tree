@@ -412,9 +412,11 @@ async function fetch(url,opts){calls++;active++;peak=Math.max(peak,active);
 (async()=>{await Promise.all([liveGet('a'),liveGet('b'),liveGet('c')]);
  if(calls!==3||peak!==1)throw Error('parallel read');
  fail=true;const results=await Promise.allSettled([liveGet('429'),liveGet('later'),liveGet('later2')]);
- if(calls!==4||!LIVE.halt||saved.get('insight-ui-halt-v1')!=='1'||results.some(x=>x.status!=='rejected'))throw Error('no persistent circuit');
+ if(calls!==4||!LIVE.halt||!(Number(saved.get('insight-ui-halt-v1'))>Date.now())||results.some(x=>x.status!=='rejected'))throw Error('no circuit');
  try{await liveGet('after')}catch{}
  if(calls!==4)throw Error('retry after 429');
+ fail=false;saved.set('insight-ui-halt-v1',String(Date.now()-1));await liveGet('resumed');
+ if(calls!==5)throw Error('circuit never recovers');
 })().catch(e=>{console.error(e);process.exit(1)});
 '''
         subprocess.run(['node','-'],input=fixture+live+probe,text=True,check=True,timeout=15)

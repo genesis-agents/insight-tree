@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src data: https:; frame-src 'self'; font-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; img-src data: https:; frame-src 'self'; font-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Insight Tree | 洞察树</title>
 <style>
 /* Design tokens · one palette for every view. Semantic status colors: ok = 已核实事实, judg = 研究判断, warn = 待验证/注意, risk = 异常, accent = 交互与新增. */
@@ -1206,15 +1206,20 @@ const LIVE={radar:null,scheduler:null,collector:null,writer:null,audit:null,load
 let AUD=new Map(),SRC=[],readTail=Promise.resolve();
 function storageGet(k){try{return sessionStorage.getItem(k)}catch{return null}}
 function storageSet(k,v){try{sessionStorage.setItem(k,v)}catch{}}
-function stopped(){return LIVE.halt||storageGet('insight-ui-halt-v1')==='1'||Math.max(LIVE.count,Number(storageGet('insight-ui-count-v1')||0))>=20}
+// Reads pause after a 403/429 or 20 reads, for 10 minutes, then resume; no automatic retry loop.
+const PAUSE_MS=10*60*1000;
+function readWindow(){const [t,n]=(storageGet('insight-ui-count-v1')||'').split(':').map(Number);return Number.isFinite(t)&&Date.now()-t<PAUSE_MS?{t,n:n||0}:{t:Date.now(),n:0}}
+function stopped(){const until=Number(storageGet('insight-ui-halt-v1')||0);if(LIVE.halt&&until&&until<=Date.now())LIVE.halt=false;return LIVE.halt||until>Date.now()||readWindow().n>=20}
 function liveGet(url){const job=readTail.then(async()=>{
  if(stopped())throw Error('只读请求已停止（限流或预算）');
- LIVE.count=Math.max(LIVE.count,Number(storageGet('insight-ui-count-v1')||0))+1;storageSet('insight-ui-count-v1',String(LIVE.count));
+ const w=readWindow();w.n++;LIVE.count=w.n;storageSet('insight-ui-count-v1',w.t+':'+w.n);
  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),20000);let response;try{response=await fetch(url,{method:'GET',cache:'no-store',credentials:'omit',signal:ctl.signal})}finally{clearTimeout(timer)}
- if(!response.ok){if([403,429].includes(response.status)){LIVE.halt=true;storageSet('insight-ui-halt-v1','1')}throw Error('HTTP '+response.status)}
+ if(!response.ok){if([403,429].includes(response.status)){LIVE.halt=true;storageSet('insight-ui-halt-v1',String(Date.now()+PAUSE_MS))}throw Error('HTTP '+response.status)}
  return response.json();
  });readTail=job.catch(()=>{});return job}
-async function control(name,branch){const r=await liveGet(API+'/contents/'+name+'?ref='+encodeURIComponent(branch));if(r.encoding!=='base64'||typeof r.content!=='string')throw Error('台账格式无效');return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(r.content),x=>x.charCodeAt(0))))}
+// Control ledgers are read as raw files (CDN, not the 60/hour API quota); at most about a minute stale.
+const RAW='https://raw.githubusercontent.com/genesis-agents/insight-tree/refs/heads/';
+async function control(name,branch){return liveGet(RAW+branch+'/'+name+'?t='+Math.floor(Date.now()/60000))}
 const validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s);
 const validRadar=x=>x?.version===1&&Array.isArray(x.groups)&&x.groups.every(g=>typeof g.id==='string'&&Array.isArray(g.seeds)&&g.seeds.every(s=>typeof s==='string'));
 const validScheduler=x=>x?.version===1&&validDate(x.as_of)&&x.days&&x.coverage&&Array.isArray(x.rounds)&&(!x.lease||(x.lease.owner&&x.lease.deadline));
@@ -1239,7 +1244,7 @@ function liveTime(v){if(!v)return '未记录';const t=new Date(v);return Number.
 function liveControls(){return '<button class="btn primary" data-action="refreshLive" '+(LIVE.loading||stopped()?'disabled':'')+'>'+(LIVE.loading?'正在读取…':'刷新实时台账')+'</button>'+(stopped()?badge('已暂停读取','orange'):'')}
 function liveMissing(){return ['radar','scheduler','collector','writer'].filter(k=>!LIVE[k])}
 function liveNotice(){const names={radar:'信源名录',scheduler:'调度',collector:'采集',writer:'写锁',audit:'准入'},missing=liveMissing(),errs=Object.keys(LIVE.errors);
- if(stopped())return '<div class="unavail"><div class="ico">'+icon('cloud')+'</div><div><b>已暂停读取实时台账</b><p>GitHub 返回限流（403/429），或本页会话的 20 次读取预算已用完。为保护公共接口不会自动重试；知识快照中的内容不受影响。</p></div></div>';
+ if(stopped())return '<div class="unavail"><div class="ico">'+icon('cloud')+'</div><div><b>已暂停读取实时台账</b><p>GitHub 返回限流，或 10 分钟内已读满 20 次。10 分钟后可再刷新；知识快照中的内容不受影响。</p></div></div>';
  if(LIVE.loading&&missing.length)return '<div class="unavail"><div class="ico">'+icon('cloud')+'</div><div><b>正在读取实时台账…</b><p>逐个串行读取 GitHub 上的调度、采集与写锁台账。</p></div></div>';
  if(missing.length||errs.length){const local=location.protocol==='file:';return '<div class="unavail"><div class="ico">'+icon('cloud')+'</div><div><b>'+(local?'本地文件无法读取实时台账':'暂时没有读到实时台账')+'</b><p>'+(local?'直接打开下载的 tree.html 时，浏览器不允许访问 GitHub 上的运行台账。在线版本会自动读取。':'网络异常或 GitHub 暂时不可用。')+'下方未读到的运行数值显示为“—”；证据、实体与研判等知识快照不受影响。'+(errs.length?'<br><span class="small">未读到：'+esc(errs.map(k=>names[k]||k).join('、'))+'</span>':'')+'</p>'+(local||stopped()?'':'<button class="btn" data-action="refreshLive">重试</button>')+'</div></div>'}
  return '<p class="small" style="margin:-6px 0 14px">实时台账读取于（多伦多时间）'+Object.keys(LIVE.times).map(k=>esc(names[k]+' '+liveTime(LIVE.times[k]))).join(' · ')+'</p>'}
