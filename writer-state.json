@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-ind-lines",
+    "branch": "ui/indicator-lines",
+    "base_sha": "9d557dfc052389143722f21d595472afe709ca87",
+    "acquired_at": "2026-12-26T00:28:16.676000+00:00"
+  },
   "last_release": {
     "owner": "claude-metrics-backfill",
     "branch": "metrics/obs-2026-12-25-backfill",
