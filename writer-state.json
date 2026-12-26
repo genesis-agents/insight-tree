@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-stage-curve",
+    "branch": "ui/stage-curve-clean",
+    "base_sha": "9b8e8512b17d798fd0bb7701f12698448f55e07e",
+    "acquired_at": "2026-12-26T01:27:44.661066+00:00"
+  },
   "last_release": {
     "owner": "claude-live-reads",
     "branch": "fix/live-ledger-reads",
