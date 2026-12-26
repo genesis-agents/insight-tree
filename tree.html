@@ -669,6 +669,7 @@ details.howto .howto-body{margin-top:10px;padding:12px 14px;background:var(--sur
 .gc-line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .gc-base{stroke:var(--line-strong);stroke-width:1;vector-effect:non-scaling-stroke}
 .gc-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-4px}
+.ic-line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
 </style></head>
 <body>
 <aside class="side" id="side"><div class="brand"><div class="mark" id="brandMark"></div><div class="brandcopy"><b>洞察树</b><small>INSIGHT TREE</small></div><button class="side-collapse" id="desktopToggle" data-action="toggleNav" aria-label="折叠侧栏" aria-expanded="true" title="折叠侧栏（[）"></button></div><nav id="navigation" aria-label="主导航"></nav><div class="side-footer"><button class="theme-toggle" id="themeToggle" data-action="theme"></button><div class="row" style="gap:7px"><span class="dot"></span><b>公开知识快照</b></div><span id="snapshotMeta">只读 · 不触发研究任务</span></div></aside>
@@ -984,6 +985,9 @@ function clusterDrawer(kind,id){const c=TR.clusters.find(x=>x.kind===kind&&x.id=
  (c.candidates.length?'<p class="tr-muted">已据此写出 '+c.candidates.length+' 条待确认的判断。</p>':'<p class="tr-muted">还没有人把这组信号写成判断。下一期周期报告必须处理：写成判断、并入已有判断，或说明暂不判断的理由。</p>'))}
 function niceMax(v){if(!(v>0))return 1;const p=10**Math.floor(Math.log10(v));for(const m of [1,1.2,1.5,2,2.5,3,4,5,6,8,10])if(m*p>=v*1.05)return m*p;return 10*p}
 function fmtNum(v){return Number(v).toLocaleString('zh-CN',{maximumFractionDigits:2})}
+function seriesKey(p){return (p.subject||'').split(/[\s（(/]/)[0].toLowerCase()}
+function lines(pts,X,Y,t){const g=new Map();for(const p of pts){const k=seriesKey(p);if(!g.has(k))g.set(k,[]);g.get(k).push(p)}
+ return [...g.values()].filter(a=>new Set(a.map(p=>p.date)).size>1).map(a=>'<path class="ic-line" d="'+a.slice().sort((u,v)=>u.date.localeCompare(v.date)).map((p,k)=>(k?'L':'M')+X(t(p.date)).toFixed(1)+' '+Y(p.value).toFixed(1)).join(' ')+'"/>').join('')}
 function indChart(i){const pts=i.observations;if(!pts.length)return '';
  const W=720,H=260,L=56,R=16,T=16,B=34,t=s=>Date.parse(s),xs=pts.map(p=>t(p.date)),ys=pts.map(p=>p.value);
  let x0=Math.min(...xs),x1=Math.max(...xs);if(x0===x1){x0-=180*864e5;x1+=180*864e5}
@@ -991,10 +995,10 @@ function indChart(i){const pts=i.observations;if(!pts.length)return '';
  const ticks=[0,.5,1].map(f=>y1*f),yrs=[];for(let y=new Date(x0).getUTCFullYear();y<=new Date(x1).getUTCFullYear();y++){const v=Date.UTC(y,0,1);if(v>=x0&&v<=x1)yrs.push(y)}
  return '<figure class="ic-fig"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(i.name)+' 随时间的观测值">'+
  ticks.map(v=>'<line class="ic-grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'"/><text class="ic-ax" x="'+(L-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+fmtNum(v)+'</text>').join('')+
- (yrs.length?yrs.map(y=>'<text class="ic-ax" x="'+X(Date.UTC(y,0,1))+'" y="'+(H-12)+'" text-anchor="middle">'+y+'</text>').join(''):[...new Set(pts.map(p=>p.date))].filter((d,k,a)=>k===0||k===a.length-1).map(d=>'<text class="ic-ax" x="'+X(t(d))+'" y="'+(H-12)+'" text-anchor="middle">'+d.slice(0,7)+'</text>').join(''))+
- 
+ (yrs.length?yrs.map(y=>'<text class="ic-ax" x="'+X(Date.UTC(y,0,1))+'" y="'+(H-12)+'" text-anchor="middle">'+y+'</text>').join(''):[...new Set(pts.map(p=>p.date))].filter((d,k,a)=>k===0||k===a.length-1).map((d,k,a)=>'<text class="ic-ax" x="'+X(t(d))+'" y="'+(H-12)+'" text-anchor="'+(a.length>1?(k?'end':'start'):'middle')+'">'+d.slice(0,7)+'</text>').join(''))+
+ lines(pts,X,Y,t)+
  pts.map(p=>'<g class="ic-pt" data-action="evidence" data-value="'+esc(p.evidence_id)+'" tabindex="0"><circle class="ic-hit" cx="'+X(t(p.date))+'" cy="'+Y(p.value)+'" r="14"/><circle cx="'+X(t(p.date))+'" cy="'+Y(p.value)+'" r="5"/><title>'+esc(p.subject+' · '+fmtNum(p.value)+' '+i.unit+' · '+p.date+' · '+p.basis)+'</title></g>').join('')+
- '</svg><figcaption class="small">单位：'+esc(i.unit)+' · 不同对象的点不连线（口径不同） · 每个点对应一条已核实证据的原文指标，悬停看口径，点击看原始证据</figcaption></figure>'}
+ '</svg><figcaption class="small">单位：'+esc(i.unit)+' · 同一来源的各代、各期连成线；不同来源只画点（口径不同） · 每个点对应一条已核实证据的原文指标，悬停看口径，点击看原始证据</figcaption></figure>'}
 function renderMetrics(){
  const all=TR.indicators,c=k=>all.filter(i=>i.coverage.state===k).length,q=S.metricQ.toLowerCase();
  const rows=all.filter(i=>(S.metricState==='all'||i.coverage.state===S.metricState)&&(i.name+i.definition+i.id).toLowerCase().includes(q));
