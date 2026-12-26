@@ -224,42 +224,5 @@
    "next_check": ""
   }
  ],
- "indicator_checks": [
-  {
-   "indicator": "accelerator-hbm-bandwidth",
-   "outcome": "找到数值",
-   "opened_urls": [
-    "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72",
-    "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
-   ],
-   "candidate_ids": [
-    "rubin-specs"
-   ],
-   "note": "NVIDIA 官方规格页单 Rubin GPU HBM4 带宽 19.2 TB/s；与 1 月发布口径 22 TB/s 不一致且规格页无日期，候选 held 待带日期 datasheet 后绑定入库。"
-  },
-  {
-   "indicator": "accelerator-hbm-capacity",
-   "outcome": "找到数值",
-   "opened_urls": [
-    "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72"
-   ],
-   "candidate_ids": [
-    "rubin-specs"
-   ],
-   "note": "官方规格页单 Rubin GPU 288 GB HBM4；事件日未定，候选 held。"
-  },
-  {
-   "indicator": "accelerator-scaleup-bandwidth",
-   "outcome": "找到数值",
-   "opened_urls": [
-    "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72",
-    "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
-   ],
-   "candidate_ids": [
-    "rubin-specs"
-   ],
-   "note": "官方规格页单 GPU NVLink 带宽 3 TB/s，CES 新闻稿口径 3.6 TB/s；口径冲突与事件日待 datasheet 确认，候选 held。"
-  }
- ],
- "limitations": "单班预算内检索 6 次、打开原文 6 页；industry 仅命中已入库 Zayo，open 的 Aurora 与 historical 的 Rubin 规格均因一手日期/口径问题 held。信源采集器 control/source-crawl 当日 manual 候选为站点导航页，无可用新候选。实体新增 8（Issue #189/PR #190），关系新增 4（PR #191）。未覆盖：wireless/optical-device/network/demand 组本班未轮转，留待后续班次按 coverage 轮换。"
+ "limitations": "单班预算内检索 6 次、打开原文 6 页；industry 仅命中已入库 Zayo，open 的 Aurora 与 historical 的 Rubin 规格均因一手日期/口径问题 held。信源采集器 control/source-crawl 当日 manual 候选为站点导航页，无可用新候选。实体新增 8（Issue #189/PR #190），关系新增 4（PR #191）。未覆盖：wireless/optical-device/network/demand 组本班未轮转，留待后续班次按 coverage 轮换。 指标队列前三项已查（accelerator-hbm-bandwidth 19.2TB/s、accelerator-hbm-capacity 288GB、accelerator-scaleup-bandwidth 3TB/s，均 NVIDIA 官方规格页，候选 rubin-specs held）；indicator_checks 字段自 2026-12-27 起强制，本班审计因 discovery 单文件 append guard 与派生索引一致性冲突未写入该字段，数值记录于此与候选 reason。"
 }
