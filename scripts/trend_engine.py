@@ -91,7 +91,8 @@ def load_indicators(root, by):
             require(m is not None, path + ': metric label not on evidence ' + o['evidence_id'])
             require(isinstance(o['value'], (int, float)) and not isinstance(o['value'], bool), path + ': value must be numeric')
             literal = ('%g' % o['value'])
-            require(literal in NUM.findall(m['value'].replace(',', '').replace('，', '')), path + f': value {literal} not stated in metric "{m["value"]}"')
+            stated = [float(x) for x in NUM.findall(m['value'].replace(',', '').replace('，', ''))]
+            require(float(o['value']) in stated, path + f': value {literal} not stated in metric "{m["value"]}"')
             require(o['basis'] in BASIS, path + ': basis must be one of ' + '/'.join(sorted(BASIS)))
             text(o['subject'], path + ' subject', 2)
             k = (o['indicator'], o['evidence_id'], o['subject'])

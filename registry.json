@@ -27249,6 +27249,17 @@
         "observations": [
           {
             "indicator": "switch-asic-capacity",
+            "evidence_id": "e-92a6ddbcc22c931af906b426",
+            "metric_label": "单芯片交换容量",
+            "value": 51.2,
+            "subject": "Broadcom Tomahawk 5（BCM78900，出货）",
+            "basis": "厂商规格",
+            "date": "2022-08-16",
+            "file": "metrics/observations/2026-12-25-backfill.json",
+            "context": "Broadcom 新闻稿正文"
+          },
+          {
+            "indicator": "switch-asic-capacity",
             "evidence_id": "e-33e145d5b538ea9f109a1d33",
             "metric_label": "单芯片交换容量",
             "value": 102.4,
@@ -27260,12 +27271,12 @@
           }
         ],
         "coverage": {
-          "points": 1,
-          "subjects": 1,
-          "dates": 1,
-          "first": "2026-03-12",
+          "points": 2,
+          "subjects": 2,
+          "dates": 2,
+          "first": "2022-08-16",
           "last": "2026-03-12",
-          "state": "单时点"
+          "state": "时间序列"
         }
       },
       {
@@ -27288,6 +27299,17 @@
         "observations": [
           {
             "indicator": "ethernet-max-rate",
+            "evidence_id": "e-753f1ee74534d379bb6bdd31",
+            "metric_label": "最高 MAC 速率",
+            "value": 0.8,
+            "subject": "IEEE 802.3df-2024",
+            "basis": "标准规定",
+            "date": "2024-02-15",
+            "file": "metrics/observations/2026-12-25-backfill.json",
+            "context": "官方标准标题"
+          },
+          {
+            "indicator": "ethernet-max-rate",
             "evidence_id": "e-9435a4fd45d1b8afd6a14acf",
             "metric_label": "速率范围",
             "value": 1.6,
@@ -27299,12 +27321,12 @@
           }
         ],
         "coverage": {
-          "points": 1,
-          "subjects": 1,
-          "dates": 1,
-          "first": "2026-12-09",
+          "points": 2,
+          "subjects": 2,
+          "dates": 2,
+          "first": "2024-02-15",
           "last": "2026-12-09",
-          "state": "单时点"
+          "state": "时间序列"
         }
       },
       {
@@ -27719,14 +27741,37 @@
             "url": "https://ir.amd.com/"
           }
         ],
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "accelerator-dc-revenue",
+            "evidence_id": "e-67257e4a91868503f4bf3e45",
+            "metric_label": "数据中心季度营收",
+            "value": 89.0,
+            "subject": "NVIDIA 数据中心分部（FY2027 Q2，截至 2026-07-26）",
+            "basis": "财报披露",
+            "date": "2026-08-26",
+            "file": "metrics/observations/2026-12-25-backfill.json",
+            "context": "财季截至 2026-07-26，官方新闻稿"
+          },
+          {
+            "indicator": "accelerator-dc-revenue",
+            "evidence_id": "e-d5b9e54d3c9425e663c0f9de",
+            "metric_label": "数据中心季度营收",
+            "value": 107.6,
+            "subject": "NVIDIA 数据中心分部（FY2027 Q3，截至 2026-10-25）",
+            "basis": "财报披露",
+            "date": "2026-11-17",
+            "file": "metrics/observations/2026-12-25-backfill.json",
+            "context": "财季截至 2026-10-25，官方新闻稿"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 2,
+          "subjects": 2,
+          "dates": 2,
+          "first": "2026-08-26",
+          "last": "2026-11-17",
+          "state": "时间序列"
         }
       },
       {
