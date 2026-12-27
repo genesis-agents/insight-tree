@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 81,
+    "requests": 89,
     "cap": 171,
-    "cursor": "hamamatsu.com"
+    "cursor": "hpe.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -909,6 +909,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "hitachienergy.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotchips.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotwirecommunications.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
       }
     },
     "slots": [
@@ -5762,7 +5790,7 @@
       "route_kind": "page",
       "digest": "5b95eb415c7f1af40e1bb76f6d1acb16f38c3b9c241500ba61f5113221f87c46",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 21:05:30 GMT",
+      "modified": "Sun, 27 Dec 2026 22:03:32 GMT",
       "seen": [
         "70edceac75e3345019e39f3383edce36afa31bf0b5fedf116417114f646a00cd",
         "1b35d1b04cb83698ef87d729f38314e5c30a9c21409f795ee6acd61a4cc97ccc",
@@ -8261,5 +8289,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:29:15.662846Z"
+  "updated_at": "2026-12-27T22:29:58.840267Z"
 }
