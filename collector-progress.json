@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 72,
+    "requests": 81,
     "cap": 171,
-    "cursor": "google.com"
+    "cursor": "hamamatsu.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -880,6 +880,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "groq.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gsma.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "gtt.net": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "hai.stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hamamatsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -955,5 +984,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:28:26.603907Z"
+  "updated_at": "2026-12-27T22:29:15.662846Z"
 }
