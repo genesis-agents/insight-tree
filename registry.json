@@ -23817,6 +23817,68 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-636d134f77aebdef5e7293ae",
+        "subject": "product-c2a336db4addc7de",
+        "predicate": "uses",
+        "object": "tech-61b4331c6f20658c",
+        "evidence_ids": [
+          "e-1b1f35eb141e39157d9a7a5a"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "RFDiorama 使用 FPGA 对上下行信号卷积时变信道冲激响应，实现 200 微秒更新间隔。",
+        "boundary": "限预印本硬件在环实验配置。",
+        "verification": "2026-12-27 打开 arXiv 摘要核对机制句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "product",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-1b1f35eb141e39157d9a7a5a": "摘要 RFDiorama 与 FPGA 卷积句"
+          },
+          "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
+        },
+        "sources": [
+          {
+            "id": "e-1b1f35eb141e39157d9a7a5a",
+            "source_url": "https://arxiv.org/abs/2612.41162",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-650a7539465a1c928c25f9b3",
+        "subject": "org-9f24d26e771f8bb9",
+        "predicate": "develops",
+        "object": "tech-6bd0b6d767d696e0",
+        "evidence_ids": [
+          "e-ac93d383b606cb804ac35eae"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "Vistra 与合资方开发 Bryant Ranch 桥接电网电力方案，Vistra 负责开发运营。",
+        "boundary": "限 2026-12-02 公告一期方案与目标时点。",
+        "verification": "2026-12-27 打开 Vistra 官方页核对合资分工。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-ac93d383b606cb804ac35eae": "正文合资与 15 年 PPA 段"
+          },
+          "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
+        },
+        "sources": [
+          {
+            "id": "e-ac93d383b606cb804ac35eae",
+            "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+            "event_date": "2026-12-02"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-661e7f45f2bc33de88e0d289",
         "subject": "org-edf532f59de911d5",
         "predicate": "participates_in_development",
@@ -24148,6 +24210,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-7eff26966e71696535a96898",
+        "subject": "org-c499e5d84c50ef00",
+        "predicate": "develops",
+        "object": "product-5c535a0295e2de8f",
+        "evidence_ids": [
+          "e-cc1ee7c9d1b6c261d4229015"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "Lightpath 建设 Columbus–Chicago 长途路由并沿线新建七座 LightCube 数据中心。",
+        "boundary": "限 2026-05-12 公告建设范围与 2028 年目标。",
+        "verification": "2026-12-27 打开 Lightpath 官方页核对建设句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-cc1ee7c9d1b6c261d4229015": "正文首段与 LightCube 段"
+          },
+          "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心建设主体，属于直接开发，故用 develops 而非共现。"
+        },
+        "sources": [
+          {
+            "id": "e-cc1ee7c9d1b6c261d4229015",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+            "event_date": "2026-05-12"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-82e2daaa7d989d614c0b6ae8",
@@ -24696,6 +24789,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-cc1bd2bae56da69519ec9683",
+        "subject": "tech-d81b26398ec43e5f",
+        "predicate": "implements",
+        "object": "tech-6cbb10f90708dd09",
+        "evidence_ids": [
+          "e-e9064eba74468bcc57e123d3"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "基于 Kolmogorov-Arnold 网络的无乘法非线性均衡在 112 Gb/s PAM4 PON 实验中实现低复杂度均衡。",
+        "boundary": "限预印本实验链路，未证商用量产。",
+        "verification": "2026-12-27 打开 arXiv 摘要核对标题与实验句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e9064eba74468bcc57e123d3": "摘要 propose 与 demonstrate 两句"
+          },
+          "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
+        },
+        "sources": [
+          {
+            "id": "e-e9064eba74468bcc57e123d3",
+            "source_url": "https://arxiv.org/abs/2612.40822",
+            "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-cfa9a5e6ec49b49755cb78c7",
         "subject": "project-6c87e5496f592f3c",
         "predicate": "runs_on",
@@ -25172,6 +25296,17 @@
           "r-ffe9b84944d66afb61b12b37",
           "r-215b1da587da9ba299696201",
           "r-1783a5b10361106076c1890d"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-27-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-27",
+        "relation_ids": [
+          "r-636d134f77aebdef5e7293ae",
+          "r-650a7539465a1c928c25f9b3",
+          "r-cc1bd2bae56da69519ec9683",
+          "r-7eff26966e71696535a96898"
         ]
       }
     ],
@@ -25861,10 +25996,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
-        "closed": 35,
+        "pending": 66,
+        "closed": 39,
         "entity_candidates": 55,
-        "relation_candidates": 59,
+        "relation_candidates": 55,
         "trend_candidates": 4
       },
       "items": [
@@ -26130,28 +26265,9 @@
         },
         {
           "id": "e-1b1f35eb141e39157d9a7a5a",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "rfdiorama",
-              "predicate": "uses",
-              "object": "fpga",
-              "statement": "RFDiorama 使用 FPGA 对上下行信号卷积时变信道冲激响应，实现 200 微秒更新间隔。",
-              "boundary": "限该预印本硬件在环实验配置。",
-              "verification": "2026-12-27 打开 arXiv 摘要核对原文机制句。",
-              "semantics": {
-                "subject_role": "product",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "摘要 RFDiorama 与 FPGA 卷积句",
-                "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
-              },
-              "state": "ready",
-              "subject_id": "product-c2a336db4addc7de",
-              "object_id": "tech-61b4331c6f20658c"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27730,28 +27846,9 @@
         },
         {
           "id": "e-ac93d383b606cb804ac35eae",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vistra",
-              "predicate": "develops",
-              "object": "bridge",
-              "statement": "Vistra 与 Helix 等组建合资开发 Bryant Ranch 桥接电网电力方案，Vistra 负责开发运营。",
-              "boundary": "限 2026-12-02 公告的一期方案与目标时点。",
-              "verification": "2026-12-27 打开 Vistra 官方页核对合资与分工句。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "正文合资与 15 年 PPA 段",
-                "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
-              },
-              "state": "ready",
-              "subject_id": "org-9f24d26e771f8bb9",
-              "object_id": "tech-6bd0b6d767d696e0"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27985,28 +28082,9 @@
         },
         {
           "id": "e-cc1ee7c9d1b6c261d4229015",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "lightpath",
-              "predicate": "develops",
-              "object": "lightcube",
-              "statement": "Lightpath 建设 Columbus–Chicago 长途路由并沿线新建七座 LightCube 数据中心。",
-              "boundary": "限 2026-05-12 公告的建设范围与 2028 年目标。",
-              "verification": "2026-12-27 打开 Lightpath 官方页核对建设与 LightCube 句。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "正文首段与 LightCube 段",
-                "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心的建设主体，属于直接开发，故用 develops 而非共现。"
-              },
-              "state": "ready",
-              "subject_id": "org-c499e5d84c50ef00",
-              "object_id": "product-5c535a0295e2de8f"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -28403,28 +28481,9 @@
         },
         {
           "id": "e-e9064eba74468bcc57e123d3",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "kan",
-              "predicate": "implements",
-              "object": "pon",
-              "statement": "基于 Kolmogorov-Arnold 网络的无乘法非线性均衡算法在 112 Gb/s PAM4 PON 实验中实现低复杂度均衡。",
-              "boundary": "限预印本实验链路，未证商用量产。",
-              "verification": "2026-12-27 打开 arXiv 摘要核对标题与实验句。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "摘要 propose 与 demonstrate 两句",
-                "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
-              },
-              "state": "ready",
-              "subject_id": "tech-d81b26398ec43e5f",
-              "object_id": "tech-6cbb10f90708dd09"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -28801,8 +28860,8 @@
     },
     "health": {
       "verified_evidence": 128,
-      "evidence_with_relations": 44,
-      "entities_with_relations": 95,
+      "evidence_with_relations": 48,
+      "entities_with_relations": 103,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -32501,6 +32560,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-200ae66d778bac63f5b5ddb06a6d8de5",
+          "relation_id": "r-cc1bd2bae56da69519ec9683",
+          "event_id": "evt-d321fea78acefd956f266991ed5db4ba",
+          "evidence_id": "e-e9064eba74468bcc57e123d3",
+          "subject": "tech-d81b26398ec43e5f",
+          "predicate": "implements",
+          "object": "tech-6cbb10f90708dd09",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "摘要 propose 与 demonstrate 两句",
+          "source_url": "https://arxiv.org/abs/2612.40822",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-21af7ffcdd985fb42d21e8ca7b8e6572",
           "relation_id": "r-d4bdbb4d32df609d9d13cf15",
           "event_id": "evt-88d67928b44f15f3c1380b9e9fee6c3d",
@@ -32621,6 +32700,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-2ef711b499d73d0ffd0b8e05794d80ab",
+          "relation_id": "r-650a7539465a1c928c25f9b3",
+          "event_id": "evt-e6fa6d7726bdaa11908e867e43f7bbcd",
+          "evidence_id": "e-ac93d383b606cb804ac35eae",
+          "subject": "org-9f24d26e771f8bb9",
+          "predicate": "develops",
+          "object": "tech-6bd0b6d767d696e0",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "正文合资与 15 年 PPA 段",
+          "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+          "source_event_date": "2026-12-02",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-344b330305687dd4e0a60e0d59cce4e9",
           "relation_id": "r-88bb1a5cb30f52fd6d4d574d",
           "event_id": "evt-c43da6bcab5922b77bb365761097c450",
@@ -32719,6 +32818,26 @@
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": "r-a1f22bb94d764aab0aa89ee2"
+        },
+        {
+          "id": "ast-443a2262bc8a6bc1cd153fb7a5c3dee2",
+          "relation_id": "r-636d134f77aebdef5e7293ae",
+          "event_id": "evt-43a67f55fbdb2f79e21de76010478113",
+          "evidence_id": "e-1b1f35eb141e39157d9a7a5a",
+          "subject": "product-c2a336db4addc7de",
+          "predicate": "uses",
+          "object": "tech-61b4331c6f20658c",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "摘要 RFDiorama 与 FPGA 卷积句",
+          "source_url": "https://arxiv.org/abs/2612.41162",
+          "source_event_date": "2026-12-24",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
         },
         {
           "id": "ast-4c4489bf5b2278bfd095693e30b79ce3",
@@ -32836,6 +32955,26 @@
           "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
           "source_event_date": "2026-12-25",
           "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-657cfb7ed8859725bd55123067e38468",
+          "relation_id": "r-7eff26966e71696535a96898",
+          "event_id": "evt-e8e616084f66fcd11fe0911eca4da456",
+          "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
+          "subject": "org-c499e5d84c50ef00",
+          "predicate": "develops",
+          "object": "product-5c535a0295e2de8f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "正文首段与 LightCube 段",
+          "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+          "source_event_date": "2026-05-12",
+          "checked_date": "2026-12-27",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -34183,14 +34322,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-09adc0151b774b3d58b0a40d8a904319",
-          "kind": "semantic_enrichment",
-          "target_id": "e-cc1ee7c9d1b6c261d4229015",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -34263,25 +34394,9 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3405a478fcfe8bef715fe9d619e9eb2f",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e9064eba74468bcc57e123d3",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-360da8ac7940dfcd314cb7d34cd382ef",
-          "kind": "semantic_enrichment",
-          "target_id": "e-1b1f35eb141e39157d9a7a5a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -34650,14 +34765,6 @@
           "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
           "kind": "semantic_enrichment",
           "target_id": "e-9435a4fd45d1b8afd6a14acf",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-f6cc0612d9fb9b1361f85c617edd786a",
-          "kind": "semantic_enrichment",
-          "target_id": "e-ac93d383b606cb804ac35eae",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -35447,14 +35554,14 @@
       "feedback": [],
       "metrics": {
         "events": 128,
-        "active_assertion_anchors": 77,
+        "active_assertion_anchors": 81,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 67,
-        "tasks": 148,
+        "structured_active_anchors": 71,
+        "tasks": 144,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "dd81319eaf3187a490d6796c1caae96135eb0c6e051ae5572cfc9a413214ecd9"
+      "snapshot": "df6f33ec6abf0d908ca35ad2d769d91d58875a3411909b76b34ab183b9431054"
     }
   },
   "trends": {
