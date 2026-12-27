@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 21,
+    "requests": 31,
     "cap": 171,
-    "cursor": "lbl.gov"
+    "cursor": "linaro.org"
   },
   "day": {
     "date": "2026-12-26",
@@ -1021,6 +1021,34 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "lightcounting.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "lightelligence.ai": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "lightmatter.co": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "lightpathfiber.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "linaro.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1071,5 +1099,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:55:29.479863Z"
+  "updated_at": "2026-12-27T00:56:20.628183Z"
 }
