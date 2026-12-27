@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-27",
+ "scan_base_sha": "edd4f4711926119718d92a376f72b504b3458c9f",
+ "base_sha": "a27ee6097545878742e8e286a039ac504098974b",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "AI data center interconnection bottleneck power fiber deployment constraint December 2026 announcement",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "hollow-duplicate",
+    "vistra"
+   ],
+   "notes": "开放路宽问题检索，命中 Microsoft 空芯光纤（已在树）与 Vistra 桥接电网线索，后者经 q2 回一手源。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "Vistra Diamondback Helix Digital Infrastructure 486 MW joint venture December 2026 press release",
+   "status": "completed",
+   "opened_urls": [
+    "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+   ],
+   "candidate_ids": [
+    "vistra"
+   ],
+   "notes": "industry 按 facility 到期组，打开 Vistra 官方新闻稿核实。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "research",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "post-quantum cryptography migration standard deployment December 2026 NIST IETF announcement",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "nist-pqc-duplicate"
+   ],
+   "notes": "science 路查安全主干 PQC，NIST 12-03 声明已在树中，未打开二手页作证据。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "demand",
+   "window_days": 365,
+   "from": "2025-12-27",
+   "to": "2026-12-27",
+   "query": "hyperscaler dark fiber long haul network deployment announcement 2026 North America data center interconnect",
+   "status": "completed",
+   "opened_urls": [
+    "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+   ],
+   "candidate_ids": [
+    "lightpath",
+    "zayo-duplicate"
+   ],
+   "notes": "historical 按 coverage 选 demand 组 365 日窗口，命中 Lightpath 2026-05-12 长途路由与 Zayo 已入库条目。"
+  },
+  {
+   "id": "q5",
+   "lane": "science",
+   "group": "compute",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "open weight model release December 2026 total parameters active parameters context length model card",
+   "status": "completed",
+   "opened_urls": [
+    "https://huggingface.co/models",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "candidate_ids": [
+    "qwen4"
+   ],
+   "notes": "指标队列补查，打开 HF 模型库与 Qwen 官方模型卡核数。"
+  },
+  {
+   "id": "q6",
+   "lane": "open",
+   "group": "wireless",
+   "window_days": 7,
+   "from": "2026-12-20",
+   "to": "2026-12-27",
+   "query": "早报条目 RFDiorama FPGA 5G 无线数字孪生 2612.41162",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.41162"
+   ],
+   "candidate_ids": [
+    "rfdiorama"
+   ],
+   "notes": "当日早报通信条目分类入库，回 arXiv 原文核实。"
+  },
+  {
+   "id": "q7",
+   "lane": "science",
+   "group": "optical-device",
+   "window_days": 7,
+   "from": "2026-12-20",
+   "to": "2026-12-27",
+   "query": "早报条目 112Gb/s PON Kolmogorov-Arnold 无乘法均衡 2612.40822",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.40822"
+   ],
+   "candidate_ids": [
+    "pon-kan"
+   ],
+   "notes": "当日早报通信条目分类入库，回 arXiv 原文核实。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "rfdiorama",
+   "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环",
+   "source_url": "https://arxiv.org/abs/2612.41162",
+   "event_date": "2026-12-24",
+   "event_key": "rfdiorama-fpga-5g-digital-twin-20261224",
+   "disposition": "published",
+   "reason": "早报通信条目，arXiv 原文核实后入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-1b1f35eb141e39157d9a7a5a",
+   "upload_issue": 232,
+   "merge_pr": 233
+  },
+  {
+   "id": "pon-kan",
+   "title": "112 Gb/s PAM4 PON 无乘法非线性均衡",
+   "source_url": "https://arxiv.org/abs/2612.40822",
+   "event_date": "2026-12-24",
+   "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
+   "disposition": "published",
+   "reason": "早报通信条目，arXiv 原文核实后入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-e9064eba74468bcc57e123d3",
+   "upload_issue": 234,
+   "merge_pr": 235
+  },
+  {
+   "id": "vistra",
+   "title": "Vistra/Diamondback/Helix 486 MW 桥接电网合资",
+   "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+   "event_date": "2026-12-02",
+   "event_key": "vistra-diamondback-helix-bryant-ranch-486mw-20261202",
+   "disposition": "published",
+   "reason": "open 线索经 industry 路回 Vistra 官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-ac93d383b606cb804ac35eae",
+   "upload_issue": 232,
+   "merge_pr": 233
+  },
+  {
+   "id": "lightpath",
+   "title": "Lightpath Columbus–Chicago 长途光纤锚定订单",
+   "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+   "event_date": "2026-05-12",
+   "event_key": "lightpath-columbus-chicago-longhaul-20260512",
+   "disposition": "published",
+   "reason": "historical demand 365 日窗口补录，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-cc1ee7c9d1b6c261d4229015",
+   "upload_issue": 238,
+   "merge_pr": 239
+  },
+  {
+   "id": "qwen4",
+   "title": "Qwen4-35B-A3B 官方模型卡规格",
+   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "event_date": "2026-12-07",
+   "event_key": "qwen4-35b-a3b-model-card-specs-20261207",
+   "disposition": "published",
+   "reason": "指标队列三项数值绑定入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-21547162b31307a3991e1f4c",
+   "upload_issue": 236,
+   "merge_pr": 237
+  },
+  {
+   "id": "hollow-duplicate",
+   "title": "Microsoft 空芯光纤 15,000 km 部署",
+   "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+   "event_date": "2026-12-15",
+   "event_key": "microsoft-azure-hcf-15000km-20261215",
+   "disposition": "duplicate",
+   "reason": "同一事件已在树中 e-88e6d2430e56e5470bc9bb2a，不重复提交。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-88e6d2430e56e5470bc9bb2a"
+  },
+  {
+   "id": "nist-pqc-duplicate",
+   "title": "NIST 12-03 PQC 标准信心声明",
+   "source_url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+   "event_date": "2026-12-03",
+   "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203",
+   "disposition": "duplicate",
+   "reason": "同一事件已在树中 e-1dfa569964c0647af3779200。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-1dfa569964c0647af3779200"
+  },
+  {
+   "id": "zayo-duplicate",
+   "title": "Zayo 北美光纤规模与 15,000 路由英里扩建",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/?utm_source=distillintelligence.com&utm_medium=referral&utm_campaign=news_directory",
+   "event_date": "2026-12-17",
+   "event_key": "",
+   "disposition": "duplicate",
+   "reason": "同一事件已在树中 e-eb369291255846a7f4ca1681。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-eb369291255846a7f4ca1681"
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "open-model-active-params",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "candidate_ids": [
+    "qwen4"
+   ],
+   "note": "Qwen4-35B-A3B 官方模型卡 3B activated，绑定入库。"
+  },
+  {
+   "indicator": "open-model-context",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "candidate_ids": [
+    "qwen4"
+   ],
+   "note": "原生上下文 1,048,576 token，绑定入库。"
+  },
+  {
+   "indicator": "open-model-params",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "candidate_ids": [
+    "qwen4"
+   ],
+   "note": "主模型 35B，另 20B n-gram 与 2B MTP 分列，绑定入库。"
+  }
+ ],
+ "limitations": "早间班检索 7 次、打开原文 7 页。早报 7 条中通信 2 条入库、智能体/模型 5 条不入。证据新增 5（Issue #232/#234/#236/#238，PR #233/#235/#237/#239），实体新增 8（Issue #240/PR #241），关系新增 4（PR #242），信源准入 1（vistracorp.com）。market 路与 expectation_checks 自 2026-12-28 起强制，本班未执行。未覆盖：wireless 到期域 ookla.com、optical-device 到期域 lightcounting.com，下一班继续。"
+}
