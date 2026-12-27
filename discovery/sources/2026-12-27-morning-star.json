@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-27",
+ "base_sha": "c51bd90c4b6f0a7c8b88814cf13002ea51ad2457",
+ "limitations": "本班新域 vistracorp.com 1 个，实际打开官方页面核实身份后准入；准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "vistracorp.com",
+   "group": "facility",
+   "role": "电力厂商官方新闻发布（AI 数据中心供电方案）",
+   "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+   "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+   "verification": "2026-12-27 实际打开 commercial.vistracorp.com 官方新闻稿，核对发布主体为 Vistra、技术范围为 bridge-to-grid 数据中心供电，与 facility 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-27",
+   "query": "Vistra Diamondback Helix Digital Infrastructure 486 MW joint venture December 2026 press release",
+   "status": "admitted"
+  }
+ ]
+}
