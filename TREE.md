@@ -27,6 +27,7 @@
       - [模块化供电与液冷](nodes/ai-modular-power-cooling.md) · 结构
         - [Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案](nodes/e-57e1be1d2632667eb37ac04b.md) · 已核实
         - [TerraFlow Energy 联合 Dell、NVIDIA、WWT 与 DG Matrix 规划 AI 基础设施卓越中心：250 MWh 钒液流电池配固态变压器](nodes/e-175f8ca8a40ec601746d2909.md) · 已核实
+        - [Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年](nodes/e-ac93d383b606cb804ac35eae.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
@@ -120,6 +121,7 @@
         - [无线环境/认知模型](nodes/w-world.md) · 待核实
         - [无线自主测试床与数字孪生](nodes/w-test.md) · 待核实
           - [Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码](nodes/e-acde3a753a27125fd5da21cc.md) · 已核实
+          - [RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒](nodes/e-1b1f35eb141e39157d9a7a5a.md) · 已核实
           - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
