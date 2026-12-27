@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 0,
+    "requests": 12,
     "cap": 171,
-    "cursor": "infinibandta.org"
+    "cursor": "ised-isde.canada.ca"
   },
   "day": {
     "date": "2026-12-26",
@@ -967,6 +967,35 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 3
+      },
+      "infinibandta.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "innolight.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "inrs.ca": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "intel.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "ised-isde.canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1017,5 +1046,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:53:42.585039Z"
+  "updated_at": "2026-12-27T00:54:43.081637Z"
 }
