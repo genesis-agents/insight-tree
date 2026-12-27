@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-27T07:00",
-    "owner": "scheduled-discovery-20261227-0700",
-    "role": "discovery",
-    "started_at": "2026-12-27T11:59:25Z",
-    "deadline": "2026-12-27T12:09:25Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -58,7 +49,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-27T11:59:25Z",
+  "updated_at": "2026-12-27T12:00:55Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -202,6 +193,19 @@
       "ended_at": "2026-12-26T21:02:45Z",
       "outcome": "budget",
       "note": "本轮为每周结构角色首次接管的独立结构审视工作单元，实际CAS准入。依据当前 main 26476720ade82e72f96fadc237a2a68c8e910bed 的STRUCTURE.md v2、DISCOVERY.md、registry，对18个技术分支按全部后代已核实证据计算密度：ai-hbm-packaging 0条；ai-grid-workload-orchestration、n-discovery、o-discovery、w-energy各1条；其余至少2条（非直接子节点计数）。低覆盖优先补证而不是空建分类。open 审计一次宽检索与一次CNCF原始白皮书打开，所述异构GPU资源、节点/机架拓扑感知放置、gang scheduling、弹性、I/O、功率成本及故障域约束显示潜在跨域研究问题“资源与拓扑感知AI作业编排”。现有 n-fabric 涵盖集群网络数据面、n-kvdn 涵盖推理状态迁移、n-intel 涵盖网络原生控制/设备、ai-grid-workload-orchestration 涵盖电力约束闭环、ai-operator-compiler 涵盖芯片内部算子/数据流；暂且可在现有节点related关联，不认定新类别。CNCF (November目录，精确日期未核实；非近7日确切事件)只是单一机构技术指南，未满足分支至少2个独立机构/域、不同事件、日期、同父近邻/开放提案等门槛；held，后续核验日期及第二独立原始技术资料、实际开放提案和真实审计后决定，无新增节点或PR，未完成全部结构审计路径、未重跑覆盖。研究台账仍保留Cloudflare、OIF、Celestica游标；结构角色本周待续，周期角色未执行。独立采集状态仅预检快照：2026-12-26冻结248域、67尝试（40样本、11未变化、9partial、7blocked），13:00槽持有已明确正在工作的独立租约，28请求、游标digitalrealty.com，非halt/未知租约；未干扰、未轮询或声称完成该槽。实际main已有195节点、117核实证据、204规范实体和68关系，无本轮新增长。16外部请求已发生＋3结案CAS＋1预定读回=20；今日预留80/80；未观察429、没有业务写锁或主干写入。"
+    },
+    {
+      "slot": "2026-12-27T07:00",
+      "owner": "scheduled-discovery-20261227-0700",
+      "role": "discovery",
+      "started_at": "2026-12-27T11:59:25Z",
+      "deadline": "2026-12-27T12:09:25Z",
+      "requests": 20,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-edd4f4711926119718d92a376f72b504b3458c9f:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
+      "ended_at": "2026-12-27T12:00:55Z",
+      "outcome": "budget",
+      "note": "2026-12-27 07:00 Toronto；独立采集台账最后日期12-26，lease=null/halted=false：冻结248域，171尝试（99 accessed样本、46 partial、15 blocked、11 unchanged），77未尝试，四槽容量228故至少20缺口；未核实12-27采集。实际main edd4f4711926119718d92a376f72b504b3458c9f；registry证据e-5de8a6bf156e00477e08eb74已发布、Issue #137归档于ingestion；Cloudflare One product-d15f2763e4640e7a与PQC tech-786b8dee6cdbe805皆已解析，uses角色/模式符合现行类型，候选仍ready，正式三元组r-02c7c2ab6763c176c4634f1a不存在。源核验沿用台账中12-26独立读源，今天仅核对main，不增加覆盖、证据或关系。开放PR单页仅#160，head=control/insight-write，控制分支禁止入main，不操作；writer精确HEAD 03eb5e45c6b61e2d9ab925e367dd99ff4c0ec3df，lease=null，last_release确认merge_commit等于当前main。剩余4请求仅足调度CAS结案和读回，不能取得写租约并验证PR，故不写业务、不重复Issue/PR。保留其他discovery、collector、structure游标；正常槽按预算公平续做；未来关系发布需实时main去重、独立源审核和完整写锁、测试、push quality、PR保护。20请求含结案读回计划，无429。"
     }
   ],
   "coverage": {
@@ -252,7 +256,7 @@
       "updated_at": "2026-12-26T21:02:45Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-edd4f4711926119718d92a376f72b504b3458c9f:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
