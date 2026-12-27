@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "issue": 240,
+  "base_sha": "86251abf0aae18201b528d022a2f175b79da88b9",
+  "agent": "star-digest",
+  "accepted_count": 8,
+  "results": [
+    {
+      "record": 0,
+      "name": "RFDiorama",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-c2a336db4addc7de",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "FPGA",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-61b4331c6f20658c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "Vistra",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-9f24d26e771f8bb9",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Bridge-to-Grid Power Solution",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-6bd0b6d767d696e0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Kolmogorov-Arnold Network",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-d81b26398ec43e5f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Passive Optical Network",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-6cbb10f90708dd09",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Lightpath",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-c499e5d84c50ef00",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "LightCube",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-5c535a0295e2de8f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "RFDiorama",
+        "type": "product",
+        "aliases": [
+          "RFDiorama channel emulator"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1b1f35eb141e39157d9a7a5a",
+            "mention": "RFDiorama",
+            "source_url": "https://arxiv.org/abs/2612.41162"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 打开 arXiv 摘要，RFDiorama 为外部 FPGA 信道仿真器，200 微秒更新间隔。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "FPGA",
+        "type": "technology",
+        "aliases": [
+          "field-programmable gate array",
+          "现场可编程门阵列"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1b1f35eb141e39157d9a7a5a",
+            "mention": "FPGA",
+            "source_url": "https://arxiv.org/abs/2612.41162"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "摘要展开 FPGA 全称并说明其卷积时变信道冲激响应。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Vistra",
+        "type": "organization",
+        "aliases": [
+          "Vistra Corp"
+        ],
+        "supports": [
+          {
+            "node_id": "e-ac93d383b606cb804ac35eae",
+            "mention": "Vistra",
+            "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 打开 Vistra 官方页，Vistra 为合资方与电力方案开发运营方。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Bridge-to-Grid Power Solution",
+        "type": "technology",
+        "aliases": [
+          "bridge-to-grid"
+        ],
+        "supports": [
+          {
+            "node_id": "e-ac93d383b606cb804ac35eae",
+            "mention": "bridge-to-grid",
+            "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 bridge-to-grid 为先岛后网的多技术电力方案，一期 486 MW。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Kolmogorov-Arnold Network",
+        "type": "technology",
+        "aliases": [
+          "Kolmogorov-Arnold",
+          "KAN"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e9064eba74468bcc57e123d3",
+            "mention": "Kolmogorov-Arnold",
+            "source_url": "https://arxiv.org/abs/2612.40822"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 打开 arXiv 摘要，两种无乘法均衡算法基于 Kolmogorov-Arnold 网络。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Passive Optical Network",
+        "type": "technology",
+        "aliases": [
+          "PON",
+          "无源光网络"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e9064eba74468bcc57e123d3",
+            "mention": "PON",
+            "source_url": "https://arxiv.org/abs/2612.40822"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "标题与摘要明确实验对象为 112 Gb/s PAM4 PON。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Lightpath",
+        "type": "organization",
+        "aliases": [
+          "Lightpath Fiber"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cc1ee7c9d1b6c261d4229015",
+            "mention": "Lightpath",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 打开 Lightpath 官方页，Lightpath 为长途路由建设主体。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      },
+      {
+        "name": "LightCube",
+        "type": "product",
+        "aliases": [
+          "LightCube Data Centers"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cc1ee7c9d1b6c261d4229015",
+            "mention": "LightCube",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确八座 LightCube 数据中心提供托管、电力、放大与互联。 身份与类型经原始来源逐项核对：名称、别名与上下文均与原文一致，与 entities.json 全量比对无同名或别名碰撞，近邻实体已逐一区分。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
