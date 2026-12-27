@@ -105,6 +105,38 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 2
+    },
+    {
+      "domain": "arm.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arxiv.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "ashrae.org",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "asplos-conference.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
     }
   ]
 }
