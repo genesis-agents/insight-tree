@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "acm.org"
+    "cursor": "amplitechgroup.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -352,6 +352,36 @@
         "status": "blocked",
         "reason": "content HTTP 403",
         "requests": 3
+      },
+      "ai-ran.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -519,7 +549,7 @@
       "route_url": "https://www.akamai.com/",
       "preferred_url": "https://www.akamai.com/",
       "route_kind": "page",
-      "digest": "32eb43438aef594e27e0c8d4f38221c86bbc1b5f7a88d1c5aed6df3b1650c3a0",
+      "digest": "96ca21bb7bbfd5cf8a45dd81282e13d3bf9015db70546634a8ae0a060cf2f1e7",
       "etag": null,
       "modified": null,
       "seen": [
@@ -609,7 +639,7 @@
       "route_url": "https://aligneddc.com/",
       "preferred_url": "https://aligneddc.com/",
       "route_kind": "page",
-      "digest": "a887b6d7949e8e18a186b15ed9c1f46f71b79b4a6f63aac04d445dab234a6c0f",
+      "digest": "88128429cf9507982764e233f94496623decb50a671ce920d710c31052d510bf",
       "etag": null,
       "modified": null,
       "seen": [
@@ -660,9 +690,9 @@
       "preferred_url": "https://www.amd.com/en.html",
       "route_url": "https://www.amd.com/en.html",
       "route_kind": "page",
-      "digest": "1c933617991362b8972b49686a7165d2bf8838a421759f1bee791321dffdfad9",
+      "digest": "75559d58477584b949a68751a06808c076231c7ee16c6425bb2b2a906710a773",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 10:58:31 GMT",
+      "modified": "Sun, 27 Dec 2026 11:23:52 GMT",
       "seen": [
         "160d5c372b76b0ffeca2cc1f6a752e86a615803000637467a4d84c7c2c307724",
         "e7c4af095482faf699070dce86dd8ce846622026988725914cdf1982f0f07060",
@@ -7333,5 +7363,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:24:57.149051Z"
+  "updated_at": "2026-12-27T17:25:50.450821Z"
 }
