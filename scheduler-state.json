@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-27T10:00",
-    "owner": "scheduled-discovery-20261227-1000",
-    "role": "discovery",
-    "started_at": "2026-12-27T15:02:28Z",
-    "deadline": "2026-12-27T15:12:28Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-edd4f4711926119718d92a376f72b504b3458c9f:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -59,7 +50,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-27T15:02:28Z",
+  "updated_at": "2026-12-27T15:03:48Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -216,6 +207,19 @@
       "ended_at": "2026-12-27T12:00:55Z",
       "outcome": "budget",
       "note": "2026-12-27 07:00 Toronto；独立采集台账最后日期12-26，lease=null/halted=false：冻结248域，171尝试（99 accessed样本、46 partial、15 blocked、11 unchanged），77未尝试，四槽容量228故至少20缺口；未核实12-27采集。实际main edd4f4711926119718d92a376f72b504b3458c9f；registry证据e-5de8a6bf156e00477e08eb74已发布、Issue #137归档于ingestion；Cloudflare One product-d15f2763e4640e7a与PQC tech-786b8dee6cdbe805皆已解析，uses角色/模式符合现行类型，候选仍ready，正式三元组r-02c7c2ab6763c176c4634f1a不存在。源核验沿用台账中12-26独立读源，今天仅核对main，不增加覆盖、证据或关系。开放PR单页仅#160，head=control/insight-write，控制分支禁止入main，不操作；writer精确HEAD 03eb5e45c6b61e2d9ab925e367dd99ff4c0ec3df，lease=null，last_release确认merge_commit等于当前main。剩余4请求仅足调度CAS结案和读回，不能取得写租约并验证PR，故不写业务、不重复Issue/PR。保留其他discovery、collector、structure游标；正常槽按预算公平续做；未来关系发布需实时main去重、独立源审核和完整写锁、测试、push quality、PR保护。20请求含结案读回计划，无429。"
+    },
+    {
+      "slot": "2026-12-27T10:00",
+      "owner": "scheduled-discovery-20261227-1000",
+      "role": "discovery",
+      "started_at": "2026-12-27T15:02:28Z",
+      "deadline": "2026-12-27T15:12:28Z",
+      "requests": 20,
+      "phase": "historical",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-3d3bd88b4e295c16239d02c89490ad09e34eb598:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-crosscheck-schema-intake;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
+      "ended_at": "2026-12-27T15:03:48Z",
+      "outcome": "budget",
+      "note": "本轮按唯一研究租约续Celestica产业/历史线索；2026-12-27 industry/historical（冻结365窗2025-12-24—2026-12-24）续核候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4。实际query=site:celestica.com DS6010 Helios qualified 102.4 Tbps scale-up switch SC26 datasheet；打开两条原始页：(1) https://cls.celestica.com/hardware-platforms/ds6010/（无明确发布时间）：厂商称DS6010完全通过面向AMD Helios集成的资格验证，使用双Broadcom Tomahawk 6 ASIC，204.8 Tbps交换容量、224G PAM4 SerDes线缆背板连接最多72 GPU、1OU OCP ORW、液冷。(2) https://www.celestica.com/blog/article/accelerating-the-next-era-of-ai-celestica-and-amd-collaborate-on-the-amd-helios-rackscale-solution（页面日期2026-07-23；Optimized Switching Power一节）明确同样的双芯片204.8 Tbps非阻塞容量、224G背板及最多72 GPU；其1.6T DS6001与204.8T DS6010区分。该日期是厂商技术说明发布日，不是资格通过或真实部署日期；非独立性能实测，未验证AMD端/实际客户部署。不能把DS6000/DS6001的102.4 Tbps套到DS6010。main 3d3bd88b4e295c16239d02c89490ad09e34eb598 registry中DS6010/Celestica/Helios无直接匹配；近邻 e-33e145d5b538ea9f109a1d33为2026-03-12芯片量产事件，不是DS6010机架交换平台披露。held：下一步查AMD原始Helios来源及合作公告，明确器件、整机及资格事件边界；核定规范实体、全部语义近邻、API及完整清单与写入门禁后走统一Issue。未提交。只访问两条样本，未穷举或认定历史覆盖。 最新主干证据128、关系81；Cloudflare关系r-02c7c2ab6763c176c4634f1a仍ready，未正式发布；保留游标，不重复入库。独立采集状态lease=null/halted=false，最后冻结日仍12-26，248域171尝试、77未尝试，228容量下至少20缺口；未见12-27采集数据。其余lane、指标3项及审计PR未执行，按预算后续续做；本轮不写业务、不新增实体/关系/历史完成单位，保留3次CAS及1读回。"
     }
   ],
   "coverage": {
@@ -246,8 +250,8 @@
       "domain": "celestica.com",
       "window": 0,
       "status": "partial",
-      "note": "实际读取 control/source-crawl/candidates/2026-12-26/1000-daily.json 中 Celestica 候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4、URL=https://www.celestica.com/blog/article/introducing-celestica-innovation-insights-vision-from-the-frontlines-of-ai-technology，独立打开原文，2026-01-21仅介绍视频系列并概述1.6T网络/机架集成/热设计，没有可独立核验的新产品发布或实测，held为导航线索不入库。按其相关内容链接打开 https://www.celestica.com/blog/article/celestica-at-sc26-from-open-architecture-to-rack-scale-operational-advantage（2026-11-12，SC26会前厂商文章）: 分层后端scale-out 800G/1.6T、scale-up DS6000系列102.4Tb，称DS6010获AMD Helios架构资格；相关资料尚未依次打开，故仅held，不等同产品实测或生产部署。当前main registry中该原文URL匹配0条，未完成事件/实体语义近邻核验。下次打开具体DS6010官方规格和AMD Helios/OCP原始资料，核对事件时间、端口速率/交换容量条件、认证边界与近邻，随后按入口/保护PR发布。无域枚举完成。",
-      "updated_at": "2026-12-26T18:03:36Z"
+      "note": "实际读取 control/source-crawl/candidates/2026-12-26/1000-daily.json 中 Celestica 候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4、URL=https://www.celestica.com/blog/article/introducing-celestica-innovation-insights-vision-from-the-frontlines-of-ai-technology，独立打开原文，2026-01-21仅介绍视频系列并概述1.6T网络/机架集成/热设计，没有可独立核验的新产品发布或实测，held为导航线索不入库。按其相关内容链接打开 https://www.celestica.com/blog/article/celestica-at-sc26-from-open-architecture-to-rack-scale-operational-advantage（2026-11-12，SC26会前厂商文章）: 分层后端scale-out 800G/1.6T、scale-up DS6000系列102.4Tb，称DS6010获AMD Helios架构资格；相关资料尚未依次打开，故仅held，不等同产品实测或生产部署。当前main registry中该原文URL匹配0条，未完成事件/实体语义近邻核验。下次打开具体DS6010官方规格和AMD Helios/OCP原始资料，核对事件时间、端口速率/交换容量条件、认证边界与近邻，随后按入口/保护PR发布。无域枚举完成。\n2026-12-27 industry/historical（冻结365窗2025-12-24—2026-12-24）续核候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4。实际query=site:celestica.com DS6010 Helios qualified 102.4 Tbps scale-up switch SC26 datasheet；打开两条原始页：(1) https://cls.celestica.com/hardware-platforms/ds6010/（无明确发布时间）：厂商称DS6010完全通过面向AMD Helios集成的资格验证，使用双Broadcom Tomahawk 6 ASIC，204.8 Tbps交换容量、224G PAM4 SerDes线缆背板连接最多72 GPU、1OU OCP ORW、液冷。(2) https://www.celestica.com/blog/article/accelerating-the-next-era-of-ai-celestica-and-amd-collaborate-on-the-amd-helios-rackscale-solution（页面日期2026-07-23；Optimized Switching Power一节）明确同样的双芯片204.8 Tbps非阻塞容量、224G背板及最多72 GPU；其1.6T DS6001与204.8T DS6010区分。该日期是厂商技术说明发布日，不是资格通过或真实部署日期；非独立性能实测，未验证AMD端/实际客户部署。不能把DS6000/DS6001的102.4 Tbps套到DS6010。main 3d3bd88b4e295c16239d02c89490ad09e34eb598 registry中DS6010/Celestica/Helios无直接匹配；近邻 e-33e145d5b538ea9f109a1d33为2026-03-12芯片量产事件，不是DS6010机架交换平台披露。held：下一步查AMD原始Helios来源及合作公告，明确器件、整机及资格事件边界；核定规范实体、全部语义近邻、API及完整清单与写入门禁后走统一Issue。未提交。只访问两条样本，未穷举或认定历史覆盖。",
+      "updated_at": "2026-12-27T15:03:48Z"
     },
     "celestica.com|90": {
       "domain": "celestica.com",
@@ -264,9 +268,18 @@
       "status": "partial",
       "note": "2026-12-26 结构角色 open 审计 query=AI infrastructure large model training deployment bottlenecks new system architecture December 2026 research power connectivity scheduling data movement December 19 26（最近7日目标2026-12-19—26，搜索结果包含更早资料）。实际打开CNCF原始白皮书 https://www.cncf.io/wp-content/uploads/2026/11/02_4Resource-and-Infrastructure-Challenges_CNCF_Whitepaper.pdf#page=7，页5、7、9、10涉及节点和机架拓扑、GPU资源异构、gang scheduling/弹性、I/O以及功率和成本约束的联动；页10强调RDMA/网络拓扑与作业放置，页11讨论故障域权衡。该技术指南未提供可归属具体事件的确切发布日期（路径为2026/11，不能当事件日），内容为架构挑战与建议而非实测。held：需精确发布日期、第二独立机构/不同原始域的实际机制与事件、查当前结构同父近邻和开放提案后才考虑新增分支。不是采集覆盖；无完整日期窗口。",
       "updated_at": "2026-12-26T21:02:45Z"
+    },
+    "celestica.com|365": {
+      "domain": "celestica.com",
+      "window": 365,
+      "status": "partial",
+      "from": "2025-12-24",
+      "to": "2026-12-24",
+      "note": "2026-12-27 industry/historical（冻结365窗2025-12-24—2026-12-24）续核候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4。实际query=site:celestica.com DS6010 Helios qualified 102.4 Tbps scale-up switch SC26 datasheet；打开两条原始页：(1) https://cls.celestica.com/hardware-platforms/ds6010/（无明确发布时间）：厂商称DS6010完全通过面向AMD Helios集成的资格验证，使用双Broadcom Tomahawk 6 ASIC，204.8 Tbps交换容量、224G PAM4 SerDes线缆背板连接最多72 GPU、1OU OCP ORW、液冷。(2) https://www.celestica.com/blog/article/accelerating-the-next-era-of-ai-celestica-and-amd-collaborate-on-the-amd-helios-rackscale-solution（页面日期2026-07-23；Optimized Switching Power一节）明确同样的双芯片204.8 Tbps非阻塞容量、224G背板及最多72 GPU；其1.6T DS6001与204.8T DS6010区分。该日期是厂商技术说明发布日，不是资格通过或真实部署日期；非独立性能实测，未验证AMD端/实际客户部署。不能把DS6000/DS6001的102.4 Tbps套到DS6010。main 3d3bd88b4e295c16239d02c89490ad09e34eb598 registry中DS6010/Celestica/Helios无直接匹配；近邻 e-33e145d5b538ea9f109a1d33为2026-03-12芯片量产事件，不是DS6010机架交换平台披露。held：下一步查AMD原始Helios来源及合作公告，明确器件、整机及资格事件边界；核定规范实体、全部语义近邻、API及完整清单与写入门禁后走统一Issue。未提交。只访问两条样本，未穷举或认定历史覆盖。",
+      "updated_at": "2026-12-27T15:03:48Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-edd4f4711926119718d92a376f72b504b3458c9f:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-3d3bd88b4e295c16239d02c89490ad09e34eb598:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-crosscheck-schema-intake;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
