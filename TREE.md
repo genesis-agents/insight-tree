@@ -14,6 +14,7 @@
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
+        - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
@@ -31,6 +32,7 @@
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
       - [GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%](nodes/e-834785e0db04aa299dc339f8.md) · 已核实
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实
+      - [NVIDIA 10-Q 披露 neocloud 融资与土地电力挑战：担保最大敞口 1180 亿美元，SB Energy 占 1050 亿](nodes/e-96850bdc38071f0593c165dd.md) · 已核实
       - [NVIDIA 与 Emerald AI 在 Silicon Valley Power 柔性负荷项目演示自动降载，规划 DSX Flex 联合编排](nodes/e-c1af66c1f7bd0b4860e67fb8.md) · 已核实
   - [网络安全](nodes/security.md) · 结构
     - [AI 原生与应用网络安全](nodes/sec-ai-native.md) · 结构
@@ -62,6 +64,7 @@
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
           - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
+          - [星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）](nodes/e-d9fd6d8f5ac14dd2851fe5d2.md) · 已核实
         - [Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成](nodes/e-962cbf119bca6d05f82e5942.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
@@ -80,6 +83,7 @@
           - [新建 AI DCI 线路以 C+L 与 1.2T 单波为基线](nodes/o-dci-100t.md) · 待核实
             - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
             - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
+          - [GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载](nodes/e-d6081968ec32a02da152d860.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
@@ -128,6 +132,7 @@
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
+          - [GSMA：加拿大 5G 覆盖逾 94% 人口，但独立组网流量占比不足 9%，美国为 32%](nodes/e-c8d2fc34491dcebd846ab9d4.md) · 已核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期](nodes/e-a8efab6ffd25211bf6079aee.md) · 已核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
