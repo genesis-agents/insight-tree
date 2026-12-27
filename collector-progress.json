@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 45,
+    "requests": 57,
     "cap": 171,
-    "cursor": "lumentum.com"
+    "cursor": "mcgill.ca"
   },
   "day": {
     "date": "2026-12-26",
@@ -1078,6 +1078,33 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "lunainc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "lynk.world": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "macom.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "marvell.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "mcgill.ca": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
       }
     },
     "slots": [
@@ -1128,5 +1155,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:57:31.929505Z"
+  "updated_at": "2026-12-27T00:58:35.659127Z"
 }
