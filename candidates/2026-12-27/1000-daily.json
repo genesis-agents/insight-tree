@@ -3,7 +3,80 @@
   "date": "2026-12-27",
   "slot": "10:00",
   "role": "source-collector",
-  "candidates": [],
+  "candidates": [
+    {
+      "url": "https://atis.org/do-communications-protocols-need-more-compact-post-quantum-signatures/",
+      "title": "Do Communications Protocols Need More Compact Post-Quantum Signatures?",
+      "published_hint": "Fri, 24 Jul 2026 12:54:02 +0000",
+      "domain": "atis.org",
+      "key": "b7357c8adbe569a7abf9d65fc8497e80689d27bd862d1e5bcbd89ae2b901f4d0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/the-wisdom-of-the-rulebook-resolving-logic-stalemates-reflectively/",
+      "title": "The Wisdom of the Rulebook: Resolving Logic Stalemates Reflectively",
+      "published_hint": "Thu, 09 Jul 2026 14:28:08 +0000",
+      "domain": "atis.org",
+      "key": "4ea2e8a2ba9a41851438425c20749ba53a096568c8221a12c7fa692e3e72e5c8",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/from-quantum-readiness-to-operational-migration-why-eo-14412-makes-telecom-cryptographic-bill-of-materials-a-strategic-imperative/",
+      "title": "From Quantum Readiness to Operational Migration: Why EO 14412 Makes Telecom Cryptographic Bill of Materials a Strategic Imperative",
+      "published_hint": "Wed, 08 Jul 2026 15:07:11 +0000",
+      "domain": "atis.org",
+      "key": "eee46057224f2ce0b54d76fa890f19633685f9fdd561ac20385ffaa106b4905a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/the-decisions-behind-americas-open-access-future-are-being-made-right-now/",
+      "title": "The Decisions Behind America’s Open-Access Future Are Being Made Right Now",
+      "published_hint": "Fri, 19 Jun 2026 13:59:39 +0000",
+      "domain": "atis.org",
+      "key": "5dec295815ea52a7a46b28f0893aa23815fd930b8ba431cfa565b13c86122aef",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/shaping-6g-for-fixed-wireless-inside-atis-tops-ran-optimization-work/",
+      "title": "Shaping 6G for Fixed Wireless: Inside ATIS TOPS’ RAN Optimization Work",
+      "published_hint": "Wed, 10 Jun 2026 14:43:12 +0000",
+      "domain": "atis.org",
+      "key": "edeb2cf17ad36b1f2160061507737d38b09c949579c377474d5d67965ae121b9",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/the-intuition-of-the-signal-how-atis-ai-network-applications-see-through-the-noise-of-6g/",
+      "title": "The Intuition of the Signal: How ATIS AI Network Applications See Through the Noise of 6G",
+      "published_hint": "Sat, 25 Apr 2026 18:58:39 +0000",
+      "domain": "atis.org",
+      "key": "58f43cd0a661870638ac397954ddf3677da987cd02a2be817d339b2e36218998",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/the-market-and-applications-working-group-bringing-the-next-g-alliance-6g-vision-to-vertical-markets/",
+      "title": "The Market and Applications Working Group — Bringing the Next G Alliance 6G Vision to Vertical Markets",
+      "published_hint": "Wed, 24 Dec 2025 14:24:53 +0000",
+      "domain": "atis.org",
+      "key": "2bf91ae38b518e638451c0cf06c6acc98c912c6dfce12a754caa0400f5286d01",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/preparing-telecom-for-the-quantum-safe-future-why-a-telecom-specific-cbom-matters/",
+      "title": "Preparing Telecom for the Quantum-Safe Future: Why a Telecom-Specific CBOM Matters",
+      "published_hint": "Tue, 29 Jul 2025 14:15:13 +0000",
+      "domain": "atis.org",
+      "key": "c18b43e9670a929432323790879b57e6934453dba962b7164a53e92a67c3feec",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://atis.org/reimagining-wireless-intelligence-a-foundation-model-for-the-physical-layer/",
+      "title": "Reimagining Wireless Intelligence: A Foundation Model for the Physical Layer",
+      "published_hint": "Sat, 12 Jul 2025 18:21:37 +0000",
+      "domain": "atis.org",
+      "key": "5ad8008988edf4c78b9341f11a320a0d0ada429379f606fd6b7ec6aca99475dd",
+      "disposition": "unreviewed"
+    }
+  ],
   "attempts": [
     {
       "domain": "3gpp.org",
@@ -137,6 +210,41 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 1
+    },
+    {
+      "domain": "ast-science.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "asteralabs.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "atis.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "att.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "aureon.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }

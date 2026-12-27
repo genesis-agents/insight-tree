@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 37,
+    "requests": 47,
     "cap": 171,
-    "cursor": "asplos-conference.org"
+    "cursor": "aureon.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -437,6 +437,36 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "ast-science.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "asteralabs.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "atis.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "att.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aureon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -1302,12 +1332,12 @@
       ]
     },
     "atis.org": {
-      "route_url": "https://atis.org/",
+      "route_url": "https://atis.org/feed/",
       "preferred_url": "https://atis.org/feed/",
-      "route_kind": "page",
-      "digest": "46f5eb7cf19f5a1f639e7f1a191df51aea8a4270e268e5b93d23e8c7e4854985",
-      "etag": null,
-      "modified": null,
+      "route_kind": "feed",
+      "digest": "663cc045f973e57b3944511a1e9b115a588345699fafd568b352a6c09d7ecc9c",
+      "etag": "\"6dee6df9e3e76b1606ef5926850e6a99\"",
+      "modified": "Thu, 17 Dec 2026 02:05:54 GMT",
       "seen": [
         "1424f66510e077a87ae138b13579c5bf4b7bf0af9f0ffdba20aabb7f9c69cc1f",
         "0c018d19eb0b1bea06c9decf9e8473aa8e3e642a7b1958ff920e836919137e22",
@@ -1361,14 +1391,23 @@
         "8dd2f0408ad8686c25afc554b8a89d7d395a69ba623f879d8b02878972654be5",
         "58336c33e9ac7103b13c99b90fc3cea1c5a9e320429c7b9c36be07753db47c35",
         "184de79359d9c759f0241a8daebbce1c3c902de05e9190053359513f177f2876",
-        "cab0bd7204060101cf1d2a3fb8557d07abe4dae2cef21075b8c2b12a97736ca6"
+        "cab0bd7204060101cf1d2a3fb8557d07abe4dae2cef21075b8c2b12a97736ca6",
+        "b7357c8adbe569a7abf9d65fc8497e80689d27bd862d1e5bcbd89ae2b901f4d0",
+        "4ea2e8a2ba9a41851438425c20749ba53a096568c8221a12c7fa692e3e72e5c8",
+        "eee46057224f2ce0b54d76fa890f19633685f9fdd561ac20385ffaa106b4905a",
+        "5dec295815ea52a7a46b28f0893aa23815fd930b8ba431cfa565b13c86122aef",
+        "edeb2cf17ad36b1f2160061507737d38b09c949579c377474d5d67965ae121b9",
+        "58f43cd0a661870638ac397954ddf3677da987cd02a2be817d339b2e36218998",
+        "2bf91ae38b518e638451c0cf06c6acc98c912c6dfce12a754caa0400f5286d01",
+        "c18b43e9670a929432323790879b57e6934453dba962b7164a53e92a67c3feec",
+        "5ad8008988edf4c78b9341f11a320a0d0ada429379f606fd6b7ec6aca99475dd"
       ]
     },
     "att.com": {
       "route_url": "https://www.att.com/",
       "preferred_url": "https://www.att.com/",
       "route_kind": "page",
-      "digest": "28ab8bde7d5f764887360b27e4c09914ce80d6d5e9781f5260c10748c5911e0d",
+      "digest": "8935098cba86cd7d4e0e02b7c565f5783bcb0d8659925719056124c2473ccf31",
       "etag": null,
       "modified": null,
       "seen": [
@@ -7418,5 +7457,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:27:20.546317Z"
+  "updated_at": "2026-12-27T17:28:16.268460Z"
 }
