@@ -1,0 +1,936 @@
+{
+  "version": 3,
+  "agent": "periodic-synthesis",
+  "cadence": "weekly",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "review_date": "2026-12-27",
+  "base_sha": "6c4a059550d33e93c7d8f1881d2e75884342b486",
+  "title": "周报 2026-12-21 至 12-27：AI 互连路线收敛与资本先行，卫星直连与智能体安全进入预期高点",
+  "coverage": "覆盖无线、光、网络、AI 算力与设施、通信安全、AI 原生安全全部 7 个领域。本期新入库已核实证据 89 条，其中包括本周两批市场事实补录（退出、推迟、并购、监管、财报），以及首次按新机制运行的每日发现中，期望核查队列找到的 6 项事实。缺口：算力设施与 AI 原生安全证据仍少；6G、Massive MIMO 只有单点部署；所有期望定位都基于本项已入库证据，未入库的媒体与分析机构数据未使用。",
+  "comparison": "上一期周报（2026-12-20）只有 3 条线索、没有关键趋势；基线报告（2026-12-23）有 4 个关键趋势但没有期望定位。本期 AI-RAN 与 CPO 判断由\"期望升温\"移到\"预期顶峰\"，依据是本周新入库的时间表后移与千亿美元级整合证据；新增纵向扩展互连、卫星直连、智能体安全与后量子迁移四个关键趋势。本期还是维护者批准 7 个命题后的第一期，命题检验首次出现反向事实（Astera PCIe fabric 交换量产、Ericsson 专用芯片 AI RAN 规模）。",
+  "summary": "研究归纳（非事实）：本周最明确的变化是 AI 纵向扩展互连的路线收敛——主要交换芯片厂商退出专用 UALink 交换转向以太网，同时光互连侧出现逾 50 亿美元采购承诺与千亿美元级整合，而纵向扩展光学收入仍接近零。无线侧 AI-RAN 出现 CPU 型先商用、GPU 型实网验证延后的分化，但按厂商口径规模最大的是专用芯片路线；卫星直连在授权、整合与运营商背书加码的同时服务仍未上线。安全侧，平台厂商连续收购智能体安全公司，后量子迁移的监管时间表趋紧而部署滞后。",
+  "stats": {
+    "nodes": 206,
+    "verified_evidence": 128,
+    "entities": 222,
+    "themes": 3,
+    "domains": 7,
+    "branches": 18,
+    "period_events": 49,
+    "imprecise_event_dates": 3
+  },
+  "key_trends": [
+    {
+      "title": "纵向扩展互连：专用 UALink 交换芯片失去主要厂商支持，路线向以太网收敛",
+      "headline": "纵向扩展互连从专用 UALink 交换转向以太网",
+      "short": "Scale-up 以太网化",
+      "priority": "高",
+      "change": "新兴",
+      "assessment": "2025-04 UALink 200G 1.0 规范发布后，2026-12-01 Marvell 在财报电话会上称头部客户已明确转向以太网纵向扩展，\"专用 UAL 交换已无市场\"，并把 UAL 团队转投以太网；Astera Labs 2026-10 发布的 Orion 机架互联参考架构也以计算解耦与模块化为主线；Arista 2026-11-03 发布以太网纵向扩展机架架构 Etherlink SU-144。反向事实：Astera Labs 同日披露 Scorpio X 系列 320 通道 fabric 交换已大规模量产并成为其最大产品线，Orion 的交换 fabric 明确为 PCIe，说明当前量产的纵向扩展交换并非以太网。专用协议芯片的厂商支持在规范发布约 20 个月后出现明确撤退，路线由\"另起专用协议\"转为\"在以太网上承载 UAL 语义\"。",
+      "boundary": "证据中明确退出的只有 Marvell 一家，且是管理层基于自身客户的判断；UALink 联盟和其他成员尚未表态，UAL 协议本身可能以 UAL over Ethernet 延续。本条不推断 NVLink 等专有互连的走向。Astera 的量产事实只支持“专用 UALink 交换未量产”，对“以太网为主”构成部分反例，已列为反证。",
+      "implication": "影响加速器厂商与云厂商的纵向扩展选型：专用 UALink 交换芯片的供应风险上升，以太网 scale-up（ESUN）交换与网卡成为主线；我们的超节点互联研究应把以太网承载 UAL 语义的时延与可靠性作为重点（推测，待更多厂商证据）。",
+      "signals": "确认信号：第二家 UALink 交换芯片厂商宣布停止或推迟专用产品，或 UALink 联盟发布 UAL over Ethernet 规范；首批以太网 scale-up 交换出货。否定信号：有厂商公布专用 UALink 交换芯片量产出货及点名客户。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "",
+          "basis": "UALink 1.0 规范已发布，Marvell 称将对原 UAL 客户提供 UAL over Ethernet 方案，以太网 scale-up 交换收入最早明年出现。",
+          "evidence_ids": [
+            "e-8bff4427c697046b8f0d201b",
+            "e-1c1705d32c94bf85bdbec373"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "回调低谷",
+          "previous": "",
+          "basis": "规范发布后主要交换芯片厂商以客户决策为由公开退出专用 UAL 交换，属于退出类公开事实。",
+          "evidence_ids": [
+            "e-1c1705d32c94bf85bdbec373",
+            "e-8bff4427c697046b8f0d201b"
+          ]
+        }
+      ],
+      "next_check": "核查 UALink 联盟与其他成员（交换芯片、加速器厂商）2027 年 1 月前的公开表态；跟踪首个以太网 scale-up 交换的出货公告。",
+      "evidence_ids": [
+        "e-1c1705d32c94bf85bdbec373",
+        "e-8bff4427c697046b8f0d201b",
+        "e-0f1b24afbbae4bd95e5fc1a3",
+        "e-04b5d45af1e6fe6028b6ee13"
+      ],
+      "counter_evidence_ids": [
+        "e-592b203ed43f7f2011bb1f6f"
+      ],
+      "related_ids": [
+        "n-scaleup",
+        "n-scaleup-eth"
+      ]
+    },
+    {
+      "title": "AI-RAN 商用节奏分化：CPU 原生路线先进入商用，GPU 路线的运营商实网验证延到 2027 年",
+      "headline": "AI-RAN 分化：CPU 型先商用，GPU 型实网验证延至 2027",
+      "short": "AI-RAN 商用分化",
+      "priority": "高",
+      "change": "增强",
+      "assessment": "T-Mobile 在商用网络少数站点用 Nokia 构建、NVIDIA Aerial RAN Computer 驱动的 AI-RAN 承载真实流量（2026-12-03）；Samsung 与 Intel 宣布 CPU 原生 AI vRAN 商用就绪（2026-12-22），Verizon 与 Samsung 已在现网上线基于 Intel Xeon 6 SoC 的 vRAN 商用站点（2026-12-10，未披露数量）；而 SoftBank 与 Nokia 约定的 GPU 平台商用网络现场试验定在 2027 年（2026-10-20），晚于其 2025-10 \"自 2026 年起引入商用网络\"的目标表述。基线报告判断\"算力路线从专用 GPU 扩展到 CPU 原生\"，本周证据显示两条路线已在商用时间上拉开。但 Ericsson 称其 AI RAN 已在超过 6 万个商用站点运行（2026-12-11），运行在自研 Ericsson Silicon 上，既非 CPU 也非 GPU：按厂商口径，规模商用最先出现在第三条路线上。",
+      "boundary": "T-Mobile 仅为少数站点，未披露规模与 KPI；Samsung/Intel 的\"商用就绪\"未点名规模部署运营商；SoftBank 的 2027 年为联合试验时间，不能单独证明其整体商用计划推迟。Ericsson 6 万站点为厂商汇总口径，未按运营商与 AI 功能拆分；它不支持也不推翻 CPU 与 GPU 的先后，但说明已批准命题 w-ai-ran-cpu 的二分框架有遗漏，是否修订由维护者决定。",
+      "implication": "影响运营商的 RAN 算力选型与资本开支节奏：在 GPU 型的商用时间表不确定时，CPU 原生路线可能先获得规模部署；对 AI-RAN 的研究应关注同一站点上 AI 与 RAN 负载的资源隔离与能效（推测）。",
+      "signals": "确认信号：SoftBank 2026 年内未在商用网络引入 AITRAS，或其他运营商推迟 GPU 型部署；CPU 型方案出现点名的规模部署。否定信号：T-Mobile 或 SoftBank 公布 GPU 型 AI-RAN 规模商用站点数。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "现场试验",
+          "basis": "T-Mobile 商用网络承载真实流量，Samsung/Intel 宣布商用就绪。",
+          "evidence_ids": [
+            "e-dbaf909ea5fcbad7450a9d72",
+            "e-2067040fec9cdb50683e0733"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "预期顶峰",
+          "previous": "期望升温",
+          "basis": "首批商用站点与商用就绪公告密集出现，同时 GPU 路线的运营商实网验证时间落在 2027 年、晚于早期目标，出现时间表后移迹象。",
+          "evidence_ids": [
+            "e-dbaf909ea5fcbad7450a9d72",
+            "e-2067040fec9cdb50683e0733",
+            "e-fff172352e9764356a52954a"
+          ]
+        }
+      ],
+      "next_check": "2027 年 1 月核查 SoftBank 是否在商用网络引入 AITRAS、T-Mobile AI-RAN 站点数与 KPI；比较 CPU 型与 GPU 型在同等负载下的能效公开数据。",
+      "evidence_ids": [
+        "e-dbaf909ea5fcbad7450a9d72",
+        "e-2067040fec9cdb50683e0733",
+        "e-fff172352e9764356a52954a",
+        "e-w-air",
+        "e-09dca9f505e9507929cb97cd",
+        "e-592ec3119273aa43b72c1122"
+      ],
+      "counter_evidence_ids": [
+        "e-a4de66cea520476845100b4b"
+      ],
+      "related_ids": [
+        "w-ai-ran"
+      ]
+    },
+    {
+      "title": "共封装与近封装光学：采购承诺与千亿美元级整合先行，纵向扩展光学收入仍接近零",
+      "headline": "CPO/NPO 资本先行：大额承诺与整合涌现，收入仍未兑现",
+      "short": "CPO/NPO 光互连",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "Lumentum 获第二个大型 NPO/CPO 订单、采购承诺逾 50 亿美元（2026-11-02），同日 Marvell 宣布以 1150 亿美元企业价值整合 Lumentum；Coherent 把 NPO 定位为独立架构（2026-12-22），SENKO 与杰普特推进光纤到芯片量产检测（2026-12-21）。但 Marvell 在 2026-12-01 电话会上称其纵向扩展光学\"收入实际为零、仍在预量产\"。资本与供应锁定明显领先于收入。",
+      "boundary": "采购承诺不等于已交付收入；Lumentum 未点名客户，NPO 与 CPO 未分开；整合交易尚待批准。本条不推断具体出货时间。",
+      "implication": "影响光器件与交换厂商的产能投资与客户锁定：供应链在收入兑现前提前锁定；对研究而言，可维护性（NPO）与集成度（CPO）的取舍成为可检验问题（推测）。",
+      "signals": "确认信号：首批 NPO/CPO 纵向扩展产品点名出货或收入单独披露。否定信号：大额承诺推迟交付、整合交易受阻，或厂商下调纵向扩展光学时间表。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "商用导入",
+          "basis": "NVIDIA CPO 交换机已发布，Lightmatter/Qualcomm 有 CPO 光引擎样片，量产检测工艺在推进。",
+          "evidence_ids": [
+            "e-o-cpo-nvidia-20250318",
+            "e-d7ffd49f5b17128dce3445b5",
+            "e-o-cpo-senko-jpt-20261221"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "预期顶峰",
+          "previous": "期望升温",
+          "basis": "逾 50 亿美元采购承诺与 1150 亿美元整合集中出现，而纵向扩展光学收入仍为零，资本预期处于高点。",
+          "evidence_ids": [
+            "e-915c151227d89adedf0d9a9b",
+            "e-962cbf119bca6d05f82e5942",
+            "e-1c1705d32c94bf85bdbec373"
+          ]
+        }
+      ],
+      "next_check": "跟踪 Lumentum FY27 Q2 财报是否单列 NPO/CPO 或 OCS 收入；核查 2027 年 OFC 前后首批纵向扩展光学出货公告。",
+      "evidence_ids": [
+        "e-915c151227d89adedf0d9a9b",
+        "e-962cbf119bca6d05f82e5942",
+        "e-1c1705d32c94bf85bdbec373",
+        "e-e854e30e4ae76d51d9ef653b",
+        "e-o-cpo-senko-jpt-20261221",
+        "e-o-cpo-nvidia-20250318",
+        "e-d7ffd49f5b17128dce3445b5"
+      ],
+      "related_ids": [
+        "o-cpo"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "卫星直连手机：监管授权、资本整合与运营商背书同时加码，商用服务仍未上线",
+      "headline": "卫星直连：授权、整合与运营商背书加码，服务仍未上线",
+      "short": "卫星直连手机",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "FCC 部分批准 SpaceX 1.5 万颗直连星座（2026-10-06），但关键频段须待 EchoStar 交易完成；AST SpaceMobile 截至 2026-11-09 仍无商用服务，目标年底前\"间歇性\"覆盖，三颗卫星等待发射日期；FCC 批准 Globalstar 向 Amazon 转让执照用于全球卫星直连（2026-10-27）；Rocket Lab 完成收购含直连业务的 Iridium（2026-12-17）；美国三大运营商合资企业选定 AST（2026-12-21）；三星 NR-NTN 基带量产（2026-12-22）。资本、监管与终端芯片同步推进，而服务交付滞后。",
+      "boundary": "各事件主体不同，不构成单一市场统计；AST 附件未给出此前目标，本条不认定其推迟；FCC 授权不等于服务上线。",
+      "implication": "影响运营商的覆盖补充策略与频谱交易：卫星直连成为频谱与资本竞争焦点，但用户可用服务尚未验证；研究应关注地面与卫星协同的切换与容量调度（推测）。",
+      "signals": "确认信号：AST 年底前未激活服务或 2027 年中卫星数量目标下调；SpaceX–EchoStar 交易延误。否定信号：AST 如期激活服务并公布用户与吞吐数据。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "",
+          "basis": "运营商合资企业选定伙伴、终端基带量产，但商用服务尚未激活。",
+          "evidence_ids": [
+            "e-8978553a8ccbe4bd38c91713",
+            "e-cbc79a76e59a7b23b78caae3",
+            "e-a8efab6ffd25211bf6079aee"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "预期顶峰",
+          "previous": "期望升温",
+          "basis": "监管授权、千亿级资本开支与并购在三个月内集中出现，而首个规模服务仍未上线，期望处于高点。",
+          "evidence_ids": [
+            "e-e9236de18ed25c5e5b7946b1",
+            "e-cce08ead73a5c8ed2839002b",
+            "e-a8efab6ffd25211bf6079aee",
+            "e-dc29a268c7324ee8939eabde",
+            "e-8978553a8ccbe4bd38c91713"
+          ]
+        }
+      ],
+      "next_check": "2027 年 1 月核查 AST 是否激活年底前的间歇性服务、BlueBird 14–16 发射情况与 SpaceX–EchoStar 交易进度。",
+      "evidence_ids": [
+        "e-cce08ead73a5c8ed2839002b",
+        "e-a8efab6ffd25211bf6079aee",
+        "e-dc29a268c7324ee8939eabde",
+        "e-8978553a8ccbe4bd38c91713",
+        "e-cbc79a76e59a7b23b78caae3",
+        "e-e9236de18ed25c5e5b7946b1"
+      ],
+      "related_ids": [
+        "w-arch",
+        "w-spectrum"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "AI 智能体安全：平台安全厂商在五周内连续收购智能体安全初创公司，产品尚未正式可用",
+      "headline": "智能体安全进入并购潮：平台厂商连续收购，产品尚未 GA",
+      "short": "智能体安全并购",
+      "priority": "中",
+      "change": "新兴",
+      "assessment": "CrowdStrike 宣布收购自动化 AI 安全测试公司 Dreadnode（2026-11-03，GA 计划 FY27 Q4），F5 宣布收购智能体可观测与授权公司 Zenity（2026-12-03），同期 CrowdStrike 以约 439 亿美元收购 Zscaler 进入网络安全（2026-11-23）。研究侧 ATLAS-Scope 提出分离智能体长期记忆与工具权限（2026-12-24），Cloudflare 发布跨请求检测智能体攻击的 Autonomous WAF（2026-12-22）。平台厂商以并购快速补齐智能体安全能力。",
+      "boundary": "收购金额多未披露，产品尚未 GA，没有效果数据；并购密度说明资本预期，不证明技术有效性。Zscaler 交易属于网络安全整合，与智能体安全只部分相关。",
+      "implication": "影响企业的 AI 安全采购：智能体安全正被并入现有安全平台而不是独立采购；研究应关注智能体权限与工具调用的运行时控制可检验性（推测）。",
+      "signals": "确认信号：更多平台厂商收购智能体安全公司，或 GA 后公布客户采用数据。否定信号：已收购产品延期 GA，或独立智能体安全公司出现裁员与关停。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "",
+          "basis": "Dreadnode 测试产品计划 FY27 Q4 GA，Cloudflare 已发布 Autonomous WAF。",
+          "evidence_ids": [
+            "e-7c64d7d26390da4bff724495",
+            "e-08c72842037ffdc6ddd2e117"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "预期顶峰",
+          "previous": "",
+          "basis": "五周内多起平台厂商对智能体安全初创公司的收购，产品尚未正式可用，属于收入前的并购密度高点。",
+          "evidence_ids": [
+            "e-7c64d7d26390da4bff724495",
+            "e-2a83a69dd980f1033c0dc40d",
+            "e-8f518bb6e4183958096d6c86"
+          ]
+        }
+      ],
+      "next_check": "核查 CrowdStrike FY27 Q4 是否如期 GA 自动化 AI 安全测试；跟踪 F5–Zenity 交易完成与产品整合时间。",
+      "evidence_ids": [
+        "e-7c64d7d26390da4bff724495",
+        "e-2a83a69dd980f1033c0dc40d",
+        "e-8f518bb6e4183958096d6c86",
+        "e-6a72acb5c44da8692e9cf625",
+        "e-08c72842037ffdc6ddd2e117"
+      ],
+      "related_ids": [
+        "sec-runtime-defense"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "后量子迁移：监管时间表趋紧，而运营商与工具侧仍停留在实验与盘点阶段",
+      "headline": "后量子迁移：监管时间表趋紧，部署仍停在实验与盘点",
+      "short": "后量子迁移",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "NIST 声明将发布更激进的弃用时间表（2026-12-03）；Cloudflare 已把后量子密码扩展到 WAN IPsec（2026-02-23）；Ericsson 与 Telefónica Germany 在实验室完成 SEPP 混合后量子 TLS 漫游 PoC（2026-12-21）；PQC 迁移工具真值台显示 16 个服务中 13 个支持后量子密钥交换，但合并 CBOM 清单识别出零个后量子算法（2026-12-21）；已部署量子平台的迁移实测给出 ML-DSA-65 证明（2026-12-24）。政策推动快于运营商部署与工具可见性。",
+      "boundary": "NIST 新时间表尚未发布；运营商侧证据为实验室 PoC；工具真值台为单一研究测试集，不代表全部工具。",
+      "implication": "影响运营商与企业的密码盘点与采购节奏：时间表提前会压缩迁移窗口，而盘点工具识别不到已部署的后量子算法，迁移进度可能被低估；研究应关注密码资产清单的可验证性（推测）。",
+      "signals": "确认信号：NIST 发布带具体日期的新弃用时间表；首个运营商商用 SEPP 后量子部署。否定信号：时间表维持原状，或运营商侧长期停留在 PoC。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "现场试验",
+          "previous": "",
+          "basis": "Cloudflare 已在生产服务启用后量子 IPsec，运营商侧为实验室 PoC，工具真值台揭示盘点缺口。",
+          "evidence_ids": [
+            "e-5de8a6bf156e00477e08eb74",
+            "e-01b1c0fbc69f68fb5e90d0d5",
+            "e-5ccd64236276a6b86dfb6baf"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "萌芽",
+          "basis": "监管机构宣布加快弃用时间表，厂商相继发布后量子能力，但运营商侧尚无商用部署，期望由政策推动上升。",
+          "evidence_ids": [
+            "e-1dfa569964c0647af3779200",
+            "e-5de8a6bf156e00477e08eb74",
+            "e-01b1c0fbc69f68fb5e90d0d5"
+          ]
+        }
+      ],
+      "next_check": "跟踪 NIST 修订时间表的发布与具体日期；核查北美运营商 SEPP 或核心网后量子商用部署公告。",
+      "evidence_ids": [
+        "e-1dfa569964c0647af3779200",
+        "e-5de8a6bf156e00477e08eb74",
+        "e-01b1c0fbc69f68fb5e90d0d5",
+        "e-5ccd64236276a6b86dfb6baf",
+        "e-8b343e94deb09ffab4bc23eb"
+      ],
+      "related_ids": [
+        "sec-pqc"
+      ],
+      "counter_evidence_ids": []
+    }
+  ],
+  "clues": [
+    {
+      "title": "企业专网：主要设备商剥离专网业务，商业化不及预期的退出信号",
+      "headline": "主要设备商剥离企业专网业务，专网进入调整期",
+      "short": "企业专网退出",
+      "priority": "中",
+      "change": "新兴",
+      "assessment": "Nokia 拟将服务近 900 家客户的企业园区边缘（专网）业务出售给 AURELIUS（2026-10-13）。设备商主动剥离被称为\"专网公认领导者\"的业务，是专网商业化低于早期预期的稀缺退出信号。",
+      "boundary": "单一厂商的业务组合调整，不等于专网市场整体萎缩；买方继续经营；交易价格未披露。",
+      "implication": "影响企业专网的供应商选择与 CBRS 专网的生态预期；需补充其他厂商与部署数量的证据（推测）。",
+      "signals": "确认信号：其他设备商收缩专网业务，或 CBRS 专网部署数量下滑。否定信号：AURELIUS 接手后扩张，或其他厂商专网收入增长。",
+      "stages": [
+        {
+          "curve": "市场预期",
+          "phase": "回调低谷",
+          "previous": "",
+          "basis": "主要设备商出售专网业务，属于退出类公开事实。",
+          "evidence_ids": [
+            "e-c596ea01893fe07357c99198"
+          ]
+        }
+      ],
+      "next_check": "查找 Ericsson 等其他设备商专网业务的最新披露，以及 CBRS 专网部署数量的公开统计。",
+      "evidence_ids": [
+        "e-c596ea01893fe07357c99198"
+      ],
+      "related_ids": [
+        "w-arch"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "硅光光路交换出现首个实网部署，但落地场景是运营商暗光纤而非 AI 集群",
+      "headline": "硅光 OCS 首个实网部署落在运营商暗光纤",
+      "short": "硅光 OCS 实网",
+      "priority": "低",
+      "change": "新兴",
+      "assessment": "iPronics ONE 于 2026 年 11 月在葡萄牙 Oasis Networks 暗光纤网络部署；同期 Lumentum 称 OCS 需求可见度显著扩大。硅光 OCS 从样机进入实网，但首个场景并非 AI 集群。",
+      "boundary": "部署规模与性能未披露；与超大规模云厂商仅为接洽。",
+      "implication": "为 AI 集群光交换研究提供对比：MEMS 与硅光 OCS 在端口规模、切换时间上的差异仍待公开数据。",
+      "signals": "确认信号：硅光 OCS 在 AI 集群中的点名部署。否定信号：硅光 OCS 停留在运营商城域场景。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "试点项目",
+          "previous": "",
+          "basis": "首个运营商实网部署，未披露规模。",
+          "evidence_ids": [
+            "e-362826c558e046ae7a7c5388"
+          ]
+        }
+      ],
+      "next_check": "跟踪 iPronics 与超大规模云厂商的公开合作，以及 Lumentum OCS 收入披露。",
+      "evidence_ids": [
+        "e-362826c558e046ae7a7c5388",
+        "e-915c151227d89adedf0d9a9b"
+      ],
+      "related_ids": [
+        "o-ocs"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "空芯光纤进入生产承载：Azure 累计建成 15000 公里并承载业务流量",
+      "headline": "空芯光纤在 Azure 进入生产承载",
+      "short": "空芯光纤生产",
+      "priority": "低",
+      "change": "延续",
+      "assessment": "Microsoft 披露 Azure 空芯光纤累计完成 15000 公里建设，生产路由承载业务流量（2026-12-15）。这是空芯光纤从试验到生产的公开里程碑，但仍集中在单一云厂商。",
+      "boundary": "单一厂商自报数据，未披露时延收益的独立测量。",
+      "implication": "为低时延跨数据中心互联研究提供生产参照（推测）。",
+      "signals": "确认信号：第二家云厂商或运营商公布空芯光纤生产部署。否定信号：部署停留在 Microsoft 单一来源。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "",
+          "basis": "单一云厂商在生产路由承载业务。",
+          "evidence_ids": [
+            "e-88e6d2430e56e5470bc9bb2a"
+          ]
+        }
+      ],
+      "next_check": "查找其他云厂商或运营商空芯光纤生产部署的原始公告。",
+      "evidence_ids": [
+        "e-88e6d2430e56e5470bc9bb2a"
+      ],
+      "related_ids": [
+        "o-hcf"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "后量子盘点工具的可见性缺口：支持后量子的服务被 CBOM 清单识别为零",
+      "headline": "PQC 盘点工具识别不到已部署的后量子算法",
+      "short": "PQC 盘点缺口",
+      "priority": "低",
+      "change": "新兴",
+      "assessment": "PQC 迁移工具真值台实测中，16 个服务有 13 个支持后量子密钥交换，但合并的 CBOM 清单识别出零个后量子算法（2026-12-21）。迁移进度可能被现有盘点工具系统性低估。",
+      "boundary": "单一研究测试集，工具版本与配置可能影响结果。",
+      "implication": "若属实，监管时间表趋紧时，依赖 CBOM 的合规评估会误判迁移状态（推测）。",
+      "signals": "确认信号：工具厂商修复后量子识别，或其他测试复现该缺口。否定信号：新版工具已能识别。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "研究真值台实测。",
+          "evidence_ids": [
+            "e-5ccd64236276a6b86dfb6baf"
+          ]
+        }
+      ],
+      "next_check": "用公开工具在相同服务集上复现 CBOM 识别结果。",
+      "evidence_ids": [
+        "e-5ccd64236276a6b86dfb6baf"
+      ],
+      "related_ids": [
+        "sec-pqc"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "投机解码的训练与推理解耦：草稿训练独立成池、免训练草稿树在国产加速器上落地",
+      "headline": "投机解码走向训练与推理解耦，并扩展到昇腾平台",
+      "short": "投机解码解耦",
+      "priority": "低",
+      "change": "新兴",
+      "assessment": "TorchSpec 把投机解码草稿训练拆到独立 GPU 池（2026-12-24），PlateauTree 在昇腾 950DT 上实现免训练草稿树（2026-12-24），VECD-MoE 用在线补偿让 4-bit 投机解码超过均匀 5-bit（2026-12-24）。投机解码从单机技巧转向独立的训练与部署环节。",
+      "boundary": "均为研究或开源项目自报结果，未见生产规模数据。",
+      "implication": "为推理算子研究提供方向：草稿模型的训练资源与目标模型解耦后的调度问题（推测）。",
+      "signals": "确认信号：主流推理框架合入独立草稿训练流程。否定信号：收益在生产负载下消失。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "研究原型与开源实现。",
+          "evidence_ids": [
+            "e-295b63f4e4db8e3dbd464b19",
+            "e-fc8b2fc28c1b22ed593247f1"
+          ]
+        }
+      ],
+      "next_check": "在公开模型上复现 TorchSpec 与 PlateauTree 的吞吐数据。",
+      "evidence_ids": [
+        "e-295b63f4e4db8e3dbd464b19",
+        "e-fc8b2fc28c1b22ed593247f1",
+        "e-4f483ac1f20633d8ac54019e"
+      ],
+      "related_ids": [
+        "ai-operator-compiler"
+      ],
+      "counter_evidence_ids": []
+    }
+  ],
+  "major_topics": [
+    {
+      "title": "AI 纵向扩展互连的\"电与光\"同时押注：交换路线收敛与光学整合需要统一的成本与可靠性模型",
+      "headline": "纵向扩展的电、光路线同时押注，缺少统一的成本与可靠性模型",
+      "short": "Scale-up 电光选型",
+      "priority": "中",
+      "change": "新兴",
+      "assessment": "同一周期内，纵向扩展的电互连路线向以太网收敛（Marvell 退出专用 UAL 交换、Astera Orion 机架互联），光互连侧出现大额整合与采购承诺（Marvell–Lumentum、Lumentum NPO/CPO 订单），而 Coherent 提出 NPO 作为可维护的折中。共通矛盾是：纵向扩展域扩大后，铜缆、可插拔、NPO 与 CPO 的切换点取决于功耗、可维护性与故障域，而公开证据只有各厂商的单点表态，缺少统一可比的成本与可靠性模型。",
+      "boundary": "各证据来自不同厂商与不同层次（芯片、模块、整合交易），不构成同一系统的比较；本条只提出研究问题，不判断哪条路线胜出。",
+      "implication": "为超节点互联研究提供切入点：建立按纵向扩展规模、链路长度与维护模式划分的电光选型模型（推测）。",
+      "signals": "确认信号：厂商公布纵向扩展光学的功耗、可靠性或故障域数据；以太网 scale-up 交换与 NPO 联合方案出现。否定信号：纵向扩展规模停留在单机架、铜缆足以覆盖。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "以太网 scale-up 与 NPO/CPO 纵向扩展光学均处于预量产或样片阶段。",
+          "evidence_ids": [
+            "e-1c1705d32c94bf85bdbec373",
+            "e-e854e30e4ae76d51d9ef653b"
+          ]
+        }
+      ],
+      "hype_gap": "缺少把电、光纵向扩展方案放在同一部署中比较的公开事实（例如同一客户的选型公告或分方案出货数据）；下一期在厂商财报与 OFC 2027 公告中查找。",
+      "next_check": "整理公开的铜缆、可插拔、NPO、CPO 纵向扩展链路功耗与可靠性数据，标出缺口；跟踪首个以太网 scale-up 与光学联合部署。",
+      "evidence_ids": [
+        "e-1c1705d32c94bf85bdbec373",
+        "e-0f1b24afbbae4bd95e5fc1a3",
+        "e-962cbf119bca6d05f82e5942",
+        "e-915c151227d89adedf0d9a9b",
+        "e-e854e30e4ae76d51d9ef653b"
+      ],
+      "related_ids": [
+        "n-scaleup",
+        "o-cpo"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "推理状态网络：KV 管理的瓶颈从命中率转向容量、准入与跨层 I/O 协调",
+      "headline": "KV 状态管理的瓶颈从命中率转向容量、准入与跨层 I/O",
+      "short": "KV 容量与准入",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "本周多项研究与生产披露把 KV 问题从\"缓存命中\"推向\"容量与准入\"：RampMeter 防治智能体推理的 KV 容量亚稳崩溃（2026-12-23），SluiceKV 协调分层 KV 的磁盘 I/O 与 GPU 准入（2026-12-23），Atrium 把解码副本做成唯一 KV 主副本（2026-12-23）；生产侧 llm-d 在 TPU 上引入三层 KV（2026-12-22），AWS EFAv5 面向分离推理的 KV 搬运（2026-12-21），Cloudflare 多模态分离推理上线生产（2026-12-23），Rivus 经 RDMA 从远端 CPU 内存提供 KV 达到本地 GPU 性能的 95.4%–99.7%（2026-12-24）；产品侧 Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案（2026-11-05），Hammerspace 的 KV 缓存存储定于 2027 年上半年出货（2026-11-17）。共通矛盾是长上下文与智能体负载下，KV 容量、跨层带宽与请求准入需要联合控制。",
+      "boundary": "研究结果多为论文或单一生产轨迹，指标口径不同，不可直接比较；生产披露未给出跨厂商统一的容量与准入数据。",
+      "implication": "为 KVDN 研究提供可检验问题：在给定 HBM、主机内存与存储层级下，准入控制与 KV 放置的联合策略能否稳定 SLO（推测）。",
+      "signals": "确认信号：主流推理框架默认引入基于 KV 容量的准入控制；生产系统公布容量崩溃事件与恢复数据。否定信号：更大 HBM 或更快互联使容量问题消失。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "RampMeter、SluiceKV、Atrium 为研究原型，llm-d 与 EFAv5 已有正式版本或产品披露。",
+          "evidence_ids": [
+            "e-e18fd34e3b49d769b93a2363",
+            "e-e40d5f24784852c4c2cc85d4",
+            "e-962bd363a12fcfc2238487d9"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "期望升温",
+          "basis": "2026-11 至 12 月多家主体相继发布 KV 分层与分离推理的正式版本、生产上线或带出货时间的存储产品（llm-d、AWS EFAv5、Cloudflare、Supermicro、Hammerspace），尚无规模化的容量与准入产品。",
+          "evidence_ids": [
+            "e-n-kv-llmd-tpu-20261222",
+            "e-36a73e7707ac3599d2a0e1fc",
+            "e-9a5685a750a3733ac422f1a5",
+            "e-c44bd06533fb5bacb728c4f1",
+            "e-bb4d7efd13eaab2b6cf6b50d"
+          ]
+        }
+      ],
+      "next_check": "复现 RampMeter 与 SluiceKV 公布的轨迹实验条件，比较准入策略；跟踪 vLLM、SGLang、llm-d 是否合入 KV 容量准入。",
+      "evidence_ids": [
+        "e-e18fd34e3b49d769b93a2363",
+        "e-e40d5f24784852c4c2cc85d4",
+        "e-962bd363a12fcfc2238487d9",
+        "e-n-kv-llmd-tpu-20261222",
+        "e-36a73e7707ac3599d2a0e1fc",
+        "e-9a5685a750a3733ac422f1a5",
+        "e-fcba3834e3508050619769a9",
+        "e-c44bd06533fb5bacb728c4f1",
+        "e-bb4d7efd13eaab2b6cf6b50d"
+      ],
+      "related_ids": [
+        "n-kvdn"
+      ],
+      "counter_evidence_ids": []
+    }
+  ],
+  "intake_triage": [
+    {
+      "id": "e-0647524e5e0bb6d4cc3dc817",
+      "decision": "并入既有判断",
+      "reason": "IonQ 收购零信任公司并结合后量子密码，属于后量子迁移的资本信号，但与本期后量子判断的监管与部署主线不同，本期只记录不改判断。"
+    },
+    {
+      "id": "e-071a7ad4a0538da550b9400c",
+      "decision": "暂不纳入",
+      "reason": "MOFN 系列为历史补录。"
+    },
+    {
+      "id": "e-0a52ba949465d704a45a60b0",
+      "decision": "暂不纳入",
+      "reason": "vLLM 版本发布为跨硬件支持的常规迭代。"
+    },
+    {
+      "id": "e-157741701ab0bf5f9200b144",
+      "decision": "暂不纳入",
+      "reason": "微环调制器模型为器件研究，留待硅光器件专题。"
+    },
+    {
+      "id": "e-175f8ca8a40ec601746d2909",
+      "decision": "暂不纳入",
+      "reason": "储能与 AI 基础设施卓越中心为规划，未建成。"
+    },
+    {
+      "id": "e-1b1f35eb141e39157d9a7a5a",
+      "decision": "暂不纳入",
+      "reason": "FPGA 实时数字孪生为单一研究，留待无线测试信号簇。"
+    },
+    {
+      "id": "e-21547162b31307a3991e1f4c",
+      "decision": "暂不纳入",
+      "reason": "模型卡规格为长上下文负载基线，可作为 KV 容量问题的背景，但本身不是网络或系统变化。"
+    },
+    {
+      "id": "e-21aa1cbcea3487ebf8063488",
+      "decision": "暂不纳入",
+      "reason": "MOFN 系列延续，无新机制变化。"
+    },
+    {
+      "id": "e-2701672d804aadf91a348dae",
+      "decision": "暂不纳入",
+      "reason": "电网需求响应为历史补录，与 Emerald、Camus 一起留待算电协同专题。"
+    },
+    {
+      "id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "decision": "暂不纳入",
+      "reason": "长途光网部署为历史补录。"
+    },
+    {
+      "id": "e-33e145d5b538ea9f109a1d33",
+      "decision": "并入既有判断",
+      "reason": "Tomahawk 6 量产属于 scale-out 以太网代际延续，与 802.3dj 一并作为以太网基线，支撑纵向扩展以太网化的背景。"
+    },
+    {
+      "id": "e-34317325746f602708d10d78",
+      "decision": "暂不纳入",
+      "reason": "灵活并网合作为单一事件，留待算电协同专题。"
+    },
+    {
+      "id": "e-3fca8079600546da742aff41",
+      "decision": "暂不纳入",
+      "reason": "800G 相干可插拔长距试验，留待相干光专题。"
+    },
+    {
+      "id": "e-42ad5697a6e501960ecf7d7a",
+      "decision": "暂不纳入",
+      "reason": "Nokia 光传输架构为历史补录产品发布。"
+    },
+    {
+      "id": "e-448afa0de3b15b69129e8bbe",
+      "decision": "暂不纳入",
+      "reason": "RIS 相位量化损失为单一研究。"
+    },
+    {
+      "id": "e-44a3a7587444562d448ac4a7",
+      "decision": "暂不纳入",
+      "reason": "ERCOT 大负荷核查为电网侧规模数据，与 Vistra 桥接供电一起留待算电协同专题。"
+    },
+    {
+      "id": "e-4ada081877438011cdbc4ee5",
+      "decision": "暂不纳入",
+      "reason": "区域 IP 光融合网络为单一部署。"
+    },
+    {
+      "id": "e-57e1be1d2632667eb37ac04b",
+      "decision": "暂不纳入",
+      "reason": "供电冷却参考设计为历史补录，本期无算力设施判断。"
+    },
+    {
+      "id": "e-5a5396b544689ba3370a0018",
+      "decision": "暂不纳入",
+      "reason": "Akamai 推理编排为单一厂商发布，等待跨厂商证据。"
+    },
+    {
+      "id": "e-5a6e57f50f0a04b7f813da1d",
+      "decision": "暂不纳入",
+      "reason": "区域 5G 室内网络交付为单一部署。"
+    },
+    {
+      "id": "e-5abba90b18557cab50ea147f",
+      "decision": "暂不纳入",
+      "reason": "O-RU 侧可编程智能为单一研究，留待 RAN 架构信号簇。"
+    },
+    {
+      "id": "e-623b39b71cc769727be98a3b",
+      "decision": "暂不纳入",
+      "reason": "Credo 营收翻倍为 scale-out 连接需求信号，留待 AI 网络收入指标。"
+    },
+    {
+      "id": "e-67257e4a91868503f4bf3e45",
+      "decision": "暂不纳入",
+      "reason": "NVIDIA 财报为指标观测点，已进入指标曲线；本期无对应趋势判断需要引用。"
+    },
+    {
+      "id": "e-6900552ab1e1bb3e5d9df263",
+      "decision": "暂不纳入",
+      "reason": "整网替换框架协议为单一商业合同。"
+    },
+    {
+      "id": "e-71636bdf3605352a4ea33ebc",
+      "decision": "暂不纳入",
+      "reason": "Marvell 收购 Polariton 为相干器件技术并购，与本期 CPO 判断相关性有限，留待器件专题。"
+    },
+    {
+      "id": "e-753f1ee74534d379bb6bdd31",
+      "decision": "暂不纳入",
+      "reason": "802.3df（2024）为历史补录，作为标准基线。"
+    },
+    {
+      "id": "e-7855168a55f1f21911d4e73f",
+      "decision": "暂不纳入",
+      "reason": "HGX B300 为产品规格基线，不构成本期变化。"
+    },
+    {
+      "id": "e-82c1c76b43e420446caa5a47",
+      "decision": "暂不纳入",
+      "reason": "云专用接入为单一商用发布，不构成本期趋势。"
+    },
+    {
+      "id": "e-834785e0db04aa299dc339f8",
+      "decision": "暂不纳入",
+      "reason": "GPU 功率遥测重建为方法研究，留待算力能耗计量专题。"
+    },
+    {
+      "id": "e-8404fc9e9c942bd9d79bc14d",
+      "decision": "暂不纳入",
+      "reason": "后量子 TLS 在受限链路上的开销实测为单一研究，下一期与 CBOM 缺口一起复核。"
+    },
+    {
+      "id": "e-8ef1c5df8e7e20313cb874c4",
+      "decision": "暂不纳入",
+      "reason": "Upper C-band 拍卖规则为历史补录，与本期频谱判断无直接联系。"
+    },
+    {
+      "id": "e-92a6ddbcc22c931af906b426",
+      "decision": "暂不纳入",
+      "reason": "Tomahawk 5（2022）为历史补录，作为以太网交换代际基线，不构成本期变化。"
+    },
+    {
+      "id": "e-9435a4fd45d1b8afd6a14acf",
+      "decision": "并入既有判断",
+      "reason": "802.3dj 批准为 scale-out 以太网标准里程碑，作为以太网纵向扩展判断的背景基线。"
+    },
+    {
+      "id": "e-96850bdc38071f0593c165dd",
+      "decision": "暂不纳入",
+      "reason": "NVIDIA 10-Q 的 neocloud 担保敞口为融资与供电风险信号，本期无算力融资判断，留待算电协同专题。"
+    },
+    {
+      "id": "e-a98e5b510cb88f397b3170cb",
+      "decision": "暂不纳入",
+      "reason": "MOFN 系列为历史补录，已由既有 MOFN 信号簇跟踪，本期无新变化。"
+    },
+    {
+      "id": "e-abcb0b2df097f7d13c7d4444",
+      "decision": "暂不纳入",
+      "reason": "1600ZR 实施协议为标准里程碑，留待相干光专题。"
+    },
+    {
+      "id": "e-ac93d383b606cb804ac35eae",
+      "decision": "暂不纳入",
+      "reason": "模块化燃气先行供电为单一合资，留待算电协同专题。"
+    },
+    {
+      "id": "e-acde3a753a27125fd5da21cc",
+      "decision": "暂不纳入",
+      "reason": "开源 Massive MIMO AI-RAN 原型为历史补录，留待 Massive MIMO 信号簇。"
+    },
+    {
+      "id": "e-afca875542e299df4d52457a",
+      "decision": "暂不纳入",
+      "reason": "7 GHz 预标准 6G 外场通话为单一试验，留待 6G 频谱专题。"
+    },
+    {
+      "id": "e-c1af66c1f7bd0b4860e67fb8",
+      "decision": "暂不纳入",
+      "reason": "柔性负荷演示为历史补录，留待算电协同专题。"
+    },
+    {
+      "id": "e-c2eabddef42b1a401de8bc44",
+      "decision": "暂不纳入",
+      "reason": "Cisco 超大规模云 AI 收入上调为 scale-out 网络需求信号，与 Credo、Ciena 财报一起留待 AI 网络收入指标。"
+    },
+    {
+      "id": "e-c8d2fc34491dcebd846ab9d4",
+      "decision": "暂不纳入",
+      "reason": "GSMA 加拿大 5G 独立组网占比为区域统计，本期无核心网判断。"
+    },
+    {
+      "id": "e-cc1ee7c9d1b6c261d4229015",
+      "decision": "暂不纳入",
+      "reason": "Lightpath 长途光纤订单已挂在 o-dci-longhaul 命题下，由命题追踪处理。"
+    },
+    {
+      "id": "e-d5b9e54d3c9425e663c0f9de",
+      "decision": "暂不纳入",
+      "reason": "NVIDIA 财报为指标观测点，已进入指标曲线；本期无对应趋势判断需要引用。"
+    },
+    {
+      "id": "e-d6081968ec32a02da152d860",
+      "decision": "暂不纳入",
+      "reason": "GÉANT 跨大西洋频谱路由为研究网络部署，不属北美 DCI 命题范围。"
+    },
+    {
+      "id": "e-d843efc125f297447c3db377",
+      "decision": "暂不纳入",
+      "reason": "带遥测的 1.6T 模块为单一产品发布。"
+    },
+    {
+      "id": "e-d90644965dde0f44e3f77d25",
+      "decision": "暂不纳入",
+      "reason": "跨栈数值差异诊断为单一开源项目，等待更多跨平台证据。"
+    },
+    {
+      "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+      "decision": "暂不纳入",
+      "reason": "中国 8 英寸硅光产线为对比样本，不属北美优先范围。"
+    },
+    {
+      "id": "e-e32808120d4db0d372a5feaa",
+      "decision": "暂不纳入",
+      "reason": "Ciena 订单与积压创纪录为光传输需求信号，留待 DCI 命题检验（o-dci-100t、o-dci-longhaul）。"
+    },
+    {
+      "id": "e-e69b0cf5471056e2980f6b7c",
+      "decision": "暂不纳入",
+      "reason": "激活稀疏语言模型为单一研究，下一期与 vLLM 稀疏内核一并比较。"
+    },
+    {
+      "id": "e-e9064eba74468bcc57e123d3",
+      "decision": "暂不纳入",
+      "reason": "PON 均衡实验为接入网研究，本期无接入网判断。"
+    },
+    {
+      "id": "e-eb369291255846a7f4ca1681",
+      "decision": "暂不纳入",
+      "reason": "光纤规模扩建为运营商规模数据，不构成技术判断。"
+    },
+    {
+      "id": "e-fbbb5d399a2eb00eed14edc8",
+      "decision": "暂不纳入",
+      "reason": "数据中心资源 MCP 化为单一厂商发布，留待网络智能体专题。"
+    }
+  ],
+  "cluster_review": [
+    {
+      "cluster_id": "w-arch",
+      "decision": "已有命题覆盖",
+      "reason": "簇内卫星直连与专网事件已由本期\"卫星直连手机\"关键趋势与\"企业专网退出\"线索处置，不另立命题。"
+    },
+    {
+      "cluster_id": "n-kv2",
+      "decision": "已有命题覆盖",
+      "reason": "由本期\"KV 容量与准入\"大颗粒机会覆盖。"
+    },
+    {
+      "cluster_id": "tech-6ae6315ef818c054",
+      "decision": "暂不命题",
+      "reason": "Massive MIMO 证据为多地部署与原型，尚未形成可检验的机制变化。"
+    },
+    {
+      "cluster_id": "ai-operator-compiler",
+      "decision": "暂不命题",
+      "reason": "算子与编译证据为框架版本与单点研究，缺少可证伪的共同机制。"
+    },
+    {
+      "cluster_id": "tech-786b8dee6cdbe805",
+      "decision": "已有命题覆盖",
+      "reason": "由本期\"后量子迁移\"关键趋势覆盖。"
+    },
+    {
+      "cluster_id": "tech-silicon-photonics",
+      "decision": "暂不命题",
+      "reason": "硅光证据跨 CPO、OCS 与相干器件，主题过宽，不适合作为单一命题。"
+    },
+    {
+      "cluster_id": "tech-523964194daadaf3",
+      "decision": "暂不命题",
+      "reason": "卫星直连已作为关键趋势跟踪，服务尚未上线，待 AST 年底激活结果再决定是否命题。"
+    },
+    {
+      "cluster_id": "tech-cpo",
+      "decision": "已有命题覆盖",
+      "reason": "与 o-cpo 簇证据相同，由已批准的 o-cpo-volume 命题覆盖。"
+    },
+    {
+      "cluster_id": "n-scaleout",
+      "decision": "暂不命题",
+      "reason": "Scale-out 以太网为代际延续（Tomahawk 6、802.3dj），Credo、Cisco 财报只显示需求增长，无新的可证伪变化。"
+    },
+    {
+      "cluster_id": "tech-kvdn",
+      "decision": "已有命题覆盖",
+      "reason": "由本期\"KV 容量与准入\"大颗粒机会覆盖。"
+    },
+    {
+      "cluster_id": "w-test",
+      "decision": "暂不命题",
+      "reason": "无线测试与数字孪生证据为三项单独研究，暂无产业事实。"
+    },
+    {
+      "cluster_id": "n-kvdn",
+      "decision": "已有命题覆盖",
+      "reason": "由本期“KV 容量与准入”大颗粒机会覆盖；KV 存储产品出货后再考虑命题。"
+    },
+    {
+      "cluster_id": "sec-pqc",
+      "decision": "已有命题覆盖",
+      "reason": "由本期\"后量子迁移\"关键趋势覆盖。"
+    },
+    {
+      "cluster_id": "tech-96dffd307f7b4bcc",
+      "decision": "已有命题覆盖",
+      "reason": "TLS 后量子化证据由\"后量子迁移\"关键趋势覆盖。"
+    },
+    {
+      "cluster_id": "o-sip",
+      "decision": "暂不命题",
+      "reason": "硅光证据混合产线、器件与对比样本，主题过宽。"
+    },
+    {
+      "cluster_id": "w-spectrum",
+      "decision": "暂不命题",
+      "reason": "频谱证据（FCC 授权、拍卖规则、CBRS 干扰）指向不同频段，暂无统一命题。"
+    },
+    {
+      "cluster_id": "ai-modular-power-cooling",
+      "decision": "暂不命题",
+      "reason": "模块化供电与冷却为规划与单一合资，未形成可检验的变化。"
+    },
+    {
+      "cluster_id": "tech-dwdm",
+      "decision": "暂不命题",
+      "reason": "DWDM 证据为不同场景的单点发布，无共同机制变化。"
+    },
+    {
+      "cluster_id": "tech-ualink",
+      "decision": "已有命题覆盖",
+      "reason": "由维护者已批准的 n-scaleup-eth 命题与本期纵向扩展关键趋势覆盖。"
+    },
+    {
+      "cluster_id": "o-transport",
+      "decision": "已有命题覆盖",
+      "reason": "光传输需求证据由已批准的 DCI 命题（o-dci-100t、o-dci-longhaul）追踪。"
+    },
+    {
+      "cluster_id": "sec-runtime-defense",
+      "decision": "暂不命题",
+      "reason": "智能体安全并购已作为关键趋势跟踪，产品尚未 GA，暂不命题。"
+    }
+  ]
+}
