@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "26476720ade82e72f96fadc237a2a68c8e910bed",
+ "records": [
+  {
+   "id": "r-39035a51304b4a53e6328914",
+   "subject": "project-ec8207a3dde607f7",
+   "predicate": "implements",
+   "object": "tech-7df650ff3733d17b",
+   "evidence_ids": [
+    "e-0a52ba949465d704a45a60b0"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "vLLM 0.36.0 实现全注意力 NVFP4 KV Cache 并与滑窗层 FP8 配对。",
+   "boundary": "限 0.36.0 发布说明所述配置，未独立复现精度与性能。",
+   "verification": "2026-12-26 打开官方 Release 页，Attention 与 KV cache 条目明确列出该实现。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-0a52ba949465d704a45a60b0": "Release Highlights 的 Attention 与 KV cache 条目"
+    },
+    "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
+   }
+  },
+  {
+   "id": "r-a0dcfd585ebc4fa9603cc7d4",
+   "subject": "tech-cd0ee6a201442c04",
+   "predicate": "implements",
+   "object": "concept-77db8507ca5a5d88",
+   "evidence_ids": [
+    "e-448afa0de3b15b69129e8bbe"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "该 28 GHz 可重构智能表面单元实现 −18°/19°/33°/145° 的非均匀四态相位量化。",
+   "boundary": "限论文所述 PIN 二极管单元设计与仿真条件。",
+   "verification": "2026-12-26 打开 DOI 原文摘要，明确给出四态相位值与 163° 跨度。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "hardware",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-448afa0de3b15b69129e8bbe": "摘要四态相位与 RMS 误差段落"
+    },
+    "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
+   }
+  },
+  {
+   "id": "r-ffe9b84944d66afb61b12b37",
+   "subject": "tech-1f25c4f931303902",
+   "predicate": "implements",
+   "object": "tech-c2562e7e3b878d62",
+   "evidence_ids": [
+    "e-5abba90b18557cab50ea147f"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "ruApps 在 O-RU 托管环境中实现 RF 状态本地观测、处理与有界射频动作请求。",
+   "boundary": "限论文提出的参考架构与解析案例，非已采纳规范或商用部署。",
+   "verification": "2026-12-26 打开 arXiv 摘要，明确 ruApp 在 O-RU 托管环境执行并使用获批平台服务。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "research_prototype",
+    "source_locator": {
+     "e-5abba90b18557cab50ea147f": "arXiv 摘要应用模型定义句"
+    },
+    "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
+   }
+  },
+  {
+   "id": "r-215b1da587da9ba299696201",
+   "subject": "org-01261264ca5dcdf6",
+   "predicate": "develops",
+   "object": "tech-47c4d0c6cebf74da",
+   "evidence_ids": [
+    "e-175f8ca8a40ec601746d2909"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "TerraFlow Energy 开发带 LDUPS 技术的钒液流电池系统并用于卓越中心规划。",
+   "boundary": "限厂商公告口径，中心为规划阶段、未投运。",
+   "verification": "2026-12-26 打开官方新闻稿，明确该液流电池系统为 TerraFlow 专有 LDUPS 技术载体。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "hardware",
+    "mode": "development",
+    "source_locator": {
+     "e-175f8ca8a40ec601746d2909": "新闻稿 VRFB 与 LDUPS 段落"
+    },
+    "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
+   }
+  },
+  {
+   "id": "r-1783a5b10361106076c1890d",
+   "subject": "tech-96dffd307f7b4bcc",
+   "predicate": "uses",
+   "object": "tech-786b8dee6cdbe805",
+   "evidence_ids": [
+    "e-8404fc9e9c942bd9d79bc14d"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "TLS 1.3 认证在该实测中采用后量子签名方案，放大后的签名材料经受限链路串行化传输。",
+   "boundary": "限论文测试床的七种签名方案与 Wi-Fi/蓝牙链路。",
+   "verification": "2026-12-26 打开 arXiv 摘要，明确七种签名方案在 TLS 1.3 握手中逐配置测量。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-8404fc9e9c942bd9d79bc14d": "arXiv 摘要测量设计句"
+    },
+    "predicate_reason": "原文证明 TLS 认证实际采用后量子签名完成握手，故用 uses 并限定实验场景。"
+   }
+  }
+ ]
+}

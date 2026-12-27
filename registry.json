@@ -21222,6 +21222,37 @@
         }
       },
       {
+        "id": "r-1783a5b10361106076c1890d",
+        "subject": "tech-96dffd307f7b4bcc",
+        "predicate": "uses",
+        "object": "tech-786b8dee6cdbe805",
+        "evidence_ids": [
+          "e-8404fc9e9c942bd9d79bc14d"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "TLS 1.3 认证在该实测中采用后量子签名方案，放大后的签名材料经受限链路串行化传输。",
+        "boundary": "限论文测试床的七种签名方案与 Wi-Fi/蓝牙链路。",
+        "verification": "2026-12-26 打开 arXiv 摘要，明确七种签名方案在 TLS 1.3 握手中逐配置测量。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-8404fc9e9c942bd9d79bc14d": "arXiv 摘要测量设计句"
+          },
+          "predicate_reason": "原文证明 TLS 认证实际采用后量子签名完成握手，故用 uses 并限定实验场景。"
+        },
+        "sources": [
+          {
+            "id": "e-8404fc9e9c942bd9d79bc14d",
+            "source_url": "https://arxiv.org/abs/2612.17780",
+            "event_date": "2026-12-10"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-196878a5860d616eb4e935ea",
         "subject": "project-llm-d",
         "predicate": "uses",
@@ -21285,6 +21316,37 @@
             "id": "e-d541cd30592eaed7e483cabd",
             "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
             "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-215b1da587da9ba299696201",
+        "subject": "org-01261264ca5dcdf6",
+        "predicate": "develops",
+        "object": "tech-47c4d0c6cebf74da",
+        "evidence_ids": [
+          "e-175f8ca8a40ec601746d2909"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "TerraFlow Energy 开发带 LDUPS 技术的钒液流电池系统并用于卓越中心规划。",
+        "boundary": "限厂商公告口径，中心为规划阶段、未投运。",
+        "verification": "2026-12-26 打开官方新闻稿，明确该液流电池系统为 TerraFlow 专有 LDUPS 技术载体。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-175f8ca8a40ec601746d2909": "新闻稿 VRFB 与 LDUPS 段落"
+          },
+          "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
+        },
+        "sources": [
+          {
+            "id": "e-175f8ca8a40ec601746d2909",
+            "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
+            "event_date": "2026-12-08"
           }
         ],
         "semantic_contract": "structured"
@@ -21553,6 +21615,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-39035a51304b4a53e6328914",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "implements",
+        "object": "tech-7df650ff3733d17b",
+        "evidence_ids": [
+          "e-0a52ba949465d704a45a60b0"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "vLLM 0.36.0 实现全注意力 NVFP4 KV Cache 并与滑窗层 FP8 配对。",
+        "boundary": "限 0.36.0 发布说明所述配置，未独立复现精度与性能。",
+        "verification": "2026-12-26 打开官方 Release 页，Attention 与 KV cache 条目明确列出该实现。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-0a52ba949465d704a45a60b0": "Release Highlights 的 Attention 与 KV cache 条目"
+          },
+          "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
+        },
+        "sources": [
+          {
+            "id": "e-0a52ba949465d704a45a60b0",
+            "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+            "event_date": "2026-12-25"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-39f5fce4c8050b876d97b5f7",
@@ -22551,6 +22644,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-a0dcfd585ebc4fa9603cc7d4",
+        "subject": "tech-cd0ee6a201442c04",
+        "predicate": "implements",
+        "object": "concept-77db8507ca5a5d88",
+        "evidence_ids": [
+          "e-448afa0de3b15b69129e8bbe"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "该 28 GHz 可重构智能表面单元实现 −18°/19°/33°/145° 的非均匀四态相位量化。",
+        "boundary": "限论文所述 PIN 二极管单元设计与仿真条件。",
+        "verification": "2026-12-26 打开 DOI 原文摘要，明确给出四态相位值与 163° 跨度。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "hardware",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-448afa0de3b15b69129e8bbe": "摘要四态相位与 RMS 误差段落"
+          },
+          "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-448afa0de3b15b69129e8bbe",
+            "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
+            "event_date": "2026-12-25"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-a1f22bb94d764aab0aa89ee2",
         "subject": "org-71f532cf0a4272bb",
         "predicate": "participates_in_development",
@@ -23064,6 +23188,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-ffe9b84944d66afb61b12b37",
+        "subject": "tech-1f25c4f931303902",
+        "predicate": "implements",
+        "object": "tech-c2562e7e3b878d62",
+        "evidence_ids": [
+          "e-5abba90b18557cab50ea147f"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "ruApps 在 O-RU 托管环境中实现 RF 状态本地观测、处理与有界射频动作请求。",
+        "boundary": "限论文提出的参考架构与解析案例，非已采纳规范或商用部署。",
+        "verification": "2026-12-26 打开 arXiv 摘要，明确 ruApp 在 O-RU 托管环境执行并使用获批平台服务。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-5abba90b18557cab50ea147f": "arXiv 摘要应用模型定义句"
+          },
+          "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
+        },
+        "sources": [
+          {
+            "id": "e-5abba90b18557cab50ea147f",
+            "source_url": "https://arxiv.org/abs/2612.39874",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
       }
     ],
     "batches": [
@@ -23210,6 +23365,18 @@
         "relation_ids": [
           "r-5ab81200b78a93b6d1fcccc0",
           "r-3c7b3b4037ea2c43a4acca42"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-26-morning-star.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-26",
+        "relation_ids": [
+          "r-39035a51304b4a53e6328914",
+          "r-a0dcfd585ebc4fa9603cc7d4",
+          "r-ffe9b84944d66afb61b12b37",
+          "r-215b1da587da9ba299696201",
+          "r-1783a5b10361106076c1890d"
         ]
       }
     ],
@@ -23899,10 +24066,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
-        "closed": 23,
+        "pending": 66,
+        "closed": 28,
         "entity_candidates": 55,
-        "relation_candidates": 60,
+        "relation_candidates": 55,
         "trend_candidates": 4
       },
       "items": [
@@ -24117,28 +24284,9 @@
         },
         {
           "id": "e-0a52ba949465d704a45a60b0",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vllm",
-              "predicate": "implements",
-              "object": "nvfp4kv",
-              "statement": "vLLM 0.36.0 实现全注意力 NVFP4 KV Cache 并与滑窗层 FP8 配对。",
-              "boundary": "限 0.36.0 发布说明所述配置，未独立复现精度与性能。",
-              "verification": "发布说明 Attention、KV cache 与 speculative decoding 条目明确列出该实现。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "documented_operation",
-                "source_locator": "Release Highlights 的 Attention 与 KV cache 条目",
-                "predicate_reason": "原文证明软件已实现该缓存机制，故用 implements 而非泛化 uses 或共现关联。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "tech-7df650ff3733d17b"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -24171,28 +24319,9 @@
         },
         {
           "id": "e-175f8ca8a40ec601746d2909",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "terraflow",
-              "predicate": "develops",
-              "object": "vrfb",
-              "statement": "TerraFlow Energy 开发带 LDUPS 技术的钒液流电池系统并用于该卓越中心规划。",
-              "boundary": "限厂商公告口径，中心为规划阶段、未投运。",
-              "verification": "新闻稿明确该液流电池系统为 TerraFlow 的专有 LDUPS 技术载体。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "hardware",
-                "mode": "development",
-                "source_locator": "新闻稿 VRFB 与 LDUPS 段落",
-                "predicate_reason": "原文明确主体研发该储能技术，故用 develops 而非泛化 uses 或共现。"
-              },
-              "state": "ready",
-              "subject_id": "org-01261264ca5dcdf6",
-              "object_id": "tech-47c4d0c6cebf74da"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -24667,28 +24796,9 @@
         },
         {
           "id": "e-448afa0de3b15b69129e8bbe",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "ris",
-              "predicate": "implements",
-              "object": "phaseq",
-              "statement": "该 28 GHz RIS 单元实现 −18°/19°/33°/145° 的非均匀四态相位量化。",
-              "boundary": "限论文所述 PIN 二极管单元设计与仿真条件。",
-              "verification": "摘要明确给出四态相位值与 163° 跨度，证明该实现形态。",
-              "semantics": {
-                "subject_role": "hardware",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "摘要四态相位与 RMS 误差段落",
-                "predicate_reason": "原文证明硬件单元实际实现了该量化机制，故用 implements 而非泛化 uses。"
-              },
-              "state": "ready",
-              "subject_id": "tech-cd0ee6a201442c04",
-              "object_id": "concept-77db8507ca5a5d88"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -24888,28 +24998,9 @@
         },
         {
           "id": "e-5abba90b18557cab50ea147f",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "ruapps",
-              "predicate": "implements",
-              "object": "oru",
-              "statement": "ruApps 在 O-RU 托管环境中实现 RF 状态本地观测、处理与有界射频动作请求。",
-              "boundary": "限论文提出的参考架构与解析案例，非已采纳规范或商用部署。",
-              "verification": "摘要明确 ruApp 在 O-RU 托管环境执行并使用获批平台服务。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "research_prototype",
-                "source_locator": "arXiv 摘要应用模型定义句",
-                "predicate_reason": "原文证明该软件模型在 O-RU 上实现本地处理机制，故用 implements 并限定为研究原型。"
-              },
-              "state": "ready",
-              "subject_id": "tech-1f25c4f931303902",
-              "object_id": "tech-c2562e7e3b878d62"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -25216,28 +25307,9 @@
         },
         {
           "id": "e-8404fc9e9c942bd9d79bc14d",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "tls",
-              "predicate": "uses",
-              "object": "pqc",
-              "statement": "TLS 1.3 认证在该实测中采用后量子签名方案，放大后的签名材料经受限链路串行化传输。",
-              "boundary": "限论文测试床的七种签名方案与 Wi-Fi/蓝牙链路。",
-              "verification": "摘要明确七种签名方案在 TLS 1.3 握手中逐配置测量。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "arXiv 摘要测量设计句",
-                "predicate_reason": "原文证明 TLS 认证实际采用后量子签名完成握手，故用 uses 并限定实验场景。"
-              },
-              "state": "ready",
-              "subject_id": "tech-96dffd307f7b4bcc",
-              "object_id": "tech-786b8dee6cdbe805"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -26770,8 +26842,8 @@
     },
     "health": {
       "verified_evidence": 117,
-      "evidence_with_relations": 35,
-      "entities_with_relations": 82,
+      "evidence_with_relations": 40,
+      "entities_with_relations": 89,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -30278,6 +30350,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-2bbfc78441a8f085410d115ac72122f4",
+          "relation_id": "r-ffe9b84944d66afb61b12b37",
+          "event_id": "evt-e784c11bffc05f3a9c76b63b67e4fa4a",
+          "evidence_id": "e-5abba90b18557cab50ea147f",
+          "subject": "tech-1f25c4f931303902",
+          "predicate": "implements",
+          "object": "tech-c2562e7e3b878d62",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "arXiv 摘要应用模型定义句",
+          "source_url": "https://arxiv.org/abs/2612.39874",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-2d141ac53bf961152fe9686c1d813a7e",
           "relation_id": "r-196878a5860d616eb4e935ea",
           "event_id": "evt-1b30d694c54de60053f3744b4dd75f0f",
@@ -30513,6 +30605,26 @@
           "source_url": "https://arxiv.org/abs/2612.36860",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-61b70eec655ee6a64ed088c5875a77fd",
+          "relation_id": "r-a0dcfd585ebc4fa9603cc7d4",
+          "event_id": "evt-e4ca13e71678f2219b607369156d14d5",
+          "evidence_id": "e-448afa0de3b15b69129e8bbe",
+          "subject": "tech-cd0ee6a201442c04",
+          "predicate": "implements",
+          "object": "concept-77db8507ca5a5d88",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "摘要四态相位与 RMS 误差段落",
+          "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
+          "source_event_date": "2026-12-25",
+          "checked_date": "2026-12-26",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -30898,6 +31010,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-8ed2f2d1e1fe6b806d502a21cd701cf2",
+          "relation_id": "r-1783a5b10361106076c1890d",
+          "event_id": "evt-127e75fe1c24747af0b35922edd81918",
+          "evidence_id": "e-8404fc9e9c942bd9d79bc14d",
+          "subject": "tech-96dffd307f7b4bcc",
+          "predicate": "uses",
+          "object": "tech-786b8dee6cdbe805",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "arXiv 摘要测量设计句",
+          "source_url": "https://arxiv.org/abs/2612.17780",
+          "source_event_date": "2026-12-10",
+          "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-8ef05224f042bf9b8ef6f7d041c0033b",
           "relation_id": "r-f6b3dc70d046ce90aa4d2c36",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -30973,6 +31105,26 @@
           "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
           "source_event_date": "2026-12-23",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-98445f017bd2f156342d8f1bdb9ff379",
+          "relation_id": "r-39035a51304b4a53e6328914",
+          "event_id": "evt-7ad66c7caf97dfa9d54e4c2ef066057f",
+          "evidence_id": "e-0a52ba949465d704a45a60b0",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "implements",
+          "object": "tech-7df650ff3733d17b",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Release Highlights 的 Attention 与 KV cache 条目",
+          "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+          "source_event_date": "2026-12-25",
+          "checked_date": "2026-12-26",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -31093,6 +31245,26 @@
           "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
           "source_event_date": "2026-12-15",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-b5393cb55c1c77c1767ea2ab6d8f379f",
+          "relation_id": "r-215b1da587da9ba299696201",
+          "event_id": "evt-68973ed1cd4160fb95693124068e9a02",
+          "evidence_id": "e-175f8ca8a40ec601746d2909",
+          "subject": "org-01261264ca5dcdf6",
+          "predicate": "develops",
+          "object": "tech-47c4d0c6cebf74da",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "新闻稿 VRFB 与 LDUPS 段落",
+          "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
+          "source_event_date": "2026-12-08",
+          "checked_date": "2026-12-26",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -31928,14 +32100,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-753b868c1dc23d22cf1fc8d47c2fa3bc",
-          "kind": "semantic_enrichment",
-          "target_id": "e-0a52ba949465d704a45a60b0",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-78f6e5b7f678179b570f9398bf2288f1",
           "kind": "semantic_enrichment",
           "target_id": "e-07813a07f4ab38de7d0e085d",
@@ -31955,14 +32119,6 @@
           "id": "task-7d711ccd95b56f2481e16df57fa073ba",
           "kind": "semantic_enrichment",
           "target_id": "e-a8efab6ffd25211bf6079aee",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-80801d54c67a23f10070f457c71abe60",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8404fc9e9c942bd9d79bc14d",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -32043,14 +32199,6 @@
           "id": "task-a3a0619910a40d7ff426d5a738cd4b7a",
           "kind": "semantic_enrichment",
           "target_id": "e-4ada081877438011cdbc4ee5",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-a5b65554e6244a8b0d626990782ea69b",
-          "kind": "semantic_enrichment",
-          "target_id": "e-448afa0de3b15b69129e8bbe",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -32168,14 +32316,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-e37bcc60eda3d65d08d350d7f9f85cb3",
-          "kind": "semantic_enrichment",
-          "target_id": "e-175f8ca8a40ec601746d2909",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-e3fd91403461cc5825214e5815f9f46d",
           "kind": "semantic_enrichment",
           "target_id": "e-915c151227d89adedf0d9a9b",
@@ -32211,14 +32351,6 @@
           "id": "task-e97afdea6d569b28d61cfdb761571bf5",
           "kind": "semantic_enrichment",
           "target_id": "e-44a3a7587444562d448ac4a7",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-ecc1d22049be58fae8f98866a280b9c7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5abba90b18557cab50ea147f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -33024,14 +33156,14 @@
       "feedback": [],
       "metrics": {
         "events": 117,
-        "active_assertion_anchors": 68,
+        "active_assertion_anchors": 73,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 58,
-        "tasks": 149,
+        "structured_active_anchors": 63,
+        "tasks": 144,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "d6a6cf476b492d3403beedd5b0143a86b5a2c9fae47200faedd9d9f8d252dfa0"
+      "snapshot": "998237d290d393b6fd04aa5a25d5650a0eab6541d244f9630c7aa4ea9214ca78"
     }
   },
   "trends": {
