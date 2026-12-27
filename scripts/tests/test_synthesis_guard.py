@@ -115,6 +115,9 @@ class SynthesisTests(unittest.TestCase):
     def test_bad_scope(self):
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html')]),PATH)
         with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','tree.html'),('M','nodes/a.md')])
+        self.assertEqual(changed_paths([('A',PATH),('M','tree.html'),('M','registry.json'),('M','TREE.md')]),PATH)
+        with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','registry.json')])
+        with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','tree.html'),('M','entities.json')])
     def test_stale(self):
         with self.assertRaises(ValueError):validate(R,REPORT,'different',PATH)
     def test_bad_stats(self):

@@ -253,8 +253,11 @@ def newly_ingested(base,reg,review_date):
 
 def changed_paths(changes):
     added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p) or HYPE_ADDENDUM.fullmatch(p))]
-    require(len(added)==1 and set(map(tuple,changes))=={('A',added[0]),('M','tree.html')},
-            'Synthesis PR must add exactly one report or stage addendum and update only the generated tree')
+    # A new report feeds registry.trends.expectation_queue (its unplaced items become gaps), so the
+    # regenerated registry.json / TREE.md may change with it; quality rebuilds and diffs them.
+    rest=set(map(tuple,changes))-{('A',added[0]) if added else None,('M','tree.html')}
+    require(len(added)==1 and ('M','tree.html') in set(map(tuple,changes)) and rest<={('M','registry.json'),('M','TREE.md')},
+            'Synthesis PR must add exactly one report or stage addendum and update only the generated tree, registry and TREE.md')
     return added[0]
 
 def main():
