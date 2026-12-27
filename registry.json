@@ -5512,6 +5512,103 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "parent": "ai-operator-compiler",
+      "source_type": "官方模型卡（Qwen，Hugging Face）",
+      "title": "Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token",
+      "summary": "Qwen 官方模型卡公布 Qwen4-35B-A3B 规格：语言模型 35B 参数、3B 激活，另加 20B n-gram embedding 与 2B MTP；原生上下文长度 1,048,576 token。2026-12-07 更新 MTP 模块以提升生成速度，主模型权重不变。",
+      "event_key": "qwen4-35b-a3b-model-card-specs-20261207",
+      "checked_date": "2026-12-27",
+      "event_date": "2026-12-07",
+      "source_key": "url:https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "id": "e-21547162b31307a3991e1f4c",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "open weight",
+        "MoE",
+        "context length"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [
+        "product-bb2b6dba483447da"
+      ],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "开放权重模型激活参数量",
+          "value": "3B",
+          "context": "Qwen4-35B-A3B 官方模型卡，每 token 激活 3B",
+          "as_of": "2026-12-07",
+          "basis": "厂商规格",
+          "indicator": "open-model-active-params",
+          "number": 3,
+          "subject": "Qwen4-35B-A3B MoE 主模型"
+        },
+        {
+          "label": "开放权重模型上下文长度",
+          "value": "1048.576 千 token（1,048,576 token）",
+          "context": "Qwen4-35B-A3B 原生上下文，官方模型卡",
+          "as_of": "2026-12-07",
+          "basis": "厂商规格",
+          "indicator": "open-model-context",
+          "number": 1048.576,
+          "subject": "Qwen4-35B-A3B 原生上下文"
+        },
+        {
+          "label": "开放权重大模型总参数量",
+          "value": "35B 主模型",
+          "context": "另加 20B n-gram embedding 与 2B MTP 分列，官方模型卡",
+          "as_of": "2026-12-07",
+          "basis": "厂商规格",
+          "indicator": "open-model-params",
+          "number": 35,
+          "subject": "Qwen4-35B-A3B 主模型，n-gram/MTP 分列"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "qwen4",
+            "mention": "Qwen4-35B-A3B",
+            "verification": "模型卡标题与规格段即已登记产品 Qwen4-35B-A3B。",
+            "canonical_id": "product-bb2b6dba483447da"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "本条为官方模型卡规格观测，原文只给参数与上下文数字，未描述与另一已识别实体的方向性行为关系，故不造关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d541cd30592eaed7e483cabd"
+        ],
+        "rationale": "近邻为 Intel GPU D270 对 Qwen4-35B-A3B 的推理实测（2026-12-23），本条为 Qwen 官方模型卡规格与 2026-12-07 MTP 更新，发布方、事件与指标均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 236,
+        "base_sha": "10de22d3571cd115621e93a9908ddde7a602e67e"
+      },
+      "path": "nodes/e-21547162b31307a3991e1f4c.md",
+      "resolved_entities": [
+        {
+          "id": "product-bb2b6dba483447da",
+          "name": "Qwen4-35B-A3B",
+          "type": "product",
+          "matched_aliases": [
+            "Qwen4-35B-A3B"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交",
       "parent": "o-dci-mofn",
       "event_key": "zayo-flexible-mofn-launch-20261204",
@@ -25434,7 +25531,7 @@
       "counts": {
         "legacy_unreviewed": 23,
         "pending": 69,
-        "closed": 34,
+        "closed": 35,
         "entity_candidates": 61,
         "relation_candidates": 58,
         "trend_candidates": 4
@@ -25821,6 +25918,14 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "Samsung 名称在该新闻中未明确具体法人或业务实体；不得归入 Samsung Semiconductor，后续实体身份核验。原文商用就绪与现场试验不等于全面生产部署。"
+        },
+        {
+          "id": "e-21547162b31307a3991e1f4c",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "本条为官方模型卡规格观测，原文只给参数与上下文数字，未描述与另一已识别实体的方向性行为关系，故不造关系。"
         },
         {
           "id": "e-21aa1cbcea3487ebf8063488",
@@ -28431,7 +28536,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 126,
+      "verified_evidence": 127,
       "evidence_with_relations": 44,
       "entities_with_relations": 95,
       "trends_with_related_evidence_pending_review": 35,
@@ -30752,6 +30857,18 @@
           "source_type": "厂商官方新闻稿",
           "checked_date": "2026-12-25",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-49e8f80804103228f780f66789663e53",
+          "event_key": "qwen4-35b-a3b-model-card-specs-20261207",
+          "evidence_id": "e-21547162b31307a3991e1f4c",
+          "title": "Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token",
+          "event_date": "2026-12-07",
+          "date_precision": "day",
+          "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "source_type": "官方模型卡（Qwen，Hugging Face）",
+          "checked_date": "2026-12-27",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-5091f8003a1ac0d05bcab44b51a4236e",
@@ -35023,7 +35140,7 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 126,
+        "events": 127,
         "active_assertion_anchors": 77,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 67,
@@ -35031,7 +35148,7 @@
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "c8f212164a6af40aa72a8277548904d7d0acd4dda83e9ead25fd03dcdfc3aaaf"
+      "snapshot": "6ba465f2fbc84c9aa853a07a270f60295f0938ea515069990e76fde72dad2a4e"
     }
   },
   "trends": {
@@ -35653,6 +35770,36 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "signals": 7,
+        "publishers": 3,
+        "organizations": [
+          "org-nvidia"
+        ],
+        "first": "2026-12-07",
+        "last": "2026-12-25",
+        "quarters": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "evidence_ids": [
+          "e-21547162b31307a3991e1f4c",
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-d90644965dde0f44e3f77d25",
+          "e-fc8b2fc28c1b22ed593247f1",
+          "e-0a52ba949465d704a45a60b0"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-786b8dee6cdbe805",
         "title": "Post-Quantum Cryptography",
@@ -35715,35 +35862,6 @@
           "e-157741701ab0bf5f9200b144",
           "e-e854e30e4ae76d51d9ef653b",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "ai-operator-compiler",
-        "title": "AI 推理算子与编译优化",
-        "signals": 6,
-        "publishers": 2,
-        "organizations": [
-          "org-nvidia"
-        ],
-        "first": "2026-12-23",
-        "last": "2026-12-25",
-        "quarters": [
-          0,
-          0,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-e69b0cf5471056e2980f6b7c",
-          "e-295b63f4e4db8e3dbd464b19",
-          "e-4f483ac1f20633d8ac54019e",
-          "e-d90644965dde0f44e3f77d25",
-          "e-fc8b2fc28c1b22ed593247f1",
-          "e-0a52ba949465d704a45a60b0"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37063,14 +37181,26 @@
         ],
         "cadence": "发布",
         "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "open-model-params",
+            "evidence_id": "e-21547162b31307a3991e1f4c",
+            "metric_label": "开放权重大模型总参数量",
+            "value": 35,
+            "subject": "Qwen4-35B-A3B 主模型，n-gram/MTP 分列",
+            "basis": "厂商规格",
+            "date": "2026-12-07",
+            "file": "leaf",
+            "context": "另加 20B n-gram embedding 与 2B MTP 分列，官方模型卡"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-07",
+          "last": "2026-12-07",
+          "state": "单时点"
         }
       },
       {
@@ -37133,14 +37263,26 @@
         ],
         "cadence": "发布",
         "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "open-model-active-params",
+            "evidence_id": "e-21547162b31307a3991e1f4c",
+            "metric_label": "开放权重模型激活参数量",
+            "value": 3,
+            "subject": "Qwen4-35B-A3B MoE 主模型",
+            "basis": "厂商规格",
+            "date": "2026-12-07",
+            "file": "leaf",
+            "context": "Qwen4-35B-A3B 官方模型卡，每 token 激活 3B"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-07",
+          "last": "2026-12-07",
+          "state": "单时点"
         }
       },
       {
@@ -37162,14 +37304,26 @@
         ],
         "cadence": "发布",
         "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "open-model-context",
+            "evidence_id": "e-21547162b31307a3991e1f4c",
+            "metric_label": "开放权重模型上下文长度",
+            "value": 1048.576,
+            "subject": "Qwen4-35B-A3B 原生上下文",
+            "basis": "厂商规格",
+            "date": "2026-12-07",
+            "file": "leaf",
+            "context": "Qwen4-35B-A3B 原生上下文，官方模型卡"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-07",
+          "last": "2026-12-07",
+          "state": "单时点"
         }
       },
       {
@@ -37405,72 +37559,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "open-model-active-params",
-        "name": "开放权重模型激活参数量",
-        "state": "未覆盖",
-        "cadence": "发布",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "open-model-context",
-        "name": "开放权重模型上下文长度",
-        "state": "未覆盖",
-        "cadence": "发布",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "open-model-params",
-        "name": "开放权重大模型总参数量",
-        "state": "未覆盖",
-        "cadence": "发布",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "open-model-train-tokens",
         "name": "开放权重模型预训练数据量",
         "state": "未覆盖",
@@ -37671,6 +37759,72 @@
           {
             "name": "T-Mobile 新闻",
             "url": "https://www.t-mobile.com/news"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-active-params",
+        "name": "开放权重模型激活参数量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-context",
+        "name": "开放权重模型上下文长度",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-params",
+        "name": "开放权重大模型总参数量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
           }
         ],
         "last_checked": null,
