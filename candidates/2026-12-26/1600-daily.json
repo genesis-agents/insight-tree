@@ -13771,6 +13771,78 @@
       "domain": "openrouter.ai",
       "key": "3724882da5df337d5ea09ea47a826e2582e6d4ae12c3281bc1de1b4f836a5ef5",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/xla",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "3e287bc6df67bfa2833fae6f16abe12304dfe17df4f7bdb5a54c8ea104428632",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/stablehlo",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "213c9746ba765928d86db4b28f9ed9416c51825001c60c2d353573dd20f31efa",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/shardy",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "e1ce33c02573a5aa137bd2b4ce654ff78e27681bfda3780b967f14cf45532b2e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/xla/pjrt",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "3050163449e673206d08bfdcc0e3a13fd7d1a7ef9fa4c45c678c51a3ccb61fa0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/xprof",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "8f7c4061a53bdffb7c362b21a0b6dbeff710fae09f301e89c6b65c3e83626ad2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/tokamax",
+      "title": "Documentation",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "69c12459d5a0cdd73be11dc4077a28b6568670b0ec8d0b3acad1702e2b0070d8",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/events",
+      "title": "Events & Recordings",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "c25d4b1dfb6c59ffb413a3bf8120945dd5b412072dd3f094baa2c95f54cd2915",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/xla/tf2xla",
+      "title": "TensorFlow",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "6cc9fe3a82164e9b272b9bfc6fb09329717c2398737b9cf62fcbecdd51b487eb",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openxla.org/xla/contributing",
+      "title": "construction",
+      "published_hint": "",
+      "domain": "openxla.org",
+      "key": "080394747e2a0600d85dec3ab64257bcd42cce8a8adcdc1bd8f63e33a6a6d34b",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -14132,6 +14204,19 @@
     },
     {
       "domain": "openrouter.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "openvswitch.org",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "openxla.org",
       "status": "accessed",
       "reason": "metadata sample",
       "requests": 2,

@@ -2,73 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52034318762-1",
-    "slot": "16:00",
-    "started_at": "2026-12-27T00:53:42.585011Z",
-    "selected": [
-      "infinibandta.org",
-      "innolight.com",
-      "inrs.ca",
-      "intel.com",
-      "ised-isde.canada.ca",
-      "isscc.org",
-      "juniper.net",
-      "keysight.com",
-      "lambda.ai",
-      "lbl.gov",
-      "lightcounting.com",
-      "lightelligence.ai",
-      "lightmatter.co",
-      "lightpathfiber.com",
-      "linaro.org",
-      "linuxfoundation.org",
-      "llm-d.ai",
-      "lmcache.ai",
-      "lumen.com",
-      "lumentum.com",
-      "lunainc.com",
-      "lynk.world",
-      "macom.com",
-      "marvell.com",
-      "mcgill.ca",
-      "mediatek.com",
-      "megaport.com",
-      "meta.com",
-      "microarch.org",
-      "micron.com",
-      "microsoft.com",
-      "mistral.ai",
-      "mit.edu",
-      "mitsubishielectric.com",
-      "mks.com",
-      "mlcommons.org",
-      "nebius.com",
-      "nec.com",
-      "nist.gov",
-      "nokia.com",
-      "northeastern.edu",
-      "nrc.canada.ca",
-      "nrel.gov",
-      "nsf.gov",
-      "ntia.gov",
-      "nvidia.com",
-      "o-ran.org",
-      "ofcconference.org",
-      "oiforum.com",
-      "ookla.com",
-      "openai.com",
-      "opencompute.org",
-      "openlightphotonics.com",
-      "opennetworking.org",
-      "openrouter.ai",
-      "openvswitch.org",
-      "openxla.org"
-    ],
-    "requests": 129,
-    "cap": 171,
-    "cursor": "openrouter.ai"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-26",
     "targets": [
@@ -1271,6 +1205,17 @@
         "route": "page"
       },
       "openrouter.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "openvswitch.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "openxla.org": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -8182,6 +8127,26 @@
         "375552cca79233023927bc9e210c5d73ae14bea0d44340d71656ce0bba15939a",
         "3724882da5df337d5ea09ea47a826e2582e6d4ae12c3281bc1de1b4f836a5ef5"
       ]
+    },
+    "openvswitch.org": {},
+    "openxla.org": {
+      "route_url": "https://openxla.org/",
+      "preferred_url": "https://openxla.org/",
+      "route_kind": "page",
+      "digest": "84d1f66b39705c1677039b1229b39be51462cfba226a6e68ebb10e2a4da3c433",
+      "etag": null,
+      "modified": "Thu, 05 Nov 2026 16:01:39 GMT",
+      "seen": [
+        "3e287bc6df67bfa2833fae6f16abe12304dfe17df4f7bdb5a54c8ea104428632",
+        "213c9746ba765928d86db4b28f9ed9416c51825001c60c2d353573dd20f31efa",
+        "e1ce33c02573a5aa137bd2b4ce654ff78e27681bfda3780b967f14cf45532b2e",
+        "3050163449e673206d08bfdcc0e3a13fd7d1a7ef9fa4c45c678c51a3ccb61fa0",
+        "8f7c4061a53bdffb7c362b21a0b6dbeff710fae09f301e89c6b65c3e83626ad2",
+        "69c12459d5a0cdd73be11dc4077a28b6568670b0ec8d0b3acad1702e2b0070d8",
+        "c25d4b1dfb6c59ffb413a3bf8120945dd5b412072dd3f094baa2c95f54cd2915",
+        "6cc9fe3a82164e9b272b9bfc6fb09329717c2398737b9cf62fcbecdd51b487eb",
+        "080394747e2a0600d85dec3ab64257bcd42cce8a8adcdc1bd8f63e33a6a6d34b"
+      ]
     }
   },
   "rounds": [
@@ -8223,7 +8188,20 @@
       "attempted": 57,
       "candidates": 1808,
       "queue_path": "candidates/2026-12-26/1300-daily.json"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "16:00",
+      "owner": "gh-52034318762-1",
+      "started_at": "2026-12-27T00:53:42.585011Z",
+      "ended_at": "2026-12-27T01:05:11.607452Z",
+      "outcome": "completed",
+      "requests": 132,
+      "target": 57,
+      "attempted": 57,
+      "candidates": 1730,
+      "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T01:04:55.515614Z"
+  "updated_at": "2026-12-27T01:05:11.607473Z"
 }
