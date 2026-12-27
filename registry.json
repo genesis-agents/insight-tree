@@ -38180,72 +38180,6 @@
         "last_outcome": null
       },
       {
-        "id": "open-model-active-params",
-        "name": "开放权重模型激活参数量",
-        "state": "单时点",
-        "cadence": "发布",
-        "last": "2026-12-07",
-        "age_days": 19,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "open-model-context",
-        "name": "开放权重模型上下文长度",
-        "state": "单时点",
-        "cadence": "发布",
-        "last": "2026-12-07",
-        "age_days": 19,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "open-model-params",
-        "name": "开放权重大模型总参数量",
-        "state": "单时点",
-        "cadence": "发布",
-        "last": "2026-12-07",
-        "age_days": 19,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
-        "watch": [
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          },
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "ai-fiber-route-miles",
         "name": "面向 AI 的新建长途光纤路由里程",
         "state": "单时点",
@@ -38387,6 +38321,72 @@
           }
         ],
         "last_checked": "2026-12-26",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "open-model-active-params",
+        "name": "开放权重模型激活参数量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": "2026-12-27",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "open-model-context",
+        "name": "开放权重模型上下文长度",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": "2026-12-27",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "open-model-params",
+        "name": "开放权重大模型总参数量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-07",
+        "age_days": 19,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
+        "watch": [
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": "2026-12-27",
         "last_outcome": "找到数值"
       }
     ],
