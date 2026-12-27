@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 57,
+    "requests": 70,
     "cap": 171,
-    "cursor": "mcgill.ca"
+    "cursor": "micron.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -1105,6 +1105,35 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 2
+      },
+      "mediatek.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "megaport.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "meta.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "microarch.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 415",
+        "requests": 1
+      },
+      "micron.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1155,5 +1184,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:58:35.659127Z"
+  "updated_at": "2026-12-27T00:59:43.947902Z"
 }
