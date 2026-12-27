@@ -65,6 +65,7 @@
           - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
           - [星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）](nodes/e-d9fd6d8f5ac14dd2851fe5d2.md) · 已核实
+          - [硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略](nodes/e-157741701ab0bf5f9200b144.md) · 已核实
         - [Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成](nodes/e-962cbf119bca6d05f82e5942.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
