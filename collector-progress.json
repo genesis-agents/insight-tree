@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 83,
+    "requests": 92,
     "cap": 171,
-    "cursor": "cogentco.com"
+    "cursor": "connect.geant.org"
   },
   "day": {
     "date": "2026-12-27",
@@ -583,6 +583,35 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "colt.net": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
       }
     },
     "slots": [
@@ -644,5 +673,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:31:23.685994Z"
+  "updated_at": "2026-12-27T17:32:15.052484Z"
 }

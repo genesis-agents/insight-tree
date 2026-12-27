@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 83,
+    "requests": 92,
     "cap": 171,
-    "cursor": "cogentco.com"
+    "cursor": "connect.geant.org"
   },
   "day": {
     "date": "2026-12-27",
@@ -583,6 +583,35 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "colt.net": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
       }
     },
     "slots": [
@@ -2563,7 +2592,7 @@
       "route_url": "https://www.coherent.com/",
       "preferred_url": "https://www.coherent.com/",
       "route_kind": "page",
-      "digest": "ea3d4532fb8474f1ef164e14c17090b8d3c61655796ae370e12902bac98772a5",
+      "digest": "ff56c136926651c0c310a0dd4c30d6e39bfe19c1791784c8e2b6c6db4cae836d",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2655,7 +2684,7 @@
       "route_kind": "page",
       "digest": "89f51d3d6537d26e7c3ae0c561633127ea76d81964d46a0111317dc8dddac6d0",
       "etag": null,
-      "modified": "Wed, 23 Dec 2026 10:12:39 GMT",
+      "modified": "Wed, 23 Dec 2026 10:36:05 GMT",
       "seen": [
         "1c36e9e56794f11101b1e1c0b11c9b27bc11e1b9c10ac7760ddacb8e28052e23",
         "f7378c39b46be96d6fe4f6ac9c53396aaa81a3bc1db00c611b56219169cb6aab",
@@ -7517,7 +7546,8 @@
         "6cc9fe3a82164e9b272b9bfc6fb09329717c2398737b9cf62fcbecdd51b487eb",
         "080394747e2a0600d85dec3ab64257bcd42cce8a8adcdc1bd8f63e33a6a6d34b"
       ]
-    }
+    },
+    "connect.geant.org": {}
   },
   "rounds": [
     {
@@ -7573,5 +7603,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:31:23.685994Z"
+  "updated_at": "2026-12-27T17:32:15.052484Z"
 }
