@@ -76,6 +76,7 @@
         - [全频谱转发 FST](nodes/o-fst.md) · 待核实
         - [跨数据中心光互联](nodes/o-dci.md) · 待核实
           - [AI 园区驱动北美新建长途光纤路由，而非扩容旧路由](nodes/o-dci-longhaul.md) · 待核实
+            - [Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工](nodes/e-cc1ee7c9d1b6c261d4229015.md) · 已核实
             - [Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场](nodes/e-eb369291255846a7f4ca1681.md) · 已核实
           - [DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合](nodes/o-dci-lean.md) · 待核实
             - [Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护](nodes/e-071a7ad4a0538da550b9400c.md) · 已核实
