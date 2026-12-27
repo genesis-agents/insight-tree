@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 56,
+    "requests": 64,
     "cap": 171,
-    "cursor": "berkeley.edu"
+    "cursor": "canada.ca"
   },
   "day": {
     "date": "2026-12-27",
@@ -496,6 +496,34 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "cadence.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "camus.energy": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "canada.ca": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1820,9 +1848,9 @@
       "route_url": "https://www.broadcom.com/",
       "preferred_url": "https://www.broadcom.com/",
       "route_kind": "page",
-      "digest": "ca790f79a3f4ee1166eaed40c5a9e50b07645a3175ef23c47b436fd9a95bc842",
+      "digest": "7c3b9001a38ac935aeb036f36784261f8fa49bc574445aff15d7ed0d870e1183",
       "etag": null,
-      "modified": "Thu, 24 Dec 2026 10:38:22 GMT",
+      "modified": "Fri, 25 Dec 2026 17:38:44 GMT",
       "seen": []
     },
     "cablelabs.com": {},
@@ -1833,7 +1861,7 @@
       "route_kind": "page",
       "digest": "53daa2e9de5aa2d9e2e53473fceb3b21d42b701fc6b579ea2cfa811c5dbe9591",
       "etag": null,
-      "modified": "Fri, 18 Dec 2026 01:01:47 GMT",
+      "modified": "Fri, 18 Dec 2026 03:44:50 GMT",
       "seen": [
         "eb0ba13e3ce8f481b4c59abe3d5ce1a4dee54618fbbeecf5c25fbf362af726f1",
         "78098fe9fc2e0dd22ea8138686397595d9c63407eabfc32c4d61080bad66ab81",
@@ -7486,5 +7514,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:29:03.431142Z"
+  "updated_at": "2026-12-27T17:29:44.738890Z"
 }
