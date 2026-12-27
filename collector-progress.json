@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "databricks.com"
+    "cursor": "digitalocean.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -682,6 +682,35 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "deepspeed.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "dell.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "delloro.com": {
+        "status": "blocked",
+        "reason": "content HTTP 404",
+        "requests": 2
+      },
+      "deltaww.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -757,5 +786,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:22:51.866796Z"
+  "updated_at": "2026-12-27T22:23:46.393588Z"
 }
