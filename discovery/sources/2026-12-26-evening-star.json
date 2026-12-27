@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-26",
+ "base_sha": "b58c16458616a61ed83f1bd72ebb41e61e85ed2c",
+ "limitations": "早间班遗留 terraflowenergy.com 与晚间班新域 connect.geant.org 共 2 个，实际打开官方页面核实身份后准入；准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "terraflowenergy.com",
+   "group": "facility",
+   "role": "AI 基础设施长时储能与电力厂商官方新闻发布",
+   "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
+   "title": "TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix",
+   "verification": "2026-12-26 实际打开 terraflowenergy.com 官方新闻稿，核对发布主体为 TerraFlow Energy（Katy, Texas）、技术范围为钒液流电池长时储能与 AI 工厂供电，与 facility 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-26",
+   "query": "2026-12-26 早间班证据一手源信源准入续跑",
+   "status": "admitted"
+  },
+  {
+   "domain": "connect.geant.org",
+   "group": "network",
+   "role": "泛欧科研教育网络运营方官方发布",
+   "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+   "title": "GÉANT upgrades R&E connectivity between Europe and North America to terabit-scale for the next 15 years",
+   "verification": "2026-12-26 实际打开 connect.geant.org 官方发布，核对主体为 GÉANT 泛欧科研教育网络、技术范围为跨大西洋光网络路由与频谱容量，与 network 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-26",
+   "query": "historical 路 optical-wan 90 日窗口检索命中 GÉANT 官方发布",
+   "status": "admitted"
+  }
+ ]
+}
