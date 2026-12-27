@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 20,
+    "requests": 29,
     "cap": 171,
-    "cursor": "amplitechgroup.com"
+    "cursor": "arista.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -382,6 +382,34 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -829,7 +857,7 @@
       "preferred_url": "https://www.anritsu.com/en-us",
       "route_url": "https://www.anritsu.com/en-us",
       "route_kind": "page",
-      "digest": "4083595cd667315a96c7dc9a46499e7b8a2ad565d27e42336081a4514e27e2af",
+      "digest": "664effc1196986682bdf9a6cdd65da8b9ce6f143386adbd6e9ae55ca712b8667",
       "etag": null,
       "modified": null,
       "seen": [
@@ -940,7 +968,7 @@
       "route_url": "https://www.arelion.com/",
       "preferred_url": "https://www.arelion.com/",
       "route_kind": "page",
-      "digest": "d4f2dc8d23e287c3176b8ecbc5bb5ad4e5a81da15d852f77b29fecbfdc9ccd91",
+      "digest": "463b426657034187f695403dcf50f09da53babc48e29dcc610feab958994a2a3",
       "etag": null,
       "modified": null,
       "seen": [
@@ -7363,5 +7391,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:25:50.450821Z"
+  "updated_at": "2026-12-27T17:26:38.791242Z"
 }

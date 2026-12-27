@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 20,
+    "requests": 29,
     "cap": 171,
-    "cursor": "amplitechgroup.com"
+    "cursor": "arista.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -382,6 +382,34 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -443,5 +471,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:25:50.450821Z"
+  "updated_at": "2026-12-27T17:26:38.791242Z"
 }

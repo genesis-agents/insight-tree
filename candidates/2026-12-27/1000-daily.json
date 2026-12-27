@@ -72,6 +72,39 @@
       "reason": "conditional response",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "anl.gov",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
+    },
+    {
+      "domain": "anritsu.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "anthropic.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arelion.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arista.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
     }
   ]
 }
