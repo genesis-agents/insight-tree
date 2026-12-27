@@ -100,7 +100,7 @@ cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同�
 ## 发布与闭环
 
 1. 读取当前 main HEAD、AGENTS.md、GROWTH.md、STRUCTURE.md、DEDUP.md、AGENT_API.md、ENTITY_REVIEW.md、registry.json、entities.json、TREE.md、最近日志/回执/已发布报告/开放队列。对相关节点正文逐项查证，必要时重新打开原始公开来源。事件日期以实际记录为准，不将历史节点更新时间当事件日期。主动发现前期未覆盖主干、证据断层和待验证线索，为下一次 daily/weekly Agent 格式化研究问题。
-2. 每份报告单独从最新 main 创建 `synthesis/<cadence>-<period_end>` 唯一暂存分支，只新增一个 JSON 和更新生成的 tree.html，禁止改变任何节点、字典、registry.json、TREE.md、历史报告、工作流、规则。运行 test_dedup、test_intake、test_structure_guard、test_entity_review、test_synthesis_guard、dedup.py、rebuild.py。将报告放入最新基线临时工作区，用真实 HEAD 计算 stats，测试/重建生成文件确定性。
+2. 每份报告单独从最新 main 创建 `synthesis/<cadence>-<period_end>` 唯一暂存分支，只新增一个 JSON 和更新生成的 tree.html（新报告会改变期望核查队列，因此允许同时提交 rebuild 重新生成的 registry.json 与 TREE.md，质量门禁重建比对，不能手改），禁止改变任何节点、字典、历史报告、工作流、规则，禁止手改 registry.json、TREE.md。运行 test_dedup、test_intake、test_structure_guard、test_entity_review、test_synthesis_guard、dedup.py、rebuild.py。将报告放入最新基线临时工作区，用真实 HEAD 计算 stats，测试/重建生成文件确定性。
 3. 创建独立受保护 PR，标题 `[Synthesis] <cadence> <period_end>`。专用 quality 门禁重算 stats、校验完整时间窗口与引用的已核验证据、核对数量、跨分支、独立事件/URL、文件范围、真实基线。规则校验不能代替 Agent 的事实/机制/语义审视。
 4. 逐项独立复核报告全文，确认同仓库分支、最新 main 等于 report.base_sha、PR head 实际 SHA、完整差异，仅允许报告与生成网页；核实同一 head 的 **push** 事件 quality 通过（GitHub Actions integration 15368），mergeable_state=clean 后使用 expected_head_sha 正常 merge。检查失败、拒绝或等待则不绕过；基线陈旧关闭本 Agent 的陈旧 PR 保存历史，从最新 main 重新审视并构建/提交。不得更新 main ref、强推或改变保护规则。不对其他分支添加 CI 空提交。
 5. 回读 main 的报告、树网页及质量，核对 Pages 部署（若不能直接打开，诚实说明）。周期洞察页展示真实历史报告、证据链接及 snapshot 数据。报告已入库只是研究判断归纳，不属于新证据或正式趋势状态变更。重要新趋势、已有命题改写和结构迁移仍独立候选人工审议。
