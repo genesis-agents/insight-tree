@@ -1,0 +1,351 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-26",
+ "scan_base_sha": "26476720ade82e72f96fadc237a2a68c8e910bed",
+ "base_sha": "79517eb49f08a73e8e4273e11c3d61b2268c9935",
+ "queries": [
+  {
+   "id": "q-open-power",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-26",
+   "to": "2026-12-26",
+   "query": "AI data center interconnect power bottleneck December 2026 official announcement",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "nvidia-10q"
+   ],
+   "notes": "开放入口由电力瓶颈切入，命中 NVIDIA 10-Q 线索（二手转述），追查 SEC 原文为后续 open 查询；TerraFlow 已在库。"
+  },
+  {
+   "id": "q-open-sec",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-26",
+   "to": "2026-12-26",
+   "query": "NVIDIA Form 10-Q December 9 2026 neocloud land power SEC filing; site:sec.gov NVIDIA 10-Q 2026 neoclouds land power shell guarantees",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   ],
+   "candidate_ids": [
+    "nvidia-10q"
+   ],
+   "notes": "打开 SEC EDGAR 原文定位 neocloud 延迟表述与担保表，核实后入库。"
+  },
+  {
+   "id": "q-industry-wireless",
+   "lane": "industry",
+   "group": "wireless",
+   "window_days": 30,
+   "from": "2026-11-26",
+   "to": "2026-12-26",
+   "query": "GSMA OR Ookla 5G standalone deployment report December 2026 site:gsma.com OR site:ookla.com",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/"
+   ],
+   "candidate_ids": [
+    "gsma-canada"
+   ],
+   "notes": "industry 按 radar 到期组 wireless（ookla.com/gsma.com 到期）轮转，命中 GSMA 加拿大报告并打开原文入库。"
+  },
+  {
+   "id": "q-science-optical",
+   "lane": "science",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-26",
+   "to": "2026-12-26",
+   "query": "arXiv December 2026 co-packaged optics OR silicon photonics interconnect measurement",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.31522"
+   ],
+   "candidate_ids": [
+    "microring"
+   ],
+   "notes": "命中硅微环调制器非线性动力学预印本，打开 arXiv 摘要核实后入库；Samsung CPO 仅二手报道未采用。"
+  },
+  {
+   "id": "q-historical-optical-wan",
+   "lane": "historical",
+   "group": "optical-wan",
+   "window_days": 90,
+   "from": "2026-09-27",
+   "to": "2026-12-26",
+   "query": "subsea cable OR coherent optical network deployment announcement October November 2026 North America operator",
+   "status": "completed",
+   "opened_urls": [
+    "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years"
+   ],
+   "candidate_ids": [
+    "geant"
+   ],
+   "notes": "historical 按 coverage 选 optical-wan 90 日桶，命中 GÉANT 2026-12-03 跨大西洋路由投运，打开官方页入库。"
+  },
+  {
+   "id": "q-indicator-hbm",
+   "lane": "industry",
+   "group": "compute",
+   "window_days": 90,
+   "from": "2026-09-27",
+   "to": "2026-12-26",
+   "query": "NVIDIA Blackwell B200 official specifications HBM 192 GB 8 TB/s NVLink 1.8 TB/s site:nvidia.com",
+   "status": "completed",
+   "opened_urls": [
+    "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+   ],
+   "candidate_ids": [
+    "nvidia-b300"
+   ],
+   "notes": "指标队列前 3 项（HBM 带宽/容量/scale-up 带宽）定向查官方规格，打开 NVIDIA 参考架构页，B300 三数值绑定指标入库。"
+  },
+  {
+   "id": "q-digest-evening",
+   "lane": "open",
+   "group": "optical-device",
+   "window_days": 7,
+   "from": "2026-12-19",
+   "to": "2026-12-26",
+   "query": "2026-12-26 晚报逐条分类：星钥光子硅光产线一手源核实；Rivus/Looped/CDLM/StreamFork/CrossCraft 去向判定",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html"
+   ],
+   "candidate_ids": [
+    "xingyao",
+    "rivus",
+    "looped",
+    "cdlm",
+    "streamfork",
+    "crosscraft"
+   ],
+   "notes": "晚报 6 条逐条判定：星钥光子打开江苏省政府官网入库（中国对比样本）；Rivus 已在库 duplicate；其余 4 条模型/智能体不入 rejected。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "nvidia-10q",
+   "title": "NVIDIA 10-Q 披露 neocloud 融资与土地电力挑战",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "event_date": "2026-12-09",
+   "event_key": "nvidia-form-10q-neocloud-guarantees-20261209",
+   "disposition": "published",
+   "reason": "SEC 原文核实后经 Issue #222 入库，PR #223 合入。",
+   "node_id": "e-96850bdc38071f0593c165dd",
+   "upload_issue": 222,
+   "merge_pr": 223,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "gsma-canada",
+   "title": "GSMA 加拿大 5G standalone 流量占比不足 9%",
+   "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+   "event_date": "2026-11-26",
+   "event_key": "gsma-canada-mobile-economy-5g-sa-traffic-20261126",
+   "disposition": "published",
+   "reason": "GSMA 官方页核实后经 Issue #222 入库，PR #223 合入。",
+   "node_id": "e-c8d2fc34491dcebd846ab9d4",
+   "upload_issue": 222,
+   "merge_pr": 223,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "microring",
+   "title": "硅微环调制器非线性动力学模型经实验验证",
+   "source_url": "https://arxiv.org/abs/2612.31522",
+   "event_date": "2026-12-18",
+   "event_key": "silicon-microring-nonlinear-dynamics-arxiv-2612-31522",
+   "disposition": "published",
+   "reason": "arXiv 摘要核实；首投 held_entity 后修正标签，经 Issue #225 入库，PR #226 合入。",
+   "node_id": "e-157741701ab0bf5f9200b144",
+   "upload_issue": 225,
+   "merge_pr": 226,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "geant",
+   "title": "GÉANT 两条跨大西洋路由投运，15 年 IRU 可扩至约 10 Tbps",
+   "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+   "event_date": "2026-12-03",
+   "event_key": "geant-transatlantic-spectrum-routes-iru-20261203",
+   "disposition": "published",
+   "reason": "GÉANT 官方页核实后经 Issue #222 入库，PR #223 合入。",
+   "node_id": "e-d6081968ec32a02da152d860",
+   "upload_issue": 222,
+   "merge_pr": 223,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "nvidia-b300",
+   "title": "NVIDIA HGX B300 参考架构规格（288GB HBM3e / 8 TB/s / NVLink 1800 GB/s）",
+   "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+   "event_date": "2026-11-17",
+   "event_key": "nvidia-hgx-b300-reference-architecture-specs-20261117",
+   "disposition": "published",
+   "reason": "官方规格页核实，三数值绑定指标队列前 3 项，经 Issue #222 入库，PR #223 合入。",
+   "node_id": "e-7855168a55f1f21911d4e73f",
+   "upload_issue": 222,
+   "merge_pr": 223,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "xingyao",
+   "title": "星钥光子 8 英寸硅光量产线苏州通线",
+   "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+   "event_date": "2026-12-26",
+   "event_key": "xingyao-8inch-silicon-photonics-line-suzhou-20261226",
+   "disposition": "published",
+   "reason": "晚报条目，江苏省政府官网核实后经 Issue #222 入库，PR #223 合入；中国对比样本。",
+   "node_id": "e-d9fd6d8f5ac14dd2851fe5d2",
+   "upload_issue": 222,
+   "merge_pr": 223,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "rivus",
+   "title": "Rivus 远端 CPU KV 缓存经 RDMA 提供",
+   "source_url": "https://arxiv.org/abs/2612.40458",
+   "event_date": "2026-12-24",
+   "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224",
+   "disposition": "duplicate",
+   "reason": "晚报条目已在库（e-fcba3834e3508050619769a9），跳过。",
+   "node_id": "e-fcba3834e3508050619769a9",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "looped",
+   "title": "Looped Weight-Space Programming",
+   "source_url": "https://arxiv.org/abs/2612.41432",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "晚报模型类条目，按范围模型不入树。",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "cdlm",
+   "title": "CDLM-Solver 连续扩散语言模型采样",
+   "source_url": "https://arxiv.org/abs/2612.41338",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "晚报模型类条目，按范围模型不入树。",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "streamfork",
+   "title": "StreamFork 流式视频推理",
+   "source_url": "https://arxiv.org/abs/2612.41453",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "晚报模型/应用类条目，按范围不入树。",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "crosscraft",
+   "title": "CrossCraft 跨组件组合攻击",
+   "source_url": "https://arxiv.org/abs/2612.41397",
+   "event_date": "2026-12-24",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "晚报智能体安全类条目，按范围智能体不入树；安全主干后续以基础设施类证据覆盖。",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "accelerator-hbm-bandwidth",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+   ],
+   "candidate_ids": [
+    "nvidia-b300"
+   ],
+   "note": "B300 SXM GPU 带宽 Up to 8 TB/s，官方规格绑定入库。"
+  },
+  {
+   "indicator": "accelerator-hbm-capacity",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+   ],
+   "candidate_ids": [
+    "nvidia-b300"
+   ],
+   "note": "B300 SXM 单 GPU 288GB HBM3e，官方规格绑定入库。"
+  },
+  {
+   "indicator": "accelerator-scaleup-bandwidth",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+   ],
+   "candidate_ids": [
+    "nvidia-b300"
+   ],
+   "note": "第五代 NVLink GPU-to-GPU 1800 GB/s（1.8 TB/s），官方规格绑定入库。"
+  },
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者关系首页，无加速器出货/部署数量原句；不以分析师估算填数。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA Newsroom 首页，最新发布无单个集群加速器数量原句。"
+  },
+  {
+   "indicator": "ai-compute-commitment-gw",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://openai.com/news/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 OpenAI News 首页，近期条目无 GW 规模承诺原句。"
+  }
+ ],
+ "limitations": "晚间班检索 7 次、打开原文 10 页（含指标队列滚动后补查 3 页与 TerraFlow 信源准入页）。证据新增 6（Issue #222/#225，PR #223/#226），实体新增 10（Issue #227/PR #228），关系新增 4（PR #229），信源准入 2（PR #230，含早间遗留 terraflowenergy.com），早间关系续跑 PR #221。早间班审计日志因原查询文本未留存未补写，避免伪造查询记录，待后续班次以真实日志覆盖。market 路与 expectation_checks 自 2026-12-28 起强制，本班未执行。未覆盖：wireless 到期域 ookla.com 未打开、compute 到期域多家未轮转，下一班继续。"
+}
