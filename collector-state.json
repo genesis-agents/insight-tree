@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 55,
+    "requests": 62,
     "cap": 171,
-    "cursor": "fireworks.ai"
+    "cursor": "furukawa.co.jp"
   },
   "day": {
     "date": "2026-12-27",
@@ -824,6 +824,32 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "firstnet.gov": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
       }
     },
     "slots": [
@@ -8076,5 +8102,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:26:51.077836Z"
+  "updated_at": "2026-12-27T22:27:34.990225Z"
 }
