@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "issue": 234,
+  "base_sha": "fb0009413bb1e9a472abc90f6d21f349033ab6b2",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-e9064eba74468bcc57e123d3",
+      "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-cc1ee7c9d1b6c261d4229015",
+      "event_key": "lightpath-columbus-chicago-longhaul-20260512",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "concept-88f572e23e085226",
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "entity mention must appear in evidence title, summary or tags"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-21547162b31307a3991e1f4c",
+      "event_key": "qwen4-35b-a3b-model-card-specs-20261207",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-d541cd30592eaed7e483cabd",
+          "title": "Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s",
+          "score": 0.376,
+          "title_similarity": 0.414,
+          "shared_entities": [
+            "product-bb2b6dba483447da"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "intel-gpu-d270-qwen4-inference-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "product-bb2b6dba483447da"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    }
+  ]
+}

@@ -16978,6 +16978,105 @@
       "entity_issues": []
     },
     {
+      "summary": "研究提出两种基于 Kolmogorov-Arnold 网络的无乘法非线性均衡算法，并在 112 Gb/s PAM4 C 波段无源光网络实验中演示可靠的低复杂度均衡。",
+      "title": "112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路",
+      "event_date": "2026-12-24",
+      "source_type": "原始论文预印本（arXiv eess.SP）",
+      "source_url": "https://arxiv.org/abs/2612.40822",
+      "checked_date": "2026-12-27",
+      "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
+      "parent": "o-transport",
+      "source_key": "url:https://arxiv.org/abs/2612.40822",
+      "id": "e-e9064eba74468bcc57e123d3",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "112 Gb/s PON",
+        "PAM4",
+        "Kolmogorov-Arnold network",
+        "nonlinear equalization"
+      ],
+      "related": [
+        "o-device",
+        "optical"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "PON 实验速率",
+          "value": "112 Gb/s",
+          "context": "PAM4 C 波段无源光网络实验，arXiv 预印本"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "kan",
+            "mention": "Kolmogorov-Arnold",
+            "verification": "标题与摘要明确算法基于 Kolmogorov-Arnold networks。",
+            "candidate": {
+              "name": "Kolmogorov-Arnold Network",
+              "type": "technology",
+              "aliases": [
+                "Kolmogorov-Arnold",
+                "KAN",
+                "Kolmogorov-Arnold networks"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pon",
+            "mention": "PON",
+            "verification": "标题与摘要明确实验对象为 112 Gb/s PAM4 PON。",
+            "candidate": {
+              "name": "Passive Optical Network",
+              "type": "technology",
+              "aliases": [
+                "PON",
+                "无源光网络"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "kan",
+            "predicate": "implements",
+            "object": "pon",
+            "statement": "基于 Kolmogorov-Arnold 网络的无乘法非线性均衡算法在 112 Gb/s PAM4 PON 实验中实现低复杂度均衡。",
+            "boundary": "限预印本实验链路，未证商用量产。",
+            "verification": "2026-12-27 打开 arXiv 摘要核对标题与实验句。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "摘要 propose 与 demonstrate 两句",
+              "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 234,
+        "base_sha": "fb0009413bb1e9a472abc90f6d21f349033ab6b2"
+      },
+      "path": "nodes/e-e9064eba74468bcc57e123d3.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-10-27",
       "checked_date": "2026-12-26",
       "parent": "w-spectrum",
@@ -25334,10 +25433,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 68,
+        "pending": 69,
         "closed": 34,
-        "entity_candidates": 59,
-        "relation_candidates": 57,
+        "entity_candidates": 61,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -27899,6 +27998,65 @@
           "no_relation_reason": "NPO/CPO 共用技术构件不是因果、通用必要条件或同义关系；2D VCSEL NPO 模块图片并未提供独立测试条件，暂不将其泛化为正式采用关系。"
         },
         {
+          "id": "e-e9064eba74468bcc57e123d3",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "kan",
+              "mention": "Kolmogorov-Arnold",
+              "verification": "标题与摘要明确算法基于 Kolmogorov-Arnold networks。",
+              "candidate": {
+                "name": "Kolmogorov-Arnold Network",
+                "type": "technology",
+                "aliases": [
+                  "Kolmogorov-Arnold",
+                  "KAN",
+                  "Kolmogorov-Arnold networks"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "pon",
+              "mention": "PON",
+              "verification": "标题与摘要明确实验对象为 112 Gb/s PAM4 PON。",
+              "candidate": {
+                "name": "Passive Optical Network",
+                "type": "technology",
+                "aliases": [
+                  "PON",
+                  "无源光网络"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "kan",
+              "predicate": "implements",
+              "object": "pon",
+              "statement": "基于 Kolmogorov-Arnold 网络的无乘法非线性均衡算法在 112 Gb/s PAM4 PON 实验中实现低复杂度均衡。",
+              "boundary": "限预印本实验链路，未证商用量产。",
+              "verification": "2026-12-27 打开 arXiv 摘要核对标题与实验句。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "摘要 propose 与 demonstrate 两句",
+                "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-e9236de18ed25c5e5b7946b1",
           "state": "pending",
           "entities": [
@@ -28219,7 +28377,8 @@
         "e-9435a4fd45d1b8afd6a14acf",
         "e-ac93d383b606cb804ac35eae",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-e9064eba74468bcc57e123d3"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -28272,7 +28431,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 125,
+      "verified_evidence": 126,
       "evidence_with_relations": 44,
       "entities_with_relations": 95,
       "trends_with_related_evidence_pending_review": 35,
@@ -31303,6 +31462,18 @@
           "parent": "w-arch"
         },
         {
+          "id": "evt-d321fea78acefd956f266991ed5db4ba",
+          "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
+          "evidence_id": "e-e9064eba74468bcc57e123d3",
+          "title": "112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.40822",
+          "source_type": "原始论文预印本（arXiv eess.SP）",
+          "checked_date": "2026-12-27",
+          "parent": "o-transport"
+        },
+        {
           "id": "evt-d536b02d41854a88f5cef9caadd66034",
           "event_key": "ciena-fy2026-q4-results-20261210",
           "evidence_id": "e-e32808120d4db0d372a5feaa",
@@ -33671,6 +33842,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3405a478fcfe8bef715fe9d619e9eb2f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e9064eba74468bcc57e123d3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
@@ -34844,15 +35023,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 125,
+        "events": 126,
         "active_assertion_anchors": 77,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 67,
-        "tasks": 146,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "b567e922eaa22a89669993c9b2b1ea4f7d73fe771e133249932a5a43487ced7d"
+      "snapshot": "c8f212164a6af40aa72a8277548904d7d0acd4dda83e9ead25fd03dcdfc3aaaf"
     }
   },
   "trends": {
@@ -35951,6 +36130,33 @@
           "e-8bff4427c697046b8f0d201b",
           "e-592b203ed43f7f2011bb1f6f",
           "e-1c1705d32c94bf85bdbec373"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "o-transport",
+        "title": "高速光传输与相干系统",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-2ab6d53e717a0e0d"
+        ],
+        "first": "2026-03-16",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-42ad5697a6e501960ecf7d7a",
+          "e-e32808120d4db0d372a5feaa",
+          "e-e9064eba74468bcc57e123d3"
         ],
         "covered_by": [],
         "state": "待命题化",
