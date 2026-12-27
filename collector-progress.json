@@ -2,7 +2,73 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
+  "lease": {
+    "owner": "gh-52180496792-1",
+    "slot": "16:00",
+    "started_at": "2026-12-27T22:22:04.622535Z",
+    "selected": [
+      "cummins.com",
+      "cyrusone.com",
+      "d-matrix.ai",
+      "darpa.mil",
+      "databricks.com",
+      "deepspeed.ai",
+      "dell.com",
+      "delloro.com",
+      "deltaww.com",
+      "digitalocean.com",
+      "digitalrealty.com",
+      "dish.com",
+      "eaton.com",
+      "echostar.com",
+      "ecoc2026.org",
+      "eia.gov",
+      "energy.gov",
+      "epoch.ai",
+      "epri.com",
+      "equinix.com",
+      "ercot.com",
+      "ericsson.com",
+      "etched.com",
+      "ethernetalliance.org",
+      "everstream.net",
+      "exfo.com",
+      "f5.com",
+      "fcc.gov",
+      "fiberlight.com",
+      "fireworks.ai",
+      "firstnet.gov",
+      "flexential.com",
+      "fortinet.com",
+      "fujikura.co.jp",
+      "furukawa.co.jp",
+      "gatech.edu",
+      "gcore.com",
+      "gevernova.com",
+      "github.com",
+      "google.com",
+      "groq.com",
+      "gsma.com",
+      "gtt.net",
+      "hai.stanford.edu",
+      "hamamatsu.com",
+      "hitachienergy.com",
+      "hotchips.org",
+      "hotwirecommunications.com",
+      "hpca-conf.org",
+      "hpe.com",
+      "huawei.com",
+      "huggingface.co",
+      "ibm.com",
+      "iea.org",
+      "ieee.org",
+      "ietf.org",
+      "illinois.edu"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "cummins.com"
+  },
   "day": {
     "date": "2026-12-27",
     "targets": [
@@ -590,9 +656,10 @@
       }
     },
     "slots": [
-      "10:00"
+      "10:00",
+      "16:00"
     ],
-    "reserved": 171
+    "reserved": 342
   },
   "rounds": [
     {
@@ -661,5 +728,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:33:29.939174Z"
+  "updated_at": "2026-12-27T22:22:04.622559Z"
 }
