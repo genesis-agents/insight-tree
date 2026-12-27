@@ -14506,6 +14506,137 @@
       "entity_issues": []
     },
     {
+      "summary": "Lightpath 宣布获得锚定订单，建设 Columbus 至 Chicago 约 392 路由英里长途光纤，其中 327 英里为新建全地下多管道网络，跨三州并依托八座 LightCube 数据中心；这是其首条自建长途路由，分期交付、2028 年底端到端完工。该走廊服务数据中心互联（DCI）与暗纤（dark fiber）需求。",
+      "event_date": "2026-05-12",
+      "checked_date": "2026-12-27",
+      "parent": "o-dci-longhaul",
+      "source_type": "厂商官方新闻稿（Lightpath）",
+      "event_key": "lightpath-columbus-chicago-longhaul-20260512",
+      "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+      "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+      "source_key": "url:https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit",
+      "id": "e-cc1ee7c9d1b6c261d4229015",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lightpath",
+        "long-haul fiber",
+        "Columbus Chicago",
+        "dark fiber",
+        "LightCube"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [
+        "concept-88f572e23e085226",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "长途路由规模",
+          "value": "约 392 路由英里",
+          "context": "其中 327 英里新建全地下多管道，2028 年底完工目标；厂商公告"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lightpath",
+            "mention": "Lightpath",
+            "verification": "页面为 Lightpath 官方新闻稿，建设主体明确。",
+            "candidate": {
+              "name": "Lightpath",
+              "type": "organization",
+              "aliases": [
+                "Lightpath",
+                "Lightpath Fiber"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "lightcube",
+            "mention": "LightCube",
+            "verification": "原文明确八座 LightCube 数据中心提供托管、电力、放大与互联。",
+            "candidate": {
+              "name": "LightCube",
+              "type": "product",
+              "aliases": [
+                "LightCube",
+                "LightCube Data Centers"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "darkfiber",
+            "mention": "dark fiber",
+            "verification": "摘要明确该走廊提供暗纤服务，即已登记 Dark Fiber 概念。",
+            "canonical_id": "concept-88f572e23e085226"
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "verification": "摘要明确该走廊服务数据中心互联，即已登记 DCI 概念。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "lightpath",
+            "predicate": "develops",
+            "object": "lightcube",
+            "statement": "Lightpath 建设 Columbus–Chicago 长途路由并沿线新建七座 LightCube 数据中心。",
+            "boundary": "限 2026-05-12 公告的建设范围与 2028 年目标。",
+            "verification": "2026-12-27 打开 Lightpath 官方页核对建设与 LightCube 句。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "正文首段与 LightCube 段",
+              "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心的建设主体，属于直接开发，故用 develops 而非共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 238,
+        "base_sha": "01fba9601adb777956f3a6c47f3f4c8166a5b794"
+      },
+      "path": "nodes/e-cc1ee7c9d1b6c261d4229015.md",
+      "resolved_entities": [
+        {
+          "id": "concept-88f572e23e085226",
+          "name": "Dark Fiber",
+          "type": "concept",
+          "matched_aliases": [
+            "Dark Fiber"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "数据中心互联",
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "w-spectrum",
       "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
       "event_key": "fcc-da-26-1078-spacex-d2d-constellation-20261006",
@@ -25530,10 +25661,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 35,
-        "entity_candidates": 61,
-        "relation_candidates": 58,
+        "entity_candidates": 63,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -27712,6 +27843,64 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-cc1ee7c9d1b6c261d4229015",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lightpath",
+              "mention": "Lightpath",
+              "verification": "页面为 Lightpath 官方新闻稿，建设主体明确。",
+              "candidate": {
+                "name": "Lightpath",
+                "type": "organization",
+                "aliases": [
+                  "Lightpath",
+                  "Lightpath Fiber"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "lightcube",
+              "mention": "LightCube",
+              "verification": "原文明确八座 LightCube 数据中心提供托管、电力、放大与互联。",
+              "candidate": {
+                "name": "LightCube",
+                "type": "product",
+                "aliases": [
+                  "LightCube",
+                  "LightCube Data Centers"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "lightpath",
+              "predicate": "develops",
+              "object": "lightcube",
+              "statement": "Lightpath 建设 Columbus–Chicago 长途路由并沿线新建七座 LightCube 数据中心。",
+              "boundary": "限 2026-05-12 公告的建设范围与 2028 年目标。",
+              "verification": "2026-12-27 打开 Lightpath 官方页核对建设与 LightCube 句。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "正文首段与 LightCube 段",
+                "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心的建设主体，属于直接开发，故用 develops 而非共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-cce08ead73a5c8ed2839002b",
           "state": "pending",
           "entities": [
@@ -28536,7 +28725,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 127,
+      "verified_evidence": 128,
       "evidence_with_relations": 44,
       "entities_with_relations": 95,
       "trends_with_related_evidence_pending_review": 35,
@@ -29036,6 +29225,104 @@
         "state": "review_existing"
       },
       {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 9,
+        "candidate_evidence": [
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-e32808120d4db0d372a5feaa",
+            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d6081968ec32a02da152d860",
+            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+            "source_type": "机构官方发布（GÉANT CONNECT）",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-cc1ee7c9d1b6c261d4229015",
+            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+            "source_type": "厂商官方新闻稿（Lightpath）",
+            "event_date": "2026-05-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "related_verified_events": 9,
@@ -29128,94 +29415,6 @@
             "event_date": "2024-12",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 8,
-        "candidate_evidence": [
-          {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-e32808120d4db0d372a5feaa",
-            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
-            "source_type": "SEC 8-K 附件（财报新闻稿）",
-            "event_date": "2026-12-10",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-9435a4fd45d1b8afd6a14acf",
-            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
-            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
-            "source_type": "标准组织官方标准页",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-362826c558e046ae7a7c5388",
-            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
-            "source_type": "公司新闻稿（GlobeNewswire 分发）",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d6081968ec32a02da152d860",
-            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
-            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
-            "source_type": "机构官方发布（GÉANT CONNECT）",
-            "event_date": "2026-12-03",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-42ad5697a6e501960ecf7d7a",
-            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
-            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-16",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -30242,6 +30441,34 @@
         "state": "review_existing"
       },
       {
+        "id": "o-dci-longhaul",
+        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-eb369291255846a7f4ca1681",
+            "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场",
+            "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-17",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-cc1ee7c9d1b6c261d4229015",
+            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+            "source_type": "厂商官方新闻稿（Lightpath）",
+            "event_date": "2026-05-12",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "o-dci-mofn",
         "title": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
         "related_verified_events": 2,
@@ -30310,24 +30537,6 @@
             "event_date": "2026-06-17",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci-longhaul",
-        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-eb369291255846a7f4ca1681",
-            "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场",
-            "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-17",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -31817,6 +32026,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-26",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-e8e616084f66fcd11fe0911eca4da456",
+          "event_key": "lightpath-columbus-chicago-longhaul-20260512",
+          "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
+          "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+          "event_date": "2026-05-12",
+          "date_precision": "day",
+          "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+          "source_type": "厂商官方新闻稿（Lightpath）",
+          "checked_date": "2026-12-27",
+          "parent": "o-dci-longhaul"
         },
         {
           "id": "evt-ea2c9ad3e3ea3f449f272e35bc8bf6c4",
@@ -33887,6 +34108,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-09adc0151b774b3d58b0a40d8a904319",
+          "kind": "semantic_enrichment",
+          "target_id": "e-cc1ee7c9d1b6c261d4229015",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -34676,7 +34905,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-eb369291255846a7f4ca1681"
+            "e-eb369291255846a7f4ca1681",
+            "e-cc1ee7c9d1b6c261d4229015"
           ]
         },
         {
@@ -34703,6 +34933,7 @@
             "e-d6081968ec32a02da152d860",
             "e-3fca8079600546da742aff41",
             "e-abcb0b2df097f7d13c7d4444",
+            "e-cc1ee7c9d1b6c261d4229015",
             "e-42ad5697a6e501960ecf7d7a"
           ]
         },
@@ -35140,15 +35371,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 127,
+        "events": 128,
         "active_assertion_anchors": 77,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 67,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "6ba465f2fbc84c9aa853a07a270f60295f0938ea515069990e76fde72dad2a4e"
+      "snapshot": "dd81319eaf3187a490d6796c1caae96135eb0c6e051ae5572cfc9a413214ecd9"
     }
   },
   "trends": {
@@ -35404,13 +35635,14 @@
           "basis": "维护者于 2026-12-25 明确批准本批候选命题（7 项）并授权合入；批准记录由维护者授权的 Agent 写入。"
         },
         "evidence_ids": [
+          "e-cc1ee7c9d1b6c261d4229015",
           "e-eb369291255846a7f4ca1681"
         ],
-        "publishers": 1,
+        "publishers": 2,
         "last_signal": "2026-12-17",
         "quarters": [
           0,
-          0,
+          1,
           0,
           1
         ],
@@ -36465,7 +36697,7 @@
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "signals": 8
+        "signals": 9
       },
       {
         "id": "o-dmb",
