@@ -1,147 +1,16 @@
 {
   "version": 1,
   "issue": 222,
-  "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd",
+  "base_sha": "a941c58793ee41f7158f78b20202c1120bc1d805",
   "agent": "star-digest",
-  "accepted_count": 5,
+  "accepted_count": 1,
   "results": [
     {
       "record": 0,
-      "candidate_id": "e-c8d2fc34491dcebd846ab9d4",
-      "event_key": "gsma-canada-mobile-economy-5g-sa-traffic-20261126",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 2,
-        "new_entity_candidates": 2,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 1,
-      "candidate_id": "e-d6081968ec32a02da152d860",
-      "event_key": "geant-transatlantic-spectrum-routes-iru-20261203",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [
-        "org-2ab6d53e717a0e0d",
-        "org-8533f7b52fecc8de",
-        "tech-dci"
-      ],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 5,
-        "new_entity_candidates": 2,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 2,
       "candidate_id": "e-157741701ab0bf5f9200b144",
       "event_key": "silicon-microring-nonlinear-dynamics-arxiv-2612-31522",
       "identity_matches": [],
       "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [
-        {
-          "id": "tech-silicon-photonics",
-          "reason": "submitted entity hint not independently resolved from context"
-        }
-      ],
-      "decision": "held_entity",
-      "reason": "unresolved entity alias or unknown canonical ID"
-    },
-    {
-      "record": 3,
-      "candidate_id": "e-7855168a55f1f21911d4e73f",
-      "event_key": "nvidia-hgx-b300-reference-architecture-specs-20261117",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [
-        "org-nvidia",
-        "tech-ac43aeebbc1e0d62"
-      ],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 4,
-        "new_entity_candidates": 2,
-        "relations": 1,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 4,
-      "candidate_id": "e-96850bdc38071f0593c165dd",
-      "event_key": "nvidia-form-10q-neocloud-guarantees-20261209",
-      "identity_matches": [],
-      "semantic_candidates": [
-        {
-          "id": "e-d5b9e54d3c9425e663c0f9de",
-          "title": "NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%",
-          "score": 0.386,
-          "title_similarity": 0.242,
-          "shared_entities": [
-            "org-nvidia"
-          ],
-          "same_parent": false,
-          "same_date": false,
-          "event_key": "nvidia-fy2027-q3-results-20261117"
-        }
-      ],
-      "resolved_entities": [
-        "org-nvidia"
-      ],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 3,
-        "new_entity_candidates": 2,
-        "relations": 0,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 5,
-      "candidate_id": "e-d9fd6d8f5ac14dd2851fe5d2",
-      "event_key": "xingyao-8inch-silicon-photonics-line-suzhou-20261226",
-      "identity_matches": [],
-      "semantic_candidates": [
-        {
-          "id": "e-o-cpo-nvidia-20250318",
-          "title": "NVIDIA 公布硅光 CPO 网络交换机",
-          "score": 0.423,
-          "title_similarity": 0.424,
-          "shared_entities": [
-            "tech-silicon-photonics"
-          ],
-          "same_parent": false,
-          "same_date": false,
-          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
-        },
-        {
-          "id": "e-362826c558e046ae7a7c5388",
-          "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-          "score": 0.391,
-          "title_similarity": 0.373,
-          "shared_entities": [
-            "tech-silicon-photonics"
-          ],
-          "same_parent": false,
-          "same_date": false,
-          "event_key": "ipronics-one-oasis-networks-portugal-deployment-202611"
-        }
-      ],
       "resolved_entities": [
         "tech-silicon-photonics"
       ],
@@ -149,7 +18,7 @@
       "ontology_review": {
         "entities": 2,
         "new_entity_candidates": 1,
-        "relations": 1,
+        "relations": 0,
         "trend_candidates": 0
       },
       "decision": "accepted_candidate",
