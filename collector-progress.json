@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 70,
+    "requests": 82,
     "cap": 171,
-    "cursor": "micron.com"
+    "cursor": "mks.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -1134,6 +1134,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "microsoft.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "mistral.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "mit.edu": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "mitsubishielectric.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "mks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1184,5 +1211,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:59:43.947902Z"
+  "updated_at": "2026-12-27T01:00:46.003735Z"
 }
