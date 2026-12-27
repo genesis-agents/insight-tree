@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 105,
+    "requests": 118,
     "cap": 171,
-    "cursor": "ntia.gov"
+    "cursor": "ookla.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -1217,6 +1217,34 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "nvidia.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "o-ran.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "ofcconference.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "oiforum.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "ookla.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1267,5 +1295,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T01:02:43.543858Z"
+  "updated_at": "2026-12-27T01:03:57.821448Z"
 }
