@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 118,
+    "requests": 129,
     "cap": 171,
-    "cursor": "ookla.com"
+    "cursor": "openrouter.ai"
   },
   "day": {
     "date": "2026-12-26",
@@ -1245,6 +1245,36 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "openai.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "opencompute.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "openlightphotonics.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "opennetworking.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "openrouter.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1295,5 +1325,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T01:03:57.821448Z"
+  "updated_at": "2026-12-27T01:04:55.515614Z"
 }
