@@ -5029,6 +5029,103 @@
       "entity_issues": []
     },
     {
+      "source_type": "原始论文预印本（arXiv cs.NI）",
+      "checked_date": "2026-12-27",
+      "event_date": "2026-12-24",
+      "summary": "研究者构建硬件在环无线数字孪生 RFDiorama，以 FPGA 对上下行信号卷积时变信道冲激响应，在不修改基站与终端软件下回放射线追踪信道；信道更新间隔由 100 毫秒缩至 200 微秒。东京涩谷十字路口公交遮挡场景在 FR1/FR2、100 MHz 真实链路上各配置重复 10 次。",
+      "parent": "w-test",
+      "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒",
+      "source_url": "https://arxiv.org/abs/2612.41162",
+      "event_key": "rfdiorama-fpga-5g-digital-twin-20261224",
+      "source_key": "url:https://arxiv.org/abs/2612.41162",
+      "id": "e-1b1f35eb141e39157d9a7a5a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "RFDiorama",
+        "wireless digital twin",
+        "FPGA channel emulation",
+        "5G FR2"
+      ],
+      "related": [
+        "w-discovery",
+        "wireless"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "信道冲激响应更新间隔",
+          "value": "200 微秒",
+          "context": "FPGA 实现，由 100 毫秒缩短；arXiv 预印本实验"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "rfdiorama",
+            "mention": "RFDiorama",
+            "verification": "摘要明确 RFDiorama 为外部 FPGA 信道仿真器名称。",
+            "candidate": {
+              "name": "RFDiorama",
+              "type": "product",
+              "aliases": [
+                "RFDiorama channel emulator"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "fpga",
+            "mention": "FPGA",
+            "verification": "摘要展开 FPGA 全称并说明其卷积时变信道冲激响应的作用。",
+            "candidate": {
+              "name": "FPGA",
+              "type": "technology",
+              "aliases": [
+                "field-programmable gate array",
+                "现场可编程门阵列"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "rfdiorama",
+            "predicate": "uses",
+            "object": "fpga",
+            "statement": "RFDiorama 使用 FPGA 对上下行信号卷积时变信道冲激响应，实现 200 微秒更新间隔。",
+            "boundary": "限该预印本硬件在环实验配置。",
+            "verification": "2026-12-27 打开 arXiv 摘要核对原文机制句。",
+            "semantics": {
+              "subject_role": "product",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "摘要 RFDiorama 与 FPGA 卷积句",
+              "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 232,
+        "base_sha": "edd4f4711926119718d92a376f72b504b3458c9f"
+      },
+      "path": "nodes/e-1b1f35eb141e39157d9a7a5a.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "parent": "n-scaleup-eth",
       "title": "Marvell 称专用 UALink 交换芯片已无市场：头部客户转向以太网纵向扩展，UAL 团队并入以太网",
       "event_key": "marvell-ualink-switch-exit-q3fy27-20261201",
@@ -12928,6 +13025,102 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿（Vistra）",
+      "checked_date": "2026-12-27",
+      "event_date": "2026-12-02",
+      "summary": "Vistra、Diamondback Energy 与 Helix Digital Infrastructure 组建合资，为得州 Midland 附近 Bryant Ranch 数据中心园区提供多技术 bridge-to-grid 电力；未具名前沿 AI 实验室已签一期确定性电力协议与 15 年购电协议。一期 486 MW 目标 2027 年四季度商运、2028 年二季度爬坡，最高 800 MW 并网最早 2029 年。",
+      "parent": "ai-modular-power-cooling",
+      "title": "Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年",
+      "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+      "event_key": "vistra-diamondback-helix-bryant-ranch-486mw-20261202",
+      "source_key": "url:https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+      "id": "e-ac93d383b606cb804ac35eae",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Vistra",
+        "bridge-to-grid",
+        "Bryant Ranch",
+        "ERCOT",
+        "AI data center power"
+      ],
+      "related": [
+        "ai-facility-energy"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "一期电力方案规模",
+          "value": "486 MW",
+          "context": "模块化燃气加储能，目标 2027 年四季度商运；厂商公告"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vistra",
+            "mention": "Vistra",
+            "verification": "页面为 Vistra 官方新闻稿，Vistra 为合资方与电力方案开发运营方。",
+            "candidate": {
+              "name": "Vistra",
+              "type": "organization",
+              "aliases": [
+                "Vistra Corp"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "bridge",
+            "mention": "bridge-to-grid",
+            "verification": "原文明确 bridge-to-grid 为该合资的多技术电力方案。",
+            "candidate": {
+              "name": "Bridge-to-Grid Power Solution",
+              "type": "technology",
+              "aliases": [
+                "bridge-to-grid"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "vistra",
+            "predicate": "develops",
+            "object": "bridge",
+            "statement": "Vistra 与 Helix 等组建合资开发 Bryant Ranch 桥接电网电力方案，Vistra 负责开发运营。",
+            "boundary": "限 2026-12-02 公告的一期方案与目标时点。",
+            "verification": "2026-12-27 打开 Vistra 官方页核对合资与分工句。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "technical_mechanism",
+              "mode": "development",
+              "source_locator": "正文合资与 15 年 PPA 段",
+              "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 232,
+        "base_sha": "edd4f4711926119718d92a376f72b504b3458c9f"
+      },
+      "path": "nodes/e-ac93d383b606cb804ac35eae.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -25141,10 +25334,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 66,
+        "pending": 68,
         "closed": 34,
-        "entity_candidates": 55,
-        "relation_candidates": 55,
+        "entity_candidates": 59,
+        "relation_candidates": 57,
         "trend_candidates": 4
       },
       "items": [
@@ -25405,6 +25598,63 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-1b1f35eb141e39157d9a7a5a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "rfdiorama",
+              "mention": "RFDiorama",
+              "verification": "摘要明确 RFDiorama 为外部 FPGA 信道仿真器名称。",
+              "candidate": {
+                "name": "RFDiorama",
+                "type": "product",
+                "aliases": [
+                  "RFDiorama channel emulator"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "fpga",
+              "mention": "FPGA",
+              "verification": "摘要展开 FPGA 全称并说明其卷积时变信道冲激响应的作用。",
+              "candidate": {
+                "name": "FPGA",
+                "type": "technology",
+                "aliases": [
+                  "field-programmable gate array",
+                  "现场可编程门阵列"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "rfdiorama",
+              "predicate": "uses",
+              "object": "fpga",
+              "statement": "RFDiorama 使用 FPGA 对上下行信号卷积时变信道冲激响应，实现 200 微秒更新间隔。",
+              "boundary": "限该预印本硬件在环实验配置。",
+              "verification": "2026-12-27 打开 arXiv 摘要核对原文机制句。",
+              "semantics": {
+                "subject_role": "product",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "摘要 RFDiorama 与 FPGA 卷积句",
+                "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -26974,6 +27224,62 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-ac93d383b606cb804ac35eae",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "vistra",
+              "mention": "Vistra",
+              "verification": "页面为 Vistra 官方新闻稿，Vistra 为合资方与电力方案开发运营方。",
+              "candidate": {
+                "name": "Vistra",
+                "type": "organization",
+                "aliases": [
+                  "Vistra Corp"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "bridge",
+              "mention": "bridge-to-grid",
+              "verification": "原文明确 bridge-to-grid 为该合资的多技术电力方案。",
+              "candidate": {
+                "name": "Bridge-to-Grid Power Solution",
+                "type": "technology",
+                "aliases": [
+                  "bridge-to-grid"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "vistra",
+              "predicate": "develops",
+              "object": "bridge",
+              "statement": "Vistra 与 Helix 等组建合资开发 Bryant Ranch 桥接电网电力方案，Vistra 负责开发运营。",
+              "boundary": "限 2026-12-02 公告的一期方案与目标时点。",
+              "verification": "2026-12-27 打开 Vistra 官方页核对合资与分工句。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "technical_mechanism",
+                "mode": "development",
+                "source_locator": "正文合资与 15 年 PPA 段",
+                "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-acde3a753a27125fd5da21cc",
           "state": "pending",
           "entities": [],
@@ -27901,6 +28207,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
+        "e-1b1f35eb141e39157d9a7a5a",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
@@ -27910,6 +28217,7 @@
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
+        "e-ac93d383b606cb804ac35eae",
         "e-b91cdd64878bf7f0f5f8a5fe",
         "e-c2eabddef42b1a401de8bc44"
       ],
@@ -27964,7 +28272,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 123,
+      "verified_evidence": 125,
       "evidence_with_relations": 44,
       "entities_with_relations": 95,
       "trends_with_related_evidence_pending_review": 35,
@@ -29242,6 +29550,64 @@
         "state": "review_existing"
       },
       {
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-1b1f35eb141e39157d9a7a5a",
+            "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒",
+            "source_url": "https://arxiv.org/abs/2612.41162",
+            "source_type": "原始论文预印本（arXiv cs.NI）",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "source_type": "原始学术预印本",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-autonomy",
         "title": "自治网络与网络智能体",
         "related_verified_events": 4,
@@ -29380,54 +29746,6 @@
             "event_date": "2026-04-22",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-test",
-        "title": "无线自主测试床与数字孪生",
-        "related_verified_events": 4,
-        "candidate_evidence": [
-          {
-            "id": "e-8d92b7118b3ae223af5f8ab6",
-            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
-            "source_url": "https://arxiv.org/abs/2612.38957",
-            "source_type": "原始学术预印本",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -30239,6 +30557,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-26",
           "parent": "n-kvdn"
+        },
+        {
+          "id": "evt-43a67f55fbdb2f79e21de76010478113",
+          "event_key": "rfdiorama-fpga-5g-digital-twin-20261224",
+          "evidence_id": "e-1b1f35eb141e39157d9a7a5a",
+          "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒",
+          "event_date": "2026-12-24",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.41162",
+          "source_type": "原始论文预印本（arXiv cs.NI）",
+          "checked_date": "2026-12-27",
+          "parent": "w-test"
         },
         {
           "id": "evt-44df6282d5d5ae8f533709f1629d95da",
@@ -31175,6 +31505,18 @@
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-25",
           "parent": "ai-operator-compiler"
+        },
+        {
+          "id": "evt-e6fa6d7726bdaa11908e867e43f7bbcd",
+          "event_key": "vistra-diamondback-helix-bryant-ranch-486mw-20261202",
+          "evidence_id": "e-ac93d383b606cb804ac35eae",
+          "title": "Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年",
+          "event_date": "2026-12-02",
+          "date_precision": "day",
+          "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+          "source_type": "厂商官方新闻稿（Vistra）",
+          "checked_date": "2026-12-27",
+          "parent": "ai-modular-power-cooling"
         },
         {
           "id": "evt-e784c11bffc05f3a9c76b63b67e4fa4a",
@@ -33337,6 +33679,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-360da8ac7940dfcd314cb7d34cd382ef",
+          "kind": "semantic_enrichment",
+          "target_id": "e-1b1f35eb141e39157d9a7a5a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-3a963a7499591d9b145a6846fbd45b8b",
           "kind": "semantic_enrichment",
           "target_id": "e-abcb0b2df097f7d13c7d4444",
@@ -33705,6 +34055,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-f6cc0612d9fb9b1361f85c617edd786a",
+          "kind": "semantic_enrichment",
+          "target_id": "e-ac93d383b606cb804ac35eae",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f79fe1197fc5a0f76013aee1b59e56cf",
           "kind": "semantic_enrichment",
           "target_id": "e-8f518bb6e4183958096d6c86",
@@ -33935,6 +34293,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-1b1f35eb141e39157d9a7a5a",
             "e-8d92b7118b3ae223af5f8ab6",
             "e-f99137abcc898b894d4d0e46",
             "e-3b766ca0beec4ed8ae84bbac",
@@ -34485,15 +34844,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 123,
+        "events": 125,
         "active_assertion_anchors": 77,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 67,
-        "tasks": 144,
+        "tasks": 146,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "86645674c1df22c5eca4e6aa8f74c696b99dcbcf353c8a13336d9e0ac14d5a17"
+      "snapshot": "b567e922eaa22a89669993c9b2b1ea4f7d73fe771e133249932a5a43487ced7d"
     }
   },
   "trends": {
@@ -35338,6 +35697,39 @@
       },
       {
         "kind": "node",
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "signals": 3,
+        "publishers": 2,
+        "organizations": [
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-40926e0fbe1c243a",
+          "org-71a87c3cd36db8d4",
+          "org-8603ab963c25b075",
+          "org-d38b790cc3c17a71",
+          "org-f655bfb4d254cdfb",
+          "org-nvidia"
+        ],
+        "first": "2026-05-20",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-3b766ca0beec4ed8ae84bbac",
+          "e-1b1f35eb141e39157d9a7a5a"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "n-kvdn",
         "title": "KVDN 与推理状态网络",
         "signals": 4,
@@ -35473,6 +35865,34 @@
           "e-cce08ead73a5c8ed2839002b",
           "e-e9236de18ed25c5e5b7946b1",
           "e-f99137abcc898b894d4d0e46"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "ai-modular-power-cooling",
+        "title": "模块化供电与液冷",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-01261264ca5dcdf6",
+          "org-28236bb68000cb95",
+          "org-nvidia"
+        ],
+        "first": "2026-03-16",
+        "last": "2026-12-08",
+        "quarters": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-57e1be1d2632667eb37ac04b",
+          "e-ac93d383b606cb804ac35eae",
+          "e-175f8ca8a40ec601746d2909"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -35801,7 +36221,7 @@
       {
         "id": "w-test",
         "title": "无线自主测试床与数字孪生",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "w-token",

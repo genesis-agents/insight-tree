@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "issue": 232,
+  "base_sha": "edd4f4711926119718d92a376f72b504b3458c9f",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-1b1f35eb141e39157d9a7a5a",
+      "event_key": "rfdiorama-fpga-5g-digital-twin-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e9064eba74468bcc57e123d3",
+      "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "duplicate entity candidate or mention not a candidate alias"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-ac93d383b606cb804ac35eae",
+      "event_key": "vistra-diamondback-helix-bryant-ranch-486mw-20261202",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-cc1ee7c9d1b6c261d4229015",
+      "event_key": "lightpath-columbus-chicago-longhaul-20260512",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "concept-88f572e23e085226",
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "entity mention must appear in evidence title, summary or tags"
+    },
+    {
+      "record": 4,
+      "decision": "rejected",
+      "reason": "metric 开放权重模型上下文长度: number 1048.58 not stated in metric \"1,048,576 token\""
+    }
+  ]
+}
