@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-27T16:00",
+    "owner": "scheduled-discovery-20261227-1600",
+    "role": "discovery",
+    "started_at": "2026-12-27T21:05:15Z",
+    "deadline": "2026-12-27T21:15:15Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-1f30bcf46c3817668d3242e1527ddbd3dc321d45:source-checked-2026-12-26:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-check-intake;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables;synthesis:week-2026-12-27-main:reconcile-12-29"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -39,11 +48,12 @@
       ]
     },
     "2026-12-27": {
-      "reserved": 60,
+      "reserved": 80,
       "slots": [
         "2026-12-27T07:00",
         "2026-12-27T10:00",
-        "2026-12-27T13:00"
+        "2026-12-27T13:00",
+        "2026-12-27T16:00"
       ]
     }
   },
@@ -51,7 +61,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-27T18:02:24Z",
+  "updated_at": "2026-12-27T21:05:15Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
