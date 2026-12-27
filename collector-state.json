@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "cummins.com"
+    "cursor": "databricks.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -651,6 +651,35 @@
       "crusoe.ai": {
         "status": "unchanged",
         "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cummins.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "d-matrix.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "databricks.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -3364,9 +3393,9 @@
       "route_url": "https://www.darpa.mil/",
       "preferred_url": "https://www.darpa.mil/",
       "route_kind": "page",
-      "digest": "c9d3dea4e957baebedbb1c5988aa377f043925c8dfff8588799c2814837a775a",
-      "etag": "\"660481920533e0349fe02e6b0cc6b25a\"",
-      "modified": "Sat, 26 Dec 2026 09:04:06 GMT",
+      "digest": "5d895b7a7e1d1aea6ac486cf965709a926077d273d2b68a6aaa8d40817efba84",
+      "etag": "\"aed1682763b69c1142ba7c79144fb7ce\"",
+      "modified": "Sun, 27 Dec 2026 09:04:08 GMT",
       "seen": [
         "399c83325a525c56d69f7e63e9c345eec43edfd071915f792ee0f4c52ea3f6a2",
         "8110d1e0d57e8128a569489e3343dba4ff68de806e29b0bc0419bfd9eb60c2da",
@@ -3428,7 +3457,7 @@
       "route_kind": "page",
       "digest": "45274923b147604aa8fa6e3f6f79786853a68195e3fc80cfcbd466005da64c1b",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 14:43:06 GMT",
+      "modified": "Fri, 25 Dec 2026 14:43:05 GMT",
       "seen": [
         "ea77fa8ee502d2c05571d8a911b50134e37580d41233af723e23fb1d5a93d7d4",
         "3158c10e81be2468d233462f16597fece461856eb9d71c3ccb2da8c34dadad66",
@@ -7658,5 +7687,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:22:04.622559Z"
+  "updated_at": "2026-12-27T22:22:51.866796Z"
 }
