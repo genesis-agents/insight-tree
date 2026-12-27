@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 74,
+    "requests": 83,
     "cap": 171,
-    "cursor": "chipsandcheese.com"
+    "cursor": "cogentco.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -550,6 +550,35 @@
         "route": "page"
       },
       "chipsandcheese.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ciena.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "cisco.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloud.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
@@ -2204,7 +2233,7 @@
       "route_url": "https://www.cisco.com/",
       "preferred_url": "https://www.cisco.com/",
       "route_kind": "page",
-      "digest": "27d059450b17997a522ed01d786d5df64545e3e8330a26defa61bd94fc9b5d7f",
+      "digest": "fc3e88338fb6223a38dfba3c0d442be3819a70a8299d67ac95ec2d76b05cfd7f",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2250,7 +2279,7 @@
       "route_url": "https://cloud.google.com/",
       "preferred_url": "https://cloud.google.com/",
       "route_kind": "page",
-      "digest": "e9a74cdd153cfda6f57b7b179cf8aba7d80fe9f916c3222590a845b142048cb3",
+      "digest": "716e6680e99093e777499a630973242f4688d89c67792b1bc6df534e9db60cf7",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2340,7 +2369,7 @@
       "route_url": "https://www.cloudflare.com/",
       "preferred_url": "https://www.cloudflare.com/",
       "route_kind": "page",
-      "digest": "35ca667825458a3c63b32a1420be964b59048acdc16c3c148baf7d0ed3f02649",
+      "digest": "e939ec7d8e3f33af9e47321bbbf383ac4e6aeb250d34753f5610f346cdd7e645",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2374,9 +2403,9 @@
       "preferred_url": "https://cogentco.com/en/",
       "route_url": "https://cogentco.com/en/",
       "route_kind": "page",
-      "digest": "a7daa1fb48d1caf41a130a8b2f590c6de1d2e2aeca1a90ae1b61fb243c23fa10",
+      "digest": "63408d3d1b90e95a31abba50c616c37d89efc446f728a6b6dcbca67592a906ef",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 16:59:57 GMT",
+      "modified": "Sun, 27 Dec 2026 17:31:23 GMT",
       "seen": [
         "9b593f8b13029dd0e5bfc4dc510ba11a0058bab8304db5ac87cf405470914e5d",
         "f0ca39c8130fec2b611512a0c79833df2f6e74a341b95e0c355018f56714e7d9",
@@ -7544,5 +7573,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:30:37.030310Z"
+  "updated_at": "2026-12-27T17:31:23.685994Z"
 }
