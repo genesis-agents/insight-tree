@@ -2,7 +2,73 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
+  "lease": {
+    "owner": "gh-52034318762-1",
+    "slot": "16:00",
+    "started_at": "2026-12-27T00:53:42.585011Z",
+    "selected": [
+      "infinibandta.org",
+      "innolight.com",
+      "inrs.ca",
+      "intel.com",
+      "ised-isde.canada.ca",
+      "isscc.org",
+      "juniper.net",
+      "keysight.com",
+      "lambda.ai",
+      "lbl.gov",
+      "lightcounting.com",
+      "lightelligence.ai",
+      "lightmatter.co",
+      "lightpathfiber.com",
+      "linaro.org",
+      "linuxfoundation.org",
+      "llm-d.ai",
+      "lmcache.ai",
+      "lumen.com",
+      "lumentum.com",
+      "lunainc.com",
+      "lynk.world",
+      "macom.com",
+      "marvell.com",
+      "mcgill.ca",
+      "mediatek.com",
+      "megaport.com",
+      "meta.com",
+      "microarch.org",
+      "micron.com",
+      "microsoft.com",
+      "mistral.ai",
+      "mit.edu",
+      "mitsubishielectric.com",
+      "mks.com",
+      "mlcommons.org",
+      "nebius.com",
+      "nec.com",
+      "nist.gov",
+      "nokia.com",
+      "northeastern.edu",
+      "nrc.canada.ca",
+      "nrel.gov",
+      "nsf.gov",
+      "ntia.gov",
+      "nvidia.com",
+      "o-ran.org",
+      "ofcconference.org",
+      "oiforum.com",
+      "ookla.com",
+      "openai.com",
+      "opencompute.org",
+      "openlightphotonics.com",
+      "opennetworking.org",
+      "openrouter.ai",
+      "openvswitch.org",
+      "openxla.org"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "infinibandta.org"
+  },
   "day": {
     "date": "2026-12-26",
     "targets": [
@@ -905,9 +971,10 @@
     },
     "slots": [
       "10:00",
-      "13:00"
+      "13:00",
+      "16:00"
     ],
-    "reserved": 342
+    "reserved": 513
   },
   "rounds": [
     {
@@ -950,5 +1017,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-26T21:07:42.473085Z"
+  "updated_at": "2026-12-27T00:53:42.585039Z"
 }
