@@ -9,6 +9,7 @@
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
+        - [Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token](nodes/e-21547162b31307a3991e1f4c.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
