@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 31,
+    "requests": 45,
     "cap": 171,
-    "cursor": "linaro.org"
+    "cursor": "lumentum.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -1045,6 +1045,35 @@
         "route": "page"
       },
       "linaro.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "linuxfoundation.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "llm-d.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "lmcache.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "lumen.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "lumentum.com": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 3,
@@ -6268,6 +6297,144 @@
         "607005e239a65b85c0b44adc7b9b1b639325293b2ce454fb5b637902c76cab67",
         "04351c89d35fb6d588b04ca8a9f9ece5363e4ecbd00e57a9c0d5f54f2be255c3"
       ]
+    },
+    "linuxfoundation.org": {
+      "route_url": "https://www.linuxfoundation.org/",
+      "preferred_url": "https://www.linuxfoundation.org/",
+      "route_kind": "page",
+      "digest": "22a05cf3d91a878d9375d8bf6b916ff36046113b66deda48189ccbe09adc5829",
+      "etag": null,
+      "modified": "Sat, 19 Dec 2026 18:02:49 GMT",
+      "seen": [
+        "473825a36399033a6bc2d7cbe7061859c112b4c92f1e64f44ad6a2c74a85a8d1",
+        "4702a25201df8f0b1aa2062bdbe1c8fc7359d4e3d36fe275834fbc44e0a5a0f0",
+        "9aa878ff61269b5f4f6d10406ca6da7f1b49542096750c6a500232bd553b7c07",
+        "75451e6554527a56e77f84dc48f2be2f459bba74f4cc6b9966cf4c7e546e86a9",
+        "f7fe861b86953a94eaa0d60a39edd372c02e4ed0e7ff48af69ede9c704cf3df1",
+        "6aeec8413f733099b5be4debc4fc48537c7c6da071afbcd607f4e886f276f869",
+        "a227374044f13809316f949b4629810355865287befebeaae08f1beb05c75aa1",
+        "42c55dfc270b1da2f7052b36631c7898b4e1533c9cf7cba1b45fec39fd71ff7d",
+        "5621bfaa83b7c5c0728ee17b12e9f372ce44e7c3ba8d66c4400c1ece6450a82f",
+        "ec3e797298b5b54486ee348321411658169076b93724e090672ea80dd64761ba",
+        "ad712287a479d9f3c4306fbc5108d2be569fb579c4a2e837d611ab26142458bc",
+        "25cc5ab112a77b5883d3c8879b95d0fcd3f374abe2ad707e19c192f1445b25aa",
+        "88e867fabc33f3b2a92444b17670e0bbf52dbeaee20a31a2685f52ce5c228727",
+        "eff2602d2b53c3e7efebea4db8dd0901b4e0b058eb3f6899f35ecf94a5ed1932",
+        "ff879a6d00ae3692db814f70afe94b42b4eac650c793742dd5a58ccc27319c7e",
+        "85c3e0c86912275747dd35b5cc104b4c253dc2b35fd9e71768abba9db610a6c2",
+        "5315b851dc591b75a45dc8346843d29460d7154e1acac4df1d6bc57bf1ec7887",
+        "e631997177c72127b9f36dc48663c2b93741ac5b89d80ec3e3443595e432d961",
+        "daed82b2f9c226cab5491ba9ed340883a903fcdc9f5e8754a3af3d816bee24b1",
+        "bb4c1745a991a99f03b6ed8b569dd7f105fddb84c82936531b9e38c4dc3a635d",
+        "0cf91ed1e5e2246ffe682cfa6f33e3fddbbed7d3b3eb39a92703506cc6f36d92",
+        "214267dab0202f5a0daa7bf1775b716ec549ed97fe95c366e22a43973cde11c0",
+        "1b3b138344263ef0fc0b9fcccdd5ad7667274160485166a855345de5936d4866",
+        "22493afede1469e2ae38a190f8df7a414a64934bcdeb59cad6432ecf88eb69e6",
+        "78de06aaa325f8150eac25a4cf1211e71f79e3e9f910f870af94f6ffcd1029fa",
+        "3ca839341527675db67f39c7efc682ca4b95657ea68a05c33d7465c82ed1c90c",
+        "9bd12c62fee5932eb0ede5430decde18123d1608fae061d256cfa2cf923211ae",
+        "16ad85a07ad0fcbc1a8377203a8133174062d9aa5e4c410c8c658ec826765a2b",
+        "e74e7e1a2274491e0d740efe2793a5139dcac30c27a69277afa01c938f38580c",
+        "0c34a032d09c6d4953793a9abc00276babaf4e1931928f1cad1f8d9b984c5647",
+        "25fb8bf1289a04d0f48de672c5101a51c921a53ff8c2127837d8481a5306ceff",
+        "c30208b4ed4a8877322a85cf0e7a789f60bd6c7461d1b280daa33b634719c760",
+        "10cf675ec2bf2759312c7e2fe973e5a355e8337089a526421bf5ee8689e2c9dc",
+        "b1e65f3209afe4bfcb56665fa9901141ae22ad8d6c06a1fa0361c12b353bc601",
+        "37694389ad44cf5b3dd99330925e0bdf3784bb031f8fbf717140975b2ce1ac6a",
+        "8d864dc24057e7efccc7dd8a3c8ae21623d9c33b9c08b0fe5faafe35c36a98a6",
+        "1397a6f000858cbc2b886edd63158c4a2e717be66e49cdd0c224dca2e3ad1d86",
+        "0d103147ab0f227843edfa1669fb5183ceb63898962bfe35d7e59b1ec2dcb782",
+        "2dd0ab29b6beba7dba8dd4913e996f31b879d4a393aa4d926ec2e1a7277d58e2",
+        "1b865cacbbb9f8deac45d25304feb55b98427ce6a99487395ebaba749d6a61c2",
+        "4e05e6227075bf23a6e6c2d3c493a542e4c4ce485fe7c125f86732dc104a1205"
+      ]
+    },
+    "llm-d.ai": {
+      "route_url": "https://llm-d.ai/",
+      "preferred_url": "https://llm-d.ai/blog/atom.xml",
+      "route_kind": "page",
+      "digest": "66d2dab37084989e3f0df4fbd1b3153d15ea7aa8af1a550dbdcfcc7ad3297ea7",
+      "etag": "\"6b2f818d-17e38\"",
+      "modified": "Sat, 26 Dec 2026 08:57:49 GMT",
+      "seen": [
+        "1b6ae90b1fee10b35c74a6d5cdb7313b1324c2505fc528c927f31f618e4d5eaf",
+        "7102d63514a615531024d8454952cd092a0c31d925b2f3d073be98a9263fd243",
+        "9ace3da66bf7c1e08f6624db741b2e9c8385b1ff216694e9e54e9d8d8f229e6f",
+        "ed1829b697b32eb5c9583f13d8bb7fb0aeb6f60d45e1affc77f9abab3fec0686",
+        "3802f20ad98c6e25760628e7943c82b740083aabe88fded6284a2f4aa2db7ef3",
+        "59b46a80ca042f258ab6447008e00b9e6e9b60aa1ebc05467232e0f3e354499d",
+        "1703cebb3e0569d4bbfaccbcbbec8334d1da24da48c7e87809659e1bd9a2acfd",
+        "7fe97b95e5d549abfd057fb4f57f328f22da3dc01fd47de13747a3f16a45ab34",
+        "a172497ee8957adaa1e25e3320a922ee6ff5a77619a0b08e637f77761519d7dd",
+        "f74639e3818efc9e12fdc8c9e961726beae58062e513ff7e1719ff83e4ab9b09",
+        "eeeac299c960bd18550a06823720dd7444ba713b33a737be98ec7c2966430b2f",
+        "cdc604d543e5a585e979cd89d7675206ff4013ebddeed396e951003bd13afaee",
+        "7a06f03062514fdf8320b1b0eef0d4e5ca29cce8b0ed39281ec00622268560a8",
+        "68ab48f7c447c75093e7a38f818549236dfc0648e7c2087e1a3829664000bd8c",
+        "1d4d7d961c69e2cecea107ba8924093da0509b5328ba57ca4038751eb773599a",
+        "62fdaab90f263111447663086254a8e4fe1d905ee12fcb17211c6ca4b25dd3c0",
+        "4b6b291d171aa5a965eb2206339857a0a1f9b1c7543e77414763c4307f19291c",
+        "965e95e2ed46a47dcc530958ca2c3335dbe2e608e09bfc54f6845a111a430f76",
+        "3b27fcb31d9573419ebfe771462d1508305a937c544b70657c84f4198cd98166",
+        "300dda2e6a37de8af4611f474754703f9a01649fef9a305c96a58074d10e11b5",
+        "59cebfc835f2fd379dcbe9895e36acdac9b3d5731a40119b1faa0d0861a26485",
+        "376f7c8510fd645e7bc75dc0c798f0e3de9109c4d3d78837aa914fe1231ac634",
+        "a5e2b60059db7eb21b30666224e28bffe326bd56b0bd62494c767e48eaa547c9",
+        "cb610a03347de0121b57be36904821f30e4d21a176313e0b029e9893c3aa0f5c",
+        "38dad33d5f598c3b7fa0946305bdb32738ca37f4ea09df7b6d8a3e3b6c0e83e1",
+        "b7c161913deb3ff79ed10b23eac1a7e6df7657e192acb9b85fdaaf338663b527"
+      ]
+    },
+    "lmcache.ai": {
+      "preferred_url": "https://lmcache.ai/en/comments/feed/",
+      "route_url": "https://lmcache.ai/en/",
+      "route_kind": "page",
+      "digest": "86e9245dfb131204a964ef24c5eef11f8594c25d5d0fc227b6c96fcf1b2c7456",
+      "etag": null,
+      "modified": "Sun, 27 Dec 2026 00:55:23 GMT",
+      "seen": [
+        "d75f73b393615cdeb5c2a74869d3fa4eed66d5a520c331af9f48a63bd9c072a0",
+        "4e76aeaf2cc696664f88aec0a915859a75d277e1b052732763fed9b870cadd0d",
+        "69e02549f8e67c7c344848ec0b1e62e5bebcd5339a41eec8808ad064b7386d97",
+        "75998489b86a8cdd1e8ca682ec14da471468e098ccc462f0d35ffb092bfe943d",
+        "a7c7a4e5a560a2d979f23d0ad32b14a5840e7d9fd3cb1de9b59c9a1d28ae7af1",
+        "9634d856b7ff1fb8eda516a6e71b8ee582e0fe3a65d6436af217cc48f3a7e480"
+      ]
+    },
+    "lumen.com": {
+      "preferred_url": "https://www.lumen.com/en-us/home.html"
+    },
+    "lumentum.com": {
+      "route_url": "https://www.lumentum.com/",
+      "preferred_url": "https://www.lumentum.com/",
+      "route_kind": "page",
+      "digest": "6dbb50172620cf4b26eb4696bd701045dc47eee5af87a05bdc1cbbba5bf6fd4c",
+      "etag": "\"109zjao4zqr3uto\"",
+      "modified": null,
+      "seen": [
+        "34dad479728254e1654853e76306a5798a7244acab2ed9decda6c6a3052f6604",
+        "68828dd9bc62ffe211642303cbe7d82217b9c80b32159a38d2e49bae3b7a28ba",
+        "b45de0d64c2fa990c123626ac7be70b3a8867497960681a7e864c41c5471f0ea",
+        "65433e59846b1f29ba12a969e4836a756582ad83e8ae4bd70b0a02316c005b99",
+        "3307c40c3ca3c43e50b75bf768c7c2537f7ed7c139914120c29a02768c88d3cd",
+        "6ccd8a0a4431752c24a490b3efa2faacfed5374eb735ee70b2ea3de293b6d97b",
+        "da5b44c6e934e9bfdda5cdafd0995b261e45481701d40959ef0c7097e28c2817",
+        "15b0d9478f2b4a5032424a4ae6865b270b1b97624d9f1e65b720a5042b2db515",
+        "4658d3307edd509d0ea3790672f6bf070ecaba39ca5c6998279f5d16557bc77b",
+        "b3f9ca346c68c99e2f1ba3ebe0a1e52171074c97863e2268941140fab75dd06f",
+        "bf7fecb031d3e70dff624e3d677718fe33631db7d9e191aec6153b5d879bb942",
+        "089d6ee10de206a0af444f98e3f1252da217a0f7d5959df219c365f1c094ffe9",
+        "cad9dc6225158293bc598a4ab2ca1793d175df5d7442a1682c0566925ddd9a87",
+        "fa8b044df418efa1d6292ccc5d443d75b4b2dcb18269d0d1b9ad86dd096f5631",
+        "8f879b8e0511570cb6a2e72caaf6fa9858f696f08646866459e6dd48567358cd",
+        "e3a37c44e175963501c342195210a447773c9a0e050274fafb50ebaa52557628",
+        "32015510af2b7f054f7e14a76ace04d943376a59d49c48a9f3011cfd28b59d78",
+        "7194b1c2f7b7a1713f8baeb3cc96ea4fb27ef710a9eeb0ec12474453af5f692b",
+        "8150003385cc6a69ac1026ce5bd4f4784ef92fe3f3a9da396414b3e7b819337b",
+        "0d01d236daee00e86b4aed5ea66e03993be331b6935047e4265dd1b96595cafc",
+        "4d2ce6855fb1abb15ceffc8b49c26e03a1c02fc352f568bb60d7a776a38d1de0",
+        "34c69e369e5562c10ae944a36c69ebb4bdef31c8f1b5b463b18fd3f5859e5218"
+      ]
     }
   },
   "rounds": [
@@ -6311,5 +6478,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:56:20.628183Z"
+  "updated_at": "2026-12-27T00:57:31.929505Z"
 }
