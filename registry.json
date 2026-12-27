@@ -4644,6 +4644,91 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-18",
+      "summary": "arXiv:2612.31522（2026-12-18 提交）提出硅微环调制器（MRM）动态建模框架并实验验证：往返场表述自洽处理双光子吸收、自由载流子吸收/色散与 Kerr 非线性，跨时间尺度耦合腔、载流子与热动力学；对 Q 因子约 10^3 的高速 MRM，非线性吸收与载流子效应对本征调制动力学与器件带宽影响可忽略。",
+      "title": "硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略",
+      "event_key": "silicon-microring-nonlinear-dynamics-arxiv-2612-31522",
+      "source_type": "预印本论文（arXiv physics.optics）",
+      "checked_date": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/2612.31522",
+      "parent": "o-sip",
+      "source_key": "url:https://arxiv.org/abs/2612.31522",
+      "id": "e-157741701ab0bf5f9200b144",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "silicon microring modulator",
+        "MRM",
+        "nonlinear dynamics",
+        "arXiv:2612.31522",
+        "Silicon Photonics"
+      ],
+      "related": [
+        "o-device"
+      ],
+      "entities": [
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "高速 MRM 典型 Q 因子",
+          "value": "约 10^3",
+          "context": "论文结论适用条件：该 Q 量级下非线性吸收影响可忽略"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "mrm",
+            "mention": "硅微环调制器",
+            "verification": "摘要明确 silicon microring modulators 为高密度光互连关键器件，本文建模对象。",
+            "candidate": {
+              "name": "Silicon Microring Modulator",
+              "type": "technology",
+              "aliases": [
+                "MRM",
+                "硅微环调制器"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sip",
+            "mention": "Silicon Photonics",
+            "verification": "标签与摘要明确该器件属硅光平台，Silicon Photonics 为既有规范概念。",
+            "canonical_id": "tech-silicon-photonics"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "摘要为建模方法与器件物理结论，未给出机构开发、产品采用或平台运行等可定向表达的实体关系，强行建边只能是共现推断。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 225,
+        "base_sha": "a941c58793ee41f7158f78b20202c1120bc1d805"
+      },
+      "path": "nodes/e-157741701ab0bf5f9200b144.md",
+      "resolved_entities": [
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "silicon photonics"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "terraflow-ai-infrastructure-center-excellence-20261208",
       "checked_date": "2026-12-26",
       "parent": "ai-modular-power-cooling",
@@ -24673,9 +24758,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
+        "pending": 72,
         "closed": 28,
-        "entity_candidates": 64,
+        "entity_candidates": 65,
         "relation_candidates": 59,
         "trend_candidates": 4
       },
@@ -24923,6 +25008,30 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-157741701ab0bf5f9200b144",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "mrm",
+              "mention": "硅微环调制器",
+              "verification": "摘要明确 silicon microring modulators 为高密度光互连关键器件，本文建模对象。",
+              "candidate": {
+                "name": "Silicon Microring Modulator",
+                "type": "technology",
+                "aliases": [
+                  "MRM",
+                  "硅微环调制器"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "摘要为建模方法与器件物理结论，未给出机构开发、产品采用或平台运行等可定向表达的实体关系，强行建边只能是共现推断。"
         },
         {
           "id": "e-175f8ca8a40ec601746d2909",
@@ -27696,7 +27805,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 122,
+      "verified_evidence": 123,
       "evidence_with_relations": 40,
       "entities_with_relations": 89,
       "trends_with_related_evidence_pending_review": 35,
@@ -28460,6 +28569,84 @@
         "state": "review_existing"
       },
       {
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+            "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
+            "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+            "source_type": "政府官网发布（江苏省人民政府，来源新华日报）",
+            "event_date": "2026-12-26",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-157741701ab0bf5f9200b144",
+            "title": "硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略",
+            "source_url": "https://arxiv.org/abs/2612.31522",
+            "source_type": "预印本论文（arXiv physics.optics）",
+            "event_date": "2026-12-18",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
         "related_verified_events": 6,
@@ -28520,74 +28707,6 @@
             "source_url": "https://patents.google.com/patent/US20260220434A1/en",
             "source_type": "公开专利申请文本",
             "event_date": "2026-07-30",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-sip",
-        "title": "硅光与异质集成",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-d9fd6d8f5ac14dd2851fe5d2",
-            "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
-            "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
-            "source_type": "政府官网发布（江苏省人民政府，来源新华日报）",
-            "event_date": "2026-12-26",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d843efc125f297447c3db377",
-            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
-            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-71636bdf3605352a4ea33ebc",
-            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
-            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-04-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
             "reasons": [
               "related"
             ]
@@ -30935,6 +31054,18 @@
           "parent": "ai-modular-power-cooling"
         },
         {
+          "id": "evt-ea90e241ac5e5ab93c1071eea622d297",
+          "event_key": "silicon-microring-nonlinear-dynamics-arxiv-2612-31522",
+          "evidence_id": "e-157741701ab0bf5f9200b144",
+          "title": "硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略",
+          "event_date": "2026-12-18",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.31522",
+          "source_type": "预印本论文（arXiv physics.optics）",
+          "checked_date": "2026-12-26",
+          "parent": "o-sip"
+        },
+        {
           "id": "evt-eae1d9b2321e799da85c8d1f00300c04",
           "event_key": "amd-tlx-mi350-21-operators-20261222",
           "evidence_id": "e-003cde232f3e597d3fdf6a3f",
@@ -33031,6 +33162,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-61d50392db91b7ee14d00c569c25b3a1",
+          "kind": "semantic_enrichment",
+          "target_id": "e-157741701ab0bf5f9200b144",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-6488e3662f77797447895c829e3f5b9f",
           "kind": "semantic_enrichment",
           "target_id": "e-0f1b24afbbae4bd95e5fc1a3",
@@ -34012,6 +34151,7 @@
           "referenced_ids": [
             "e-d9fd6d8f5ac14dd2851fe5d2",
             "e-07813a07f4ab38de7d0e085d",
+            "e-157741701ab0bf5f9200b144",
             "e-d843efc125f297447c3db377",
             "e-71636bdf3605352a4ea33ebc",
             "e-d7ffd49f5b17128dce3445b5",
@@ -34154,15 +34294,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 122,
+        "events": 123,
         "active_assertion_anchors": 73,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 63,
-        "tasks": 149,
+        "tasks": 150,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "6cb9b0c086b56eec06ccbb5d5ee08e6346c5f0edf9db156f06f79ed254a98974"
+      "snapshot": "abcbf34a92b9d7bc87305f6c614dcf291c556a529b9357fa7d04aea750a1b6f9"
     }
   },
   "trends": {
@@ -34816,6 +34956,41 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-silicon-photonics",
+        "title": "Silicon Photonics",
+        "signals": 7,
+        "publishers": 7,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-e972546000b214f3",
+          "org-ef05ef74122c50e1",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-26",
+        "quarters": [
+          0,
+          1,
+          1,
+          4
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-362826c558e046ae7a7c5388",
+          "e-157741701ab0bf5f9200b144",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "ai-operator-compiler",
         "title": "AI 推理算子与编译优化",
@@ -34904,40 +35079,6 @@
           "e-915c151227d89adedf0d9a9b",
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-silicon-photonics",
-        "title": "Silicon Photonics",
-        "signals": 6,
-        "publishers": 6,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-e972546000b214f3",
-          "org-ef05ef74122c50e1",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-26",
-        "quarters": [
-          0,
-          1,
-          1,
-          3
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-362826c558e046ae7a7c5388",
-          "e-e854e30e4ae76d51d9ef653b",
-          "e-d9fd6d8f5ac14dd2851fe5d2"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -35116,6 +35257,35 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-ef05ef74122c50e1"
+        ],
+        "first": "2026-04-22",
+        "last": "2026-12-26",
+        "quarters": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-157741701ab0bf5f9200b144",
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-dwdm",
         "title": "Dense Wavelength Division Multiplexing",
@@ -35192,34 +35362,6 @@
           "e-7c64d7d26390da4bff724495",
           "e-2a83a69dd980f1033c0dc40d",
           "e-6a72acb5c44da8692e9cf625"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "o-sip",
-        "title": "硅光与异质集成",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-ef05ef74122c50e1"
-        ],
-        "first": "2026-04-22",
-        "last": "2026-12-26",
-        "quarters": [
-          0,
-          1,
-          1,
-          1
-        ],
-        "evidence_ids": [
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-d9fd6d8f5ac14dd2851fe5d2"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -35426,7 +35568,7 @@
       {
         "id": "o-sip",
         "title": "硅光与异质集成",
-        "signals": 3
+        "signals": 4
       },
       {
         "id": "w-ai-ran",
