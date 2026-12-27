@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 62,
+    "requests": 72,
     "cap": 171,
-    "cursor": "furukawa.co.jp"
+    "cursor": "google.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -850,6 +850,36 @@
         "status": "partial",
         "reason": "URLError",
         "requests": 1
+      },
+      "gatech.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gcore.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -5252,9 +5282,9 @@
       "route_url": "https://www.gevernova.com/",
       "preferred_url": "https://www.gevernova.com/",
       "route_kind": "page",
-      "digest": "90b93a1b23dab3e02a6929e11f745daf3fefed724c72183b53a84153ecd5d159",
-      "etag": "\"1798264498-gzip\"",
-      "modified": "Sat, 26 Dec 2026 05:54:58 GMT",
+      "digest": "6f81a3679a123ace427d2257ad7453ed82622416733962b6a65833a0e3411b3d",
+      "etag": "\"1798346511-gzip\"",
+      "modified": "Sun, 27 Dec 2026 04:41:51 GMT",
       "seen": [
         "e1216850d04aa19663f1e24830b04627adc3a0b1ef562bf059bafbde79c1fd83",
         "cf9f57fc1ff6ac5b4024e810c99982637c203aab52ecc4e8f2c652efeda4d630",
@@ -5316,8 +5346,8 @@
       "route_url": "https://github.com/",
       "preferred_url": "https://github.com/",
       "route_kind": "page",
-      "digest": "69c9acb9e56ab22fc6addc5e67f7f094cba67ef06d93a31b115834b0de06ac3d",
-      "etag": "W/\"2fa7b73fbc9db41a14a7db4a9950f2f8\"",
+      "digest": "1d38d1fe88a97a61d6b5abf2dd29b99ea061fe0ffd0bec99fa98dab35629974c",
+      "etag": "W/\"0dfbcd876738ba811c56de76884a8516\"",
       "modified": null,
       "seen": [
         "f6cf006fbdea0d5a2799a174a09900aa29b890998146ed41c9cb71e922a150c7",
@@ -5397,14 +5427,27 @@
         "397ea03abfb637b218dd64cbd3e71f5c6665d7754483c6acd17d5f73d3c52deb",
         "c59f0be7ddc1f02586f505d57f070b6f00c04a23af1e96e9be9d55b4d248ab46",
         "4577790cf26634f9272a2af5bca16ea69c8413b6a151b34bfa047de7c1ff5253",
-        "687178d39c34343e58b0a1bdcdfd62da5f16b427f6843e807169c28ccf7edaf5"
+        "687178d39c34343e58b0a1bdcdfd62da5f16b427f6843e807169c28ccf7edaf5",
+        "dfbb72ca7426ed19392c456e9f562a435a16fd7d7302228dc6c4f480a9688e8b",
+        "adef24a0a79aac18bcbc779da3a6fe45db07d4248f1ac6b35d75c30e5ef5be63",
+        "c290a2acf859c75ba01866cb35826aeaf1954f632d0113de95ad93b4fbaa9bb1",
+        "f9d54d6e051498a6f64367d2ad139b4acb2e5b0803775d98f6961b43fb658dcb",
+        "59b48f868f7113323f09c5a3234dd7e033722b6cc0a446ba070d0655ade15654",
+        "c07395a5cf53ef7a93605dfee3271dc277fb021e1cf3e979482b3963cc947669",
+        "cb57f03ae868c8b8a6a7ce461cf9703c73e9f27186fb8cdb5643b515ec875b81",
+        "91432ea49d3ebd418beb6aca23a1390a20d48ad2dab63213b2113dc018d8e16a",
+        "3e2a5cd2937bfab5be20fc47fe1eaec5264a80eb80e56fa6bbd627450cd6a295",
+        "8ed5d7f9abb06503acdffd34ab497fc68e4c6d3fd436e4e4f29a5038a0d47656",
+        "4acd52a34244263fe40efae8354ea33b97ee18ab5981b5e7d3e5c77806f22db5",
+        "4dc98260b9c250fce7dff9deb0040397263fc58fa643c9839ec3a49eb7469315",
+        "9fc3fbdfe9a54cbce5dd186033f183cf43d23a74b04f9895671178803d4ed438"
       ]
     },
     "google.com": {
       "route_url": "https://www.google.com/",
       "preferred_url": "https://www.google.com/",
       "route_kind": "page",
-      "digest": "9c721b19872afd1adc9be6ad300ce5d0b46e0deecf14b101ffba5f24cb2e787e",
+      "digest": "c0b26610dfc13fa1fabb7af84ad34296ba9edb7363d444acb65c6392fc1efac0",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8102,5 +8145,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:27:34.990225Z"
+  "updated_at": "2026-12-27T22:28:26.603907Z"
 }

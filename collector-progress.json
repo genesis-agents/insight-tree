@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 62,
+    "requests": 72,
     "cap": 171,
-    "cursor": "furukawa.co.jp"
+    "cursor": "google.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -850,6 +850,36 @@
         "status": "partial",
         "reason": "URLError",
         "requests": 1
+      },
+      "gatech.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gcore.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -925,5 +955,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:27:34.990225Z"
+  "updated_at": "2026-12-27T22:28:26.603907Z"
 }
