@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 39,
+    "requests": 46,
     "cap": 171,
-    "cursor": "equinix.com"
+    "cursor": "everstream.net"
   },
   "day": {
     "date": "2026-12-27",
@@ -768,6 +768,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "ercot.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ericsson.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "etched.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ethernetalliance.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "everstream.net": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -4528,8 +4555,8 @@
       "route_url": "https://www.ercot.com/",
       "preferred_url": "https://www.ercot.com/",
       "route_kind": "page",
-      "digest": "308ad94558f68afa2a2f84741721982260ee6b13a8a83e16648c8cc6180de319",
-      "etag": "\"ef0bb472\"",
+      "digest": "2a9b6ffa94d04512063ea6833cff56cf98ab5830cf6b374c3dc70f5b2776a58c",
+      "etag": "\"be08eb40\"",
       "modified": null,
       "seen": [
         "24610b92bfc0e1d4d62dbd654dc0eb821e778611417d32e1008ba92f29ccf24f",
@@ -8020,5 +8047,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:25:27.783207Z"
+  "updated_at": "2026-12-27T22:26:04.252757Z"
 }
