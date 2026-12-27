@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 46,
+    "requests": 55,
     "cap": 171,
-    "cursor": "everstream.net"
+    "cursor": "fireworks.ai"
   },
   "day": {
     "date": "2026-12-27",
@@ -795,6 +795,35 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "exfo.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fcc.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fiberlight.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fireworks.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -4665,7 +4694,7 @@
       "route_url": "https://www.exfo.com/",
       "preferred_url": "https://www.exfo.com/",
       "route_kind": "page",
-      "digest": "6f34d109b75a0d6eb7cc6602be56eb581e5c0777b89c48919f849e6bd38fd0f2",
+      "digest": "44ea10a6154fa51dc8cbb807efd69cdfc9e73afd84fbc55bba1803a2247523cb",
       "etag": null,
       "modified": null,
       "seen": [
@@ -4755,8 +4784,8 @@
       "route_url": "https://www.f5.com/",
       "preferred_url": "https://www.f5.com/",
       "route_kind": "page",
-      "digest": "18d7fa6f92f17af82feb04c885380e7dd763c378b896351060ec6ace9bc04117",
-      "etag": "\"4hwm97vfjafl70\"",
+      "digest": "5dd78b9d90ca623a285f4b75160bc12cd8374b094aa22a34bfd4785a4d334034",
+      "etag": "\"rfuf24qufzfl5t\"",
       "modified": null,
       "seen": [
         "5c0e3416616fc48a21688dbf2e931907285357956ddf3cc0c7b1cfa56414a425",
@@ -4845,9 +4874,9 @@
       "route_url": "https://www.fcc.gov/",
       "preferred_url": "https://www.fcc.gov/",
       "route_kind": "page",
-      "digest": "7c8294bb71d614b6ab4d71a454b7ca0744c420b4845262bf4b6a1ef43e91690e",
-      "etag": "\"1798318452:dtagent10349261110171039GZlG\"",
-      "modified": "Sat, 26 Dec 2026 20:54:11 GMT",
+      "digest": "414cb03d5be17c7608dc225d9bcf67fbc5b894bbda26c2ae50a62ff6e780e1a6",
+      "etag": "\"1798405946:dtagent10349261110171039GZlG\"",
+      "modified": "Sun, 27 Dec 2026 21:12:25 GMT",
       "seen": [
         "40710ec1369f0be8fd76fda68ed9941d88cf79f8a96da50f5500e5646d8e799d",
         "5671e17497d776f8533eb205c9fc12172724f27ff8d214911a58327234a20d4a",
@@ -4936,7 +4965,7 @@
       "route_url": "https://fireworks.ai/",
       "preferred_url": "https://fireworks.ai/",
       "route_kind": "page",
-      "digest": "3bc8d7866feea9b685607daaa0a2d8ab0ac95d13a359afb29183e9c88a9d2a7c",
+      "digest": "e14e7b81f5fe39450a82652c96087d1c0f2869fa5f7c334852a4abdcd082c4b6",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8047,5 +8076,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:26:04.252757Z"
+  "updated_at": "2026-12-27T22:26:51.077836Z"
 }

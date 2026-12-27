@@ -65,9 +65,9 @@
       "ietf.org",
       "illinois.edu"
     ],
-    "requests": 46,
+    "requests": 55,
     "cap": 171,
-    "cursor": "everstream.net"
+    "cursor": "fireworks.ai"
   },
   "day": {
     "date": "2026-12-27",
@@ -795,6 +795,35 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "exfo.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fcc.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fiberlight.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fireworks.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -870,5 +899,5 @@
       "queue_path": "candidates/2026-12-27/1000-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:26:04.252757Z"
+  "updated_at": "2026-12-27T22:26:51.077836Z"
 }
