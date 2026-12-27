@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "bc27e3d077289e42df883260438c0c3a81442559",
+ "records": [
+  {
+   "id": "r-636d134f77aebdef5e7293ae",
+   "subject": "product-c2a336db4addc7de",
+   "predicate": "uses",
+   "object": "tech-61b4331c6f20658c",
+   "evidence_ids": [
+    "e-1b1f35eb141e39157d9a7a5a"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "RFDiorama 使用 FPGA 对上下行信号卷积时变信道冲激响应，实现 200 微秒更新间隔。",
+   "boundary": "限预印本硬件在环实验配置。",
+   "verification": "2026-12-27 打开 arXiv 摘要核对机制句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "product",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-1b1f35eb141e39157d9a7a5a": "摘要 RFDiorama 与 FPGA 卷积句"
+    },
+    "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
+   }
+  },
+  {
+   "id": "r-650a7539465a1c928c25f9b3",
+   "subject": "org-9f24d26e771f8bb9",
+   "predicate": "develops",
+   "object": "tech-6bd0b6d767d696e0",
+   "evidence_ids": [
+    "e-ac93d383b606cb804ac35eae"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "Vistra 与合资方开发 Bryant Ranch 桥接电网电力方案，Vistra 负责开发运营。",
+   "boundary": "限 2026-12-02 公告一期方案与目标时点。",
+   "verification": "2026-12-27 打开 Vistra 官方页核对合资分工。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "technical_mechanism",
+    "mode": "development",
+    "source_locator": {
+     "e-ac93d383b606cb804ac35eae": "正文合资与 15 年 PPA 段"
+    },
+    "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
+   }
+  },
+  {
+   "id": "r-cc1bd2bae56da69519ec9683",
+   "subject": "tech-d81b26398ec43e5f",
+   "predicate": "implements",
+   "object": "tech-6cbb10f90708dd09",
+   "evidence_ids": [
+    "e-e9064eba74468bcc57e123d3"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "基于 Kolmogorov-Arnold 网络的无乘法非线性均衡在 112 Gb/s PAM4 PON 实验中实现低复杂度均衡。",
+   "boundary": "限预印本实验链路，未证商用量产。",
+   "verification": "2026-12-27 打开 arXiv 摘要核对标题与实验句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-e9064eba74468bcc57e123d3": "摘要 propose 与 demonstrate 两句"
+    },
+    "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
+   }
+  },
+  {
+   "id": "r-7eff26966e71696535a96898",
+   "subject": "org-c499e5d84c50ef00",
+   "predicate": "develops",
+   "object": "product-5c535a0295e2de8f",
+   "evidence_ids": [
+    "e-cc1ee7c9d1b6c261d4229015"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "Lightpath 建设 Columbus–Chicago 长途路由并沿线新建七座 LightCube 数据中心。",
+   "boundary": "限 2026-05-12 公告建设范围与 2028 年目标。",
+   "verification": "2026-12-27 打开 Lightpath 官方页核对建设句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-cc1ee7c9d1b6c261d4229015": "正文首段与 LightCube 段"
+    },
+    "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心建设主体，属于直接开发，故用 develops 而非共现。"
+   }
+  }
+ ]
+}
