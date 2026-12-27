@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 82,
+    "requests": 94,
     "cap": 171,
-    "cursor": "mks.com"
+    "cursor": "nokia.com"
   },
   "day": {
     "date": "2026-12-26",
@@ -1161,6 +1161,35 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "mlcommons.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nebius.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nec.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 301",
+        "requests": 2
+      },
+      "nist.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "nokia.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1211,5 +1240,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T01:00:46.003735Z"
+  "updated_at": "2026-12-27T01:01:47.893430Z"
 }
