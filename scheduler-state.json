@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-27T07:00",
+    "owner": "scheduled-discovery-20261227-0700",
+    "role": "discovery",
+    "started_at": "2026-12-27T11:59:25Z",
+    "deadline": "2026-12-27T12:09:25Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-26476720ade82e72f96fadc237a2a68c8e910bed:source-rechecked-2026-12-26:acquire-global-writer-lease-then-validated-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:2026-12-26/1000:celestica-SC26-2026-11-12:held-spec-check;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -37,13 +46,19 @@
         "2026-12-26T13:00",
         "2026-12-26T16:00"
       ]
+    },
+    "2026-12-27": {
+      "reserved": 20,
+      "slots": [
+        "2026-12-27T07:00"
+      ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-26T21:02:45Z",
+  "updated_at": "2026-12-27T11:59:25Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
