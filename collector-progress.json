@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 92,
+    "requests": 102,
     "cap": 171,
-    "cursor": "connect.geant.org"
+    "cursor": "credosemi.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -612,6 +612,35 @@
         "status": "blocked",
         "reason": "robots HTTP 403",
         "requests": 1
+      },
+      "consoleconnect.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "corning.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "credosemi.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -673,5 +702,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:32:15.052484Z"
+  "updated_at": "2026-12-27T17:33:09.347867Z"
 }
