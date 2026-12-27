@@ -36779,80 +36779,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "accelerator-shipments",
-        "name": "AI 加速器出货量",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
-        "watch": [
-          {
-            "name": "NVIDIA 投资者关系",
-            "url": "https://investor.nvidia.com/"
-          },
-          {
-            "name": "SEC EDGAR",
-            "url": "https://www.sec.gov/edgar/search/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "ai-cluster-accelerators",
-        "name": "单个 AI 集群或部署的加速器数量",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "运营方官方博客/新闻稿中的集群 GPU/TPU/Trainium 数量原句。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "Meta Engineering",
-            "url": "https://engineering.fb.com/"
-          },
-          {
-            "name": "About Amazon",
-            "url": "https://www.aboutamazon.com/news"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "ai-compute-commitment-gw",
-        "name": "AI 算力电力规模承诺",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
-        "watch": [
-          {
-            "name": "OpenAI 新闻",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "open-model-active-params",
         "name": "开放权重模型激活参数量",
         "state": "未覆盖",
@@ -36941,6 +36867,80 @@
         "last_outcome": null
       },
       {
+        "id": "accelerator-shipments",
+        "name": "AI 加速器出货量",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
+        "watch": [
+          {
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/edgar/search/"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "ai-cluster-accelerators",
+        "name": "单个 AI 集群或部署的加速器数量",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "运营方官方博客/新闻稿中的集群 GPU/TPU/Trainium 数量原句。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "Meta Engineering",
+            "url": "https://engineering.fb.com/"
+          },
+          {
+            "name": "About Amazon",
+            "url": "https://www.aboutamazon.com/news"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新数值"
+      },
+      {
         "id": "scaleup-domain-size",
         "name": "超节点单域加速器数量",
         "state": "单时点",
@@ -37023,84 +37023,6 @@
           {
             "name": "FCC 文件",
             "url": "https://docs.fcc.gov/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-hbm-bandwidth",
-        "name": "单加速器 HBM 带宽",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 39,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格表中的 memory bandwidth TB/s。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-hbm-capacity",
-        "name": "单加速器 HBM 容量",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 39,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-scaleup-bandwidth",
-        "name": "单加速器 scale-up 互联带宽",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 39,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
           }
         ],
         "last_checked": null,
@@ -37193,6 +37115,84 @@
         ],
         "last_checked": null,
         "last_outcome": null
+      },
+      {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "找到数值"
       }
     ],
     "expectation_queue": [
