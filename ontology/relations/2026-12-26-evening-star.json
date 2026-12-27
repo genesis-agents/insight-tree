@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "41f1f205ecc8e681cec30b92e6e5500c7c1734d5",
+ "records": [
+  {
+   "id": "r-dbcb7b50f11cb9dd6a40d662",
+   "subject": "org-6471750ea78954eb",
+   "predicate": "publishes",
+   "object": "tech-c70de65a8969315e",
+   "evidence_ids": [
+    "e-c8d2fc34491dcebd846ab9d4"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "GSMA 发布 Mobile Economy Canada 2026 分析，量化加拿大 5G standalone 流量占比不足 9%。",
+   "boundary": "限该报告口径与 2026 年数据，非逐网实测。",
+   "verification": "2026-12-26 打开 GSMA 官方页面，标题、发布日期与正文数字逐项核对一致。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "publication",
+    "source_locator": {
+     "e-c8d2fc34491dcebd846ab9d4": "正文 performance 段 standalone 占比句"
+    },
+    "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
+   }
+  },
+  {
+   "id": "r-d4bdbb4d32df609d9d13cf15",
+   "subject": "org-482468a3134d64b2",
+   "predicate": "uses",
+   "object": "concept-455fba6f2881041b",
+   "evidence_ids": [
+    "e-d6081968ec32a02da152d860"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "GÉANT 以 15 年 IRU 获得跨大西洋专用频谱容量，可扩至约 10 Tbps。",
+   "boundary": "限 GN5-IC1 两条路由与科研教育网场景。",
+   "verification": "官方页面首段与路由段明确 IRU 协议、15 年期限与容量上限。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "information_state",
+    "mode": "production",
+    "source_locator": {
+     "e-d6081968ec32a02da152d860": "首段 IRU agreement 句"
+    },
+    "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
+   }
+  },
+  {
+   "id": "r-c3a2c068d0d92348ec9c3b9b",
+   "subject": "org-nvidia",
+   "predicate": "develops",
+   "object": "product-a1517a944cba54de",
+   "evidence_ids": [
+    "e-7855168a55f1f21911d4e73f"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "NVIDIA 开发 HGX B300 基板平台，8 颗 Blackwell GPU 经第五代 NVLink 内连。",
+   "boundary": "限官方参考架构规格口径，非独立性能实测。",
+   "verification": "官方文档 HGX B300 Baseboard 段与 Table 1/2 明确平台构成与规格。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "hardware",
+    "mode": "development",
+    "source_locator": {
+     "e-7855168a55f1f21911d4e73f": "HGX B300 Baseboard 段与 Table 1"
+    },
+    "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
+   }
+  },
+  {
+   "id": "r-2c8f6f7abb1474a8c05b52db",
+   "subject": "org-f00bcb5014fe7fe4",
+   "predicate": "develops",
+   "object": "tech-silicon-photonics",
+   "evidence_ids": [
+    "e-d9fd6d8f5ac14dd2851fe5d2"
+   ],
+   "checked_date": "2026-12-26",
+   "statement": "星钥光子建设 8 英寸硅光量产线，一期规划年产能 6 万片晶圆。",
+   "boundary": "限通线仪式报道口径，规划产能非已实现产量。",
+   "verification": "2026-12-26 打开江苏省人民政府官网原文，产线主体、通线日期与规划产能明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "technical_mechanism",
+    "mode": "development",
+    "source_locator": {
+     "e-d9fd6d8f5ac14dd2851fe5d2": "正文通线仪式与一期规划年产能段"
+    },
+    "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
+   }
+  }
+ ]
+}
