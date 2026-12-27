@@ -22458,6 +22458,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-2c8f6f7abb1474a8c05b52db",
+        "subject": "org-f00bcb5014fe7fe4",
+        "predicate": "develops",
+        "object": "tech-silicon-photonics",
+        "evidence_ids": [
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "星钥光子建设 8 英寸硅光量产线，一期规划年产能 6 万片晶圆。",
+        "boundary": "限通线仪式报道口径，规划产能非已实现产量。",
+        "verification": "2026-12-26 打开江苏省人民政府官网原文，产线主体、通线日期与规划产能明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-d9fd6d8f5ac14dd2851fe5d2": "正文通线仪式与一期规划年产能段"
+          },
+          "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
+        },
+        "sources": [
+          {
+            "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+            "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+            "event_date": "2026-12-26"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-2d2bf0a78e23361d1e7d015d",
         "subject": "org-softbank",
         "predicate": "develops",
@@ -23883,6 +23914,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-c3a2c068d0d92348ec9c3b9b",
+        "subject": "org-nvidia",
+        "predicate": "develops",
+        "object": "product-a1517a944cba54de",
+        "evidence_ids": [
+          "e-7855168a55f1f21911d4e73f"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "NVIDIA 开发 HGX B300 基板平台，8 颗 Blackwell GPU 经第五代 NVLink 内连。",
+        "boundary": "限官方参考架构规格口径，非独立性能实测。",
+        "verification": "官方文档 HGX B300 Baseboard 段与 Table 1/2 明确平台构成与规格。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-7855168a55f1f21911d4e73f": "HGX B300 Baseboard 段与 Table 1"
+          },
+          "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-7855168a55f1f21911d4e73f",
+            "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+            "event_date": "2026-11-17"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-c447fec2918804dd3479e36c",
         "subject": "org-738e22f0acab814c",
         "predicate": "uses",
@@ -23981,6 +24043,37 @@
         }
       },
       {
+        "id": "r-d4bdbb4d32df609d9d13cf15",
+        "subject": "org-482468a3134d64b2",
+        "predicate": "uses",
+        "object": "concept-455fba6f2881041b",
+        "evidence_ids": [
+          "e-d6081968ec32a02da152d860"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "GÉANT 以 15 年 IRU 获得跨大西洋专用频谱容量，可扩至约 10 Tbps。",
+        "boundary": "限 GN5-IC1 两条路由与科研教育网场景。",
+        "verification": "官方页面首段与路由段明确 IRU 协议、15 年期限与容量上限。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "information_state",
+          "mode": "production",
+          "source_locator": {
+            "e-d6081968ec32a02da152d860": "首段 IRU agreement 句"
+          },
+          "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
+        },
+        "sources": [
+          {
+            "id": "e-d6081968ec32a02da152d860",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+            "event_date": "2026-12-03"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-d950620fd27942896285a074",
         "subject": "org-nvidia",
         "predicate": "uses",
@@ -24001,6 +24094,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-dbcb7b50f11cb9dd6a40d662",
+        "subject": "org-6471750ea78954eb",
+        "predicate": "publishes",
+        "object": "tech-c70de65a8969315e",
+        "evidence_ids": [
+          "e-c8d2fc34491dcebd846ab9d4"
+        ],
+        "checked_date": "2026-12-26",
+        "statement": "GSMA 发布 Mobile Economy Canada 2026 分析，量化加拿大 5G standalone 流量占比不足 9%。",
+        "boundary": "限该报告口径与 2026 年数据，非逐网实测。",
+        "verification": "2026-12-26 打开 GSMA 官方页面，标题、发布日期与正文数字逐项核对一致。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "publication",
+          "source_locator": {
+            "e-c8d2fc34491dcebd846ab9d4": "正文 performance 段 standalone 占比句"
+          },
+          "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
+        },
+        "sources": [
+          {
+            "id": "e-c8d2fc34491dcebd846ab9d4",
+            "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+            "event_date": "2026-11-26"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-e2a102bc6ba46d8daa042b41",
@@ -24305,6 +24429,17 @@
         "relation_ids": [
           "r-5ab81200b78a93b6d1fcccc0",
           "r-3c7b3b4037ea2c43a4acca42"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-26-evening-star.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-26",
+        "relation_ids": [
+          "r-dbcb7b50f11cb9dd6a40d662",
+          "r-d4bdbb4d32df609d9d13cf15",
+          "r-c3a2c068d0d92348ec9c3b9b",
+          "r-2c8f6f7abb1474a8c05b52db"
         ]
       },
       {
@@ -25006,10 +25141,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
-        "closed": 30,
+        "pending": 66,
+        "closed": 34,
         "entity_candidates": 55,
-        "relation_candidates": 59,
+        "relation_candidates": 55,
         "trend_candidates": 4
       },
       "items": [
@@ -26160,28 +26295,9 @@
         },
         {
           "id": "e-7855168a55f1f21911d4e73f",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "nvidia",
-              "predicate": "develops",
-              "object": "b300",
-              "statement": "NVIDIA 开发 HGX B300 基板平台，8 颗 Blackwell GPU 经第五代 NVLink 内连。",
-              "boundary": "限官方参考架构规格口径，非独立性能实测。",
-              "verification": "官方文档 HGX B300 Baseboard 段与 Table 1/2 明确平台构成与规格。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "hardware",
-                "mode": "development",
-                "source_locator": "HGX B300 Baseboard 段与 Table 1",
-                "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-nvidia",
-              "object_id": "product-a1517a944cba54de"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27048,28 +27164,9 @@
         },
         {
           "id": "e-c8d2fc34491dcebd846ab9d4",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "gsma",
-              "predicate": "publishes",
-              "object": "sa",
-              "statement": "GSMA 发布 Mobile Economy Canada 2026 分析，量化加拿大 5G standalone 流量占比不足 9%。",
-              "boundary": "限该报告口径与 2026 年数据，非逐网实测。",
-              "verification": "2026-12-26 打开 GSMA 官方页面，标题、发布日期与正文数字逐项核对一致。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "technical_mechanism",
-                "mode": "publication",
-                "source_locator": "正文 Why network investment matters 与 performance 段",
-                "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
-              },
-              "state": "ready",
-              "subject_id": "org-6471750ea78954eb",
-              "object_id": "tech-c70de65a8969315e"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27179,28 +27276,9 @@
         },
         {
           "id": "e-d6081968ec32a02da152d860",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "geant",
-              "predicate": "uses",
-              "object": "iru",
-              "statement": "GÉANT 以 15 年 IRU 获得跨大西洋专用频谱容量，可扩至约 10 Tbps。",
-              "boundary": "限 GN5-IC1 两条路由与科研教育网场景。",
-              "verification": "官方页面首段与路由段明确 IRU 协议与容量上限。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "information_state",
-                "mode": "production",
-                "source_locator": "首段 IRU agreement 句与 Two new routes 段",
-                "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
-              },
-              "state": "ready",
-              "subject_id": "org-482468a3134d64b2",
-              "object_id": "concept-455fba6f2881041b"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27275,28 +27353,9 @@
         },
         {
           "id": "e-d9fd6d8f5ac14dd2851fe5d2",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "xingyao",
-              "predicate": "develops",
-              "object": "sip",
-              "statement": "星钥光子建设 8 英寸硅光量产线，一期规划年产能 6 万片晶圆。",
-              "boundary": "限通线仪式报道口径，规划产能非已实现产量。",
-              "verification": "2026-12-26 打开江苏省人民政府官网原文，产线主体、通线日期与规划产能明确。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "正文通线仪式与一期规划年产能段",
-                "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
-              },
-              "state": "ready",
-              "subject_id": "org-f00bcb5014fe7fe4",
-              "object_id": "tech-silicon-photonics"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27906,8 +27965,8 @@
     },
     "health": {
       "verified_evidence": 123,
-      "evidence_with_relations": 40,
-      "entities_with_relations": 89,
+      "evidence_with_relations": 44,
+      "entities_with_relations": 95,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -31476,6 +31535,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-1e9cc11a24b94a4d855b6a5d14e5ea95",
+          "relation_id": "r-2c8f6f7abb1474a8c05b52db",
+          "event_id": "evt-657b23578f7dfde1ae1a79100c81cc27",
+          "evidence_id": "e-d9fd6d8f5ac14dd2851fe5d2",
+          "subject": "org-f00bcb5014fe7fe4",
+          "predicate": "develops",
+          "object": "tech-silicon-photonics",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "正文通线仪式与一期规划年产能段",
+          "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+          "source_event_date": "2026-12-26",
+          "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-1ecad64d7030a3ad945e02878d8c6851",
           "relation_id": "r-a832b1357d21b161f8b96f3c",
           "event_id": "evt-a965789fa9b7e72ec1858ef2932834ec",
@@ -31491,6 +31570,26 @@
           "source_url": "https://www.coherent.com/blog/npo-finds-its-place-between-pluggables-and-cpo.html",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-21af7ffcdd985fb42d21e8ca7b8e6572",
+          "relation_id": "r-d4bdbb4d32df609d9d13cf15",
+          "event_id": "evt-88d67928b44f15f3c1380b9e9fee6c3d",
+          "evidence_id": "e-d6081968ec32a02da152d860",
+          "subject": "org-482468a3134d64b2",
+          "predicate": "uses",
+          "object": "concept-455fba6f2881041b",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "首段 IRU agreement 句",
+          "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+          "source_event_date": "2026-12-03",
+          "checked_date": "2026-12-26",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -32656,6 +32755,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-cb5e60f7fae3bad86f03aed1f3cc6527",
+          "relation_id": "r-dbcb7b50f11cb9dd6a40d662",
+          "event_id": "evt-44df6282d5d5ae8f533709f1629d95da",
+          "evidence_id": "e-c8d2fc34491dcebd846ab9d4",
+          "subject": "org-6471750ea78954eb",
+          "predicate": "publishes",
+          "object": "tech-c70de65a8969315e",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "正文 performance 段 standalone 占比句",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+          "source_event_date": "2026-11-26",
+          "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-cc32ae7be9a5c8290fce6aef2c6f4efe",
           "relation_id": "r-6993d5c1fa936fa8121374aa",
           "event_id": "evt-f6cf7039aa08fcb496dd961e71e1457b",
@@ -32674,6 +32793,26 @@
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": "r-6b3b7ced1e75961ad226db49"
+        },
+        {
+          "id": "ast-d1119ea13398f40752b13f79cd9b38ef",
+          "relation_id": "r-c3a2c068d0d92348ec9c3b9b",
+          "event_id": "evt-3faabd2d6f9633cb01c3ac80e1ef9fc0",
+          "evidence_id": "e-7855168a55f1f21911d4e73f",
+          "subject": "org-nvidia",
+          "predicate": "develops",
+          "object": "product-a1517a944cba54de",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "HGX B300 Baseboard 段与 Table 1",
+          "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+          "source_event_date": "2026-11-17",
+          "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
         },
         {
           "id": "ast-d47deb182ed242c03591dc1d1f811dca",
@@ -33206,25 +33345,9 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3b897d135f7b52a6fcaf717d541fb4fc",
-          "kind": "semantic_enrichment",
-          "target_id": "e-d6081968ec32a02da152d860",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-422e37e8fc36ae2dd331d2252e83860c",
-          "kind": "semantic_enrichment",
-          "target_id": "e-7855168a55f1f21911d4e73f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -33289,14 +33412,6 @@
           "id": "task-6f1da91d7ed207b63e6f37cc190d59b3",
           "kind": "semantic_enrichment",
           "target_id": "e-92a6ddbcc22c931af906b426",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-6f91b0a24192f91d8c440e2934b6aee4",
-          "kind": "semantic_enrichment",
-          "target_id": "e-d9fd6d8f5ac14dd2851fe5d2",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -33513,14 +33628,6 @@
           "id": "task-d9f1fb9074767ce5cdec42366f788a39",
           "kind": "semantic_enrichment",
           "target_id": "e-753f1ee74534d379bb6bdd31",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-db16bb41fb6e29d94069ce65caca0ee2",
-          "kind": "semantic_enrichment",
-          "target_id": "e-c8d2fc34491dcebd846ab9d4",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -34379,14 +34486,14 @@
       "feedback": [],
       "metrics": {
         "events": 123,
-        "active_assertion_anchors": 73,
+        "active_assertion_anchors": 77,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 63,
-        "tasks": 148,
+        "structured_active_anchors": 67,
+        "tasks": 144,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "1b6fd03fb65b2e0cebd875d1c9ccd1a7bedb0c69f7d8e286f2fb6af7c6b540d4"
+      "snapshot": "86645674c1df22c5eca4e6aa8f74c696b99dcbcf353c8a13336d9e0ac14d5a17"
     }
   },
   "trends": {
