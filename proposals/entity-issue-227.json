@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "issue": 227,
+  "base_sha": "73bab61e0e765e30e69a5fe75422412bc29cb2d6",
+  "agent": "star-digest",
+  "accepted_count": 10,
+  "results": [
+    {
+      "record": 0,
+      "name": "GSMA",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-6471750ea78954eb",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "5G Standalone",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-c70de65a8969315e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "GÉANT",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-482468a3134d64b2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Indefeasible Right of Use",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-455fba6f2881041b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Silicon Microring Modulator",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-d2cfbb4c2a08e830",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "NVIDIA HGX B300",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-a1517a944cba54de",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "HBM3e",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-0e6359b5edee0d8a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "SB Energy Corp.",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-7e26d134fd1ac467",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Neocloud",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-1f26fdb74b53792f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "星钥光子",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-f00bcb5014fe7fe4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "GSMA",
+        "type": "organization",
+        "aliases": [
+          "GSMA Intelligence"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c8d2fc34491dcebd846ab9d4",
+            "mention": "GSMA",
+            "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 打开 GSMA 官方页面，GSMA 为 Mobile Economy Canada 2026 报告发布主体，GSMA Intelligence 为其研究部门。",
+        "distinct_from": {}
+      },
+      {
+        "name": "5G Standalone",
+        "type": "technology",
+        "aliases": [
+          "5G SA",
+          "5G独立组网"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c8d2fc34491dcebd846ab9d4",
+            "mention": "5G standalone",
+            "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "原文明确 5G standalone 支持网络切片与高级企业和 AI 服务，加拿大流量占比不足 9%、美国 32%。",
+        "distinct_from": {}
+      },
+      {
+        "name": "GÉANT",
+        "type": "organization",
+        "aliases": [
+          "GEANT"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d6081968ec32a02da152d860",
+            "mention": "GÉANT",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 打开 GÉANT 官方页面，GÉANT 为泛欧科研教育网络组织，两条跨大西洋路由的运营主体。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Indefeasible Right of Use",
+        "type": "concept",
+        "aliases": [
+          "IRU"
+        ],
+        "supports": [
+          {
+            "node_id": "e-d6081968ec32a02da152d860",
+            "mention": "IRU",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "原文明确 GÉANT 以 IRU 协议获得 15 年专用频谱容量，可扩至约 10 Tbps。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Silicon Microring Modulator",
+        "type": "technology",
+        "aliases": [
+          "MRM",
+          "硅微环调制器"
+        ],
+        "supports": [
+          {
+            "node_id": "e-157741701ab0bf5f9200b144",
+            "mention": "硅微环调制器",
+            "source_url": "https://arxiv.org/abs/2612.31522"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "2026-12-26 打开 arXiv 摘要，silicon microring modulators 为高密度光互连关键器件，本文非线性动力学建模对象。",
+        "distinct_from": {}
+      },
+      {
+        "name": "NVIDIA HGX B300",
+        "type": "product",
+        "aliases": [
+          "HGX B300",
+          "B300 SXM"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7855168a55f1f21911d4e73f",
+            "mention": "HGX B300",
+            "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "NVIDIA 官方参考架构明确 HGX B300 基板由 8 颗 Blackwell GPU 经 NVLink 内连，B300 SXM 单 GPU 288GB HBM3e。",
+        "distinct_from": {}
+      },
+      {
+        "name": "HBM3e",
+        "type": "technology",
+        "aliases": [
+          "HBM3E"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7855168a55f1f21911d4e73f",
+            "mention": "HBM3e",
+            "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "规格表明确 B300 SXM 单 GPU 288GB HBM3e、带宽至 8 TB/s，为高带宽内存代际技术。",
+        "distinct_from": {}
+      },
+      {
+        "name": "SB Energy Corp.",
+        "type": "organization",
+        "aliases": [
+          "SB Energy"
+        ],
+        "supports": [
+          {
+            "node_id": "e-96850bdc38071f0593c165dd",
+            "mention": "SB Energy",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "SEC Form 10-Q 原文明确 SB Energy Corp. 为 105.0 十亿美元信用支持担保对应方。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Neocloud",
+        "type": "concept",
+        "aliases": [
+          "neoclouds"
+        ],
+        "supports": [
+          {
+            "node_id": "e-96850bdc38071f0593c165dd",
+            "mention": "neocloud",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "10-Q 原文以 neocloud 指代 GPU 云伙伴类别，披露其资本募集与土地电力获取挑战。",
+        "distinct_from": {}
+      },
+      {
+        "name": "星钥光子",
+        "type": "organization",
+        "aliases": [],
+        "supports": [
+          {
+            "node_id": "e-d9fd6d8f5ac14dd2851fe5d2",
+            "mention": "星钥光子",
+            "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html"
+          }
+        ],
+        "checked_date": "2026-12-26",
+        "verification": "江苏省人民政府官网原文明确星钥光子为苏州 8 英寸硅光量产线建设主体，2026-12-26 通线。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

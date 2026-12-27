@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 204,
+    "canonical_entity_count": 214,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3092,6 +3092,168 @@
           "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/"
         }
       ]
+    },
+    {
+      "id": "org-6471750ea78954eb",
+      "name": "GSMA",
+      "type": "organization",
+      "aliases": [
+        "GSMA",
+        "GSMA Intelligence"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c8d2fc34491dcebd846ab9d4",
+          "mention": "GSMA",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/"
+        }
+      ]
+    },
+    {
+      "id": "tech-c70de65a8969315e",
+      "name": "5G Standalone",
+      "type": "technology",
+      "aliases": [
+        "5G Standalone",
+        "5G SA",
+        "5G独立组网"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c8d2fc34491dcebd846ab9d4",
+          "mention": "5G standalone",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/"
+        }
+      ]
+    },
+    {
+      "id": "org-482468a3134d64b2",
+      "name": "GÉANT",
+      "type": "organization",
+      "aliases": [
+        "GÉANT",
+        "GEANT"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d6081968ec32a02da152d860",
+          "mention": "GÉANT",
+          "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years"
+        }
+      ]
+    },
+    {
+      "id": "concept-455fba6f2881041b",
+      "name": "Indefeasible Right of Use",
+      "type": "concept",
+      "aliases": [
+        "Indefeasible Right of Use",
+        "IRU"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d6081968ec32a02da152d860",
+          "mention": "IRU",
+          "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years"
+        }
+      ]
+    },
+    {
+      "id": "tech-d2cfbb4c2a08e830",
+      "name": "Silicon Microring Modulator",
+      "type": "technology",
+      "aliases": [
+        "Silicon Microring Modulator",
+        "MRM",
+        "硅微环调制器"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-157741701ab0bf5f9200b144",
+          "mention": "硅微环调制器",
+          "source_url": "https://arxiv.org/abs/2612.31522"
+        }
+      ]
+    },
+    {
+      "id": "product-a1517a944cba54de",
+      "name": "NVIDIA HGX B300",
+      "type": "product",
+      "aliases": [
+        "NVIDIA HGX B300",
+        "HGX B300",
+        "B300 SXM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7855168a55f1f21911d4e73f",
+          "mention": "HGX B300",
+          "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+        }
+      ]
+    },
+    {
+      "id": "tech-0e6359b5edee0d8a",
+      "name": "HBM3e",
+      "type": "technology",
+      "aliases": [
+        "HBM3e",
+        "HBM3E"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7855168a55f1f21911d4e73f",
+          "mention": "HBM3e",
+          "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components"
+        }
+      ]
+    },
+    {
+      "id": "org-7e26d134fd1ac467",
+      "name": "SB Energy Corp.",
+      "type": "organization",
+      "aliases": [
+        "SB Energy Corp.",
+        "SB Energy"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-96850bdc38071f0593c165dd",
+          "mention": "SB Energy",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ]
+    },
+    {
+      "id": "concept-1f26fdb74b53792f",
+      "name": "Neocloud",
+      "type": "concept",
+      "aliases": [
+        "Neocloud",
+        "neoclouds"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-96850bdc38071f0593c165dd",
+          "mention": "neocloud",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ]
+    },
+    {
+      "id": "org-f00bcb5014fe7fe4",
+      "name": "星钥光子",
+      "type": "organization",
+      "aliases": [
+        "星钥光子"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-d9fd6d8f5ac14dd2851fe5d2",
+          "mention": "星钥光子",
+          "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -4717,6 +4879,16 @@
       },
       "path": "nodes/e-157741701ab0bf5f9200b144.md",
       "resolved_entities": [
+        {
+          "id": "tech-d2cfbb4c2a08e830",
+          "name": "Silicon Microring Modulator",
+          "type": "technology",
+          "matched_aliases": [
+            "Silicon Microring Modulator",
+            "硅微环调制器",
+            "MRM"
+          ]
+        },
         {
           "id": "tech-silicon-photonics",
           "name": "Silicon Photonics",
@@ -9431,6 +9603,25 @@
           ]
         },
         {
+          "id": "product-a1517a944cba54de",
+          "name": "NVIDIA HGX B300",
+          "type": "product",
+          "matched_aliases": [
+            "NVIDIA HGX B300",
+            "B300 SXM",
+            "HGX B300"
+          ]
+        },
+        {
+          "id": "tech-0e6359b5edee0d8a",
+          "name": "HBM3e",
+          "type": "technology",
+          "matched_aliases": [
+            "HBM3E",
+            "HBM3e"
+          ]
+        },
+        {
           "id": "tech-ac43aeebbc1e0d62",
           "name": "NVIDIA NVLink",
           "type": "technology",
@@ -11928,6 +12119,22 @@
       "path": "nodes/e-96850bdc38071f0593c165dd.md",
       "resolved_entities": [
         {
+          "id": "concept-1f26fdb74b53792f",
+          "name": "Neocloud",
+          "type": "concept",
+          "matched_aliases": [
+            "Neocloud"
+          ]
+        },
+        {
+          "id": "org-7e26d134fd1ac467",
+          "name": "SB Energy Corp.",
+          "type": "organization",
+          "matched_aliases": [
+            "SB Energy"
+          ]
+        },
+        {
           "id": "org-nvidia",
           "name": "NVIDIA",
           "type": "organization",
@@ -13835,7 +14042,24 @@
         "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
       },
       "path": "nodes/e-c8d2fc34491dcebd846ab9d4.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-6471750ea78954eb",
+          "name": "GSMA",
+          "type": "organization",
+          "matched_aliases": [
+            "GSMA"
+          ]
+        },
+        {
+          "id": "tech-c70de65a8969315e",
+          "name": "5G Standalone",
+          "type": "technology",
+          "matched_aliases": [
+            "5G Standalone"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -14847,11 +15071,27 @@
       "path": "nodes/e-d6081968ec32a02da152d860.md",
       "resolved_entities": [
         {
+          "id": "concept-455fba6f2881041b",
+          "name": "Indefeasible Right of Use",
+          "type": "concept",
+          "matched_aliases": [
+            "IRU"
+          ]
+        },
+        {
           "id": "org-2ab6d53e717a0e0d",
           "name": "Nokia",
           "type": "organization",
           "matched_aliases": [
             "Nokia"
+          ]
+        },
+        {
+          "id": "org-482468a3134d64b2",
+          "name": "GÉANT",
+          "type": "organization",
+          "matched_aliases": [
+            "GÉANT"
           ]
         },
         {
@@ -15468,6 +15708,14 @@
       },
       "path": "nodes/e-d9fd6d8f5ac14dd2851fe5d2.md",
       "resolved_entities": [
+        {
+          "id": "org-f00bcb5014fe7fe4",
+          "name": "星钥光子",
+          "type": "organization",
+          "matched_aliases": [
+            "星钥光子"
+          ]
+        },
         {
           "id": "tech-silicon-photonics",
           "name": "Silicon Photonics",
@@ -24758,9 +25006,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 72,
-        "closed": 28,
-        "entity_candidates": 65,
+        "pending": 70,
+        "closed": 30,
+        "entity_candidates": 55,
         "relation_candidates": 59,
         "trend_candidates": 4
       },
@@ -25011,24 +25259,8 @@
         },
         {
           "id": "e-157741701ab0bf5f9200b144",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "mrm",
-              "mention": "硅微环调制器",
-              "verification": "摘要明确 silicon microring modulators 为高密度光互连关键器件，本文建模对象。",
-              "candidate": {
-                "name": "Silicon Microring Modulator",
-                "type": "technology",
-                "aliases": [
-                  "MRM",
-                  "硅微环调制器"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "摘要为建模方法与器件物理结论，未给出机构开发、产品采用或平台运行等可定向表达的实体关系，强行建边只能是共现推断。"
@@ -25929,37 +26161,7 @@
         {
           "id": "e-7855168a55f1f21911d4e73f",
           "state": "pending",
-          "entities": [
-            {
-              "key": "b300",
-              "mention": "HGX B300",
-              "verification": "原文明确 HGX B300 基板由 8 颗 Blackwell GPU 与 NVLink 组成，为本文规格对象。",
-              "candidate": {
-                "name": "NVIDIA HGX B300",
-                "type": "product",
-                "aliases": [
-                  "HGX B300",
-                  "B300 SXM"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "hbm3e",
-              "mention": "HBM3e",
-              "verification": "规格表明确 B300 SXM 单 GPU 288GB HBM3e。",
-              "candidate": {
-                "name": "HBM3e",
-                "type": "technology",
-                "aliases": [
-                  "HBM3E"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "nvidia",
@@ -25975,9 +26177,9 @@
                 "source_locator": "HGX B300 Baseboard 段与 Table 1",
                 "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-nvidia",
-              "object_id": null
+              "object_id": "product-a1517a944cba54de"
             }
           ],
           "trend_candidates": [],
@@ -26529,37 +26731,8 @@
         },
         {
           "id": "e-96850bdc38071f0593c165dd",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "sbenergy",
-              "mention": "SB Energy",
-              "verification": "原文明确 SB Energy Corp. 为 105.0 十亿美元信用支持担保的对应方。",
-              "candidate": {
-                "name": "SB Energy Corp.",
-                "type": "organization",
-                "aliases": [
-                  "SB Energy"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "neocloud",
-              "mention": "neocloud",
-              "verification": "原文以 neocloud 指代 GPU 云伙伴类别，披露其融资与土地电力挑战。",
-              "candidate": {
-                "name": "Neocloud",
-                "type": "concept",
-                "aliases": [
-                  "neoclouds"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "担保与承诺为金融合同关系，现行谓词表无信用担保类型，用 uses/develops 表达都会歪曲机制，故保留实体清单不建边。"
@@ -26876,37 +27049,7 @@
         {
           "id": "e-c8d2fc34491dcebd846ab9d4",
           "state": "pending",
-          "entities": [
-            {
-              "key": "gsma",
-              "mention": "GSMA",
-              "verification": "页面为 GSMA 官方发布，GSMA Intelligence 为其研究部门，报告主体明确。",
-              "candidate": {
-                "name": "GSMA",
-                "type": "organization",
-                "aliases": [
-                  "GSMA Intelligence"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "sa",
-              "mention": "5G standalone",
-              "verification": "原文明确 5G standalone 支持网络切片与高级企业和 AI 服务，为独立组网形态。",
-              "candidate": {
-                "name": "5G Standalone",
-                "type": "technology",
-                "aliases": [
-                  "5G SA",
-                  "5G独立组网"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "gsma",
@@ -26922,9 +27065,9 @@
                 "source_locator": "正文 Why network investment matters 与 performance 段",
                 "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-6471750ea78954eb",
+              "object_id": "tech-c70de65a8969315e"
             }
           ],
           "trend_candidates": [],
@@ -27037,36 +27180,7 @@
         {
           "id": "e-d6081968ec32a02da152d860",
           "state": "pending",
-          "entities": [
-            {
-              "key": "geant",
-              "mention": "GÉANT",
-              "verification": "页面为 GÉANT 官方发布，主体为泛欧科研教育网络组织。",
-              "candidate": {
-                "name": "GÉANT",
-                "type": "organization",
-                "aliases": [
-                  "GEANT"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "iru",
-              "mention": "IRU",
-              "verification": "原文明确以 Indefeasible Right of Use 协议获得 15 年专用频谱容量。",
-              "candidate": {
-                "name": "Indefeasible Right of Use",
-                "type": "concept",
-                "aliases": [
-                  "IRU"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "geant",
@@ -27082,9 +27196,9 @@
                 "source_locator": "首段 IRU agreement 句与 Two new routes 段",
                 "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-482468a3134d64b2",
+              "object_id": "concept-455fba6f2881041b"
             }
           ],
           "trend_candidates": [],
@@ -27162,20 +27276,7 @@
         {
           "id": "e-d9fd6d8f5ac14dd2851fe5d2",
           "state": "pending",
-          "entities": [
-            {
-              "key": "xingyao",
-              "mention": "星钥光子",
-              "verification": "原文明确星钥光子为 8 英寸硅光量产线的建设与报告主体。",
-              "candidate": {
-                "name": "星钥光子",
-                "type": "organization",
-                "aliases": [],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "xingyao",
@@ -27191,8 +27292,8 @@
                 "source_locator": "正文通线仪式与一期规划年产能段",
                 "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "org-f00bcb5014fe7fe4",
               "object_id": "tech-silicon-photonics"
             }
           ],
@@ -27751,8 +27852,7 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-c8d2fc34491dcebd846ab9d4"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -33162,14 +33262,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-61d50392db91b7ee14d00c569c25b3a1",
-          "kind": "semantic_enrichment",
-          "target_id": "e-157741701ab0bf5f9200b144",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-6488e3662f77797447895c829e3f5b9f",
           "kind": "semantic_enrichment",
           "target_id": "e-0f1b24afbbae4bd95e5fc1a3",
@@ -33485,14 +33577,6 @@
           "id": "task-ee8766efd13fc855d73f866731cb731f",
           "kind": "semantic_enrichment",
           "target_id": "e-71636bdf3605352a4ea33ebc",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-f10b71d6a6c63d0b9f6026a5f9d3a297",
-          "kind": "semantic_enrichment",
-          "target_id": "e-96850bdc38071f0593c165dd",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -34298,11 +34382,11 @@
         "active_assertion_anchors": 73,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 63,
-        "tasks": 150,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "abcbf34a92b9d7bc87305f6c614dcf291c556a529b9357fa7d04aea750a1b6f9"
+      "snapshot": "1b6fd03fb65b2e0cebd875d1c9ccd1a7bedb0c69f7d8e286f2fb6af7c6b540d4"
     }
   },
   "trends": {
@@ -34967,6 +35051,7 @@
           "org-credo",
           "org-e972546000b214f3",
           "org-ef05ef74122c50e1",
+          "org-f00bcb5014fe7fe4",
           "org-nvidia"
         ],
         "first": "2025-03-18",
@@ -35230,6 +35315,36 @@
       },
       {
         "kind": "node",
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-ef05ef74122c50e1",
+          "org-f00bcb5014fe7fe4"
+        ],
+        "first": "2026-04-22",
+        "last": "2026-12-26",
+        "quarters": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-157741701ab0bf5f9200b144",
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "w-spectrum",
         "title": "频谱与新频段",
         "signals": 4,
@@ -35251,35 +35366,6 @@
           "e-cce08ead73a5c8ed2839002b",
           "e-e9236de18ed25c5e5b7946b1",
           "e-f99137abcc898b894d4d0e46"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "o-sip",
-        "title": "硅光与异质集成",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-ef05ef74122c50e1"
-        ],
-        "first": "2026-04-22",
-        "last": "2026-12-26",
-        "quarters": [
-          0,
-          1,
-          1,
-          2
-        ],
-        "evidence_ids": [
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-157741701ab0bf5f9200b144",
-          "e-d9fd6d8f5ac14dd2851fe5d2"
         ],
         "covered_by": [],
         "state": "待命题化",
