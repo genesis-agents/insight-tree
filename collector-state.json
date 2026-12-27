@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 64,
+    "requests": 74,
     "cap": 171,
-    "cursor": "canada.ca"
+    "cursor": "chipsandcheese.com"
   },
   "day": {
     "date": "2026-12-27",
@@ -522,6 +522,36 @@
       "canada.ca": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "chipsandcheese.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -1898,7 +1928,7 @@
       "route_kind": "page",
       "digest": "2fbdf9f9ea61fb49ef90b4200f97397a9a549cfc1e8f7f070b6c0e06fe0d1bfc",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 08:09:58 GMT",
+      "modified": "Sun, 27 Dec 2026 07:23:58 GMT",
       "seen": [
         "1ca6db278cc2306fe61a240c3bba131a6fafd73096925967b7bb02b1f0250c1d",
         "502e7ec77197a2dc4184d86401c6f3c6a6f5ca307132fccfb870925a9adbebf9",
@@ -1986,9 +2016,9 @@
       "route_url": "https://www.caterpillar.com/",
       "preferred_url": "https://www.caterpillar.com/",
       "route_kind": "page",
-      "digest": "584cea7447e3b9e5cc814dc9129cef2f542cb00c5170b458a841f2b6db173ca5",
-      "etag": "\"51b55-6638ad87b7e64-gzip\"",
-      "modified": "Sat, 26 Dec 2026 15:10:48 GMT",
+      "digest": "82dabf970e9125bcee68b6435c7f2d835b31f54421da911f9c38f64ad0acd0d8",
+      "etag": "\"51b55-6639f93c60f72-gzip\"",
+      "modified": "Sun, 27 Dec 2026 15:54:50 GMT",
       "seen": [
         "680e88ba42df722ba8a79af3f8eaeefde708def0c777c541c5c069cc8d53a331",
         "8aaf5f95237637fb07c87a158b13ecc4d19f89a6a66f25665b8d1218debd2ea1",
@@ -2076,7 +2106,7 @@
       "route_url": "https://www.celestica.com/",
       "preferred_url": "https://www.celestica.com/",
       "route_kind": "page",
-      "digest": "17c8dd2bc404269833caf7cf9717f65b395638c9bc2fda69ab9b597b08c91c34",
+      "digest": "2da3b3e27c2cc74e78f47a9fa5fe6638364472a54f072b15d53f1bfee9dfc8c2",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2136,8 +2166,8 @@
       "route_url": "https://www.cerebras.ai/",
       "preferred_url": "https://www.cerebras.ai/",
       "route_kind": "page",
-      "digest": "7dbc24d9892a7134a675db9e9a2190ca955f156ef3a39c3792dd676cbd2ee364",
-      "etag": "\"656gmdtmb4bso9\"",
+      "digest": "8ea748119d73a2a2ee36fdafaa584c8a378de4140ff2f83d77b54453e70041e7",
+      "etag": "\"yj21vok8yobsnz\"",
       "modified": null,
       "seen": [
         "c7518c16195a3e6efcd171b545d2064320176b5d83d1df3248cca0c819729c07",
@@ -3222,11 +3252,11 @@
       ]
     },
     "chipsandcheese.com": {
-      "route_url": "https://chipsandcheese.com/",
+      "route_url": "https://chipsandcheese.com/feed",
       "preferred_url": "https://chipsandcheese.com/feed",
       "route_kind": "page",
-      "digest": "9949c1760d61e788ef5fa0e9249a32791902aba6382d2f939c7370189e05527d",
-      "etag": null,
+      "digest": "e6ae15d42b4dd8a158305e3f6fdd950338f857fd4859ba45df150fcca833da95",
+      "etag": "W/\"1acebc-Eqf6asQTx5y/TIf/Yk5Db0KDAdI\"",
       "modified": null,
       "seen": []
     },
@@ -7514,5 +7544,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:29:44.738890Z"
+  "updated_at": "2026-12-27T17:30:37.030310Z"
 }
