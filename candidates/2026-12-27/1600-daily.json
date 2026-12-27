@@ -4116,6 +4116,19 @@
       "status": "blocked",
       "reason": "robots HTTP 202",
       "requests": 2
+    },
+    {
+      "domain": "ietf.org",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "illinois.edu",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
     }
   ]
 }
