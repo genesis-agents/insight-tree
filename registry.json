@@ -9203,6 +9203,160 @@
       "entity_issues": []
     },
     {
+      "event_key": "nvidia-hgx-b300-reference-architecture-specs-20261117",
+      "title": "NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s",
+      "checked_date": "2026-12-26",
+      "parent": "ai-hbm-packaging",
+      "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+      "summary": "NVIDIA Enterprise Reference Architecture 组件页（2026-11-17 更新）给出 HGX B300 规格：8 颗 Blackwell GPU 经 NVLink 内连、每 GPU 800 Gb/s 以太网（2x400 Gb/s ConnectX-8）；B300 SXM 单 GPU 288GB HBM3e、GPU 带宽至 8 TB/s、单节点 2.30TB HBM3e 与至 64 TB/s 聚合带宽；第五代 NVLink/NVSwitch 总聚合带宽 14.4 TB/s、GPU-to-GPU 带宽 1800 GB/s。",
+      "source_type": "厂商官方技术文档（NVIDIA Reference Architectures）",
+      "event_date": "2026-11-17",
+      "source_key": "url:https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+      "id": "e-7855168a55f1f21911d4e73f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NVIDIA",
+        "HGX B300",
+        "HBM3e",
+        "NVLink",
+        "Blackwell"
+      ],
+      "related": [
+        "n-scaleup"
+      ],
+      "entities": [
+        "org-nvidia",
+        "tech-ac43aeebbc1e0d62"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "单加速器 HBM 容量",
+          "value": "288 GB",
+          "context": "NVIDIA B300 SXM 单 GPU HBM3e，官方参考架构 Table 1",
+          "as_of": "2026-11-17",
+          "basis": "厂商规格",
+          "indicator": "accelerator-hbm-capacity",
+          "number": 288,
+          "subject": "NVIDIA B300 SXM 单 GPU"
+        },
+        {
+          "label": "单加速器 HBM 带宽",
+          "value": "8 TB/s",
+          "context": "NVIDIA B300 SXM GPU 带宽 Up to 8 TB/s，官方峰值规格",
+          "as_of": "2026-11-17",
+          "basis": "厂商规格",
+          "indicator": "accelerator-hbm-bandwidth",
+          "number": 8,
+          "subject": "NVIDIA B300 SXM 单 GPU（峰值）"
+        },
+        {
+          "label": "单加速器 scale-up 互联带宽",
+          "value": "1.8 TB/s（1800 GB/s）",
+          "context": "第五代 NVLink GPU-to-GPU 带宽 1800 GB/s，原文未拆单双向",
+          "as_of": "2026-11-17",
+          "basis": "厂商规格",
+          "indicator": "accelerator-scaleup-bandwidth",
+          "number": 1.8,
+          "subject": "NVIDIA B300 NVLink GPU-to-GPU（原文口径）"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "文档为 NVIDIA 官方参考架构，发布主体明确。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "b300",
+            "mention": "HGX B300",
+            "verification": "原文明确 HGX B300 基板由 8 颗 Blackwell GPU 与 NVLink 组成，为本文规格对象。",
+            "candidate": {
+              "name": "NVIDIA HGX B300",
+              "type": "product",
+              "aliases": [
+                "HGX B300",
+                "B300 SXM"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nvlink",
+            "mention": "NVLink",
+            "verification": "原文明确第五代 NVLink/NVSwitch 提供 GPU 间互联与 1800 GB/s 带宽。",
+            "canonical_id": "tech-ac43aeebbc1e0d62"
+          },
+          {
+            "key": "hbm3e",
+            "mention": "HBM3e",
+            "verification": "规格表明确 B300 SXM 单 GPU 288GB HBM3e。",
+            "candidate": {
+              "name": "HBM3e",
+              "type": "technology",
+              "aliases": [
+                "HBM3E"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "nvidia",
+            "predicate": "develops",
+            "object": "b300",
+            "statement": "NVIDIA 开发 HGX B300 基板平台，8 颗 Blackwell GPU 经第五代 NVLink 内连。",
+            "boundary": "限官方参考架构规格口径，非独立性能实测。",
+            "verification": "官方文档 HGX B300 Baseboard 段与 Table 1/2 明确平台构成与规格。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "hardware",
+              "mode": "development",
+              "source_locator": "HGX B300 Baseboard 段与 Table 1",
+              "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 222,
+        "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
+      },
+      "path": "nodes/e-7855168a55f1f21911d4e73f.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "tech-ac43aeebbc1e0d62",
+          "name": "NVIDIA NVLink",
+          "type": "technology",
+          "matched_aliases": [
+            "NVLink"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "sec-runtime-defense",
       "title": "CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用",
       "event_key": "crowdstrike-to-acquire-dreadnode-20261103",
@@ -11596,6 +11750,110 @@
       "entity_issues": []
     },
     {
+      "event_key": "nvidia-form-10q-neocloud-guarantees-20261209",
+      "title": "NVIDIA 10-Q 披露 neocloud 融资与土地电力挑战：担保最大敞口 1180 亿美元，SB Energy 占 1050 亿",
+      "checked_date": "2026-12-26",
+      "parent": "ai-facility-energy",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "summary": "NVIDIA 2026-12-09 提交的 Form 10-Q（季度截至 2026-10-25）披露：neocloud 伙伴已出现并可能继续出现资本募集延迟或变更、土地与电力获取及数据中心基础设施按期完工挑战；截至 2026-10-25 担保最大总敞口 118.0 十亿美元，其中 SB Energy 信用支持担保 105.0 十亿、电力与系统 9.5 十亿、neocloud 土地电力壳体 3.5 十亿，迄今未发生担保付款。",
+      "source_type": "监管文件（SEC Form 10-Q，季度截至 2026-10-25）",
+      "event_date": "2026-12-09",
+      "source_key": "url:https://sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "id": "e-96850bdc38071f0593c165dd",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NVIDIA",
+        "Form 10-Q",
+        "neocloud",
+        "SB Energy",
+        "land power shell"
+      ],
+      "related": [
+        "ai-grid-workload-orchestration"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "担保最大总敞口",
+          "value": "118.0 十亿美元",
+          "context": "截至 2026-10-25，SB Energy 105.0 + 电力与系统 9.5 + neocloud 土地电力壳体 3.5"
+        },
+        {
+          "label": "neocloud 担保托管金",
+          "value": "712 百万美元",
+          "context": "伙伴托管以部分缓释 3.5 十亿美元土地电力壳体担保敞口"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "文件为 NVIDIA Corporation 向 SEC 提交的 Form 10-Q，申报主体明确。",
+            "canonical_id": "org-nvidia"
+          },
+          {
+            "key": "sbenergy",
+            "mention": "SB Energy",
+            "verification": "原文明确 SB Energy Corp. 为 105.0 十亿美元信用支持担保的对应方。",
+            "candidate": {
+              "name": "SB Energy Corp.",
+              "type": "organization",
+              "aliases": [
+                "SB Energy"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "neocloud",
+            "mention": "neocloud",
+            "verification": "原文以 neocloud 指代 GPU 云伙伴类别，披露其融资与土地电力挑战。",
+            "candidate": {
+              "name": "Neocloud",
+              "type": "concept",
+              "aliases": [
+                "neoclouds"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "担保与承诺为金融合同关系，现行谓词表无信用担保类型，用 uses/develops 表达都会歪曲机制，故保留实体清单不建边。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d5b9e54d3c9425e663c0f9de"
+        ],
+        "rationale": "近邻为 NVIDIA 2027 财年第三财季财报营收叶（2026-11-17 业绩发布）；本条为 2026-12-09 提交的 Form 10-Q 中 neocloud 融资/土地电力挑战与 118.0 十亿美元担保敞口披露，来源文件、事实集合与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 222,
+        "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
+      },
+      "path": "nodes/e-96850bdc38071f0593c165dd.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
       "source_type": "厂商官方技术博客",
       "summary": "Cloudflare 2026-12-23 官方博客称，其 Workers AI 把分词、视觉编码、预填充与解码拆为独立可扩缩服务（TEPD 分离），先在 DeepSeek-V4.1-Flash-1214 部署上线：生产流量切换后 p95 首 token 延迟下降 51.9%（10.31 秒降至 4.96 秒），提示词吞吐提升 24.2%，预填充队列 p99 等待减半；分词服务纯 CPU 运行，四个单 GPU 编码副本支撑整个生产部署，分词与编码服务基于 vLLM 入口，KV 缓存经 Mooncake 跨 pod 共享，并以 KV 缓存感知路由跳过已缓存前缀的重复图像编码。",
@@ -13394,6 +13652,108 @@
       "entity_issues": []
     },
     {
+      "event_key": "gsma-canada-mobile-economy-5g-sa-traffic-20261126",
+      "title": "GSMA：加拿大 5G 覆盖逾 94% 人口，但独立组网流量占比不足 9%，美国为 32%",
+      "checked_date": "2026-12-26",
+      "parent": "w-core",
+      "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+      "summary": "GSMA 2026-11-26 发布 Mobile Economy Canada 2026 相关分析：加拿大 5G 覆盖逾 94% 人口、占连接近 63%，但 5G standalone 流量占比不足 9%，美国为 32%；加拿大数据中心容量约 1.4 GW，美国逾 40 GW；加拿大已指配中频频谱约 960 MHz，北美 2035–2040 年需 2.1–2.9 GHz 中频。",
+      "source_type": "行业组织官方发布（GSMA，Mobile Economy Canada 2026）",
+      "event_date": "2026-11-26",
+      "source_key": "url:https://gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment",
+      "id": "e-c8d2fc34491dcebd846ab9d4",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "GSMA",
+        "Canada",
+        "5G standalone",
+        "Mobile Economy Canada 2026",
+        "spectrum"
+      ],
+      "related": [
+        "wireless"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "加拿大 5G standalone 流量占比",
+          "value": "不足 9%",
+          "context": "GSMA Intelligence 口径，2026 年报告；美国为 32%"
+        },
+        {
+          "label": "加拿大数据中心容量",
+          "value": "约 1.4 GW",
+          "context": "GSMA 报告口径；美国逾 40 GW"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "gsma",
+            "mention": "GSMA",
+            "verification": "页面为 GSMA 官方发布，GSMA Intelligence 为其研究部门，报告主体明确。",
+            "candidate": {
+              "name": "GSMA",
+              "type": "organization",
+              "aliases": [
+                "GSMA Intelligence"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sa",
+            "mention": "5G standalone",
+            "verification": "原文明确 5G standalone 支持网络切片与高级企业和 AI 服务，为独立组网形态。",
+            "candidate": {
+              "name": "5G Standalone",
+              "type": "technology",
+              "aliases": [
+                "5G SA",
+                "5G独立组网"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "gsma",
+            "predicate": "publishes",
+            "object": "sa",
+            "statement": "GSMA 发布 Mobile Economy Canada 2026 分析，量化加拿大 5G standalone 流量占比不足 9%。",
+            "boundary": "限该报告口径与 2026 年数据，非逐网实测。",
+            "verification": "2026-12-26 打开 GSMA 官方页面，标题、发布日期与正文数字逐项核对一致。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "正文 Why network investment matters 与 performance 段",
+              "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 222,
+        "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
+      },
+      "path": "nodes/e-c8d2fc34491dcebd846ab9d4.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-22",
       "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
       "summary": "Samsung Semiconductor 官方产品页显示 Exynos Modem 2700 已量产：4nm 工艺、支持 3GPP Release 19 与 NR-NTN、LTE D2C，NB-IoT NTN 接收由 2Rx 提升至 4Rx，内置 mNPU 做 AI 辅助信号处理，封装尺寸最多缩小 16%。",
@@ -14284,6 +14644,151 @@
       "entity_issues": []
     },
     {
+      "event_key": "geant-transatlantic-spectrum-routes-iru-20261203",
+      "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+      "checked_date": "2026-12-26",
+      "parent": "o-dci",
+      "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+      "summary": "GÉANT 2026-12-03 宣布两条欧美跨大西洋路由投运：经与 EXA Infrastructure 的 15 年 IRU 获得专用频谱容量，可按需扩至合计约 10 Tbps；北线 AEC-2 (Havfrue) 哥本哈根至新泽西并接 Internet2 MANLAN，南线 Anjana 马德里至南卡罗来纳 Myrtle Beach 并接 AMPATH；Nokia 1830 Global Express 相干光平台承载两线。",
+      "source_type": "机构官方发布（GÉANT CONNECT）",
+      "event_date": "2026-12-03",
+      "source_key": "url:https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+      "id": "e-d6081968ec32a02da152d860",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "GÉANT",
+        "EXA Infrastructure",
+        "Nokia",
+        "Internet2",
+        "transatlantic",
+        "IRU spectrum",
+        "DCI"
+      ],
+      "related": [
+        "o-transport"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "org-8533f7b52fecc8de",
+        "tech-dci"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "跨大西洋专用频谱可扩展容量",
+          "value": "约 10 Tbps",
+          "context": "两条路由合计上限，按需扩展，15 年 IRU"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "geant",
+            "mention": "GÉANT",
+            "verification": "页面为 GÉANT 官方发布，主体为泛欧科研教育网络组织。",
+            "candidate": {
+              "name": "GÉANT",
+              "type": "organization",
+              "aliases": [
+                "GEANT"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "verification": "原文明确 Nokia 1830 Global Express 相干光平台承载两条路由并负责开通验收。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "internet2",
+            "mention": "Internet2",
+            "verification": "原文明确北线经 MANLAN 与 Internet2 互联。",
+            "canonical_id": "org-8533f7b52fecc8de"
+          },
+          {
+            "key": "iru",
+            "mention": "IRU",
+            "verification": "原文明确以 Indefeasible Right of Use 协议获得 15 年专用频谱容量。",
+            "candidate": {
+              "name": "Indefeasible Right of Use",
+              "type": "concept",
+              "aliases": [
+                "IRU"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "DCI",
+            "verification": "跨数据中心互联为本条跨洋路由的既有规范概念，parent 为 o-dci 跨数据中心光互联。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "geant",
+            "predicate": "uses",
+            "object": "iru",
+            "statement": "GÉANT 以 15 年 IRU 获得跨大西洋专用频谱容量，可扩至约 10 Tbps。",
+            "boundary": "限 GN5-IC1 两条路由与科研教育网场景。",
+            "verification": "官方页面首段与路由段明确 IRU 协议与容量上限。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "information_state",
+              "mode": "production",
+              "source_locator": "首段 IRU agreement 句与 Two new routes 段",
+              "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 222,
+        "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
+      },
+      "path": "nodes/e-d6081968ec32a02da152d860.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "org-8533f7b52fecc8de",
+          "name": "Internet2",
+          "type": "organization",
+          "matched_aliases": [
+            "Internet2"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-21",
       "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
       "summary": "Nokia 官方稿称其与 Airtel Africa 在 Airtel Zambia 位于 Ndola 的商用现网开通全球首个双频 FDD Massive MIMO 现场部署，进入真实网络性能测试与优化阶段，目标是在不新增频谱下提升容量与频谱效率。",
@@ -14783,6 +15288,108 @@
           "type": "project",
           "matched_aliases": [
             "NumericBridge"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "xingyao-8inch-silicon-photonics-line-suzhou-20261226",
+      "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
+      "checked_date": "2026-12-26",
+      "parent": "o-sip",
+      "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+      "summary": "江苏省人民政府官网报道：2026-12-26 太湖光谷集成光路重大平台星钥光子 8 英寸硅光量产线在苏州举行通线仪式并揭幕首片晶圆，一期规划年产能 6 万片晶圆，服务光通信、光计算与光显示领域。",
+      "source_type": "政府官网发布（江苏省人民政府，来源新华日报）",
+      "event_date": "2026-12-26",
+      "source_key": "url:https://jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+      "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "星钥光子",
+        "硅光",
+        "Silicon Photonics",
+        "8英寸",
+        "苏州"
+      ],
+      "related": [
+        "o-device"
+      ],
+      "entities": [
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2026-12-26",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "一期规划年产能",
+          "value": "6 万片晶圆",
+          "context": "8 英寸硅光量产线一期规划，非已实现产量"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "xingyao",
+            "mention": "星钥光子",
+            "verification": "原文明确星钥光子为 8 英寸硅光量产线的建设与报告主体。",
+            "candidate": {
+              "name": "星钥光子",
+              "type": "organization",
+              "aliases": [],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sip",
+            "mention": "Silicon Photonics",
+            "verification": "标签对应原文硅光量产线，Silicon Photonics 为既有规范概念。",
+            "canonical_id": "tech-silicon-photonics"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "xingyao",
+            "predicate": "develops",
+            "object": "sip",
+            "statement": "星钥光子建设 8 英寸硅光量产线，一期规划年产能 6 万片晶圆。",
+            "boundary": "限通线仪式报道口径，规划产能非已实现产量。",
+            "verification": "2026-12-26 打开江苏省人民政府官网原文，产线主体、通线日期与规划产能明确。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "technical_mechanism",
+              "mode": "development",
+              "source_locator": "正文通线仪式与一期规划年产能段",
+              "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-362826c558e046ae7a7c5388",
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "近邻一为 NVIDIA 2025-03-18 硅光 CPO 交换机发布，近邻二为 iPronics 硅光光路交换机 2026-12-09 部署；本条为星钥光子 2026-12-26 苏州 8 英寸硅光量产线通线，主体、机制（制造产能 vs 产品/部署）、来源与事件均不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 222,
+        "base_sha": "64da537d6c7c17a737eba6496d2b5b8a78d656dd"
+      },
+      "path": "nodes/e-d9fd6d8f5ac14dd2851fe5d2.md",
+      "resolved_entities": [
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "silicon photonics",
+            "硅光"
           ]
         }
       ],
@@ -24066,10 +24673,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 66,
+        "pending": 71,
         "closed": 28,
-        "entity_candidates": 55,
-        "relation_candidates": 55,
+        "entity_candidates": 64,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -25211,6 +25818,63 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-7855168a55f1f21911d4e73f",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "b300",
+              "mention": "HGX B300",
+              "verification": "原文明确 HGX B300 基板由 8 颗 Blackwell GPU 与 NVLink 组成，为本文规格对象。",
+              "candidate": {
+                "name": "NVIDIA HGX B300",
+                "type": "product",
+                "aliases": [
+                  "HGX B300",
+                  "B300 SXM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "hbm3e",
+              "mention": "HBM3e",
+              "verification": "规格表明确 B300 SXM 单 GPU 288GB HBM3e。",
+              "candidate": {
+                "name": "HBM3e",
+                "type": "technology",
+                "aliases": [
+                  "HBM3E"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "nvidia",
+              "predicate": "develops",
+              "object": "b300",
+              "statement": "NVIDIA 开发 HGX B300 基板平台，8 颗 Blackwell GPU 经第五代 NVLink 内连。",
+              "boundary": "限官方参考架构规格口径，非独立性能实测。",
+              "verification": "官方文档 HGX B300 Baseboard 段与 Table 1/2 明确平台构成与规格。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "hardware",
+                "mode": "development",
+                "source_locator": "HGX B300 Baseboard 段与 Table 1",
+                "predicate_reason": "原文为厂商自有平台规格，主体研发关系明确，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-nvidia",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-7c64d7d26390da4bff724495",
           "state": "pending",
           "entities": [
@@ -25755,6 +26419,43 @@
           "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
         },
         {
+          "id": "e-96850bdc38071f0593c165dd",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "sbenergy",
+              "mention": "SB Energy",
+              "verification": "原文明确 SB Energy Corp. 为 105.0 十亿美元信用支持担保的对应方。",
+              "candidate": {
+                "name": "SB Energy Corp.",
+                "type": "organization",
+                "aliases": [
+                  "SB Energy"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "neocloud",
+              "mention": "neocloud",
+              "verification": "原文以 neocloud 指代 GPU 云伙伴类别，披露其融资与土地电力挑战。",
+              "candidate": {
+                "name": "Neocloud",
+                "type": "concept",
+                "aliases": [
+                  "neoclouds"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "担保与承诺为金融合同关系，现行谓词表无信用担保类型，用 uses/develops 表达都会歪曲机制，故保留实体清单不建边。"
+        },
+        {
           "id": "e-9a5685a750a3733ac422f1a5",
           "state": "pending",
           "entities": [],
@@ -26064,6 +26765,63 @@
           "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
         },
         {
+          "id": "e-c8d2fc34491dcebd846ab9d4",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "gsma",
+              "mention": "GSMA",
+              "verification": "页面为 GSMA 官方发布，GSMA Intelligence 为其研究部门，报告主体明确。",
+              "candidate": {
+                "name": "GSMA",
+                "type": "organization",
+                "aliases": [
+                  "GSMA Intelligence"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "sa",
+              "mention": "5G standalone",
+              "verification": "原文明确 5G standalone 支持网络切片与高级企业和 AI 服务，为独立组网形态。",
+              "candidate": {
+                "name": "5G Standalone",
+                "type": "technology",
+                "aliases": [
+                  "5G SA",
+                  "5G独立组网"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "gsma",
+              "predicate": "publishes",
+              "object": "sa",
+              "statement": "GSMA 发布 Mobile Economy Canada 2026 分析，量化加拿大 5G standalone 流量占比不足 9%。",
+              "boundary": "限该报告口径与 2026 年数据，非逐网实测。",
+              "verification": "2026-12-26 打开 GSMA 官方页面，标题、发布日期与正文数字逐项核对一致。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "正文 Why network investment matters 与 performance 段",
+                "predicate_reason": "原文为 GSMA 正式发布的研究分析，故用 publishes 而非 develops 或共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-cbc79a76e59a7b23b78caae3",
           "state": "pending",
           "entities": [],
@@ -26168,6 +26926,62 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-d6081968ec32a02da152d860",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "geant",
+              "mention": "GÉANT",
+              "verification": "页面为 GÉANT 官方发布，主体为泛欧科研教育网络组织。",
+              "candidate": {
+                "name": "GÉANT",
+                "type": "organization",
+                "aliases": [
+                  "GEANT"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "iru",
+              "mention": "IRU",
+              "verification": "原文明确以 Indefeasible Right of Use 协议获得 15 年专用频谱容量。",
+              "candidate": {
+                "name": "Indefeasible Right of Use",
+                "type": "concept",
+                "aliases": [
+                  "IRU"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "geant",
+              "predicate": "uses",
+              "object": "iru",
+              "statement": "GÉANT 以 15 年 IRU 获得跨大西洋专用频谱容量，可扩至约 10 Tbps。",
+              "boundary": "限 GN5-IC1 两条路由与科研教育网场景。",
+              "verification": "官方页面首段与路由段明确 IRU 协议与容量上限。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "information_state",
+                "mode": "production",
+                "source_locator": "首段 IRU agreement 句与 Two new routes 段",
+                "predicate_reason": "原文证明 GÉANT 实际以 IRU 作为容量获取机制，故用 uses 并限定生产场景。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-d779c48c530416b328988429",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -26233,6 +27047,46 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "xingyao",
+              "mention": "星钥光子",
+              "verification": "原文明确星钥光子为 8 英寸硅光量产线的建设与报告主体。",
+              "candidate": {
+                "name": "星钥光子",
+                "type": "organization",
+                "aliases": [],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "xingyao",
+              "predicate": "develops",
+              "object": "sip",
+              "statement": "星钥光子建设 8 英寸硅光量产线，一期规划年产能 6 万片晶圆。",
+              "boundary": "限通线仪式报道口径，规划产能非已实现产量。",
+              "verification": "2026-12-26 打开江苏省人民政府官网原文，产线主体、通线日期与规划产能明确。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "technical_mechanism",
+                "mode": "development",
+                "source_locator": "正文通线仪式与一期规划年产能段",
+                "predicate_reason": "原文证明主体建设硅光制造能力，故用 develops 并限定规划口径。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-silicon-photonics"
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -26788,7 +27642,8 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-c8d2fc34491dcebd846ab9d4"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -26841,7 +27696,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 117,
+      "verified_evidence": 122,
       "evidence_with_relations": 40,
       "entities_with_relations": 89,
       "trends_with_related_evidence_pending_review": 35,
@@ -27441,7 +28296,7 @@
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "related_verified_events": 7,
+        "related_verified_events": 8,
         "candidate_evidence": [
           {
             "id": "e-88e6d2430e56e5470bc9bb2a",
@@ -27484,6 +28339,16 @@
             ]
           },
           {
+            "id": "e-d6081968ec32a02da152d860",
+            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+            "source_type": "机构官方发布（GÉANT CONNECT）",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
             "id": "e-3fca8079600546da742aff41",
             "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
             "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
@@ -27509,6 +28374,84 @@
             "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
+        "id": "n-scaleup",
+        "title": "Scale-up / 超节点互联",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-623b39b71cc769727be98a3b",
+            "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-7855168a55f1f21911d4e73f",
+            "title": "NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s",
+            "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+            "source_type": "厂商官方技术文档（NVIDIA Reference Architectures）",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-592b203ed43f7f2011bb1f6f",
+            "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-11-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-uec-11-20261012",
+            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+            "source_type": "标准组织公告",
+            "event_date": "2026-10-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-33e145d5b538ea9f109a1d33",
+            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
+            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
             "reasons": [
               "related"
             ]
@@ -27585,58 +28528,48 @@
         "state": "review_existing"
       },
       {
-        "id": "n-scaleup",
-        "title": "Scale-up / 超节点互联",
+        "id": "o-sip",
+        "title": "硅光与异质集成",
         "related_verified_events": 6,
         "candidate_evidence": [
           {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-623b39b71cc769727be98a3b",
-            "title": "Credo 2027 财年第二季度营收 5.40 亿美元同比增长 101.5%，三季度指引 6.45–6.55 亿美元",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
-            "source_type": "SEC 8-K 附件（财报新闻稿）",
-            "event_date": "2026-12-01",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-592b203ed43f7f2011bb1f6f",
-            "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
-            "source_type": "SEC 8-K 附件（财报新闻稿）",
-            "event_date": "2026-11-03",
+            "id": "e-d9fd6d8f5ac14dd2851fe5d2",
+            "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
+            "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+            "source_type": "政府官网发布（江苏省人民政府，来源新华日报）",
+            "event_date": "2026-12-26",
             "reasons": [
               "parent"
             ]
           },
           {
-            "id": "e-n-uec-11-20261012",
-            "title": "UEC 发布 Ultra Ethernet Specification 1.1",
-            "source_url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
-            "source_type": "标准组织公告",
-            "event_date": "2026-10-12",
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
             "reasons": [
               "related"
             ]
           },
           {
-            "id": "e-33e145d5b538ea9f109a1d33",
-            "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
-            "source_url": "https://www.broadcom.com/company/news/product-releases/64031",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-03-12",
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
             "reasons": [
-              "related"
+              "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "parent"
             ]
           },
           {
@@ -27645,6 +28578,16 @@
             "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-11",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
             "reasons": [
               "related"
             ]
@@ -27957,64 +28900,6 @@
             "event_date": "2025-03-18",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-sip",
-        "title": "硅光与异质集成",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d843efc125f297447c3db377",
-            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
-            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-71636bdf3605352a4ea33ebc",
-            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
-            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-04-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -28347,6 +29232,44 @@
         "state": "review_existing"
       },
       {
+        "id": "w-core",
+        "title": "Agentic Core / AI 原生核心网",
+        "related_verified_events": 3,
+        "candidate_evidence": [
+          {
+            "id": "e-01b1c0fbc69f68fb5e90d0d5",
+            "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c8d2fc34491dcebd846ab9d4",
+            "title": "GSMA：加拿大 5G 覆盖逾 94% 人口，但独立组网流量占比不足 9%，美国为 32%",
+            "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+            "source_type": "行业组织官方发布（GSMA，Mobile Economy Canada 2026）",
+            "event_date": "2026-11-26",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-test",
         "title": "网络仿真与自主实验闭环",
         "related_verified_events": 2,
@@ -28481,34 +29404,6 @@
             "event_date": "2025-10-17",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-core",
-        "title": "Agentic Core / AI 原生核心网",
-        "related_verified_events": 2,
-        "candidate_evidence": [
-          {
-            "id": "e-01b1c0fbc69f68fb5e90d0d5",
-            "title": "Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通",
-            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-telefonica-germany-achieve-interoperable-quantum-safe-5g-roaming",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-w-air-alliance",
-            "title": "AI-RAN Alliance：三类发展方向",
-            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
-            "source_type": "联盟白皮书",
-            "event_date": "2024-12",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -29020,6 +29915,18 @@
           "parent": "n-kv2"
         },
         {
+          "id": "evt-3faabd2d6f9633cb01c3ac80e1ef9fc0",
+          "event_key": "nvidia-hgx-b300-reference-architecture-specs-20261117",
+          "evidence_id": "e-7855168a55f1f21911d4e73f",
+          "title": "NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s",
+          "event_date": "2026-11-17",
+          "date_precision": "day",
+          "source_url": "https://docs.nvidia.com/reference-architectures/hgx-ai-factory/components",
+          "source_type": "厂商官方技术文档（NVIDIA Reference Architectures）",
+          "checked_date": "2026-12-26",
+          "parent": "ai-hbm-packaging"
+        },
+        {
           "id": "evt-41102be43040f8d40a3894f1e77d5d61",
           "event_key": "att-aws-interconnect-last-mile-ga-20261130",
           "evidence_id": "e-82c1c76b43e420446caa5a47",
@@ -29054,6 +29961,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-26",
           "parent": "n-kvdn"
+        },
+        {
+          "id": "evt-44df6282d5d5ae8f533709f1629d95da",
+          "event_key": "gsma-canada-mobile-economy-5g-sa-traffic-20261126",
+          "evidence_id": "e-c8d2fc34491dcebd846ab9d4",
+          "title": "GSMA：加拿大 5G 覆盖逾 94% 人口，但独立组网流量占比不足 9%，美国为 32%",
+          "event_date": "2026-11-26",
+          "date_precision": "day",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/public-policy/canadas-digital-future-requires-a-step-up-in-mobile-investment/",
+          "source_type": "行业组织官方发布（GSMA，Mobile Economy Canada 2026）",
+          "checked_date": "2026-12-26",
+          "parent": "w-core"
         },
         {
           "id": "evt-47de32eddc5d99cc93713b3c7cd0f125",
@@ -29186,6 +30105,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-25",
           "parent": "w-ai-ran-cpu"
+        },
+        {
+          "id": "evt-657b23578f7dfde1ae1a79100c81cc27",
+          "event_key": "xingyao-8inch-silicon-photonics-line-suzhou-20261226",
+          "evidence_id": "e-d9fd6d8f5ac14dd2851fe5d2",
+          "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
+          "event_date": "2026-12-26",
+          "date_precision": "day",
+          "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html",
+          "source_type": "政府官网发布（江苏省人民政府，来源新华日报）",
+          "checked_date": "2026-12-26",
+          "parent": "o-sip"
         },
         {
           "id": "evt-66ddd7edc4ed1406ce362b5b138d4f28",
@@ -29332,6 +30263,18 @@
           "parent": "w-air"
         },
         {
+          "id": "evt-88d67928b44f15f3c1380b9e9fee6c3d",
+          "event_key": "geant-transatlantic-spectrum-routes-iru-20261203",
+          "evidence_id": "e-d6081968ec32a02da152d860",
+          "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+          "event_date": "2026-12-03",
+          "date_precision": "day",
+          "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+          "source_type": "机构官方发布（GÉANT CONNECT）",
+          "checked_date": "2026-12-26",
+          "parent": "o-dci"
+        },
+        {
           "id": "evt-894b8fa6ef8230779c2abe980815ba45",
           "event_key": "ciena-mofn-architecture-technical-note-20260514",
           "evidence_id": "e-071a7ad4a0538da550b9400c",
@@ -29426,6 +30369,18 @@
           "source_type": "FCC 局级命令（DA 26-1078）",
           "checked_date": "2026-12-25",
           "parent": "w-spectrum"
+        },
+        {
+          "id": "evt-98f5864f00d5f24da8a5db195590829b",
+          "event_key": "nvidia-form-10q-neocloud-guarantees-20261209",
+          "evidence_id": "e-96850bdc38071f0593c165dd",
+          "title": "NVIDIA 10-Q 披露 neocloud 融资与土地电力挑战：担保最大敞口 1180 亿美元，SB Energy 占 1050 亿",
+          "event_date": "2026-12-09",
+          "date_precision": "day",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "source_type": "监管文件（SEC Form 10-Q，季度截至 2026-10-25）",
+          "checked_date": "2026-12-26",
+          "parent": "ai-facility-energy"
         },
         {
           "id": "evt-999b83c2fd3244e696b3e045799f3576",
@@ -32020,9 +32975,25 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3b897d135f7b52a6fcaf717d541fb4fc",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d6081968ec32a02da152d860",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-422e37e8fc36ae2dd331d2252e83860c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-7855168a55f1f21911d4e73f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -32087,6 +33058,14 @@
           "id": "task-6f1da91d7ed207b63e6f37cc190d59b3",
           "kind": "semantic_enrichment",
           "target_id": "e-92a6ddbcc22c931af906b426",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-6f91b0a24192f91d8c440e2934b6aee4",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d9fd6d8f5ac14dd2851fe5d2",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -32308,6 +33287,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-db16bb41fb6e29d94069ce65caca0ee2",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c8d2fc34491dcebd846ab9d4",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
@@ -32359,6 +33346,14 @@
           "id": "task-ee8766efd13fc855d73f866731cb731f",
           "kind": "semantic_enrichment",
           "target_id": "e-71636bdf3605352a4ea33ebc",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f10b71d6a6c63d0b9f6026a5f9d3a297",
+          "kind": "semantic_enrichment",
+          "target_id": "e-96850bdc38071f0593c165dd",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -32638,6 +33633,7 @@
           "referenced_ids": [
             "e-d5e8d0f5f53af1dfb8102226",
             "e-623b39b71cc769727be98a3b",
+            "e-7855168a55f1f21911d4e73f",
             "e-592b203ed43f7f2011bb1f6f",
             "e-n-uec-11-20261012",
             "e-33e145d5b538ea9f109a1d33",
@@ -32719,6 +33715,7 @@
             "e-e32808120d4db0d372a5feaa",
             "e-9435a4fd45d1b8afd6a14acf",
             "e-362826c558e046ae7a7c5388",
+            "e-d6081968ec32a02da152d860",
             "e-3fca8079600546da742aff41",
             "e-abcb0b2df097f7d13c7d4444",
             "e-42ad5697a6e501960ecf7d7a"
@@ -32791,6 +33788,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-01b1c0fbc69f68fb5e90d0d5",
+            "e-c8d2fc34491dcebd846ab9d4",
             "e-w-air-alliance"
           ]
         },
@@ -33012,6 +34010,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-d9fd6d8f5ac14dd2851fe5d2",
             "e-07813a07f4ab38de7d0e085d",
             "e-d843efc125f297447c3db377",
             "e-71636bdf3605352a4ea33ebc",
@@ -33155,19 +34154,19 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 117,
+        "events": 122,
         "active_assertion_anchors": 73,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 63,
-        "tasks": 144,
+        "tasks": 149,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "998237d290d393b6fd04aa5a25d5650a0eab6541d244f9630c7aa4ea9214ca78"
+      "snapshot": "6cb9b0c086b56eec06ccbb5d5ee08e6346c5f0edf9db156f06f79ed254a98974"
     }
   },
   "trends": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "propositions": [
       {
         "id": "n-scaleup-eth",
@@ -33202,7 +34201,7 @@
           0,
           3
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33239,7 +34238,7 @@
           0,
           3
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33277,7 +34276,7 @@
           0,
           1
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33314,7 +34313,7 @@
           0,
           1
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33351,7 +34350,7 @@
           0,
           1
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33391,7 +34390,7 @@
           0,
           4
         ],
-        "days_to_horizon": 371,
+        "days_to_horizon": 370,
         "verdict": null,
         "state": "追踪中"
       },
@@ -33429,7 +34428,7 @@
           0,
           1
         ],
-        "days_to_horizon": 737,
+        "days_to_horizon": 736,
         "verdict": null,
         "state": "追踪中"
       }
@@ -33785,6 +34784,38 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 7,
+        "publishers": 5,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "ai-operator-compiler",
         "title": "AI 推理算子与编译优化",
@@ -33879,6 +34910,40 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-silicon-photonics",
+        "title": "Silicon Photonics",
+        "signals": 6,
+        "publishers": 6,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-e972546000b214f3",
+          "org-ef05ef74122c50e1",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-26",
+        "quarters": [
+          0,
+          1,
+          1,
+          3
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-362826c558e046ae7a7c5388",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
@@ -33933,39 +34998,6 @@
           "e-bb4d7efd13eaab2b6cf6b50d",
           "e-9a5685a750a3733ac422f1a5",
           "e-e18fd34e3b49d769b93a2363"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-silicon-photonics",
-        "title": "Silicon Photonics",
-        "signals": 5,
-        "publishers": 5,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-e972546000b214f3",
-          "org-ef05ef74122c50e1",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          1,
-          1,
-          2
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-362826c558e046ae7a7c5388",
-          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -34167,6 +35199,34 @@
       },
       {
         "kind": "node",
+        "id": "o-sip",
+        "title": "硅光与异质集成",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-ef05ef74122c50e1"
+        ],
+        "first": "2026-04-22",
+        "last": "2026-12-26",
+        "quarters": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "evidence_ids": [
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-d9fd6d8f5ac14dd2851fe5d2"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "signals": 3,
@@ -34326,7 +35386,7 @@
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "signals": 7
+        "signals": 8
       },
       {
         "id": "o-dmb",
@@ -34366,7 +35426,7 @@
       {
         "id": "o-sip",
         "title": "硅光与异质集成",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "w-ai-ran",
@@ -34376,7 +35436,7 @@
       {
         "id": "w-core",
         "title": "Agentic Core / AI 原生核心网",
-        "signals": 0
+        "signals": 1
       },
       {
         "id": "w-design",
@@ -35203,14 +36263,26 @@
         ],
         "cadence": "代际",
         "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "accelerator-hbm-capacity",
+            "evidence_id": "e-7855168a55f1f21911d4e73f",
+            "metric_label": "单加速器 HBM 容量",
+            "value": 288,
+            "subject": "NVIDIA B300 SXM 单 GPU",
+            "basis": "厂商规格",
+            "date": "2026-11-17",
+            "file": "leaf",
+            "context": "NVIDIA B300 SXM 单 GPU HBM3e，官方参考架构 Table 1"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-11-17",
+          "last": "2026-11-17",
+          "state": "单时点"
         }
       },
       {
@@ -35236,14 +36308,26 @@
         ],
         "cadence": "代际",
         "collect": "官方规格表中的 memory bandwidth TB/s。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "accelerator-hbm-bandwidth",
+            "evidence_id": "e-7855168a55f1f21911d4e73f",
+            "metric_label": "单加速器 HBM 带宽",
+            "value": 8,
+            "subject": "NVIDIA B300 SXM 单 GPU（峰值）",
+            "basis": "厂商规格",
+            "date": "2026-11-17",
+            "file": "leaf",
+            "context": "NVIDIA B300 SXM GPU 带宽 Up to 8 TB/s，官方峰值规格"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-11-17",
+          "last": "2026-11-17",
+          "state": "单时点"
         }
       },
       {
@@ -35269,14 +36353,26 @@
         ],
         "cadence": "代际",
         "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "accelerator-scaleup-bandwidth",
+            "evidence_id": "e-7855168a55f1f21911d4e73f",
+            "metric_label": "单加速器 scale-up 互联带宽",
+            "value": 1.8,
+            "subject": "NVIDIA B300 NVLink GPU-to-GPU（原文口径）",
+            "basis": "厂商规格",
+            "date": "2026-11-17",
+            "file": "leaf",
+            "context": "第五代 NVLink GPU-to-GPU 带宽 1800 GB/s，原文未拆单双向"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-11-17",
+          "last": "2026-11-17",
+          "state": "单时点"
         }
       },
       {
@@ -35347,84 +36443,6 @@
       }
     ],
     "indicator_queue": [
-      {
-        "id": "accelerator-hbm-bandwidth",
-        "name": "单加速器 HBM 带宽",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格表中的 memory bandwidth TB/s。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-hbm-capacity",
-        "name": "单加速器 HBM 容量",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-scaleup-bandwidth",
-        "name": "单加速器 scale-up 互联带宽",
-        "state": "未覆盖",
-        "cadence": "代际",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
       {
         "id": "accelerator-shipments",
         "name": "AI 加速器出货量",
@@ -35593,7 +36611,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2025-04-08",
-        "age_days": 626,
+        "age_days": 627,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "watch": [
@@ -35615,7 +36633,7 @@
         "state": "单时点",
         "cadence": "标准周期",
         "last": "2025-04-08",
-        "age_days": 626,
+        "age_days": 627,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "UALink、NVLink、ESUN/SUE 规范或官方发布中的每通道速率。",
         "watch": [
@@ -35637,7 +36655,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-03-19",
-        "age_days": 281,
+        "age_days": 282,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "watch": [
@@ -35659,7 +36677,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-07-22",
-        "age_days": 156,
+        "age_days": 157,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "watch": [
@@ -35676,12 +36694,90 @@
         "last_outcome": null
       },
       {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 39,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
         "id": "ai-ran-spectral-gain",
         "name": "AI-RAN 频谱效率增益",
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-03",
-        "age_days": 22,
+        "age_days": 23,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "watch": [
@@ -35703,7 +36799,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-17",
-        "age_days": 8,
+        "age_days": 9,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "watch": [
@@ -35725,7 +36821,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-12-21",
-        "age_days": 4,
+        "age_days": 5,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "watch": [
@@ -35747,7 +36843,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-21",
-        "age_days": 4,
+        "age_days": 5,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "watch": [
