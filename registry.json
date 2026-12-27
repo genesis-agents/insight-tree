@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 214,
+    "canonical_entity_count": 222,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3254,6 +3254,137 @@
           "source_url": "https://www.jiangsu.gov.cn/art/2026/12/27/art_60095_11880107.html"
         }
       ]
+    },
+    {
+      "id": "product-c2a336db4addc7de",
+      "name": "RFDiorama",
+      "type": "product",
+      "aliases": [
+        "RFDiorama",
+        "RFDiorama channel emulator"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1b1f35eb141e39157d9a7a5a",
+          "mention": "RFDiorama",
+          "source_url": "https://arxiv.org/abs/2612.41162"
+        }
+      ]
+    },
+    {
+      "id": "tech-61b4331c6f20658c",
+      "name": "FPGA",
+      "type": "technology",
+      "aliases": [
+        "FPGA",
+        "field-programmable gate array",
+        "现场可编程门阵列"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1b1f35eb141e39157d9a7a5a",
+          "mention": "FPGA",
+          "source_url": "https://arxiv.org/abs/2612.41162"
+        }
+      ]
+    },
+    {
+      "id": "org-9f24d26e771f8bb9",
+      "name": "Vistra",
+      "type": "organization",
+      "aliases": [
+        "Vistra",
+        "Vistra Corp"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ac93d383b606cb804ac35eae",
+          "mention": "Vistra",
+          "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+        }
+      ]
+    },
+    {
+      "id": "tech-6bd0b6d767d696e0",
+      "name": "Bridge-to-Grid Power Solution",
+      "type": "technology",
+      "aliases": [
+        "Bridge-to-Grid Power Solution",
+        "bridge-to-grid"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ac93d383b606cb804ac35eae",
+          "mention": "bridge-to-grid",
+          "source_url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/"
+        }
+      ]
+    },
+    {
+      "id": "tech-d81b26398ec43e5f",
+      "name": "Kolmogorov-Arnold Network",
+      "type": "technology",
+      "aliases": [
+        "Kolmogorov-Arnold Network",
+        "Kolmogorov-Arnold",
+        "KAN"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e9064eba74468bcc57e123d3",
+          "mention": "Kolmogorov-Arnold",
+          "source_url": "https://arxiv.org/abs/2612.40822"
+        }
+      ]
+    },
+    {
+      "id": "tech-6cbb10f90708dd09",
+      "name": "Passive Optical Network",
+      "type": "technology",
+      "aliases": [
+        "Passive Optical Network",
+        "PON",
+        "无源光网络"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e9064eba74468bcc57e123d3",
+          "mention": "PON",
+          "source_url": "https://arxiv.org/abs/2612.40822"
+        }
+      ]
+    },
+    {
+      "id": "org-c499e5d84c50ef00",
+      "name": "Lightpath",
+      "type": "organization",
+      "aliases": [
+        "Lightpath",
+        "Lightpath Fiber"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cc1ee7c9d1b6c261d4229015",
+          "mention": "Lightpath",
+          "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+        }
+      ]
+    },
+    {
+      "id": "product-5c535a0295e2de8f",
+      "name": "LightCube",
+      "type": "product",
+      "aliases": [
+        "LightCube",
+        "LightCube Data Centers"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cc1ee7c9d1b6c261d4229015",
+          "mention": "LightCube",
+          "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -5122,7 +5253,24 @@
         "base_sha": "edd4f4711926119718d92a376f72b504b3458c9f"
       },
       "path": "nodes/e-1b1f35eb141e39157d9a7a5a.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "product-c2a336db4addc7de",
+          "name": "RFDiorama",
+          "type": "product",
+          "matched_aliases": [
+            "RFDiorama"
+          ]
+        },
+        {
+          "id": "tech-61b4331c6f20658c",
+          "name": "FPGA",
+          "type": "technology",
+          "matched_aliases": [
+            "FPGA"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -13217,7 +13365,24 @@
         "base_sha": "edd4f4711926119718d92a376f72b504b3458c9f"
       },
       "path": "nodes/e-ac93d383b606cb804ac35eae.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-9f24d26e771f8bb9",
+          "name": "Vistra",
+          "type": "organization",
+          "matched_aliases": [
+            "Vistra"
+          ]
+        },
+        {
+          "id": "tech-6bd0b6d767d696e0",
+          "name": "Bridge-to-Grid Power Solution",
+          "type": "technology",
+          "matched_aliases": [
+            "bridge-to-grid"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -14622,6 +14787,22 @@
           "type": "concept",
           "matched_aliases": [
             "Dark Fiber"
+          ]
+        },
+        {
+          "id": "org-c499e5d84c50ef00",
+          "name": "Lightpath",
+          "type": "organization",
+          "matched_aliases": [
+            "Lightpath"
+          ]
+        },
+        {
+          "id": "product-5c535a0295e2de8f",
+          "name": "LightCube",
+          "type": "product",
+          "matched_aliases": [
+            "LightCube"
           ]
         },
         {
@@ -17301,7 +17482,26 @@
         "base_sha": "fb0009413bb1e9a472abc90f6d21f349033ab6b2"
       },
       "path": "nodes/e-e9064eba74468bcc57e123d3.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "tech-6cbb10f90708dd09",
+          "name": "Passive Optical Network",
+          "type": "technology",
+          "matched_aliases": [
+            "无源光网络",
+            "PON"
+          ]
+        },
+        {
+          "id": "tech-d81b26398ec43e5f",
+          "name": "Kolmogorov-Arnold Network",
+          "type": "technology",
+          "matched_aliases": [
+            "Kolmogorov-Arnold Network",
+            "Kolmogorov-Arnold"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -25663,7 +25863,7 @@
         "legacy_unreviewed": 23,
         "pending": 70,
         "closed": 35,
-        "entity_candidates": 63,
+        "entity_candidates": 55,
         "relation_candidates": 59,
         "trend_candidates": 4
       },
@@ -25931,37 +26131,7 @@
         {
           "id": "e-1b1f35eb141e39157d9a7a5a",
           "state": "pending",
-          "entities": [
-            {
-              "key": "rfdiorama",
-              "mention": "RFDiorama",
-              "verification": "摘要明确 RFDiorama 为外部 FPGA 信道仿真器名称。",
-              "candidate": {
-                "name": "RFDiorama",
-                "type": "product",
-                "aliases": [
-                  "RFDiorama channel emulator"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "fpga",
-              "mention": "FPGA",
-              "verification": "摘要展开 FPGA 全称并说明其卷积时变信道冲激响应的作用。",
-              "candidate": {
-                "name": "FPGA",
-                "type": "technology",
-                "aliases": [
-                  "field-programmable gate array",
-                  "现场可编程门阵列"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "rfdiorama",
@@ -25977,9 +26147,9 @@
                 "source_locator": "摘要 RFDiorama 与 FPGA 卷积句",
                 "predicate_reason": "原文明确 FPGA 是实际执行卷积的硬件机制，属于确切采用行为，故用 uses 而非共现或开发关系。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "product-c2a336db4addc7de",
+              "object_id": "tech-61b4331c6f20658c"
             }
           ],
           "trend_candidates": [],
@@ -27561,36 +27731,7 @@
         {
           "id": "e-ac93d383b606cb804ac35eae",
           "state": "pending",
-          "entities": [
-            {
-              "key": "vistra",
-              "mention": "Vistra",
-              "verification": "页面为 Vistra 官方新闻稿，Vistra 为合资方与电力方案开发运营方。",
-              "candidate": {
-                "name": "Vistra",
-                "type": "organization",
-                "aliases": [
-                  "Vistra Corp"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "bridge",
-              "mention": "bridge-to-grid",
-              "verification": "原文明确 bridge-to-grid 为该合资的多技术电力方案。",
-              "candidate": {
-                "name": "Bridge-to-Grid Power Solution",
-                "type": "technology",
-                "aliases": [
-                  "bridge-to-grid"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "vistra",
@@ -27606,9 +27747,9 @@
                 "source_locator": "正文合资与 15 年 PPA 段",
                 "predicate_reason": "原文明确 Vistra 开发并运营电力方案，属于直接开发角色，故用 develops 而非一般参与或共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-9f24d26e771f8bb9",
+              "object_id": "tech-6bd0b6d767d696e0"
             }
           ],
           "trend_candidates": [],
@@ -27845,38 +27986,7 @@
         {
           "id": "e-cc1ee7c9d1b6c261d4229015",
           "state": "pending",
-          "entities": [
-            {
-              "key": "lightpath",
-              "mention": "Lightpath",
-              "verification": "页面为 Lightpath 官方新闻稿，建设主体明确。",
-              "candidate": {
-                "name": "Lightpath",
-                "type": "organization",
-                "aliases": [
-                  "Lightpath",
-                  "Lightpath Fiber"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "lightcube",
-              "mention": "LightCube",
-              "verification": "原文明确八座 LightCube 数据中心提供托管、电力、放大与互联。",
-              "candidate": {
-                "name": "LightCube",
-                "type": "product",
-                "aliases": [
-                  "LightCube",
-                  "LightCube Data Centers"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "lightpath",
@@ -27892,9 +28002,9 @@
                 "source_locator": "正文首段与 LightCube 段",
                 "predicate_reason": "原文明确 Lightpath 为路由与沿线数据中心的建设主体，属于直接开发，故用 develops 而非共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-c499e5d84c50ef00",
+              "object_id": "product-5c535a0295e2de8f"
             }
           ],
           "trend_candidates": [],
@@ -28294,39 +28404,7 @@
         {
           "id": "e-e9064eba74468bcc57e123d3",
           "state": "pending",
-          "entities": [
-            {
-              "key": "kan",
-              "mention": "Kolmogorov-Arnold",
-              "verification": "标题与摘要明确算法基于 Kolmogorov-Arnold networks。",
-              "candidate": {
-                "name": "Kolmogorov-Arnold Network",
-                "type": "technology",
-                "aliases": [
-                  "Kolmogorov-Arnold",
-                  "KAN",
-                  "Kolmogorov-Arnold networks"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "pon",
-              "mention": "PON",
-              "verification": "标题与摘要明确实验对象为 112 Gb/s PAM4 PON。",
-              "candidate": {
-                "name": "Passive Optical Network",
-                "type": "technology",
-                "aliases": [
-                  "PON",
-                  "无源光网络"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "kan",
@@ -28342,9 +28420,9 @@
                 "source_locator": "摘要 propose 与 demonstrate 两句",
                 "predicate_reason": "原文是算法机制在 PON 实验中的具体实现与演示，故用 implements 而非泛化 uses 或共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-d81b26398ec43e5f",
+              "object_id": "tech-6cbb10f90708dd09"
             }
           ],
           "trend_candidates": [],
@@ -28659,7 +28737,6 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
-        "e-1b1f35eb141e39157d9a7a5a",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
@@ -28669,10 +28746,8 @@
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
-        "e-ac93d383b606cb804ac35eae",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-e9064eba74468bcc57e123d3"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -36408,6 +36483,7 @@
         "organizations": [
           "org-01261264ca5dcdf6",
           "org-28236bb68000cb95",
+          "org-9f24d26e771f8bb9",
           "org-nvidia"
         ],
         "first": "2026-03-16",
