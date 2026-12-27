@@ -245,6 +245,40 @@
       "reason": "conditional response",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ayarlabs.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "azure.microsoft.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "bell.ca",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "berkeley.edu",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }

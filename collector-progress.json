@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 47,
+    "requests": 56,
     "cap": 171,
-    "cursor": "aureon.com"
+    "cursor": "berkeley.edu"
   },
   "day": {
     "date": "2026-12-27",
@@ -467,6 +467,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "aws.amazon.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -528,5 +557,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:28:16.268460Z"
+  "updated_at": "2026-12-27T17:29:03.431142Z"
 }

@@ -65,9 +65,9 @@
       "crowncastle.com",
       "crusoe.ai"
     ],
-    "requests": 47,
+    "requests": 56,
     "cap": 171,
-    "cursor": "aureon.com"
+    "cursor": "berkeley.edu"
   },
   "day": {
     "date": "2026-12-27",
@@ -463,6 +463,35 @@
         "route": "page"
       },
       "aureon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "aws.amazon.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
         "status": "unchanged",
         "reason": "conditional response",
         "requests": 2,
@@ -1510,9 +1539,9 @@
       "route_url": "https://aws.amazon.com/",
       "preferred_url": "https://aws.amazon.com/",
       "route_kind": "page",
-      "digest": "2d388f70e41d8274e3504d81c62eddbce8a7e8edaceabef11e50e758b11d54e4",
+      "digest": "ba37afbcf5c6bd3dd07a8e7892605b5d1a2d5e00bdd5d5cf468edc1b41ff71e3",
       "etag": null,
-      "modified": "Mon, 21 Dec 2026 20:27:53 GMT",
+      "modified": "Mon, 21 Dec 2026 20:27:52 GMT",
       "seen": [
         "0661c7597ecbe211e996949aaef7ca715e32ab34c02a4991c38ced3e07543886",
         "4aae49bb2b4ff87a4a7e9f6a5c35a3e8c6281494df3aceb627aa69e40cec1e69",
@@ -1601,7 +1630,7 @@
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "c3c29a7ddc34bddd2b41232e85b622de384eb01341f416cfe6dc3f5b813e1bec",
+      "digest": "be05ce18022c3d9987cad423e555154330160070b7710c267f068d05cc380f16",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1691,7 +1720,7 @@
       "route_url": "https://www.bell.ca/",
       "preferred_url": "https://www.bell.ca/",
       "route_kind": "page",
-      "digest": "ba83a4c4353a3a69f3e1832cb4636da98860839a32fcf03441797aed91ff1e3b",
+      "digest": "39725b762de059d4aaf9307dcff0ec54fc5842b44a64044163b09c0991f7f0d6",
       "etag": null,
       "modified": null,
       "seen": [
@@ -7457,5 +7486,5 @@
       "queue_path": "candidates/2026-12-26/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T17:28:16.268460Z"
+  "updated_at": "2026-12-27T17:29:03.431142Z"
 }
