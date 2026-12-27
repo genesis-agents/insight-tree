@@ -65,9 +65,9 @@
       "openvswitch.org",
       "openxla.org"
     ],
-    "requests": 12,
+    "requests": 21,
     "cap": 171,
-    "cursor": "ised-isde.canada.ca"
+    "cursor": "lbl.gov"
   },
   "day": {
     "date": "2026-12-26",
@@ -996,6 +996,31 @@
         "reason": "metadata sample",
         "requests": 3,
         "route": "page"
+      },
+      "isscc.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "juniper.net": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "keysight.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "lambda.ai": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "lbl.gov": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -1046,5 +1071,5 @@
       "queue_path": "candidates/2026-12-26/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T00:54:43.081637Z"
+  "updated_at": "2026-12-27T00:55:29.479863Z"
 }

@@ -1047,6 +1047,36 @@
       "reason": "metadata sample",
       "requests": 3,
       "route": "page"
+    },
+    {
+      "domain": "isscc.org",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 2
+    },
+    {
+      "domain": "juniper.net",
+      "status": "blocked",
+      "reason": "robots disallow",
+      "requests": 2
+    },
+    {
+      "domain": "keysight.com",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
+    },
+    {
+      "domain": "lambda.ai",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "lbl.gov",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
     }
   ]
 }
