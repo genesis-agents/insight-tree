@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 64,
+    "requests": 74,
     "cap": 171,
-    "cursor": "cadence.com"
+    "cursor": "celestica.com"
   },
   "day": {
     "date": "2026-12-28",
@@ -528,6 +528,36 @@
         "status": "blocked",
         "reason": "robots HTTP 403",
         "requests": 1
+      },
+      "camus.energy": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -615,5 +645,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:39:47.736768Z"
+  "updated_at": "2026-12-28T22:40:39.686513Z"
 }

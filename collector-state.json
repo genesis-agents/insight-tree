@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 64,
+    "requests": 74,
     "cap": 171,
-    "cursor": "cadence.com"
+    "cursor": "celestica.com"
   },
   "day": {
     "date": "2026-12-28",
@@ -528,6 +528,36 @@
         "status": "blocked",
         "reason": "robots HTTP 403",
         "requests": 1
+      },
+      "camus.energy": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1886,9 +1916,9 @@
       "route_url": "https://www.canada.ca/",
       "preferred_url": "https://www.canada.ca/",
       "route_kind": "page",
-      "digest": "b707735658aa7f977d93a5b8322ba932495fa29085a49545b63f2640183c0d09",
+      "digest": "ca19fdd8ee96392e2283e1d707d88e3a62c0ffccc07584f785e6b684003d7010",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 14:59:56 GMT",
+      "modified": "Mon, 28 Dec 2026 18:49:25 GMT",
       "seen": [
         "50d9f27d22a1b8e8f29c0539be8d8a8e5daf42622caa6d0a2fd12779e2bda418",
         "f67f1acb68cb8f5e7a5aa155881ae31ff93d3b460a40cd81e170b9c89214870f",
@@ -1902,7 +1932,7 @@
       "route_kind": "page",
       "digest": "2fbdf9f9ea61fb49ef90b4200f97397a9a549cfc1e8f7f070b6c0e06fe0d1bfc",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 07:23:58 GMT",
+      "modified": "Mon, 28 Dec 2026 17:24:10 GMT",
       "seen": [
         "1ca6db278cc2306fe61a240c3bba131a6fafd73096925967b7bb02b1f0250c1d",
         "502e7ec77197a2dc4184d86401c6f3c6a6f5ca307132fccfb870925a9adbebf9",
@@ -1991,8 +2021,8 @@
       "preferred_url": "https://www.caterpillar.com/",
       "route_kind": "page",
       "digest": "82dabf970e9125bcee68b6435c7f2d835b31f54421da911f9c38f64ad0acd0d8",
-      "etag": "\"51b55-6639f93c60f72-gzip\"",
-      "modified": "Sun, 27 Dec 2026 15:54:50 GMT",
+      "etag": "\"51b55-663b81e126a6f-gzip\"",
+      "modified": "Mon, 28 Dec 2026 21:11:29 GMT",
       "seen": [
         "680e88ba42df722ba8a79af3f8eaeefde708def0c777c541c5c069cc8d53a331",
         "8aaf5f95237637fb07c87a158b13ecc4d19f89a6a66f25665b8d1218debd2ea1",
@@ -2080,7 +2110,7 @@
       "route_url": "https://www.celestica.com/",
       "preferred_url": "https://www.celestica.com/",
       "route_kind": "page",
-      "digest": "2da3b3e27c2cc74e78f47a9fa5fe6638364472a54f072b15d53f1bfee9dfc8c2",
+      "digest": "9a4e97fe1d2f76d1bee2dd37e3bce452ecb25ddea0a6100ca84e250e9637b59d",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8181,5 +8211,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:39:47.736768Z"
+  "updated_at": "2026-12-28T22:40:39.686513Z"
 }
