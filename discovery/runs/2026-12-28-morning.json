@@ -1,0 +1,415 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-28",
+ "scan_base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04",
+ "base_sha": "180ced7ac485f8027740f71d18b9aa679b17808a",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "AI data center power grid interconnection flexible load announcement December 2026 utility official",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand"
+   ],
+   "candidate_ids": [
+    "camus-ppl"
+   ],
+   "notes": "开放路查算电协同，命中 Camus/PPL 官方稿，与 registry 比对已入库。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "optical interconnect co-packaged optics announcement December 2026 official press release",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+   ],
+   "candidate_ids": [
+    "metaoptics"
+   ],
+   "notes": "产业路查光互联，命中 MetaOptics 当日官方稿并打开核实入库。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "arXiv December 2026 post-quantum cryptography network protocol paper",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.33376"
+   ],
+   "candidate_ids": [
+    "pqc-v2x"
+   ],
+   "notes": "科研路查后量子网络，命中 V2X 签名开销论文并打开摘要核实入库。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "facility",
+   "window_days": 90,
+   "from": "2026-09-29",
+   "to": "2026-12-28",
+   "query": "data center flexible load signed capacity MW 2026 utility announcement historical",
+   "status": "completed",
+   "opened_urls": [
+    "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
+   ],
+   "candidate_ids": [
+    "aoi-lta",
+    "camus-ppl"
+   ],
+   "notes": "历史路 90 日窗口查柔性负载与供应承诺，AOI 四年长期协议（2026-11-24）打开原文核实入库，Camus 条目已在树。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "network",
+   "window_days": 90,
+   "from": "2026-09-29",
+   "to": "2026-12-28",
+   "query": "cybersecurity company acquisition OR regulatory approval December 2026 official announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+   ],
+   "candidate_ids": [
+    "arctic-rad"
+   ],
+   "notes": "市场路查安全并购，命中 Arctic Wolf 收购 RAD Security 最终协议，打开官方稿核实入库。"
+  },
+  {
+   "id": "q6",
+   "lane": "open",
+   "group": "wireless",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "5G SRS integrated sensing communication RF phase calibration deployment order 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.36860"
+   ],
+   "candidate_ids": [
+    "srs-aoa"
+   ],
+   "notes": "期望核查 SRS 通感，命中 2026-12-22 相位校准实验论文，与 registry 比对已入库。"
+  },
+  {
+   "id": "q7",
+   "lane": "science",
+   "group": "wireless",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "communications AI scientist autonomous experiment closed loop deployment 2026 announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.23943"
+   ],
+   "candidate_ids": [
+    "wiscientist"
+   ],
+   "notes": "期望核查通信 AI Scientist，命中 WiScientist 论文并打开摘要核实入库。"
+  },
+  {
+   "id": "q8",
+   "lane": "industry",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "AI infrastructure optical electrical co-design network lifecycle deployment order December 2026 announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
+   ],
+   "candidate_ids": [
+    "aoi-lta"
+   ],
+   "notes": "期望核查光电协同，AOI 长期协议为订单事实，打开原文核实入库。"
+  },
+  {
+   "id": "q9",
+   "lane": "open",
+   "group": "compute",
+   "window_days": 7,
+   "from": "2026-12-21",
+   "to": "2026-12-28",
+   "query": "2026-12-28 morning digest classification FlashInfer vLLM lmdeploy FlashQLA commits",
+   "status": "completed",
+   "opened_urls": [
+    "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17",
+    "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+    "https://github.com/vllm-project/vllm/commit/5ad0cf4638a3f9f37e077d65f63d32738349712c",
+    "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
+    "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139"
+   ],
+   "candidate_ids": [
+    "flashinfer",
+    "vllm-mooncake",
+    "vllm-mla",
+    "lmdeploy",
+    "flashqla",
+    "egnium"
+   ],
+   "notes": "当日早报 6 条逐条分类：5 条 AI 基础设施入库，EGNIUM 模型训练挑战自报口径不入。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "camus-ppl",
+   "title": "Camus 与 PPL 扩大 FlexConnect 灵活并网合作",
+   "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+   "event_date": "2026-12-15",
+   "event_key": "camus-ppl-flexconnect-flexible-interconnection-20261215",
+   "disposition": "duplicate",
+   "reason": "与 registry 已有节点同源同事件。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-34317325746f602708d10d78"
+  },
+  {
+   "id": "metaoptics",
+   "title": "MetaOptics 与 UT Austin 玻璃基金属透镜 CPO 研究",
+   "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+   "event_date": "2026-12-28",
+   "event_key": "metaoptics-ut-austin-metalens-cpo-20261228",
+   "disposition": "published",
+   "reason": "industry 路命中，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-1b8ea66d21f27412401f023c",
+   "upload_issue": 263,
+   "merge_pr": 264
+  },
+  {
+   "id": "pqc-v2x",
+   "title": "5G NR-V2X 后量子签名开销评估",
+   "source_url": "https://arxiv.org/abs/2612.33376",
+   "event_date": "2026-12-20",
+   "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220",
+   "disposition": "published",
+   "reason": "science 路命中，摘要核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-1173d7fe8c68146d7c3ddcad",
+   "upload_issue": 263,
+   "merge_pr": 264
+  },
+  {
+   "id": "aoi-lta",
+   "title": "AOI 四年长期供应协议",
+   "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+   "event_date": "2026-11-24",
+   "event_key": "aoi-hyperscaler-lta-800g-laser-diodes-20261124",
+   "disposition": "published",
+   "reason": "historical 路与期望核查命中，原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-c1d60d9d061cf2ba20a538cb",
+   "upload_issue": 261,
+   "merge_pr": 262
+  },
+  {
+   "id": "arctic-rad",
+   "title": "Arctic Wolf 收购 RAD Security",
+   "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+   "event_date": "2026-12-21",
+   "event_key": "arctic-wolf-acquire-rad-security-20261221",
+   "disposition": "published",
+   "reason": "market 路命中，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-5969d90718702c7df9754d4a",
+   "upload_issue": 261,
+   "merge_pr": 262
+  },
+  {
+   "id": "srs-aoa",
+   "title": "5G SRS AoA/ToF 商用设备实验",
+   "source_url": "https://arxiv.org/abs/2612.36860",
+   "event_date": "2026-12-22",
+   "event_key": "oran-srs-aoa-tof-cots-arxiv-2612.36860-20261222",
+   "disposition": "duplicate",
+   "reason": "期望核查命中事实已在树中。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-3b766ca0beec4ed8ae84bbac"
+  },
+  {
+   "id": "wiscientist",
+   "title": "WiScientist 无线通信 AI 科学家",
+   "source_url": "https://arxiv.org/abs/2612.23943",
+   "event_date": "2026-12-15",
+   "event_key": "wiscientist-wireless-ai-scientist-arxiv-2612.23943-20261215",
+   "disposition": "published",
+   "reason": "期望核查命中，摘要核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-f591b623e05518973ff86495",
+   "upload_issue": 259,
+   "merge_pr": 260
+  },
+  {
+   "id": "flashinfer",
+   "title": "FlashInfer D512 MLA MoE 四精度",
+   "source_url": "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17",
+   "event_date": "2026-12-28",
+   "event_key": "flashinfer-d512-mla-moe-low-precision-20261228",
+   "disposition": "published",
+   "reason": "早报分类入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-279ee1d8ae8417a8466bf4b9",
+   "upload_issue": 261,
+   "merge_pr": 262
+  },
+  {
+   "id": "vllm-mooncake",
+   "title": "vLLM Mooncake SSD 编码器缓存卸载",
+   "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+   "event_date": "2026-12-28",
+   "event_key": "vllm-mooncake-ssd-encoder-cache-offload-20261228",
+   "disposition": "published",
+   "reason": "早报分类入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-b873343eed9733be921f40ca",
+   "upload_issue": 259,
+   "merge_pr": 260
+  },
+  {
+   "id": "vllm-mla",
+   "title": "vLLM 逐层 MLA KV Cache 数据类型",
+   "source_url": "https://github.com/vllm-project/vllm/commit/5ad0cf4638a3f9f37e077d65f63d32738349712c",
+   "event_date": "2026-12-28",
+   "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228",
+   "disposition": "published",
+   "reason": "早报分类入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-053c0d469e99d571747ac2fc",
+   "upload_issue": 261,
+   "merge_pr": 262
+  },
+  {
+   "id": "lmdeploy",
+   "title": "lmdeploy 昇腾 GLM-5.3-Flash W8A8",
+   "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
+   "event_date": "2026-12-27",
+   "event_key": "lmdeploy-ascend-glm53-flash-modelslim-w8a8-20261227",
+   "disposition": "published",
+   "reason": "早报分类入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-23e371bbda7ab66114b3cd42",
+   "upload_issue": 259,
+   "merge_pr": 260
+  },
+  {
+   "id": "flashqla",
+   "title": "FlashQLA PPU GVA 梯度归约优化",
+   "source_url": "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139",
+   "event_date": "2026-12-28",
+   "event_key": "flashqla-ppu-gva-gradient-reduction-20261228",
+   "disposition": "published",
+   "reason": "早报分类入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-343aa5d0d7e98e8c64c0837a",
+   "upload_issue": 259,
+   "merge_pr": 260
+  },
+  {
+   "id": "egnium",
+   "title": "EGNIUM 无反向传播预训练挑战",
+   "source_url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+   "event_date": "2026-12-26",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "模型训练挑战且数字为发布者自报，不入树。",
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "ai-compute-commitment-gw",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://openai.com/news/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 OpenAI 新闻页，最新条目至 2026-12-23，无 GW 规模承诺新数值。"
+  },
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者关系首页，无加速器出货/部署/订单新数值。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://engineering.fb.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 Meta Engineering 首页，无单集群加速器数量新数值。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "gap:baseline-2026-12-23:clues:0",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.36860"
+   ],
+   "candidate_ids": [
+    "srs-aoa"
+   ],
+   "note": "5G SRS 相位校准实验已在树中（e-3b766ca0），校准后 AoA 平均绝对误差由约 39/47 度降至约 11 度。"
+  },
+  {
+   "item": "gap:baseline-2026-12-23:major_topics:1",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.23943"
+   ],
+   "candidate_ids": [
+    "wiscientist"
+   ],
+   "note": "WiScientist 40 项研究全部可追溯可复现，已入库。"
+  },
+  {
+   "item": "gap:baseline-2026-12-23:major_topics:2",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
+   ],
+   "candidate_ids": [
+    "aoi-lta"
+   ],
+   "note": "AOI 四年长期协议含 2028 年起 CPO 激光二极管供应，已入库。"
+  }
+ ],
+ "limitations": "早间班检索 8 次、打开原文 13 页。当日早报 6 条逐条判定：5 条 AI 基础设施入库、EGNIUM 模型训练挑战自报口径不入、已在树 0 条。证据新增 10（Issue #259/#261/#263，PR #260/#262/#264），实体新增 10（Issue #265/PR #266），关系新增 2（PR #267），信源准入 2（arcticwolf.com、investors.ao-inc.com，PR #268）。market 路与 expectation_checks 自本日起执行。未覆盖：wireless 到期域 ookla.com、optical-device 到期域 lightcounting.com，下一班继续。"
+}
