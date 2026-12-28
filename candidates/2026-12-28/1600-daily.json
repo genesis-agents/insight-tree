@@ -1225,6 +1225,19 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 2
+    },
+    {
+      "domain": "corning.com",
+      "status": "partial",
+      "reason": "TimeoutError",
+      "requests": 2
+    },
+    {
+      "domain": "credosemi.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }
