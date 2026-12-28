@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-27",
+ "base_sha": "5a1e133ab5ebd2012f4f4ed5c5c3ecf77bf0b581",
+ "limitations": "本班新域 airia.com 与 lightmatter.com 2 个，实际打开官方页面核实身份后准入；准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "airia.com",
+   "group": "network",
+   "role": "企业 AI 控制面厂商官方发布（智能体身份与运行时治理）",
+   "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+   "title": "Airia Extends Its AI Control Plane to Agent Identity",
+   "verification": "2026-12-27 实际打开 airia.com 官方新闻稿，核对发布主体为 Airia、技术范围为智能体身份与委托控制，与 network 安全责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-27",
+   "query": "AI agent identity runtime security announcement December 2026 official blog North America",
+   "status": "admitted"
+  },
+  {
+   "domain": "lightmatter.com",
+   "group": "optical-device",
+   "role": "硅光厂商官方新闻发布（CPO 交换与 XPU 托盘）",
+   "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+   "title": "Lightmatter Delivers Open Rack CPO Switch and XPU Scale-Up Server",
+   "verification": "2026-12-27 实际打开 lightmatter.com 官方新闻稿，核对发布主体为 Lightmatter、技术范围为 Passage CPO 系统集成；与已准入 lightmatter.co 为同机构不同发布域，本次证据原文承载于 lightmatter.com。",
+   "checked_date": "2026-12-27",
+   "query": "silicon photonics co-packaged optics announcement October November 2026 official press release",
+   "status": "admitted"
+  }
+ ]
+}
