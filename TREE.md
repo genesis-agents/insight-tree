@@ -31,6 +31,7 @@
         - [Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年](nodes/e-ac93d383b606cb804ac35eae.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
+        - [PJM 2029/2030 容量拍卖缺口扩至 16,313 MW：数据中心负荷增速为首要驱动，拟对未带自有电源的大负荷实行非 firm 供电](nodes/e-cb4d733a437856bacd360b5f.md) · 已核实
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
       - [GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%](nodes/e-834785e0db04aa299dc339f8.md) · 已核实
       - [Google 签订 1 GW 数据中心需求响应容量：限制或转移 ML 负载缓解电网压力](nodes/e-2701672d804aadf91a348dae.md) · 已核实

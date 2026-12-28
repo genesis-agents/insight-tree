@@ -14519,6 +14519,103 @@
     },
     {
       "event_date": "2026-12-22",
+      "source_type": "电网运营商官方新闻稿（PJM Interconnection）",
+      "summary": "PJM 公布 2029/2030 Base Residual Auction 结果：拍卖锁定 131,466 MW UCAP，含拍卖外承诺后仍较可靠性要求缺 16,313 MW，为此前两轮缺口（约 6,800 MW、6,500 MW）的两倍多；容量价格在全区以联邦批准上限 337.83 美元/MW-day 出清。2029/2030 预测峰值负荷 171,916 MW，较上一轮预测高约 6,000 MW。",
+      "parent": "ai-grid-workload-orchestration",
+      "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+      "checked_date": "2026-12-27",
+      "title": "PJM 2029/2030 容量拍卖缺口扩至 16,313 MW：数据中心负荷增速为首要驱动，拟对未带自有电源的大负荷实行非 firm 供电",
+      "event_key": "pjm-2029-2030-bra-shortfall-16313mw-20261222",
+      "source_key": "url:https://pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+      "id": "e-cb4d733a437856bacd360b5f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PJM",
+        "capacity auction",
+        "Base Residual Auction",
+        "non-firm transmission",
+        "large load"
+      ],
+      "related": [
+        "ai-facility-energy"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "2029/2030 拍卖可靠性缺口",
+          "value": "16,313 MW",
+          "context": "含拍卖外承诺后较可靠性要求的缺口，PJM 官方投影"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "pjm",
+            "mention": "PJM",
+            "verification": "官方新闻稿发布方为 PJM Interconnection，美国区域电网运营商，服务 13 州与哥伦比亚特区。",
+            "candidate": {
+              "name": "PJM Interconnection",
+              "type": "organization",
+              "aliases": [
+                "PJM"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "bra",
+            "mention": "Base Residual Auction",
+            "verification": "原文明确 Base Residual Auction 是 PJM 容量市场 Reliability Pricing Model 的拍卖机制。",
+            "candidate": {
+              "name": "Base Residual Auction",
+              "type": "concept",
+              "aliases": [
+                "BRA",
+                "Reliability Pricing Model"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "pjm",
+            "predicate": "operates",
+            "object": "bra",
+            "statement": "PJM 运营 2029/2030 Base Residual Auction 并公布其结果。",
+            "boundary": "限 PJM 区域容量市场机制。",
+            "verification": "2026-12-27 打开 PJM 官方 PDF 核对拍卖结果公布句。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "新闻稿导语拍卖结果公布句",
+              "predicate_reason": "原文明确 PJM 是该拍卖的运营与公布主体，属于确切运营关系而非共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 247,
+        "base_sha": "1f30bcf46c3817668d3242e1527ddbd3dc321d45"
+      },
+      "path": "nodes/e-cb4d733a437856bacd360b5f.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-22",
       "event_key": "samsung-exynos-modem-2700-mass-production-20261222",
       "summary": "Samsung Semiconductor 官方产品页显示 Exynos Modem 2700 已量产：4nm 工艺、支持 3GPP Release 19 与 NR-NTN、LTE D2C，NB-IoT NTN 接收由 2Rx 提升至 4Rx，内置 mNPU 做 AI 辅助信号处理，封装尺寸最多缩小 16%。",
       "parent": "w-edge",
@@ -25996,10 +26093,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 66,
+        "pending": 67,
         "closed": 39,
-        "entity_candidates": 55,
-        "relation_candidates": 55,
+        "entity_candidates": 57,
+        "relation_candidates": 56,
         "trend_candidates": 4
       },
       "items": [
@@ -28050,6 +28147,63 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-cb4d733a437856bacd360b5f",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "pjm",
+              "mention": "PJM",
+              "verification": "官方新闻稿发布方为 PJM Interconnection，美国区域电网运营商，服务 13 州与哥伦比亚特区。",
+              "candidate": {
+                "name": "PJM Interconnection",
+                "type": "organization",
+                "aliases": [
+                  "PJM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "bra",
+              "mention": "Base Residual Auction",
+              "verification": "原文明确 Base Residual Auction 是 PJM 容量市场 Reliability Pricing Model 的拍卖机制。",
+              "candidate": {
+                "name": "Base Residual Auction",
+                "type": "concept",
+                "aliases": [
+                  "BRA",
+                  "Reliability Pricing Model"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "pjm",
+              "predicate": "operates",
+              "object": "bra",
+              "statement": "PJM 运营 2029/2030 Base Residual Auction 并公布其结果。",
+              "boundary": "限 PJM 区域容量市场机制。",
+              "verification": "2026-12-27 打开 PJM 官方 PDF 核对拍卖结果公布句。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "新闻稿导语拍卖结果公布句",
+                "predicate_reason": "原文明确 PJM 是该拍卖的运营与公布主体，属于确切运营关系而非共现。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-cbc79a76e59a7b23b78caae3",
           "state": "pending",
           "entities": [],
@@ -28806,7 +28960,8 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-cb4d733a437856bacd360b5f"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -28859,7 +29014,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 128,
+      "verified_evidence": 129,
       "evidence_with_relations": 48,
       "entities_with_relations": 103,
       "trends_with_related_evidence_pending_review": 35,
@@ -31164,6 +31319,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-26",
           "parent": "n-kvdn"
+        },
+        {
+          "id": "evt-437d3a834aa9dd5226168eb16bbfce42",
+          "event_key": "pjm-2029-2030-bra-shortfall-16313mw-20261222",
+          "evidence_id": "e-cb4d733a437856bacd360b5f",
+          "title": "PJM 2029/2030 容量拍卖缺口扩至 16,313 MW：数据中心负荷增速为首要驱动，拟对未带自有电源的大负荷实行非 firm 供电",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+          "source_type": "电网运营商官方新闻稿（PJM Interconnection）",
+          "checked_date": "2026-12-27",
+          "parent": "ai-grid-workload-orchestration"
         },
         {
           "id": "evt-43a67f55fbdb2f79e21de76010478113",
@@ -34746,6 +34913,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-ec0d3c3bea460f768ec45450a2932084",
+          "kind": "semantic_enrichment",
+          "target_id": "e-cb4d733a437856bacd360b5f",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-ee8766efd13fc855d73f866731cb731f",
           "kind": "semantic_enrichment",
           "target_id": "e-71636bdf3605352a4ea33ebc",
@@ -35553,15 +35728,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 128,
+        "events": 129,
         "active_assertion_anchors": 81,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 71,
-        "tasks": 144,
+        "tasks": 145,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "df6f33ec6abf0d908ca35ad2d769d91d58875a3411909b76b34ab183b9431054"
+      "snapshot": "dcb50e9f2df038bac2ee5ed5fab37b50370307f98443323f6069c3132f27238b"
     }
   },
   "trends": {
