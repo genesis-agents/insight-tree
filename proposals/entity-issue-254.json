@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "issue": 254,
+  "base_sha": "60f3eb4667547169f37ab9b56f2ce127191de3af",
+  "agent": "star-digest",
+  "accepted_count": 9,
+  "results": [
+    {
+      "record": 0,
+      "name": "Airia",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-1893e6f73e1d0144",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "ID-JAG",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-d2750e053def43e6",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "DPoP",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-1f1db39707f5f494",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "PJM Interconnection",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ce1aa6a4d6926b4a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Base Residual Auction",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-4c638bcb57761d8d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Flex",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-81c58db33aea9350"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-222f930b87524636",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "vClick Optics",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-eb829a4c9a3b7c12",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Aleph Alpha",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-decde2654cadb9ef",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Bienenelfe-Mini",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-a71d9fdad1406d26",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Airia",
+        "type": "organization",
+        "aliases": [
+          "Airia"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8bae84526f50f2966cf79e6d",
+            "mention": "Airia",
+            "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 重新打开 Airia 官方新闻稿，Airia 为企业 AI 控制面厂商与发布方，Atlanta 发布。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ID-JAG",
+        "type": "standard",
+        "aliases": [
+          "Identity Assertion Authorization Grant"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8bae84526f50f2966cf79e6d",
+            "mention": "ID-JAG",
+            "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 ID-JAG 是 Airia 签发智能体凭据所依据的开放标准之一。",
+        "distinct_from": {}
+      },
+      {
+        "name": "DPoP",
+        "type": "standard",
+        "aliases": [
+          "Demonstrating Proof of Possession"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8bae84526f50f2966cf79e6d",
+            "mention": "DPoP",
+            "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 DPoP 是 Airia 签发智能体凭据所依据的开放标准之一。",
+        "distinct_from": {}
+      },
+      {
+        "name": "PJM Interconnection",
+        "type": "organization",
+        "aliases": [
+          "PJM"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cb4d733a437856bacd360b5f",
+            "mention": "PJM",
+            "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 重新打开 PJM 官方 PDF，PJM Interconnection 为美国区域电网运营商，服务 13 州与哥伦比亚特区。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Base Residual Auction",
+        "type": "concept",
+        "aliases": [
+          "BRA"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cb4d733a437856bacd360b5f",
+            "mention": "Base Residual Auction",
+            "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 Base Residual Auction 是 PJM 容量市场 Reliability Pricing Model 的拍卖机制。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Flex",
+        "type": "organization",
+        "aliases": [
+          "Flex Ltd."
+        ],
+        "supports": [
+          {
+            "node_id": "e-91ad05a9298763223a9f9333",
+            "mention": "Flex",
+            "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 Flex 与 Lightmatter 合作开发 CPO 交换托盘生产验证平台，为制造业合作方。",
+        "distinct_from": {
+          "org-flexcompute": "Flex 是制造业合作机构，与仿真软件公司 Flexcompute 为不同机构",
+          "tech-81c58db33aea9350": "Flex 是机构名，与 NVIDIA DSX Flex 技术名不同"
+        }
+      },
+      {
+        "name": "vClick Optics",
+        "type": "product",
+        "aliases": [
+          "vClick"
+        ],
+        "supports": [
+          {
+            "node_id": "e-91ad05a9298763223a9f9333",
+            "mention": "vClick",
+            "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "原文明确 vClick 是 Lightmatter 与 SENKO 合作的可拆卸光纤连接器方案。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Aleph Alpha",
+        "type": "organization",
+        "aliases": [
+          "Aleph Alpha Research"
+        ],
+        "supports": [
+          {
+            "node_id": "e-768f98b74c822dfe5f205aa9",
+            "mention": "Aleph Alpha",
+            "source_url": "https://arxiv.org/html/2612.24263"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "2026-12-27 重新打开 arXiv 技术报告，署名 Aleph Alpha，为 Bienenelfe-Mini 开发与发布机构。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Bienenelfe-Mini",
+        "type": "product",
+        "aliases": [
+          "Bienenelfe Mini"
+        ],
+        "supports": [
+          {
+            "node_id": "e-768f98b74c822dfe5f205aa9",
+            "mention": "Bienenelfe-Mini",
+            "source_url": "https://arxiv.org/html/2612.24263"
+          }
+        ],
+        "checked_date": "2026-12-27",
+        "verification": "报告标题与摘要明确 Bienenelfe-Mini 为开放权重 MoE 模型，11.9B 总参数、0.65B 激活。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

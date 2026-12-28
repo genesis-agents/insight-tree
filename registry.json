@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 222,
+    "canonical_entity_count": 231,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3383,6 +3383,149 @@
           "node_id": "e-cc1ee7c9d1b6c261d4229015",
           "mention": "LightCube",
           "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/"
+        }
+      ]
+    },
+    {
+      "id": "org-1893e6f73e1d0144",
+      "name": "Airia",
+      "type": "organization",
+      "aliases": [
+        "Airia"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8bae84526f50f2966cf79e6d",
+          "mention": "Airia",
+          "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+        }
+      ]
+    },
+    {
+      "id": "standard-d2750e053def43e6",
+      "name": "ID-JAG",
+      "type": "standard",
+      "aliases": [
+        "ID-JAG",
+        "Identity Assertion Authorization Grant"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8bae84526f50f2966cf79e6d",
+          "mention": "ID-JAG",
+          "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+        }
+      ]
+    },
+    {
+      "id": "standard-1f1db39707f5f494",
+      "name": "DPoP",
+      "type": "standard",
+      "aliases": [
+        "DPoP",
+        "Demonstrating Proof of Possession"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8bae84526f50f2966cf79e6d",
+          "mention": "DPoP",
+          "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+        }
+      ]
+    },
+    {
+      "id": "org-ce1aa6a4d6926b4a",
+      "name": "PJM Interconnection",
+      "type": "organization",
+      "aliases": [
+        "PJM Interconnection",
+        "PJM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cb4d733a437856bacd360b5f",
+          "mention": "PJM",
+          "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+        }
+      ]
+    },
+    {
+      "id": "concept-4c638bcb57761d8d",
+      "name": "Base Residual Auction",
+      "type": "concept",
+      "aliases": [
+        "Base Residual Auction",
+        "BRA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cb4d733a437856bacd360b5f",
+          "mention": "Base Residual Auction",
+          "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+        }
+      ]
+    },
+    {
+      "id": "org-222f930b87524636",
+      "name": "Flex",
+      "type": "organization",
+      "aliases": [
+        "Flex",
+        "Flex Ltd."
+      ],
+      "evidence": [
+        {
+          "node_id": "e-91ad05a9298763223a9f9333",
+          "mention": "Flex",
+          "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1"
+        }
+      ]
+    },
+    {
+      "id": "product-eb829a4c9a3b7c12",
+      "name": "vClick Optics",
+      "type": "product",
+      "aliases": [
+        "vClick Optics",
+        "vClick"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-91ad05a9298763223a9f9333",
+          "mention": "vClick",
+          "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1"
+        }
+      ]
+    },
+    {
+      "id": "org-decde2654cadb9ef",
+      "name": "Aleph Alpha",
+      "type": "organization",
+      "aliases": [
+        "Aleph Alpha",
+        "Aleph Alpha Research"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-768f98b74c822dfe5f205aa9",
+          "mention": "Aleph Alpha",
+          "source_url": "https://arxiv.org/html/2612.24263"
+        }
+      ]
+    },
+    {
+      "id": "product-a71d9fdad1406d26",
+      "name": "Bienenelfe-Mini",
+      "type": "product",
+      "aliases": [
+        "Bienenelfe-Mini",
+        "Bienenelfe Mini"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-768f98b74c822dfe5f205aa9",
+          "mention": "Bienenelfe-Mini",
+          "source_url": "https://arxiv.org/html/2612.24263"
         }
       ]
     }
@@ -10003,7 +10146,24 @@
         "base_sha": "1f57473b5d0fb2dfa0824033253246334952d48d"
       },
       "path": "nodes/e-768f98b74c822dfe5f205aa9.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-decde2654cadb9ef",
+          "name": "Aleph Alpha",
+          "type": "organization",
+          "matched_aliases": [
+            "Aleph Alpha"
+          ]
+        },
+        {
+          "id": "product-a71d9fdad1406d26",
+          "name": "Bienenelfe-Mini",
+          "type": "product",
+          "matched_aliases": [
+            "Bienenelfe-Mini"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -11343,11 +11503,35 @@
       "path": "nodes/e-8bae84526f50f2966cf79e6d.md",
       "resolved_entities": [
         {
+          "id": "org-1893e6f73e1d0144",
+          "name": "Airia",
+          "type": "organization",
+          "matched_aliases": [
+            "Airia"
+          ]
+        },
+        {
           "id": "org-9fbf261b62c1d7c0",
           "name": "Microsoft",
           "type": "organization",
           "matched_aliases": [
             "Microsoft"
+          ]
+        },
+        {
+          "id": "standard-1f1db39707f5f494",
+          "name": "DPoP",
+          "type": "standard",
+          "matched_aliases": [
+            "DPoP"
+          ]
+        },
+        {
+          "id": "standard-d2750e053def43e6",
+          "name": "ID-JAG",
+          "type": "standard",
+          "matched_aliases": [
+            "ID-JAG"
           ]
         }
       ],
@@ -12273,6 +12457,14 @@
       "path": "nodes/e-91ad05a9298763223a9f9333.md",
       "resolved_entities": [
         {
+          "id": "org-222f930b87524636",
+          "name": "Flex",
+          "type": "organization",
+          "matched_aliases": [
+            "Flex"
+          ]
+        },
+        {
           "id": "org-832e91e5a273d861",
           "name": "Lightmatter",
           "type": "organization",
@@ -12287,6 +12479,14 @@
           "matched_aliases": [
             "Lightmatter Passage",
             "Passage"
+          ]
+        },
+        {
+          "id": "product-eb829a4c9a3b7c12",
+          "name": "vClick Optics",
+          "type": "product",
+          "matched_aliases": [
+            "vClick"
           ]
         },
         {
@@ -15088,7 +15288,24 @@
         "base_sha": "1f30bcf46c3817668d3242e1527ddbd3dc321d45"
       },
       "path": "nodes/e-cb4d733a437856bacd360b5f.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-4c638bcb57761d8d",
+          "name": "Base Residual Auction",
+          "type": "concept",
+          "matched_aliases": [
+            "Base Residual Auction"
+          ]
+        },
+        {
+          "id": "org-ce1aa6a4d6926b4a",
+          "name": "PJM Interconnection",
+          "type": "organization",
+          "matched_aliases": [
+            "PJM"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -26572,7 +26789,7 @@
         "legacy_unreviewed": 23,
         "pending": 71,
         "closed": 39,
-        "entity_candidates": 64,
+        "entity_candidates": 55,
         "relation_candidates": 60,
         "trend_candidates": 4
       },
@@ -27768,36 +27985,7 @@
         {
           "id": "e-768f98b74c822dfe5f205aa9",
           "state": "pending",
-          "entities": [
-            {
-              "key": "aleph",
-              "mention": "Aleph Alpha",
-              "verification": "报告署名 Aleph Alpha，为 Bienenelfe-Mini 的开发与发布机构。",
-              "candidate": {
-                "name": "Aleph Alpha",
-                "type": "organization",
-                "aliases": [
-                  "Aleph Alpha Research"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "bienenelfe",
-              "mention": "Bienenelfe-Mini",
-              "verification": "报告标题与摘要明确 Bienenelfe-Mini 为开放权重 MoE 模型名称。",
-              "candidate": {
-                "name": "Bienenelfe-Mini",
-                "type": "product",
-                "aliases": [
-                  "Bienenelfe Mini"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "aleph",
@@ -27813,9 +28001,9 @@
                 "source_locator": "标题署名与摘要开源句",
                 "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-decde2654cadb9ef",
+              "object_id": "product-a71d9fdad1406d26"
             }
           ],
           "trend_candidates": [],
@@ -28010,50 +28198,7 @@
         {
           "id": "e-8bae84526f50f2966cf79e6d",
           "state": "pending",
-          "entities": [
-            {
-              "key": "airia",
-              "mention": "Airia",
-              "verification": "官方页面为 Airia 自身新闻稿，Airia 是发布该控制面扩展的企业 AI 平台厂商。",
-              "candidate": {
-                "name": "Airia",
-                "type": "organization",
-                "aliases": [
-                  "Airia"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "idjag",
-              "mention": "ID-JAG",
-              "verification": "原文明确 ID-JAG 是 Airia 签发智能体凭据所依据的开放标准之一。",
-              "candidate": {
-                "name": "ID-JAG",
-                "type": "standard",
-                "aliases": [
-                  "Identity Assertion Authorization Grant"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "dpop",
-              "mention": "DPoP",
-              "verification": "原文明确 DPoP 是 Airia 签发智能体凭据所依据的开放标准之一。",
-              "candidate": {
-                "name": "DPoP",
-                "type": "standard",
-                "aliases": [
-                  "Demonstrating Proof of Possession"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "airia",
@@ -28069,9 +28214,9 @@
                 "source_locator": "可验证智能体身份条目中的开放标准列举",
                 "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-1893e6f73e1d0144",
+              "object_id": "standard-d2750e053def43e6"
             }
           ],
           "trend_candidates": [],
@@ -28211,39 +28356,7 @@
         {
           "id": "e-91ad05a9298763223a9f9333",
           "state": "pending",
-          "entities": [
-            {
-              "key": "flex",
-              "mention": "Flex",
-              "verification": "原文明确 Flex 与 Lightmatter 合作开发 CPO 交换托盘作为生产验证平台。",
-              "candidate": {
-                "name": "Flex",
-                "type": "organization",
-                "aliases": [
-                  "Flex Ltd."
-                ],
-                "distinct_from": {
-                  "org-flexcompute": "Flex 是制造业合作方，与仿真软件公司 Flexcompute 为不同机构",
-                  "tech-81c58db33aea9350": "Flex 是机构名，与 NVIDIA DSX Flex 技术名不同"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "vclick",
-              "mention": "vClick",
-              "verification": "原文明确 vClick 是 Lightmatter 与 SENKO 合作的可拆卸光纤连接器方案。",
-              "candidate": {
-                "name": "vClick Optics",
-                "type": "product",
-                "aliases": [
-                  "vClick"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "flex",
@@ -28259,9 +28372,9 @@
                 "source_locator": "导语与 vClick 段落",
                 "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明其独占开发 vClick，故用 participates_in_development。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-222f930b87524636",
+              "object_id": "product-eb829a4c9a3b7c12"
             }
           ],
           "trend_candidates": [],
@@ -28838,37 +28951,7 @@
         {
           "id": "e-cb4d733a437856bacd360b5f",
           "state": "pending",
-          "entities": [
-            {
-              "key": "pjm",
-              "mention": "PJM",
-              "verification": "官方新闻稿发布方为 PJM Interconnection，美国区域电网运营商，服务 13 州与哥伦比亚特区。",
-              "candidate": {
-                "name": "PJM Interconnection",
-                "type": "organization",
-                "aliases": [
-                  "PJM"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "bra",
-              "mention": "Base Residual Auction",
-              "verification": "原文明确 Base Residual Auction 是 PJM 容量市场 Reliability Pricing Model 的拍卖机制。",
-              "candidate": {
-                "name": "Base Residual Auction",
-                "type": "concept",
-                "aliases": [
-                  "BRA",
-                  "Reliability Pricing Model"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "pjm",
@@ -28884,9 +28967,9 @@
                 "source_locator": "新闻稿导语拍卖结果公布句",
                 "predicate_reason": "原文明确 PJM 是该拍卖的运营与公布主体，属于确切运营关系而非共现。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "type_review",
+              "subject_id": "org-ce1aa6a4d6926b4a",
+              "object_id": "concept-4c638bcb57761d8d"
             }
           ],
           "trend_candidates": [],
@@ -29644,14 +29727,12 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
-        "e-768f98b74c822dfe5f205aa9",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-cb4d733a437856bacd360b5f"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -37192,6 +37273,42 @@
       },
       {
         "kind": "entity",
+        "id": "tech-cpo",
+        "title": "Co-Packaged Optics (CPO)",
+        "signals": 6,
+        "publishers": 6,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-3b2cd13bc3dc957e",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-91ad05a9298763223a9f9333",
+          "e-915c151227d89adedf0d9a9b",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-silicon-photonics",
         "title": "Silicon Photonics",
         "signals": 7,
@@ -37221,41 +37338,6 @@
           "e-157741701ab0bf5f9200b144",
           "e-e854e30e4ae76d51d9ef653b",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-cpo",
-        "title": "Co-Packaged Optics (CPO)",
-        "signals": 6,
-        "publishers": 6,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-e972546000b214f3",
-          "org-jpt",
-          "org-nvidia",
-          "org-senko"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-22",
-        "quarters": [
-          1,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-91ad05a9298763223a9f9333",
-          "e-915c151227d89adedf0d9a9b",
-          "e-o-cpo-senko-jpt-20261221",
-          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37446,6 +37528,36 @@
       },
       {
         "kind": "node",
+        "id": "o-device",
+        "title": "光器件与集成光子",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-6fb6377695c740ad",
+          "org-832e91e5a273d861",
+          "org-b9a87b6de6ee1b7f",
+          "org-f1990afe0ecb10c7"
+        ],
+        "first": "2026-10-12",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-91ad05a9298763223a9f9333",
+          "e-962cbf119bca6d05f82e5942",
+          "e-07813a07f4ab38de7d0e085d"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "sec-pqc",
         "title": "后量子密码与安全协议演进",
         "signals": 5,
@@ -37467,6 +37579,34 @@
           "e-8404fc9e9c942bd9d79bc14d",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-9fbf261b62c1d7c0"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37495,62 +37635,6 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "o-device",
-        "title": "光器件与集成光子",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-6fb6377695c740ad",
-          "org-832e91e5a273d861",
-          "org-b9a87b6de6ee1b7f",
-          "org-f1990afe0ecb10c7"
-        ],
-        "first": "2026-10-12",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-91ad05a9298763223a9f9333",
-          "e-962cbf119bca6d05f82e5942",
-          "e-07813a07f4ab38de7d0e085d"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-9fbf261b62c1d7c0"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",
