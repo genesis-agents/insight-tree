@@ -1,0 +1,246 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-27",
+ "scan_base_sha": "1f30bcf46c3817668d3242e1527ddbd3dc321d45",
+ "base_sha": "efd34909d00d48605d925d3bdbc1a6fff4122473",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "AI agent identity runtime security announcement December 2026 official blog North America",
+   "status": "completed",
+   "opened_urls": [
+    "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/"
+   ],
+   "candidate_ids": [
+    "airia"
+   ],
+   "notes": "开放路查安全主干智能体身份，命中 Airia 官方稿并打开核实。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "PJM data center interconnection large load December 2026 announcement official",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "pjm"
+   ],
+   "notes": "industry 按 facility 到期组（pjm.com），线索经 q3 回官方 PDF。"
+  },
+  {
+   "id": "q3",
+   "lane": "industry",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "site pjm.com PJM Capacity Auction Underscores Urgent Need New Electricity Supply December 22 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf"
+   ],
+   "candidate_ids": [
+    "pjm"
+   ],
+   "notes": "打开 PJM 官方新闻稿 PDF 核实拍卖数字与非 firm 框架。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "optical-device",
+   "window_days": 90,
+   "from": "2026-09-28",
+   "to": "2026-12-27",
+   "query": "silicon photonics co-packaged optics announcement October November 2026 official press release",
+   "status": "completed",
+   "opened_urls": [
+    "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1"
+   ],
+   "candidate_ids": [
+    "lightmatter"
+   ],
+   "notes": "historical 按 coverage 选 optical-device 90 日窗口，命中 Lightmatter 2026-10-12 开放机架 CPO 官方稿。"
+  },
+  {
+   "id": "q5",
+   "lane": "science",
+   "group": "wireless",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "arXiv December 2026 6G wireless sensing communication paper North America university",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.27306"
+   ],
+   "candidate_ids": [
+    "multi-ris-isac"
+   ],
+   "notes": "science 路查 6G 通感，打开多 RIS-ISAC 预印本摘要核实覆盖增益。"
+  },
+  {
+   "id": "q6",
+   "lane": "science",
+   "group": "compute",
+   "window_days": 30,
+   "from": "2026-11-27",
+   "to": "2026-12-27",
+   "query": "open weight model December 2026 pre-trained trillion tokens technical report arXiv",
+   "status": "completed",
+   "opened_urls": [
+    "https://huggingface.co/models",
+    "https://arxiv.org/html/2612.24263",
+    "https://investor.nvidia.com/",
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [
+    "bienenelfe"
+   ],
+   "notes": "指标队列前 3 项补查：HF 模型库 429 后经 arXiv 技术报告核数，NVIDIA 投资者与新闻页无新数值。"
+  },
+  {
+   "id": "q7",
+   "lane": "open",
+   "group": "compute",
+   "window_days": 7,
+   "from": "2026-12-20",
+   "to": "2026-12-27",
+   "query": "晚报条目 NVIDIA cuDNN Frontend Rubin SM107 SDPA backward commit",
+   "status": "completed",
+   "opened_urls": [
+    "https://github.com/NVIDIA/cudnn-frontend/commit/dd3235c3e12efbb24d7a2f4ed876e7e2f17cbd5"
+   ],
+   "candidate_ids": [
+    "cudnn-rubin"
+   ],
+   "notes": "当日晚报条目逐条判定，commit 链接打开返回 404，无法回一手源核实。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "airia",
+   "title": "Airia 智能体身份与委托控制",
+   "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+   "event_date": "2026-12-21",
+   "event_key": "airia-agent-identity-delegation-controls-20261221",
+   "disposition": "published",
+   "reason": "open 路命中，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-8bae84526f50f2966cf79e6d",
+   "upload_issue": 250,
+   "merge_pr": 251
+  },
+  {
+   "id": "pjm",
+   "title": "PJM 2029/2030 容量拍卖缺口 16,313 MW",
+   "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "event_date": "2026-12-22",
+   "event_key": "pjm-2029-2030-bra-shortfall-16313mw-20261222",
+   "disposition": "published",
+   "reason": "industry facility 到期组，官方 PDF 核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-cb4d733a437856bacd360b5f",
+   "upload_issue": 247,
+   "merge_pr": 248
+  },
+  {
+   "id": "lightmatter",
+   "title": "Lightmatter 开放机架 CPO 交换与 XPU 托盘",
+   "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+   "event_date": "2026-10-12",
+   "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+   "disposition": "published",
+   "reason": "historical optical-device 90 日窗口补录，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-91ad05a9298763223a9f9333",
+   "upload_issue": 252,
+   "merge_pr": 253
+  },
+  {
+   "id": "multi-ris-isac",
+   "title": "多 RIS 协作 ISAC 覆盖分析",
+   "source_url": "https://arxiv.org/abs/2612.27306",
+   "event_date": "2026-12-16",
+   "event_key": "multi-ris-isac-coverage-ris-is-20261216",
+   "disposition": "published",
+   "reason": "science 路预印本摘要核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-6da6d9419225b73afb83dc1f",
+   "upload_issue": 250,
+   "merge_pr": 251
+  },
+  {
+   "id": "bienenelfe",
+   "title": "Bienenelfe-Mini 12T tokens 技术报告",
+   "source_url": "https://arxiv.org/html/2612.24263",
+   "event_date": "2026-12-12",
+   "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+   "disposition": "published",
+   "reason": "指标队列 open-model-train-tokens 数值绑定入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-768f98b74c822dfe5f205aa9",
+   "upload_issue": 252,
+   "merge_pr": 253
+  },
+  {
+   "id": "cudnn-rubin",
+   "title": "晚报条目 NVIDIA cuDNN Frontend Rubin SM107 注意力内核",
+   "source_url": "https://github.com/NVIDIA/cudnn-frontend/commit/dd3235c3e12efbb24d7a2f4ed876e7e2f17cbd5",
+   "event_date": "2026-12-27",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "当日晚报 AI 基础设施条目，打开 commit 链接返回 404，无法回一手源核实，不入库。",
+   "gap_issue": null,
+   "next_check": "下一班以仓库 release 或新 commit 链接复核 Rubin SM107 支持。"
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "open-model-train-tokens",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://huggingface.co/models",
+    "https://arxiv.org/html/2612.24263"
+   ],
+   "candidate_ids": [
+    "bienenelfe"
+   ],
+   "note": "HF 模型库返回 429，改经 arXiv 技术报告核得 Bienenelfe-Mini Base 12T tokens，绑定入库。"
+  },
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者关系首页，无加速器出货/部署/订单新数值。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 新闻页，最新条目至 2026-12-14，无单集群加速器数量新数值。"
+  }
+ ],
+ "limitations": "晚间班检索 6 次、打开原文 9 页。当日晚报 7 条逐条判定：cuDNN Rubin 条目 commit 链接 404 无法核实不入库，其余 6 条为模型/智能体/评测不入。证据新增 5（Issue #247/#250/#252，PR #248/#251/#253；同 Issue 二次 intake 回执冲突，PR #249 已关闭改新 Issue 重交），实体新增 9（Issue #254/PR #255），关系新增 5（PR #256），信源准入 2（airia.com、lightmatter.com，PR #257）。market 路与 expectation_checks 自 2026-12-28 起强制，本班未执行。未覆盖：wireless 到期域 ookla.com、optical-device 到期域 lightcounting.com，下一班继续。"
+}

@@ -39265,6 +39265,32 @@
     ],
     "indicator_queue": [
       {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          }
+        ],
+        "last_checked": "2026-12-26",
+        "last_outcome": "无新数值"
+      },
+      {
         "id": "accelerator-shipments",
         "name": "AI 加速器出货量",
         "state": "未覆盖",
@@ -39283,7 +39309,7 @@
             "url": "https://www.sec.gov/edgar/search/"
           }
         ],
-        "last_checked": "2026-12-26",
+        "last_checked": "2026-12-27",
         "last_outcome": "无新数值"
       },
       {
@@ -39309,33 +39335,7 @@
             "url": "https://www.aboutamazon.com/news"
           }
         ],
-        "last_checked": "2026-12-26",
-        "last_outcome": "无新数值"
-      },
-      {
-        "id": "ai-compute-commitment-gw",
-        "name": "AI 算力电力规模承诺",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
-        "watch": [
-          {
-            "name": "OpenAI 新闻",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          }
-        ],
-        "last_checked": "2026-12-26",
+        "last_checked": "2026-12-27",
         "last_outcome": "无新数值"
       },
       {
@@ -39443,28 +39443,6 @@
           {
             "name": "T-Mobile 新闻",
             "url": "https://www.t-mobile.com/news"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "open-model-train-tokens",
-        "name": "开放权重模型预训练数据量",
-        "state": "单时点",
-        "cadence": "发布",
-        "last": "2026-12-12",
-        "age_days": 14,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
-        "watch": [
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          },
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
           }
         ],
         "last_checked": null,
@@ -39675,6 +39653,28 @@
           {
             "name": "arXiv",
             "url": "https://arxiv.org/"
+          }
+        ],
+        "last_checked": "2026-12-27",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "open-model-train-tokens",
+        "name": "开放权重模型预训练数据量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-12",
+        "age_days": 14,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
+        "watch": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          },
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
           }
         ],
         "last_checked": "2026-12-27",
