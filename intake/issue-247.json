@@ -1,9 +1,9 @@
 {
   "version": 1,
   "issue": 247,
-  "base_sha": "1f30bcf46c3817668d3242e1527ddbd3dc321d45",
+  "base_sha": "0c3cd11c858239c92a4f29ca08c0e576bb2dd09a",
   "agent": "star-digest",
-  "accepted_count": 1,
+  "accepted_count": 2,
   "results": [
     {
       "record": 0,
@@ -15,20 +15,9 @@
         "org-9fbf261b62c1d7c0"
       ],
       "unresolved_entities": [],
-      "decision": "held_ontology",
-      "reason": "semantic role incompatible with canonical entity type"
-    },
-    {
-      "record": 1,
-      "candidate_id": "e-cb4d733a437856bacd360b5f",
-      "event_key": "pjm-2029-2030-bra-shortfall-16313mw-20261222",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [],
       "ontology_review": {
-        "entities": 2,
-        "new_entity_candidates": 2,
+        "entities": 4,
+        "new_entity_candidates": 3,
         "relations": 1,
         "trend_candidates": 0
       },
@@ -36,7 +25,7 @@
       "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
-      "record": 2,
+      "record": 1,
       "candidate_id": "e-91ad05a9298763223a9f9333",
       "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
       "identity_matches": [],
@@ -62,11 +51,11 @@
         "tech-cpo"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "decision": "held_ontology",
+      "reason": "predicate-role/mode mismatch: use precise predicate or type_review"
     },
     {
-      "record": 3,
+      "record": 2,
       "candidate_id": "e-6da6d9419225b73afb83dc1f",
       "event_key": "multi-ris-isac-coverage-ris-is-20261216",
       "identity_matches": [],
@@ -89,13 +78,25 @@
         "tech-isac"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
-      "record": 4,
-      "decision": "rejected",
-      "reason": "metric 开放权重模型训练数据量: basis must be one of 厂商宣布计划/厂商自报/厂商规格/标准规定/独立实测/监管文件/论文自报/财报披露"
+      "record": 3,
+      "candidate_id": "e-768f98b74c822dfe5f205aa9",
+      "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "predicate-role/mode mismatch: use precise predicate or type_review"
     }
   ]
 }

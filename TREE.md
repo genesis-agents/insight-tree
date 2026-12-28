@@ -41,6 +41,7 @@
     - [AI 原生与应用网络安全](nodes/sec-ai-native.md) · 结构
       - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
         - [ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%](nodes/e-6a72acb5c44da8692e9cf625.md) · 已核实
+        - [Airia 把智能体身份与委托控制装进 AI 控制面：每次调用绑定已验证身份，交接数字签名](nodes/e-8bae84526f50f2966cf79e6d.md) · 已核实
         - [CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用](nodes/e-7c64d7d26390da4bff724495.md) · 已核实
         - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
@@ -118,6 +119,7 @@
           - [FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营](nodes/e-cce08ead73a5c8ed2839002b.md) · 已核实
           - [Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险](nodes/e-f99137abcc898b894d4d0e46.md) · 已核实
         - [Verizon 与 Ericsson 完成 7 GHz 预标准 6G 外场通话：400 MHz 载波在加州商用站点验证室外到室内覆盖](nodes/e-afca875542e299df4d52457a.md) · 已核实
+        - [多 RIS 协作 ISAC 网络性能分析：RIS-IS 干扰抑制在 5 dB SINR 阈值下覆盖概率提升约 29%](nodes/e-6da6d9419225b73afb83dc1f.md) · 已核实
         - [实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%](nodes/e-448afa0de3b15b69129e8bbe.md) · 已核实
       - [无线 AI4S 与实验验证](nodes/w-discovery.md) · 结构
         - [从参数优化到空口结构发现](nodes/w-design.md) · 待核实

@@ -9474,6 +9474,111 @@
       "entity_issues": []
     },
     {
+      "event_key": "multi-ris-isac-coverage-ris-is-20261216",
+      "source_url": "https://arxiv.org/abs/2612.27306",
+      "checked_date": "2026-12-27",
+      "source_type": "原始论文预印本（arXiv cs.IT）",
+      "parent": "w-air",
+      "title": "多 RIS 协作 ISAC 网络性能分析：RIS-IS 干扰抑制在 5 dB SINR 阈值下覆盖概率提升约 29%",
+      "event_date": "2026-12-16",
+      "summary": "论文提出多 RIS 协作传输方案用于 6G 通感一体化网络，以随机几何工具分析感知精度与通信覆盖，并提出 RIS 辅助感知干扰抑制方案 RIS-IS，推导直传与 RIS 辅助用户的感知 Cramér-Rao 下界，将感知定位误差纳入基于接收功率阈值的 LoS/NLoS 感知关联覆盖分析。",
+      "source_key": "url:https://arxiv.org/abs/2612.27306",
+      "id": "e-6da6d9419225b73afb83dc1f",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ISAC",
+        "multi-RIS",
+        "RIS-IS",
+        "stochastic geometry",
+        "6G"
+      ],
+      "related": [
+        "wireless"
+      ],
+      "entities": [
+        "tech-cd0ee6a201442c04",
+        "tech-isac"
+      ],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "RIS-IS 覆盖概率提升",
+          "value": "约 29%",
+          "context": "SINR 阈值 5 dB，随机几何数值结果，arXiv 预印本"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ris",
+            "mention": "RIS",
+            "verification": "摘要明确 RIS 为分布式可重构智能表面，用于在基站与用户间建立可控视距链路。",
+            "canonical_id": "tech-cd0ee6a201442c04"
+          },
+          {
+            "key": "isac",
+            "mention": "ISAC",
+            "verification": "摘要明确 ISAC 为通感一体化，通过共享频谱、波形与硬件整合无线感知与数据传输。",
+            "canonical_id": "tech-isac"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ris",
+            "predicate": "implements",
+            "object": "isac",
+            "statement": "多 RIS 协作传输与 RIS-IS 干扰抑制在 ISAC 网络中实现覆盖与感知性能分析。",
+            "boundary": "限论文理论模型与数值仿真。",
+            "verification": "2026-12-27 打开 arXiv 摘要核对方案提出句。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "摘要方案提出与数值结果句",
+              "predicate_reason": "原文是 RIS 机制在 ISAC 网络中的具体实现方案，故用 implements 而非泛化共现。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-448afa0de3b15b69129e8bbe"
+        ],
+        "rationale": "近邻为 2026-12-25 RIS 毫米波相位量化损失实验；本次为 2026-12-16 多 RIS 协作 ISAC 随机几何覆盖分析与 RIS-IS 干扰抑制，机制、指标与原始来源均不同，属独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 247,
+        "base_sha": "0c3cd11c858239c92a4f29ca08c0e576bb2dd09a"
+      },
+      "path": "nodes/e-6da6d9419225b73afb83dc1f.md",
+      "resolved_entities": [
+        {
+          "id": "tech-cd0ee6a201442c04",
+          "name": "可重构智能表面",
+          "type": "technology",
+          "matched_aliases": [
+            "RIS"
+          ]
+        },
+        {
+          "id": "tech-isac",
+          "name": "Integrated Sensing and Communication",
+          "type": "concept",
+          "matched_aliases": [
+            "ISAC",
+            "通感一体"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "marvell-polariton-plasmonics-acquisition-20260422",
       "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
       "parent": "o-sip",
@@ -11022,6 +11127,127 @@
           "type": "technology",
           "matched_aliases": [
             "TLS"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "airia-agent-identity-delegation-controls-20261221",
+      "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+      "checked_date": "2026-12-27",
+      "source_type": "厂商官方新闻稿（Airia）",
+      "parent": "sec-runtime-defense",
+      "title": "Airia 把智能体身份与委托控制装进 AI 控制面：每次调用绑定已验证身份，交接数字签名",
+      "event_date": "2026-12-21",
+      "summary": "Airia 宣布扩展其企业 AI 控制面，新增内置智能体身份与委托权限细粒度控制：经 Airia 的每次模型与工具调用绑定已验证的智能体身份，支持 LangChain、Microsoft Copilot Studio、Microsoft Foundry、Claude Code、Cursor 等平台构建的智能体，能力自宣布日起随全部平台订阅逐步推出。",
+      "source_key": "url:https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity",
+      "id": "e-8bae84526f50f2966cf79e6d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Airia",
+        "agent identity",
+        "ID-JAG",
+        "DPoP",
+        "OAuth 2.0 Token Exchange"
+      ],
+      "related": [
+        "sec-ai-native",
+        "security"
+      ],
+      "entities": [
+        "org-9fbf261b62c1d7c0"
+      ],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "airia",
+            "mention": "Airia",
+            "verification": "官方页面为 Airia 自身新闻稿，Airia 是发布该控制面扩展的企业 AI 平台厂商。",
+            "candidate": {
+              "name": "Airia",
+              "type": "organization",
+              "aliases": [
+                "Airia"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "idjag",
+            "mention": "ID-JAG",
+            "verification": "原文明确 ID-JAG 是 Airia 签发智能体凭据所依据的开放标准之一。",
+            "candidate": {
+              "name": "ID-JAG",
+              "type": "standard",
+              "aliases": [
+                "Identity Assertion Authorization Grant"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dpop",
+            "mention": "DPoP",
+            "verification": "原文明确 DPoP 是 Airia 签发智能体凭据所依据的开放标准之一。",
+            "candidate": {
+              "name": "DPoP",
+              "type": "standard",
+              "aliases": [
+                "Demonstrating Proof of Possession"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "microsoft",
+            "mention": "Microsoft",
+            "verification": "原文列 Microsoft Copilot Studio 与 Microsoft Foundry 为受支持智能体平台，Microsoft 为其厂商。",
+            "canonical_id": "org-9fbf261b62c1d7c0"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "airia",
+            "predicate": "uses",
+            "object": "idjag",
+            "statement": "Airia 签发智能体凭据时依据 ID-JAG 开放标准。",
+            "boundary": "限厂商公告所述凭据签发路径，未经独立验证。",
+            "verification": "2026-12-27 打开 Airia 官方页面核对开放标准列举句。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "standard",
+              "mode": "documented_operation",
+              "source_locator": "可验证智能体身份条目中的开放标准列举",
+              "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 247,
+        "base_sha": "0c3cd11c858239c92a4f29ca08c0e576bb2dd09a"
+      },
+      "path": "nodes/e-8bae84526f50f2966cf79e6d.md",
+      "resolved_entities": [
+        {
+          "id": "org-9fbf261b62c1d7c0",
+          "name": "Microsoft",
+          "type": "organization",
+          "matched_aliases": [
+            "Microsoft"
           ]
         }
       ],
@@ -26093,10 +26319,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 67,
+        "pending": 69,
         "closed": 39,
-        "entity_candidates": 57,
-        "relation_candidates": 56,
+        "entity_candidates": 60,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -27157,6 +27383,33 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-6da6d9419225b73afb83dc1f",
+          "state": "pending",
+          "entities": [],
+          "relations": [
+            {
+              "subject": "ris",
+              "predicate": "implements",
+              "object": "isac",
+              "statement": "多 RIS 协作传输与 RIS-IS 干扰抑制在 ISAC 网络中实现覆盖与感知性能分析。",
+              "boundary": "限论文理论模型与数值仿真。",
+              "verification": "2026-12-27 打开 arXiv 摘要核对方案提出句。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "摘要方案提出与数值结果句",
+                "predicate_reason": "原文是 RIS 机制在 ISAC 网络中的具体实现方案，故用 implements 而非泛化共现。"
+              },
+              "state": "ready",
+              "subject_id": "tech-cd0ee6a201442c04",
+              "object_id": "tech-isac"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-71636bdf3605352a4ea33ebc",
           "state": "pending",
           "entities": [],
@@ -27444,6 +27697,76 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-8bae84526f50f2966cf79e6d",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "airia",
+              "mention": "Airia",
+              "verification": "官方页面为 Airia 自身新闻稿，Airia 是发布该控制面扩展的企业 AI 平台厂商。",
+              "candidate": {
+                "name": "Airia",
+                "type": "organization",
+                "aliases": [
+                  "Airia"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "idjag",
+              "mention": "ID-JAG",
+              "verification": "原文明确 ID-JAG 是 Airia 签发智能体凭据所依据的开放标准之一。",
+              "candidate": {
+                "name": "ID-JAG",
+                "type": "standard",
+                "aliases": [
+                  "Identity Assertion Authorization Grant"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "dpop",
+              "mention": "DPoP",
+              "verification": "原文明确 DPoP 是 Airia 签发智能体凭据所依据的开放标准之一。",
+              "candidate": {
+                "name": "DPoP",
+                "type": "standard",
+                "aliases": [
+                  "Demonstrating Proof of Possession"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "airia",
+              "predicate": "uses",
+              "object": "idjag",
+              "statement": "Airia 签发智能体凭据时依据 ID-JAG 开放标准。",
+              "boundary": "限厂商公告所述凭据签发路径，未经独立验证。",
+              "verification": "2026-12-27 打开 Airia 官方页面核对开放标准列举句。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "standard",
+                "mode": "documented_operation",
+                "source_locator": "可验证智能体身份条目中的开放标准列举",
+                "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -29014,7 +29337,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 129,
+      "verified_evidence": 131,
       "evidence_with_relations": 48,
       "entities_with_relations": 103,
       "trends_with_related_evidence_pending_review": 35,
@@ -31177,6 +31500,18 @@
           "parent": "n-kv3"
         },
         {
+          "id": "evt-1f81978146080eebc8cd72d6fc5938da",
+          "event_key": "airia-agent-identity-delegation-controls-20261221",
+          "evidence_id": "e-8bae84526f50f2966cf79e6d",
+          "title": "Airia 把智能体身份与委托控制装进 AI 控制面：每次调用绑定已验证身份，交接数字签名",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+          "source_type": "厂商官方新闻稿（Airia）",
+          "checked_date": "2026-12-27",
+          "parent": "sec-runtime-defense"
+        },
+        {
           "id": "evt-22c84260c5b3590deeee3eef94952ea4",
           "event_key": "symboliclight-v3-activation-sparse-20261223",
           "evidence_id": "e-e69b0cf5471056e2980f6b7c",
@@ -31235,6 +31570,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "n-kv2"
+        },
+        {
+          "id": "evt-31481e4903378e422be50b8b5dfd1543",
+          "event_key": "multi-ris-isac-coverage-ris-is-20261216",
+          "evidence_id": "e-6da6d9419225b73afb83dc1f",
+          "title": "多 RIS 协作 ISAC 网络性能分析：RIS-IS 干扰抑制在 5 dB SINR 阈值下覆盖概率提升约 29%",
+          "event_date": "2026-12-16",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.27306",
+          "source_type": "原始论文预印本（arXiv cs.IT）",
+          "checked_date": "2026-12-27",
+          "parent": "w-air"
         },
         {
           "id": "evt-3423ce40b6ed2b649903c44c0d40c8cb",
@@ -34529,6 +34876,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-2356e71d2a7dd5dd745ec1dbf4cae438",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8bae84526f50f2966cf79e6d",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-282bbd39e35dcd3f8408e749dbd44826",
           "kind": "semantic_enrichment",
           "target_id": "e-c596ea01893fe07357c99198",
@@ -34612,6 +34967,14 @@
           "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
           "kind": "semantic_enrichment",
           "target_id": "e-fff172352e9764356a52954a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-61809b85414f6b8f1f102aeaecddf300",
+          "kind": "semantic_enrichment",
+          "target_id": "e-6da6d9419225b73afb83dc1f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -35728,15 +36091,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 129,
+        "events": 131,
         "active_assertion_anchors": 81,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 71,
-        "tasks": 145,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "dcb50e9f2df038bac2ee5ed5fab37b50370307f98443323f6069c3132f27238b"
+      "snapshot": "09a2fe1e8ba71e3d3badc6d80d1a4280fe002bd01f68de0299b16d49d7a80bd4"
     }
   },
   "trends": {
@@ -36554,6 +36917,37 @@
       },
       {
         "kind": "entity",
+        "id": "tech-isac",
+        "title": "Integrated Sensing and Communication",
+        "signals": 3,
+        "publishers": 2,
+        "organizations": [
+          "org-3gpp",
+          "org-40926e0fbe1c243a",
+          "org-8603ab963c25b075",
+          "org-d38b790cc3c17a71",
+          "org-ericsson",
+          "org-f655bfb4d254cdfb"
+        ],
+        "first": "2026-12-16",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-6da6d9419225b73afb83dc1f",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-3b766ca0beec4ed8ae84bbac"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-kvdn",
         "title": "KV Distribution Network",
         "signals": 5,
@@ -36700,6 +37094,33 @@
       },
       {
         "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-9fbf261b62c1d7c0"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-6a72acb5c44da8692e9cf625"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "o-sip",
         "title": "硅光与异质集成",
         "signals": 4,
@@ -36786,6 +37207,33 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "w-air",
+        "title": "6G 空口与物理层",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-aacca8bcb37aefa0",
+          "org-ericsson"
+        ],
+        "first": "2026-10-15",
+        "last": "2026-12-25",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-afca875542e299df4d52457a",
+          "e-6da6d9419225b73afb83dc1f",
+          "e-448afa0de3b15b69129e8bbe"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-dwdm",
         "title": "Dense Wavelength Division Multiplexing",
@@ -36865,30 +37313,6 @@
           "e-42ad5697a6e501960ecf7d7a",
           "e-e32808120d4db0d372a5feaa",
           "e-e9064eba74468bcc57e123d3"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [],
-        "first": "2026-11-03",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",
