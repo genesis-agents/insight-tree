@@ -9,10 +9,12 @@
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
+        - [Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token](nodes/e-343aa5d0d7e98e8c64c0837a.md) · 已核实
         - [Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token](nodes/e-21547162b31307a3991e1f4c.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
+        - [lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持](nodes/e-23e371bbda7ab66114b3cd42.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
         - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
@@ -131,6 +133,7 @@
           - [Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码](nodes/e-acde3a753a27125fd5da21cc.md) · 已核实
           - [RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒](nodes/e-1b1f35eb141e39157d9a7a5a.md) · 已核实
           - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
+        - [WiScientist 用研究契约与控制器约束无线通信 AI 科学家，40 项研究全部可追溯可复现](nodes/e-f591b623e05518973ff86495.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
         - [AI-RAN 与 RAN 计算融合](nodes/w-ai-ran.md) · 待核实
           - [AI-RAN 规模商用由 CPU 原生路线先实现](nodes/w-ai-ran-cpu.md) · 待核实
@@ -197,6 +200,7 @@
           - [Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍](nodes/e-fcba3834e3508050619769a9.md) · 已核实
           - [UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输](nodes/e-d5e8d0f5f53af1dfb8102226.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
+          - [vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储](nodes/e-b873343eed9733be921f40ca.md) · 已核实
         - [Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒](nodes/e-9a5685a750a3733ac422f1a5.md) · 已核实
         - [Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货](nodes/e-bb4d7efd13eaab2b6cf6b50d.md) · 已核实
         - [RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO](nodes/e-e18fd34e3b49d769b93a2363.md) · 已核实
