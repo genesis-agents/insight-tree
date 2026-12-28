@@ -40744,32 +40744,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "ai-compute-commitment-gw",
-        "name": "AI 算力电力规模承诺",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
-        "watch": [
-          {
-            "name": "OpenAI 新闻",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          }
-        ],
-        "last_checked": "2026-12-26",
-        "last_outcome": "无新数值"
-      },
-      {
         "id": "accelerator-shipments",
         "name": "AI 加速器出货量",
         "state": "未覆盖",
@@ -40788,7 +40762,7 @@
             "url": "https://www.sec.gov/edgar/search/"
           }
         ],
-        "last_checked": "2026-12-27",
+        "last_checked": "2026-12-28",
         "last_outcome": "无新数值"
       },
       {
@@ -40814,7 +40788,33 @@
             "url": "https://www.aboutamazon.com/news"
           }
         ],
-        "last_checked": "2026-12-27",
+        "last_checked": "2026-12-28",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          }
+        ],
+        "last_checked": "2026-12-28",
         "last_outcome": "无新数值"
       },
       {
@@ -41162,36 +41162,6 @@
     ],
     "expectation_queue": [
       {
-        "id": "gap:baseline-2026-12-23:clues:0",
-        "kind": "期望定位缺口",
-        "title": "5G SRS 通感实验的瓶颈之一可能是 RF 链相位校准",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:1",
-        "kind": "期望定位缺口",
-        "title": "通信 AI Scientist：自主搜索与真实实验闭环",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:2",
-        "kind": "期望定位缺口",
-        "title": "AI 基础设施光电算网协同：从接口规格到系统生命周期",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "gap:monthly-2026-11-30:clues:0",
         "kind": "期望定位缺口",
         "title": "开放超节点互联中的内存语义与网络语义仍需按工作负载区分",
@@ -41309,6 +41279,36 @@
         "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
         "look_for": "成立：期限内至少 1 家运营商公开 CPU 原生 AI vRAN 不少于 100 个站点或区域级商用部署，且没有运营商公开 GPU 型 AI-RAN 达到同等规模。 推翻：期限内有运营商公开 GPU 型 AI-RAN 不少于 100 个站点的商用部署，早于或同时于任何 CPU 原生方案的同等规模部署。",
         "last_checked": "2026-12-26",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:clues:0",
+        "kind": "期望定位缺口",
+        "title": "5G SRS 通感实验的瓶颈之一可能是 RF 链相位校准",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:1",
+        "kind": "期望定位缺口",
+        "title": "通信 AI Scientist：自主搜索与真实实验闭环",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:2",
+        "kind": "期望定位缺口",
+        "title": "AI 基础设施光电算网协同：从接口规格到系统生命周期",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
         "last_outcome": "找到事实"
       }
     ],
