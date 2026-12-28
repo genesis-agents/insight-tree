@@ -26556,6 +26556,37 @@
         }
       },
       {
+        "id": "r-b9598db8a7a49a952e0b5337",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "uses",
+        "object": "project-2bdf5932925584b9",
+        "evidence_ids": [
+          "e-b873343eed9733be921f40ca"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "vLLM 使用 Mooncake Store 实现编码器缓存 SSD 卸载。",
+        "boundary": "限 enable_offload 配置与 Mooncake 0.3.12 或更高版本，开源提交口径。",
+        "verification": "2026-12-28 核对 vLLM commit 与早报验真记录的 enable_offload 表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-b873343eed9733be921f40ca": "commit 说明中的 enable_offload 配置"
+          },
+          "predicate_reason": "原文明确 vLLM 依赖 Mooncake Store 作为编码器缓存后端，属于确切采用关系，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-b873343eed9733be921f40ca",
+            "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+            "event_date": "2026-12-28"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-bc3588142210bc99a52448a3",
         "subject": "project-ec8207a3dde607f7",
         "predicate": "uses",
@@ -26921,6 +26952,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-dbe67b81352a7f04162e8ce4",
+        "subject": "org-192d5dd8e524addf",
+        "predicate": "develops",
+        "object": "product-60e18b7f40dfd9b2",
+        "evidence_ids": [
+          "e-5969d90718702c7df9754d4a"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "RAD Security 开发了 AgentKeeper AI 使用控制技术。",
+        "boundary": "限厂商公告所述产品归属，交易交割状态不影响开发归属。",
+        "verification": "2026-12-28 打开 Arctic Wolf 官方新闻稿核对 AgentKeeper 归属表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-5969d90718702c7df9754d4a": "新闻稿 AgentKeeper 能力段落"
+          },
+          "predicate_reason": "原文明确 AgentKeeper 为 RAD Security 的技术，属于确切开发归属关系，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-5969d90718702c7df9754d4a",
+            "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-e2a102bc6ba46d8daa042b41",
         "subject": "org-056e4910c0bd0594",
         "predicate": "develops",
@@ -27269,6 +27331,15 @@
           "r-650a7539465a1c928c25f9b3",
           "r-cc1bd2bae56da69519ec9683",
           "r-7eff26966e71696535a96898"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-28-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-28",
+        "relation_ids": [
+          "r-b9598db8a7a49a952e0b5337",
+          "r-dbe67b81352a7f04162e8ce4"
         ]
       }
     ],
@@ -27958,10 +28029,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 68,
-        "closed": 52,
+        "pending": 67,
+        "closed": 53,
         "entity_candidates": 55,
-        "relation_candidates": 57,
+        "relation_candidates": 56,
         "trend_candidates": 4
       },
       "items": [
@@ -29939,28 +30010,9 @@
         },
         {
           "id": "e-b873343eed9733be921f40ca",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vllm",
-              "predicate": "uses",
-              "object": "mooncake",
-              "statement": "vLLM 使用 Mooncake Store 实现编码器缓存 SSD 卸载。",
-              "boundary": "限 enable_offload 配置与 Mooncake 0.3.12+ 版本。",
-              "verification": "2026-12-28 核对 commit 与早报验真记录。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "software",
-                "mode": "documented_operation",
-                "source_locator": "commit 说明中的 enable_offload 配置",
-                "predicate_reason": "原文明确 vLLM 依赖 Mooncake Store 作为缓存后端，属于确切采用关系，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "project-2bdf5932925584b9"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -30980,8 +31032,8 @@
     },
     "health": {
       "verified_evidence": 143,
-      "evidence_with_relations": 53,
-      "entities_with_relations": 111,
+      "evidence_with_relations": 55,
+      "entities_with_relations": 113,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -34850,6 +34902,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-1dc7305ce6cd23c61d6440a0a103f9d9",
+          "relation_id": "r-b9598db8a7a49a952e0b5337",
+          "event_id": "evt-eb69127b10cdf47fedf9b13af19e4bde",
+          "evidence_id": "e-b873343eed9733be921f40ca",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "uses",
+          "object": "project-2bdf5932925584b9",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "commit 说明中的 enable_offload 配置",
+          "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-1e9cc11a24b94a4d855b6a5d14e5ea95",
           "relation_id": "r-2c8f6f7abb1474a8c05b52db",
           "event_id": "evt-657b23578f7dfde1ae1a79100c81cc27",
@@ -36210,6 +36282,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-c94414ef9b61130fcf69dc84c09b7ec3",
+          "relation_id": "r-dbe67b81352a7f04162e8ce4",
+          "event_id": "evt-cf69b11d233dc83d958f367166392448",
+          "evidence_id": "e-5969d90718702c7df9754d4a",
+          "subject": "org-192d5dd8e524addf",
+          "predicate": "develops",
+          "object": "product-60e18b7f40dfd9b2",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "新闻稿 AgentKeeper 能力段落",
+          "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-ca6ac48dafd09f932c7ce9bd60cd29fa",
           "relation_id": "r-5ab81200b78a93b6d1fcccc0",
           "event_id": "evt-ed6586219e71360985e698725068f07b",
@@ -36771,14 +36863,6 @@
           "id": "task-1656147e42dac958255ecf929b8d57bb",
           "kind": "semantic_enrichment",
           "target_id": "e-962cbf119bca6d05f82e5942",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-1ae5648df629500a4b42e0e25a7f4c58",
-          "kind": "semantic_enrichment",
-          "target_id": "e-b873343eed9733be921f40ca",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -38003,14 +38087,14 @@
       "feedback": [],
       "metrics": {
         "events": 143,
-        "active_assertion_anchors": 86,
+        "active_assertion_anchors": 88,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 76,
-        "tasks": 146,
+        "structured_active_anchors": 78,
+        "tasks": 145,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "417cda67eddb31b94fc8d4b12bd096371cdd9cb5b249edf38c326db490878daa"
+      "snapshot": "a279d2b25b35633ae61ac6550f9218702bdff12c29e3130bb51b17bcf6b34457"
     }
   },
   "trends": {

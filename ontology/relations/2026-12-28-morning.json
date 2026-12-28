@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "a14a1b1db050fd4660d527869f49321d0c29b785",
+ "records": [
+  {
+   "id": "r-b9598db8a7a49a952e0b5337",
+   "subject": "project-ec8207a3dde607f7",
+   "predicate": "uses",
+   "object": "project-2bdf5932925584b9",
+   "evidence_ids": [
+    "e-b873343eed9733be921f40ca"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "vLLM 使用 Mooncake Store 实现编码器缓存 SSD 卸载。",
+   "boundary": "限 enable_offload 配置与 Mooncake 0.3.12 或更高版本，开源提交口径。",
+   "verification": "2026-12-28 核对 vLLM commit 与早报验真记录的 enable_offload 表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "software",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-b873343eed9733be921f40ca": "commit 说明中的 enable_offload 配置"
+    },
+    "predicate_reason": "原文明确 vLLM 依赖 Mooncake Store 作为编码器缓存后端，属于确切采用关系，故用 uses。"
+   }
+  },
+  {
+   "id": "r-dbe67b81352a7f04162e8ce4",
+   "subject": "org-192d5dd8e524addf",
+   "predicate": "develops",
+   "object": "product-60e18b7f40dfd9b2",
+   "evidence_ids": [
+    "e-5969d90718702c7df9754d4a"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "RAD Security 开发了 AgentKeeper AI 使用控制技术。",
+   "boundary": "限厂商公告所述产品归属，交易交割状态不影响开发归属。",
+   "verification": "2026-12-28 打开 Arctic Wolf 官方新闻稿核对 AgentKeeper 归属表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-5969d90718702c7df9754d4a": "新闻稿 AgentKeeper 能力段落"
+    },
+    "predicate_reason": "原文明确 AgentKeeper 为 RAD Security 的技术，属于确切开发归属关系，故用 develops。"
+   }
+  }
+ ]
+}
