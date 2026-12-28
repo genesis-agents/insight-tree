@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 29,
+    "requests": 38,
     "cap": 171,
-    "cursor": "arcticwolf.com"
+    "cursor": "arxiv.org"
   },
   "day": {
     "date": "2026-12-28",
@@ -415,6 +415,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "arm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "artificialanalysis.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -973,7 +1001,7 @@
       "route_url": "https://www.arelion.com/",
       "preferred_url": "https://www.arelion.com/",
       "route_kind": "page",
-      "digest": "463b426657034187f695403dcf50f09da53babc48e29dcc610feab958994a2a3",
+      "digest": "1f7628fcd75bb662116cb49cf9f774e9b47bea19bd53df879e2e3411a45ec3ff",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1064,7 +1092,7 @@
       "route_url": "https://www.arm.com/",
       "preferred_url": "https://www.arm.com/",
       "route_kind": "page",
-      "digest": "00b2cbb90a0fecd04a04fbb0952674b01ab0f0b953dae4807646022210a2751b",
+      "digest": "5a4bee1748b9469d6ef9bf273668da17e66e715b43d75e602b5e25358b8d821b",
       "etag": null,
       "modified": null,
       "seen": [
@@ -3030,8 +3058,8 @@
       "route_url": "https://artificialanalysis.ai/",
       "preferred_url": "https://artificialanalysis.ai/",
       "route_kind": "page",
-      "digest": "0da6cf27b4af4005399aa8911a4d3f433a4b0f18b94fc9b127755c817e0d6913",
-      "etag": "\"f44f8cb01cc74933554cd8a32f29eeba\"",
+      "digest": "a27e0aa80ff38f0539fb5da7cbd7627ea0e8f9f52adba896d42d6782ae25007a",
+      "etag": "\"183315c23180fd97c0958f3cd2864f48\"",
       "modified": null,
       "seen": [
         "cdf1260adb8e75179e4c3eaffac4869485efe3f00fbcf42d68a868245bdc4291",
@@ -3109,7 +3137,8 @@
         "6b266a23023b4c910d6dd675bc45934336a6cd7703f88284e1c4f02696fb8059",
         "5cae9c074ce5ab0c28d7c03d0b1feac0a5bcf1c79bb4f58a2fe8a201610cc815",
         "3eae2290fba61e1ecd7bbeaae6813d3c5dd3cf47cf66ef081d60dc39d5be1489",
-        "1d31ec9ff3aeab600b26f9c3c7e5eed77eb888d553821303c23ece6a847c2310"
+        "1d31ec9ff3aeab600b26f9c3c7e5eed77eb888d553821303c23ece6a847c2310",
+        "2034e17f9f4e6ffc7de09d31c6439005f997d9d936cfd8d671f9694e23d3ea3c"
       ]
     },
     "chipsandcheese.com": {
@@ -8067,5 +8096,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:36:40.971588Z"
+  "updated_at": "2026-12-28T22:37:29.406940Z"
 }

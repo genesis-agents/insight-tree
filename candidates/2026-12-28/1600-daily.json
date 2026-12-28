@@ -843,6 +843,14 @@
       "domain": "arcticwolf.com",
       "key": "8ececc68ace4da518770ef728a36f238ab46f7a7c3ead41632e67c26252fd66a",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "title": "DeepSeek V4.1 Flash 1214 (Low)",
+      "published_hint": "",
+      "domain": "artificialanalysis.ai",
+      "key": "2034e17f9f4e6ffc7de09d31c6439005f997d9d936cfd8d671f9694e23d3ea3c",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -947,6 +955,39 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "arelion.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arista.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "arm.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arxiv.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
     }
   ]
 }
