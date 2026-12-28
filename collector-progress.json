@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 38,
+    "requests": 47,
     "cap": 171,
-    "cursor": "arxiv.org"
+    "cursor": "atis.org"
   },
   "day": {
     "date": "2026-12-28",
@@ -443,6 +443,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "ashrae.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "ast-science.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "asteralabs.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "atis.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -530,5 +558,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:37:29.406940Z"
+  "updated_at": "2026-12-28T22:38:17.381451Z"
 }
