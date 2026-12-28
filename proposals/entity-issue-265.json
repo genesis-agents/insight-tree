@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "issue": 265,
+  "base_sha": "085aee5d5707a41c41e6034a78ea90b236559080",
+  "agent": "star-digest",
+  "accepted_count": 10,
+  "results": [
+    {
+      "record": 0,
+      "name": "FlashInfer",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-151d9beae0b31be5",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "lmdeploy",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-efa3d81b1da3605e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "FlashQLA",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-143e61518854c3ba",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "MetaOptics",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-665c5d137a19ab1c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "University of Texas at Austin",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-f592b4ba6aa4085a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Arctic Wolf",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-e1146451a6d97e36",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "RAD Security",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-192d5dd8e524addf",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "AgentKeeper",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-60e18b7f40dfd9b2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "WiScientist",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-ca203ec7fabe4728",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "Applied Optoelectronics",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-289d42816f16c34b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "FlashInfer",
+        "type": "project",
+        "aliases": [
+          "FlashInfer"
+        ],
+        "supports": [
+          {
+            "node_id": "e-279ee1d8ae8417a8466bf4b9",
+            "mention": "FlashInfer",
+            "source_url": "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 核对 FlashInfer 官方仓库提交，FlashInfer 为推理内核库项目，D512 MLA MoE 四精度路径出自该仓库。",
+        "distinct_from": {}
+      },
+      {
+        "name": "lmdeploy",
+        "type": "project",
+        "aliases": [
+          "lmdeploy"
+        ],
+        "supports": [
+          {
+            "node_id": "e-23e371bbda7ab66114b3cd42",
+            "mention": "lmdeploy",
+            "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 核对 InternLM/lmdeploy 仓库提交，lmdeploy 为推理部署项目，新增昇腾 GLM-5.3-Flash W8A8 路径。",
+        "distinct_from": {}
+      },
+      {
+        "name": "FlashQLA",
+        "type": "project",
+        "aliases": [
+          "FlashQLA"
+        ],
+        "supports": [
+          {
+            "node_id": "e-343aa5d0d7e98e8c64c0837a",
+            "mention": "FlashQLA",
+            "source_url": "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 核对 QwenLM/FlashQLA 仓库提交，FlashQLA 为高效注意力算子项目，PPU 后端 GVA 归约优化出自该仓库。",
+        "distinct_from": {}
+      },
+      {
+        "name": "MetaOptics",
+        "type": "organization",
+        "aliases": [
+          "MetaOptics",
+          "MetaOptics Ltd"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1b8ea66d21f27412401f023c",
+            "mention": "MetaOptics",
+            "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开 MetaOptics 官方新闻稿，MetaOptics Ltd 为新加坡半导体光学公司，玻璃基金属透镜厂商。",
+        "distinct_from": {}
+      },
+      {
+        "name": "University of Texas at Austin",
+        "type": "organization",
+        "aliases": [
+          "University of Texas at Austin",
+          "UT Austin"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1b8ea66d21f27412401f023c",
+            "mention": "UT Austin",
+            "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开新闻稿核对 UT Austin 光互联研究组为 CPO 金属透镜研究执行方，隶属该校电气与计算机工程系。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Arctic Wolf",
+        "type": "organization",
+        "aliases": [
+          "Arctic Wolf"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5969d90718702c7df9754d4a",
+            "mention": "Arctic Wolf",
+            "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开 Arctic Wolf 官方新闻稿，Arctic Wolf 为网络安全与 AI 公司，Aurora 平台厂商，Eden Prairie 发布。",
+        "distinct_from": {}
+      },
+      {
+        "name": "RAD Security",
+        "type": "organization",
+        "aliases": [
+          "RAD Security"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5969d90718702c7df9754d4a",
+            "mention": "RAD Security",
+            "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开 Arctic Wolf 新闻稿核对 RAD Security 为 AI 使用控制厂商，AgentKeeper 技术开发方。",
+        "distinct_from": {}
+      },
+      {
+        "name": "AgentKeeper",
+        "type": "product",
+        "aliases": [
+          "AgentKeeper"
+        ],
+        "supports": [
+          {
+            "node_id": "e-5969d90718702c7df9754d4a",
+            "mention": "AgentKeeper",
+            "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开新闻稿核对 AgentKeeper 为 RAD Security 的 AI 使用控制技术产品。",
+        "distinct_from": {}
+      },
+      {
+        "name": "WiScientist",
+        "type": "project",
+        "aliases": [
+          "WiScientist"
+        ],
+        "supports": [
+          {
+            "node_id": "e-f591b623e05518973ff86495",
+            "mention": "WiScientist",
+            "source_url": "https://arxiv.org/abs/2612.23943"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开 arXiv 摘要核对 WiScientist 为论文提出的无线通信 AI 科学家系统。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Applied Optoelectronics",
+        "type": "organization",
+        "aliases": [
+          "Applied Optoelectronics",
+          "AOI"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c1d60d9d061cf2ba20a538cb",
+            "mention": "AOI",
+            "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
+          }
+        ],
+        "checked_date": "2026-12-28",
+        "verification": "2026-12-28 打开 AOI 投资者关系原文，Applied Optoelectronics 为先进光网络产品厂商，总部 Sugar Land, Texas。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

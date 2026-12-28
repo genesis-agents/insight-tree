@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 231,
+    "canonical_entity_count": 241,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3528,6 +3528,159 @@
           "source_url": "https://arxiv.org/html/2612.24263"
         }
       ]
+    },
+    {
+      "id": "project-151d9beae0b31be5",
+      "name": "FlashInfer",
+      "type": "project",
+      "aliases": [
+        "FlashInfer"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-279ee1d8ae8417a8466bf4b9",
+          "mention": "FlashInfer",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17"
+        }
+      ]
+    },
+    {
+      "id": "project-efa3d81b1da3605e",
+      "name": "lmdeploy",
+      "type": "project",
+      "aliases": [
+        "lmdeploy"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-23e371bbda7ab66114b3cd42",
+          "mention": "lmdeploy",
+          "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602"
+        }
+      ]
+    },
+    {
+      "id": "project-143e61518854c3ba",
+      "name": "FlashQLA",
+      "type": "project",
+      "aliases": [
+        "FlashQLA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-343aa5d0d7e98e8c64c0837a",
+          "mention": "FlashQLA",
+          "source_url": "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139"
+        }
+      ]
+    },
+    {
+      "id": "org-665c5d137a19ab1c",
+      "name": "MetaOptics",
+      "type": "organization",
+      "aliases": [
+        "MetaOptics",
+        "MetaOptics Ltd"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1b8ea66d21f27412401f023c",
+          "mention": "MetaOptics",
+          "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+        }
+      ]
+    },
+    {
+      "id": "org-f592b4ba6aa4085a",
+      "name": "University of Texas at Austin",
+      "type": "organization",
+      "aliases": [
+        "University of Texas at Austin",
+        "UT Austin"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1b8ea66d21f27412401f023c",
+          "mention": "UT Austin",
+          "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+        }
+      ]
+    },
+    {
+      "id": "org-e1146451a6d97e36",
+      "name": "Arctic Wolf",
+      "type": "organization",
+      "aliases": [
+        "Arctic Wolf"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5969d90718702c7df9754d4a",
+          "mention": "Arctic Wolf",
+          "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+        }
+      ]
+    },
+    {
+      "id": "org-192d5dd8e524addf",
+      "name": "RAD Security",
+      "type": "organization",
+      "aliases": [
+        "RAD Security"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5969d90718702c7df9754d4a",
+          "mention": "RAD Security",
+          "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+        }
+      ]
+    },
+    {
+      "id": "product-60e18b7f40dfd9b2",
+      "name": "AgentKeeper",
+      "type": "product",
+      "aliases": [
+        "AgentKeeper"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5969d90718702c7df9754d4a",
+          "mention": "AgentKeeper",
+          "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/"
+        }
+      ]
+    },
+    {
+      "id": "project-ca203ec7fabe4728",
+      "name": "WiScientist",
+      "type": "project",
+      "aliases": [
+        "WiScientist"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-f591b623e05518973ff86495",
+          "mention": "WiScientist",
+          "source_url": "https://arxiv.org/abs/2612.23943"
+        }
+      ]
+    },
+    {
+      "id": "org-289d42816f16c34b",
+      "name": "Applied Optoelectronics",
+      "type": "organization",
+      "aliases": [
+        "Applied Optoelectronics",
+        "AOI"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c1d60d9d061cf2ba20a538cb",
+          "mention": "AOI",
+          "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -5650,6 +5803,22 @@
       "path": "nodes/e-1b8ea66d21f27412401f023c.md",
       "resolved_entities": [
         {
+          "id": "org-665c5d137a19ab1c",
+          "name": "MetaOptics",
+          "type": "organization",
+          "matched_aliases": [
+            "MetaOptics"
+          ]
+        },
+        {
+          "id": "org-f592b4ba6aa4085a",
+          "name": "University of Texas at Austin",
+          "type": "organization",
+          "matched_aliases": [
+            "UT Austin"
+          ]
+        },
+        {
           "id": "tech-cpo",
           "name": "Co-Packaged Optics (CPO)",
           "type": "concept",
@@ -6386,7 +6555,16 @@
         "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
       },
       "path": "nodes/e-23e371bbda7ab66114b3cd42.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "project-efa3d81b1da3605e",
+          "name": "lmdeploy",
+          "type": "project",
+          "matched_aliases": [
+            "lmdeploy"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -6572,6 +6750,14 @@
           "type": "organization",
           "matched_aliases": [
             "NVIDIA"
+          ]
+        },
+        {
+          "id": "project-151d9beae0b31be5",
+          "name": "FlashInfer",
+          "type": "project",
+          "matched_aliases": [
+            "FlashInfer"
           ]
         }
       ],
@@ -7310,7 +7496,16 @@
         "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
       },
       "path": "nodes/e-343aa5d0d7e98e8c64c0837a.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "project-143e61518854c3ba",
+          "name": "FlashQLA",
+          "type": "project",
+          "matched_aliases": [
+            "FlashQLA"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -9095,7 +9290,32 @@
         "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9"
       },
       "path": "nodes/e-5969d90718702c7df9754d4a.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-192d5dd8e524addf",
+          "name": "RAD Security",
+          "type": "organization",
+          "matched_aliases": [
+            "RAD Security"
+          ]
+        },
+        {
+          "id": "org-e1146451a6d97e36",
+          "name": "Arctic Wolf",
+          "type": "organization",
+          "matched_aliases": [
+            "Arctic Wolf"
+          ]
+        },
+        {
+          "id": "product-60e18b7f40dfd9b2",
+          "name": "AgentKeeper",
+          "type": "product",
+          "matched_aliases": [
+            "AgentKeeper"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -15469,6 +15689,15 @@
       "path": "nodes/e-c1d60d9d061cf2ba20a538cb.md",
       "resolved_entities": [
         {
+          "id": "org-289d42816f16c34b",
+          "name": "Applied Optoelectronics",
+          "type": "organization",
+          "matched_aliases": [
+            "Applied Optoelectronics",
+            "AOI"
+          ]
+        },
+        {
           "id": "tech-cpo",
           "name": "Co-Packaged Optics (CPO)",
           "type": "concept",
@@ -19462,7 +19691,16 @@
         "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
       },
       "path": "nodes/e-f591b623e05518973ff86495.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "project-ca203ec7fabe4728",
+          "name": "WiScientist",
+          "type": "project",
+          "matched_aliases": [
+            "WiScientist"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -27720,9 +27958,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 75,
-        "closed": 45,
-        "entity_candidates": 65,
+        "pending": 68,
+        "closed": 52,
+        "entity_candidates": 55,
         "relation_candidates": 57,
         "trend_candidates": 4
       },
@@ -28013,37 +28251,8 @@
         },
         {
           "id": "e-1b8ea66d21f27412401f023c",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "metaoptics",
-              "mention": "MetaOptics",
-              "verification": "新闻稿发布方为 MetaOptics Ltd，半导体光学公司，玻璃基金属透镜厂商。",
-              "candidate": {
-                "name": "MetaOptics",
-                "type": "organization",
-                "aliases": [
-                  "MetaOptics Ltd"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "utaustin",
-              "mention": "UT Austin",
-              "verification": "原文明确 UT Austin 光互联研究组负责该 CPO 金属透镜研究项目执行。",
-              "candidate": {
-                "name": "University of Texas at Austin",
-                "type": "organization",
-                "aliases": [
-                  "UT Austin"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为 MetaOptics 与 UT Austin 的研究合作，客体为组织且合作关系无现行谓词可准确表达，保留实体清单不造边。"
@@ -28168,23 +28377,8 @@
         },
         {
           "id": "e-23e371bbda7ab66114b3cd42",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "lmdeploy",
-              "mention": "lmdeploy",
-              "verification": "提交所在仓库为 InternLM/lmdeploy，lmdeploy 是该推理部署项目。",
-              "candidate": {
-                "name": "lmdeploy",
-                "type": "project",
-                "aliases": [
-                  "lmdeploy"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为 lmdeploy 单项目新增模型支持路径，昇腾与 GLM 型号为平台与模型标识，未形成可独立锚定的规范实体方向性关系。"
@@ -28218,23 +28412,8 @@
         },
         {
           "id": "e-279ee1d8ae8417a8466bf4b9",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "flashinfer",
-              "mention": "FlashInfer",
-              "verification": "提交所在仓库为 flashinfer-ai/flashinfer，FlashInfer 是该推理内核库项目。",
-              "candidate": {
-                "name": "FlashInfer",
-                "type": "project",
-                "aliases": [
-                  "FlashInfer"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为 FlashInfer 内核覆盖 NVIDIA 两代 GPU 的兼容性表述，客体为组织而非规范计算平台实体，无法建立方向性关系断言。"
@@ -28441,23 +28620,8 @@
         },
         {
           "id": "e-343aa5d0d7e98e8c64c0837a",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "flashqla",
-              "mention": "FlashQLA",
-              "verification": "提交所在仓库为 QwenLM/FlashQLA，FlashQLA 是该高效注意力算子项目。",
-              "candidate": {
-                "name": "FlashQLA",
-                "type": "project",
-                "aliases": [
-                  "FlashQLA"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为 FlashQLA 单项目后端优化提交，PPU 为目标硬件标识，未表达与另一规范实体之间可独立锚定的方向性关系。"
@@ -28763,51 +28927,8 @@
         },
         {
           "id": "e-5969d90718702c7df9754d4a",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "arcticwolf",
-              "mention": "Arctic Wolf",
-              "verification": "新闻稿发布方 Arctic Wolf 为网络安全与 AI 公司，Aurora 平台厂商。",
-              "candidate": {
-                "name": "Arctic Wolf",
-                "type": "organization",
-                "aliases": [
-                  "Arctic Wolf"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "rad",
-              "mention": "RAD Security",
-              "verification": "原文明确 RAD Security 为 AI 使用控制厂商，AgentKeeper 技术开发方。",
-              "candidate": {
-                "name": "RAD Security",
-                "type": "organization",
-                "aliases": [
-                  "RAD Security"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "agentkeeper",
-              "mention": "AgentKeeper",
-              "verification": "原文明确 AgentKeeper 是 RAD Security 的 AI 使用控制技术。",
-              "candidate": {
-                "name": "AgentKeeper",
-                "type": "product",
-                "aliases": [
-                  "AgentKeeper"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为收购协议与产品归属表述，现有谓词角色契约无法准确表达收购关系，保留实体清单不造边，待关系步按契约处理。"
@@ -29918,23 +30039,8 @@
         },
         {
           "id": "e-c1d60d9d061cf2ba20a538cb",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "aoi",
-              "mention": "AOI",
-              "verification": "新闻稿发布方 AOI（Applied Optoelectronics）为先进光网络产品厂商。",
-              "candidate": {
-                "name": "Applied Optoelectronics",
-                "type": "organization",
-                "aliases": [
-                  "AOI"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "客户未具名，原文只表达 AOI 与未具名客户的供应协议，无法锚定另一规范实体建立方向性关系。"
@@ -30583,23 +30689,8 @@
         },
         {
           "id": "e-f591b623e05518973ff86495",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "wiscientist",
-              "mention": "WiScientist",
-              "verification": "论文提出的无线通信 AI 科学家系统，由编码智能体与研究框架组成。",
-              "candidate": {
-                "name": "WiScientist",
-                "type": "project",
-                "aliases": [
-                  "WiScientist"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "论文为单一系统提出与自评对照，未表达与另一规范实体之间可独立锚定的方向性关系；评审工具仅为评估手段。"
@@ -30825,21 +30916,17 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
-        "e-23e371bbda7ab66114b3cd42",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
-        "e-343aa5d0d7e98e8c64c0837a",
         "e-44a3a7587444562d448ac4a7",
-        "e-5969d90718702c7df9754d4a",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-f591b623e05518973ff86495"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -36729,22 +36816,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-2906ab8a78b43bf64bcd656c53bb9df6",
-          "kind": "semantic_enrichment",
-          "target_id": "e-23e371bbda7ab66114b3cd42",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-2b92176034cfae19582c141e315d3339",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5969d90718702c7df9754d4a",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-30aef6b5977359cb9a03647854d4ab26",
           "kind": "semantic_enrichment",
           "target_id": "e-57e1be1d2632667eb37ac04b",
@@ -36772,14 +36843,6 @@
           "id": "task-3a963a7499591d9b145a6846fbd45b8b",
           "kind": "semantic_enrichment",
           "target_id": "e-abcb0b2df097f7d13c7d4444",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-3b9c5d77dbe6abd4e5df8b45d96e08c0",
-          "kind": "semantic_enrichment",
-          "target_id": "e-1b8ea66d21f27412401f023c",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36820,14 +36883,6 @@
           "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
           "kind": "semantic_enrichment",
           "target_id": "e-fff172352e9764356a52954a",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-5da7bcde4ef6c5f8424f343a58265a15",
-          "kind": "semantic_enrichment",
-          "target_id": "e-343aa5d0d7e98e8c64c0837a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36961,14 +37016,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a2c1f7ae52ee4e219850e132d9d2bd7e",
-          "kind": "semantic_enrichment",
-          "target_id": "e-c1d60d9d061cf2ba20a538cb",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -37004,14 +37051,6 @@
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-b907a0bb05d4a485bf914d99efb2a9d7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-279ee1d8ae8417a8466bf4b9",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -37084,14 +37123,6 @@
           "id": "task-d36088703ec6ad78aac17462e099c34b",
           "kind": "semantic_enrichment",
           "target_id": "e-6a72acb5c44da8692e9cf625",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-d7506c112786a129747fa8e5f2d635b8",
-          "kind": "semantic_enrichment",
-          "target_id": "e-f591b623e05518973ff86495",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -37975,11 +38006,11 @@
         "active_assertion_anchors": 86,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 76,
-        "tasks": 153,
+        "tasks": 146,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "f66e9c177d8107cf3041bdda4d12997866a216124feaa79c5fbec04c88091321"
+      "snapshot": "417cda67eddb31b94fc8d4b12bd096371cdd9cb5b249edf38c326db490878daa"
     }
   },
   "trends": {
@@ -38563,6 +38594,47 @@
       },
       {
         "kind": "entity",
+        "id": "tech-cpo",
+        "title": "Co-Packaged Optics (CPO)",
+        "signals": 8,
+        "publishers": 8,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-289d42816f16c34b",
+          "org-3b2cd13bc3dc957e",
+          "org-665c5d137a19ab1c",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-f592b4ba6aa4085a",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-28",
+        "quarters": [
+          1,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-91ad05a9298763223a9f9333",
+          "e-915c151227d89adedf0d9a9b",
+          "e-c1d60d9d061cf2ba20a538cb",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-1b8ea66d21f27412401f023c"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
         "signals": 8,
@@ -38682,44 +38754,6 @@
       },
       {
         "kind": "entity",
-        "id": "tech-cpo",
-        "title": "Co-Packaged Optics (CPO)",
-        "signals": 8,
-        "publishers": 8,
-        "organizations": [
-          "org-222f930b87524636",
-          "org-3b2cd13bc3dc957e",
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-e972546000b214f3",
-          "org-jpt",
-          "org-nvidia",
-          "org-senko"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-28",
-        "quarters": [
-          1,
-          0,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-91ad05a9298763223a9f9333",
-          "e-915c151227d89adedf0d9a9b",
-          "e-c1d60d9d061cf2ba20a538cb",
-          "e-o-cpo-senko-jpt-20261221",
-          "e-e854e30e4ae76d51d9ef653b",
-          "e-1b8ea66d21f27412401f023c"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
         "id": "tech-6ae6315ef818c054",
         "title": "Massive MIMO",
         "signals": 5,
@@ -38824,6 +38858,37 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 5,
+        "publishers": 5,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-192d5dd8e524addf",
+          "org-9fbf261b62c1d7c0",
+          "org-e1146451a6d97e36"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-6a72acb5c44da8692e9cf625"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-523964194daadaf3",
         "title": "Direct-to-device satellite connectivity",
@@ -38849,6 +38914,38 @@
           "e-a8efab6ffd25211bf6079aee",
           "e-dc29a268c7324ee8939eabde",
           "e-8978553a8ccbe4bd38c91713"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "o-device",
+        "title": "光器件与集成光子",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-289d42816f16c34b",
+          "org-6fb6377695c740ad",
+          "org-832e91e5a273d861",
+          "org-b9a87b6de6ee1b7f",
+          "org-f1990afe0ecb10c7"
+        ],
+        "first": "2026-10-12",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-91ad05a9298763223a9f9333",
+          "e-962cbf119bca6d05f82e5942",
+          "e-c1d60d9d061cf2ba20a538cb",
+          "e-07813a07f4ab38de7d0e085d"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38887,37 +38984,6 @@
       },
       {
         "kind": "node",
-        "id": "o-device",
-        "title": "光器件与集成光子",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-222f930b87524636",
-          "org-6fb6377695c740ad",
-          "org-832e91e5a273d861",
-          "org-b9a87b6de6ee1b7f",
-          "org-f1990afe0ecb10c7"
-        ],
-        "first": "2026-10-12",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-91ad05a9298763223a9f9333",
-          "e-962cbf119bca6d05f82e5942",
-          "e-c1d60d9d061cf2ba20a538cb",
-          "e-07813a07f4ab38de7d0e085d"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "sec-pqc",
         "title": "后量子密码与安全协议演进",
         "signals": 6,
@@ -38940,35 +39006,6 @@
           "e-1173d7fe8c68146d7c3ddcad",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 5,
-        "publishers": 5,
-        "organizations": [
-          "org-1893e6f73e1d0144",
-          "org-9fbf261b62c1d7c0"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          5
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-5969d90718702c7df9754d4a",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -39324,6 +39361,40 @@
       },
       {
         "kind": "node",
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-665c5d137a19ab1c",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-f592b4ba6aa4085a",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-28",
+        "quarters": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-1b8ea66d21f27412401f023c"
+        ],
+        "covered_by": [
+          "o-cpo-volume"
+        ],
+        "state": "已有命题",
+        "candidates": [
+          "trends/candidates/2026-12-25-cpo-npo-volume.json"
+        ]
+      },
+      {
+        "kind": "node",
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "signals": 3,
@@ -39386,38 +39457,6 @@
         "state": "已有命题",
         "candidates": [
           "trends/candidates/2026-12-25-dci-mofn.json"
-        ]
-      },
-      {
-        "kind": "node",
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-28",
-        "quarters": [
-          1,
-          0,
-          0,
-          1
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-1b8ea66d21f27412401f023c"
-        ],
-        "covered_by": [
-          "o-cpo-volume"
-        ],
-        "state": "已有命题",
-        "candidates": [
-          "trends/candidates/2026-12-25-cpo-npo-volume.json"
         ]
       }
     ],
