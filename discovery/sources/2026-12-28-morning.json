@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-28",
+ "base_sha": "c4fd610b2cc703a5a57a4148b943562a80292ca3",
+ "limitations": "本班新域 arcticwolf.com 与 investors.ao-inc.com 2 个，实际打开官方页面核实身份后准入；准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "arcticwolf.com",
+   "group": "network",
+   "role": "网络安全厂商官方新闻发布（智能体运行时与 AI 使用控制）",
+   "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+   "title": "Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI",
+   "verification": "2026-12-28 实际打开 arcticwolf.com 官方新闻稿，核对发布主体为 Arctic Wolf、技术范围为 AI 使用控制与智能体安全，与 network 安全责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "cybersecurity company acquisition OR regulatory approval December 2026 official announcement",
+   "status": "admitted"
+  },
+  {
+   "domain": "investors.ao-inc.com",
+   "group": "optical-device",
+   "role": "光器件厂商投资者关系官方发布（800G 模块与激光二极管供应协议）",
+   "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+   "title": "AOI Announces Multi-Year Long-Term Agreement with Tier-1 Hyperscale Datacenter Customer",
+   "verification": "2026-12-28 实际打开 investors.ao-inc.com 原文，核对发布主体为 Applied Optoelectronics、技术范围为 800G 光模块与 CPO 激光二极管供应，与 optical-device 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "AI infrastructure optical electrical co-design network lifecycle deployment order December 2026 announcement",
+   "status": "admitted"
+  }
+ ]
+}
