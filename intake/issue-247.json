@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "issue": 247,
+  "base_sha": "1f30bcf46c3817668d3242e1527ddbd3dc321d45",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-8bae84526f50f2966cf79e6d",
+      "event_key": "airia-agent-identity-delegation-controls-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-9fbf261b62c1d7c0"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "semantic role incompatible with canonical entity type"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-cb4d733a437856bacd360b5f",
+      "event_key": "pjm-2029-2030-bra-shortfall-16313mw-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-91ad05a9298763223a9f9333",
+      "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-d7ffd49f5b17128dce3445b5",
+          "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+          "score": 0.503,
+          "title_similarity": 0.403,
+          "shared_entities": [
+            "org-832e91e5a273d861",
+            "product-b0f77a86f9d918f3",
+            "tech-cpo"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lightmatter-qualcomm-passage-16lambda-20260311"
+        }
+      ],
+      "resolved_entities": [
+        "org-832e91e5a273d861",
+        "product-b0f77a86f9d918f3",
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-6da6d9419225b73afb83dc1f",
+      "event_key": "multi-ris-isac-coverage-ris-is-20261216",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-448afa0de3b15b69129e8bbe",
+          "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
+          "score": 0.479,
+          "title_similarity": 0.092,
+          "shared_entities": [
+            "tech-cd0ee6a201442c04"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225"
+        }
+      ],
+      "resolved_entities": [
+        "tech-cd0ee6a201442c04",
+        "tech-isac"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 4,
+      "decision": "rejected",
+      "reason": "metric 开放权重模型训练数据量: basis must be one of 厂商宣布计划/厂商自报/厂商规格/标准规定/独立实测/监管文件/论文自报/财报披露"
+    }
+  ]
+}
