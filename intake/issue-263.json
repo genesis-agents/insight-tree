@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "issue": 263,
+  "base_sha": "3caa6eae2d883c2f7d9a9c6406ddb057ba8a5696",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-1b8ea66d21f27412401f023c",
+      "event_key": "metaoptics-ut-austin-metalens-cpo-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.375,
+          "title_similarity": 0.228,
+          "shared_entities": [
+            "tech-cpo"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        }
+      ],
+      "resolved_entities": [
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-1173d7fe8c68146d7c3ddcad",
+      "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.358,
+          "title_similarity": 0.203,
+          "shared_entities": [
+            "tech-919975ec4001295d"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "tech-919975ec4001295d"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
