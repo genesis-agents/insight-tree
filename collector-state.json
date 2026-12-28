@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 47,
+    "requests": 56,
     "cap": 171,
-    "cursor": "atis.org"
+    "cursor": "azure.microsoft.com"
   },
   "day": {
     "date": "2026-12-28",
@@ -471,6 +471,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "att.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aureon.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1411,7 +1440,7 @@
       "route_url": "https://www.att.com/",
       "preferred_url": "https://www.att.com/",
       "route_kind": "page",
-      "digest": "8935098cba86cd7d4e0e02b7c565f5783bcb0d8659925719056124c2473ccf31",
+      "digest": "7d58517a236d0685fa8cb32d6f4fc9f4bf28aae1c2aaf314f265560f53a32293",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1428,7 +1457,7 @@
       "route_kind": "feed",
       "digest": "14339f74a19f592dd0320b4eed98ff4c1adeff83cfb00748e9d5e0b64b03e9f5",
       "etag": "\"43cffc11086f7b60248a3a017f06c0b6\"",
-      "modified": "Mon, 21 Dec 2026 18:14:01 GMT",
+      "modified": null,
       "seen": [
         "280dff122b95c2032c002f5aece8557e5f0232a807dc9f2c593b64377d5053bd",
         "7cab0455f873e80094d3d260a336ff70464c5858af819f81f2b387ae46c5afdb",
@@ -1605,7 +1634,7 @@
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "be05ce18022c3d9987cad423e555154330160070b7710c267f068d05cc380f16",
+      "digest": "c174de428c8168353cb177d2f2ff30a8e56c8f20aeed9499a73e7bc65599ee62",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8124,5 +8153,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:38:17.381451Z"
+  "updated_at": "2026-12-28T22:39:05.749327Z"
 }
