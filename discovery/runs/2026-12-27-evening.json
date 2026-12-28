@@ -108,6 +108,23 @@
     "bienenelfe"
    ],
    "notes": "指标队列前 3 项补查：HF 模型库 429 后经 arXiv 技术报告核数，NVIDIA 投资者与新闻页无新数值。"
+  },
+  {
+   "id": "q7",
+   "lane": "open",
+   "group": "compute",
+   "window_days": 7,
+   "from": "2026-12-20",
+   "to": "2026-12-27",
+   "query": "晚报条目 NVIDIA cuDNN Frontend Rubin SM107 SDPA backward commit",
+   "status": "completed",
+   "opened_urls": [
+    "https://github.com/NVIDIA/cudnn-frontend/commit/dd3235c3e12efbb24d7a2f4ed876e7e2f17cbd5"
+   ],
+   "candidate_ids": [
+    "cudnn-rubin"
+   ],
+   "notes": "当日晚报条目逐条判定，commit 链接打开返回 404，无法回一手源核实。"
   }
  ],
  "candidates": [
