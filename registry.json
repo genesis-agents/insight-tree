@@ -4127,6 +4127,88 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源项目提交记录（vLLM GitHub）",
+      "parent": "ai-operator-compiler",
+      "title": "vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配",
+      "summary": "vLLM 新增 --kv-cache-dtype-per-layer 参数，为稀疏 MLA 模型（如 DeepSeek-V3.2）每一层单独指定打包 KV Cache 格式，仅接受 fp8_ds_mla 与 nvfp4_ds_mla，未列出的层沿用全局设置，后端按各层格式自动选择。",
+      "event_date": "2026-12-28",
+      "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228",
+      "checked_date": "2026-12-28",
+      "source_url": "https://github.com/vllm-project/vllm/commit/5ad0cf4638a3f9f37e077d65f63d32738349712c",
+      "source_key": "url:https://github.com/vllm-project/vllm/commit/5ad0cf4638a3f9f37e077d65f63d32738349712c",
+      "id": "e-053c0d469e99d571747ac2fc",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "vLLM",
+        "MLA",
+        "KV Cache",
+        "fp8_ds_mla",
+        "nvfp4_ds_mla"
+      ],
+      "related": [
+        "ai-compute-memory",
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "提交所在仓库为 vllm-project/vllm，vLLM 是该推理服务项目。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文标题与参数说明明确逐层配置的对象是 MLA KV Cache 数据类型。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文是 vLLM 单项目内部参数新增，未表达与另一规范实体之间的方向性关系；DeepSeek-V3.2 仅为示例模型，不构成采用或运行关系断言。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 261,
+        "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9"
+      },
+      "path": "nodes/e-053c0d469e99d571747ac2fc.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-10-12",
       "checked_date": "2026-12-26",
       "parent": "sec-connectivity",
@@ -6249,6 +6331,85 @@
           "type": "organization",
           "matched_aliases": [
             "Google"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "开源项目提交记录（FlashInfer GitHub）",
+      "parent": "ai-operator-compiler",
+      "title": "FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径",
+      "summary": "FlashInfer 提交将 D512 多头潜变量注意力 MoE 内核扩展到 BF16、FP8、MXFP8、NVFP4 四种低精度路径，覆盖 Hopper 与 Blackwell 两代 NVIDIA GPU，基准形状为 2 个局部头、256 个专家、Top-8 路由。",
+      "event_date": "2026-12-28",
+      "event_key": "flashinfer-d512-mla-moe-low-precision-20261228",
+      "checked_date": "2026-12-28",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17",
+      "source_key": "url:https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17",
+      "id": "e-279ee1d8ae8417a8466bf4b9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FlashInfer",
+        "MoE",
+        "NVFP4",
+        "MXFP8",
+        "NVIDIA"
+      ],
+      "related": [
+        "ai-compute-memory",
+        "ai-infrastructure"
+      ],
+      "entities": [
+        "org-nvidia"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "flashinfer",
+            "mention": "FlashInfer",
+            "verification": "提交所在仓库为 flashinfer-ai/flashinfer，FlashInfer 是该推理内核库项目。",
+            "candidate": {
+              "name": "FlashInfer",
+              "type": "project",
+              "aliases": [
+                "FlashInfer"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "原文明确四种精度路径覆盖 Hopper 与 Blackwell 两代 NVIDIA GPU。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为 FlashInfer 内核覆盖 NVIDIA 两代 GPU 的兼容性表述，客体为组织而非规范计算平台实体，无法建立方向性关系断言。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 261,
+        "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9"
+      },
+      "path": "nodes/e-279ee1d8ae8417a8466bf4b9.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
           ]
         }
       ],
@@ -8686,6 +8847,93 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿（Arctic Wolf）",
+      "parent": "sec-runtime-defense",
+      "title": "Arctic Wolf 签署收购 RAD Security 的最终协议，AI 使用控制成为 Aurora 第四产品族",
+      "summary": "Arctic Wolf 宣布已签署收购 RAD Security 的最终协议：RAD 的 AgentKeeper 技术做 AI 应用、智能体与工作流的发现、治理与保护，交割后 AI 安全成为 Aurora 平台第四产品族；交易受惯常交割条件与监管批准约束，预计 2027 年 1 月交割，财务条款未披露。",
+      "event_date": "2026-12-21",
+      "event_key": "arctic-wolf-acquire-rad-security-20261221",
+      "checked_date": "2026-12-28",
+      "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+      "source_key": "url:https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai",
+      "id": "e-5969d90718702c7df9754d4a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Arctic Wolf",
+        "RAD Security",
+        "AgentKeeper",
+        "AI usage control"
+      ],
+      "related": [
+        "sec-ai-native",
+        "security"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "arcticwolf",
+            "mention": "Arctic Wolf",
+            "verification": "新闻稿发布方 Arctic Wolf 为网络安全与 AI 公司，Aurora 平台厂商。",
+            "candidate": {
+              "name": "Arctic Wolf",
+              "type": "organization",
+              "aliases": [
+                "Arctic Wolf"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "rad",
+            "mention": "RAD Security",
+            "verification": "原文明确 RAD Security 为 AI 使用控制厂商，AgentKeeper 技术开发方。",
+            "candidate": {
+              "name": "RAD Security",
+              "type": "organization",
+              "aliases": [
+                "RAD Security"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "agentkeeper",
+            "mention": "AgentKeeper",
+            "verification": "原文明确 AgentKeeper 是 RAD Security 的 AI 使用控制技术。",
+            "candidate": {
+              "name": "AgentKeeper",
+              "type": "product",
+              "aliases": [
+                "AgentKeeper"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为收购协议与产品归属表述，现有谓词角色契约无法准确表达收购关系，保留实体清单不造边，待关系步按契约处理。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 261,
+        "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9"
+      },
+      "path": "nodes/e-5969d90718702c7df9754d4a.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -14985,6 +15233,85 @@
           "matched_aliases": [
             "NVIDIA DSX Flex",
             "DSX Flex"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿（Applied Optoelectronics）",
+      "parent": "o-device",
+      "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元",
+      "summary": "AOI 宣布与现有 Tier-1 超大规模数据中心客户签署多年长期协议，2026 年 12 月至 2030 年 12 月供应 800G 光收发模块与激光二极管：客户承诺 2027 年采购约 15 亿美元 800G 模块、2028 至 2029 年约 7 亿美元激光二极管，部分激光二极管预计自 2028 年起用于 CPO 架构。",
+      "event_date": "2026-11-24",
+      "event_key": "aoi-hyperscaler-lta-800g-laser-diodes-20261124",
+      "checked_date": "2026-12-28",
+      "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+      "source_key": "url:https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+      "id": "e-c1d60d9d061cf2ba20a538cb",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "AOI",
+        "Applied Optoelectronics",
+        "800G",
+        "laser diodes",
+        "CPO"
+      ],
+      "related": [
+        "o-cpo",
+        "optical"
+      ],
+      "entities": [
+        "tech-cpo"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "aoi",
+            "mention": "AOI",
+            "verification": "新闻稿发布方 AOI（Applied Optoelectronics）为先进光网络产品厂商。",
+            "candidate": {
+              "name": "Applied Optoelectronics",
+              "type": "organization",
+              "aliases": [
+                "AOI"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "cpo",
+            "mention": "CPO",
+            "verification": "原文明确部分激光二极管预计自 2028 年起用于 CPO 架构。",
+            "canonical_id": "tech-cpo"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "客户未具名，原文只表达 AOI 与未具名客户的供应协议，无法锚定另一规范实体建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "近邻为 NVIDIA 2025 年 CPO 方案事件；本条为 2026-11-24 AOI 四年长期供应协议，机构、事件类型（供应承诺）与日期均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 261,
+        "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9"
+      },
+      "path": "nodes/e-c1d60d9d061cf2ba20a538cb.md",
+      "resolved_entities": [
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
           ]
         }
       ],
@@ -27231,9 +27558,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
-        "closed": 43,
-        "entity_candidates": 58,
+        "pending": 74,
+        "closed": 44,
+        "entity_candidates": 63,
         "relation_candidates": 57,
         "trend_candidates": 4
       },
@@ -27289,6 +27616,14 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文仅在财报中列出架构发布，未说明研发方式、部署对象或运行平台；“发布”也可能被误读为出货，因此只登记实体，不建立方向性关系。"
+        },
+        {
+          "id": "e-053c0d469e99d571747ac2fc",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文是 vLLM 单项目内部参数新增，未表达与另一规范实体之间的方向性关系；DeepSeek-V3.2 仅为示例模型，不构成采用或运行关系断言。"
         },
         {
           "id": "e-0647524e5e0bb6d4cc3dc817",
@@ -27673,6 +28008,29 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-279ee1d8ae8417a8466bf4b9",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "flashinfer",
+              "mention": "FlashInfer",
+              "verification": "提交所在仓库为 flashinfer-ai/flashinfer，FlashInfer 是该推理内核库项目。",
+              "candidate": {
+                "name": "FlashInfer",
+                "type": "project",
+                "aliases": [
+                  "FlashInfer"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为 FlashInfer 内核覆盖 NVIDIA 两代 GPU 的兼容性表述，客体为组织而非规范计算平台实体，无法建立方向性关系断言。"
         },
         {
           "id": "e-295b63f4e4db8e3dbd464b19",
@@ -28195,6 +28553,57 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文说明站点使用 Samsung vRAN 与 Intel Xeon 6 SoC，但未分别陈述软件与硬件的运行关系；既有库中同类关系已由 Intel 公告证据记录，本条不重复建立，避免同一关系被不同口径重复计数。"
+        },
+        {
+          "id": "e-5969d90718702c7df9754d4a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "arcticwolf",
+              "mention": "Arctic Wolf",
+              "verification": "新闻稿发布方 Arctic Wolf 为网络安全与 AI 公司，Aurora 平台厂商。",
+              "candidate": {
+                "name": "Arctic Wolf",
+                "type": "organization",
+                "aliases": [
+                  "Arctic Wolf"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "rad",
+              "mention": "RAD Security",
+              "verification": "原文明确 RAD Security 为 AI 使用控制厂商，AgentKeeper 技术开发方。",
+              "candidate": {
+                "name": "RAD Security",
+                "type": "organization",
+                "aliases": [
+                  "RAD Security"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "agentkeeper",
+              "mention": "AgentKeeper",
+              "verification": "原文明确 AgentKeeper 是 RAD Security 的 AI 使用控制技术。",
+              "candidate": {
+                "name": "AgentKeeper",
+                "type": "product",
+                "aliases": [
+                  "AgentKeeper"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为收购协议与产品归属表述，现有谓词角色契约无法准确表达收购关系，保留实体清单不造边，待关系步按契约处理。"
         },
         {
           "id": "e-5a5396b544689ba3370a0018",
@@ -29301,6 +29710,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-c1d60d9d061cf2ba20a538cb",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "aoi",
+              "mention": "AOI",
+              "verification": "新闻稿发布方 AOI（Applied Optoelectronics）为先进光网络产品厂商。",
+              "candidate": {
+                "name": "Applied Optoelectronics",
+                "type": "organization",
+                "aliases": [
+                  "AOI"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "客户未具名，原文只表达 AOI 与未具名客户的供应协议，无法锚定另一规范实体建立方向性关系。"
+        },
+        {
           "id": "e-c2eabddef42b1a401de8bc44",
           "state": "pending",
           "entities": [
@@ -30192,6 +30624,7 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-343aa5d0d7e98e8c64c0837a",
         "e-44a3a7587444562d448ac4a7",
+        "e-5969d90718702c7df9754d4a",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
@@ -30252,7 +30685,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 137,
+      "verified_evidence": 141,
       "evidence_with_relations": 53,
       "entities_with_relations": 111,
       "trends_with_related_evidence_pending_review": 35,
@@ -31182,6 +31615,74 @@
         "state": "review_existing"
       },
       {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c1d60d9d061cf2ba20a538cb",
+            "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元",
+            "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+            "source_type": "厂商官方新闻稿（Applied Optoelectronics）",
+            "event_date": "2026-11-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962cbf119bca6d05f82e5942",
+            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+            "source_type": "公司新闻稿（投资者关系网站）",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-mimo",
         "title": "极致 MIMO 与连续覆盖",
         "related_verified_events": 6,
@@ -31426,64 +31927,6 @@
             "source_url": "https://ualinkconsortium.org/wp-content/uploads/2025/04/UALink-1.0-Specification-PR_FINAL.pdf",
             "source_type": "产业联盟官方标准发布公告",
             "event_date": "2025-04-08",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962cbf119bca6d05f82e5942",
-            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
-            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
-            "source_type": "公司新闻稿（投资者关系网站）",
-            "event_date": "2026-11-02",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d843efc125f297447c3db377",
-            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
-            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
             "reasons": [
               "parent"
             ]
@@ -33085,6 +33528,18 @@
           "parent": "ai-facility-energy"
         },
         {
+          "id": "evt-9a9994ba30e332848515b83bd65e1145",
+          "event_key": "aoi-hyperscaler-lta-800g-laser-diodes-20261124",
+          "evidence_id": "e-c1d60d9d061cf2ba20a538cb",
+          "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元",
+          "event_date": "2026-11-24",
+          "date_precision": "day",
+          "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+          "source_type": "厂商官方新闻稿（Applied Optoelectronics）",
+          "checked_date": "2026-12-28",
+          "parent": "o-device"
+        },
+        {
           "id": "evt-9c1998236818190ee04d4d14f536be8f",
           "event_key": "oran-release5-ai-workflow-d2-20260608",
           "evidence_id": "e-09dca9f505e9507929cb97cd",
@@ -33143,6 +33598,18 @@
           "source_type": "厂商官方新闻稿（非北美对比证据）",
           "checked_date": "2026-12-22",
           "parent": "o-device"
+        },
+        {
+          "id": "evt-9fa3eb6d3c5a467f07658e0da1bb94f2",
+          "event_key": "flashinfer-d512-mla-moe-low-precision-20261228",
+          "evidence_id": "e-279ee1d8ae8417a8466bf4b9",
+          "title": "FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/commit/5faa8cd5045ca6ba7f0dc0949797a492153a2f17",
+          "source_type": "开源项目提交记录（FlashInfer GitHub）",
+          "checked_date": "2026-12-28",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-9fd3f0019dac572c7f971602de0bf6fa",
@@ -33373,6 +33840,18 @@
           "parent": "sec-runtime-defense"
         },
         {
+          "id": "evt-c875dc8f7409a55d07812b8718f87904",
+          "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228",
+          "evidence_id": "e-053c0d469e99d571747ac2fc",
+          "title": "vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://github.com/vllm-project/vllm/commit/5ad0cf4638a3f9f37e077d65f63d32738349712c",
+          "source_type": "开源项目提交记录（vLLM GitHub）",
+          "checked_date": "2026-12-28",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-cc7b84859ad6204f6e76a846390fb770",
           "event_key": "nvidia-fy2027-q2-results-20260826",
           "evidence_id": "e-67257e4a91868503f4bf3e45",
@@ -33383,6 +33862,18 @@
           "source_type": "厂商官方财报新闻稿",
           "checked_date": "2026-12-25",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-cf69b11d233dc83d958f367166392448",
+          "event_key": "arctic-wolf-acquire-rad-security-20261221",
+          "evidence_id": "e-5969d90718702c7df9754d4a",
+          "title": "Arctic Wolf 签署收购 RAD Security 的最终协议，AI 使用控制成为 Aurora 第四产品族",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+          "source_type": "厂商官方新闻稿（Arctic Wolf）",
+          "checked_date": "2026-12-28",
+          "parent": "sec-runtime-defense"
         },
         {
           "id": "evt-d206384c03f448c1d76d2e424654ff98",
@@ -36005,6 +36496,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-2b92176034cfae19582c141e315d3339",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5969d90718702c7df9754d4a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-30aef6b5977359cb9a03647854d4ab26",
           "kind": "semantic_enrichment",
           "target_id": "e-57e1be1d2632667eb37ac04b",
@@ -36213,6 +36712,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-a2c1f7ae52ee4e219850e132d9d2bd7e",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c1d60d9d061cf2ba20a538cb",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -36248,6 +36755,14 @@
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-b907a0bb05d4a485bf914d99efb2a9d7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-279ee1d8ae8417a8466bf4b9",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36695,6 +37210,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-07813a07f4ab38de7d0e085d",
+            "e-c1d60d9d061cf2ba20a538cb",
             "e-962cbf119bca6d05f82e5942",
             "e-d843efc125f297447c3db377",
             "e-d7ffd49f5b17128dce3445b5",
@@ -37205,15 +37721,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 137,
+        "events": 141,
         "active_assertion_anchors": 86,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 76,
-        "tasks": 149,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "27592cbcbd5898eeea0fbe09b1841d3379fffa584a166c7f77241272eb576939"
+      "snapshot": "ad66056dbc4bf2befed562ca72da35635e13b7a29111263dadd6f363e43e61af"
     }
   },
   "trends": {
@@ -37762,6 +38278,40 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "signals": 11,
+        "publishers": 3,
+        "organizations": [
+          "org-nvidia"
+        ],
+        "first": "2026-12-07",
+        "last": "2026-12-28",
+        "quarters": [
+          0,
+          0,
+          0,
+          11
+        ],
+        "evidence_ids": [
+          "e-21547162b31307a3991e1f4c",
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-d90644965dde0f44e3f77d25",
+          "e-fc8b2fc28c1b22ed593247f1",
+          "e-0a52ba949465d704a45a60b0",
+          "e-23e371bbda7ab66114b3cd42",
+          "e-053c0d469e99d571747ac2fc",
+          "e-279ee1d8ae8417a8466bf4b9",
+          "e-343aa5d0d7e98e8c64c0837a"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
@@ -37844,38 +38394,6 @@
       },
       {
         "kind": "node",
-        "id": "ai-operator-compiler",
-        "title": "AI 推理算子与编译优化",
-        "signals": 9,
-        "publishers": 3,
-        "organizations": [
-          "org-nvidia"
-        ],
-        "first": "2026-12-07",
-        "last": "2026-12-28",
-        "quarters": [
-          0,
-          0,
-          0,
-          9
-        ],
-        "evidence_ids": [
-          "e-21547162b31307a3991e1f4c",
-          "e-e69b0cf5471056e2980f6b7c",
-          "e-295b63f4e4db8e3dbd464b19",
-          "e-4f483ac1f20633d8ac54019e",
-          "e-d90644965dde0f44e3f77d25",
-          "e-fc8b2fc28c1b22ed593247f1",
-          "e-0a52ba949465d704a45a60b0",
-          "e-23e371bbda7ab66114b3cd42",
-          "e-343aa5d0d7e98e8c64c0837a"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
         "signals": 7,
@@ -37907,6 +38425,43 @@
           "e-962bd363a12fcfc2238487d9",
           "e-fcba3834e3508050619769a9",
           "e-b873343eed9733be921f40ca"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-cpo",
+        "title": "Co-Packaged Optics (CPO)",
+        "signals": 7,
+        "publishers": 7,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-3b2cd13bc3dc957e",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          1,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-91ad05a9298763223a9f9333",
+          "e-915c151227d89adedf0d9a9b",
+          "e-c1d60d9d061cf2ba20a538cb",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37976,42 +38531,6 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-cpo",
-        "title": "Co-Packaged Optics (CPO)",
-        "signals": 6,
-        "publishers": 6,
-        "organizations": [
-          "org-222f930b87524636",
-          "org-3b2cd13bc3dc957e",
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-e972546000b214f3",
-          "org-jpt",
-          "org-nvidia",
-          "org-senko"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-22",
-        "quarters": [
-          1,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-91ad05a9298763223a9f9333",
-          "e-915c151227d89adedf0d9a9b",
-          "e-o-cpo-senko-jpt-20261221",
-          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38110,6 +38629,66 @@
           "e-623b39b71cc769727be98a3b",
           "e-9435a4fd45d1b8afd6a14acf",
           "e-36a73e7707ac3599d2a0e1fc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "o-device",
+        "title": "光器件与集成光子",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-222f930b87524636",
+          "org-6fb6377695c740ad",
+          "org-832e91e5a273d861",
+          "org-b9a87b6de6ee1b7f",
+          "org-f1990afe0ecb10c7"
+        ],
+        "first": "2026-10-12",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-91ad05a9298763223a9f9333",
+          "e-962cbf119bca6d05f82e5942",
+          "e-c1d60d9d061cf2ba20a538cb",
+          "e-07813a07f4ab38de7d0e085d"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 5,
+        "publishers": 5,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-9fbf261b62c1d7c0"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38238,36 +38817,6 @@
       },
       {
         "kind": "node",
-        "id": "o-device",
-        "title": "光器件与集成光子",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-222f930b87524636",
-          "org-6fb6377695c740ad",
-          "org-832e91e5a273d861",
-          "org-b9a87b6de6ee1b7f",
-          "org-f1990afe0ecb10c7"
-        ],
-        "first": "2026-10-12",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-91ad05a9298763223a9f9333",
-          "e-962cbf119bca6d05f82e5942",
-          "e-07813a07f4ab38de7d0e085d"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "sec-pqc",
         "title": "后量子密码与安全协议演进",
         "signals": 5,
@@ -38289,34 +38838,6 @@
           "e-8404fc9e9c942bd9d79bc14d",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-1893e6f73e1d0144",
-          "org-9fbf261b62c1d7c0"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-6a72acb5c44da8692e9cf625"
         ],
         "covered_by": [],
         "state": "待命题化",

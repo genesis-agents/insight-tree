@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "issue": 261,
+  "base_sha": "9c84f48382ff16e81aef051bfae17359572d4eb9",
+  "agent": "star-digest",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-279ee1d8ae8417a8466bf4b9",
+      "event_key": "flashinfer-d512-mla-moe-low-precision-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-053c0d469e99d571747ac2fc",
+      "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-1b8ea66d21f27412401f023c",
+      "event_key": "metaoptics-ut-austin-metalens-cpo-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-o-cpo-nvidia-20250318",
+          "title": "NVIDIA 公布硅光 CPO 网络交换机",
+          "score": 0.375,
+          "title_similarity": 0.228,
+          "shared_entities": [
+            "tech-cpo"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nvidia-spectrumx-quantumx-cpo-announce-20250318"
+        }
+      ],
+      "resolved_entities": [
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "candidate relation domain/range mismatch"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-5969d90718702c7df9754d4a",
+      "event_key": "arctic-wolf-acquire-rad-security-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 3,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-c1d60d9d061cf2ba20a538cb",
+      "event_key": "aoi-hyperscaler-lta-800g-laser-diodes-20261124",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-1173d7fe8c68146d7c3ddcad",
+      "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.358,
+          "title_similarity": 0.203,
+          "shared_entities": [
+            "tech-919975ec4001295d"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "tech-919975ec4001295d"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    }
+  ]
+}
