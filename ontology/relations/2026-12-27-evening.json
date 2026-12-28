@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "2c32b11f2e87ba0599b126955f21eb459a1c0c1c",
+ "records": [
+  {
+   "id": "r-3ee57edb1e242cb30d205f5b",
+   "subject": "org-1893e6f73e1d0144",
+   "predicate": "uses",
+   "object": "standard-d2750e053def43e6",
+   "evidence_ids": [
+    "e-8bae84526f50f2966cf79e6d"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "Airia 签发智能体凭据时依据 ID-JAG 开放标准。",
+   "boundary": "限厂商公告所述凭据签发路径，未经独立验证。",
+   "verification": "2026-12-27 打开 Airia 官方页面核对开放标准列举句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "standard",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-8bae84526f50f2966cf79e6d": "可验证智能体身份条目中的开放标准列举"
+    },
+    "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
+   }
+  },
+  {
+   "id": "r-9a1565c4d445deaa0ca29c85",
+   "subject": "org-ce1aa6a4d6926b4a",
+   "predicate": "uses",
+   "object": "concept-4c638bcb57761d8d",
+   "evidence_ids": [
+    "e-cb4d733a437856bacd360b5f"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "PJM 通过 Base Residual Auction 锁定 2029/2030 交付年容量并公布结果。",
+   "boundary": "限 PJM 区域容量市场机制与 2029/2030 投影。",
+   "verification": "2026-12-27 打开 PJM 官方 PDF 核对拍卖结果公布句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-cb4d733a437856bacd360b5f": "新闻稿导语拍卖结果公布句"
+    },
+    "predicate_reason": "原文明确 PJM 以该拍卖机制锁定容量，属于确切采用该机制而非共现，故用 uses。"
+   }
+  },
+  {
+   "id": "r-2274dfa302a3e400d54a768d",
+   "subject": "org-222f930b87524636",
+   "predicate": "participates_in_development",
+   "object": "product-eb829a4c9a3b7c12",
+   "evidence_ids": [
+    "e-91ad05a9298763223a9f9333"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "Flex 参与开发的 CPO 交换托盘系统集成了 vClick 光学连接。",
+   "boundary": "限 OCP 展出的生产验证系统。",
+   "verification": "2026-12-27 打开 Lightmatter 官方新闻稿核对 Flex 合作与 vClick 集成表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "research_contributor",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-91ad05a9298763223a9f9333": "导语与 vClick 段落"
+    },
+    "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明独占开发 vClick，故用 participates_in_development。"
+   }
+  },
+  {
+   "id": "r-1dcf6e471c71e6b5dcb5558c",
+   "subject": "tech-cd0ee6a201442c04",
+   "predicate": "implements",
+   "object": "tech-isac",
+   "evidence_ids": [
+    "e-6da6d9419225b73afb83dc1f"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "多 RIS 协作传输与 RIS-IS 干扰抑制在 ISAC 网络中实现覆盖与感知性能分析。",
+   "boundary": "限论文理论模型与数值仿真。",
+   "verification": "2026-12-27 打开 arXiv 摘要核对方案提出句。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-6da6d9419225b73afb83dc1f": "摘要方案提出与数值结果句"
+    },
+    "predicate_reason": "原文是 RIS 机制在 ISAC 网络中的具体实现方案，故用 implements 而非泛化共现。"
+   }
+  },
+  {
+   "id": "r-d60c5f853d162b507c95b6fc",
+   "subject": "org-decde2654cadb9ef",
+   "predicate": "develops",
+   "object": "product-a71d9fdad1406d26",
+   "evidence_ids": [
+    "e-768f98b74c822dfe5f205aa9"
+   ],
+   "checked_date": "2026-12-27",
+   "statement": "Aleph Alpha 开发并以 Apache 2.0 开源 Bienenelfe-Mini 全阶段检查点。",
+   "boundary": "限技术报告所述发布范围。",
+   "verification": "2026-12-27 打开 arXiv 全文核对署名与开源表述。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-768f98b74c822dfe5f205aa9": "标题署名与摘要开源句"
+    },
+    "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系，故用 develops。"
+   }
+  }
+ ]
+}

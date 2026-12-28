@@ -23741,6 +23741,37 @@
         }
       },
       {
+        "id": "r-1dcf6e471c71e6b5dcb5558c",
+        "subject": "tech-cd0ee6a201442c04",
+        "predicate": "implements",
+        "object": "tech-isac",
+        "evidence_ids": [
+          "e-6da6d9419225b73afb83dc1f"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "多 RIS 协作传输与 RIS-IS 干扰抑制在 ISAC 网络中实现覆盖与感知性能分析。",
+        "boundary": "限论文理论模型与数值仿真。",
+        "verification": "2026-12-27 打开 arXiv 摘要核对方案提出句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-6da6d9419225b73afb83dc1f": "摘要方案提出与数值结果句"
+          },
+          "predicate_reason": "原文是 RIS 机制在 ISAC 网络中的具体实现方案，故用 implements 而非泛化共现。"
+        },
+        "sources": [
+          {
+            "id": "e-6da6d9419225b73afb83dc1f",
+            "source_url": "https://arxiv.org/abs/2612.27306",
+            "event_date": "2026-12-16"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-1dcfe160490471b61547b231",
         "subject": "project-ec8207a3dde607f7",
         "predicate": "runs_on",
@@ -23798,6 +23829,37 @@
             "id": "e-175f8ca8a40ec601746d2909",
             "source_url": "https://terraflowenergy.com/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with/",
             "event_date": "2026-12-08"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-2274dfa302a3e400d54a768d",
+        "subject": "org-222f930b87524636",
+        "predicate": "participates_in_development",
+        "object": "product-eb829a4c9a3b7c12",
+        "evidence_ids": [
+          "e-91ad05a9298763223a9f9333"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "Flex 参与开发的 CPO 交换托盘系统集成了 vClick 光学连接。",
+        "boundary": "限 OCP 展出的生产验证系统。",
+        "verification": "2026-12-27 打开 Lightmatter 官方新闻稿核对 Flex 合作与 vClick 集成表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-91ad05a9298763223a9f9333": "导语与 vClick 段落"
+          },
+          "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明独占开发 vClick，故用 participates_in_development。"
+        },
+        "sources": [
+          {
+            "id": "e-91ad05a9298763223a9f9333",
+            "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+            "event_date": "2026-10-12"
           }
         ],
         "semantic_contract": "structured"
@@ -24178,6 +24240,37 @@
             "id": "e-afca875542e299df4d52457a",
             "source_url": "https://www.ericsson.com/en/press-releases/6/2026/verizon-and-ericsson-accelerate-6g-development",
             "event_date": "2026-10-15"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-3ee57edb1e242cb30d205f5b",
+        "subject": "org-1893e6f73e1d0144",
+        "predicate": "uses",
+        "object": "standard-d2750e053def43e6",
+        "evidence_ids": [
+          "e-8bae84526f50f2966cf79e6d"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "Airia 签发智能体凭据时依据 ID-JAG 开放标准。",
+        "boundary": "限厂商公告所述凭据签发路径，未经独立验证。",
+        "verification": "2026-12-27 打开 Airia 官方页面核对开放标准列举句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "standard",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-8bae84526f50f2966cf79e6d": "可验证智能体身份条目中的开放标准列举"
+          },
+          "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-8bae84526f50f2966cf79e6d",
+            "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+            "event_date": "2026-12-21"
           }
         ],
         "semantic_contract": "structured"
@@ -25197,6 +25290,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-9a1565c4d445deaa0ca29c85",
+        "subject": "org-ce1aa6a4d6926b4a",
+        "predicate": "uses",
+        "object": "concept-4c638bcb57761d8d",
+        "evidence_ids": [
+          "e-cb4d733a437856bacd360b5f"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "PJM 通过 Base Residual Auction 锁定 2029/2030 交付年容量并公布结果。",
+        "boundary": "限 PJM 区域容量市场机制与 2029/2030 投影。",
+        "verification": "2026-12-27 打开 PJM 官方 PDF 核对拍卖结果公布句。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-cb4d733a437856bacd360b5f": "新闻稿导语拍卖结果公布句"
+          },
+          "predicate_reason": "原文明确 PJM 以该拍卖机制锁定容量，属于确切采用该机制而非共现，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-cb4d733a437856bacd360b5f",
+            "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-9d87b609e00440460ea4508c",
         "subject": "tech-53bec2428f290ed2",
         "predicate": "transfers",
@@ -25709,6 +25833,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-d60c5f853d162b507c95b6fc",
+        "subject": "org-decde2654cadb9ef",
+        "predicate": "develops",
+        "object": "product-a71d9fdad1406d26",
+        "evidence_ids": [
+          "e-768f98b74c822dfe5f205aa9"
+        ],
+        "checked_date": "2026-12-27",
+        "statement": "Aleph Alpha 开发并以 Apache 2.0 开源 Bienenelfe-Mini 全阶段检查点。",
+        "boundary": "限技术报告所述发布范围。",
+        "verification": "2026-12-27 打开 arXiv 全文核对署名与开源表述。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-768f98b74c822dfe5f205aa9": "标题署名与摘要开源句"
+          },
+          "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-768f98b74c822dfe5f205aa9",
+            "source_url": "https://arxiv.org/html/2612.24263",
+            "event_date": "2026-12-12"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-d950620fd27942896285a074",
         "subject": "org-nvidia",
         "predicate": "uses",
@@ -26087,6 +26242,18 @@
           "r-ffe9b84944d66afb61b12b37",
           "r-215b1da587da9ba299696201",
           "r-1783a5b10361106076c1890d"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-27-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-27",
+        "relation_ids": [
+          "r-3ee57edb1e242cb30d205f5b",
+          "r-9a1565c4d445deaa0ca29c85",
+          "r-2274dfa302a3e400d54a768d",
+          "r-1dcf6e471c71e6b5dcb5558c",
+          "r-d60c5f853d162b507c95b6fc"
         ]
       },
       {
@@ -26787,10 +26954,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
-        "closed": 39,
+        "pending": 67,
+        "closed": 43,
         "entity_candidates": 55,
-        "relation_candidates": 60,
+        "relation_candidates": 56,
         "trend_candidates": 4
       },
       "items": [
@@ -27852,28 +28019,9 @@
         },
         {
           "id": "e-6da6d9419225b73afb83dc1f",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "ris",
-              "predicate": "implements",
-              "object": "isac",
-              "statement": "多 RIS 协作传输与 RIS-IS 干扰抑制在 ISAC 网络中实现覆盖与感知性能分析。",
-              "boundary": "限论文理论模型与数值仿真。",
-              "verification": "2026-12-27 打开 arXiv 摘要核对方案提出句。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "摘要方案提出与数值结果句",
-                "predicate_reason": "原文是 RIS 机制在 ISAC 网络中的具体实现方案，故用 implements 而非泛化共现。"
-              },
-              "state": "ready",
-              "subject_id": "tech-cd0ee6a201442c04",
-              "object_id": "tech-isac"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -27984,28 +28132,9 @@
         },
         {
           "id": "e-768f98b74c822dfe5f205aa9",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "aleph",
-              "predicate": "develops",
-              "object": "bienenelfe",
-              "statement": "Aleph Alpha 开发并以 Apache 2.0 开源 Bienenelfe-Mini 全阶段检查点。",
-              "boundary": "限技术报告所述发布范围。",
-              "verification": "2026-12-27 打开 arXiv 全文核对署名与开源表述。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "标题署名与摘要开源句",
-                "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系。"
-              },
-              "state": "ready",
-              "subject_id": "org-decde2654cadb9ef",
-              "object_id": "product-a71d9fdad1406d26"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -28197,28 +28326,9 @@
         },
         {
           "id": "e-8bae84526f50f2966cf79e6d",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "airia",
-              "predicate": "uses",
-              "object": "idjag",
-              "statement": "Airia 签发智能体凭据时依据 ID-JAG 开放标准。",
-              "boundary": "限厂商公告所述凭据签发路径，未经独立验证。",
-              "verification": "2026-12-27 打开 Airia 官方页面核对开放标准列举句。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "standard",
-                "mode": "documented_operation",
-                "source_locator": "可验证智能体身份条目中的开放标准列举",
-                "predicate_reason": "原文明确 ID-JAG 是实际签发凭据所依据的标准，属于确切采用而非共现，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "org-1893e6f73e1d0144",
-              "object_id": "standard-d2750e053def43e6"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -28355,28 +28465,9 @@
         },
         {
           "id": "e-91ad05a9298763223a9f9333",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "flex",
-              "predicate": "participates_in_development",
-              "object": "vclick",
-              "statement": "Flex 参与的交换托盘系统集成了 vClick 光学连接。",
-              "boundary": "限 OCP 展出的生产验证系统。",
-              "verification": "2026-12-27 打开官方新闻稿核对 Flex 合作与 vClick 集成表述。",
-              "semantics": {
-                "subject_role": "research_contributor",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "导语与 vClick 段落",
-                "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明其独占开发 vClick，故用 participates_in_development。"
-              },
-              "state": "ready",
-              "subject_id": "org-222f930b87524636",
-              "object_id": "product-eb829a4c9a3b7c12"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -29786,8 +29877,8 @@
     },
     "health": {
       "verified_evidence": 133,
-      "evidence_with_relations": 48,
-      "entities_with_relations": 103,
+      "evidence_with_relations": 53,
+      "entities_with_relations": 111,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -34546,6 +34637,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-ab863fff4def1348ff8ca8472cb894c0",
+          "relation_id": "r-9a1565c4d445deaa0ca29c85",
+          "event_id": "evt-437d3a834aa9dd5226168eb16bbfce42",
+          "evidence_id": "e-cb4d733a437856bacd360b5f",
+          "subject": "org-ce1aa6a4d6926b4a",
+          "predicate": "uses",
+          "object": "concept-4c638bcb57761d8d",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "新闻稿导语拍卖结果公布句",
+          "source_url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-af10be5209364c2c773ecd7ea63ac8d3",
           "relation_id": "r-6aa43a98ef0ad14a2eef68f5",
           "event_id": "evt-6a467f2a7ab82f2a0a7705ef57172e22",
@@ -34581,6 +34692,26 @@
           "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
           "source_event_date": "2026-12-15",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-afccab7f4012654a9ced82b42cfe5e4c",
+          "relation_id": "r-2274dfa302a3e400d54a768d",
+          "event_id": "evt-52fda1f31de71839cf718fb0f6513e39",
+          "evidence_id": "e-91ad05a9298763223a9f9333",
+          "subject": "org-222f930b87524636",
+          "predicate": "participates_in_development",
+          "object": "product-eb829a4c9a3b7c12",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "导语与 vClick 段落",
+          "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+          "source_event_date": "2026-10-12",
+          "checked_date": "2026-12-27",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -34746,6 +34877,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-c224fed8291a1b6eef77ee7c5458dc77",
+          "relation_id": "r-3ee57edb1e242cb30d205f5b",
+          "event_id": "evt-1f81978146080eebc8cd72d6fc5938da",
+          "evidence_id": "e-8bae84526f50f2966cf79e6d",
+          "subject": "org-1893e6f73e1d0144",
+          "predicate": "uses",
+          "object": "standard-d2750e053def43e6",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "可验证智能体身份条目中的开放标准列举",
+          "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-c70b07ef3e6b28ab5e101ccad6552403",
           "relation_id": "r-0c2e78a1350812a77262605c",
           "event_id": "evt-c14f4d4a96a79ddb251c2596b3eaee69",
@@ -34761,6 +34912,26 @@
           "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
           "source_event_date": "2025-10-29",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-c867ad1793f3eb515aaefc4d7136f1ce",
+          "relation_id": "r-1dcf6e471c71e6b5dcb5558c",
+          "event_id": "evt-31481e4903378e422be50b8b5dfd1543",
+          "evidence_id": "e-6da6d9419225b73afb83dc1f",
+          "subject": "tech-cd0ee6a201442c04",
+          "predicate": "implements",
+          "object": "tech-isac",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "摘要方案提出与数值结果句",
+          "source_url": "https://arxiv.org/abs/2612.27306",
+          "source_event_date": "2026-12-16",
+          "checked_date": "2026-12-27",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -35024,6 +35195,26 @@
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": "r-24fffb267dc2d4550d9c9553"
+        },
+        {
+          "id": "ast-f1c74dd3336ac16d4d01996b60ae6e68",
+          "relation_id": "r-d60c5f853d162b507c95b6fc",
+          "event_id": "evt-a69d3d228daab6218a8a39f08acab4c1",
+          "evidence_id": "e-768f98b74c822dfe5f205aa9",
+          "subject": "org-decde2654cadb9ef",
+          "predicate": "develops",
+          "object": "product-a71d9fdad1406d26",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "标题署名与摘要开源句",
+          "source_url": "https://arxiv.org/html/2612.24263",
+          "source_event_date": "2026-12-12",
+          "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
         },
         {
           "id": "ast-f24707714244d8b0317fb49fdb784834",
@@ -35348,14 +35539,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-2356e71d2a7dd5dd745ec1dbf4cae438",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8bae84526f50f2966cf79e6d",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-282bbd39e35dcd3f8408e749dbd44826",
           "kind": "semantic_enrichment",
           "target_id": "e-c596ea01893fe07357c99198",
@@ -35439,14 +35622,6 @@
           "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
           "kind": "semantic_enrichment",
           "target_id": "e-fff172352e9764356a52954a",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-61809b85414f6b8f1f102aeaecddf300",
-          "kind": "semantic_enrichment",
-          "target_id": "e-6da6d9419225b73afb83dc1f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -35596,14 +35771,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a80b71590b476e685997043f227120d3",
-          "kind": "semantic_enrichment",
-          "target_id": "e-768f98b74c822dfe5f205aa9",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -35687,14 +35854,6 @@
           "id": "task-cf36b36694e3f856737dc313e2a8a02a",
           "kind": "semantic_enrichment",
           "target_id": "e-5de8a6bf156e00477e08eb74",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-d007f378b00540d98589f6f91bb965d1",
-          "kind": "semantic_enrichment",
-          "target_id": "e-91ad05a9298763223a9f9333",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36580,14 +36739,14 @@
       "feedback": [],
       "metrics": {
         "events": 133,
-        "active_assertion_anchors": 81,
+        "active_assertion_anchors": 86,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 71,
-        "tasks": 149,
+        "structured_active_anchors": 76,
+        "tasks": 145,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "431abb9c2952f0a3dab21177b04571846db74a4aa80a98010cdb50035a06c54c"
+      "snapshot": "df1e0814fc44f91443693b6bf0223752ced67b00c83ebe74a7f0ea9cc10a2e0b"
     }
   },
   "trends": {
