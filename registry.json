@@ -5162,6 +5162,75 @@
       "entity_issues": []
     },
     {
+      "source_type": "预印本论文（arXiv，ICCE 2027 录用）",
+      "event_date": "2026-12-20",
+      "parent": "sec-pqc",
+      "title": "5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256",
+      "summary": "arXiv 论文评估后量子数字签名开销对 5G NR-V2X 直连侧链基本安全消息传播的影响：高速公路不同车辆密度场景下对照经典 ECDSA P-256 与格基 FN-DSA-512（Falcon-512，NIST 已选定标准化）及 ML-DSA-44（FIPS 204），指标为包接收率、包接收间隔与 RLC 时延。",
+      "source_url": "https://arxiv.org/abs/2612.33376",
+      "checked_date": "2026-12-28",
+      "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220",
+      "source_key": "url:https://arxiv.org/abs/2612.33376",
+      "id": "e-1173d7fe8c68146d7c3ddcad",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PQC",
+        "V2X",
+        "ML-DSA-44",
+        "FN-DSA-512",
+        "ECDSA",
+        "ML-DSA"
+      ],
+      "related": [
+        "sec-connectivity",
+        "wireless"
+      ],
+      "entities": [
+        "tech-919975ec4001295d"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "mldsa",
+            "mention": "ML-DSA",
+            "verification": "原文明确 ML-DSA-44 为 FIPS 204 标准化的格基签名方案，是评估对象之一。",
+            "canonical_id": "tech-919975ec4001295d"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "论文为三种签名方案的对照评估，未表达实体之间可独立锚定的方向性关系；评估对象关系不构成采用或实现断言。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "rationale": "近邻为已部署量子平台 ML-DSA-65 证明的后量子迁移实测；本条为 5G NR-V2X 安全消息签名开销的仿真评估，场景、方案（FN-DSA-512/ML-DSA-44）与事件均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 263,
+        "base_sha": "3caa6eae2d883c2f7d9a9c6406ddb057ba8a5696"
+      },
+      "path": "nodes/e-1173d7fe8c68146d7c3ddcad.md",
+      "resolved_entities": [
+        {
+          "id": "tech-919975ec4001295d",
+          "name": "ML-DSA",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-DSA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-18",
       "summary": "arXiv:2612.31522（2026-12-18 提交）提出硅微环调制器（MRM）动态建模框架并实验验证：往返场表述自洽处理双光子吸收、自由载流子吸收/色散与 Kerr 非线性，跨时间尺度耦合腔、载流子与热动力学；对 Q 因子约 10^3 的高速 MRM，非线性吸收与载流子效应对本征调制动力学与器件带宽影响可忽略。",
       "title": "硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略",
@@ -5493,6 +5562,99 @@
           "type": "technology",
           "matched_aliases": [
             "FPGA"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "厂商官方新闻稿（MetaOptics，PR Newswire）",
+      "event_date": "2026-12-28",
+      "parent": "o-cpo",
+      "title": "MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器",
+      "summary": "MetaOptics 宣布经其美国子公司与 UT Austin 光互联研究组合作玻璃基金属透镜 CPO 研究项目：优化耦合效率、对准容差与占地，目标做出单个金属透镜同时聚焦并转向光束到芯片的 CPO 演示器；公司 2026 年已取得两笔客户设计订单，其中一笔为 CPO 模块，客户评估成功后 2027 年开始原型。",
+      "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+      "checked_date": "2026-12-28",
+      "event_key": "metaoptics-ut-austin-metalens-cpo-20261228",
+      "source_key": "url:https://prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+      "id": "e-1b8ea66d21f27412401f023c",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "MetaOptics",
+        "UT Austin",
+        "metalens",
+        "CPO"
+      ],
+      "related": [
+        "o-device",
+        "optical"
+      ],
+      "entities": [
+        "tech-cpo"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "metaoptics",
+            "mention": "MetaOptics",
+            "verification": "新闻稿发布方为 MetaOptics Ltd，半导体光学公司，玻璃基金属透镜厂商。",
+            "candidate": {
+              "name": "MetaOptics",
+              "type": "organization",
+              "aliases": [
+                "MetaOptics Ltd"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "utaustin",
+            "mention": "UT Austin",
+            "verification": "原文明确 UT Austin 光互联研究组负责该 CPO 金属透镜研究项目执行。",
+            "candidate": {
+              "name": "University of Texas at Austin",
+              "type": "organization",
+              "aliases": [
+                "UT Austin"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "cpo",
+            "mention": "CPO",
+            "verification": "原文明确研究目标为共封装光学 CPO 演示器，CPO 是该光互联技术。",
+            "canonical_id": "tech-cpo"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为 MetaOptics 与 UT Austin 的研究合作，客体为组织且合作关系无现行谓词可准确表达，保留实体清单不造边。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "rationale": "近邻为 NVIDIA 2025 年 CPO 方案事件；本条为 2026-12-28 MetaOptics 与 UT Austin 玻璃基金属透镜 CPO 研究合作，机构、机制（金属透镜耦合）与日期均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 263,
+        "base_sha": "3caa6eae2d883c2f7d9a9c6406ddb057ba8a5696"
+      },
+      "path": "nodes/e-1b8ea66d21f27412401f023c.md",
+      "resolved_entities": [
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
           ]
         }
       ],
@@ -27558,9 +27720,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 44,
-        "entity_candidates": 63,
+        "pending": 75,
+        "closed": 45,
+        "entity_candidates": 65,
         "relation_candidates": 57,
         "trend_candidates": 4
       },
@@ -27818,6 +27980,14 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-1173d7fe8c68146d7c3ddcad",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "论文为三种签名方案的对照评估，未表达实体之间可独立锚定的方向性关系；评估对象关系不构成采用或实现断言。"
+        },
+        {
           "id": "e-157741701ab0bf5f9200b144",
           "state": "closed",
           "entities": [],
@@ -27840,6 +28010,43 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-1b8ea66d21f27412401f023c",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "metaoptics",
+              "mention": "MetaOptics",
+              "verification": "新闻稿发布方为 MetaOptics Ltd，半导体光学公司，玻璃基金属透镜厂商。",
+              "candidate": {
+                "name": "MetaOptics",
+                "type": "organization",
+                "aliases": [
+                  "MetaOptics Ltd"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "utaustin",
+              "mention": "UT Austin",
+              "verification": "原文明确 UT Austin 光互联研究组负责该 CPO 金属透镜研究项目执行。",
+              "candidate": {
+                "name": "University of Texas at Austin",
+                "type": "organization",
+                "aliases": [
+                  "UT Austin"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为 MetaOptics 与 UT Austin 的研究合作，客体为组织且合作关系无现行谓词可准确表达，保留实体清单不造边。"
         },
         {
           "id": "e-1c1705d32c94bf85bdbec373",
@@ -30685,7 +30892,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 141,
+      "verified_evidence": 143,
       "evidence_with_relations": 53,
       "entities_with_relations": 111,
       "trends_with_related_evidence_pending_review": 35,
@@ -31469,6 +31676,84 @@
         "state": "review_existing"
       },
       {
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-1b8ea66d21f27412401f023c",
+            "title": "MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器",
+            "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+            "source_type": "厂商官方新闻稿（MetaOptics，PR Newswire）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-07813a07f4ab38de7d0e085d",
+            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
+            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+            "source_type": "厂商官方新闻稿（非北美对比证据）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c1d60d9d061cf2ba20a538cb",
+            "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元",
+            "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
+            "source_type": "厂商官方新闻稿（Applied Optoelectronics）",
+            "event_date": "2026-11-24",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962cbf119bca6d05f82e5942",
+            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+            "source_type": "公司新闻稿（投资者关系网站）",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d843efc125f297447c3db377",
+            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
+            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d7ffd49f5b17128dce3445b5",
+            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-o-cpo-nvidia-20250318",
+            "title": "NVIDIA 公布硅光 CPO 网络交换机",
+            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+            "source_type": "企业官方公告",
+            "event_date": "2025-03-18",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "o-sip",
         "title": "硅光与异质集成",
         "related_verified_events": 7,
@@ -31609,74 +31894,6 @@
             "event_date": "2026-07-30",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-07813a07f4ab38de7d0e085d",
-            "title": "Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块",
-            "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-            "source_type": "厂商官方新闻稿（非北美对比证据）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-c1d60d9d061cf2ba20a538cb",
-            "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元",
-            "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1",
-            "source_type": "厂商官方新闻稿（Applied Optoelectronics）",
-            "event_date": "2026-11-24",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962cbf119bca6d05f82e5942",
-            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
-            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
-            "source_type": "公司新闻稿（投资者关系网站）",
-            "event_date": "2026-11-02",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d843efc125f297447c3db377",
-            "title": "Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件",
-            "source_url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Expands-ZeroFlap-Portfolio-with-224G-Based-1-6T-Optical-Transceivers-Addressing-the-Growing-Demand-for-AI-Network-Infrastructure/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d7ffd49f5b17128dce3445b5",
-            "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
-            "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-11",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-o-cpo-nvidia-20250318",
-            "title": "NVIDIA 公布硅光 CPO 网络交换机",
-            "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
-            "source_type": "企业官方公告",
-            "event_date": "2025-03-18",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -32952,6 +33169,18 @@
           "parent": "w-air"
         },
         {
+          "id": "evt-32ac50ff54eb1ef26bffab6b027c0564",
+          "event_key": "metaoptics-ut-austin-metalens-cpo-20261228",
+          "evidence_id": "e-1b8ea66d21f27412401f023c",
+          "title": "MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+          "source_type": "厂商官方新闻稿（MetaOptics，PR Newswire）",
+          "checked_date": "2026-12-28",
+          "parent": "o-cpo"
+        },
+        {
           "id": "evt-3423ce40b6ed2b649903c44c0d40c8cb",
           "event_key": "nokia-hotwire-ip-optical-ai-fabric-20261104",
           "evidence_id": "e-4ada081877438011cdbc4ee5",
@@ -33718,6 +33947,18 @@
           "source_type": "SEC 8-K 附件（财报新闻稿）",
           "checked_date": "2026-12-26",
           "parent": "n-scaleup-eth"
+        },
+        {
+          "id": "evt-b775921d862e119f9092e08af664dbb1",
+          "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220",
+          "evidence_id": "e-1173d7fe8c68146d7c3ddcad",
+          "title": "5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256",
+          "event_date": "2026-12-20",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.33376",
+          "source_type": "预印本论文（arXiv，ICCE 2027 录用）",
+          "checked_date": "2026-12-28",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-bd20219823d1bdc5fe1764e68a957ab6",
@@ -36536,6 +36777,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3b9c5d77dbe6abd4e5df8b45d96e08c0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-1b8ea66d21f27412401f023c",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
@@ -37209,6 +37458,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-1b8ea66d21f27412401f023c",
             "e-07813a07f4ab38de7d0e085d",
             "e-c1d60d9d061cf2ba20a538cb",
             "e-962cbf119bca6d05f82e5942",
@@ -37721,15 +37971,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 141,
+        "events": 143,
         "active_assertion_anchors": 86,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 76,
-        "tasks": 152,
+        "tasks": 153,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "ad66056dbc4bf2befed562ca72da35635e13b7a29111263dadd6f363e43e61af"
+      "snapshot": "f66e9c177d8107cf3041bdda4d12997866a216124feaa79c5fbec04c88091321"
     }
   },
   "trends": {
@@ -38434,8 +38684,8 @@
         "kind": "entity",
         "id": "tech-cpo",
         "title": "Co-Packaged Optics (CPO)",
-        "signals": 7,
-        "publishers": 7,
+        "signals": 8,
+        "publishers": 8,
         "organizations": [
           "org-222f930b87524636",
           "org-3b2cd13bc3dc957e",
@@ -38447,12 +38697,12 @@
           "org-senko"
         ],
         "first": "2025-03-18",
-        "last": "2026-12-22",
+        "last": "2026-12-28",
         "quarters": [
           1,
           0,
           0,
-          5
+          6
         ],
         "evidence_ids": [
           "e-o-cpo-nvidia-20250318",
@@ -38461,7 +38711,8 @@
           "e-915c151227d89adedf0d9a9b",
           "e-c1d60d9d061cf2ba20a538cb",
           "e-o-cpo-senko-jpt-20261221",
-          "e-e854e30e4ae76d51d9ef653b"
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-1b8ea66d21f27412401f023c"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38667,6 +38918,35 @@
       },
       {
         "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 6,
+        "publishers": 3,
+        "organizations": [
+          "org-738e22f0acab814c"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "sec-runtime-defense",
         "title": "智能攻击面与运行时主动防护",
         "signals": 5,
@@ -38810,34 +39090,6 @@
           "e-bb4d7efd13eaab2b6cf6b50d",
           "e-9a5685a750a3733ac422f1a5",
           "e-e18fd34e3b49d769b93a2363"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 5,
-        "publishers": 3,
-        "organizations": [
-          "org-738e22f0acab814c"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -39135,6 +39387,38 @@
         "candidates": [
           "trends/candidates/2026-12-25-dci-mofn.json"
         ]
+      },
+      {
+        "kind": "node",
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-28",
+        "quarters": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-1b8ea66d21f27412401f023c"
+        ],
+        "covered_by": [
+          "o-cpo-volume"
+        ],
+        "state": "已有命题",
+        "candidates": [
+          "trends/candidates/2026-12-25-cpo-npo-volume.json"
+        ]
       }
     ],
     "legacy_directions": [
@@ -39226,7 +39510,7 @@
       {
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
-        "signals": 5
+        "signals": 6
       },
       {
         "id": "o-dci",

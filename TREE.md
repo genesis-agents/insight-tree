@@ -52,6 +52,7 @@
         - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
+        - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
@@ -68,6 +69,7 @@
             - [Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入](nodes/e-915c151227d89adedf0d9a9b.md) · 已核实
             - [SENKO 与杰普特合作推进 CPO 光纤到芯片量产检测](nodes/e-o-cpo-senko-jpt-20261221.md) · 已核实
           - [Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s](nodes/e-d7ffd49f5b17128dce3445b5.md) · 已核实
+          - [MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器](nodes/e-1b8ea66d21f27412401f023c.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
