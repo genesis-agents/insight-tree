@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-28T13:00",
-    "owner": "scheduled-discovery-20261228-1300",
-    "role": "discovery",
-    "started_at": "2026-12-28T18:02:01Z",
-    "deadline": "2026-12-28T18:12:01Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -69,7 +60,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-28T18:02:01Z",
+  "updated_at": "2026-12-28T18:04:21Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -291,6 +282,19 @@
       "ended_at": "2026-12-28T15:04:34Z",
       "outcome": "budget",
       "note": "每周结构角色续核一个“资源与拓扑感知AI作业编排”候选（W53，延续W52而非复置）。实际main 23c1653daf616b92e24ea900b795fa05c4b8a326；读STRUCTURE.md v2、DISCOVERY.md及registry。221总节点、143核实证据、241规范实体、88正式关系（78结构化契约、10历史精审），55证据和113实体有显式关系；research 143事件/88现行/9历史断言锚点，145任务、0反馈回执/0结案。三个theme后代核实证据通信99、AI基础设施31、安全13。18技术分支全部至少1条后代已核实证据，1条低密度：ai-hbm-packaging、n-discovery、o-discovery、w-energy；2条ai-grid-workload-orchestration。候选核心是集群级物理连接发现→拓扑归一→资源放置，并非n-fabric的数据面互联、n-kvdn的推理状态分发、n-intel的设备智能/控制、ai-operator-compiler的芯片内部算存调度、ai-grid-workload-orchestration的电网与算力约束闭环。ai-compute-memory下ai-hbm-packaging是封装内带宽/容量，ai-facility-energy下ai-modular-power-cooling是机电设施。技术差异值得验证但现有domain归属不够明确，若新增domain至少3事件跨度7日且同批具体branch；不能强塞新分类。实际查询和打开源详见nvidia.com|0；现在只有1篇本轮实际打开NVIDIA技术原文及台账CNCF白皮书，日期/独立性不足，held，不造节点；下次核实CNCF 11/12与Kubeflow 11/06实际原文独立事件，确认归属与开放提案近邻、审计和缺口，再决定。结构新增theme/domain/branch=0/0/0，无Issue/PR/主干写入；不宣称已完成审计全路径。Cloudflare仍ready未发布，保留原独立游标（后续最新base复核）；OIF、Celestica、周期游标均保持，market与expectation检查后续发现槽拆分。独立采集本轮仍读到12-27冻结251域/114尝试（49访问样本、33未变、20partial、12blocked）、137域未尝试、208独立HTTP，未读到12-28冻结结果；无halt/lease，未触发。20请求含CAS与读回、今日40/80保守预留。"
+    },
+    {
+      "slot": "2026-12-28T13:00",
+      "owner": "scheduled-discovery-20261228-1300",
+      "role": "discovery",
+      "started_at": "2026-12-28T18:02:01Z",
+      "deadline": "2026-12-28T18:12:01Z",
+      "requests": 20,
+      "phase": "scan",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12",
+      "ended_at": "2026-12-28T18:04:21Z",
+      "outcome": "budget",
+      "note": "本轮唯一工作单元：market+expectation 首项，main 23c1653daf616b92e24ea900b795fa05c4b8a326。market/expectation 单项 gap:monthly-2026-11-30:clues:0；检索范围2026-09-29至2026-12-28，实际query=open scale-up AI accelerator interconnect UALink Ethernet memory semantics commercial deployment customer order October November December 2026 official announcement；实际打开https://ualinkconsortium.org/wp-content/uploads/2026/12/UALink_Memory_Expansion_White_Paper_FINAL.pdf（联盟2026-12白皮书，日未知），Executive Summary、Architecture Overview、FDM、MMU、Virtual Pods、Conclusion：提出规模扩展域内独立扩展内存节点、UALink数据面和PCIe/Ethernet等控制面、单虚拟pod归属及静态大页隔离；KV-cache扩容是潜在应用，不是已部署/量产/性能实测。与现有e-8bff4427c697046b8f0d201b的1.0规格区别；精确URL未在registry匹配，candidate held（缺实际发布日期、商业采纳证据及完整语义/去重准入）；二手Marvell新闻对应main已核实e-1c1705d32c94bf85bdbec373，未打开原始财报，不重复提交。下次查联盟正式日刊/客户部署、采购或财报原文，完成独立查证；其他两项expectation留待后续。只访问单一来源样本，未枚举历史或完成整个market lane。 当前radar实际255独立域，容量228，差27需用户批准调整；独立采集读到12-27冻结251域，114尝试（49访问样本、33未变、20partial、12blocked），137未尝试，208 HTTP，冻结容量缺23；未取得12-28冻结结果，未触发采集器。冻结历史as_of=2026-12-24，30/90/365覆盖无新增确认。实际registry 143核实证据、241规范实体、88正式关系（78结构化、10历史精审），55证据/113实体显式关系，143事件/88现行断言锚点/9历史/145研究任务/0反馈回执及结案。无Issue/PR/主干变动、无正式审计发布，Cloudflare关系ready仍不发布，保留其他原游标，下一正常槽继续精确断点。预算收尾计划20次（含CAS及核验），日保守预留60/80。"
     }
   ],
   "coverage": {
@@ -371,9 +375,16 @@
       "status": "partial",
       "note": "2026-12-28 weekly structure open/industry交叉线索核查（本轮一次宽查询，非两条独立lane）：query=AI cluster GPU workload placement topology aware scheduling rack network locality gang scheduling cloud provider 2026 launch Kubernetes Slurm December November 2026 official；目标近90天持续性，实际打开唯一官方原始页 https://developer.nvidia.com/blog/topology-aware-workload-scheduling-with-nvidia-topograph/ （Topology-Aware Workload Scheduling with NVIDIA Topograph）。正文第34–50行、75–86、99–102、129–145、154–174及174–216：Topograph开源工具发现云API或本地网络拓扑，将其归一化，输出Kubernetes节点标签/Slurm配置/Slinky ConfigMap；可在受监测的集群变化时重新生成；KAI/Kueue利用标签作拓扑感知gang placement，区分required与preferred locality，非单纯设备网络拓扑。表1清楚标注上游main支持矩阵截至2026-09-16；这不是文章发布日期，打开结果未显示确切发布日，不虚构事件日，不纳入正式90天或365天覆盖，不称真实生产性能。当前main registry直接检索Topograph、Kueue、Kubeflow、KAI Scheduler及拓扑感知/gang scheduling无匹配节点或规范实体；尚未完成语义全量去重和开放提案检查。与已查CNCF白皮书机制相互参照但白皮书和本页确切事件日待核；且NVIDIA KAI项目有CNCF关联，需避免将同一上游生态重复计为独立事件。搜索结果出现CNCF 2026-11-12技术文 https://www.cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes/ 和Kubeflow Trainer v2.4 2026-11-06线索 https://blog.kubeflow.org/kubeflow-trainer-v2.4-release/ ，仅结果，未打开、不作事实。下轮按已知URL打开核实真实日期、事件、机构独立性及边界，与当前主干及全部开放结构提案比较。域名仅部分样本访问，非穷举，未发布discovery audit。",
       "updated_at": "2026-12-28T15:04:34Z"
+    },
+    "ualinkconsortium.org|0": {
+      "domain": "ualinkconsortium.org",
+      "window": 0,
+      "status": "partial",
+      "note": "market/expectation 单项 gap:monthly-2026-11-30:clues:0；检索范围2026-09-29至2026-12-28，实际query=open scale-up AI accelerator interconnect UALink Ethernet memory semantics commercial deployment customer order October November December 2026 official announcement；实际打开https://ualinkconsortium.org/wp-content/uploads/2026/12/UALink_Memory_Expansion_White_Paper_FINAL.pdf（联盟2026-12白皮书，日未知），Executive Summary、Architecture Overview、FDM、MMU、Virtual Pods、Conclusion：提出规模扩展域内独立扩展内存节点、UALink数据面和PCIe/Ethernet等控制面、单虚拟pod归属及静态大页隔离；KV-cache扩容是潜在应用，不是已部署/量产/性能实测。与现有e-8bff4427c697046b8f0d201b的1.0规格区别；精确URL未在registry匹配，candidate held（缺实际发布日期、商业采纳证据及完整语义/去重准入）；二手Marvell新闻对应main已核实e-1c1705d32c94bf85bdbec373，未打开原始财报，不重复提交。下次查联盟正式日刊/客户部署、采购或财报原文，完成独立查证；其他两项expectation留待后续。只访问单一来源样本，未枚举历史或完成整个market lane。",
+      "updated_at": "2026-12-28T18:04:21Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
