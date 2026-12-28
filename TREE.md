@@ -7,6 +7,7 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
+        - [FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径](nodes/e-279ee1d8ae8417a8466bf4b9.md) · 已核实
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
         - [Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token](nodes/e-343aa5d0d7e98e8c64c0837a.md) · 已核实
@@ -16,6 +17,7 @@
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持](nodes/e-23e371bbda7ab66114b3cd42.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
+        - [vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配](nodes/e-053c0d469e99d571747ac2fc.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
         - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
@@ -45,6 +47,7 @@
       - [智能攻击面与运行时主动防护](nodes/sec-runtime-defense.md) · 结构
         - [ATLAS-Scope 把智能体长期记忆与工具调用权限分离：未授权调用成功率压至平均 0.84%](nodes/e-6a72acb5c44da8692e9cf625.md) · 已核实
         - [Airia 把智能体身份与委托控制装进 AI 控制面：每次调用绑定已验证身份，交接数字签名](nodes/e-8bae84526f50f2966cf79e6d.md) · 已核实
+        - [Arctic Wolf 签署收购 RAD Security 的最终协议，AI 使用控制成为 Aurora 第四产品族](nodes/e-5969d90718702c7df9754d4a.md) · 已核实
         - [CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用](nodes/e-7c64d7d26390da4bff724495.md) · 已核实
         - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
@@ -73,6 +76,7 @@
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
           - [星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）](nodes/e-d9fd6d8f5ac14dd2851fe5d2.md) · 已核实
           - [硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略](nodes/e-157741701ab0bf5f9200b144.md) · 已核实
+        - [AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元](nodes/e-c1d60d9d061cf2ba20a538cb.md) · 已核实
         - [Lightmatter 把 Passage CPO 装进开放机架：204.8 Tbps 交换托盘与 102.4 Tbps 四加速器 XPU 托盘在 OCP 展出](nodes/e-91ad05a9298763223a9f9333.md) · 已核实
         - [Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成](nodes/e-962cbf119bca6d05f82e5942.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
