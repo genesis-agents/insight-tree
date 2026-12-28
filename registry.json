@@ -6086,6 +6086,66 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源项目提交记录（lmdeploy GitHub）",
+      "title": "lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持",
+      "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
+      "event_date": "2026-12-27",
+      "summary": "lmdeploy 提交新增昇腾平台上 GLM-5.3-Flash 的文本生成路径，支持 ModelSlim W8A8 量化格式，使该模型在国产 NPU 上进入可部署的量化推理栈。",
+      "event_key": "lmdeploy-ascend-glm53-flash-modelslim-w8a8-20261227",
+      "checked_date": "2026-12-28",
+      "parent": "ai-operator-compiler",
+      "source_key": "url:https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
+      "id": "e-23e371bbda7ab66114b3cd42",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "lmdeploy",
+        "GLM-5.3-Flash",
+        "ModelSlim",
+        "W8A8"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lmdeploy",
+            "mention": "lmdeploy",
+            "verification": "提交所在仓库为 InternLM/lmdeploy，lmdeploy 是该推理部署项目。",
+            "candidate": {
+              "name": "lmdeploy",
+              "type": "project",
+              "aliases": [
+                "lmdeploy"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为 lmdeploy 单项目新增模型支持路径，昇腾与 GLM 型号为平台与模型标识，未形成可独立锚定的规范实体方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 259,
+        "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
+      },
+      "path": "nodes/e-23e371bbda7ab66114b3cd42.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-03-19",
       "source_type": "云客户官方部署与合同披露",
       "parent": "ai-facility-energy",
@@ -6868,6 +6928,66 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "开源项目提交记录（FlashQLA GitHub）",
+      "title": "Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token",
+      "source_url": "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139",
+      "event_date": "2026-12-28",
+      "summary": "FlashQLA 提交在 PPU 后端引入 8-token 分块的 GVA 梯度归约（默认路径为 16），KKT 逆矩阵块直接从共享内存写入，优化注意力算子的数据搬运与归约路径。",
+      "event_key": "flashqla-ppu-gva-gradient-reduction-20261228",
+      "checked_date": "2026-12-28",
+      "parent": "ai-operator-compiler",
+      "source_key": "url:https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139",
+      "id": "e-343aa5d0d7e98e8c64c0837a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FlashQLA",
+        "GVA",
+        "PPU",
+        "KKT"
+      ],
+      "related": [
+        "ai-compute-memory"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "flashqla",
+            "mention": "FlashQLA",
+            "verification": "提交所在仓库为 QwenLM/FlashQLA，FlashQLA 是该高效注意力算子项目。",
+            "candidate": {
+              "name": "FlashQLA",
+              "type": "project",
+              "aliases": [
+                "FlashQLA"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为 FlashQLA 单项目后端优化提交，PPU 为目标硬件标识，未表达与另一规范实体之间可独立锚定的方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 259,
+        "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
+      },
+      "path": "nodes/e-343aa5d0d7e98e8c64c0837a.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -14428,6 +14548,102 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源项目提交记录（vLLM GitHub）",
+      "title": "vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储",
+      "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+      "event_date": "2026-12-28",
+      "summary": "vLLM 提交为 Mooncake Store 增加 SSD 编码器缓存卸载：开启 Mooncake 配置 enable_offload 后，跨编码器共享复用命中即可跳过视觉模型执行，要求 Mooncake 0.3.12 或更高版本。",
+      "event_key": "vllm-mooncake-ssd-encoder-cache-offload-20261228",
+      "checked_date": "2026-12-28",
+      "parent": "n-kv2",
+      "source_key": "url:https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+      "id": "e-b873343eed9733be921f40ca",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "vLLM",
+        "Mooncake",
+        "SSD",
+        "encoder cache"
+      ],
+      "related": [
+        "ai-operator-compiler",
+        "n-kvdn"
+      ],
+      "entities": [
+        "project-2bdf5932925584b9",
+        "project-ec8207a3dde607f7"
+      ],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "提交所在仓库为 vllm-project/vllm，vLLM 是该推理服务项目。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          },
+          {
+            "key": "mooncake",
+            "mention": "Mooncake",
+            "verification": "原文明确 SSD 卸载基于 Mooncake Store 且要求 Mooncake 0.3.12 或更高版本。",
+            "canonical_id": "project-2bdf5932925584b9"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "vllm",
+            "predicate": "uses",
+            "object": "mooncake",
+            "statement": "vLLM 使用 Mooncake Store 实现编码器缓存 SSD 卸载。",
+            "boundary": "限 enable_offload 配置与 Mooncake 0.3.12+ 版本。",
+            "verification": "2026-12-28 核对 commit 与早报验真记录。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "software",
+              "mode": "documented_operation",
+              "source_locator": "commit 说明中的 enable_offload 配置",
+              "predicate_reason": "原文明确 vLLM 依赖 Mooncake Store 作为缓存后端，属于确切采用关系，故用 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 259,
+        "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
+      },
+      "path": "nodes/e-b873343eed9733be921f40ca.md",
+      "resolved_entities": [
+        {
+          "id": "project-2bdf5932925584b9",
+          "name": "Mooncake",
+          "type": "project",
+          "matched_aliases": [
+            "Mooncake"
+          ]
+        },
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%",
       "checked_date": "2026-12-22",
       "source_type": "厂商官方技术博客",
@@ -18697,6 +18913,67 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "source_type": "预印本论文（arXiv）",
+      "title": "WiScientist 用研究契约与控制器约束无线通信 AI 科学家，40 项研究全部可追溯可复现",
+      "source_url": "https://arxiv.org/abs/2612.23943",
+      "event_date": "2026-12-15",
+      "summary": "arXiv 论文提出 WiScientist：现成大模型编码智能体配独立研究框架（研究契约加控制器），自主识别文献开放问题、开展研究并产出带代码、数值数据与验证记录的稿件；6 个 6G 主题完成 40 项研究，34 项获 Stanford Agentic Reviewer 推荐接受，全部结果可追溯且可复现。",
+      "event_key": "wiscientist-wireless-ai-scientist-arxiv-2612.23943-20261215",
+      "checked_date": "2026-12-28",
+      "parent": "w-discovery",
+      "source_key": "url:https://arxiv.org/abs/2612.23943",
+      "id": "e-f591b623e05518973ff86495",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "WiScientist",
+        "AI scientist",
+        "6G",
+        "wireless"
+      ],
+      "related": [
+        "n-discovery",
+        "wireless"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "wiscientist",
+            "mention": "WiScientist",
+            "verification": "论文提出的无线通信 AI 科学家系统，由编码智能体与研究框架组成。",
+            "candidate": {
+              "name": "WiScientist",
+              "type": "project",
+              "aliases": [
+                "WiScientist"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "论文为单一系统提出与自评对照，未表达与另一规范实体之间可独立锚定的方向性关系；评审工具仅为评估手段。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 259,
+        "base_sha": "d70b5c07dd15c69fcb306c74dc983f3d934edd04"
+      },
+      "path": "nodes/e-f591b623e05518973ff86495.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -26954,10 +27231,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 67,
+        "pending": 71,
         "closed": 43,
-        "entity_candidates": 55,
-        "relation_candidates": 56,
+        "entity_candidates": 58,
+        "relation_candidates": 57,
         "trend_candidates": 4
       },
       "items": [
@@ -27348,6 +27625,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-23e371bbda7ab66114b3cd42",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lmdeploy",
+              "mention": "lmdeploy",
+              "verification": "提交所在仓库为 InternLM/lmdeploy，lmdeploy 是该推理部署项目。",
+              "candidate": {
+                "name": "lmdeploy",
+                "type": "project",
+                "aliases": [
+                  "lmdeploy"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为 lmdeploy 单项目新增模型支持路径，昇腾与 GLM 型号为平台与模型标识，未形成可独立锚定的规范实体方向性关系。"
+        },
+        {
           "id": "e-2701672d804aadf91a348dae",
           "state": "pending",
           "entities": [],
@@ -27573,6 +27873,29 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-343aa5d0d7e98e8c64c0837a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "flashqla",
+              "mention": "FlashQLA",
+              "verification": "提交所在仓库为 QwenLM/FlashQLA，FlashQLA 是该高效注意力算子项目。",
+              "candidate": {
+                "name": "FlashQLA",
+                "type": "project",
+                "aliases": [
+                  "FlashQLA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为 FlashQLA 单项目后端优化提交，PPU 为目标硬件标识，未表达与另一规范实体之间可独立锚定的方向性关系。"
         },
         {
           "id": "e-362826c558e046ae7a7c5388",
@@ -28878,6 +29201,33 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-b873343eed9733be921f40ca",
+          "state": "pending",
+          "entities": [],
+          "relations": [
+            {
+              "subject": "vllm",
+              "predicate": "uses",
+              "object": "mooncake",
+              "statement": "vLLM 使用 Mooncake Store 实现编码器缓存 SSD 卸载。",
+              "boundary": "限 enable_offload 配置与 Mooncake 0.3.12+ 版本。",
+              "verification": "2026-12-28 核对 commit 与早报验真记录。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "software",
+                "mode": "documented_operation",
+                "source_locator": "commit 说明中的 enable_offload 配置",
+                "predicate_reason": "原文明确 vLLM 依赖 Mooncake Store 作为缓存后端，属于确切采用关系，故用 uses。"
+              },
+              "state": "ready",
+              "subject_id": "project-ec8207a3dde607f7",
+              "object_id": "project-2bdf5932925584b9"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-b91cdd64878bf7f0f5f8a5fe",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -29593,6 +29943,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-f591b623e05518973ff86495",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "wiscientist",
+              "mention": "WiScientist",
+              "verification": "论文提出的无线通信 AI 科学家系统，由编码智能体与研究框架组成。",
+              "candidate": {
+                "name": "WiScientist",
+                "type": "project",
+                "aliases": [
+                  "WiScientist"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "论文为单一系统提出与自评对照，未表达与另一规范实体之间可独立锚定的方向性关系；评审工具仅为评估手段。"
+        },
+        {
           "id": "e-f8a23a4c24b2069a2e5bdda8",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -29813,9 +30186,11 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
+        "e-23e371bbda7ab66114b3cd42",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
+        "e-343aa5d0d7e98e8c64c0837a",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
@@ -29823,7 +30198,8 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-f591b623e05518973ff86495"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -29876,13 +30252,161 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 133,
+      "verified_evidence": 137,
       "evidence_with_relations": 53,
       "entities_with_relations": 111,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
     "review_queue": [
+      {
+        "id": "n-kv2",
+        "title": "集群内共享与迁移",
+        "related_verified_events": 14,
+        "candidate_evidence": [
+          {
+            "id": "e-b873343eed9733be921f40ca",
+            "title": "vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储",
+            "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+            "source_type": "开源项目提交记录（vLLM GitHub）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-fcba3834e3508050619769a9",
+            "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+            "source_url": "https://arxiv.org/abs/2612.40458",
+            "source_type": "arXiv 预印本",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9a5685a750a3733ac422f1a5",
+            "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-82cf11057499e945d3a85823",
+            "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
+            "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+            "source_type": "开源项目官方发布说明",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-470ae3b79587f43bb8f101c5",
+            "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
+            "source_url": "https://arxiv.org/abs/2612.34363",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-36a73e7707ac3599d2a0e1fc",
+            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
+            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+            "source_type": "云厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-bb4d7efd13eaab2b6cf6b50d",
+            "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
+            "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
+            "source_type": "公司新闻稿（Business Wire 分发）",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c44bd06533fb5bacb728c4f1",
+            "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
+            "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-11-05",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-dynamo",
+            "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
+            "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
+            "source_type": "NVIDIA 官方版本说明",
+            "event_date": "2026-03-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-n-dynamo-disaggregation",
+            "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
+            "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
+            "source_type": "企业官方技术文档",
+            "event_date": null,
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
       {
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
@@ -30024,144 +30548,6 @@
             "source_url": "https://www.broadcom.com/company/news/product-releases/60456",
             "source_type": "厂商官方新闻稿",
             "event_date": "2022-08-16",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv2",
-        "title": "集群内共享与迁移",
-        "related_verified_events": 13,
-        "candidate_evidence": [
-          {
-            "id": "e-fcba3834e3508050619769a9",
-            "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
-            "source_url": "https://arxiv.org/abs/2612.40458",
-            "source_type": "arXiv 预印本",
-            "event_date": "2026-12-24",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e40d5f24784852c4c2cc85d4",
-            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
-            "source_url": "https://arxiv.org/abs/2612.39579",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-9a5685a750a3733ac422f1a5",
-            "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
-            "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
-            "source_type": "厂商官方技术博客",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962bd363a12fcfc2238487d9",
-            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
-            "source_url": "https://arxiv.org/abs/2612.38356v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-82cf11057499e945d3a85823",
-            "title": "SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍",
-            "source_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-            "source_type": "开源项目官方发布说明",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-470ae3b79587f43bb8f101c5",
-            "title": "Handoff 跨模型 KV 迁移：发送端投影、网络搬运与接收端重算联合调度（国际对比）",
-            "source_url": "https://arxiv.org/abs/2612.34363",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-36a73e7707ac3599d2a0e1fc",
-            "title": "AWS EFAv5 技术披露：面向分离推理的高消息率与可用区内异构资源池互联",
-            "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-            "source_type": "云厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-bb4d7efd13eaab2b6cf6b50d",
-            "title": "Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货",
-            "source_url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-11-17-hammerspace-unveils-the-data-system-for-the-ai-era",
-            "source_type": "公司新闻稿（Business Wire 分发）",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-c44bd06533fb5bacb728c4f1",
-            "title": "Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍",
-            "source_url": "https://www.supermicro.com/en/pressreleases/supermicro-launches-kv-cache-solution-ibm-and-nvidia",
-            "source_type": "公司新闻稿",
-            "event_date": "2026-11-05",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-dynamo",
-            "title": "NVIDIA Dynamo 1.0：分离式推理运行时走向正式发布",
-            "source_url": "https://docs.nvidia.com/dynamo/v1.4.2/reference/releases/v1-0-0",
-            "source_type": "NVIDIA 官方版本说明",
-            "event_date": "2026-03-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-n-dynamo-disaggregation",
-            "title": "NVIDIA Dynamo：分离推理与 NIXL KV 传输",
-            "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
-            "source_type": "企业官方技术文档",
-            "event_date": null,
             "reasons": [
               "parent"
             ]
@@ -32519,6 +32905,18 @@
           "parent": "o-cpo"
         },
         {
+          "id": "evt-7e864d301375e8037075a661b7313de3",
+          "event_key": "lmdeploy-ascend-glm53-flash-modelslim-w8a8-20261227",
+          "evidence_id": "e-23e371bbda7ab66114b3cd42",
+          "title": "lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持",
+          "event_date": "2026-12-27",
+          "date_precision": "day",
+          "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
+          "source_type": "开源项目提交记录（lmdeploy GitHub）",
+          "checked_date": "2026-12-28",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
           "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
           "evidence_id": "e-d779c48c530416b328988429",
@@ -33299,6 +33697,18 @@
           "parent": "ai-compute-memory"
         },
         {
+          "id": "evt-eb69127b10cdf47fedf9b13af19e4bde",
+          "event_key": "vllm-mooncake-ssd-encoder-cache-offload-20261228",
+          "evidence_id": "e-b873343eed9733be921f40ca",
+          "title": "vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17",
+          "source_type": "开源项目提交记录（vLLM GitHub）",
+          "checked_date": "2026-12-28",
+          "parent": "n-kv2"
+        },
+        {
           "id": "evt-ec1891b647818269c4d8de4dbfea3648",
           "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224",
           "evidence_id": "e-8b343e94deb09ffab4bc23eb",
@@ -33369,6 +33779,18 @@
           "source_type": "公司新闻稿",
           "checked_date": "2026-12-25",
           "parent": "sec-runtime-defense"
+        },
+        {
+          "id": "evt-f46885f9106c247885b9924ea33438ab",
+          "event_key": "flashqla-ppu-gva-gradient-reduction-20261228",
+          "evidence_id": "e-343aa5d0d7e98e8c64c0837a",
+          "title": "Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://github.com/QwenLM/FlashQLA/commit/2e1aab836de40e5917f7eda23926694970270139",
+          "source_type": "开源项目提交记录（FlashQLA GitHub）",
+          "checked_date": "2026-12-28",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-f4a4108a258232126377fc7c063e3be0",
@@ -33453,6 +33875,18 @@
           "source_type": "SEC 8-K 附件（新闻稿）",
           "checked_date": "2026-12-25",
           "parent": "w-arch"
+        },
+        {
+          "id": "evt-fe6ce3c17e5ed76f127a7636085150a5",
+          "event_key": "wiscientist-wireless-ai-scientist-arxiv-2612.23943-20261215",
+          "evidence_id": "e-f591b623e05518973ff86495",
+          "title": "WiScientist 用研究契约与控制器约束无线通信 AI 科学家，40 项研究全部可追溯可复现",
+          "event_date": "2026-12-15",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.23943",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-28",
+          "parent": "w-discovery"
         }
       ],
       "assertions": [
@@ -35523,6 +35957,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-1ae5648df629500a4b42e0e25a7f4c58",
+          "kind": "semantic_enrichment",
+          "target_id": "e-b873343eed9733be921f40ca",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -35550,6 +35992,14 @@
           "id": "task-28f4dfc3be0f902233614caf8392c99f",
           "kind": "semantic_enrichment",
           "target_id": "e-3fca8079600546da742aff41",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-2906ab8a78b43bf64bcd656c53bb9df6",
+          "kind": "semantic_enrichment",
+          "target_id": "e-23e371bbda7ab66114b3cd42",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -35622,6 +36072,14 @@
           "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
           "kind": "semantic_enrichment",
           "target_id": "e-fff172352e9764356a52954a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-5da7bcde4ef6c5f8424f343a58265a15",
+          "kind": "semantic_enrichment",
+          "target_id": "e-343aa5d0d7e98e8c64c0837a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -35862,6 +36320,14 @@
           "id": "task-d36088703ec6ad78aac17462e099c34b",
           "kind": "semantic_enrichment",
           "target_id": "e-6a72acb5c44da8692e9cf625",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-d7506c112786a129747fa8e5f2d635b8",
+          "kind": "semantic_enrichment",
+          "target_id": "e-f591b623e05518973ff86495",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36640,6 +37106,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-b873343eed9733be921f40ca",
             "e-fcba3834e3508050619769a9",
             "e-e40d5f24784852c4c2cc85d4",
             "e-9a5685a750a3733ac422f1a5",
@@ -36738,19 +37205,19 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 133,
+        "events": 137,
         "active_assertion_anchors": 86,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 76,
-        "tasks": 145,
+        "tasks": 149,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "df1e0814fc44f91443693b6bf0223752ced67b00c83ebe74a7f0ea9cc10a2e0b"
+      "snapshot": "27592cbcbd5898eeea0fbe09b1841d3379fffa584a166c7f77241272eb576939"
     }
   },
   "trends": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-28",
     "propositions": [
       {
         "id": "n-scaleup-eth",
@@ -36785,7 +37252,7 @@
           0,
           3
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -36822,7 +37289,7 @@
           0,
           3
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -36860,7 +37327,7 @@
           0,
           1
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -36897,7 +37364,7 @@
           0,
           1
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -36934,7 +37401,7 @@
           0,
           1
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -36974,7 +37441,7 @@
           0,
           4
         ],
-        "days_to_horizon": 370,
+        "days_to_horizon": 368,
         "verdict": null,
         "state": "追踪中"
       },
@@ -37013,7 +37480,7 @@
           0,
           1
         ],
-        "days_to_horizon": 736,
+        "days_to_horizon": 734,
         "verdict": null,
         "state": "追踪中"
       }
@@ -37295,11 +37762,124 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-prefill",
+        "title": "Prefill",
+        "signals": 8,
+        "publishers": 5,
+        "organizations": [
+          "org-0cd06ce83ffbb471",
+          "org-3df3aeffc010ed87",
+          "org-71f532cf0a4272bb",
+          "org-738e22f0acab814c",
+          "org-88a1a75812a05316",
+          "org-9fbf261b62c1d7c0",
+          "org-b3eee86d7071fe27",
+          "org-c47db7d91e32416a",
+          "org-cdfbd50464948366",
+          "org-nvidia"
+        ],
+        "first": "2026-03-12",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          1,
+          6
+        ],
+        "evidence_ids": [
+          "e-n-dynamo",
+          "e-n-layer",
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-470ae3b79587f43bb8f101c5",
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-962bd363a12fcfc2238487d9",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-fcba3834e3508050619769a9"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-airan",
+        "title": "AI-RAN",
+        "signals": 8,
+        "publishers": 7,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-96eebba49dbbf422",
+          "org-aacca8bcb37aefa0",
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          2,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-acde3a753a27125fd5da21cc",
+          "e-09dca9f505e9507929cb97cd",
+          "e-fff172352e9764356a52954a",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-592ec3119273aa43b72c1122",
+          "e-a4de66cea520476845100b4b",
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "signals": 9,
+        "publishers": 3,
+        "organizations": [
+          "org-nvidia"
+        ],
+        "first": "2026-12-07",
+        "last": "2026-12-28",
+        "quarters": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "evidence_ids": [
+          "e-21547162b31307a3991e1f4c",
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-d90644965dde0f44e3f77d25",
+          "e-fc8b2fc28c1b22ed593247f1",
+          "e-0a52ba949465d704a45a60b0",
+          "e-23e371bbda7ab66114b3cd42",
+          "e-343aa5d0d7e98e8c64c0837a"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "signals": 6,
-        "publishers": 3,
+        "signals": 7,
+        "publishers": 4,
         "organizations": [
           "org-0cd06ce83ffbb471",
           "org-3df3aeffc010ed87",
@@ -37312,12 +37892,12 @@
           "org-nvidia"
         ],
         "first": "2026-03-12",
-        "last": "2026-12-24",
+        "last": "2026-12-28",
         "quarters": [
           1,
           0,
           0,
-          5
+          6
         ],
         "evidence_ids": [
           "e-n-dynamo",
@@ -37325,7 +37905,8 @@
           "e-d5e8d0f5f53af1dfb8102226",
           "e-n-kv-llmd-tpu-20261222",
           "e-962bd363a12fcfc2238487d9",
-          "e-fcba3834e3508050619769a9"
+          "e-fcba3834e3508050619769a9",
+          "e-b873343eed9733be921f40ca"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37363,36 +37944,6 @@
           "e-d779c48c530416b328988429",
           "e-5abba90b18557cab50ea147f",
           "e-6900552ab1e1bb3e5d9df263"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "ai-operator-compiler",
-        "title": "AI 推理算子与编译优化",
-        "signals": 7,
-        "publishers": 3,
-        "organizations": [
-          "org-nvidia"
-        ],
-        "first": "2026-12-07",
-        "last": "2026-12-25",
-        "quarters": [
-          0,
-          0,
-          0,
-          7
-        ],
-        "evidence_ids": [
-          "e-21547162b31307a3991e1f4c",
-          "e-e69b0cf5471056e2980f6b7c",
-          "e-295b63f4e4db8e3dbd464b19",
-          "e-4f483ac1f20633d8ac54019e",
-          "e-d90644965dde0f44e3f77d25",
-          "e-fc8b2fc28c1b22ed593247f1",
-          "e-0a52ba949465d704a45a60b0"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38089,7 +38640,7 @@
       {
         "id": "n-kv2",
         "title": "集群内共享与迁移",
-        "signals": 6
+        "signals": 7
       },
       {
         "id": "n-kv3",
@@ -39344,7 +39895,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2025-04-08",
-        "age_days": 627,
+        "age_days": 629,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "watch": [
@@ -39366,7 +39917,7 @@
         "state": "单时点",
         "cadence": "标准周期",
         "last": "2025-04-08",
-        "age_days": 627,
+        "age_days": 629,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "UALink、NVLink、ESUN/SUE 规范或官方发布中的每通道速率。",
         "watch": [
@@ -39388,7 +39939,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-03-19",
-        "age_days": 282,
+        "age_days": 284,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "watch": [
@@ -39410,7 +39961,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-07-22",
-        "age_days": 157,
+        "age_days": 159,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "watch": [
@@ -39432,7 +39983,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-03",
-        "age_days": 23,
+        "age_days": 25,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "watch": [
@@ -39454,7 +40005,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-17",
-        "age_days": 9,
+        "age_days": 11,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "watch": [
@@ -39476,7 +40027,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-12-21",
-        "age_days": 5,
+        "age_days": 7,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "watch": [
@@ -39498,7 +40049,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-21",
-        "age_days": 5,
+        "age_days": 7,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "watch": [
@@ -39520,7 +40071,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 39,
+        "age_days": 41,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表中的 memory bandwidth TB/s。",
         "watch": [
@@ -39546,7 +40097,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 39,
+        "age_days": 41,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
         "watch": [
@@ -39572,7 +40123,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 39,
+        "age_days": 41,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
         "watch": [
@@ -39598,7 +40149,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 19,
+        "age_days": 21,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
         "watch": [
@@ -39620,7 +40171,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 19,
+        "age_days": 21,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
         "watch": [
@@ -39642,7 +40193,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 19,
+        "age_days": 21,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
         "watch": [
@@ -39664,7 +40215,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-12",
-        "age_days": 14,
+        "age_days": 16,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
         "watch": [
