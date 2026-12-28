@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "issue": 250,
+  "base_sha": "0c3cd11c858239c92a4f29ca08c0e576bb2dd09a",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-8bae84526f50f2966cf79e6d",
+      "event_key": "airia-agent-identity-delegation-controls-20261221",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-9fbf261b62c1d7c0"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-91ad05a9298763223a9f9333",
+      "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-d7ffd49f5b17128dce3445b5",
+          "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+          "score": 0.503,
+          "title_similarity": 0.403,
+          "shared_entities": [
+            "org-832e91e5a273d861",
+            "product-b0f77a86f9d918f3",
+            "tech-cpo"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lightmatter-qualcomm-passage-16lambda-20260311"
+        }
+      ],
+      "resolved_entities": [
+        "org-832e91e5a273d861",
+        "product-b0f77a86f9d918f3",
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "predicate-role/mode mismatch: use precise predicate or type_review"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-6da6d9419225b73afb83dc1f",
+      "event_key": "multi-ris-isac-coverage-ris-is-20261216",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-448afa0de3b15b69129e8bbe",
+          "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
+          "score": 0.479,
+          "title_similarity": 0.092,
+          "shared_entities": [
+            "tech-cd0ee6a201442c04"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ris-nonuniform-four-state-phase-quantization-28ghz-20261225"
+        }
+      ],
+      "resolved_entities": [
+        "tech-cd0ee6a201442c04",
+        "tech-isac"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 0,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-768f98b74c822dfe5f205aa9",
+      "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "predicate-role/mode mismatch: use precise predicate or type_review"
+    }
+  ]
+}
