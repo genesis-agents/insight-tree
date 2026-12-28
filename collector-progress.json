@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 20,
+    "requests": 29,
     "cap": 171,
-    "cursor": "amd.com"
+    "cursor": "arcticwolf.com"
   },
   "day": {
     "date": "2026-12-28",
@@ -386,6 +386,35 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arcticwolf.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -473,5 +502,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:35:52.898365Z"
+  "updated_at": "2026-12-28T22:36:40.971588Z"
 }
