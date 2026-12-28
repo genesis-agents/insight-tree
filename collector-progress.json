@@ -2,16 +2,18 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
-  "day": {
-    "date": "2026-12-27",
-    "targets": [
+  "lease": {
+    "owner": "gh-52400116186-1",
+    "slot": "16:00",
+    "started_at": "2026-12-28T22:34:10.926185Z",
+    "selected": [
       "3gpp.org",
       "abb.com",
       "acacia-inc.com",
       "accelink.com",
       "acm.org",
       "ai-ran.org",
+      "airia.com",
       "akamai.com",
       "aligneddc.com",
       "amd.com",
@@ -19,6 +21,72 @@
       "anl.gov",
       "anritsu.com",
       "anthropic.com",
+      "arcticwolf.com",
+      "arelion.com",
+      "arista.com",
+      "arm.com",
+      "artificialanalysis.ai",
+      "arxiv.org",
+      "ashrae.org",
+      "asplos-conference.org",
+      "ast-science.com",
+      "asteralabs.com",
+      "atis.org",
+      "att.com",
+      "aureon.com",
+      "aws.amazon.com",
+      "ayarlabs.com",
+      "azure.microsoft.com",
+      "bell.ca",
+      "berkeley.edu",
+      "broadcom.com",
+      "cablelabs.com",
+      "cadence.com",
+      "camus.energy",
+      "canada.ca",
+      "carrier.com",
+      "caterpillar.com",
+      "celestica.com",
+      "cerebras.ai",
+      "chipsandcheese.com",
+      "ciena.com",
+      "cisco.com",
+      "cloud.google.com",
+      "cloudflare.com",
+      "cogentco.com",
+      "cohere.com",
+      "coherent.com",
+      "colt.net",
+      "computeexpresslink.org",
+      "connect.geant.org",
+      "consoleconnect.com",
+      "coreweave.com",
+      "cornell.edu",
+      "corning.com",
+      "credosemi.com"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "3gpp.org"
+  },
+  "day": {
+    "date": "2026-12-28",
+    "targets": [
+      "3gpp.org",
+      "abb.com",
+      "acacia-inc.com",
+      "accelink.com",
+      "acm.org",
+      "ai-ran.org",
+      "airia.com",
+      "akamai.com",
+      "aligneddc.com",
+      "amd.com",
+      "amplitechgroup.com",
+      "anl.gov",
+      "anritsu.com",
+      "anthropic.com",
+      "arcticwolf.com",
       "arelion.com",
       "arista.com",
       "arm.com",
@@ -125,6 +193,7 @@
       "innolight.com",
       "inrs.ca",
       "intel.com",
+      "investors.ao-inc.com",
       "ised-isde.canada.ca",
       "isscc.org",
       "juniper.net",
@@ -134,6 +203,7 @@
       "lightcounting.com",
       "lightelligence.ai",
       "lightmatter.co",
+      "lightmatter.com",
       "lightpathfiber.com",
       "linaro.org",
       "linuxfoundation.org",
@@ -258,665 +328,11 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {
-      "3gpp.org": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "abb.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "acacia-inc.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "accelink.com": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "acm.org": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 3
-      },
-      "ai-ran.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "akamai.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "aligneddc.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "amd.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "amplitechgroup.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "anl.gov": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "anritsu.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "anthropic.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "arelion.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "arista.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "arm.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "artificialanalysis.ai": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "arxiv.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "ashrae.org": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "asplos-conference.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "ast-science.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "asteralabs.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "atis.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "att.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "aureon.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "aws.amazon.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ayarlabs.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "azure.microsoft.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "bell.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "berkeley.edu": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "broadcom.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cablelabs.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "cadence.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "camus.energy": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "canada.ca": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "carrier.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "caterpillar.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "celestica.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cerebras.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "chipsandcheese.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ciena.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "cisco.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cloud.google.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cloudflare.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cogentco.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cohere.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "coherent.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "colt.net": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "computeexpresslink.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "connect.geant.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "consoleconnect.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "coreweave.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cornell.edu": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "corning.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "credosemi.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "crowncastle.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "crusoe.ai": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cummins.com": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "cyrusone.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "d-matrix.ai": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "darpa.mil": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "databricks.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "deepspeed.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "dell.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "delloro.com": {
-        "status": "blocked",
-        "reason": "content HTTP 404",
-        "requests": 2
-      },
-      "deltaww.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "digitalocean.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "digitalrealty.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "dish.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "eaton.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "echostar.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "ecoc2026.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "eia.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "energy.gov": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "epoch.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "epri.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "equinix.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "ercot.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ericsson.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "etched.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "ethernetalliance.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "everstream.net": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "exfo.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "f5.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "fcc.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "fiberlight.com": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "fireworks.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "firstnet.gov": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "flexential.com": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "fortinet.com": {
-        "status": "blocked",
-        "reason": "robots disallow",
-        "requests": 2
-      },
-      "fujikura.co.jp": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "furukawa.co.jp": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "gatech.edu": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "gcore.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "gevernova.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "github.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "google.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "groq.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "gsma.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "gtt.net": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "hai.stanford.edu": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hamamatsu.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "hitachienergy.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "hotchips.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "hotwirecommunications.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hpca-conf.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "hpe.com": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "huawei.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "huggingface.co": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "feed"
-      },
-      "ibm.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "iea.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 2
-      },
-      "ieee.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 202",
-        "requests": 2
-      },
-      "ietf.org": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "illinois.edu": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      }
-    },
+    "attempts": {},
     "slots": [
-      "10:00",
       "16:00"
     ],
-    "reserved": 342
+    "reserved": 171
   },
   "rounds": [
     {
@@ -998,5 +414,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-27T22:31:06.306968Z"
+  "updated_at": "2026-12-28T22:34:10.926209Z"
 }
