@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 83,
+    "requests": 93,
     "cap": 171,
-    "cursor": "cloud.google.com"
+    "cursor": "colt.net"
   },
   "day": {
     "date": "2026-12-28",
@@ -584,6 +584,36 @@
       },
       "cloud.google.com": {
         "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "colt.net": {
+        "status": "unchanged",
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
@@ -2373,7 +2403,7 @@
       "route_url": "https://www.cloudflare.com/",
       "preferred_url": "https://www.cloudflare.com/",
       "route_kind": "page",
-      "digest": "e939ec7d8e3f33af9e47321bbbf383ac4e6aeb250d34753f5610f346cdd7e645",
+      "digest": "1fd9ef0bfec8f8385f68d41275a075b3e361ea6fcc4fe30d83a6f5fcf3f78b09",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2407,9 +2437,9 @@
       "preferred_url": "https://cogentco.com/en/",
       "route_url": "https://cogentco.com/en/",
       "route_kind": "page",
-      "digest": "63408d3d1b90e95a31abba50c616c37d89efc446f728a6b6dcbca67592a906ef",
+      "digest": "7fa490e3bac85d4a397371b3de3a937a8f3788823733d12d9e75514132d10045",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 17:31:23 GMT",
+      "modified": "Mon, 28 Dec 2026 22:41:47 GMT",
       "seen": [
         "9b593f8b13029dd0e5bfc4dc510ba11a0058bab8304db5ac87cf405470914e5d",
         "f0ca39c8130fec2b611512a0c79833df2f6e74a341b95e0c355018f56714e7d9",
@@ -2567,7 +2597,7 @@
       "route_url": "https://www.coherent.com/",
       "preferred_url": "https://www.coherent.com/",
       "route_kind": "page",
-      "digest": "ff56c136926651c0c310a0dd4c30d6e39bfe19c1791784c8e2b6c6db4cae836d",
+      "digest": "a4acb8ac8a077e3c113cede0c4955cf694156a6e202fecbc4ff6c2838b04a7e9",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2659,7 +2689,7 @@
       "route_kind": "page",
       "digest": "89f51d3d6537d26e7c3ae0c561633127ea76d81964d46a0111317dc8dddac6d0",
       "etag": null,
-      "modified": "Wed, 23 Dec 2026 10:36:05 GMT",
+      "modified": "Mon, 28 Dec 2026 10:45:13 GMT",
       "seen": [
         "1c36e9e56794f11101b1e1c0b11c9b27bc11e1b9c10ac7760ddacb8e28052e23",
         "f7378c39b46be96d6fe4f6ac9c53396aaa81a3bc1db00c611b56219169cb6aab",
@@ -8240,5 +8270,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:41:26.698271Z"
+  "updated_at": "2026-12-28T22:42:19.258640Z"
 }
