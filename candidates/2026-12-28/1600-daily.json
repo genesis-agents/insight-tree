@@ -1192,6 +1192,39 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "computeexpresslink.org",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "connect.geant.org",
+      "status": "blocked",
+      "reason": "robots HTTP 403",
+      "requests": 1
+    },
+    {
+      "domain": "consoleconnect.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "coreweave.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cornell.edu",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
     }
   ]
 }

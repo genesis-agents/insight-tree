@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 93,
+    "requests": 102,
     "cap": 171,
-    "cursor": "colt.net"
+    "cursor": "cornell.edu"
   },
   "day": {
     "date": "2026-12-28",
@@ -617,6 +617,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "consoleconnect.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -2810,7 +2838,7 @@
       "route_url": "https://coreweave.com/",
       "preferred_url": "https://coreweave.com/",
       "route_kind": "page",
-      "digest": "21426a83c7c7f278dd50591469fbf0a9a7cdc2dc46a0ba2489714d8158b6e3c5",
+      "digest": "2da4b2cfb486d5c7020587f60161b26f0a05647e637e9638783ad8dd9da3e969",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8270,5 +8298,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:42:19.258640Z"
+  "updated_at": "2026-12-28T22:43:12.234957Z"
 }
