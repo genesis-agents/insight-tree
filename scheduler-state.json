@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-28T10:00",
-    "owner": "scheduled-structure-20261228-1000",
-    "role": "structure",
-    "started_at": "2026-12-28T15:02:48Z",
-    "deadline": "2026-12-28T15:12:48Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables;synthesis:week-2026-12-27-main:reconcile-12-29"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -68,7 +59,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-28T15:02:48Z",
+  "updated_at": "2026-12-28T15:04:34Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -277,6 +268,19 @@
       "ended_at": "2026-12-28T12:02:41Z",
       "outcome": "budget",
       "note": "单个Cloudflare关系候选精审。实时main d70b5c07dd15c69fcb306c74dc983f3d934edd04，当前registry已核实133证据、231规范实体、86正式关系（76结构化契约、10历史precision_queue）；53证据与111实体有显式关系；research事件133、现行断言锚点86、历史9、145任务、0反馈回执/0结案。核定原叶与resolved_entities、源、方向、uses类型角色/模式、确定性ID及正式/替代重复检查，仍ready而未正式入库。不重复原证据/实体或Issue #137/#145及PR #144/#146。拟纯新增关系记录（候选而非事实发布）：{\"id\":\"r-02c7c2ab6763c176c4634f1a\",\"subject\":\"product-d15f2763e4640e7a\",\"predicate\":\"uses\",\"object\":\"tech-786b8dee6cdbe805\",\"evidence_ids\":[\"e-5de8a6bf156e00477e08eb74\"],\"checked_date\":\"2026-12-28\",\"statement\":\"据Cloudflare 2026-02-23公告，Cloudflare One SASE产品平台已把后量子密码技术集成为网络连接保护机制，此次披露将保护能力从2025年SWG/Zero Trust扩展至WAN IPsec与Cloudflare One Appliance场景。\",\"boundary\":\"仅为厂商披露的产品可用性与能力；不是独立密码实现/性能测评，不证明特定标准算法、客户部署或普遍安全效果；公告明确含前瞻性说明。\",\"verification\":\"独立打开原始公告HTTPS全文，核对2026-02-23日期、开头平台集成表述、WAN用例、可用性和前瞻声明；当前main已核实证据的resolved_entities同时含产品与技术端点，三元组ID经SHA-256复算且registry正式关系及superseded中无重复。\",\"claim_level\":\"source_documented\",\"semantics\":{\"subject_role\":\"product\",\"object_role\":\"technical_mechanism\",\"mode\":\"documented_operation\",\"source_locator\":{\"e-5de8a6bf156e00477e08eb74\":\"2026-02-23官方公告第85–86行（平台集成PQ encryption），第90–91行（2025 SWG/Zero Trust及2026 WAN IPsec/Appliance增量），第98行（声明已可用），第106–111行（能力与效果前瞻声明边界）\"},\"predicate_reason\":\"原文描述具体产品平台将PQC作为连接保护机制，并披露该平台能力已可用；不是软件运行于硬件、通用兼容性、研发参加、未落实计划，也无确切标准算法实现细节，因此uses准确限定为公告的产品能力。\"}}。writer-state于读取时lease=null，last_release合并commit等于当前main；仅核验，不抢锁。20预算内尚不足完成独立写锁CAS、最新base分支、全套测试/rebuild、受保护PR及核验，故未创建PR或写main。下正常可用槽重新核对main及writer、准备全量本地测试/生成派生文件的可计数执行路径，再按独立关系PR及CI门禁续做。其他游标保持；当前AGENTS.md自12-28要求market lane及expectation_checks至少3项，registry此队列15项，后续发现槽拆分处理，本槽不伪称完成，未作新检索或审计PR。collector台账仍冻结12-27的251域，仅两槽10:00/16:00共114个尝试（49访问样本、33未变、20 partial、12 blocked）、208独立HTTP、477元数据候选，137域未尝试（容量228至少23缺口）；lease=null/halted=false，尚无12-28冻结结果。无新域枚举，冻结365及0均保持partial。20请求含结案CAS与读回，今日20保守预留。"
+    },
+    {
+      "slot": "2026-12-28T10:00",
+      "owner": "scheduled-structure-20261228-1000",
+      "role": "structure",
+      "started_at": "2026-12-28T15:02:48Z",
+      "deadline": "2026-12-28T15:12:48Z",
+      "requests": 20,
+      "phase": "structure",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29",
+      "ended_at": "2026-12-28T15:04:34Z",
+      "outcome": "budget",
+      "note": "每周结构角色续核一个“资源与拓扑感知AI作业编排”候选（W53，延续W52而非复置）。实际main 23c1653daf616b92e24ea900b795fa05c4b8a326；读STRUCTURE.md v2、DISCOVERY.md及registry。221总节点、143核实证据、241规范实体、88正式关系（78结构化契约、10历史精审），55证据和113实体有显式关系；research 143事件/88现行/9历史断言锚点，145任务、0反馈回执/0结案。三个theme后代核实证据通信99、AI基础设施31、安全13。18技术分支全部至少1条后代已核实证据，1条低密度：ai-hbm-packaging、n-discovery、o-discovery、w-energy；2条ai-grid-workload-orchestration。候选核心是集群级物理连接发现→拓扑归一→资源放置，并非n-fabric的数据面互联、n-kvdn的推理状态分发、n-intel的设备智能/控制、ai-operator-compiler的芯片内部算存调度、ai-grid-workload-orchestration的电网与算力约束闭环。ai-compute-memory下ai-hbm-packaging是封装内带宽/容量，ai-facility-energy下ai-modular-power-cooling是机电设施。技术差异值得验证但现有domain归属不够明确，若新增domain至少3事件跨度7日且同批具体branch；不能强塞新分类。实际查询和打开源详见nvidia.com|0；现在只有1篇本轮实际打开NVIDIA技术原文及台账CNCF白皮书，日期/独立性不足，held，不造节点；下次核实CNCF 11/12与Kubeflow 11/06实际原文独立事件，确认归属与开放提案近邻、审计和缺口，再决定。结构新增theme/domain/branch=0/0/0，无Issue/PR/主干写入；不宣称已完成审计全路径。Cloudflare仍ready未发布，保留原独立游标（后续最新base复核）；OIF、Celestica、周期游标均保持，market与expectation检查后续发现槽拆分。独立采集本轮仍读到12-27冻结251域/114尝试（49访问样本、33未变、20partial、12blocked）、137域未尝试、208独立HTTP，未读到12-28冻结结果；无halt/lease，未触发。20请求含CAS与读回、今日40/80保守预留。"
     }
   ],
   "coverage": {
@@ -350,9 +354,16 @@
       "to": "2026-12-24",
       "note": "2026-12-27 industry/historical续核 Celestica候选 key=959c56266148075fa0569229a640ca74d36ceb7b1dda44fc3ec97f3973cd89f4；实际query=site:amd.com Helios rack scale Celestica DS6010 2026 UALoE networking scale up switch 72 GPUs AMD Advancing AI。实际打开AMD原始页：(1) https://newsroom.amd.com/news/amd-and-celestica-announce-collaboration-to-a/ （2026-03-16，联合公告），宣布Helios与Celestica合作，后者将研发/设计/制造上市所需scale-up交换机，基于OCP ORW、拟采用UALoE面向MI450；当时预计2026年底客户可用，属前瞻计划，非已交付验证。(2) https://www.amd.com/en/products/rackscale-solutions/helios.html （无明确发布日期，Key Rack Features/Scale Up Cartridges、Switch Tray、FAQ），AMD称4个UALoE scale-up cartridges连接最多72 MI455X或MI450X GPU，整机聚合scale-up带宽最高260 TB/s，交换托盘为多平面all-to-all；Helios是供OEM/ODM采用的参考设计而非AMD直接销售的产品。不得把整机聚合带宽与DS6010单机204.8 Tbps非阻塞交换容量直接比较；AMD两页均未确认该型号及其资格通过的具体日期、实际交付或第三方测试。与台账既有Celestica 2026-07-23技术披露及无日期DS6010规格核验形成合作方交叉印证、非独立测试；7月23日仅技术披露事件日。3月16日合作公告与7月23日技术披露须按最新DEDUP明确是否为独立新增事件，避免重复合作事件，后者可作为独立技术增量候选、前者支持背景。实时main 1f30bcf46c3817668d3242e1527ddbd3dc321d45 registry核查DS6010/Celestica/Helios直接匹配0；近邻e-33e145d5b538ea9f109a1d33为Tomahawk 6芯片量产事件，另有Tomahawk 5历史证据，未完成全部语义近邻及规范实体消歧。held，下一正常槽读取当前AGENT_API/DEDUP/schema/ontology_review与规范实体、核查writer及可信intake门禁，确认独立机制和事件后才提交。未提交Issue/PR；未穷举域/日期页，partial。",
       "updated_at": "2026-12-27T21:07:56Z"
+    },
+    "nvidia.com|0": {
+      "domain": "nvidia.com",
+      "window": 0,
+      "status": "partial",
+      "note": "2026-12-28 weekly structure open/industry交叉线索核查（本轮一次宽查询，非两条独立lane）：query=AI cluster GPU workload placement topology aware scheduling rack network locality gang scheduling cloud provider 2026 launch Kubernetes Slurm December November 2026 official；目标近90天持续性，实际打开唯一官方原始页 https://developer.nvidia.com/blog/topology-aware-workload-scheduling-with-nvidia-topograph/ （Topology-Aware Workload Scheduling with NVIDIA Topograph）。正文第34–50行、75–86、99–102、129–145、154–174及174–216：Topograph开源工具发现云API或本地网络拓扑，将其归一化，输出Kubernetes节点标签/Slurm配置/Slinky ConfigMap；可在受监测的集群变化时重新生成；KAI/Kueue利用标签作拓扑感知gang placement，区分required与preferred locality，非单纯设备网络拓扑。表1清楚标注上游main支持矩阵截至2026-09-16；这不是文章发布日期，打开结果未显示确切发布日，不虚构事件日，不纳入正式90天或365天覆盖，不称真实生产性能。当前main registry直接检索Topograph、Kueue、Kubeflow、KAI Scheduler及拓扑感知/gang scheduling无匹配节点或规范实体；尚未完成语义全量去重和开放提案检查。与已查CNCF白皮书机制相互参照但白皮书和本页确切事件日待核；且NVIDIA KAI项目有CNCF关联，需避免将同一上游生态重复计为独立事件。搜索结果出现CNCF 2026-11-12技术文 https://www.cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes/ 和Kubeflow Trainer v2.4 2026-11-06线索 https://blog.kubeflow.org/kubeflow-trainer-v2.4-release/ ，仅结果，未打开、不作事实。下轮按已知URL打开核实真实日期、事件、机构独立性及边界，与当前主干及全部开放结构提案比较。域名仅部分样本访问，非穷举，未发布discovery audit。",
+      "updated_at": "2026-12-28T15:04:34Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W52:topology-aware-resource-scheduling:held-2nd-source-and-comparables;synthesis:week-2026-12-27-main:reconcile-12-29",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-2024-01-30-held-outside365:find-current-IA-and-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
