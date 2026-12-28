@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "issue": 252,
+  "base_sha": "1f57473b5d0fb2dfa0824033253246334952d48d",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-91ad05a9298763223a9f9333",
+      "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-d7ffd49f5b17128dce3445b5",
+          "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s",
+          "score": 0.503,
+          "title_similarity": 0.403,
+          "shared_entities": [
+            "org-832e91e5a273d861",
+            "product-b0f77a86f9d918f3",
+            "tech-cpo"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lightmatter-qualcomm-passage-16lambda-20260311"
+        }
+      ],
+      "resolved_entities": [
+        "org-832e91e5a273d861",
+        "product-b0f77a86f9d918f3",
+        "tech-cpo"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-768f98b74c822dfe5f205aa9",
+      "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

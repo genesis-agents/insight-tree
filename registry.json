@@ -9907,6 +9907,106 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-12-12",
+      "source_url": "https://arxiv.org/html/2612.24263",
+      "title": "Bienenelfe-Mini 开放权重 MoE 技术报告：11.9B 总参数、0.65B 激活，预训练与中训练合计 12T tokens",
+      "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+      "source_type": "原始技术报告（arXiv，Aleph Alpha）",
+      "summary": "Aleph Alpha 发布 Bienenelfe-Mini 技术报告：英德双语 MoE Transformer，总参数 11.9B、每 token 激活 0.65B，Base 模型在预训练、中训练与长上下文扩展合计训练 12T tokens；全阶段检查点以 Apache 2.0 开源，含中间检查点。",
+      "parent": "ai-compute-memory",
+      "checked_date": "2026-12-27",
+      "source_key": "url:https://arxiv.org/html/2612.24263",
+      "id": "e-768f98b74c822dfe5f205aa9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Bienenelfe-Mini",
+        "Aleph Alpha",
+        "open-weight MoE",
+        "pretraining tokens"
+      ],
+      "related": [
+        "ai-infrastructure"
+      ],
+      "entities": [],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "开放权重模型训练数据量",
+          "value": "12T tokens",
+          "context": "Bienenelfe-Mini Base 预训练加中训练与长上下文扩展合计，厂商技术报告",
+          "as_of": "2026-12-12",
+          "basis": "论文自报",
+          "indicator": "open-model-train-tokens",
+          "number": 12,
+          "subject": "Bienenelfe-Mini Base 训练 tokens（万亿）"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "aleph",
+            "mention": "Aleph Alpha",
+            "verification": "报告署名 Aleph Alpha，为 Bienenelfe-Mini 的开发与发布机构。",
+            "candidate": {
+              "name": "Aleph Alpha",
+              "type": "organization",
+              "aliases": [
+                "Aleph Alpha Research"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "bienenelfe",
+            "mention": "Bienenelfe-Mini",
+            "verification": "报告标题与摘要明确 Bienenelfe-Mini 为开放权重 MoE 模型名称。",
+            "candidate": {
+              "name": "Bienenelfe-Mini",
+              "type": "product",
+              "aliases": [
+                "Bienenelfe Mini"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "aleph",
+            "predicate": "develops",
+            "object": "bienenelfe",
+            "statement": "Aleph Alpha 开发并以 Apache 2.0 开源 Bienenelfe-Mini 全阶段检查点。",
+            "boundary": "限技术报告所述发布范围。",
+            "verification": "2026-12-27 打开 arXiv 全文核对署名与开源表述。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "标题署名与摘要开源句",
+              "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 252,
+        "base_sha": "1f57473b5d0fb2dfa0824033253246334952d48d"
+      },
+      "path": "nodes/e-768f98b74c822dfe5f205aa9.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_key": "nvidia-hgx-b300-reference-architecture-specs-20261117",
       "title": "NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s",
       "checked_date": "2026-12-26",
@@ -12036,6 +12136,157 @@
           "type": "technology",
           "matched_aliases": [
             "NPO"
+          ]
+        },
+        {
+          "id": "tech-cpo",
+          "name": "Co-Packaged Optics (CPO)",
+          "type": "concept",
+          "matched_aliases": [
+            "CPO"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-10-12",
+      "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+      "title": "Lightmatter 把 Passage CPO 装进开放机架：204.8 Tbps 交换托盘与 102.4 Tbps 四加速器 XPU 托盘在 OCP 展出",
+      "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+      "source_type": "厂商官方新闻稿（Lightmatter）",
+      "summary": "Lightmatter 在 2026 OCP Global Summit 展出两套基于 ORv3 与 MHS 的系统：与 Flex 合作的 1RU 204.8 Tbps CPO 交换托盘（生产验证系统，八个 Passage CPO BiDi 引擎配 Guide DR 激光模块、液冷），以及独立的 2U 102.4 Tbps CPO XPU 托盘（四颗加速器 ASIC 与两颗 CPU、四组 BiDi Passage 引擎盲插互联、无铜连接）。",
+      "parent": "o-device",
+      "checked_date": "2026-12-27",
+      "source_key": "url:https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners?asPDF=1",
+      "id": "e-91ad05a9298763223a9f9333",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lightmatter",
+        "Passage CPO",
+        "Guide DR",
+        "vClick",
+        "ORv3",
+        "OCP"
+      ],
+      "related": [
+        "n-fabric",
+        "optical"
+      ],
+      "entities": [
+        "org-832e91e5a273d861",
+        "product-b0f77a86f9d918f3",
+        "tech-cpo"
+      ],
+      "updated_at": "2026-12-27",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "CPO 交换托盘带宽",
+          "value": "204.8 Tbps",
+          "context": "1RU 生产验证系统，八个 Passage BiDi 引擎，厂商公告"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lightmatter",
+            "mention": "Lightmatter",
+            "verification": "原文明确 Lightmatter 是 Passage CPO 与 Guide DR 的提供方及两套托盘的发布方。",
+            "canonical_id": "org-832e91e5a273d861"
+          },
+          {
+            "key": "flex",
+            "mention": "Flex",
+            "verification": "原文明确 Flex 与 Lightmatter 合作开发 CPO 交换托盘作为生产验证平台。",
+            "candidate": {
+              "name": "Flex",
+              "type": "organization",
+              "aliases": [
+                "Flex Ltd."
+              ],
+              "distinct_from": {
+                "org-flexcompute": "Flex 是制造业合作方，与仿真软件公司 Flexcompute 为不同机构",
+                "tech-81c58db33aea9350": "Flex 是机构名，与 NVIDIA DSX Flex 技术名不同"
+              }
+            }
+          },
+          {
+            "key": "vclick",
+            "mention": "vClick",
+            "verification": "原文明确 vClick 是 Lightmatter 与 SENKO 合作的可拆卸光纤连接器方案。",
+            "candidate": {
+              "name": "vClick Optics",
+              "type": "product",
+              "aliases": [
+                "vClick"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "passage",
+            "mention": "Passage",
+            "verification": "原文明确 Passage 是 Lightmatter 的 CPO 光子引擎，装入两套托盘。",
+            "canonical_id": "product-b0f77a86f9d918f3"
+          },
+          {
+            "key": "cpo",
+            "mention": "CPO",
+            "verification": "原文明确 CPO 为 co-packaged optics，共封装光学引擎与交换/XPU 托盘集成。",
+            "canonical_id": "tech-cpo"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "flex",
+            "predicate": "participates_in_development",
+            "object": "vclick",
+            "statement": "Flex 参与的交换托盘系统集成了 vClick 光学连接。",
+            "boundary": "限 OCP 展出的生产验证系统。",
+            "verification": "2026-12-27 打开官方新闻稿核对 Flex 合作与 vClick 集成表述。",
+            "semantics": {
+              "subject_role": "research_contributor",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "导语与 vClick 段落",
+              "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明其独占开发 vClick，故用 participates_in_development。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-d7ffd49f5b17128dce3445b5"
+        ],
+        "rationale": "近邻为 2026-03-11 Lightmatter/Qualcomm 16 波长 CPO 光引擎样片单纤 1.6 Tb/s；本次为 2026-10-12 OCP 展出的 204.8 Tbps 交换托盘与 102.4 Tbps XPU 托盘系统级集成，主体产品、机制层级、事件时间与原始来源均不同，属独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 252,
+        "base_sha": "1f57473b5d0fb2dfa0824033253246334952d48d"
+      },
+      "path": "nodes/e-91ad05a9298763223a9f9333.md",
+      "resolved_entities": [
+        {
+          "id": "org-832e91e5a273d861",
+          "name": "Lightmatter",
+          "type": "organization",
+          "matched_aliases": [
+            "Lightmatter"
+          ]
+        },
+        {
+          "id": "product-b0f77a86f9d918f3",
+          "name": "Lightmatter Passage",
+          "type": "product",
+          "matched_aliases": [
+            "Lightmatter Passage",
+            "Passage"
           ]
         },
         {
@@ -26319,10 +26570,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 71,
         "closed": 39,
-        "entity_candidates": 60,
-        "relation_candidates": 58,
+        "entity_candidates": 64,
+        "relation_candidates": 60,
         "trend_candidates": 4
       },
       "items": [
@@ -27515,6 +27766,62 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-768f98b74c822dfe5f205aa9",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "aleph",
+              "mention": "Aleph Alpha",
+              "verification": "报告署名 Aleph Alpha，为 Bienenelfe-Mini 的开发与发布机构。",
+              "candidate": {
+                "name": "Aleph Alpha",
+                "type": "organization",
+                "aliases": [
+                  "Aleph Alpha Research"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "bienenelfe",
+              "mention": "Bienenelfe-Mini",
+              "verification": "报告标题与摘要明确 Bienenelfe-Mini 为开放权重 MoE 模型名称。",
+              "candidate": {
+                "name": "Bienenelfe-Mini",
+                "type": "product",
+                "aliases": [
+                  "Bienenelfe Mini"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "aleph",
+              "predicate": "develops",
+              "object": "bienenelfe",
+              "statement": "Aleph Alpha 开发并以 Apache 2.0 开源 Bienenelfe-Mini 全阶段检查点。",
+              "boundary": "限技术报告所述发布范围。",
+              "verification": "2026-12-27 打开 arXiv 全文核对署名与开源表述。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "标题署名与摘要开源句",
+                "predicate_reason": "原文明确 Aleph Alpha 是该模型的开发与发布方，属于确切开发关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-7855168a55f1f21911d4e73f",
           "state": "closed",
           "entities": [],
@@ -27900,6 +28207,65 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文只说明 Lumentum 获得 NPO/CPO 订单与采购承诺，未说明其研发或实现具体 CPO/NPO 机制，也未点名客户，无法建立有原文依据的方向性关系。"
+        },
+        {
+          "id": "e-91ad05a9298763223a9f9333",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "flex",
+              "mention": "Flex",
+              "verification": "原文明确 Flex 与 Lightmatter 合作开发 CPO 交换托盘作为生产验证平台。",
+              "candidate": {
+                "name": "Flex",
+                "type": "organization",
+                "aliases": [
+                  "Flex Ltd."
+                ],
+                "distinct_from": {
+                  "org-flexcompute": "Flex 是制造业合作方，与仿真软件公司 Flexcompute 为不同机构",
+                  "tech-81c58db33aea9350": "Flex 是机构名，与 NVIDIA DSX Flex 技术名不同"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "vclick",
+              "mention": "vClick",
+              "verification": "原文明确 vClick 是 Lightmatter 与 SENKO 合作的可拆卸光纤连接器方案。",
+              "candidate": {
+                "name": "vClick Optics",
+                "type": "product",
+                "aliases": [
+                  "vClick"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "flex",
+              "predicate": "participates_in_development",
+              "object": "vclick",
+              "statement": "Flex 参与的交换托盘系统集成了 vClick 光学连接。",
+              "boundary": "限 OCP 展出的生产验证系统。",
+              "verification": "2026-12-27 打开官方新闻稿核对 Flex 合作与 vClick 集成表述。",
+              "semantics": {
+                "subject_role": "research_contributor",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "导语与 vClick 段落",
+                "predicate_reason": "原文只证明 Flex 参与托盘开发与集成，不证明其独占开发 vClick，故用 participates_in_development。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-92a6ddbcc22c931af906b426",
@@ -29278,6 +29644,7 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
+        "e-768f98b74c822dfe5f205aa9",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
@@ -29337,7 +29704,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 131,
+      "verified_evidence": 133,
       "evidence_with_relations": 48,
       "entities_with_relations": 103,
       "trends_with_related_evidence_pending_review": 35,
@@ -31752,6 +32119,18 @@
           "parent": "ai-operator-compiler"
         },
         {
+          "id": "evt-52fda1f31de71839cf718fb0f6513e39",
+          "event_key": "lightmatter-open-rack-cpo-switch-xpu-tray-20261012",
+          "evidence_id": "e-91ad05a9298763223a9f9333",
+          "title": "Lightmatter 把 Passage CPO 装进开放机架：204.8 Tbps 交换托盘与 102.4 Tbps 四加速器 XPU 托盘在 OCP 展出",
+          "event_date": "2026-10-12",
+          "date_precision": "day",
+          "source_url": "https://lightmatter.com/press-release/lightmatter-delivers-open-rack-cpo-switch-and-xpu-scale-up-server-through-independent-collaborations-with-flex-and-other-industry-partners/?asPDF=1",
+          "source_type": "厂商官方新闻稿（Lightmatter）",
+          "checked_date": "2026-12-27",
+          "parent": "o-device"
+        },
+        {
           "id": "evt-542306965604e7709b89f67304d73d3c",
           "event_key": "ieee-802.3dj-2026-standard-approved-20261209",
           "evidence_id": "e-9435a4fd45d1b8afd6a14acf",
@@ -32218,6 +32597,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "w-spectrum"
+        },
+        {
+          "id": "evt-a69d3d228daab6218a8a39f08acab4c1",
+          "event_key": "bienenelfe-mini-open-weight-moe-12t-tokens-20261212",
+          "evidence_id": "e-768f98b74c822dfe5f205aa9",
+          "title": "Bienenelfe-Mini 开放权重 MoE 技术报告：11.9B 总参数、0.65B 激活，预训练与中训练合计 12T tokens",
+          "event_date": "2026-12-12",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/html/2612.24263",
+          "source_type": "原始技术报告（arXiv，Aleph Alpha）",
+          "checked_date": "2026-12-27",
+          "parent": "ai-compute-memory"
         },
         {
           "id": "evt-a7f09f7b93011d86ee537b1932e9b658",
@@ -35124,6 +35515,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-a80b71590b476e685997043f227120d3",
+          "kind": "semantic_enrichment",
+          "target_id": "e-768f98b74c822dfe5f205aa9",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -35207,6 +35606,14 @@
           "id": "task-cf36b36694e3f856737dc313e2a8a02a",
           "kind": "semantic_enrichment",
           "target_id": "e-5de8a6bf156e00477e08eb74",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-d007f378b00540d98589f6f91bb965d1",
+          "kind": "semantic_enrichment",
+          "target_id": "e-91ad05a9298763223a9f9333",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -36091,15 +36498,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 131,
+        "events": 133,
         "active_assertion_anchors": 81,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 71,
-        "tasks": 147,
+        "tasks": 149,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "09a2fe1e8ba71e3d3badc6d80d1a4280fe002bd01f68de0299b16d49d7a80bd4"
+      "snapshot": "431abb9c2952f0a3dab21177b04571846db74a4aa80a98010cdb50035a06c54c"
     }
   },
   "trends": {
@@ -36821,6 +37228,41 @@
       },
       {
         "kind": "entity",
+        "id": "tech-cpo",
+        "title": "Co-Packaged Optics (CPO)",
+        "signals": 6,
+        "publishers": 6,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-e972546000b214f3",
+          "org-jpt",
+          "org-nvidia",
+          "org-senko"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-22",
+        "quarters": [
+          1,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-91ad05a9298763223a9f9333",
+          "e-915c151227d89adedf0d9a9b",
+          "e-o-cpo-senko-jpt-20261221",
+          "e-e854e30e4ae76d51d9ef653b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-523964194daadaf3",
         "title": "Direct-to-device satellite connectivity",
         "signals": 5,
@@ -36845,40 +37287,6 @@
           "e-a8efab6ffd25211bf6079aee",
           "e-dc29a268c7324ee8939eabde",
           "e-8978553a8ccbe4bd38c91713"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-cpo",
-        "title": "Co-Packaged Optics (CPO)",
-        "signals": 5,
-        "publishers": 5,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-e972546000b214f3",
-          "org-jpt",
-          "org-nvidia",
-          "org-senko"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-22",
-        "quarters": [
-          1,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-915c151227d89adedf0d9a9b",
-          "e-o-cpo-senko-jpt-20261221",
-          "e-e854e30e4ae76d51d9ef653b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -37087,6 +37495,35 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "o-device",
+        "title": "光器件与集成光子",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-6fb6377695c740ad",
+          "org-832e91e5a273d861",
+          "org-b9a87b6de6ee1b7f",
+          "org-f1990afe0ecb10c7"
+        ],
+        "first": "2026-10-12",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-91ad05a9298763223a9f9333",
+          "e-962cbf119bca6d05f82e5942",
+          "e-07813a07f4ab38de7d0e085d"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -38359,14 +38796,26 @@
         ],
         "cadence": "发布",
         "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "open-model-train-tokens",
+            "evidence_id": "e-768f98b74c822dfe5f205aa9",
+            "metric_label": "开放权重模型训练数据量",
+            "value": 12,
+            "subject": "Bienenelfe-Mini Base 训练 tokens（万亿）",
+            "basis": "论文自报",
+            "date": "2026-12-12",
+            "file": "leaf",
+            "context": "Bienenelfe-Mini Base 预训练加中训练与长上下文扩展合计，厂商技术报告"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-12",
+          "last": "2026-12-12",
+          "state": "单时点"
         }
       },
       {
@@ -38573,28 +39022,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "open-model-train-tokens",
-        "name": "开放权重模型预训练数据量",
-        "state": "未覆盖",
-        "cadence": "发布",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
-        "watch": [
-          {
-            "name": "arXiv",
-            "url": "https://arxiv.org/"
-          },
-          {
-            "name": "Hugging Face 模型库",
-            "url": "https://huggingface.co/models"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "accelerator-shipments",
         "name": "AI 加速器出货量",
         "state": "未覆盖",
@@ -38773,6 +39200,28 @@
           {
             "name": "T-Mobile 新闻",
             "url": "https://www.t-mobile.com/news"
+          }
+        ],
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "open-model-train-tokens",
+        "name": "开放权重模型预训练数据量",
+        "state": "单时点",
+        "cadence": "发布",
+        "last": "2026-12-12",
+        "age_days": 14,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
+        "watch": [
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/"
+          },
+          {
+            "name": "Hugging Face 模型库",
+            "url": "https://huggingface.co/models"
           }
         ],
         "last_checked": null,
