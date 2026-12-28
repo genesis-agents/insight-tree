@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "3gpp.org"
+    "cursor": "acm.org"
   },
   "day": {
     "date": "2026-12-28",
@@ -328,7 +328,36 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "3gpp.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "acacia-inc.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "accelink.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      }
+    },
     "slots": [
       "16:00"
     ],
@@ -339,9 +368,9 @@
       "route_url": "https://www.3gpp.org/",
       "preferred_url": "https://www.3gpp.org/",
       "route_kind": "page",
-      "digest": "d93678f57a8a79e72eea40a34b2eff18b811c3d21d4acfc7fc2f7edc0166201c",
+      "digest": "1ba95e1c209fc824e6f5c37e09e5a8f6aacd055b26249a03cc8a2610f53dcdd0",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 17:24:14 GMT",
+      "modified": "Mon, 28 Dec 2026 22:34:19 GMT",
       "seen": [
         "40133b8c44eeec4f2df47848bc2b81095c6d0f3c6bd0435b450c62531d73c166",
         "146f9ade822b5fbd1e3db5016d4dfefd9f02a2054bf46545d6ac2e25cf7d0dac",
@@ -429,9 +458,9 @@
       "preferred_url": "https://www.abb.com/global/en",
       "route_url": "https://www.abb.com/global/en",
       "route_kind": "page",
-      "digest": "fef18d7bcfb793702f504138ae54cebfb5aa46d768e1b49665269e728a421a16",
-      "etag": "\"5dd7-66397bc4ac9e7-gzip\"",
-      "modified": "Sun, 27 Dec 2026 06:33:30 GMT",
+      "digest": "fc1fab53e1388f7967e025432a1a29788a02bc8e686f66f48f81dc33322d151c",
+      "etag": "\"5dd7-663b73064285e-gzip\"",
+      "modified": "Mon, 28 Dec 2026 20:05:02 GMT",
       "seen": []
     },
     "acacia-inc.com": {
@@ -7854,5 +7883,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:34:10.926209Z"
+  "updated_at": "2026-12-28T22:35:00.597276Z"
 }
