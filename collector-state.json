@@ -65,9 +65,9 @@
       "corning.com",
       "credosemi.com"
     ],
-    "requests": 56,
+    "requests": 64,
     "cap": 171,
-    "cursor": "azure.microsoft.com"
+    "cursor": "cadence.com"
   },
   "day": {
     "date": "2026-12-28",
@@ -500,6 +500,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "broadcom.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "cadence.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
       }
     },
     "slots": [
@@ -1724,7 +1752,7 @@
       "route_url": "https://www.bell.ca/",
       "preferred_url": "https://www.bell.ca/",
       "route_kind": "page",
-      "digest": "39725b762de059d4aaf9307dcff0ec54fc5842b44a64044163b09c0991f7f0d6",
+      "digest": "dbeaf81dc826523c5e119a920120fde563d3b3e9e1a5ab640806123277a79ece",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8153,5 +8181,5 @@
       "queue_path": "candidates/2026-12-27/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-28T22:39:05.749327Z"
+  "updated_at": "2026-12-28T22:39:47.736768Z"
 }
