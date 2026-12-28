@@ -19,6 +19,7 @@
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
+      - [Bienenelfe-Mini 开放权重 MoE 技术报告：11.9B 总参数、0.65B 激活，预训练与中训练合计 12T tokens](nodes/e-768f98b74c822dfe5f205aa9.md) · 已核实
       - [Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s](nodes/e-d541cd30592eaed7e483cabd.md) · 已核实
       - [NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%](nodes/e-d5b9e54d3c9425e663c0f9de.md) · 已核实
       - [NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%](nodes/e-67257e4a91868503f4bf3e45.md) · 已核实
@@ -70,6 +71,7 @@
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
           - [星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）](nodes/e-d9fd6d8f5ac14dd2851fe5d2.md) · 已核实
           - [硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略](nodes/e-157741701ab0bf5f9200b144.md) · 已核实
+        - [Lightmatter 把 Passage CPO 装进开放机架：204.8 Tbps 交换托盘与 102.4 Tbps 四加速器 XPU 托盘在 OCP 展出](nodes/e-91ad05a9298763223a9f9333.md) · 已核实
         - [Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成](nodes/e-962cbf119bca6d05f82e5942.md) · 已核实
         - [Sivers 获 100 mW InP DFB 激光器订单：瞄准 800G 与 1.6T 可插拔光模块](nodes/e-07813a07f4ab38de7d0e085d.md) · 已核实
       - [光网络与光交换](nodes/o-switch.md) · 结构
