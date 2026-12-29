@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 55,
+    "requests": 64,
     "cap": 171,
-    "cursor": "ayarlabs.com"
+    "cursor": "cablelabs.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -503,6 +503,35 @@
         "status": "blocked",
         "reason": "robots HTTP 202",
         "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -603,5 +632,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T18:58:42.907473Z"
+  "updated_at": "2026-12-29T18:59:30.412497Z"
 }

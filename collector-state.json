@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 55,
+    "requests": 64,
     "cap": 171,
-    "cursor": "ayarlabs.com"
+    "cursor": "cablelabs.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -502,6 +502,35 @@
       "ayarlabs.com": {
         "status": "blocked",
         "reason": "robots HTTP 202",
+        "requests": 1
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
         "requests": 1
       }
     },
@@ -1639,7 +1668,7 @@
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "c174de428c8168353cb177d2f2ff30a8e56c8f20aeed9499a73e7bc65599ee62",
+      "digest": "9a6b2bec8a3d748b73c9c954b379c4fac35c872a6dd71552d1d53b51c4e998f7",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1729,7 +1758,7 @@
       "route_url": "https://www.bell.ca/",
       "preferred_url": "https://www.bell.ca/",
       "route_kind": "page",
-      "digest": "dbeaf81dc826523c5e119a920120fde563d3b3e9e1a5ab640806123277a79ece",
+      "digest": "6e779e16116469ed63181b8194047cf883eb0719fdf24dbef5510d73373aefec",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1829,9 +1858,9 @@
       "route_url": "https://www.broadcom.com/",
       "preferred_url": "https://www.broadcom.com/",
       "route_kind": "page",
-      "digest": "7c3b9001a38ac935aeb036f36784261f8fa49bc574445aff15d7ed0d870e1183",
+      "digest": "4b97561dbacb448336849539a57737fb1ca055f04ccfa376e9f7480428c49642",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 17:38:44 GMT",
+      "modified": "Mon, 28 Dec 2026 18:13:43 GMT",
       "seen": []
     },
     "cablelabs.com": {},
@@ -8172,5 +8201,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T18:58:42.907473Z"
+  "updated_at": "2026-12-29T18:59:30.412497Z"
 }
