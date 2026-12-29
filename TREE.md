@@ -160,6 +160,7 @@
             - [T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动](nodes/e-dbaf909ea5fcbad7450a9d72.md) · 已核实
             - [Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍](nodes/e-592ec3119273aa43b72c1122.md) · 已核实
           - [AI-RAN Alliance：三类发展方向](nodes/e-w-air-alliance.md) · 已核实
+          - [Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%](nodes/e-a9a6713cd732cce12f852ab2.md) · 已核实
           - [Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构](nodes/e-a4de66cea520476845100b4b.md) · 已核实
           - [O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2](nodes/e-09dca9f505e9507929cb97cd.md) · 已核实
           - [SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验](nodes/e-w-air.md) · 已核实

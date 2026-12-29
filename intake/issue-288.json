@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "issue": 288,
+  "base_sha": "892f38c5981d93d621025fab00cb0681067869c6",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-a9a6713cd732cce12f852ab2",
+      "event_key": "ericsson-orange-spain-ai-ran-scheduler-20261203",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-a4de66cea520476845100b4b",
+          "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+          "score": 0.608,
+          "title_similarity": 0.364,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ericsson-ai-ran-live-60000-sites-20261211"
+        },
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.4,
+          "title_similarity": 0.297,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        },
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.387,
+          "title_similarity": 0.14,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        },
+        {
+          "id": "e-dbaf909ea5fcbad7450a9d72",
+          "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+          "score": 0.385,
+          "title_similarity": 0.121,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203"
+        },
+        {
+          "id": "e-w-air",
+          "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+          "score": 0.355,
+          "title_similarity": 0.18,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "softbank-nvidia-aitras-outdoor-20251029"
+        }
+      ],
+      "resolved_entities": [
+        "org-ericsson",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
