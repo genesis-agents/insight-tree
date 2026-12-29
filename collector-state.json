@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 38,
+    "requests": 47,
     "cap": 171,
-    "cursor": "arxiv.org"
+    "cursor": "atis.org"
   },
   "day": {
     "date": "2026-12-29",
@@ -447,6 +447,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "ashrae.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "asplos-conference.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 415",
+        "requests": 1
+      },
+      "ast-science.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "asteralabs.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "atis.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -1318,8 +1346,8 @@
       "preferred_url": "https://atis.org/feed/",
       "route_kind": "feed",
       "digest": "663cc045f973e57b3944511a1e9b115a588345699fafd568b352a6c09d7ecc9c",
-      "etag": "\"6dee6df9e3e76b1606ef5926850e6a99\"",
-      "modified": "Thu, 17 Dec 2026 02:05:54 GMT",
+      "etag": "\"dd78dd1a41b4b97ba847c8ebea7dd1dd\"",
+      "modified": "Tue, 29 Dec 2026 13:44:36 GMT",
       "seen": [
         "1424f66510e077a87ae138b13579c5bf4b7bf0af9f0ffdba20aabb7f9c69cc1f",
         "0c018d19eb0b1bea06c9decf9e8473aa8e3e642a7b1958ff920e836919137e22",
@@ -8115,5 +8143,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T18:57:12.332064Z"
+  "updated_at": "2026-12-29T18:58:00.280524Z"
 }

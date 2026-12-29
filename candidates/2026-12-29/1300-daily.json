@@ -156,6 +156,39 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 1
+    },
+    {
+      "domain": "ashrae.org",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "asplos-conference.org",
+      "status": "blocked",
+      "reason": "robots HTTP 415",
+      "requests": 1
+    },
+    {
+      "domain": "ast-science.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "asteralabs.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "atis.org",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }
