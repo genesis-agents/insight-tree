@@ -55,6 +55,7 @@
         - [CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用](nodes/e-7c64d7d26390da4bff724495.md) · 已核实
         - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
         - [Google DeepMind 为 Gemini 增加密码分析专用防护](nodes/e-8b508ad6297b88319f6ee614.md) · 已核实
+        - [Palo Alto Networks 拟收购 Terra Security，将智能体进攻性安全并入 Cortex 与 Unit 42](nodes/e-158405ae5c7b65e1a5a7f1ca.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实

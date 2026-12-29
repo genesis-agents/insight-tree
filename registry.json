@@ -5722,6 +5722,92 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "event_date": "2026-12-23",
+      "checked_date": "2026-12-29",
+      "summary": "Palo Alto Networks 宣布拟收购智能体进攻性安全厂商 Terra Security，交易完成后 Terra 将原生集成 Cortex 平台，并已可通过 Unit 42 Continuous Frontier AI Defense 使用。",
+      "source_type": "厂商官方新闻稿（PR Newswire）",
+      "event_key": "palo-alto-networks-terra-security-acquisition-20261223",
+      "parent": "sec-runtime-defense",
+      "title": "Palo Alto Networks 拟收购 Terra Security，将智能体进攻性安全并入 Cortex 与 Unit 42",
+      "source_key": "url:https://prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "id": "e-158405ae5c7b65e1a5a7f1ca",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Palo Alto Networks",
+        "Terra Security",
+        "Cortex"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "panw",
+            "mention": "Palo Alto Networks",
+            "verification": "原文称 Palo Alto Networks 为全球 AI 网络安全厂商并宣布收购意向。",
+            "candidate": {
+              "name": "Palo Alto Networks",
+              "type": "organization",
+              "aliases": [
+                "Palo Alto Networks"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "terra",
+            "mention": "Terra Security",
+            "verification": "原文称 Terra Security 为智能体进攻性安全先行者。",
+            "candidate": {
+              "name": "Terra Security",
+              "type": "organization",
+              "aliases": [
+                "Terra Security"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "panw",
+            "predicate": "acquires",
+            "object": "terra",
+            "statement": "Palo Alto Networks 拟收购 Terra Security，预计 2027 财年第三季度交割。",
+            "boundary": "收购意向阶段，尚待交割条件。",
+            "verification": "原文标题与正文明确 intent to acquire 及预计交割期。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "organization",
+              "mode": "publication",
+              "source_locator": "正文首段（收购意向宣布段）",
+              "predicate_reason": "原文是明确收购意向而非合作，故用 acquires 并在边界注明未交割。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 284,
+        "base_sha": "1c5940684d8a12728b3d138645dcf115261d3af7"
+      },
+      "path": "nodes/e-158405ae5c7b65e1a5a7f1ca.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_key": "terraflow-ai-infrastructure-center-excellence-20261208",
       "checked_date": "2026-12-26",
       "parent": "ai-modular-power-cooling",
@@ -29695,10 +29781,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 62,
-        "entity_candidates": 56,
-        "relation_candidates": 57,
+        "entity_candidates": 58,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -29969,6 +30055,62 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "摘要为建模方法与器件物理结论，未给出机构开发、产品采用或平台运行等可定向表达的实体关系，强行建边只能是共现推断。"
+        },
+        {
+          "id": "e-158405ae5c7b65e1a5a7f1ca",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "panw",
+              "mention": "Palo Alto Networks",
+              "verification": "原文称 Palo Alto Networks 为全球 AI 网络安全厂商并宣布收购意向。",
+              "candidate": {
+                "name": "Palo Alto Networks",
+                "type": "organization",
+                "aliases": [
+                  "Palo Alto Networks"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "terra",
+              "mention": "Terra Security",
+              "verification": "原文称 Terra Security 为智能体进攻性安全先行者。",
+              "candidate": {
+                "name": "Terra Security",
+                "type": "organization",
+                "aliases": [
+                  "Terra Security"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "panw",
+              "predicate": "acquires",
+              "object": "terra",
+              "statement": "Palo Alto Networks 拟收购 Terra Security，预计 2027 财年第三季度交割。",
+              "boundary": "收购意向阶段，尚待交割条件。",
+              "verification": "原文标题与正文明确 intent to acquire 及预计交割期。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "organization",
+                "mode": "publication",
+                "source_locator": "正文首段（收购意向宣布段）",
+                "predicate_reason": "原文是明确收购意向而非合作，故用 acquires 并在边界注明未交割。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-175f8ca8a40ec601746d2909",
@@ -32756,6 +32898,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
+        "e-158405ae5c7b65e1a5a7f1ca",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
@@ -32820,7 +32963,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 154,
+      "verified_evidence": 155,
       "evidence_with_relations": 61,
       "entities_with_relations": 120,
       "trends_with_related_evidence_pending_review": 35,
@@ -35231,6 +35374,18 @@
           "source_type": "大学研究机构原始对外发布（代发平台）",
           "checked_date": "2026-12-24",
           "parent": "w-test"
+        },
+        {
+          "id": "evt-3e41acf6d07443f3c2062939c57c9dc8",
+          "event_key": "palo-alto-networks-terra-security-acquisition-20261223",
+          "evidence_id": "e-158405ae5c7b65e1a5a7f1ca",
+          "title": "Palo Alto Networks 拟收购 Terra Security，将智能体进攻性安全并入 Cortex 与 Unit 42",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+          "source_type": "厂商官方新闻稿（PR Newswire）",
+          "checked_date": "2026-12-29",
+          "parent": "sec-runtime-defense"
         },
         {
           "id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
@@ -39125,6 +39280,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-7fe8e5c4f230a09a5be09ada07f6bf51",
+          "kind": "semantic_enrichment",
+          "target_id": "e-158405ae5c7b65e1a5a7f1ca",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-80d49be19e562c342cb360363d5b8f19",
           "kind": "semantic_enrichment",
           "target_id": "e-21aa1cbcea3487ebf8063488",
@@ -40187,15 +40350,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 154,
+        "events": 155,
         "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 84,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "1396dee4d7491454ff3af9a56b854833535184406ffd38dbe385609cb4554f18"
+      "snapshot": "96e8acb5c32cd83895f01e74ebd82cceeb7b7e3725afbb7f54dbb9ceca6547bd"
     }
   },
   "trends": {
@@ -40940,6 +41103,41 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 7,
+        "publishers": 7,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-192d5dd8e524addf",
+          "org-5926e79c686d177c",
+          "org-9fbf261b62c1d7c0",
+          "org-e1146451a6d97e36",
+          "org-google"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-27",
+        "quarters": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-158405ae5c7b65e1a5a7f1ca",
+          "e-6a72acb5c44da8692e9cf625",
+          "e-8b508ad6297b88319f6ee614"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-786b8dee6cdbe805",
         "title": "Post-Quantum Cryptography",
@@ -40968,40 +41166,6 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 6,
-        "publishers": 6,
-        "organizations": [
-          "org-1893e6f73e1d0144",
-          "org-192d5dd8e524addf",
-          "org-5926e79c686d177c",
-          "org-9fbf261b62c1d7c0",
-          "org-e1146451a6d97e36",
-          "org-google"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-27",
-        "quarters": [
-          0,
-          0,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-5969d90718702c7df9754d4a",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-6a72acb5c44da8692e9cf625",
-          "e-8b508ad6297b88319f6ee614"
         ],
         "covered_by": [],
         "state": "待命题化",
