@@ -122,6 +122,7 @@
           - [Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验](nodes/e-3fca8079600546da742aff41.md) · 已核实
           - [OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里](nodes/e-abcb0b2df097f7d13c7d4444.md) · 已核实
         - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
+          - [Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署](nodes/e-af43e8228c6da80a0b475c0e.md) · 已核实
           - [Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量](nodes/e-88e6d2430e56e5470bc9bb2a.md) · 已核实
         - [112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路](nodes/e-e9064eba74468bcc57e123d3.md) · 已核实
         - [Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元](nodes/e-e32808120d4db0d372a5feaa.md) · 已核实
@@ -205,6 +206,7 @@
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
+          - [LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token](nodes/e-2d74ef904bedc3214d6a55be.md) · 已核实
           - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实
         - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
           - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究
