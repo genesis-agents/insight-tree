@@ -26400,6 +26400,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-281f14410e89b76a3b670bdb",
+        "subject": "product-8a85f6d26934e389",
+        "predicate": "uses",
+        "object": "tech-microled",
+        "evidence_ids": [
+          "e-641b369ac302c83f8bdb2d91"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "LightBundle 采用密集 microLED 阵列作为发射端。",
+        "boundary": "限厂商架构描述，未附独立能效实测。",
+        "verification": "原文明确 LightBundle uses dense microLED arrays。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "product",
+          "object_role": "technical_mechanism",
+          "mode": "research_prototype",
+          "source_locator": {
+            "e-641b369ac302c83f8bdb2d91": "原文架构描述段落 LightBundle uses dense microLED arrays 一句"
+          },
+          "predicate_reason": "原文明确产品以 microLED 阵列为实现手段，属于确切采用机制，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-641b369ac302c83f8bdb2d91",
+            "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
+            "event_date": "2026-11-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-2bfbed335c617be24be0d9be",
         "subject": "org-96eebba49dbbf422",
         "predicate": "develops",
@@ -27364,6 +27395,37 @@
         }
       },
       {
+        "id": "r-7355b3845cee914cde27f6bf",
+        "subject": "org-573fac8406a351f6",
+        "predicate": "develops",
+        "object": "product-8a85f6d26934e389",
+        "evidence_ids": [
+          "e-2e34535db642df76aaf9111f"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "Avicena 开发 LightBundle microLED 光互联平台。",
+        "boundary": "限公告所述开发与量产合作阶段，未披露量产产能。",
+        "verification": "原文 About Avicena 明确其开发 LightBundle 架构。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-2e34535db642df76aaf9111f": "About Avicena 段"
+          },
+          "predicate_reason": "原文明确 Avicena 是 LightBundle 的开发方，故用 develops 而非泛化采用。"
+        },
+        "sources": [
+          {
+            "id": "e-2e34535db642df76aaf9111f",
+            "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
+            "event_date": "2026-12-02"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-77ef8c7dd5cc3706940d75a7",
         "subject": "project-llm-d",
         "predicate": "runs_on",
@@ -27623,6 +27685,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-8ebb764335f27c8a0df173cb",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "runs_on",
+        "object": "product-d3ef2a5db87a473f",
+        "evidence_ids": [
+          "e-783ae33a25c4813369710336"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "vLLM Mamba ReplaySSM 前缀物化路径在 GB300 上调优运行。",
+        "boundary": "限该提交的调优条件，未附性能数字。",
+        "verification": "提交标题明确写明 tuned on GB300，2026-12-28 打开 commit 页面逐字核对无误。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-783ae33a25c4813369710336": "commit 标题"
+          },
+          "predicate_reason": "原文明确执行与调优平台为 GB300，属于确切运行平台关系，故用 runs_on。"
+        },
+        "sources": [
+          {
+            "id": "e-783ae33a25c4813369710336",
+            "source_url": "https://github.com/vllm-project/vllm/commit/dfca3785",
+            "event_date": "2026-12-28"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-8f812dd2df11083eb66d055e",
         "subject": "org-cdfbd50464948366",
         "predicate": "participates_in_development",
@@ -27741,6 +27834,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-a05b7d86772b87bcc8aa7bbe",
+        "subject": "tech-df7c9ae5abfcfe7f",
+        "predicate": "depends_on",
+        "object": "tech-d4c2274bb2c9f1e1",
+        "evidence_ids": [
+          "e-5de76b1afcfe65ea80e8d49a"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "CXL-PCM 器件经 CXL 互联接入内存池，其访问路径与持久化边界由 CXL 决定。",
+        "boundary": "限论文真实器件表征范围。",
+        "verification": "摘要明确 CXL 改变访问路径、控制器设计与持久化边界。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-5de76b1afcfe65ea80e8d49a": "摘要对比与发现段"
+          },
+          "predicate_reason": "器件实现实质依赖 CXL 互联的访问语义，缺失则不成立，故用 depends_on。"
+        },
+        "sources": [
+          {
+            "id": "e-5de76b1afcfe65ea80e8d49a",
+            "source_url": "https://arxiv.org/abs/2612.24477v1",
+            "event_date": "2026-12-15"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-a0dcfd585ebc4fa9603cc7d4",
@@ -27913,6 +28037,37 @@
           "path": "ontology/confirmations/2026-12-24-source-precision.json",
           "agent": "daily-research"
         }
+      },
+      {
+        "id": "r-a9cd4590a4b5bbb5f692ba50",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "runs_on",
+        "object": "product-b44b0fdeea656059",
+        "evidence_ids": [
+          "e-c4b638a9f3dc90e28b7e6281"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "vLLM MXFP6 W6A16 线性内核在 AMD Instinct MI350（gfx950）上原生运行。",
+        "boundary": "限 gfx950 平台与 MXFP6 权重、16 位激活条件。",
+        "verification": "提交文档明确 MI350/MI355 原生运行及转换方式。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-c4b638a9f3dc90e28b7e6281": "commit 文档段 quark.md"
+          },
+          "predicate_reason": "原文明确内核执行平台为 MI350，属于确切运行平台关系，故用 runs_on。"
+        },
+        "sources": [
+          {
+            "id": "e-c4b638a9f3dc90e28b7e6281",
+            "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f",
+            "event_date": "2026-12-28"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-b7ac7b5b4c3a2f72acd7f761",
@@ -28410,6 +28565,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-f0599e98abc8e8a9dd3e0eaa",
+        "subject": "org-5926e79c686d177c",
+        "predicate": "develops",
+        "object": "product-5d72436256ada538",
+        "evidence_ids": [
+          "e-8b508ad6297b88319f6ee614"
+        ],
+        "checked_date": "2026-12-28",
+        "statement": "Google DeepMind 开发并运营 Gemini 模型并为其部署密码分析防护。",
+        "boundary": "限公告所述 Carbon 与 Neon 两个模型。",
+        "verification": "原文以 our latest Gemini models 表述其开发运营关系。 2026-12-28 晚间班复核原文与端点锚定。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-8b508ad6297b88319f6ee614": "原文防护部署段落 latest Gemini models Carbon and Neon 一句"
+          },
+          "predicate_reason": "原文明确 Gemini 为其模型产品，属于确切开发关系，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-8b508ad6297b88319f6ee614",
+            "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "event_date": "2026-12-27"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-f24fc3127a19199981a19d13",
         "subject": "tech-nixl",
         "predicate": "transfers",
@@ -28727,6 +28913,19 @@
           "r-650a7539465a1c928c25f9b3",
           "r-cc1bd2bae56da69519ec9683",
           "r-7eff26966e71696535a96898"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-28-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-28",
+        "relation_ids": [
+          "r-7355b3845cee914cde27f6bf",
+          "r-a05b7d86772b87bcc8aa7bbe",
+          "r-281f14410e89b76a3b670bdb",
+          "r-8ebb764335f27c8a0df173cb",
+          "r-f0599e98abc8e8a9dd3e0eaa",
+          "r-a9cd4590a4b5bbb5f692ba50"
         ]
       },
       {
@@ -29425,10 +29624,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 56,
+        "pending": 68,
+        "closed": 62,
         "entity_candidates": 54,
-        "relation_candidates": 63,
+        "relation_candidates": 57,
         "trend_candidates": 4
       },
       "items": [
@@ -29982,28 +30181,9 @@
         },
         {
           "id": "e-2e34535db642df76aaf9111f",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "avicena",
-              "predicate": "develops",
-              "object": "lightbundle",
-              "statement": "Avicena 开发 LightBundle microLED 光互联平台。",
-              "boundary": "限公告所述开发与量产合作阶段，未披露量产产能。",
-              "verification": "原文 About Avicena 明确其开发 LightBundle 架构。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "About Avicena 段",
-                "predicate_reason": "原文明确 Avicena 是 LightBundle 的开发方，故用 develops 而非泛化采用。"
-              },
-              "state": "ready",
-              "subject_id": "org-573fac8406a351f6",
-              "object_id": "product-8a85f6d26934e389"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -30466,28 +30646,9 @@
         },
         {
           "id": "e-5de76b1afcfe65ea80e8d49a",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "cxlpcm",
-              "predicate": "depends_on",
-              "object": "cxl",
-              "statement": "CXL-PCM 器件经 CXL 互联接入内存池，其访问路径与持久化边界由 CXL 决定。",
-              "boundary": "限论文真实器件表征范围。",
-              "verification": "摘要明确 CXL 改变访问路径、控制器设计与持久化边界。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "摘要对比与发现段",
-                "predicate_reason": "器件实现实质依赖 CXL 互联的访问语义，缺失则不成立，故用 depends_on。"
-              },
-              "state": "ready",
-              "subject_id": "tech-df7c9ae5abfcfe7f",
-              "object_id": "tech-d4c2274bb2c9f1e1"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -30528,28 +30689,9 @@
         },
         {
           "id": "e-641b369ac302c83f8bdb2d91",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "lightbundle",
-              "predicate": "uses",
-              "object": "microled",
-              "statement": "LightBundle 采用密集 microLED 阵列作为发射端。",
-              "boundary": "限厂商架构描述，未附独立能效实测。",
-              "verification": "原文明确 LightBundle uses dense microLED arrays。",
-              "semantics": {
-                "subject_role": "product",
-                "object_role": "technical_mechanism",
-                "mode": "research_prototype",
-                "source_locator": "原文架构描述段落 LightBundle uses dense microLED arrays 一句",
-                "predicate_reason": "原文明确产品以 microLED 阵列为实现手段，属于确切采用机制，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "product-8a85f6d26934e389",
-              "object_id": "tech-microled"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -30742,28 +30884,9 @@
         },
         {
           "id": "e-783ae33a25c4813369710336",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vllm",
-              "predicate": "runs_on",
-              "object": "gb300",
-              "statement": "vLLM Mamba ReplaySSM 前缀物化路径在 GB300 上调优运行。",
-              "boundary": "限该提交的调优条件，未附性能数字。",
-              "verification": "提交标题明确写明 tuned on GB300，2026-12-28 打开 commit 页面逐字核对无误。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "documented_operation",
-                "source_locator": "commit 标题",
-                "predicate_reason": "原文明确执行与调优平台为 GB300，属于确切运行平台关系，故用 runs_on。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "product-d3ef2a5db87a473f"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -30955,28 +31078,9 @@
         },
         {
           "id": "e-8b508ad6297b88319f6ee614",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "deepmind",
-              "predicate": "develops",
-              "object": "gemini",
-              "statement": "Google DeepMind 开发并运营 Gemini 模型并为其部署密码分析防护。",
-              "boundary": "限公告所述 Carbon 与 Neon 两个模型。",
-              "verification": "原文以 our latest Gemini models 表述其开发运营关系。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "原文防护部署段落 latest Gemini models Carbon and Neon 一句",
-                "predicate_reason": "原文明确 Gemini 为其模型产品，属于确切开发关系，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-5926e79c686d177c",
-              "object_id": "product-5d72436256ada538"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -31709,28 +31813,9 @@
         },
         {
           "id": "e-c4b638a9f3dc90e28b7e6281",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vllm",
-              "predicate": "runs_on",
-              "object": "mi350",
-              "statement": "vLLM MXFP6 W6A16 线性内核在 AMD Instinct MI350（gfx950）上原生运行。",
-              "boundary": "限 gfx950 平台与 MXFP6 权重、16 位激活条件。",
-              "verification": "提交文档明确 MI350/MI355 原生运行及转换方式。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "documented_operation",
-                "source_locator": "commit 文档段 quark.md",
-                "predicate_reason": "原文明确内核执行平台为 MI350，属于确切运行平台关系，故用 runs_on。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "product-b44b0fdeea656059"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -32627,8 +32712,8 @@
     },
     "health": {
       "verified_evidence": 153,
-      "evidence_with_relations": 55,
-      "entities_with_relations": 113,
+      "evidence_with_relations": 61,
+      "entities_with_relations": 120,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -36987,6 +37072,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-476e20070117fbf9bb247d9c191cf6d3",
+          "relation_id": "r-a9cd4590a4b5bbb5f692ba50",
+          "event_id": "evt-11a45d7b38eea0c3d4954fa4b649a3e3",
+          "evidence_id": "e-c4b638a9f3dc90e28b7e6281",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "runs_on",
+          "object": "product-b44b0fdeea656059",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "commit 文档段 quark.md",
+          "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-4c4489bf5b2278bfd095693e30b79ce3",
           "relation_id": "r-24fffb267dc2d4550d9c9553",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -37347,6 +37452,26 @@
           "replacement_relation_id": "r-8f812dd2df11083eb66d055e"
         },
         {
+          "id": "ast-7bfb0408a87399491164b25e1647a33d",
+          "relation_id": "r-7355b3845cee914cde27f6bf",
+          "event_id": "evt-1be5b0e3f4d13db7b3437d9f344eeaaf",
+          "evidence_id": "e-2e34535db642df76aaf9111f",
+          "subject": "org-573fac8406a351f6",
+          "predicate": "develops",
+          "object": "product-8a85f6d26934e389",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "About Avicena 段",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
+          "source_event_date": "2026-12-02",
+          "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-7cff739411f1022c77d2f4664149c1f1",
           "relation_id": "r-5ddc8431d4a21321f91632fe",
           "event_id": "evt-e38483b300a511b599de7beeba71f44c",
@@ -37362,6 +37487,26 @@
           "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-7dd363a200f1378b8f684c2792cfbddb",
+          "relation_id": "r-8ebb764335f27c8a0df173cb",
+          "event_id": "evt-a945e4e983ae819b8c2bc81ccb307282",
+          "evidence_id": "e-783ae33a25c4813369710336",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "runs_on",
+          "object": "product-d3ef2a5db87a473f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "commit 标题",
+          "source_url": "https://github.com/vllm-project/vllm/commit/dfca3785",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-28",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -37622,6 +37767,26 @@
           "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
           "source_event_date": "2026-12-25",
           "checked_date": "2026-12-26",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-99b3963a928bd6522d7caf63c53e9504",
+          "relation_id": "r-f0599e98abc8e8a9dd3e0eaa",
+          "event_id": "evt-85c44efd2d76238ee5b6c6cd617cfa6a",
+          "evidence_id": "e-8b508ad6297b88319f6ee614",
+          "subject": "org-5926e79c686d177c",
+          "predicate": "develops",
+          "object": "product-5d72436256ada538",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "原文防护部署段落 latest Gemini models Carbon and Neon 一句",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source_event_date": "2026-12-27",
+          "checked_date": "2026-12-28",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -37962,6 +38127,26 @@
           "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-27",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-c2a49d5d6c3278ee34b2ba27da468352",
+          "relation_id": "r-a05b7d86772b87bcc8aa7bbe",
+          "event_id": "evt-64deaf0ddd0b723906133185ffdf4bf3",
+          "evidence_id": "e-5de76b1afcfe65ea80e8d49a",
+          "subject": "tech-df7c9ae5abfcfe7f",
+          "predicate": "depends_on",
+          "object": "tech-d4c2274bb2c9f1e1",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "摘要对比与发现段",
+          "source_url": "https://arxiv.org/abs/2612.24477v1",
+          "source_event_date": "2026-12-15",
+          "checked_date": "2026-12-28",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -38347,6 +38532,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-f312a464d3712e1aa9c094db4f52cf8b",
+          "relation_id": "r-281f14410e89b76a3b670bdb",
+          "event_id": "evt-7802417fd6af353d28811e369ffef700",
+          "evidence_id": "e-641b369ac302c83f8bdb2d91",
+          "subject": "product-8a85f6d26934e389",
+          "predicate": "uses",
+          "object": "tech-microled",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "research_prototype",
+          "source_locator": "原文架构描述段落 LightBundle uses dense microLED arrays 一句",
+          "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
+          "source_event_date": "2026-11-24",
+          "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-f32cd5717f9a4a864bbb8a94aee75111",
           "relation_id": "r-0be17c8ae90f8460e93772a9",
           "event_id": "evt-3f18eead557a11e172dfe62fd6da6c9f",
@@ -38653,14 +38858,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-2f4f6f6d7f244e32e8d300928bf2e18c",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5de76b1afcfe65ea80e8d49a",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-30aef6b5977359cb9a03647854d4ab26",
           "kind": "semantic_enrichment",
           "target_id": "e-57e1be1d2632667eb37ac04b",
@@ -38693,14 +38890,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3b4492aeeb92e54bfb82709eabaf0782",
-          "kind": "semantic_enrichment",
-          "target_id": "e-783ae33a25c4813369710336",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
@@ -38712,14 +38901,6 @@
           "id": "task-445902be8d8660cee0b1bf33bb291cbe",
           "kind": "semantic_enrichment",
           "target_id": "e-c2eabddef42b1a401de8bc44",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-4e0394fb862e1f05200439d89253fa8b",
-          "kind": "semantic_enrichment",
-          "target_id": "e-641b369ac302c83f8bdb2d91",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -38765,14 +38946,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-6e408d10d3ecfc5d135f74d69fb9e5b8",
-          "kind": "semantic_enrichment",
-          "target_id": "e-c4b638a9f3dc90e28b7e6281",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-6ef54c375ca5a4c3e1ca5122af7d6965",
           "kind": "semantic_enrichment",
           "target_id": "e-e9236de18ed25c5e5b7946b1",
@@ -38808,14 +38981,6 @@
           "id": "task-791ec11ee138c57c35a63acb55cff00f",
           "kind": "semantic_enrichment",
           "target_id": "e-e69b0cf5471056e2980f6b7c",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-7b4d98175412d01b2859e50a2eb6551f",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8b508ad6297b88319f6ee614",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -38928,14 +39093,6 @@
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-bb3e8b5abd4c0077f87cb2a3fc389067",
-          "kind": "semantic_enrichment",
-          "target_id": "e-2e34535db642df76aaf9111f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -39891,14 +40048,14 @@
       "feedback": [],
       "metrics": {
         "events": 153,
-        "active_assertion_anchors": 88,
+        "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 78,
-        "tasks": 152,
+        "structured_active_anchors": 84,
+        "tasks": 146,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "6df39dbba2815de4f859c65d6ccf635006ebd0ac8bad29a02a2ba8a337621325"
+      "snapshot": "46e4050aa213fa85ca1423e0bb5b0af7474281d050a63e465a2810f3a6b52e18"
     }
   },
   "trends": {
