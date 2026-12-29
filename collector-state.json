@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 92,
+    "requests": 101,
     "cap": 171,
-    "cursor": "coherent.com"
+    "cursor": "coreweave.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -618,6 +618,35 @@
       "coherent.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "colt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "consoleconnect.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
         "requests": 2,
         "route": "page"
       }
@@ -2815,7 +2844,7 @@
       "route_url": "https://coreweave.com/",
       "preferred_url": "https://coreweave.com/",
       "route_kind": "page",
-      "digest": "2da4b2cfb486d5c7020587f60161b26f0a05647e637e9638783ad8dd9da3e969",
+      "digest": "e3ba6381eee9182eb07ec8f63581046b3aa59c327d7578e90e69adee2584c867",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8289,5 +8318,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:01:55.979286Z"
+  "updated_at": "2026-12-29T19:02:50.096086Z"
 }
