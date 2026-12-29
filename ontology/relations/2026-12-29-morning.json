@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "07198026c59e3c260fa2209fd8bf713a377ef1ac",
+ "records": [
+  {
+   "id": "r-0d9550ece656c8ea4c1ef7a6",
+   "subject": "org-ericsson",
+   "predicate": "develops",
+   "object": "product-3273b9767d365a6c",
+   "evidence_ids": [
+    "e-a9a6713cd732cce12f852ab2"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Ericsson 开发 AI 原生链路自适应调度器并在 Orange Spain 现网试验。",
+   "boundary": "限公告所述试验部署。",
+   "verification": "原文称 Ericsson's AI-native Scheduler 并描述其工作方式，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-a9a6713cd732cce12f852ab2": "正文第 3 段（调度器机制段）"
+    },
+    "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
+   }
+  },
+  {
+   "id": "r-7e59db5b56a4a041adca7d01",
+   "subject": "org-0600b138b0fb4684",
+   "predicate": "develops",
+   "object": "product-deb3e46c67264687",
+   "evidence_ids": [
+    "e-af43e8228c6da80a0b475c0e"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Relativity Networks 开发 ChronoCore 空芯光纤并在 Colt 伦敦网络验证。",
+   "boundary": "限公告所述概念验证部署。",
+   "verification": "原文 About 段明确 ChronoCore 为其专利空芯光纤，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-af43e8228c6da80a0b475c0e": "About Relativity Networks section"
+    },
+    "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
+   }
+  },
+  {
+   "id": "r-4152637094f8161a3eba8d11",
+   "subject": "tech-5d59b2b96755e2c6",
+   "predicate": "uses",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-2d74ef904bedc3214d6a55be"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "LEND 借目标模型注意力头读取其 KV Cache 获取远端上下文。",
+   "boundary": "限论文方法设计与实验。",
+   "verification": "摘要明确冻结注意力头读取目标模型 KV cache，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "information_state",
+    "mode": "experiment",
+    "source_locator": {
+     "e-2d74ef904bedc3214d6a55be": "Abstract section"
+    },
+    "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
+   }
+  }
+ ]
+}
