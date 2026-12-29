@@ -2,7 +2,16 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-29T13:00",
+    "owner": "scheduled-discovery-20261229-1300",
+    "role": "discovery",
+    "started_at": "2026-12-29T18:06:10Z",
+    "deadline": "2026-12-29T18:16:10Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12"
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -57,10 +66,11 @@
       ]
     },
     "2026-12-29": {
-      "reserved": 40,
+      "reserved": 60,
       "slots": [
         "2026-12-29T07:00",
-        "2026-12-29T10:00"
+        "2026-12-29T10:00",
+        "2026-12-29T13:00"
       ]
     }
   },
@@ -68,7 +78,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-29T15:07:13Z",
+  "updated_at": "2026-12-29T18:06:10Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
