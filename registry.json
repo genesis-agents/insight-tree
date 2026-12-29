@@ -10501,6 +10501,77 @@
       "entity_issues": []
     },
     {
+      "title": "SWiFi 开源 Wi-Fi 8 双频多链路系统在单块 AMD RFSoC 4x2 上实现",
+      "event_date": "2026-12-28",
+      "parent": "w-test",
+      "source_type": "原始论文（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.44380",
+      "event_key": "swifi-open-source-wifi8-mlo-20261228",
+      "summary": "SWiFi 是开源独立双频多链路（MLO）Wi-Fi 8 系统，在单块 AMD RFSoC 4x2 板卡加外置直射频前端上实现，由 Siderix 从单一可执行 Rust 规格自动编译验证出 P802.11bn PHY、低 MAC、100GbE 数据面与 WPA3 加密。",
+      "checked_date": "2026-12-29",
+      "source_key": "url:https://arxiv.org/abs/2612.44380",
+      "id": "e-6176437a8a88cee9e75d3e05",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "SWiFi",
+        "Wi-Fi 8",
+        "MLO",
+        "Siderix"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "swifi",
+            "mention": "SWiFi",
+            "verification": "摘要称 SWiFi 为开源独立双频 MLO Wi-Fi 8 系统。",
+            "candidate": {
+              "name": "SWiFi",
+              "type": "product",
+              "aliases": [
+                "SWiFi"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "siderix",
+            "mention": "Siderix",
+            "verification": "摘要称 Siderix 为自动软件到硬件编译与验证框架。",
+            "candidate": {
+              "name": "Siderix",
+              "type": "product",
+              "aliases": [
+                "Siderix"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "SWiFi 与 Siderix 为编译生成关系，现有谓词域/值域不匹配，不强行建关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 282,
+        "base_sha": "2280e8770eb172e7a385dfb820fb507ea9e8b104"
+      },
+      "path": "nodes/e-6176437a8a88cee9e75d3e05.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-01",
       "checked_date": "2026-12-26",
       "parent": "n-scaleout",
@@ -29624,9 +29695,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 68,
+        "pending": 69,
         "closed": 62,
-        "entity_candidates": 54,
+        "entity_candidates": 56,
         "relation_candidates": 57,
         "trend_candidates": 4
       },
@@ -30678,6 +30749,43 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-6176437a8a88cee9e75d3e05",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "swifi",
+              "mention": "SWiFi",
+              "verification": "摘要称 SWiFi 为开源独立双频 MLO Wi-Fi 8 系统。",
+              "candidate": {
+                "name": "SWiFi",
+                "type": "product",
+                "aliases": [
+                  "SWiFi"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "siderix",
+              "mention": "Siderix",
+              "verification": "摘要称 Siderix 为自动软件到硬件编译与验证框架。",
+              "candidate": {
+                "name": "Siderix",
+                "type": "product",
+                "aliases": [
+                  "Siderix"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "SWiFi 与 Siderix 为编译生成关系，现有谓词域/值域不匹配，不强行建关系。"
         },
         {
           "id": "e-623b39b71cc769727be98a3b",
@@ -32652,6 +32760,7 @@
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
+        "e-6176437a8a88cee9e75d3e05",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
@@ -32711,7 +32820,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 153,
+      "verified_evidence": 154,
       "evidence_with_relations": 61,
       "entities_with_relations": 120,
       "trends_with_related_evidence_pending_review": 35,
@@ -33865,6 +33974,74 @@
         "state": "review_existing"
       },
       {
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-6176437a8a88cee9e75d3e05",
+            "title": "SWiFi 开源 Wi-Fi 8 双频多链路系统在单块 AMD RFSoC 4x2 上实现",
+            "source_url": "https://arxiv.org/abs/2612.44380",
+            "source_type": "原始论文（arXiv）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-1b1f35eb141e39157d9a7a5a",
+            "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒",
+            "source_url": "https://arxiv.org/abs/2612.41162",
+            "source_type": "原始论文预印本（arXiv cs.NI）",
+            "event_date": "2026-12-24",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8d92b7118b3ae223af5f8ab6",
+            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
+            "source_url": "https://arxiv.org/abs/2612.38957",
+            "source_type": "原始学术预印本",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv4",
         "title": "跨集群 KV 传输",
         "related_verified_events": 5,
@@ -34031,64 +34208,6 @@
             "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2026/20261020_01/",
             "source_type": "公司新闻稿",
             "event_date": "2026-10-20",
-            "reasons": [
-              "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-test",
-        "title": "无线自主测试床与数字孪生",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-1b1f35eb141e39157d9a7a5a",
-            "title": "RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒",
-            "source_url": "https://arxiv.org/abs/2612.41162",
-            "source_type": "原始论文预印本（arXiv cs.NI）",
-            "event_date": "2026-12-24",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8d92b7118b3ae223af5f8ab6",
-            "title": "RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量",
-            "source_url": "https://arxiv.org/abs/2612.38957",
-            "source_type": "原始学术预印本",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
             "reasons": [
               "parent"
             ]
@@ -35892,6 +36011,18 @@
           "source_type": "运营商官方服务机制说明",
           "checked_date": "2026-12-24",
           "parent": "o-dci-mofn"
+        },
+        {
+          "id": "evt-ae8812d68651f21cd4ad5f924cbf87b8",
+          "event_key": "swifi-open-source-wifi8-mlo-20261228",
+          "evidence_id": "e-6176437a8a88cee9e75d3e05",
+          "title": "SWiFi 开源 Wi-Fi 8 双频多链路系统在单块 AMD RFSoC 4x2 上实现",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.44380",
+          "source_type": "原始论文（arXiv）",
+          "checked_date": "2026-12-29",
+          "parent": "w-test"
         },
         {
           "id": "evt-b506acc869b3397dc9c1402ce2815c70",
@@ -39106,6 +39237,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-c09fb002cfe6b6129fdbbe305a9c7a07",
+          "kind": "semantic_enrichment",
+          "target_id": "e-6176437a8a88cee9e75d3e05",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
@@ -39488,6 +39627,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-6176437a8a88cee9e75d3e05",
             "e-1b1f35eb141e39157d9a7a5a",
             "e-8d92b7118b3ae223af5f8ab6",
             "e-f99137abcc898b894d4d0e46",
@@ -40047,15 +40187,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 153,
+        "events": 154,
         "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 84,
-        "tasks": 146,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "46e4050aa213fa85ca1423e0bb5b0af7474281d050a63e465a2810f3a6b52e18"
+      "snapshot": "1396dee4d7491454ff3af9a56b854833535184406ffd38dbe385609cb4554f18"
     }
   },
   "trends": {
@@ -41036,6 +41176,40 @@
       },
       {
         "kind": "node",
+        "id": "w-test",
+        "title": "无线自主测试床与数字孪生",
+        "signals": 4,
+        "publishers": 2,
+        "organizations": [
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-40926e0fbe1c243a",
+          "org-71a87c3cd36db8d4",
+          "org-8603ab963c25b075",
+          "org-d38b790cc3c17a71",
+          "org-f655bfb4d254cdfb",
+          "org-nvidia"
+        ],
+        "first": "2026-05-20",
+        "last": "2026-12-28",
+        "quarters": [
+          0,
+          1,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-acde3a753a27125fd5da21cc",
+          "e-3b766ca0beec4ed8ae84bbac",
+          "e-1b1f35eb141e39157d9a7a5a",
+          "e-6176437a8a88cee9e75d3e05"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "n-scaleout",
         "title": "Scale-out / AI 以太网",
         "signals": 5,
@@ -41120,39 +41294,6 @@
           "e-bb4d7efd13eaab2b6cf6b50d",
           "e-9a5685a750a3733ac422f1a5",
           "e-e18fd34e3b49d769b93a2363"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "w-test",
-        "title": "无线自主测试床与数字孪生",
-        "signals": 3,
-        "publishers": 2,
-        "organizations": [
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-40926e0fbe1c243a",
-          "org-71a87c3cd36db8d4",
-          "org-8603ab963c25b075",
-          "org-d38b790cc3c17a71",
-          "org-f655bfb4d254cdfb",
-          "org-nvidia"
-        ],
-        "first": "2026-05-20",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          1,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-acde3a753a27125fd5da21cc",
-          "e-3b766ca0beec4ed8ae84bbac",
-          "e-1b1f35eb141e39157d9a7a5a"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -41747,7 +41888,7 @@
       {
         "id": "w-test",
         "title": "无线自主测试床与数字孪生",
-        "signals": 3
+        "signals": 4
       },
       {
         "id": "w-token",

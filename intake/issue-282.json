@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "issue": 282,
+  "base_sha": "2280e8770eb172e7a385dfb820fb507ea9e8b104",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-6176437a8a88cee9e75d3e05",
+      "event_key": "swifi-open-source-wifi8-mlo-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-2d74ef904bedc3214d6a55be",
+      "event_key": "lend-speculative-decoding-1m-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-kv-llmd-tpu-20261222",
+          "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+          "score": 0.411,
+          "title_similarity": 0.301,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "llm-d-tpu-three-tier-kv-cache-20261222"
+        },
+        {
+          "id": "e-fcba3834e3508050619769a9",
+          "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+          "score": 0.36,
+          "title_similarity": 0.338,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224"
+        },
+        {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "score": 0.358,
+          "title_similarity": 0.156,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid ontology entity verification"
+    },
+    {
+      "record": 2,
+      "decision": "rejected",
+      "reason": "metric AI-RAN频谱效率增益 as_of must be YYYY-MM-DD"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-158405ae5c7b65e1a5a7f1ca",
+      "event_key": "palo-alto-networks-terra-security-acquisition-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "source locator requires section/page/figure"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-af43e8228c6da80a0b475c0e",
+      "event_key": "colt-relativity-chronocore-hcf-london-20261013",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "unknown semantic role or assertion mode"
+    }
+  ]
+}

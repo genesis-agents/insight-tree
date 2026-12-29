@@ -147,6 +147,7 @@
         - [无线自主测试床与数字孪生](nodes/w-test.md) · 待核实
           - [Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码](nodes/e-acde3a753a27125fd5da21cc.md) · 已核实
           - [RFDiorama 用 FPGA 把 5G 无线数字孪生推进实时硬件闭环：信道更新间隔从 100 毫秒缩至 200 微秒](nodes/e-1b1f35eb141e39157d9a7a5a.md) · 已核实
+          - [SWiFi 开源 Wi-Fi 8 双频多链路系统在单块 AMD RFSoC 4x2 上实现](nodes/e-6176437a8a88cee9e75d3e05.md) · 已核实
           - [UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差](nodes/e-3b766ca0beec4ed8ae84bbac.md) · 已核实
         - [WiScientist 用研究契约与控制器约束无线通信 AI 科学家，40 项研究全部可追溯可复现](nodes/e-f591b623e05518973ff86495.md) · 已核实
       - [无线网络架构](nodes/w-arch.md) · 结构
