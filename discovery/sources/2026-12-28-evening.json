@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-28",
+ "base_sha": "b3ee05bb39dff152d163f0fac8dd4d8204cc5b61",
+ "limitations": "本班新域 avicena.tech、prysmian.com、nsa.gov、deepmind.google 4 个，实际打开官方页面核实身份后准入；edb.gov.sg 为政府转载、businesswire.com 为新闻线，均不准入。准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "avicena.tech",
+   "group": "optical-device",
+   "role": "microLED 光互联厂商官方发布（LightBundle 平台与融资）",
+   "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
+   "title": "Avicena Raises $100 Million Series C to Accelerate Commercialization of microLED Optical Interconnects for AI Infrastructure",
+   "verification": "2026-12-28 实际打开 avicena.tech 官方新闻稿，核对发布主体为 Avicena、技术范围为 microLED 光互联，与 optical-device 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "microLED chip-to-chip optical interconnect production validation announcement December 2026",
+   "status": "admitted"
+  },
+  {
+   "domain": "prysmian.com",
+   "group": "optical-wan",
+   "role": "光纤电缆厂商官方发布（光纤业务并购与产能）",
+   "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+   "title": "Prysmian to acquire TKH Group's optical fiber activities to support Digital Solutions growth",
+   "verification": "2026-12-28 实际打开 prysmian.com 官网新闻稿，核对发布主体为 Prysmian、技术范围为光纤制造与数字连接，与 optical-wan 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "optical networking company acquisition regulatory approval earnings order December 2026 official announcement",
+   "status": "admitted"
+  },
+  {
+   "domain": "nsa.gov",
+   "group": "network",
+   "role": "政府密码学官方声明与咨询（后量子迁移）",
+   "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+   "verification": "2026-12-28 实际打开 nsa.gov 官方声明打印版，核对发布主体为 NSA、技术范围为后量子密码迁移，与 network 安全责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "post-quantum cryptography migration deployment announcement December 2026 government operator official",
+   "status": "admitted"
+  },
+  {
+   "domain": "deepmind.google",
+   "group": "research",
+   "role": "AI 研究机构官方技术博客（密码分析防护）",
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "verification": "2026-12-28 实际打开 deepmind.google 官方博客，核对发布主体为 Google DeepMind、技术范围为模型密码分析防护，与 research 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-28",
+   "query": "2026-12-28 evening digest classification Gemini cryptanalysis safeguards",
+   "status": "admitted"
+  }
+ ]
+}
