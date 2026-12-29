@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 256,
+    "canonical_entity_count": 265,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3924,6 +3924,143 @@
           "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f"
         }
       ]
+    },
+    {
+      "id": "product-ed31761335b98d56",
+      "name": "SWiFi",
+      "type": "product",
+      "aliases": [
+        "SWiFi"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6176437a8a88cee9e75d3e05",
+          "mention": "SWiFi",
+          "source_url": "https://arxiv.org/abs/2612.44380"
+        }
+      ]
+    },
+    {
+      "id": "product-5e009b20a4675bb5",
+      "name": "Siderix",
+      "type": "product",
+      "aliases": [
+        "Siderix"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6176437a8a88cee9e75d3e05",
+          "mention": "Siderix",
+          "source_url": "https://arxiv.org/abs/2612.44380"
+        }
+      ]
+    },
+    {
+      "id": "tech-5d59b2b96755e2c6",
+      "name": "LEND",
+      "type": "technology",
+      "aliases": [
+        "LEND"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2d74ef904bedc3214d6a55be",
+          "mention": "LEND",
+          "source_url": "https://arxiv.org/abs/2612.45079"
+        }
+      ]
+    },
+    {
+      "id": "org-d8d02e583533f33f",
+      "name": "Orange Spain",
+      "type": "organization",
+      "aliases": [
+        "Orange Spain"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a9a6713cd732cce12f852ab2",
+          "mention": "Orange Spain",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+        }
+      ]
+    },
+    {
+      "id": "product-3273b9767d365a6c",
+      "name": "Ericsson AI-native Scheduler for Link Adaptation",
+      "type": "product",
+      "aliases": [
+        "Ericsson AI-native Scheduler for Link Adaptation",
+        "AI-native Scheduler for Link Adaptation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a9a6713cd732cce12f852ab2",
+          "mention": "AI-native Scheduler for Link Adaptation",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+        }
+      ]
+    },
+    {
+      "id": "org-f446b610e3e745fa",
+      "name": "Palo Alto Networks",
+      "type": "organization",
+      "aliases": [
+        "Palo Alto Networks"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-158405ae5c7b65e1a5a7f1ca",
+          "mention": "Palo Alto Networks",
+          "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+        }
+      ]
+    },
+    {
+      "id": "org-ea868b87014143c3",
+      "name": "Colt Technology Services",
+      "type": "organization",
+      "aliases": [
+        "Colt Technology Services",
+        "Colt"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-af43e8228c6da80a0b475c0e",
+          "mention": "Colt Technology Services",
+          "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+        }
+      ]
+    },
+    {
+      "id": "org-0600b138b0fb4684",
+      "name": "Relativity Networks",
+      "type": "organization",
+      "aliases": [
+        "Relativity Networks"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-af43e8228c6da80a0b475c0e",
+          "mention": "Relativity Networks",
+          "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+        }
+      ]
+    },
+    {
+      "id": "product-deb3e46c67264687",
+      "name": "ChronoCore",
+      "type": "product",
+      "aliases": [
+        "ChronoCore"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-af43e8228c6da80a0b475c0e",
+          "mention": "ChronoCore",
+          "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -5804,7 +5941,16 @@
         "base_sha": "1c5940684d8a12728b3d138645dcf115261d3af7"
       },
       "path": "nodes/e-158405ae5c7b65e1a5a7f1ca.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-f446b610e3e745fa",
+          "name": "Palo Alto Networks",
+          "type": "organization",
+          "matched_aliases": [
+            "Palo Alto Networks"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -7624,6 +7770,14 @@
       },
       "path": "nodes/e-2d74ef904bedc3214d6a55be.md",
       "resolved_entities": [
+        {
+          "id": "tech-5d59b2b96755e2c6",
+          "name": "LEND",
+          "type": "technology",
+          "matched_aliases": [
+            "LEND"
+          ]
+        },
         {
           "id": "tech-decode",
           "name": "Decode",
@@ -10764,7 +10918,24 @@
         "base_sha": "2280e8770eb172e7a385dfb820fb507ea9e8b104"
       },
       "path": "nodes/e-6176437a8a88cee9e75d3e05.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "product-5e009b20a4675bb5",
+          "name": "Siderix",
+          "type": "product",
+          "matched_aliases": [
+            "Siderix"
+          ]
+        },
+        {
+          "id": "product-ed31761335b98d56",
+          "name": "SWiFi",
+          "type": "product",
+          "matched_aliases": [
+            "SWiFi"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -15949,11 +16120,27 @@
       "path": "nodes/e-a9a6713cd732cce12f852ab2.md",
       "resolved_entities": [
         {
+          "id": "org-d8d02e583533f33f",
+          "name": "Orange Spain",
+          "type": "organization",
+          "matched_aliases": [
+            "Orange Spain"
+          ]
+        },
+        {
           "id": "org-ericsson",
           "name": "Ericsson",
           "type": "organization",
           "matched_aliases": [
             "Ericsson"
+          ]
+        },
+        {
+          "id": "product-3273b9767d365a6c",
+          "name": "Ericsson AI-native Scheduler for Link Adaptation",
+          "type": "product",
+          "matched_aliases": [
+            "AI-native Scheduler for Link Adaptation"
           ]
         },
         {
@@ -16554,6 +16741,31 @@
       },
       "path": "nodes/e-af43e8228c6da80a0b475c0e.md",
       "resolved_entities": [
+        {
+          "id": "org-0600b138b0fb4684",
+          "name": "Relativity Networks",
+          "type": "organization",
+          "matched_aliases": [
+            "Relativity Networks"
+          ]
+        },
+        {
+          "id": "org-ea868b87014143c3",
+          "name": "Colt Technology Services",
+          "type": "organization",
+          "matched_aliases": [
+            "Colt Technology Services",
+            "Colt"
+          ]
+        },
+        {
+          "id": "product-deb3e46c67264687",
+          "name": "ChronoCore",
+          "type": "product",
+          "matched_aliases": [
+            "ChronoCore"
+          ]
+        },
         {
           "id": "tech-51deb08e9dcc846f",
           "name": "Hollow Core Fiber",
@@ -30162,9 +30374,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
-        "closed": 62,
-        "entity_candidates": 64,
+        "pending": 72,
+        "closed": 63,
+        "entity_candidates": 55,
         "relation_candidates": 61,
         "trend_candidates": 4
       },
@@ -30442,20 +30654,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "panw",
-              "mention": "Palo Alto Networks",
-              "verification": "原文称 Palo Alto Networks 为全球 AI 网络安全厂商并宣布收购意向。",
-              "candidate": {
-                "name": "Palo Alto Networks",
-                "type": "organization",
-                "aliases": [
-                  "Palo Alto Networks"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "terra",
               "mention": "Terra Security",
               "verification": "原文称 Terra Security 为智能体进攻性安全先行者。",
@@ -30486,7 +30684,7 @@
                 "predicate_reason": "原文是明确收购意向而非合作，故用 acquires 并在边界注明未交割。"
               },
               "state": "entity_pending",
-              "subject_id": null,
+              "subject_id": "org-f446b610e3e745fa",
               "object_id": null
             }
           ],
@@ -30776,22 +30974,7 @@
         {
           "id": "e-2d74ef904bedc3214d6a55be",
           "state": "pending",
-          "entities": [
-            {
-              "key": "lend",
-              "mention": "LEND",
-              "verification": "摘要称 LEND（learn near, borrow far）为本文提出的投机解码方法，草稿层借远端上下文。",
-              "candidate": {
-                "name": "LEND",
-                "type": "technology",
-                "aliases": [
-                  "LEND"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "lend",
@@ -30807,8 +30990,8 @@
                 "source_locator": "Abstract section",
                 "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "tech-5d59b2b96755e2c6",
               "object_id": "tech-kv-cache"
             }
           ],
@@ -31317,37 +31500,8 @@
         },
         {
           "id": "e-6176437a8a88cee9e75d3e05",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "swifi",
-              "mention": "SWiFi",
-              "verification": "摘要称 SWiFi 为开源独立双频 MLO Wi-Fi 8 系统。",
-              "candidate": {
-                "name": "SWiFi",
-                "type": "product",
-                "aliases": [
-                  "SWiFi"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "siderix",
-              "mention": "Siderix",
-              "verification": "摘要称 Siderix 为自动软件到硬件编译与验证框架。",
-              "candidate": {
-                "name": "Siderix",
-                "type": "product",
-                "aliases": [
-                  "Siderix"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "SWiFi 与 Siderix 为编译生成关系，现有谓词域/值域不匹配，不强行建关系。"
@@ -32243,36 +32397,7 @@
         {
           "id": "e-a9a6713cd732cce12f852ab2",
           "state": "pending",
-          "entities": [
-            {
-              "key": "orange-spain",
-              "mention": "Orange Spain",
-              "verification": "原文称 Orange Spain 为马德里现网 5G SA 试验的运营商，试验在其现网基础设施上实施。",
-              "candidate": {
-                "name": "Orange Spain",
-                "type": "organization",
-                "aliases": [
-                  "Orange Spain"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "scheduler",
-              "mention": "AI-native Scheduler for Link Adaptation",
-              "verification": "原文称 AI-native Scheduler for Link Adaptation 用电信级 AI 模型分析实时无线条件并预测下行传输参数。",
-              "candidate": {
-                "name": "Ericsson AI-native Scheduler for Link Adaptation",
-                "type": "product",
-                "aliases": [
-                  "AI-native Scheduler for Link Adaptation"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "ericsson",
@@ -32288,9 +32413,9 @@
                 "source_locator": "正文第 3 段（调度器机制段）",
                 "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-ericsson",
-              "object_id": null
+              "object_id": "product-3273b9767d365a6c"
             }
           ],
           "trend_candidates": [],
@@ -32361,50 +32486,7 @@
         {
           "id": "e-af43e8228c6da80a0b475c0e",
           "state": "pending",
-          "entities": [
-            {
-              "key": "colt",
-              "mention": "Colt Technology Services",
-              "verification": "原文称 Colt 为全球数字基础设施公司、欧洲最大 B2B 运营商。",
-              "candidate": {
-                "name": "Colt Technology Services",
-                "type": "organization",
-                "aliases": [
-                  "Colt"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "relativity",
-              "mention": "Relativity Networks",
-              "verification": "原文称 Relativity Networks 构建分布式 AI 所需先进光网络技术。",
-              "candidate": {
-                "name": "Relativity Networks",
-                "type": "organization",
-                "aliases": [
-                  "Relativity Networks"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "chronocore",
-              "mention": "ChronoCore",
-              "verification": "原文称 ChronoCore 为 Relativity 的专利空芯光纤。",
-              "candidate": {
-                "name": "ChronoCore",
-                "type": "product",
-                "aliases": [
-                  "ChronoCore"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "relativity",
@@ -32420,9 +32502,9 @@
                 "source_locator": "About Relativity Networks section",
                 "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-0600b138b0fb4684",
+              "object_id": "product-deb3e46c67264687"
             }
           ],
           "trend_candidates": [],
@@ -33447,12 +33529,10 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
-        "e-158405ae5c7b65e1a5a7f1ca",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
-        "e-6176437a8a88cee9e75d3e05",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
@@ -40023,14 +40103,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-c09fb002cfe6b6129fdbbe305a9c7a07",
-          "kind": "semantic_enrichment",
-          "target_id": "e-6176437a8a88cee9e75d3e05",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
@@ -40996,11 +41068,11 @@
         "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 84,
-        "tasks": 151,
+        "tasks": 150,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "830f15d39d680db0df482308150b34d754d2283dd712793a71a1ea75db862a6f"
+      "snapshot": "971f7877db455cbb0c9c9ed97df9f2aba35eacd296e5bb589d5469cd03d5eb6e"
     }
   },
   "trends": {
@@ -41599,6 +41671,7 @@
           "org-96eebba49dbbf422",
           "org-aacca8bcb37aefa0",
           "org-b652e109ac0596b1",
+          "org-d8d02e583533f33f",
           "org-ericsson",
           "org-nvidia",
           "org-softbank"
@@ -41757,6 +41830,7 @@
           "org-5926e79c686d177c",
           "org-9fbf261b62c1d7c0",
           "org-e1146451a6d97e36",
+          "org-f446b610e3e745fa",
           "org-google"
         ],
         "first": "2026-11-03",
@@ -42428,6 +42502,7 @@
         "publishers": 3,
         "organizations": [
           "org-b652e109ac0596b1",
+          "org-d8d02e583533f33f",
           "org-ericsson",
           "org-nvidia",
           "org-softbank"
