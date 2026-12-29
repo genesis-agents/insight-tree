@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "858f2df8489ab0943e231ee62d4c8fad865e7147",
+ "records": [
+  {
+   "id": "r-7355b3845cee914cde27f6bf",
+   "subject": "org-573fac8406a351f6",
+   "predicate": "develops",
+   "object": "product-8a85f6d26934e389",
+   "evidence_ids": [
+    "e-2e34535db642df76aaf9111f"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "Avicena 开发 LightBundle microLED 光互联平台。",
+   "boundary": "限公告所述开发与量产合作阶段，未披露量产产能。",
+   "verification": "原文 About Avicena 明确其开发 LightBundle 架构。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-2e34535db642df76aaf9111f": "About Avicena 段"
+    },
+    "predicate_reason": "原文明确 Avicena 是 LightBundle 的开发方，故用 develops 而非泛化采用。"
+   }
+  },
+  {
+   "id": "r-a05b7d86772b87bcc8aa7bbe",
+   "subject": "tech-df7c9ae5abfcfe7f",
+   "predicate": "depends_on",
+   "object": "tech-d4c2274bb2c9f1e1",
+   "evidence_ids": [
+    "e-5de76b1afcfe65ea80e8d49a"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "CXL-PCM 器件经 CXL 互联接入内存池，其访问路径与持久化边界由 CXL 决定。",
+   "boundary": "限论文真实器件表征范围。",
+   "verification": "摘要明确 CXL 改变访问路径、控制器设计与持久化边界。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-5de76b1afcfe65ea80e8d49a": "摘要对比与发现段"
+    },
+    "predicate_reason": "器件实现实质依赖 CXL 互联的访问语义，缺失则不成立，故用 depends_on。"
+   }
+  },
+  {
+   "id": "r-281f14410e89b76a3b670bdb",
+   "subject": "product-8a85f6d26934e389",
+   "predicate": "uses",
+   "object": "tech-microled",
+   "evidence_ids": [
+    "e-641b369ac302c83f8bdb2d91"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "LightBundle 采用密集 microLED 阵列作为发射端。",
+   "boundary": "限厂商架构描述，未附独立能效实测。",
+   "verification": "原文明确 LightBundle uses dense microLED arrays。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "product",
+    "object_role": "technical_mechanism",
+    "mode": "research_prototype",
+    "source_locator": {
+     "e-641b369ac302c83f8bdb2d91": "原文架构描述段落 LightBundle uses dense microLED arrays 一句"
+    },
+    "predicate_reason": "原文明确产品以 microLED 阵列为实现手段，属于确切采用机制，故用 uses。"
+   }
+  },
+  {
+   "id": "r-8ebb764335f27c8a0df173cb",
+   "subject": "project-ec8207a3dde607f7",
+   "predicate": "runs_on",
+   "object": "product-d3ef2a5db87a473f",
+   "evidence_ids": [
+    "e-783ae33a25c4813369710336"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "vLLM Mamba ReplaySSM 前缀物化路径在 GB300 上调优运行。",
+   "boundary": "限该提交的调优条件，未附性能数字。",
+   "verification": "提交标题明确写明 tuned on GB300，2026-12-28 打开 commit 页面逐字核对无误。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-783ae33a25c4813369710336": "commit 标题"
+    },
+    "predicate_reason": "原文明确执行与调优平台为 GB300，属于确切运行平台关系，故用 runs_on。"
+   }
+  },
+  {
+   "id": "r-f0599e98abc8e8a9dd3e0eaa",
+   "subject": "org-5926e79c686d177c",
+   "predicate": "develops",
+   "object": "product-5d72436256ada538",
+   "evidence_ids": [
+    "e-8b508ad6297b88319f6ee614"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "Google DeepMind 开发并运营 Gemini 模型并为其部署密码分析防护。",
+   "boundary": "限公告所述 Carbon 与 Neon 两个模型。",
+   "verification": "原文以 our latest Gemini models 表述其开发运营关系。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-8b508ad6297b88319f6ee614": "原文防护部署段落 latest Gemini models Carbon and Neon 一句"
+    },
+    "predicate_reason": "原文明确 Gemini 为其模型产品，属于确切开发关系，故用 develops。"
+   }
+  },
+  {
+   "id": "r-a9cd4590a4b5bbb5f692ba50",
+   "subject": "project-ec8207a3dde607f7",
+   "predicate": "runs_on",
+   "object": "product-b44b0fdeea656059",
+   "evidence_ids": [
+    "e-c4b638a9f3dc90e28b7e6281"
+   ],
+   "checked_date": "2026-12-28",
+   "statement": "vLLM MXFP6 W6A16 线性内核在 AMD Instinct MI350（gfx950）上原生运行。",
+   "boundary": "限 gfx950 平台与 MXFP6 权重、16 位激活条件。",
+   "verification": "提交文档明确 MI350/MI355 原生运行及转换方式。 2026-12-28 晚间班复核原文与端点锚定。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-c4b638a9f3dc90e28b7e6281": "commit 文档段 quark.md"
+    },
+    "predicate_reason": "原文明确内核执行平台为 MI350，属于确切运行平台关系，故用 runs_on。"
+   }
+  }
+ ]
+}
