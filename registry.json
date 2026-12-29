@@ -43910,28 +43910,6 @@
     ],
     "indicator_queue": [
       {
-        "id": "accelerator-shipments",
-        "name": "AI 加速器出货量",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
-        "watch": [
-          {
-            "name": "NVIDIA 投资者关系",
-            "url": "https://investor.nvidia.com/"
-          },
-          {
-            "name": "SEC EDGAR",
-            "url": "https://www.sec.gov/edgar/search/"
-          }
-        ],
-        "last_checked": "2026-12-28",
-        "last_outcome": "无新数值"
-      },
-      {
         "id": "ai-cluster-accelerators",
         "name": "单个 AI 集群或部署的加速器数量",
         "state": "未覆盖",
@@ -43984,48 +43962,26 @@
         "last_outcome": "无新数值"
       },
       {
-        "id": "ai-ran-spectral-gain",
-        "name": "AI-RAN 频谱效率增益",
-        "state": "单时点",
+        "id": "accelerator-shipments",
+        "name": "AI 加速器出货量",
+        "state": "未覆盖",
         "cadence": "事件",
-        "last": "2026-12-03",
-        "age_days": 25,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
         "watch": [
           {
-            "name": "AI-RAN Alliance",
-            "url": "https://ai-ran.org/"
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
           },
           {
-            "name": "T-Mobile 新闻",
-            "url": "https://www.t-mobile.com/news"
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/edgar/search/"
           }
         ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "ai-fiber-route-miles",
-        "name": "面向 AI 的新建长途光纤路由里程",
-        "state": "单时点",
-        "cadence": "事件",
-        "last": "2026-12-17",
-        "age_days": 11,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
-        "watch": [
-          {
-            "name": "Zayo 新闻",
-            "url": "https://www.zayo.com/newsroom/"
-          },
-          {
-            "name": "Lumen 新闻",
-            "url": "https://news.lumen.com/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新数值"
       },
       {
         "id": "accelerator-scaleout-bandwidth",
@@ -44302,39 +44258,53 @@
         ],
         "last_checked": "2026-12-28",
         "last_outcome": "无新数值"
+      },
+      {
+        "id": "ai-ran-spectral-gain",
+        "name": "AI-RAN 频谱效率增益",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-03",
+        "age_days": 25,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
+        "watch": [
+          {
+            "name": "AI-RAN Alliance",
+            "url": "https://ai-ran.org/"
+          },
+          {
+            "name": "T-Mobile 新闻",
+            "url": "https://www.t-mobile.com/news"
+          }
+        ],
+        "last_checked": "2026-12-29",
+        "last_outcome": "找到数值"
+      },
+      {
+        "id": "ai-fiber-route-miles",
+        "name": "面向 AI 的新建长途光纤路由里程",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-17",
+        "age_days": 11,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
+        "watch": [
+          {
+            "name": "Zayo 新闻",
+            "url": "https://www.zayo.com/newsroom/"
+          },
+          {
+            "name": "Lumen 新闻",
+            "url": "https://news.lumen.com/"
+          }
+        ],
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新数值"
       }
     ],
     "expectation_queue": [
-      {
-        "id": "prop:o-dci-100t",
-        "kind": "命题检验",
-        "title": "新建 AI DCI 线路以 C+L 与 1.2T 单波为基线",
-        "node": "o-dci-100t",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。 推翻：期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "prop:o-dci-lean",
-        "kind": "命题检验",
-        "title": "DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合",
-        "node": "o-dci-lean",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。 推翻：公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "prop:o-dci-longhaul",
-        "kind": "命题检验",
-        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
-        "node": "o-dci-longhaul",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2028-12-31）",
-        "look_for": "成立：到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。 推翻：新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
-        "last_checked": null,
-        "last_outcome": null
-      },
       {
         "id": "prop:o-dci-mofn",
         "kind": "命题检验",
@@ -44454,6 +44424,36 @@
         "look_for": "缺少把电、光纵向扩展方案放在同一部署中比较的公开事实（例如同一客户的选型公告或分方案出货数据）；下一期在厂商财报与 OFC 2027 公告中查找。",
         "last_checked": "2026-12-28",
         "last_outcome": "找到事实"
+      },
+      {
+        "id": "prop:o-dci-100t",
+        "kind": "命题检验",
+        "title": "新建 AI DCI 线路以 C+L 与 1.2T 单波为基线",
+        "node": "o-dci-100t",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。 推翻：期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:o-dci-lean",
+        "kind": "命题检验",
+        "title": "DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合",
+        "node": "o-dci-lean",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。 推翻：公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:o-dci-longhaul",
+        "kind": "命题检验",
+        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
+        "node": "o-dci-longhaul",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2028-12-31）",
+        "look_for": "成立：到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。 推翻：新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
       }
     ],
     "rules": {
