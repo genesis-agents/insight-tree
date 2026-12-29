@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-29T13:00",
-    "owner": "scheduled-discovery-20261229-1300",
-    "role": "discovery",
-    "started_at": "2026-12-29T18:06:10Z",
-    "deadline": "2026-12-29T18:16:10Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -78,7 +69,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-29T18:06:10Z",
+  "updated_at": "2026-12-29T18:08:24Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -352,6 +343,19 @@
       "ended_at": "2026-12-29T15:07:13Z",
       "outcome": "budget",
       "note": "Existing weekly 2026-12-21..27 on main 074f0ce; exact report base 6c4a059: 128 verified, 49 period. Current 158 verified, 55 period, all 49 unique report evidence refs resolve verified. 30 added since base: 6 late prior-week, 10 new-week, 14 earlier/other; next-cycle triage, no rewrite/duplicate. Independent open/industry audit and Pages not checked; monthly/quarterly not due. Collector last frozen 12-28: 255 targets, 57 attempted, 198 unattempted, capacity gap 27; no 12-29 freeze observed. No business write; checkpoint for next eligible slot."
+    },
+    {
+      "slot": "2026-12-29T13:00",
+      "owner": "scheduled-discovery-20261229-1300",
+      "role": "discovery",
+      "started_at": "2026-12-29T18:06:10Z",
+      "deadline": "2026-12-29T18:16:10Z",
+      "requests": 20,
+      "phase": "historical",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+      "ended_at": "2026-12-29T18:08:24Z",
+      "outcome": "budget",
+      "note": "OIF historical optical unit: official event listing confirms 2026-10-13 workshop, IA directory lists 1600ZR not ZR+; registry verified OIF 1600ZR prior evidence, no ZR+ direct match. Held pending exact agenda-to-PDF link/current-work, independent event/semantic check. 90/365 partial only, no exhaustive enumeration or formal audit; other lanes and queues unchanged. Collector date 2026-12-28 only, 255 targets/57 attempts/198 unattempted, 27 capacity gap. No business write."
     }
   ],
   "coverage": {
@@ -375,8 +379,8 @@
       "domain": "oiforum.com",
       "window": 0,
       "status": "partial",
-      "note": "2026-12-26 industry/optical-device 实际检索 query=site:oiforum.com \"1600ZR+\" OIF project launch meeting announcement 2025 2026；打开原始公告 https://www.oiforum.com/oif-launches-1600zr-coherent-optical-retimed-tx-linear-rx-optical-energy-efficient-interfaces-projects-and-common-management-interface-specification-white-paper-at-q1-2024-technical-and-mae-meeting/，发布日期2024-01-30；其Interoperable 1600ZR+项目在2024年1月16–18日会议启动，补充2023-09的1600ZR项目，目的引入更高性能ZR+应用模式，属于规范项目启动而非完成IA或产品实测。2026-09-09正式1600ZR IA已在main证据 e-abcb0b2df097f7d13c7d4444；不能混同为ZR+现行规范。当前registry未见相同公告URL，候选 held：超出冻结365日窗口，不算增量/历史单位完成；尚未完成事件级语义去重及最新ZR+规范进展核查。下一轮实际查官方技术页和后续正式IA/公告，按事件日期与历史审计核对；本轮只样本。\n2026-12-28 historical/optical-device 单一工作单元，冻结365窗2025-12-24至2026-12-24，续OIF 1600ZR+项目状态。实际query=site:oiforum.com \"1600ZR+\" (implementation agreement OR project OR specifications) 2026 OIF coherent optical before:2026-12-25 after:2025-12-23；实际打开联盟原始技术研讨会PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8，页6（项目Q1 2024由Meta推动、含AT&T支持）、页7（1600ZR IA于2026-09完成）、页8（1600ZR+多跨点到点放大DWDM，C/L两波段，1600Gb/s目标1000km、1200Gb/s目标2000km；四个应用码；主要技术选择已有共识，约252GBd双数字子载波、16QAM/分层树概率整形、OFFC；当时预计1–2季度发布）；页9的1600CL属于另一项目，不作为本单元新增候选。上述是联盟当时的规范进展/目标和时间预期，不是现行最终IA、实际商用、产品互通测试或量产。打开结果未显示研讨会确切日期（文件名提示2026-10-13但不能据此认定事件日）；候选held，待核会议原始日程/标题页、正式IA目录及current-work原文是否已出版，再核全部实体、语义近邻及事件独立性。当前main 23c1653daf616b92e24ea900b795fa05c4b8a326 registry，现有e-abcb0b2df097f7d13c7d4444为2026-09-09 1600ZR单跨120km正式IA；不是ZR+。未见匹配本PDF/1600ZR+进展叶，不宣称完整去重。搜索命中官方IA目录/current-work，尚未实际打开，作为下一URL，不宣称目录已核实。此前2024-01-30项目启动仍在冻结365窗外；本轮仅一个PDF样本，无日期/档案分页边界；不登记30/90为完成，365仅partial，不能充当全量覆盖或已发布独立审计。",
-      "updated_at": "2026-12-28T21:03:03Z"
+      "note": "2026-12-26 industry/optical-device 实际检索 query=site:oiforum.com \"1600ZR+\" OIF project launch meeting announcement 2025 2026；打开原始公告 https://www.oiforum.com/oif-launches-1600zr-coherent-optical-retimed-tx-linear-rx-optical-energy-efficient-interfaces-projects-and-common-management-interface-specification-white-paper-at-q1-2024-technical-and-mae-meeting/，发布日期2024-01-30；其Interoperable 1600ZR+项目在2024年1月16–18日会议启动，补充2023-09的1600ZR项目，目的引入更高性能ZR+应用模式，属于规范项目启动而非完成IA或产品实测。2026-09-09正式1600ZR IA已在main证据 e-abcb0b2df097f7d13c7d4444；不能混同为ZR+现行规范。当前registry未见相同公告URL，候选 held：超出冻结365日窗口，不算增量/历史单位完成；尚未完成事件级语义去重及最新ZR+规范进展核查。下一轮实际查官方技术页和后续正式IA/公告，按事件日期与历史审计核对；本轮只样本。\n2026-12-28 historical/optical-device 单一工作单元，冻结365窗2025-12-24至2026-12-24，续OIF 1600ZR+项目状态。实际query=site:oiforum.com \"1600ZR+\" (implementation agreement OR project OR specifications) 2026 OIF coherent optical before:2026-12-25 after:2025-12-23；实际打开联盟原始技术研讨会PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8，页6（项目Q1 2024由Meta推动、含AT&T支持）、页7（1600ZR IA于2026-09完成）、页8（1600ZR+多跨点到点放大DWDM，C/L两波段，1600Gb/s目标1000km、1200Gb/s目标2000km；四个应用码；主要技术选择已有共识，约252GBd双数字子载波、16QAM/分层树概率整形、OFFC；当时预计1–2季度发布）；页9的1600CL属于另一项目，不作为本单元新增候选。上述是联盟当时的规范进展/目标和时间预期，不是现行最终IA、实际商用、产品互通测试或量产。打开结果未显示研讨会确切日期（文件名提示2026-10-13但不能据此认定事件日）；候选held，待核会议原始日程/标题页、正式IA目录及current-work原文是否已出版，再核全部实体、语义近邻及事件独立性。当前main 23c1653daf616b92e24ea900b795fa05c4b8a326 registry，现有e-abcb0b2df097f7d13c7d4444为2026-09-09 1600ZR单跨120km正式IA；不是ZR+。未见匹配本PDF/1600ZR+进展叶，不宣称完整去重。搜索命中官方IA目录/current-work，尚未实际打开，作为下一URL，不宣称目录已核实。此前2024-01-30项目启动仍在冻结365窗外；本轮仅一个PDF样本，无日期/档案分页边界；不登记30/90为完成，365仅partial，不能充当全量覆盖或已发布独立审计。\n2026-12-29 historical/optical-device 单元，冻结历史 2025-12-24—2026-12-24。实际 query=site:oiforum.com \"1600ZR+\" \"October\" \"2026\" workshop OIF coherent optical AI infrastructure implementation agreement；实际打开原始 OIF events https://www.oiforum.com/meetings-events/speaking-engagements-and-supported-events/ 的65–69行，确认 OIF Workshop – Enabling an Open, Scalable, Sustainable AI Infrastructure 于2026-10-13在San Jose举行（同OCP Global Summit）；链接为官方活动专页，尚未点击验证该专页与已查研讨会PDF的直接对应。此前台账PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8 的文件名日期与官方活动日期相符，但本轮未重开页8；该研讨会日期已核，具体PDF会议归属仍待专页直接链接确认。实际打开 OIF IA 正式目录 https://www.oiforum.com/technical-work/implementation-agreements-ias/ 的31–42行：1600G coherent条目仅列2026年9月 OIF-1600ZR-01.0，无1600ZR+条目；不能以目录未列证明全球不存在规范或厂商私有实现；仍待current-work/专页。该目录支持将1600ZR首版IA与1600ZR+项目研讨进展区分，不能把目标当量产或实测。实时main 074f0ce02ed707c8863c03486367eb046deb9db4 registry仅见现有1600ZR发布叶 e-abcb0b2df097f7d13c7d4444（2026-09-09，单跨120km）；未见1600ZR+专项叶，OIF规范实体 org-515be83ca6902753，1600ZR standard-2e1df43ce3fca2a2，不将二者混同。候选held: 下一步打开活动专页及 current-work，验证PDF直接映射、具体披露与事件独立性、所有语义近邻及实体/API准入；无Issue/PR。本轮两条原始页面样本，10月13日落冻结90日/365日窗口，仅partial，未穷举域日期和分页；30日未覆盖。未出版独立审计。",
+      "updated_at": "2026-12-29T18:08:24Z"
     },
     "celestica.com|0": {
       "domain": "celestica.com",
@@ -446,11 +450,20 @@
       "status": "partial",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "note": "2026-12-28 historical/optical-device 单一工作单元，冻结365窗2025-12-24至2026-12-24，续OIF 1600ZR+项目状态。实际query=site:oiforum.com \"1600ZR+\" (implementation agreement OR project OR specifications) 2026 OIF coherent optical before:2026-12-25 after:2025-12-23；实际打开联盟原始技术研讨会PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8，页6（项目Q1 2024由Meta推动、含AT&T支持）、页7（1600ZR IA于2026-09完成）、页8（1600ZR+多跨点到点放大DWDM，C/L两波段，1600Gb/s目标1000km、1200Gb/s目标2000km；四个应用码；主要技术选择已有共识，约252GBd双数字子载波、16QAM/分层树概率整形、OFFC；当时预计1–2季度发布）；页9的1600CL属于另一项目，不作为本单元新增候选。上述是联盟当时的规范进展/目标和时间预期，不是现行最终IA、实际商用、产品互通测试或量产。打开结果未显示研讨会确切日期（文件名提示2026-10-13但不能据此认定事件日）；候选held，待核会议原始日程/标题页、正式IA目录及current-work原文是否已出版，再核全部实体、语义近邻及事件独立性。当前main 23c1653daf616b92e24ea900b795fa05c4b8a326 registry，现有e-abcb0b2df097f7d13c7d4444为2026-09-09 1600ZR单跨120km正式IA；不是ZR+。未见匹配本PDF/1600ZR+进展叶，不宣称完整去重。搜索命中官方IA目录/current-work，尚未实际打开，作为下一URL，不宣称目录已核实。此前2024-01-30项目启动仍在冻结365窗外；本轮仅一个PDF样本，无日期/档案分页边界；不登记30/90为完成，365仅partial，不能充当全量覆盖或已发布独立审计。",
-      "updated_at": "2026-12-28T21:03:03Z"
+      "note": "2026-12-28 historical/optical-device 单一工作单元，冻结365窗2025-12-24至2026-12-24，续OIF 1600ZR+项目状态。实际query=site:oiforum.com \"1600ZR+\" (implementation agreement OR project OR specifications) 2026 OIF coherent optical before:2026-12-25 after:2025-12-23；实际打开联盟原始技术研讨会PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8，页6（项目Q1 2024由Meta推动、含AT&T支持）、页7（1600ZR IA于2026-09完成）、页8（1600ZR+多跨点到点放大DWDM，C/L两波段，1600Gb/s目标1000km、1200Gb/s目标2000km；四个应用码；主要技术选择已有共识，约252GBd双数字子载波、16QAM/分层树概率整形、OFFC；当时预计1–2季度发布）；页9的1600CL属于另一项目，不作为本单元新增候选。上述是联盟当时的规范进展/目标和时间预期，不是现行最终IA、实际商用、产品互通测试或量产。打开结果未显示研讨会确切日期（文件名提示2026-10-13但不能据此认定事件日）；候选held，待核会议原始日程/标题页、正式IA目录及current-work原文是否已出版，再核全部实体、语义近邻及事件独立性。当前main 23c1653daf616b92e24ea900b795fa05c4b8a326 registry，现有e-abcb0b2df097f7d13c7d4444为2026-09-09 1600ZR单跨120km正式IA；不是ZR+。未见匹配本PDF/1600ZR+进展叶，不宣称完整去重。搜索命中官方IA目录/current-work，尚未实际打开，作为下一URL，不宣称目录已核实。此前2024-01-30项目启动仍在冻结365窗外；本轮仅一个PDF样本，无日期/档案分页边界；不登记30/90为完成，365仅partial，不能充当全量覆盖或已发布独立审计。\n2026-12-29 historical/optical-device 单元，冻结历史 2025-12-24—2026-12-24。实际 query=site:oiforum.com \"1600ZR+\" \"October\" \"2026\" workshop OIF coherent optical AI infrastructure implementation agreement；实际打开原始 OIF events https://www.oiforum.com/meetings-events/speaking-engagements-and-supported-events/ 的65–69行，确认 OIF Workshop – Enabling an Open, Scalable, Sustainable AI Infrastructure 于2026-10-13在San Jose举行（同OCP Global Summit）；链接为官方活动专页，尚未点击验证该专页与已查研讨会PDF的直接对应。此前台账PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8 的文件名日期与官方活动日期相符，但本轮未重开页8；该研讨会日期已核，具体PDF会议归属仍待专页直接链接确认。实际打开 OIF IA 正式目录 https://www.oiforum.com/technical-work/implementation-agreements-ias/ 的31–42行：1600G coherent条目仅列2026年9月 OIF-1600ZR-01.0，无1600ZR+条目；不能以目录未列证明全球不存在规范或厂商私有实现；仍待current-work/专页。该目录支持将1600ZR首版IA与1600ZR+项目研讨进展区分，不能把目标当量产或实测。实时main 074f0ce02ed707c8863c03486367eb046deb9db4 registry仅见现有1600ZR发布叶 e-abcb0b2df097f7d13c7d4444（2026-09-09，单跨120km）；未见1600ZR+专项叶，OIF规范实体 org-515be83ca6902753，1600ZR standard-2e1df43ce3fca2a2，不将二者混同。候选held: 下一步打开活动专页及 current-work，验证PDF直接映射、具体披露与事件独立性、所有语义近邻及实体/API准入；无Issue/PR。本轮两条原始页面样本，10月13日落冻结90日/365日窗口，仅partial，未穷举域日期和分页；30日未覆盖。未出版独立审计。",
+      "updated_at": "2026-12-29T18:08:24Z"
+    },
+    "oiforum.com|90": {
+      "domain": "oiforum.com",
+      "window": 90,
+      "status": "partial",
+      "from": "2026-09-25",
+      "to": "2026-12-24",
+      "note": "2026-12-29 historical/optical-device 单元，冻结历史 2025-12-24—2026-12-24。实际 query=site:oiforum.com \"1600ZR+\" \"October\" \"2026\" workshop OIF coherent optical AI infrastructure implementation agreement；实际打开原始 OIF events https://www.oiforum.com/meetings-events/speaking-engagements-and-supported-events/ 的65–69行，确认 OIF Workshop – Enabling an Open, Scalable, Sustainable AI Infrastructure 于2026-10-13在San Jose举行（同OCP Global Summit）；链接为官方活动专页，尚未点击验证该专页与已查研讨会PDF的直接对应。此前台账PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8 的文件名日期与官方活动日期相符，但本轮未重开页8；该研讨会日期已核，具体PDF会议归属仍待专页直接链接确认。实际打开 OIF IA 正式目录 https://www.oiforum.com/technical-work/implementation-agreements-ias/ 的31–42行：1600G coherent条目仅列2026年9月 OIF-1600ZR-01.0，无1600ZR+条目；不能以目录未列证明全球不存在规范或厂商私有实现；仍待current-work/专页。该目录支持将1600ZR首版IA与1600ZR+项目研讨进展区分，不能把目标当量产或实测。实时main 074f0ce02ed707c8863c03486367eb046deb9db4 registry仅见现有1600ZR发布叶 e-abcb0b2df097f7d13c7d4444（2026-09-09，单跨120km）；未见1600ZR+专项叶，OIF规范实体 org-515be83ca6902753，1600ZR standard-2e1df43ce3fca2a2，不将二者混同。候选held: 下一步打开活动专页及 current-work，验证PDF直接映射、具体披露与事件独立性、所有语义近邻及实体/API准入；无Issue/PR。本轮两条原始页面样本，10月13日落冻结90日/365日窗口，仅partial，未穷举域日期和分页；30日未覆盖。未出版独立审计。",
+      "updated_at": "2026-12-29T18:08:24Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
