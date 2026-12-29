@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 73,
+    "requests": 82,
     "cap": 171,
-    "cursor": "caterpillar.com"
+    "cursor": "cisco.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -559,6 +559,35 @@
       "caterpillar.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "chipsandcheese.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ciena.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "cisco.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
         "requests": 2,
         "route": "page"
       }
@@ -2115,7 +2144,7 @@
       "route_url": "https://www.celestica.com/",
       "preferred_url": "https://www.celestica.com/",
       "route_kind": "page",
-      "digest": "9a4e97fe1d2f76d1bee2dd37e3bce452ecb25ddea0a6100ca84e250e9637b59d",
+      "digest": "6834e8bf01d87a65d8d8ea32377c2159ef1bd7ca0da8b5f2d042270924a505c2",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2175,8 +2204,8 @@
       "route_url": "https://www.cerebras.ai/",
       "preferred_url": "https://www.cerebras.ai/",
       "route_kind": "page",
-      "digest": "126e18306bcf05d0e37f0b0e68f0bdcf64c7be3c262e2875e1631fc90eb6a083",
-      "etag": "\"44gwcatzbebsnz\"",
+      "digest": "a43b727be34d2e0fc1a838a9368b13d1bb97c38eae97c67b4ffbcc4929a2a4d3",
+      "etag": "\"11b37lam5l9bso9\"",
       "modified": null,
       "seen": [
         "c7518c16195a3e6efcd171b545d2064320176b5d83d1df3248cca0c819729c07",
@@ -2213,7 +2242,7 @@
       "route_url": "https://www.cisco.com/",
       "preferred_url": "https://www.cisco.com/",
       "route_kind": "page",
-      "digest": "eecec098d65fef25b55974dc078551b7cc1cb89b2d26283f52a1eebc465b2f39",
+      "digest": "cd2c951bcb4422f517a2123fb32fe0458e6aacb58ec8c222f88a49245ac7269a",
       "etag": null,
       "modified": null,
       "seen": [
@@ -3265,8 +3294,8 @@
       "route_url": "https://chipsandcheese.com/feed",
       "preferred_url": "https://chipsandcheese.com/feed",
       "route_kind": "page",
-      "digest": "2020a49ceb56712b8f682917bc905033a66b5bbe0a5abc6c35c442f84b64adfe",
-      "etag": "W/\"1acebc-eqtg+OPSORQFkfwNq/dQQGXqCdY\"",
+      "digest": "62a89f361ab886bef2f40b462058a000a86555d0fe534708abe194773cde656e",
+      "etag": "W/\"1acebc-77tAXO2xmA9s0S7AYYTVnhqwwaw\"",
       "modified": null,
       "seen": []
     },
@@ -8230,5 +8259,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:00:17.457477Z"
+  "updated_at": "2026-12-29T19:01:04.238743Z"
 }
