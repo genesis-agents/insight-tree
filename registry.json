@@ -26741,6 +26741,37 @@
         }
       },
       {
+        "id": "r-0d9550ece656c8ea4c1ef7a6",
+        "subject": "org-ericsson",
+        "predicate": "develops",
+        "object": "product-3273b9767d365a6c",
+        "evidence_ids": [
+          "e-a9a6713cd732cce12f852ab2"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Ericsson 开发 AI 原生链路自适应调度器并在 Orange Spain 现网试验。",
+        "boundary": "限公告所述试验部署。",
+        "verification": "原文称 Ericsson's AI-native Scheduler 并描述其工作方式，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-a9a6713cd732cce12f852ab2": "正文第 3 段（调度器机制段）"
+          },
+          "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
+        },
+        "sources": [
+          {
+            "id": "e-a9a6713cd732cce12f852ab2",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+            "event_date": "2026-12-03"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-0f93dcfb324c34fc39c6a6e5",
         "subject": "tech-49fcb268ee7041c8",
         "predicate": "uses",
@@ -27475,6 +27506,37 @@
             "id": "e-8bae84526f50f2966cf79e6d",
             "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
             "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-4152637094f8161a3eba8d11",
+        "subject": "tech-5d59b2b96755e2c6",
+        "predicate": "uses",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-2d74ef904bedc3214d6a55be"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "LEND 借目标模型注意力头读取其 KV Cache 获取远端上下文。",
+        "boundary": "限论文方法设计与实验。",
+        "verification": "摘要明确冻结注意力头读取目标模型 KV cache，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-2d74ef904bedc3214d6a55be": "Abstract section"
+          },
+          "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
+        },
+        "sources": [
+          {
+            "id": "e-2d74ef904bedc3214d6a55be",
+            "source_url": "https://arxiv.org/abs/2612.45079",
+            "event_date": "2026-12-28"
           }
         ],
         "semantic_contract": "structured"
@@ -28329,6 +28391,37 @@
           }
         ],
         "semantic_contract": "legacy_unreviewed"
+      },
+      {
+        "id": "r-7e59db5b56a4a041adca7d01",
+        "subject": "org-0600b138b0fb4684",
+        "predicate": "develops",
+        "object": "product-deb3e46c67264687",
+        "evidence_ids": [
+          "e-af43e8228c6da80a0b475c0e"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Relativity Networks 开发 ChronoCore 空芯光纤并在 Colt 伦敦网络验证。",
+        "boundary": "限公告所述概念验证部署。",
+        "verification": "原文 About 段明确 ChronoCore 为其专利空芯光纤，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-af43e8228c6da80a0b475c0e": "About Relativity Networks section"
+          },
+          "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-af43e8228c6da80a0b475c0e",
+            "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+            "event_date": "2026-10-13"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-7eff26966e71696535a96898",
@@ -29709,6 +29802,16 @@
           "r-b9598db8a7a49a952e0b5337",
           "r-dbe67b81352a7f04162e8ce4"
         ]
+      },
+      {
+        "path": "ontology/relations/2026-12-29-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-29",
+        "relation_ids": [
+          "r-0d9550ece656c8ea4c1ef7a6",
+          "r-7e59db5b56a4a041adca7d01",
+          "r-4152637094f8161a3eba8d11"
+        ]
       }
     ],
     "precision_confirmations": [
@@ -30397,10 +30500,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 72,
-        "closed": 63,
+        "pending": 69,
+        "closed": 66,
         "entity_candidates": 54,
-        "relation_candidates": 61,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -30981,28 +31084,9 @@
         },
         {
           "id": "e-2d74ef904bedc3214d6a55be",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "lend",
-              "predicate": "uses",
-              "object": "kv",
-              "statement": "LEND 借目标模型注意力头读取其 KV Cache 获取远端上下文。",
-              "boundary": "限论文方法设计与实验。",
-              "verification": "摘要明确冻结注意力头读取目标模型 KV cache。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "information_state",
-                "mode": "experiment",
-                "source_locator": "Abstract section",
-                "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
-              },
-              "state": "ready",
-              "subject_id": "tech-5d59b2b96755e2c6",
-              "object_id": "tech-kv-cache"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -32404,28 +32488,9 @@
         },
         {
           "id": "e-a9a6713cd732cce12f852ab2",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "ericsson",
-              "predicate": "develops",
-              "object": "scheduler",
-              "statement": "Ericsson 开发 AI 原生链路自适应调度器并在 Orange Spain 现网试验。",
-              "boundary": "限公告所述试验部署。",
-              "verification": "原文称 Ericsson's AI-native Scheduler 并描述其工作方式。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "正文第 3 段（调度器机制段）",
-                "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
-              },
-              "state": "ready",
-              "subject_id": "org-ericsson",
-              "object_id": "product-3273b9767d365a6c"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -32493,28 +32558,9 @@
         },
         {
           "id": "e-af43e8228c6da80a0b475c0e",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "relativity",
-              "predicate": "develops",
-              "object": "chronocore",
-              "statement": "Relativity Networks 开发 ChronoCore 空芯光纤并在 Colt 伦敦网络验证。",
-              "boundary": "限公告所述概念验证部署。",
-              "verification": "原文 About 段明确 ChronoCore 为其专利空芯光纤。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "About Relativity Networks section",
-                "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-0600b138b0fb4684",
-              "object_id": "product-deb3e46c67264687"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -33601,8 +33647,8 @@
     },
     "health": {
       "verified_evidence": 158,
-      "evidence_with_relations": 61,
-      "entities_with_relations": 120,
+      "evidence_with_relations": 64,
+      "entities_with_relations": 124,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -37721,6 +37767,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-1b852c82472e290e6fbf37d3735754b2",
+          "relation_id": "r-7e59db5b56a4a041adca7d01",
+          "event_id": "evt-e1cf8ba9b91601b9c5ba38ea7e5efca3",
+          "evidence_id": "e-af43e8228c6da80a0b475c0e",
+          "subject": "org-0600b138b0fb4684",
+          "predicate": "develops",
+          "object": "product-deb3e46c67264687",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "About Relativity Networks section",
+          "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+          "source_event_date": "2026-10-13",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-1dc7305ce6cd23c61d6440a0a103f9d9",
           "relation_id": "r-b9598db8a7a49a952e0b5337",
           "event_id": "evt-eb69127b10cdf47fedf9b13af19e4bde",
@@ -38841,6 +38907,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-a71412d2ee47b7c22eacb3c2ba641e9b",
+          "relation_id": "r-0d9550ece656c8ea4c1ef7a6",
+          "event_id": "evt-a5be5a27c2d2b1c9dfaa6dd3af2e7332",
+          "evidence_id": "e-a9a6713cd732cce12f852ab2",
+          "subject": "org-ericsson",
+          "predicate": "develops",
+          "object": "product-3273b9767d365a6c",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "正文第 3 段（调度器机制段）",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+          "source_event_date": "2026-12-03",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-a90845b2ebf211bcb58e12cc7f9bbfca",
           "relation_id": "r-3c7b3b4037ea2c43a4acca42",
           "event_id": "evt-85771c8de9d09212da201b5d91cc7d39",
@@ -39361,6 +39447,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-deaee77caf32afc9045fcd783650b0a0",
+          "relation_id": "r-4152637094f8161a3eba8d11",
+          "event_id": "evt-39572df40a3ca809dd5078163288bf30",
+          "evidence_id": "e-2d74ef904bedc3214d6a55be",
+          "subject": "tech-5d59b2b96755e2c6",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract section",
+          "source_url": "https://arxiv.org/abs/2612.45079",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-e0f869b5d617b58dd0c9517e8f9abdde",
           "relation_id": "r-5e47bd041fd7be52ecbe0631",
           "event_id": "evt-513d8806f2652795318efe0946838ea1",
@@ -39783,14 +39889,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-0d5f933bdfb4217715f6463b2d1b2f51",
-          "kind": "semantic_enrichment",
-          "target_id": "e-a9a6713cd732cce12f852ab2",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -40183,14 +40281,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-de64a5a573d1110e9c1b5e0b9d56cf18",
-          "kind": "semantic_enrichment",
-          "target_id": "e-2d74ef904bedc3214d6a55be",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
@@ -40290,14 +40380,6 @@
           "id": "task-fae5cfcbc0e4389f9663dc85f82550ca",
           "kind": "semantic_enrichment",
           "target_id": "e-8978553a8ccbe4bd38c91713",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-fb31b63feea74f2fbbc7b92b23175a4e",
-          "kind": "semantic_enrichment",
-          "target_id": "e-af43e8228c6da80a0b475c0e",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -41073,14 +41155,14 @@
       "feedback": [],
       "metrics": {
         "events": 158,
-        "active_assertion_anchors": 94,
+        "active_assertion_anchors": 97,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 84,
-        "tasks": 150,
+        "structured_active_anchors": 87,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "971f7877db455cbb0c9c9ed97df9f2aba35eacd296e5bb589d5469cd03d5eb6e"
+      "snapshot": "9a179f1db893ed388fc8af5927e434ea6662da3380d08f23e53c30b03c41fdd8"
     }
   },
   "trends": {
