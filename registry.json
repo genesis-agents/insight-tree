@@ -42858,72 +42858,6 @@
         "last_outcome": "无新数值"
       },
       {
-        "id": "scaleup-domain-size",
-        "name": "超节点单域加速器数量",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2025-04-08",
-        "age_days": 629,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
-        "watch": [
-          {
-            "name": "UALink 联盟",
-            "url": "https://ualinkconsortium.org/"
-          },
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "dc-flexible-load",
-        "name": "数据中心可调负载签约容量",
-        "state": "单时点",
-        "cadence": "事件",
-        "last": "2026-03-19",
-        "age_days": 284,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
-        "watch": [
-          {
-            "name": "Google 博客",
-            "url": "https://blog.google/"
-          },
-          {
-            "name": "EPRI DCFlex",
-            "url": "https://msites.epri.com/dcflex"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "us-midband-spectrum",
-        "name": "美国新释放中频段频谱",
-        "state": "单时点",
-        "cadence": "事件",
-        "last": "2026-07-22",
-        "age_days": 159,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
-        "watch": [
-          {
-            "name": "FCC 拍卖",
-            "url": "https://www.fcc.gov/auctions"
-          },
-          {
-            "name": "FCC 文件",
-            "url": "https://docs.fcc.gov/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
         "id": "ai-ran-spectral-gain",
         "name": "AI-RAN 频谱效率增益",
         "state": "单时点",
@@ -43176,39 +43110,75 @@
         ],
         "last_checked": "2026-12-27",
         "last_outcome": "找到数值"
+      },
+      {
+        "id": "scaleup-domain-size",
+        "name": "超节点单域加速器数量",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2025-04-08",
+        "age_days": 629,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
+        "watch": [
+          {
+            "name": "UALink 联盟",
+            "url": "https://ualinkconsortium.org/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          }
+        ],
+        "last_checked": "2026-12-28",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "dc-flexible-load",
+        "name": "数据中心可调负载签约容量",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-03-19",
+        "age_days": 284,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
+        "watch": [
+          {
+            "name": "Google 博客",
+            "url": "https://blog.google/"
+          },
+          {
+            "name": "EPRI DCFlex",
+            "url": "https://msites.epri.com/dcflex"
+          }
+        ],
+        "last_checked": "2026-12-28",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "us-midband-spectrum",
+        "name": "美国新释放中频段频谱",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-07-22",
+        "age_days": 159,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
+        "watch": [
+          {
+            "name": "FCC 拍卖",
+            "url": "https://www.fcc.gov/auctions"
+          },
+          {
+            "name": "FCC 文件",
+            "url": "https://docs.fcc.gov/"
+          }
+        ],
+        "last_checked": "2026-12-28",
+        "last_outcome": "无新数值"
       }
     ],
     "expectation_queue": [
-      {
-        "id": "gap:monthly-2026-11-30:clues:0",
-        "kind": "期望定位缺口",
-        "title": "开放超节点互联中的内存语义与网络语义仍需按工作负载区分",
-        "node": null,
-        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:monthly-2026-11-30:clues:1",
-        "kind": "期望定位缺口",
-        "title": "microLED 芯片间光互联应补齐链路工程与生产验证",
-        "node": null,
-        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:weekly-2026-12-27:major_topics:0",
-        "kind": "期望定位缺口",
-        "title": "Scale-up 电光选型",
-        "node": null,
-        "reason": "weekly-2026-12-27 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "缺少把电、光纵向扩展方案放在同一部署中比较的公开事实（例如同一客户的选型公告或分方案出货数据）；下一期在厂商财报与 OFC 2027 公告中查找。",
-        "last_checked": null,
-        "last_outcome": null
-      },
       {
         "id": "prop:o-dci-100t",
         "kind": "命题检验",
@@ -43326,6 +43296,36 @@
         "node": null,
         "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
         "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:monthly-2026-11-30:clues:0",
+        "kind": "期望定位缺口",
+        "title": "开放超节点互联中的内存语义与网络语义仍需按工作负载区分",
+        "node": null,
+        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:monthly-2026-11-30:clues:1",
+        "kind": "期望定位缺口",
+        "title": "microLED 芯片间光互联应补齐链路工程与生产验证",
+        "node": null,
+        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-28",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:weekly-2026-12-27:major_topics:0",
+        "kind": "期望定位缺口",
+        "title": "Scale-up 电光选型",
+        "node": null,
+        "reason": "weekly-2026-12-27 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "缺少把电、光纵向扩展方案放在同一部署中比较的公开事实（例如同一客户的选型公告或分方案出货数据）；下一期在厂商财报与 OFC 2027 公告中查找。",
         "last_checked": "2026-12-28",
         "last_outcome": "找到事实"
       }

@@ -1,0 +1,413 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-28",
+ "scan_base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326",
+ "base_sha": "268dabadb0b8c80abadf8ef946eb9f2b27f5f7e6",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "microLED chip-to-chip optical interconnect production validation announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+   ],
+   "candidate_ids": [
+    "avicena-ennostar"
+   ],
+   "notes": "开放路查 microLED 生产验证，命中 Avicena/Ennostar 官方稿并打开核实入库。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "optical-device",
+   "window_days": 90,
+   "from": "2026-09-29",
+   "to": "2026-12-28",
+   "query": "Avicena Ennostar LightBundle microLED partnership December 2 2026 site:avicena.tech OR site:businesswire.com",
+   "status": "completed",
+   "opened_urls": [
+    "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+   ],
+   "candidate_ids": [
+    "avicena-series-c"
+   ],
+   "notes": "产业路追官方源，命中 Avicena C 轮融资官方稿并打开核实入库。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "arXiv December 2026 scale-up interconnect memory semantics UALink CXL AI cluster paper",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.24477v1"
+   ],
+   "candidate_ids": [
+    "cxl-pcm"
+   ],
+   "notes": "科研路查内存语义，命中 CXL-PCM 真实器件表征论文并打开摘要核实入库。"
+  },
+  {
+   "id": "q4",
+   "lane": "industry",
+   "group": "optical-wan",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "dark fiber managed optical network data center interconnect announcement December 2026 operator official",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "zayo-mofn"
+   ],
+   "notes": "产业路查光网络，Zayo MOFN 已在树中，记 duplicate。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "optical-wan",
+   "window_days": 90,
+   "from": "2026-09-29",
+   "to": "2026-12-28",
+   "query": "optical networking company acquisition regulatory approval earnings order December 2026 official announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+   ],
+   "candidate_ids": [
+    "prysmian-tkh"
+   ],
+   "notes": "市场路查并购，命中 Prysmian 收购 TKH 光纤业务当日官方稿并打开核实入库。"
+  },
+  {
+   "id": "q6",
+   "lane": "historical",
+   "group": "compute",
+   "window_days": 90,
+   "from": "2026-09-29",
+   "to": "2026-12-28",
+   "query": "HBM advanced packaging capacity expansion announcement October November 2026 official SK hynix Micron Samsung",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility"
+   ],
+   "candidate_ids": [
+    "micron-singapore"
+   ],
+   "notes": "历史路 90 日窗口查 HBM 封装产能，Micron 新加坡首台设备进厂打开原文核实入库。"
+  },
+  {
+   "id": "q7",
+   "lane": "open",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-28",
+   "to": "2026-12-28",
+   "query": "post-quantum cryptography migration deployment announcement December 2026 government operator official",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+   ],
+   "candidate_ids": [
+    "nsa-pqc"
+   ],
+   "notes": "开放路查 PQC 迁移，命中 NSA 立即加速迁移声明并打开官网核实入库。"
+  },
+  {
+   "id": "q8",
+   "lane": "open",
+   "group": "compute",
+   "window_days": 7,
+   "from": "2026-12-21",
+   "to": "2026-12-28",
+   "query": "2026-12-28 evening digest classification vLLM DeepMind MiniMax MAGI-2 WorldClaw OAra",
+   "status": "completed",
+   "opened_urls": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://github.com/vllm-project/vllm/commit/dfca3785",
+    "https://github.com/vllm-project/vllm/commit/b6b8529f"
+   ],
+   "candidate_ids": [
+    "deepmind-gemini",
+    "vllm-gb300",
+    "vllm-mxfp6",
+    "digest-rejected"
+   ],
+   "notes": "当日晚报 7 条逐条分类：3 条 AI 基础设施/安全入库，4 条模型/智能体不入并计数。"
+  },
+  {
+   "id": "q9",
+   "lane": "industry",
+   "group": "network",
+   "window_days": 365,
+   "from": "2025-12-28",
+   "to": "2026-12-28",
+   "query": "UALink Consortium specifications 200G scale-up indicator watch page",
+   "status": "completed",
+   "opened_urls": [
+    "https://ualinkconsortium.org/",
+    "https://www.businesswire.com/news/home/20260407620696/en/Ultra-Accelerator-Link-UALink-Consortium-Publishes-Four-Specifications-Defining-In-Network-Compute-Chiplets-Manageability-and-200G-Performance"
+   ],
+   "candidate_ids": [
+    "ualink-specs"
+   ],
+   "notes": "指标核查打开 UALink 联盟官网，命中 2026-04-07 四项规范发布并打开原文核实入库，带 scaleup-lane-rate 观测。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "avicena-ennostar",
+   "title": "Avicena 与 Ennostar 合作量产 LightBundle microLED 光互联产品",
+   "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
+   "event_date": "2026-12-02",
+   "event_key": "avicena-ennostar-lightbundle-manufacturing-20261202",
+   "disposition": "published",
+   "reason": "open 路命中，官方稿核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-2e34535db642df76aaf9111f",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "avicena-series-c",
+   "title": "Avicena 完成逾 1 亿美元 C 轮融资推进 LightBundle 商业化",
+   "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/",
+   "event_date": "2026-11-24",
+   "event_key": "avicena-series-c-100m-lightbundle-20261124",
+   "disposition": "published",
+   "reason": "industry 路命中，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-641b369ac302c83f8bdb2d91",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "cxl-pcm",
+   "title": "CXL-PCM 真实器件表征：CXL 改变持久内存的持久化屏障开销",
+   "source_url": "https://arxiv.org/abs/2612.24477v1",
+   "event_date": "2026-12-15",
+   "event_key": "cxl-pcm-characterization-arxiv-2612.24477-20261215",
+   "disposition": "published",
+   "reason": "science 路命中，摘要核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-5de76b1afcfe65ea80e8d49a",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "zayo-mofn",
+   "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+   "event_date": "2026-12-17",
+   "event_key": "zayo-north-america-fiber-expansion-20261217",
+   "disposition": "duplicate",
+   "reason": "与 registry 已有 Zayo MOFN 节点同源同事件。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-eb369291255846a7f4ca1681"
+  },
+  {
+   "id": "prysmian-tkh",
+   "title": "Prysmian 以 2.25 亿欧元企业价值收购 TKH 光纤业务",
+   "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+   "event_date": "2026-12-28",
+   "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
+   "disposition": "published",
+   "reason": "market 路命中，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-ed61fdcef326ebb848f4f3a0",
+   "upload_issue": 270,
+   "merge_pr": 271
+  },
+  {
+   "id": "micron-singapore",
+   "title": "Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出",
+   "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+   "event_date": "2026-11-19",
+   "event_key": "micron-singapore-hbm-packaging-tool-move-in-20261119",
+   "disposition": "published",
+   "reason": "historical 路命中，EDB 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-e3a22073a1d53e95f6a75e13",
+   "upload_issue": 270,
+   "merge_pr": 271
+  },
+  {
+   "id": "nsa-pqc",
+   "title": "NSA 要求国家安全系统立即加速向后量子密码迁移",
+   "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "event_date": "2026-12-02",
+   "event_key": "nsa-immediate-post-quantum-transition-20261202",
+   "disposition": "published",
+   "reason": "open 路命中，NSA 官网核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-6fde99dd770f789ebfe185e1",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "deepmind-gemini",
+   "title": "Google DeepMind 为 Gemini 增加密码分析专用防护",
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "event_date": "2026-12-27",
+   "event_key": "deepmind-gemini-cryptanalysis-safeguards-20261227",
+   "disposition": "published",
+   "reason": "晚报分类入库，官方博客核实。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-8b508ad6297b88319f6ee614",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "vllm-gb300",
+   "title": "vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格",
+   "source_url": "https://github.com/vllm-project/vllm/commit/dfca3785",
+   "event_date": "2026-12-28",
+   "event_key": "vllm-mamba-replayssm-gb300-persistent-grid-20261228",
+   "disposition": "published",
+   "reason": "晚报分类入库，commit 核实。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-783ae33a25c4813369710336",
+   "upload_issue": 275,
+   "merge_pr": 276
+  },
+  {
+   "id": "vllm-mxfp6",
+   "title": "vLLM 新增 ROCm MXFP6 W6A16 线性内核，MI350/MI355 原生运行",
+   "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f",
+   "event_date": "2026-12-28",
+   "event_key": "vllm-rocm-mxfp6-w6a16-gfx950-20261228",
+   "disposition": "published",
+   "reason": "晚报分类入库，commit 核实。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-c4b638a9f3dc90e28b7e6281",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "ualink-specs",
+   "title": "UALink 联盟发布四项规范：Common 2.0 与 200G DL/PL 2.0 等",
+   "source_url": "https://www.businesswire.com/news/home/20260407620696/en/Ultra-Accelerator-Link-UALink-Consortium-Publishes-Four-Specifications-Defining-In-Network-Compute-Chiplets-Manageability-and-200G-Performance",
+   "event_date": "2026-04-07",
+   "event_key": "ualink-consortium-four-specifications-20260407",
+   "disposition": "published",
+   "reason": "指标核查命中，原文核实入库并带指标观测。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-bb82a00a82ccf8aaf475c05a",
+   "upload_issue": 273,
+   "merge_pr": 274
+  },
+  {
+   "id": "digest-rejected",
+   "title": "晚报 MiniMax OpenAgentCore、MAGI-2、WorldClaw、OAra-Instinct 四条",
+   "source_url": "https://github.com/MiniMax-AI/OpenAgentCore/releases/tag/v0.29.0",
+   "event_date": "2026-12-28",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "模型/智能体条目，按范围不入树，计数 4 条。",
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "scaleup-lane-rate",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://ualinkconsortium.org/",
+    "https://www.businesswire.com/news/home/20260407620696/en/Ultra-Accelerator-Link-UALink-Consortium-Publishes-Four-Specifications-Defining-In-Network-Compute-Chiplets-Manageability-and-200G-Performance"
+   ],
+   "candidate_ids": [
+    "ualink-specs"
+   ],
+   "note": "UALink 200G DL/PL 2.0 规范标称单通道 200 Gb/s，已随证据入库绑定指标。"
+  },
+  {
+   "indicator": "scaleup-domain-size",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://ualinkconsortium.org/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 UALink 联盟官网，首页无单域加速器数量新数值；1.0 的 1024 上限为既有时点。"
+  },
+  {
+   "indicator": "dc-flexible-load",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://msites.epri.com/dcflex"
+   ],
+   "candidate_ids": [],
+   "note": "打开 EPRI DCFlex 首页，无可调负载签约容量新数值。"
+  },
+  {
+   "indicator": "us-midband-spectrum",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://www.fcc.gov/auctions"
+   ],
+   "candidate_ids": [],
+   "note": "打开 FCC 拍卖页，最新为 Upper C-band 拍卖程序，无中频段频谱量新数值。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "gap:monthly-2026-11-30:clues:0",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.24477v1"
+   ],
+   "candidate_ids": [
+    "cxl-pcm"
+   ],
+   "note": "CXL-PCM 真实器件表征显示 CXL 内存语义改变持久化屏障开销，内存语义扩展须按负载重做软件假设，已入库。"
+  },
+  {
+   "item": "gap:monthly-2026-11-30:clues:1",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
+    "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+   ],
+   "candidate_ids": [
+    "avicena-ennostar",
+    "avicena-series-c"
+   ],
+   "note": "Avicena 与 Ennostar 代工量产合作及逾 1 亿美元 C 轮融资，microLED 链路工程与生产验证推进，已入库。"
+  },
+  {
+   "item": "gap:weekly-2026-12-27:major_topics:0",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+   ],
+   "candidate_ids": [
+    "avicena-series-c"
+   ],
+   "note": "SK hynix Ventures、Samsung Catalyst、AMD Ventures 投资 microLED scale-up 光互联，铜链路约束为厂商选型理由，已入库。"
+  }
+ ],
+ "limitations": "晚间班五路各至少 1 次（open 3、industry 3、science 1、historical 1、market 1，另晚报分类 1）；搜索 10 次、打开原文 15 页。Prysmian 与 Micron 为欧洲/新加坡样本已在 boundaries 标注。晚报 4 条模型/智能体不入。Ribbon/CC Communications 线索未打开原文，留下一班。"
+}
