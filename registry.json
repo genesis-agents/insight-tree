@@ -18586,6 +18586,84 @@
       "entity_issues": []
     },
     {
+      "event_date": "2026-11-19",
+      "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+      "parent": "ai-hbm-packaging",
+      "checked_date": "2026-12-28",
+      "source_type": "政府机构转载厂商新闻稿（Singapore EDB）",
+      "summary": "Micron 新加坡 HBM 先进封装厂完成首台工艺设备进厂安装，关键基础设施已完成，厂商称初始产出预计在 2027 年初；该厂 2025 年 1 月动工，投资约 70 亿美元，初期约 1,400 个岗位。",
+      "title": "Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出",
+      "event_key": "micron-singapore-hbm-packaging-tool-move-in-20261119",
+      "source_key": "url:https://edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+      "id": "e-e3a22073a1d53e95f6a75e13",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Micron",
+        "HBM",
+        "先进封装"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "新加坡HBM封装厂投资",
+          "value": "约 70 亿美元（approximately US$7 billion）",
+          "context": "厂商口径，投资期至本十年末及以后，2026-11-19 公告"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "micron",
+            "mention": "Micron",
+            "verification": "原文称 Micron Technology 在新加坡建 HBM 先进封装厂并完成首台设备进厂。",
+            "candidate": {
+              "name": "Micron Technology",
+              "type": "organization",
+              "aliases": [
+                "Micron Technology",
+                "Micron"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "hbm",
+            "mention": "HBM",
+            "verification": "原文以 high-bandwidth memory（HBM）指该厂封装对象。",
+            "candidate": {
+              "name": "High Bandwidth Memory",
+              "type": "technology",
+              "aliases": [
+                "High Bandwidth Memory",
+                "HBM"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 270,
+        "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326"
+      },
+      "path": "nodes/e-e3a22073a1d53e95f6a75e13.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223",
       "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
       "source_type": "arXiv 预印本论文",
@@ -19479,6 +19557,83 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "event_date": "2026-12-28",
+      "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+      "parent": "optical",
+      "checked_date": "2026-12-28",
+      "source_type": "厂商官方新闻稿（Prysmian）",
+      "summary": "Prysmian 宣布以全现金、2.25 亿欧元企业价值收购 TKH Group 光纤业务及相关资产，标的预计 2026 年营收 1.26 亿欧元、EBITDA 3,300 万欧元，交易待监管批准，预计 2027 年上半年交割。",
+      "title": "Prysmian 以 2.25 亿欧元企业价值收购 TKH 光纤业务",
+      "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
+      "source_key": "url:https://prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+      "id": "e-ed61fdcef326ebb848f4f3a0",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Prysmian",
+        "TKH",
+        "光纤"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-28",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "收购企业价值",
+          "value": "2.25 亿欧元（€225 million）",
+          "context": "全现金交易企业价值，最终对价交割时调整，2026-12-28 宣布"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "prysmian",
+            "mention": "Prysmian",
+            "verification": "原文为 Prysmian 官方新闻稿，宣布收购 TKH 光纤业务。",
+            "candidate": {
+              "name": "Prysmian",
+              "type": "organization",
+              "aliases": [
+                "Prysmian"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "tkh",
+            "mention": "TKH",
+            "verification": "原文称 TKH Group 为被收购光纤业务的出售方。",
+            "candidate": {
+              "name": "TKH Group",
+              "type": "organization",
+              "aliases": [
+                "TKH Group",
+                "TKH"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 270,
+        "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326"
+      },
+      "path": "nodes/e-ed61fdcef326ebb848f4f3a0.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -28029,9 +28184,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 67,
+        "pending": 69,
         "closed": 53,
-        "entity_candidates": 55,
+        "entity_candidates": 59,
         "relation_candidates": 56,
         "trend_candidates": 4
       },
@@ -30536,6 +30691,45 @@
           "no_relation_reason": "原文为财报新闻稿，陈述公司自身收入、指引与产品公告；已登记谓词没有“营收/指引”类关系，产品公告也未说明研发或部署对象，不建立方向性关系。"
         },
         {
+          "id": "e-e3a22073a1d53e95f6a75e13",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "micron",
+              "mention": "Micron",
+              "verification": "原文称 Micron Technology 在新加坡建 HBM 先进封装厂并完成首台设备进厂。",
+              "candidate": {
+                "name": "Micron Technology",
+                "type": "organization",
+                "aliases": [
+                  "Micron Technology",
+                  "Micron"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "hbm",
+              "mention": "HBM",
+              "verification": "原文以 high-bandwidth memory（HBM）指该厂封装对象。",
+              "candidate": {
+                "name": "High Bandwidth Memory",
+                "type": "technology",
+                "aliases": [
+                  "High Bandwidth Memory",
+                  "HBM"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
+        },
+        {
           "id": "e-e40d5f24784852c4c2cc85d4",
           "state": "pending",
           "entities": [],
@@ -30707,6 +30901,44 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文关系以收购整合、合作建设与供应协议为主，现有谓词不能准确表达企业收购与供应关系，强行用 uses 会误述机制，故本条不提取方向性关系，实体仅作身份登记。"
+        },
+        {
+          "id": "e-ed61fdcef326ebb848f4f3a0",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "prysmian",
+              "mention": "Prysmian",
+              "verification": "原文为 Prysmian 官方新闻稿，宣布收购 TKH 光纤业务。",
+              "candidate": {
+                "name": "Prysmian",
+                "type": "organization",
+                "aliases": [
+                  "Prysmian"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "tkh",
+              "mention": "TKH",
+              "verification": "原文称 TKH Group 为被收购光纤业务的出售方。",
+              "candidate": {
+                "name": "TKH Group",
+                "type": "organization",
+                "aliases": [
+                  "TKH Group",
+                  "TKH"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
         },
         {
           "id": "e-f0c5cf8eec70d71e4d2c0183",
@@ -30978,7 +31210,9 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-e3a22073a1d53e95f6a75e13",
+        "e-ed61fdcef326ebb848f4f3a0"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -31031,7 +31265,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 143,
+      "verified_evidence": 145,
       "evidence_with_relations": 55,
       "entities_with_relations": 113,
       "trends_with_related_evidence_pending_review": 35,
@@ -33296,6 +33530,18 @@
           "parent": "n-kv2"
         },
         {
+          "id": "evt-2f86ea28add875f26c370dfb9b362fef",
+          "event_key": "micron-singapore-hbm-packaging-tool-move-in-20261119",
+          "evidence_id": "e-e3a22073a1d53e95f6a75e13",
+          "title": "Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出",
+          "event_date": "2026-11-19",
+          "date_precision": "day",
+          "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+          "source_type": "政府机构转载厂商新闻稿（Singapore EDB）",
+          "checked_date": "2026-12-28",
+          "parent": "ai-hbm-packaging"
+        },
+        {
           "id": "evt-31481e4903378e422be50b8b5dfd1543",
           "event_key": "multi-ris-isac-coverage-ris-is-20261216",
           "evidence_id": "e-6da6d9419225b73afb83dc1f",
@@ -33690,6 +33936,18 @@
           "source_type": "公司财报新闻稿（投资者关系网站）",
           "checked_date": "2026-12-26",
           "parent": "n-fabric"
+        },
+        {
+          "id": "evt-792d812c1080b89a227f1c664b3e617b",
+          "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
+          "evidence_id": "e-ed61fdcef326ebb848f4f3a0",
+          "title": "Prysmian 以 2.25 亿欧元企业价值收购 TKH 光纤业务",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+          "source_type": "厂商官方新闻稿（Prysmian）",
+          "checked_date": "2026-12-28",
+          "parent": "optical"
         },
         {
           "id": "evt-7ad66c7caf97dfa9d54e4c2ef066057f",
@@ -36836,6 +37094,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-06aeb1f7c4eabcc9c2c0cd97a352e2ec",
+          "kind": "semantic_enrichment",
+          "target_id": "e-ed61fdcef326ebb848f4f3a0",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-08eaad3204b07a9645f9618de1691a44",
           "kind": "semantic_enrichment",
           "target_id": "e-2b2fb65a6d9c0ccc5f14a416",
@@ -36863,6 +37129,14 @@
           "id": "task-1656147e42dac958255ecf929b8d57bb",
           "kind": "semantic_enrichment",
           "target_id": "e-962cbf119bca6d05f82e5942",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-16df2f44cfd646f29df0c77c586e31b8",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e3a22073a1d53e95f6a75e13",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -38086,15 +38360,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 143,
+        "events": 145,
         "active_assertion_anchors": 88,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 78,
-        "tasks": 145,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "a279d2b25b35633ae61ac6550f9218702bdff12c29e3130bb51b17bcf6b34457"
+      "snapshot": "8054cd2b52a02a0fb6f5f0e9ed1eb09d3ae9a559bf225ab3160c24d287329e0f"
     }
   },
   "trends": {
