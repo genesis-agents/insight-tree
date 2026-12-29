@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 82,
+    "requests": 92,
     "cap": 171,
-    "cursor": "cisco.com"
+    "cursor": "coherent.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -588,6 +588,36 @@
       "cisco.com": {
         "status": "accessed",
         "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloud.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -2288,7 +2318,7 @@
       "route_url": "https://cloud.google.com/",
       "preferred_url": "https://cloud.google.com/",
       "route_kind": "page",
-      "digest": "3984e64815fb988c7c629dd609d73ad8816e4feaf7a5f8c9aa466eeb0a33a821",
+      "digest": "a224dda11688a8bc6bafddcd49e4e28b0e03c2e76b30b4ef985ca244a0811297",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2378,7 +2408,7 @@
       "route_url": "https://www.cloudflare.com/",
       "preferred_url": "https://www.cloudflare.com/",
       "route_kind": "page",
-      "digest": "1fd9ef0bfec8f8385f68d41275a075b3e361ea6fcc4fe30d83a6f5fcf3f78b09",
+      "digest": "2ac99b1ccf8daaa6715626e7d1d7b763ad680bacb02df32f6765893f5471a7d6",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2412,9 +2442,9 @@
       "preferred_url": "https://cogentco.com/en/",
       "route_url": "https://cogentco.com/en/",
       "route_kind": "page",
-      "digest": "7fa490e3bac85d4a397371b3de3a937a8f3788823733d12d9e75514132d10045",
+      "digest": "69360e9060d627e9c65729bc3ec941a3630cb8340906ce4657fd2c8da91d3dee",
       "etag": null,
-      "modified": "Mon, 28 Dec 2026 22:41:47 GMT",
+      "modified": "Tue, 29 Dec 2026 19:01:35 GMT",
       "seen": [
         "9b593f8b13029dd0e5bfc4dc510ba11a0058bab8304db5ac87cf405470914e5d",
         "f0ca39c8130fec2b611512a0c79833df2f6e74a341b95e0c355018f56714e7d9",
@@ -2572,7 +2602,7 @@
       "route_url": "https://www.coherent.com/",
       "preferred_url": "https://www.coherent.com/",
       "route_kind": "page",
-      "digest": "a4acb8ac8a077e3c113cede0c4955cf694156a6e202fecbc4ff6c2838b04a7e9",
+      "digest": "9e02b57506d24a1fee1327aed1e6750bf59b845b8e2cb508d6f9ee7bd2b12f15",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8259,5 +8289,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:01:04.238743Z"
+  "updated_at": "2026-12-29T19:01:55.979286Z"
 }

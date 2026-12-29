@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 82,
+    "requests": 92,
     "cap": 171,
-    "cursor": "cisco.com"
+    "cursor": "coherent.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -590,6 +590,36 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "cloud.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "coherent.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -690,5 +720,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:01:04.238743Z"
+  "updated_at": "2026-12-29T19:01:55.979286Z"
 }
