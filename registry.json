@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 241,
+    "canonical_entity_count": 256,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -3681,6 +3681,249 @@
           "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
         }
       ]
+    },
+    {
+      "id": "org-573fac8406a351f6",
+      "name": "Avicena",
+      "type": "organization",
+      "aliases": [
+        "Avicena",
+        "Avicena Tech Corp."
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "Avicena",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        },
+        {
+          "node_id": "e-641b369ac302c83f8bdb2d91",
+          "mention": "Avicena",
+          "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "org-579231ad5cbe9cd3",
+      "name": "Ennostar",
+      "type": "organization",
+      "aliases": [
+        "Ennostar",
+        "Ennostar Corporation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "Ennostar",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        }
+      ]
+    },
+    {
+      "id": "product-8a85f6d26934e389",
+      "name": "LightBundle",
+      "type": "product",
+      "aliases": [
+        "LightBundle"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "LightBundle",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        },
+        {
+          "node_id": "e-641b369ac302c83f8bdb2d91",
+          "mention": "LightBundle",
+          "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "tech-df7c9ae5abfcfe7f",
+      "name": "CXL-PCM",
+      "type": "technology",
+      "aliases": [
+        "CXL-PCM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de76b1afcfe65ea80e8d49a",
+          "mention": "CXL-PCM",
+          "source_url": "https://arxiv.org/abs/2612.24477v1"
+        }
+      ]
+    },
+    {
+      "id": "tech-d4c2274bb2c9f1e1",
+      "name": "Compute Express Link",
+      "type": "technology",
+      "aliases": [
+        "Compute Express Link",
+        "CXL"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de76b1afcfe65ea80e8d49a",
+          "mention": "CXL",
+          "source_url": "https://arxiv.org/abs/2612.24477v1"
+        }
+      ]
+    },
+    {
+      "id": "org-9a834b2413b9208a",
+      "name": "Prysmian",
+      "type": "organization",
+      "aliases": [
+        "Prysmian"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ed61fdcef326ebb848f4f3a0",
+          "mention": "Prysmian",
+          "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+        }
+      ]
+    },
+    {
+      "id": "org-deb93cb2d114d969",
+      "name": "TKH Group",
+      "type": "organization",
+      "aliases": [
+        "TKH Group",
+        "TKH"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ed61fdcef326ebb848f4f3a0",
+          "mention": "TKH",
+          "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+        }
+      ]
+    },
+    {
+      "id": "org-506fc6584552ea6e",
+      "name": "Micron Technology",
+      "type": "organization",
+      "aliases": [
+        "Micron Technology",
+        "Micron"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e3a22073a1d53e95f6a75e13",
+          "mention": "Micron",
+          "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility"
+        }
+      ]
+    },
+    {
+      "id": "tech-9f65db7908929b3d",
+      "name": "High Bandwidth Memory",
+      "type": "technology",
+      "aliases": [
+        "High Bandwidth Memory",
+        "HBM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e3a22073a1d53e95f6a75e13",
+          "mention": "HBM",
+          "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility"
+        }
+      ]
+    },
+    {
+      "id": "org-dbbbbf89a0fc7f4f",
+      "name": "National Security Agency",
+      "type": "organization",
+      "aliases": [
+        "National Security Agency",
+        "NSA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6fde99dd770f789ebfe185e1",
+          "mention": "NSA",
+          "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ]
+    },
+    {
+      "id": "standard-4643673f382fac5d",
+      "name": "CNSA 2.0",
+      "type": "standard",
+      "aliases": [
+        "CNSA 2.0",
+        "Commercial National Security Algorithm Suite 2.0"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6fde99dd770f789ebfe185e1",
+          "mention": "CNSA 2.0",
+          "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ]
+    },
+    {
+      "id": "org-5926e79c686d177c",
+      "name": "Google DeepMind",
+      "type": "organization",
+      "aliases": [
+        "Google DeepMind"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b508ad6297b88319f6ee614",
+          "mention": "Google DeepMind",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "product-5d72436256ada538",
+      "name": "Gemini",
+      "type": "product",
+      "aliases": [
+        "Gemini"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b508ad6297b88319f6ee614",
+          "mention": "Gemini",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "product-d3ef2a5db87a473f",
+      "name": "GB300",
+      "type": "product",
+      "aliases": [
+        "GB300"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-783ae33a25c4813369710336",
+          "mention": "GB300",
+          "source_url": "https://github.com/vllm-project/vllm/commit/dfca3785"
+        }
+      ]
+    },
+    {
+      "id": "tech-a5921f74d4cd9f92",
+      "name": "MXFP6",
+      "type": "technology",
+      "aliases": [
+        "MXFP6"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c4b638a9f3dc90e28b7e6281",
+          "mention": "MXFP6",
+          "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -6000,6 +6243,14 @@
       "path": "nodes/e-1dfa569964c0647af3779200.md",
       "resolved_entities": [
         {
+          "id": "org-dbbbbf89a0fc7f4f",
+          "name": "National Security Agency",
+          "type": "organization",
+          "matched_aliases": [
+            "NSA"
+          ]
+        },
+        {
           "id": "tech-786b8dee6cdbe805",
           "name": "Post-Quantum Cryptography",
           "type": "technology",
@@ -7305,6 +7556,30 @@
       },
       "path": "nodes/e-2e34535db642df76aaf9111f.md",
       "resolved_entities": [
+        {
+          "id": "org-573fac8406a351f6",
+          "name": "Avicena",
+          "type": "organization",
+          "matched_aliases": [
+            "Avicena"
+          ]
+        },
+        {
+          "id": "org-579231ad5cbe9cd3",
+          "name": "Ennostar",
+          "type": "organization",
+          "matched_aliases": [
+            "Ennostar"
+          ]
+        },
+        {
+          "id": "product-8a85f6d26934e389",
+          "name": "LightBundle",
+          "type": "product",
+          "matched_aliases": [
+            "LightBundle"
+          ]
+        },
         {
           "id": "tech-microled",
           "name": "microLED",
@@ -10055,6 +10330,22 @@
       "path": "nodes/e-5de76b1afcfe65ea80e8d49a.md",
       "resolved_entities": [
         {
+          "id": "tech-d4c2274bb2c9f1e1",
+          "name": "Compute Express Link",
+          "type": "technology",
+          "matched_aliases": [
+            "CXL"
+          ]
+        },
+        {
+          "id": "tech-df7c9ae5abfcfe7f",
+          "name": "CXL-PCM",
+          "type": "technology",
+          "matched_aliases": [
+            "CXL-PCM"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -10381,6 +10672,22 @@
       },
       "path": "nodes/e-641b369ac302c83f8bdb2d91.md",
       "resolved_entities": [
+        {
+          "id": "org-573fac8406a351f6",
+          "name": "Avicena",
+          "type": "organization",
+          "matched_aliases": [
+            "Avicena"
+          ]
+        },
+        {
+          "id": "product-8a85f6d26934e389",
+          "name": "LightBundle",
+          "type": "product",
+          "matched_aliases": [
+            "LightBundle"
+          ]
+        },
         {
           "id": "tech-microled",
           "name": "microLED",
@@ -10893,6 +11200,22 @@
       },
       "path": "nodes/e-6fde99dd770f789ebfe185e1.md",
       "resolved_entities": [
+        {
+          "id": "org-dbbbbf89a0fc7f4f",
+          "name": "National Security Agency",
+          "type": "organization",
+          "matched_aliases": [
+            "NSA"
+          ]
+        },
+        {
+          "id": "standard-4643673f382fac5d",
+          "name": "CNSA 2.0",
+          "type": "standard",
+          "matched_aliases": [
+            "CNSA 2.0"
+          ]
+        },
         {
           "id": "tech-786b8dee6cdbe805",
           "name": "Post-Quantum Cryptography",
@@ -11435,6 +11758,14 @@
       },
       "path": "nodes/e-783ae33a25c4813369710336.md",
       "resolved_entities": [
+        {
+          "id": "product-d3ef2a5db87a473f",
+          "name": "GB300",
+          "type": "product",
+          "matched_aliases": [
+            "GB300"
+          ]
+        },
         {
           "id": "project-ec8207a3dde607f7",
           "name": "vLLM",
@@ -12765,11 +13096,27 @@
       "path": "nodes/e-8b508ad6297b88319f6ee614.md",
       "resolved_entities": [
         {
+          "id": "org-5926e79c686d177c",
+          "name": "Google DeepMind",
+          "type": "organization",
+          "matched_aliases": [
+            "Google DeepMind"
+          ]
+        },
+        {
           "id": "org-google",
           "name": "Google",
           "type": "organization",
           "matched_aliases": [
             "Google"
+          ]
+        },
+        {
+          "id": "product-5d72436256ada538",
+          "name": "Gemini",
+          "type": "product",
+          "matched_aliases": [
+            "Gemini"
           ]
         }
       ],
@@ -16777,6 +17124,14 @@
           "matched_aliases": [
             "vLLM"
           ]
+        },
+        {
+          "id": "tech-a5921f74d4cd9f92",
+          "name": "MXFP6",
+          "type": "technology",
+          "matched_aliases": [
+            "MXFP6"
+          ]
         }
       ],
       "entity_issues": []
@@ -19511,7 +19866,24 @@
         "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326"
       },
       "path": "nodes/e-e3a22073a1d53e95f6a75e13.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-506fc6584552ea6e",
+          "name": "Micron Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "Micron"
+          ]
+        },
+        {
+          "id": "tech-9f65db7908929b3d",
+          "name": "High Bandwidth Memory",
+          "type": "technology",
+          "matched_aliases": [
+            "HBM"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -20484,7 +20856,25 @@
         "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326"
       },
       "path": "nodes/e-ed61fdcef326ebb848f4f3a0.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-9a834b2413b9208a",
+          "name": "Prysmian",
+          "type": "organization",
+          "matched_aliases": [
+            "Prysmian"
+          ]
+        },
+        {
+          "id": "org-deb93cb2d114d969",
+          "name": "TKH Group",
+          "type": "organization",
+          "matched_aliases": [
+            "TKH Group",
+            "TKH"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -29035,9 +29425,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 77,
-        "closed": 53,
-        "entity_candidates": 72,
+        "pending": 74,
+        "closed": 56,
+        "entity_candidates": 54,
         "relation_candidates": 63,
         "trend_candidates": 4
       },
@@ -29361,20 +29751,6 @@
               "state": "entity_review"
             },
             {
-              "key": "nsa",
-              "mention": "NSA",
-              "verification": "声明称 NSA 近期报告凸显迁移需求，NSA 为美国国家安全局。",
-              "candidate": {
-                "name": "National Security Agency",
-                "type": "organization",
-                "aliases": [
-                  "NSA"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "anth",
               "mention": "Anthropic",
               "verification": "声明称评估了 Anthropic 报告的研究结果，Anthropic 为 AI 公司。",
@@ -29607,50 +29983,7 @@
         {
           "id": "e-2e34535db642df76aaf9111f",
           "state": "pending",
-          "entities": [
-            {
-              "key": "avicena",
-              "mention": "Avicena",
-              "verification": "原文称 Avicena 总部位于加州 Sunnyvale，开发 LightBundle microLED 光互联平台。",
-              "candidate": {
-                "name": "Avicena",
-                "type": "organization",
-                "aliases": [
-                  "Avicena"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "ennostar",
-              "mention": "Ennostar",
-              "verification": "原文称 Ennostar 为台股 3714 的 LED 与化合物半导体厂商，在合作中任供应商。",
-              "candidate": {
-                "name": "Ennostar",
-                "type": "organization",
-                "aliases": [
-                  "Ennostar"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "lightbundle",
-              "mention": "LightBundle",
-              "verification": "原文称 LightBundle 为 Avicena 的 microLED 光互联架构平台。",
-              "candidate": {
-                "name": "LightBundle",
-                "type": "product",
-                "aliases": [
-                  "LightBundle"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "avicena",
@@ -29666,9 +29999,9 @@
                 "source_locator": "About Avicena 段",
                 "predicate_reason": "原文明确 Avicena 是 LightBundle 的开发方，故用 develops 而非泛化采用。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-573fac8406a351f6",
+              "object_id": "product-8a85f6d26934e389"
             }
           ],
           "trend_candidates": [],
@@ -30134,37 +30467,7 @@
         {
           "id": "e-5de76b1afcfe65ea80e8d49a",
           "state": "pending",
-          "entities": [
-            {
-              "key": "cxlpcm",
-              "mention": "CXL-PCM",
-              "verification": "论文标题与摘要以 CXL-PCM 指经 CXL 接入的相变持久内存器件。",
-              "candidate": {
-                "name": "CXL-PCM",
-                "type": "technology",
-                "aliases": [
-                  "CXL-PCM"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cxl",
-              "mention": "CXL",
-              "verification": "摘要称 compute express link（CXL）为缓存一致互联，解耦内存与计算。",
-              "candidate": {
-                "name": "Compute Express Link",
-                "type": "technology",
-                "aliases": [
-                  "Compute Express Link",
-                  "CXL"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "cxlpcm",
@@ -30180,9 +30483,9 @@
                 "source_locator": "摘要对比与发现段",
                 "predicate_reason": "器件实现实质依赖 CXL 互联的访问语义，缺失则不成立，故用 depends_on。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-df7c9ae5abfcfe7f",
+              "object_id": "tech-d4c2274bb2c9f1e1"
             }
           ],
           "trend_candidates": [],
@@ -30226,36 +30529,7 @@
         {
           "id": "e-641b369ac302c83f8bdb2d91",
           "state": "pending",
-          "entities": [
-            {
-              "key": "avicena",
-              "mention": "Avicena",
-              "verification": "原文称 Avicena Tech Corp. 为 Sunnyvale 私有公司，做 microLED 光互联。",
-              "candidate": {
-                "name": "Avicena",
-                "type": "organization",
-                "aliases": [
-                  "Avicena"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "lightbundle",
-              "mention": "LightBundle",
-              "verification": "原文称 LightBundle 组合 microLED 发射器、硅光电探测器与多芯光纤。",
-              "candidate": {
-                "name": "LightBundle",
-                "type": "product",
-                "aliases": [
-                  "LightBundle"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "lightbundle",
@@ -30271,8 +30545,8 @@
                 "source_locator": "原文架构描述段落 LightBundle uses dense microLED arrays 一句",
                 "predicate_reason": "原文明确产品以 microLED 阵列为实现手段，属于确切采用机制，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-8a85f6d26934e389",
               "object_id": "tech-microled"
             }
           ],
@@ -30347,38 +30621,8 @@
         },
         {
           "id": "e-6fde99dd770f789ebfe185e1",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "nsa",
-              "mention": "NSA",
-              "verification": "原文为 NSA 官方声明，面向 NSS 所有者、运营者与供应商。",
-              "candidate": {
-                "name": "National Security Agency",
-                "type": "organization",
-                "aliases": [
-                  "National Security Agency",
-                  "NSA"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cnsa",
-              "mention": "CNSA 2.0",
-              "verification": "原文称 NSS 应优先实施 Commercial National Security Algorithm Suite 2.0。",
-              "candidate": {
-                "name": "CNSA 2.0",
-                "type": "standard",
-                "aliases": [
-                  "CNSA 2.0"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
@@ -30499,22 +30743,7 @@
         {
           "id": "e-783ae33a25c4813369710336",
           "state": "pending",
-          "entities": [
-            {
-              "key": "gb300",
-              "mention": "GB300",
-              "verification": "提交标题注明 tuned on GB300，为调优目标 GPU。 已打开 commit 页面逐字核对标题、调优平台与改动文件数，身份与角色无歧义。",
-              "candidate": {
-                "name": "GB300",
-                "type": "product",
-                "aliases": [
-                  "GB300"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "vllm",
@@ -30530,9 +30759,9 @@
                 "source_locator": "commit 标题",
                 "predicate_reason": "原文明确执行与调优平台为 GB300，属于确切运行平台关系，故用 runs_on。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "project-ec8207a3dde607f7",
-              "object_id": null
+              "object_id": "product-d3ef2a5db87a473f"
             }
           ],
           "trend_candidates": [],
@@ -30727,36 +30956,7 @@
         {
           "id": "e-8b508ad6297b88319f6ee614",
           "state": "pending",
-          "entities": [
-            {
-              "key": "deepmind",
-              "mention": "Google DeepMind",
-              "verification": "原文为 Google DeepMind 官方博客，宣布 Gemini 防护措施。",
-              "candidate": {
-                "name": "Google DeepMind",
-                "type": "organization",
-                "aliases": [
-                  "Google DeepMind"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "gemini",
-              "mention": "Gemini",
-              "verification": "原文称防护部署于最新 Gemini 模型 Carbon 与 Neon。",
-              "candidate": {
-                "name": "Gemini",
-                "type": "product",
-                "aliases": [
-                  "Gemini"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "deepmind",
@@ -30772,9 +30972,9 @@
                 "source_locator": "原文防护部署段落 latest Gemini models Carbon and Neon 一句",
                 "predicate_reason": "原文明确 Gemini 为其模型产品，属于确切开发关系，故用 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-5926e79c686d177c",
+              "object_id": "product-5d72436256ada538"
             }
           ],
           "trend_candidates": [],
@@ -31510,22 +31710,7 @@
         {
           "id": "e-c4b638a9f3dc90e28b7e6281",
           "state": "pending",
-          "entities": [
-            {
-              "key": "mxfp6",
-              "mention": "MXFP6",
-              "verification": "提交标题与文档以 MXFP6 指 6 位微缩放浮点权重格式。",
-              "candidate": {
-                "name": "MXFP6",
-                "type": "technology",
-                "aliases": [
-                  "MXFP6"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "vllm",
@@ -31931,39 +32116,8 @@
         },
         {
           "id": "e-e3a22073a1d53e95f6a75e13",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "micron",
-              "mention": "Micron",
-              "verification": "原文称 Micron Technology 在新加坡建 HBM 先进封装厂并完成首台设备进厂。",
-              "candidate": {
-                "name": "Micron Technology",
-                "type": "organization",
-                "aliases": [
-                  "Micron Technology",
-                  "Micron"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "hbm",
-              "mention": "HBM",
-              "verification": "原文以 high-bandwidth memory（HBM）指该厂封装对象。",
-              "candidate": {
-                "name": "High Bandwidth Memory",
-                "type": "technology",
-                "aliases": [
-                  "High Bandwidth Memory",
-                  "HBM"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
@@ -32143,38 +32297,8 @@
         },
         {
           "id": "e-ed61fdcef326ebb848f4f3a0",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "prysmian",
-              "mention": "Prysmian",
-              "verification": "原文为 Prysmian 官方新闻稿，宣布收购 TKH 光纤业务。",
-              "candidate": {
-                "name": "Prysmian",
-                "type": "organization",
-                "aliases": [
-                  "Prysmian"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "tkh",
-              "mention": "TKH",
-              "verification": "原文称 TKH Group 为被收购光纤业务的出售方。",
-              "candidate": {
-                "name": "TKH Group",
-                "type": "organization",
-                "aliases": [
-                  "TKH Group",
-                  "TKH"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为公司交易或政策公告，未以已登记谓词明确表达两个规范实体间的方向性技术关系，故不强行建边。"
@@ -32449,9 +32573,7 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-e3a22073a1d53e95f6a75e13",
-        "e-ed61fdcef326ebb848f4f3a0"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -38459,14 +38581,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-06aeb1f7c4eabcc9c2c0cd97a352e2ec",
-          "kind": "semantic_enrichment",
-          "target_id": "e-ed61fdcef326ebb848f4f3a0",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-08eaad3204b07a9645f9618de1691a44",
           "kind": "semantic_enrichment",
           "target_id": "e-2b2fb65a6d9c0ccc5f14a416",
@@ -38494,14 +38608,6 @@
           "id": "task-1656147e42dac958255ecf929b8d57bb",
           "kind": "semantic_enrichment",
           "target_id": "e-962cbf119bca6d05f82e5942",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-16df2f44cfd646f29df0c77c586e31b8",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e3a22073a1d53e95f6a75e13",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -38606,14 +38712,6 @@
           "id": "task-445902be8d8660cee0b1bf33bb291cbe",
           "kind": "semantic_enrichment",
           "target_id": "e-c2eabddef42b1a401de8bc44",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-47dbb622649494f945baaa07854f363e",
-          "kind": "semantic_enrichment",
-          "target_id": "e-6fde99dd770f789ebfe185e1",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -39796,11 +39894,11 @@
         "active_assertion_anchors": 88,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 78,
-        "tasks": 155,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "d7b6bb9b7794913a8eb41df71d764ec12175a944183d4640ce8e7f1fa24e4c80"
+      "snapshot": "6df39dbba2815de4f859c65d6ccf635006ebd0ac8bad29a02a2ba8a337621325"
     }
   },
   "trends": {
@@ -40553,6 +40651,7 @@
         "organizations": [
           "org-27c348ea4f724d9a",
           "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f",
           "org-ericsson"
         ],
         "first": "2026-02-23",
@@ -40586,6 +40685,7 @@
         "organizations": [
           "org-1893e6f73e1d0144",
           "org-192d5dd8e524addf",
+          "org-5926e79c686d177c",
           "org-9fbf261b62c1d7c0",
           "org-e1146451a6d97e36",
           "org-google"
@@ -40690,7 +40790,8 @@
         "signals": 7,
         "publishers": 4,
         "organizations": [
-          "org-738e22f0acab814c"
+          "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f"
         ],
         "first": "2026-02-23",
         "last": "2026-12-24",
@@ -41044,6 +41145,64 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "o-microled",
+        "title": "短距 microLED 光互联",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-573fac8406a351f6",
+          "org-579231ad5cbe9cd3",
+          "org-credo",
+          "org-hyperlume"
+        ],
+        "first": "2025-09-29",
+        "last": "2026-12-02",
+        "quarters": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-o-micro",
+          "e-641b369ac302c83f8bdb2d91",
+          "e-2e34535db642df76aaf9111f"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-microled",
+        "title": "microLED",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-573fac8406a351f6",
+          "org-579231ad5cbe9cd3",
+          "org-credo",
+          "org-hyperlume"
+        ],
+        "first": "2025-09-29",
+        "last": "2026-12-02",
+        "quarters": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-o-micro",
+          "e-641b369ac302c83f8bdb2d91",
+          "e-2e34535db642df76aaf9111f"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-ualink",
         "title": "UALink",
@@ -41131,33 +41290,6 @@
       },
       {
         "kind": "node",
-        "id": "o-microled",
-        "title": "短距 microLED 光互联",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-credo",
-          "org-hyperlume"
-        ],
-        "first": "2025-09-29",
-        "last": "2026-12-02",
-        "quarters": [
-          0,
-          0,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-o-micro",
-          "e-641b369ac302c83f8bdb2d91",
-          "e-2e34535db642df76aaf9111f"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "o-transport",
         "title": "高速光传输与相干系统",
         "signals": 3,
@@ -41178,33 +41310,6 @@
           "e-42ad5697a6e501960ecf7d7a",
           "e-e32808120d4db0d372a5feaa",
           "e-e9064eba74468bcc57e123d3"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-microled",
-        "title": "microLED",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-credo",
-          "org-hyperlume"
-        ],
-        "first": "2025-09-29",
-        "last": "2026-12-02",
-        "quarters": [
-          0,
-          0,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-o-micro",
-          "e-641b369ac302c83f8bdb2d91",
-          "e-2e34535db642df76aaf9111f"
         ],
         "covered_by": [],
         "state": "待命题化",
