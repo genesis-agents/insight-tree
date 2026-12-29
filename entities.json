@@ -3676,6 +3676,249 @@
           "source_url": "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer?asPDF=1"
         }
       ]
+    },
+    {
+      "id": "org-573fac8406a351f6",
+      "name": "Avicena",
+      "type": "organization",
+      "aliases": [
+        "Avicena",
+        "Avicena Tech Corp."
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "Avicena",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        },
+        {
+          "node_id": "e-641b369ac302c83f8bdb2d91",
+          "mention": "Avicena",
+          "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "org-579231ad5cbe9cd3",
+      "name": "Ennostar",
+      "type": "organization",
+      "aliases": [
+        "Ennostar",
+        "Ennostar Corporation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "Ennostar",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        }
+      ]
+    },
+    {
+      "id": "product-8a85f6d26934e389",
+      "name": "LightBundle",
+      "type": "product",
+      "aliases": [
+        "LightBundle"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2e34535db642df76aaf9111f",
+          "mention": "LightBundle",
+          "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products"
+        },
+        {
+          "node_id": "e-641b369ac302c83f8bdb2d91",
+          "mention": "LightBundle",
+          "source_url": "https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "tech-df7c9ae5abfcfe7f",
+      "name": "CXL-PCM",
+      "type": "technology",
+      "aliases": [
+        "CXL-PCM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de76b1afcfe65ea80e8d49a",
+          "mention": "CXL-PCM",
+          "source_url": "https://arxiv.org/abs/2612.24477v1"
+        }
+      ]
+    },
+    {
+      "id": "tech-d4c2274bb2c9f1e1",
+      "name": "Compute Express Link",
+      "type": "technology",
+      "aliases": [
+        "Compute Express Link",
+        "CXL"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5de76b1afcfe65ea80e8d49a",
+          "mention": "CXL",
+          "source_url": "https://arxiv.org/abs/2612.24477v1"
+        }
+      ]
+    },
+    {
+      "id": "org-9a834b2413b9208a",
+      "name": "Prysmian",
+      "type": "organization",
+      "aliases": [
+        "Prysmian"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ed61fdcef326ebb848f4f3a0",
+          "mention": "Prysmian",
+          "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+        }
+      ]
+    },
+    {
+      "id": "org-deb93cb2d114d969",
+      "name": "TKH Group",
+      "type": "organization",
+      "aliases": [
+        "TKH Group",
+        "TKH"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-ed61fdcef326ebb848f4f3a0",
+          "mention": "TKH",
+          "source_url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth"
+        }
+      ]
+    },
+    {
+      "id": "org-506fc6584552ea6e",
+      "name": "Micron Technology",
+      "type": "organization",
+      "aliases": [
+        "Micron Technology",
+        "Micron"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e3a22073a1d53e95f6a75e13",
+          "mention": "Micron",
+          "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility"
+        }
+      ]
+    },
+    {
+      "id": "tech-9f65db7908929b3d",
+      "name": "High Bandwidth Memory",
+      "type": "technology",
+      "aliases": [
+        "High Bandwidth Memory",
+        "HBM"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e3a22073a1d53e95f6a75e13",
+          "mention": "HBM",
+          "source_url": "https://www.edb.gov.sg/en/news-and-insights/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility"
+        }
+      ]
+    },
+    {
+      "id": "org-dbbbbf89a0fc7f4f",
+      "name": "National Security Agency",
+      "type": "organization",
+      "aliases": [
+        "National Security Agency",
+        "NSA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6fde99dd770f789ebfe185e1",
+          "mention": "NSA",
+          "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ]
+    },
+    {
+      "id": "standard-4643673f382fac5d",
+      "name": "CNSA 2.0",
+      "type": "standard",
+      "aliases": [
+        "CNSA 2.0",
+        "Commercial National Security Algorithm Suite 2.0"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6fde99dd770f789ebfe185e1",
+          "mention": "CNSA 2.0",
+          "source_url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ]
+    },
+    {
+      "id": "org-5926e79c686d177c",
+      "name": "Google DeepMind",
+      "type": "organization",
+      "aliases": [
+        "Google DeepMind"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b508ad6297b88319f6ee614",
+          "mention": "Google DeepMind",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "product-5d72436256ada538",
+      "name": "Gemini",
+      "type": "product",
+      "aliases": [
+        "Gemini"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8b508ad6297b88319f6ee614",
+          "mention": "Gemini",
+          "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "product-d3ef2a5db87a473f",
+      "name": "GB300",
+      "type": "product",
+      "aliases": [
+        "GB300"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-783ae33a25c4813369710336",
+          "mention": "GB300",
+          "source_url": "https://github.com/vllm-project/vllm/commit/dfca3785"
+        }
+      ]
+    },
+    {
+      "id": "tech-a5921f74d4cd9f92",
+      "name": "MXFP6",
+      "type": "technology",
+      "aliases": [
+        "MXFP6"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c4b638a9f3dc90e28b7e6281",
+          "mention": "MXFP6",
+          "source_url": "https://github.com/vllm-project/vllm/commit/b6b8529f"
+        }
+      ]
     }
   ]
 }
