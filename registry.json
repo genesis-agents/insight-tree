@@ -7535,6 +7535,116 @@
       "entity_issues": []
     },
     {
+      "event_key": "lend-speculative-decoding-1m-20261228",
+      "source_url": "https://arxiv.org/abs/2612.45079",
+      "parent": "n-kv1",
+      "event_date": "2026-12-28",
+      "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+      "source_type": "原始论文（arXiv）",
+      "checked_date": "2026-12-29",
+      "summary": "LEND 让投机解码的草稿层只看最近 Token，远端上下文经目标模型冻结的一组注意力头读取其 KV Cache，草稿模型仅以 4K 输入训练即可处理至 1M Token 且 KV Cache 固定大小。",
+      "source_key": "url:https://arxiv.org/abs/2612.45079",
+      "id": "e-2d74ef904bedc3214d6a55be",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "LEND",
+        "投机解码",
+        "KV Cache"
+      ],
+      "related": [],
+      "entities": [
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lend",
+            "mention": "LEND",
+            "verification": "摘要称 LEND（learn near, borrow far）为本文提出的投机解码方法，草稿层借远端上下文。",
+            "candidate": {
+              "name": "LEND",
+              "type": "technology",
+              "aliases": [
+                "LEND"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kv",
+            "mention": "KV Cache",
+            "verification": "摘要明确冻结注意力头读取目标模型的 KV cache 获取远端上下文，KV Cache 为既有规范实体。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "标题与摘要以投机解码描述 LEND 的解码过程，解码为既有规范实体。",
+            "canonical_id": "tech-decode"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "lend",
+            "predicate": "uses",
+            "object": "kv",
+            "statement": "LEND 借目标模型注意力头读取其 KV Cache 获取远端上下文。",
+            "boundary": "限论文方法设计与实验。",
+            "verification": "摘要明确冻结注意力头读取目标模型 KV cache。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "Abstract section",
+              "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-9a5685a750a3733ac422f1a5",
+          "e-fcba3834e3508050619769a9",
+          "e-n-kv-llmd-tpu-20261222"
+        ],
+        "rationale": "LEND 是 2026-12-28 新论文的投机解码方法，事件为借目标模型注意力头读远端 KV Cache，与既有 KV 节点的系统/平台事件不同源、不同机制，属独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 286,
+        "base_sha": "ed1d4e1ac311e10e4d5a1692eaafbcdd3ce0dbd2"
+      },
+      "path": "nodes/e-2d74ef904bedc3214d6a55be.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "checked_date": "2026-12-28",
       "summary": "Avicena 与 Ennostar 宣布合作，由 Ennostar 代工制造并供应 microLED 产品用于 Avicena LightBundle 光互联方案，合作覆盖代工、工艺开发与量产，面向 AI scale-up 与 scale-in 基础设施。",
       "parent": "o-microled",
@@ -16180,6 +16290,126 @@
           "type": "concept",
           "matched_aliases": [
             "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "colt-relativity-chronocore-hcf-london-20261013",
+      "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+      "parent": "o-hcf",
+      "event_date": "2026-10-13",
+      "title": "Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署",
+      "source_type": "运营商官方新闻稿",
+      "checked_date": "2026-12-29",
+      "summary": "Colt Technology Services、Network Planning Solutions 与 Relativity Networks 在伦敦市中心两个 Colt 网络地点之间完成 ChronoCore 空芯光纤概念验证，现已在 Colt 基础设施中上线运行。",
+      "source_key": "url:https://colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+      "id": "e-af43e8228c6da80a0b475c0e",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Colt",
+        "Relativity Networks",
+        "ChronoCore",
+        "空芯光纤"
+      ],
+      "related": [],
+      "entities": [
+        "tech-51deb08e9dcc846f"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "colt",
+            "mention": "Colt Technology Services",
+            "verification": "原文称 Colt 为全球数字基础设施公司、欧洲最大 B2B 运营商。",
+            "candidate": {
+              "name": "Colt Technology Services",
+              "type": "organization",
+              "aliases": [
+                "Colt"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "relativity",
+            "mention": "Relativity Networks",
+            "verification": "原文称 Relativity Networks 构建分布式 AI 所需先进光网络技术。",
+            "candidate": {
+              "name": "Relativity Networks",
+              "type": "organization",
+              "aliases": [
+                "Relativity Networks"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "chronocore",
+            "mention": "ChronoCore",
+            "verification": "原文称 ChronoCore 为 Relativity 的专利空芯光纤。",
+            "candidate": {
+              "name": "ChronoCore",
+              "type": "product",
+              "aliases": [
+                "ChronoCore"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "hcf",
+            "mention": "空芯光纤",
+            "verification": "原文多处以 Hollow Core Fibre 描述该光纤。",
+            "canonical_id": "tech-51deb08e9dcc846f"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "relativity",
+            "predicate": "develops",
+            "object": "chronocore",
+            "statement": "Relativity Networks 开发 ChronoCore 空芯光纤并在 Colt 伦敦网络验证。",
+            "boundary": "限公告所述概念验证部署。",
+            "verification": "原文 About 段明确 ChronoCore 为其专利空芯光纤。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "About Relativity Networks section",
+              "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-88e6d2430e56e5470bc9bb2a"
+        ],
+        "rationale": "既有节点为 Microsoft Azure 空芯光纤部署，本条为 Colt 与 Relativity 在伦敦运营商城域网的独立验证部署，不同主体、不同网络、不同日期，属独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 286,
+        "base_sha": "ed1d4e1ac311e10e4d5a1692eaafbcdd3ce0dbd2"
+      },
+      "path": "nodes/e-af43e8228c6da80a0b475c0e.md",
+      "resolved_entities": [
+        {
+          "id": "tech-51deb08e9dcc846f",
+          "name": "Hollow Core Fiber",
+          "type": "technology",
+          "matched_aliases": [
+            "空芯光纤",
+            "HCF"
           ]
         }
       ],
@@ -29781,10 +30011,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
+        "pending": 72,
         "closed": 62,
-        "entity_candidates": 58,
-        "relation_candidates": 58,
+        "entity_candidates": 62,
+        "relation_candidates": 60,
         "trend_candidates": 4
       },
       "items": [
@@ -30391,6 +30621,48 @@
           "entities": [],
           "relations": [],
           "trend_candidates": []
+        },
+        {
+          "id": "e-2d74ef904bedc3214d6a55be",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lend",
+              "mention": "LEND",
+              "verification": "摘要称 LEND（learn near, borrow far）为本文提出的投机解码方法，草稿层借远端上下文。",
+              "candidate": {
+                "name": "LEND",
+                "type": "technology",
+                "aliases": [
+                  "LEND"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "lend",
+              "predicate": "uses",
+              "object": "kv",
+              "statement": "LEND 借目标模型注意力头读取其 KV Cache 获取远端上下文。",
+              "boundary": "限论文方法设计与实验。",
+              "verification": "摘要明确冻结注意力头读取目标模型 KV cache。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "Abstract section",
+                "predicate_reason": "原文是方法对缓存的实际读取采用，故用 uses 而非泛化关联。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-2e34535db642df76aaf9111f",
@@ -31880,6 +32152,76 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-af43e8228c6da80a0b475c0e",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "colt",
+              "mention": "Colt Technology Services",
+              "verification": "原文称 Colt 为全球数字基础设施公司、欧洲最大 B2B 运营商。",
+              "candidate": {
+                "name": "Colt Technology Services",
+                "type": "organization",
+                "aliases": [
+                  "Colt"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "relativity",
+              "mention": "Relativity Networks",
+              "verification": "原文称 Relativity Networks 构建分布式 AI 所需先进光网络技术。",
+              "candidate": {
+                "name": "Relativity Networks",
+                "type": "organization",
+                "aliases": [
+                  "Relativity Networks"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "chronocore",
+              "mention": "ChronoCore",
+              "verification": "原文称 ChronoCore 为 Relativity 的专利空芯光纤。",
+              "candidate": {
+                "name": "ChronoCore",
+                "type": "product",
+                "aliases": [
+                  "ChronoCore"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "relativity",
+              "predicate": "develops",
+              "object": "chronocore",
+              "statement": "Relativity Networks 开发 ChronoCore 空芯光纤并在 Colt 伦敦网络验证。",
+              "boundary": "限公告所述概念验证部署。",
+              "verification": "原文 About 段明确 ChronoCore 为其专利空芯光纤。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "About Relativity Networks section",
+                "predicate_reason": "原文明确开发方与产品归属，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-afca875542e299df4d52457a",
           "state": "closed",
           "entities": [],
@@ -32963,7 +33305,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 155,
+      "verified_evidence": 157,
       "evidence_with_relations": 61,
       "entities_with_relations": 120,
       "trends_with_related_evidence_pending_review": 35,
@@ -33757,6 +34099,84 @@
         "state": "review_existing"
       },
       {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-2d74ef904bedc3214d6a55be",
+            "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+            "source_url": "https://arxiv.org/abs/2612.45079",
+            "source_type": "原始论文（arXiv）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e18fd34e3b49d769b93a2363",
+            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
+            "source_url": "https://arxiv.org/abs/2612.38927v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
         "related_verified_events": 7,
@@ -33905,74 +34325,6 @@
             "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
             "source_type": "企业官方公告",
             "event_date": "2025-03-18",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv1",
-        "title": "实例内 Prefix 与 KV 复用",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-e40d5f24784852c4c2cc85d4",
-            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
-            "source_url": "https://arxiv.org/abs/2612.39579",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e18fd34e3b49d769b93a2363",
-            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
-            "source_url": "https://arxiv.org/abs/2612.38927v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962bd363a12fcfc2238487d9",
-            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
-            "source_url": "https://arxiv.org/abs/2612.38356v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-layer",
-            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
-            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-07-30",
             "reasons": [
               "related"
             ]
@@ -34824,6 +35176,34 @@
         "state": "review_existing"
       },
       {
+        "id": "o-hcf",
+        "title": "空芯光纤与低时延光链路",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-af43e8228c6da80a0b475c0e",
+            "title": "Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署",
+            "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+            "source_type": "运营商官方新闻稿",
+            "event_date": "2026-10-13",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-edge",
         "title": "端侧、基站与边缘推理",
         "related_verified_events": 2,
@@ -34882,24 +35262,6 @@
             "event_date": "2026-03-16",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-hcf",
-        "title": "空芯光纤与低时延光链路",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -35374,6 +35736,18 @@
           "source_type": "大学研究机构原始对外发布（代发平台）",
           "checked_date": "2026-12-24",
           "parent": "w-test"
+        },
+        {
+          "id": "evt-39572df40a3ca809dd5078163288bf30",
+          "event_key": "lend-speculative-decoding-1m-20261228",
+          "evidence_id": "e-2d74ef904bedc3214d6a55be",
+          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.45079",
+          "source_type": "原始论文（arXiv）",
+          "checked_date": "2026-12-29",
+          "parent": "n-kv1"
         },
         {
           "id": "evt-3e41acf6d07443f3c2062939c57c9dc8",
@@ -36550,6 +36924,18 @@
           "source_type": "arXiv 预印本",
           "checked_date": "2026-12-26",
           "parent": "ai-facility-energy"
+        },
+        {
+          "id": "evt-e1cf8ba9b91601b9c5ba38ea7e5efca3",
+          "event_key": "colt-relativity-chronocore-hcf-london-20261013",
+          "evidence_id": "e-af43e8228c6da80a0b475c0e",
+          "title": "Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署",
+          "event_date": "2026-10-13",
+          "date_precision": "day",
+          "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+          "source_type": "运营商官方新闻稿",
+          "checked_date": "2026-12-29",
+          "parent": "o-hcf"
         },
         {
           "id": "evt-e28a727352d1f94e00780a7d1d6f527f",
@@ -39480,6 +39866,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-de64a5a573d1110e9c1b5e0b9d56cf18",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2d74ef904bedc3214d6a55be",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
@@ -39579,6 +39973,14 @@
           "id": "task-fae5cfcbc0e4389f9663dc85f82550ca",
           "kind": "semantic_enrichment",
           "target_id": "e-8978553a8ccbe4bd38c91713",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-fb31b63feea74f2fbbc7b92b23175a4e",
+          "kind": "semantic_enrichment",
+          "target_id": "e-af43e8228c6da80a0b475c0e",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -40017,7 +40419,8 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
-            "e-88e6d2430e56e5470bc9bb2a"
+            "e-88e6d2430e56e5470bc9bb2a",
+            "e-af43e8228c6da80a0b475c0e"
           ]
         },
         {
@@ -40107,6 +40510,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-2d74ef904bedc3214d6a55be",
             "e-e40d5f24784852c4c2cc85d4",
             "e-e18fd34e3b49d769b93a2363",
             "e-962bd363a12fcfc2238487d9",
@@ -40350,15 +40754,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 155,
+        "events": 157,
         "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 84,
-        "tasks": 148,
+        "tasks": 150,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "96e8acb5c32cd83895f01e74ebd82cceeb7b7e3725afbb7f54dbb9ceca6547bd"
+      "snapshot": "3530acb1275b568f48c3cb8e9de47b409cfa261f904377a433b15f187f30ef27"
     }
   },
   "trends": {
@@ -41897,7 +42301,7 @@
       {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
-        "signals": 1
+        "signals": 2
       },
       {
         "id": "n-kv2",
@@ -41987,7 +42391,7 @@
       {
         "id": "o-hcf",
         "title": "空芯光纤与低时延光链路",
-        "signals": 1
+        "signals": 2
       },
       {
         "id": "o-inverse",
