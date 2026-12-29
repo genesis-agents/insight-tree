@@ -2,73 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52590442581-1",
-    "slot": "13:00",
-    "started_at": "2026-12-29T18:53:55.243766Z",
-    "selected": [
-      "3gpp.org",
-      "abb.com",
-      "acacia-inc.com",
-      "accelink.com",
-      "acm.org",
-      "ai-ran.org",
-      "airia.com",
-      "akamai.com",
-      "aligneddc.com",
-      "amd.com",
-      "amplitechgroup.com",
-      "anl.gov",
-      "anritsu.com",
-      "anthropic.com",
-      "arcticwolf.com",
-      "arelion.com",
-      "arista.com",
-      "arm.com",
-      "artificialanalysis.ai",
-      "arxiv.org",
-      "ashrae.org",
-      "asplos-conference.org",
-      "ast-science.com",
-      "asteralabs.com",
-      "atis.org",
-      "att.com",
-      "aureon.com",
-      "avicena.tech",
-      "aws.amazon.com",
-      "ayarlabs.com",
-      "azure.microsoft.com",
-      "bell.ca",
-      "berkeley.edu",
-      "broadcom.com",
-      "cablelabs.com",
-      "cadence.com",
-      "camus.energy",
-      "canada.ca",
-      "carrier.com",
-      "caterpillar.com",
-      "celestica.com",
-      "cerebras.ai",
-      "chipsandcheese.com",
-      "ciena.com",
-      "cisco.com",
-      "cloud.google.com",
-      "cloudflare.com",
-      "cogentco.com",
-      "cohere.com",
-      "coherent.com",
-      "colt.net",
-      "computeexpresslink.org",
-      "connect.geant.org",
-      "consoleconnect.com",
-      "coreweave.com",
-      "cornell.edu",
-      "corning.com"
-    ],
-    "requests": 101,
-    "cap": 171,
-    "cursor": "coreweave.com"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-29",
     "targets": [
@@ -649,6 +583,16 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "corning.com": {
+        "status": "partial",
+        "reason": "TimeoutError",
+        "requests": 2
       }
     },
     "slots": [
@@ -8316,7 +8260,20 @@
       "attempted": 57,
       "candidates": 106,
       "queue_path": "candidates/2026-12-28/1600-daily.json"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "13:00",
+      "owner": "gh-52590442581-1",
+      "started_at": "2026-12-29T18:53:55.243766Z",
+      "ended_at": "2026-12-29T19:03:19.014651Z",
+      "outcome": "completed",
+      "requests": 105,
+      "target": 57,
+      "attempted": 57,
+      "candidates": 2,
+      "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:02:50.096086Z"
+  "updated_at": "2026-12-29T19:03:19.014684Z"
 }
