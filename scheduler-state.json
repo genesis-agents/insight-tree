@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-29T07:00",
-    "owner": "scheduled-discovery-20261229-0700",
-    "role": "discovery",
-    "started_at": "2026-12-29T11:58:11Z",
-    "deadline": "2026-12-29T12:08:11Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -76,7 +67,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-29T11:58:11Z",
+  "updated_at": "2026-12-29T11:59:59Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -324,6 +315,19 @@
       "ended_at": "2026-12-28T21:03:03Z",
       "outcome": "budget",
       "note": "本轮仅historical单元。2026-12-28 historical/optical-device 单一工作单元，冻结365窗2025-12-24至2026-12-24，续OIF 1600ZR+项目状态。实际query=site:oiforum.com \"1600ZR+\" (implementation agreement OR project OR specifications) 2026 OIF coherent optical before:2026-12-25 after:2025-12-23；实际打开联盟原始技术研讨会PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8，页6（项目Q1 2024由Meta推动、含AT&T支持）、页7（1600ZR IA于2026-09完成）、页8（1600ZR+多跨点到点放大DWDM，C/L两波段，1600Gb/s目标1000km、1200Gb/s目标2000km；四个应用码；主要技术选择已有共识，约252GBd双数字子载波、16QAM/分层树概率整形、OFFC；当时预计1–2季度发布）；页9的1600CL属于另一项目，不作为本单元新增候选。上述是联盟当时的规范进展/目标和时间预期，不是现行最终IA、实际商用、产品互通测试或量产。打开结果未显示研讨会确切日期（文件名提示2026-10-13但不能据此认定事件日）；候选held，待核会议原始日程/标题页、正式IA目录及current-work原文是否已出版，再核全部实体、语义近邻及事件独立性。当前main 23c1653daf616b92e24ea900b795fa05c4b8a326 registry，现有e-abcb0b2df097f7d13c7d4444为2026-09-09 1600ZR单跨120km正式IA；不是ZR+。未见匹配本PDF/1600ZR+进展叶，不宣称完整去重。搜索命中官方IA目录/current-work，尚未实际打开，作为下一URL，不宣称目录已核实。此前2024-01-30项目启动仍在冻结365窗外；本轮仅一个PDF样本，无日期/档案分页边界；不登记30/90为完成，365仅partial，不能充当全量覆盖或已发布独立审计。 现main radar 255个唯一域，容量228，缺口27需用户批准调整；collector实读最后冻结日12-27，251域/114已尝试（49访问样本、33未变、20partial、12blocked），137未尝试、208 HTTP、容量缺23。12-28冻结结果未取得；无halt/lease，未触发。当前registry 143核实证据、241实体、88正式关系（78结构化/10待历史精审），55证据/113实体有显式关系，221总节点；无本轮知识增长、未发布审计/Issue/PR、未使用业务写入租约、未验收网页。保持Cloudflare、Celestica、结构、周期、market游标；下一正常槽优先合格入库/最新共同断点，独立发现路径和expectation/indicator待办仍需拆分续做。全日80/80保守预留、本轮20含结案CAS和读回。"
+    },
+    {
+      "slot": "2026-12-29T07:00",
+      "owner": "scheduled-discovery-20261229-0700",
+      "role": "discovery",
+      "started_at": "2026-12-29T11:58:11Z",
+      "deadline": "2026-12-29T12:08:11Z",
+      "requests": 20,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12",
+      "ended_at": "2026-12-29T11:59:59Z",
+      "outcome": "budget",
+      "note": "唯一工作单元：当前main上Cloudflare已合入证据/实体及待入库关系一致性复核、写通道预检。实时main 2280e8770eb172e7a385dfb820fb507ea9e8b104；registry核实153证据、256规范实体、94正式关系（84结构化/10历史精审），61证据/120实体显式关系，231总节点；research 153事件、94现行断言锚点、9历史、146任务、0反馈回执/0结案。证据e-5de8a6bf156e00477e08eb74仍同时解析product-d15f2763e4640e7a与tech-786b8dee6cdbe805；enrichment明确ready，主体product、客体technical_mechanism、模式documented_operation匹配uses定义；r-02c7c2ab6763c176c4634f1a未见于正式或superseded关系，未见该锚点已入库关系。复用GitHub控制台账12-28独立源核实及稳定三元组，未重开原源，故checked_date仍12-28，不宣称本轮独立新证据。实际开放PR单页仅#160 control/insight-write（禁止把独立控制分支合入main），未见普通intake/entity/ontology待合PR；writer-state实际lease=null，last_release=discovery/run-2026-12-28-evening，merge_commit等于上述main。阅读实时ONTOLOGY.md和scripts/pipeline/write_lease.py，确认新增关系必须以完整本地快照执行全套quality与rebuild、独立全局写CAS后再候选PR，不能手改派生索引或直接上传关系到标准证据Issue。当前明确阻塞：此轮仅剩4次收尾，且没有可证明单请求取得完整当前main快照并运行完整质量门禁的通道，不能安全抢占写租约或创建不完整PR；保留ready候选，待具备可计数构建路径再写入，不因基线已变重提已核实体或重复Issue #137/#145、PR #144/#146。下一正常槽优先到期周期归纳角色，随后开放/科研/历史发现与市场队列继续；不要仅重复上述关系预检。独立collector实读已更新为12-28冻结255域，57尝试（25访问样本、18未变、9partial、5blocked）、106独立HTTP、106元数据候选、198未尝试、仅16:00记录；冻结容量缺27，未读到12-29冻结结果，未触发采集器。当前main radar未重算，不能宣称当前实时分母。历史冻结as_of=2026-12-24，未新增域/窗口覆盖。本轮无新的证据、实体、关系、Issue、PR或主干写入；网页未直接验收。20次请求含结案CAS与读回，今日保守预留20/80。"
     }
   ],
   "coverage": {
@@ -422,7 +426,7 @@
       "updated_at": "2026-12-28T21:03:03Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-d70b5c07dd15c69fcb306c74dc983f3d934edd04:source-checked-2026-12-28:writer-lock-tests-PR;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-workshop-2026-held:date-IA-audit;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:reconcile-12-29;market:UALink-memory-2026-12",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
