@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 265,
+    "canonical_entity_count": 266,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4061,6 +4061,21 @@
           "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
         }
       ]
+    },
+    {
+      "id": "org-4120b6204c9bb983",
+      "name": "Terra Security",
+      "type": "organization",
+      "aliases": [
+        "Terra Security"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-158405ae5c7b65e1a5a7f1ca",
+          "mention": "Terra Security",
+          "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -5942,6 +5957,14 @@
       },
       "path": "nodes/e-158405ae5c7b65e1a5a7f1ca.md",
       "resolved_entities": [
+        {
+          "id": "org-4120b6204c9bb983",
+          "name": "Terra Security",
+          "type": "organization",
+          "matched_aliases": [
+            "Terra Security"
+          ]
+        },
         {
           "id": "org-f446b610e3e745fa",
           "name": "Palo Alto Networks",
@@ -30376,7 +30399,7 @@
         "legacy_unreviewed": 23,
         "pending": 72,
         "closed": 63,
-        "entity_candidates": 55,
+        "entity_candidates": 54,
         "relation_candidates": 61,
         "trend_candidates": 4
       },
@@ -30652,22 +30675,7 @@
         {
           "id": "e-158405ae5c7b65e1a5a7f1ca",
           "state": "pending",
-          "entities": [
-            {
-              "key": "terra",
-              "mention": "Terra Security",
-              "verification": "原文称 Terra Security 为智能体进攻性安全先行者。",
-              "candidate": {
-                "name": "Terra Security",
-                "type": "organization",
-                "aliases": [
-                  "Terra Security"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "panw",
@@ -30683,9 +30691,9 @@
                 "source_locator": "正文首段（收购意向宣布段）",
                 "predicate_reason": "原文是明确收购意向而非合作，故用 acquires 并在边界注明未交割。"
               },
-              "state": "entity_pending",
+              "state": "type_review",
               "subject_id": "org-f446b610e3e745fa",
-              "object_id": null
+              "object_id": "org-4120b6204c9bb983"
             }
           ],
           "trend_candidates": [],
@@ -41782,6 +41790,43 @@
       },
       {
         "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 7,
+        "publishers": 7,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-192d5dd8e524addf",
+          "org-4120b6204c9bb983",
+          "org-5926e79c686d177c",
+          "org-9fbf261b62c1d7c0",
+          "org-e1146451a6d97e36",
+          "org-f446b610e3e745fa",
+          "org-google"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-27",
+        "quarters": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-158405ae5c7b65e1a5a7f1ca",
+          "e-6a72acb5c44da8692e9cf625",
+          "e-8b508ad6297b88319f6ee614"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
         "signals": 7,
@@ -41813,42 +41858,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-fcba3834e3508050619769a9",
           "e-b873343eed9733be921f40ca"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 7,
-        "publishers": 7,
-        "organizations": [
-          "org-1893e6f73e1d0144",
-          "org-192d5dd8e524addf",
-          "org-5926e79c686d177c",
-          "org-9fbf261b62c1d7c0",
-          "org-e1146451a6d97e36",
-          "org-f446b610e3e745fa",
-          "org-google"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-27",
-        "quarters": [
-          0,
-          0,
-          0,
-          7
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-5969d90718702c7df9754d4a",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-158405ae5c7b65e1a5a7f1ca",
-          "e-6a72acb5c44da8692e9cf625",
-          "e-8b508ad6297b88319f6ee614"
         ],
         "covered_by": [],
         "state": "待命题化",
