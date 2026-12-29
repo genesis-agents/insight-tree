@@ -3,7 +3,24 @@
   "date": "2026-12-29",
   "slot": "13:00",
   "role": "source-collector",
-  "candidates": [],
+  "candidates": [
+    {
+      "url": "https://www.arelion.com/resources/guides/what-is-a-hyperscaler",
+      "title": "Knowledge What is a hyperscaler? A hyperscaler is a cloud provider that builds, operates and scales infrastructure at extraordinary size. What is a hyperscaler?",
+      "published_hint": "",
+      "domain": "arelion.com",
+      "key": "0802a001c522b4b39c19ca57217b1002c67d59d0ae3ff3b432bba99ea4f8e703",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.arelion.com/resources/guides/what-is-a-neocloud",
+      "title": "Knowledge What is a neocloud? Ask five people what a neocloud is and you will get five answers. The simplest neocloud meaning is this: a cloud provider whose entire business is org",
+      "published_hint": "",
+      "domain": "arelion.com",
+      "key": "5d63fe062fd2453f0f1a295f365a6d605036d01f29157e2b917463ea5adf0103",
+      "disposition": "unreviewed"
+    }
+  ],
   "attempts": [
     {
       "domain": "3gpp.org",
@@ -106,6 +123,39 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "arelion.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arista.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "arm.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arxiv.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
     }
   ]
 }
