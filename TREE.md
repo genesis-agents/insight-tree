@@ -18,6 +18,7 @@
         - [lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持](nodes/e-23e371bbda7ab66114b3cd42.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
         - [vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配](nodes/e-053c0d469e99d571747ac2fc.md) · 已核实
+        - [vLLM 新增 ROCm MXFP6 W6A16 线性内核，MI350/MI355 原生运行](nodes/e-c4b638a9f3dc90e28b7e6281.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
         - [Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出](nodes/e-e3a22073a1d53e95f6a75e13.md) · 已核实
         - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
@@ -25,6 +26,7 @@
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
       - [AMD 开源 KernelForge：智能体 48 小时无人值守优化 GPU 内核，21 个算子平均加速 1.50 倍](nodes/e-2c4e012764d1e285c9a96ef9.md) · 已核实
       - [Bienenelfe-Mini 开放权重 MoE 技术报告：11.9B 总参数、0.65B 激活，预训练与中训练合计 12T tokens](nodes/e-768f98b74c822dfe5f205aa9.md) · 已核实
+      - [CXL-PCM 真实器件表征：CXL 改变持久内存的持久化屏障开销](nodes/e-5de76b1afcfe65ea80e8d49a.md) · 已核实
       - [Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s](nodes/e-d541cd30592eaed7e483cabd.md) · 已核实
       - [NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%](nodes/e-d5b9e54d3c9425e663c0f9de.md) · 已核实
       - [NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%](nodes/e-67257e4a91868503f4bf3e45.md) · 已核实
@@ -51,11 +53,13 @@
         - [Arctic Wolf 签署收购 RAD Security 的最终协议，AI 使用控制成为 Aurora 第四产品族](nodes/e-5969d90718702c7df9754d4a.md) · 已核实
         - [CrowdStrike 宣布收购 Dreadnode：自动化 AI 安全测试覆盖模型、智能体推理循环与 MCP 服务器，Q4 FY27 正式可用](nodes/e-7c64d7d26390da4bff724495.md) · 已核实
         - [F5 宣布收购 AI 智能体安全公司 Zenity：智能体可观测、AI 安全态势管理与智能体授权](nodes/e-2a83a69dd980f1033c0dc40d.md) · 已核实
+        - [Google DeepMind 为 Gemini 增加密码分析专用防护](nodes/e-8b508ad6297b88319f6ee614.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
+        - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
         - [后量子 TLS 认证开销定位实测：受限链路上每千字节多等 7.65 ms，CPU 基准会漏报路径串行化成本](nodes/e-8404fc9e9c942bd9d79bc14d.md) · 已核实
         - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
@@ -73,6 +77,7 @@
           - [MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器](nodes/e-1b8ea66d21f27412401f023c.md) · 已核实
           - [NVIDIA 公布硅光 CPO 网络交换机](nodes/e-o-cpo-nvidia-20250318.md) · 已核实
         - [短距 microLED 光互联](nodes/o-microled.md) · 待核实
+          - [Avicena 与 Ennostar 合作量产 LightBundle microLED 光互联产品](nodes/e-2e34535db642df76aaf9111f.md) · 已核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
           - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实

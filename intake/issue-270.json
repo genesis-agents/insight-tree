@@ -1,9 +1,9 @@
 {
   "version": 1,
   "issue": 270,
-  "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326",
+  "base_sha": "8f6e26ead804fb4e1f745febf07022d5e4c61d1c",
   "agent": "star-digest",
-  "accepted_count": 2,
+  "accepted_count": 5,
   "results": [
     {
       "record": 0,
@@ -28,21 +28,40 @@
         "tech-microled"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 3,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
       "record": 1,
       "candidate_id": "e-641b369ac302c83f8bdb2d91",
       "event_key": "avicena-series-c-100m-lightbundle-20261124",
       "identity_matches": [],
-      "semantic_candidates": [],
+      "semantic_candidates": [
+        {
+          "id": "e-2e34535db642df76aaf9111f",
+          "title": "Avicena 与 Ennostar 合作量产 LightBundle microLED 光互联产品",
+          "score": 0.592,
+          "title_similarity": 0.428,
+          "shared_entities": [
+            "tech-microled"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "avicena-ennostar-lightbundle-manufacturing-20261202"
+        }
+      ],
       "resolved_entities": [
         "tech-microled"
       ],
       "unresolved_entities": [],
-      "decision": "held_ontology",
-      "reason": "source locator requires section/page/figure"
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
     },
     {
       "record": 2,
@@ -54,45 +73,17 @@
         "tech-kv-cache"
       ],
       "unresolved_entities": [],
-      "decision": "held_ontology",
-      "reason": "declare all resolved canonical IDs: tech-kv-cache"
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
       "record": 3,
-      "candidate_id": "e-ed61fdcef326ebb848f4f3a0",
-      "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 2,
-        "new_entity_candidates": 2,
-        "relations": 0,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 4,
-      "candidate_id": "e-e3a22073a1d53e95f6a75e13",
-      "event_key": "micron-singapore-hbm-packaging-tool-move-in-20261119",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [],
-      "ontology_review": {
-        "entities": 2,
-        "new_entity_candidates": 2,
-        "relations": 0,
-        "trend_candidates": 0
-      },
-      "decision": "accepted_candidate",
-      "reason": "quality intake passed; subject to protected PR and latest-main check"
-    },
-    {
-      "record": 5,
       "candidate_id": "e-6fde99dd770f789ebfe185e1",
       "event_key": "nsa-immediate-post-quantum-transition-20261202",
       "identity_matches": [],
@@ -174,11 +165,17 @@
         "tech-786b8dee6cdbe805"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
-      "record": 6,
+      "record": 4,
       "candidate_id": "e-8b508ad6297b88319f6ee614",
       "event_key": "deepmind-gemini-cryptanalysis-safeguards-20261227",
       "identity_matches": [],
@@ -187,11 +184,17 @@
         "org-google"
       ],
       "unresolved_entities": [],
-      "decision": "held_ontology",
-      "reason": "source locator requires section/page/figure"
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
-      "record": 7,
+      "record": 5,
       "candidate_id": "e-783ae33a25c4813369710336",
       "event_key": "vllm-mamba-replayssm-gb300-persistent-grid-20261228",
       "identity_matches": [],
@@ -202,7 +205,7 @@
       "reason": "invalid ontology verification"
     },
     {
-      "record": 8,
+      "record": 6,
       "candidate_id": "e-c4b638a9f3dc90e28b7e6281",
       "event_key": "vllm-rocm-mxfp6-w6a16-gfx950-20261228",
       "identity_matches": [],
@@ -261,11 +264,17 @@
         "project-ec8207a3dde607f7"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
-      "record": 9,
+      "record": 7,
       "candidate_id": "e-bb82a00a82ccf8aaf475c05a",
       "event_key": "ualink-consortium-four-specifications-20260407",
       "identity_matches": [],
@@ -299,8 +308,8 @@
         "tech-ualink"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "decision": "held_ontology",
+      "reason": "invalid ontology verification"
     }
   ]
 }
