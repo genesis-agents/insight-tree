@@ -19,6 +19,7 @@
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
         - [vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配](nodes/e-053c0d469e99d571747ac2fc.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
+        - [Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出](nodes/e-e3a22073a1d53e95f6a75e13.md) · 已核实
         - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
       - [AMD Hyperloom Multi-Branch 并行搜索推理优化：MI355X 上 Qwen3-14B 吞吐提升 65%](nodes/e-b91cdd64878bf7f0f5f8a5fe.md) · 已核实
       - [AMD TLX 扩展至 MI350 的 21 类算子并进入 Meta 生产模型](nodes/e-003cde232f3e597d3fdf6a3f.md) · 已核实
@@ -117,6 +118,7 @@
         - [112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路](nodes/e-e9064eba74468bcc57e123d3.md) · 已核实
         - [Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元](nodes/e-e32808120d4db0d372a5feaa.md) · 已核实
         - [Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构](nodes/e-42ad5697a6e501960ecf7d7a.md) · 已核实
+      - [Prysmian 以 2.25 亿欧元企业价值收购 TKH 光纤业务](nodes/e-ed61fdcef326ebb848f4f3a0.md) · 已核实
     - [无线通信](nodes/wireless.md) · 结构
       - [6G 空口与物理层](nodes/w-air.md) · 结构
         - [极致 MIMO 与连续覆盖](nodes/w-mimo.md) · 待核实

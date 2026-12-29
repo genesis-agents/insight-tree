@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "issue": 270,
+  "base_sha": "23c1653daf616b92e24ea900b795fa05c4b8a326",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-2e34535db642df76aaf9111f",
+      "event_key": "avicena-ennostar-lightbundle-manufacturing-20261202",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-o-micro",
+          "title": "Hyperlume / Credo：宽并行 microLED 光互联",
+          "score": 0.367,
+          "title_similarity": 0.296,
+          "shared_entities": [
+            "tech-microled"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "credo-hyperlume-acquisition-20250929"
+        }
+      ],
+      "resolved_entities": [
+        "tech-microled"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-641b369ac302c83f8bdb2d91",
+      "event_key": "avicena-series-c-100m-lightbundle-20261124",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-microled"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "source locator requires section/page/figure"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-5de76b1afcfe65ea80e8d49a",
+      "event_key": "cxl-pcm-characterization-arxiv-2612.24477-20261215",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: tech-kv-cache"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-ed61fdcef326ebb848f4f3a0",
+      "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-e3a22073a1d53e95f6a75e13",
+      "event_key": "micron-singapore-hbm-packaging-tool-move-in-20261119",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-6fde99dd770f789ebfe185e1",
+      "event_key": "nsa-immediate-post-quantum-transition-20261202",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-1dfa569964c0647af3779200",
+          "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+          "score": 0.583,
+          "title_similarity": 0.104,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203"
+        },
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.537,
+          "title_similarity": 0.292,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        },
+        {
+          "id": "e-0647524e5e0bb6d4cc3dc817",
+          "title": "IonQ 宣布以至多 13 亿美元全股票收购零信任安全公司 Elisity，结合后量子密码与量子密钥分发",
+          "score": 0.387,
+          "title_similarity": 0.135,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ionq-to-acquire-elisity-20261012"
+        },
+        {
+          "id": "e-5de8a6bf156e00477e08eb74",
+          "title": "Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance",
+          "score": 0.375,
+          "title_similarity": 0.087,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "cloudflare-sase-wan-ipsec-pqc-20260223"
+        },
+        {
+          "id": "e-8404fc9e9c942bd9d79bc14d",
+          "title": "后量子 TLS 认证开销定位实测：受限链路上每千字节多等 7.65 ms，CPU 基准会漏报路径串行化成本",
+          "score": 0.365,
+          "title_similarity": 0.039,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-tls13-authentication-overhead-localization-20261210"
+        },
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.35,
+          "title_similarity": 0.232,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 6,
+      "candidate_id": "e-8b508ad6297b88319f6ee614",
+      "event_key": "deepmind-gemini-cryptanalysis-safeguards-20261227",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-google"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "source locator requires section/page/figure"
+    },
+    {
+      "record": 7,
+      "candidate_id": "e-783ae33a25c4813369710336",
+      "event_key": "vllm-mamba-replayssm-gb300-persistent-grid-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid ontology verification"
+    },
+    {
+      "record": 8,
+      "candidate_id": "e-c4b638a9f3dc90e28b7e6281",
+      "event_key": "vllm-rocm-mxfp6-w6a16-gfx950-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "score": 0.385,
+          "title_similarity": 0.017,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224"
+        },
+        {
+          "id": "e-b873343eed9733be921f40ca",
+          "title": "vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储",
+          "score": 0.369,
+          "title_similarity": 0.09,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "vllm-mooncake-ssd-encoder-cache-offload-20261228"
+        },
+        {
+          "id": "e-053c0d469e99d571747ac2fc",
+          "title": "vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配",
+          "score": 0.364,
+          "title_similarity": 0.089,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228"
+        },
+        {
+          "id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
+          "score": 0.36,
+          "title_similarity": 0.103,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "vllm-ergo-activation-sparsity-kernels-20261222"
+        }
+      ],
+      "resolved_entities": [
+        "product-b44b0fdeea656059",
+        "project-ec8207a3dde607f7"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 9,
+      "candidate_id": "e-bb82a00a82ccf8aaf475c05a",
+      "event_key": "ualink-consortium-four-specifications-20260407",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-8bff4427c697046b8f0d201b",
+          "title": "UALink 200G 1.0 正式发布：超节点开放互联规范",
+          "score": 0.657,
+          "title_similarity": 0.751,
+          "shared_entities": [
+            "org-dfea28ea0ac3566c",
+            "tech-ualink"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ualink-consortium-200g-v1.0-ratification-20250408"
+        },
+        {
+          "id": "e-n-uec-11-20261012",
+          "title": "UEC 发布 Ultra Ethernet Specification 1.1",
+          "score": 0.369,
+          "title_similarity": 0.598,
+          "shared_entities": [],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "uec-specification-v1-1-release-20261012"
+        }
+      ],
+      "resolved_entities": [
+        "org-dfea28ea0ac3566c",
+        "tech-ualink"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    }
+  ]
+}
