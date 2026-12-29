@@ -17,6 +17,7 @@
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持](nodes/e-23e371bbda7ab66114b3cd42.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
+        - [vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格](nodes/e-783ae33a25c4813369710336.md) · 已核实
         - [vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配](nodes/e-053c0d469e99d571747ac2fc.md) · 已核实
         - [vLLM 新增 ROCm MXFP6 W6A16 线性内核，MI350/MI355 原生运行](nodes/e-c4b638a9f3dc90e28b7e6281.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
