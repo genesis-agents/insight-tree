@@ -15825,6 +15825,157 @@
       "entity_issues": []
     },
     {
+      "parent": "w-ai-ran",
+      "event_date": "2026-12-03",
+      "event_key": "ericsson-orange-spain-ai-ran-scheduler-20261203",
+      "title": "Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%",
+      "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+      "summary": "Ericsson 与 Orange Spain 在马德里 Orange 现网 5G SA 上完成 AI 原生链路自适应调度试验（2026 年 7 月实施、12 月 3 日公布），软件激活于既有 Ericsson RAN 基础设施，无需新硬件。",
+      "checked_date": "2026-12-29",
+      "source_type": "厂商官方新闻稿",
+      "source_key": "url:https://ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+      "id": "e-a9a6713cd732cce12f852ab2",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Ericsson",
+        "Orange Spain",
+        "AI-RAN",
+        "AI-native Scheduler for Link Adaptation"
+      ],
+      "related": [],
+      "entities": [
+        "org-ericsson",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "AI-RAN频谱效率增益",
+          "value": "10%",
+          "context": "Orange Spain 马德里现网 5G SA 试验，Ericsson AI 原生链路自适应调度，2026 年 7 月实施",
+          "as_of": "2026-12-03",
+          "basis": "厂商自报",
+          "indicator": "ai-ran-spectral-gain",
+          "number": 10,
+          "subject": "Ericsson AI-native Scheduler for Link Adaptation on Orange Spain live 5G SA"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "ericsson",
+            "mention": "Ericsson",
+            "verification": "原文以 Ericsson 身份发布试验结果，明确其为 AI 原生链路自适应调度器的开发方与试验参与方。",
+            "canonical_id": "org-ericsson"
+          },
+          {
+            "key": "orange-spain",
+            "mention": "Orange Spain",
+            "verification": "原文称 Orange Spain 为马德里现网 5G SA 试验的运营商，试验在其现网基础设施上实施。",
+            "candidate": {
+              "name": "Orange Spain",
+              "type": "organization",
+              "aliases": [
+                "Orange Spain"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "scheduler",
+            "mention": "AI-native Scheduler for Link Adaptation",
+            "verification": "原文称 AI-native Scheduler for Link Adaptation 用电信级 AI 模型分析实时无线条件并预测下行传输参数。",
+            "candidate": {
+              "name": "Ericsson AI-native Scheduler for Link Adaptation",
+              "type": "product",
+              "aliases": [
+                "AI-native Scheduler for Link Adaptation"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "标签与试验内容均为 AI-RAN 现网应用，原文标题与正文多处以 AI RAN 描述该能力，属既有规范实体。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "摘要明确试验在既有 Ericsson RAN 基础设施上以软件激活方式实施，RAN 为既有规范实体。",
+            "canonical_id": "tech-ran"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "ericsson",
+            "predicate": "develops",
+            "object": "scheduler",
+            "statement": "Ericsson 开发 AI 原生链路自适应调度器并在 Orange Spain 现网试验。",
+            "boundary": "限公告所述试验部署。",
+            "verification": "原文称 Ericsson's AI-native Scheduler 并描述其工作方式。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "正文第 3 段（调度器机制段）",
+              "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-a4de66cea520476845100b4b",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-w-6g-ran-ericsson-20261221",
+          "e-w-air",
+          "e-w-air-alliance"
+        ],
+        "rationale": "本条是 Orange Spain 马德里现网 AI 原生链路自适应调度的具体试验事件（2026 年 7 月实施、12 月 3 日公布，频谱效率 +10%），与既有 Ericsson AI-RAN 节点的其他运营商/产品事件不同源，属独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 288,
+        "base_sha": "892f38c5981d93d621025fab00cb0681067869c6"
+      },
+      "path": "nodes/e-a9a6713cd732cce12f852ab2.md",
+      "resolved_entities": [
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        },
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "oif-1600zr-ia-publication-20260909",
       "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
       "parent": "o-coherent",
@@ -30011,10 +30162,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 72,
+        "pending": 73,
         "closed": 62,
-        "entity_candidates": 62,
-        "relation_candidates": 60,
+        "entity_candidates": 64,
+        "relation_candidates": 61,
         "trend_candidates": 4
       },
       "items": [
@@ -32090,6 +32241,62 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-a9a6713cd732cce12f852ab2",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "orange-spain",
+              "mention": "Orange Spain",
+              "verification": "原文称 Orange Spain 为马德里现网 5G SA 试验的运营商，试验在其现网基础设施上实施。",
+              "candidate": {
+                "name": "Orange Spain",
+                "type": "organization",
+                "aliases": [
+                  "Orange Spain"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "scheduler",
+              "mention": "AI-native Scheduler for Link Adaptation",
+              "verification": "原文称 AI-native Scheduler for Link Adaptation 用电信级 AI 模型分析实时无线条件并预测下行传输参数。",
+              "candidate": {
+                "name": "Ericsson AI-native Scheduler for Link Adaptation",
+                "type": "product",
+                "aliases": [
+                  "AI-native Scheduler for Link Adaptation"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "ericsson",
+              "predicate": "develops",
+              "object": "scheduler",
+              "statement": "Ericsson 开发 AI 原生链路自适应调度器并在 Orange Spain 现网试验。",
+              "boundary": "限公告所述试验部署。",
+              "verification": "原文称 Ericsson's AI-native Scheduler 并描述其工作方式。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "正文第 3 段（调度器机制段）",
+                "predicate_reason": "原文明确调度器为 Ericsson 产品，故用 develops 而非采用关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-ericsson",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-abcb0b2df097f7d13c7d4444",
           "state": "pending",
           "entities": [],
@@ -33305,7 +33512,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 157,
+      "verified_evidence": 158,
       "evidence_with_relations": 61,
       "entities_with_relations": 120,
       "trends_with_related_evidence_pending_review": 35,
@@ -33717,6 +33924,114 @@
         "state": "review_existing"
       },
       {
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "related_verified_events": 10,
+        "candidate_evidence": [
+          {
+            "id": "e-5abba90b18557cab50ea147f",
+            "title": "ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出",
+            "source_url": "https://arxiv.org/abs/2612.39874",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3b766ca0beec4ed8ae84bbac",
+            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
+            "source_url": "https://arxiv.org/abs/2612.36860",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-6g-ran-ericsson-20261221",
+            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
+            "source_type": "厂商官方技术博客",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-a4de66cea520476845100b4b",
+            "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+            "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-11",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-592ec3119273aa43b72c1122",
+            "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
+            "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
+            "source_type": "公司新闻稿",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-a9a6713cd732cce12f852ab2",
+            "title": "Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-09dca9f505e9507929cb97cd",
+            "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
+            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-08",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-acde3a753a27125fd5da21cc",
+            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
+            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
+            "source_type": "大学研究机构原始对外发布（代发平台）",
+            "event_date": "2026-05-20",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-w-air",
+            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
+            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
+            "source_type": "运营商官方试验公告",
+            "event_date": "2025-10-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-w-air-alliance",
+            "title": "AI-RAN Alliance：三类发展方向",
+            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
+            "source_type": "联盟白皮书",
+            "event_date": "2024-12",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv3",
         "title": "KV 感知路由",
         "related_verified_events": 9,
@@ -33907,104 +34222,6 @@
             "event_date": "2026-03-16",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-ai-ran",
-        "title": "AI-RAN 与 RAN 计算融合",
-        "related_verified_events": 9,
-        "candidate_evidence": [
-          {
-            "id": "e-5abba90b18557cab50ea147f",
-            "title": "ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出",
-            "source_url": "https://arxiv.org/abs/2612.39874",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3b766ca0beec4ed8ae84bbac",
-            "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差",
-            "source_url": "https://arxiv.org/abs/2612.36860",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-w-6g-ran-ericsson-20261221",
-            "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
-            "source_url": "https://www.ericsson.com/en/blog/2026/12/inside-the-6g-ran-architecture-what-carries-over-from-5g-and-whats-new",
-            "source_type": "厂商官方技术博客",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-a4de66cea520476845100b4b",
-            "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
-            "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
-            "source_type": "公司新闻稿",
-            "event_date": "2026-12-11",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-592ec3119273aa43b72c1122",
-            "title": "Verizon 与 Samsung 上线基于 Intel Xeon 6 SoC 的新一代 vRAN 商用站点：小区容量提升 2.5 倍，每瓦性能提升 1.75 倍",
-            "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1210-verizon-and-samsung-launch-sites-with-next-generation-vran/",
-            "source_type": "公司新闻稿",
-            "event_date": "2026-12-10",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-09dca9f505e9507929cb97cd",
-            "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2",
-            "source_url": "https://www.o-ran.org/blog/o-ran-alliance-completed-its-specification-release-5-o-ran-r005",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-06-08",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-acde3a753a27125fd5da21cc",
-            "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码",
-            "source_url": "https://www.prnewswire.com/news-releases/northeastern-university-demonstrates-first-open-source-prototype-of-a-massive-mimo-ai-ran-system-302777855.html?tc=eml_cleartime",
-            "source_type": "大学研究机构原始对外发布（代发平台）",
-            "event_date": "2026-05-20",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-w-air",
-            "title": "SoftBank / NVIDIA：GPU 软件 PHY 的室外 AI-RAN 试验",
-            "source_url": "https://www.softbank.jp/en/corp/news/press/sbkk/2025/20251029_02/",
-            "source_type": "运营商官方试验公告",
-            "event_date": "2025-10-29",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-w-air-alliance",
-            "title": "AI-RAN Alliance：三类发展方向",
-            "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
-            "source_type": "联盟白皮书",
-            "event_date": "2024-12",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -36468,6 +36685,18 @@
           "source_type": "原始研究论文预印本（arXiv v1）",
           "checked_date": "2026-12-23",
           "parent": "w-spectrum"
+        },
+        {
+          "id": "evt-a5be5a27c2d2b1c9dfaa6dd3af2e7332",
+          "event_key": "ericsson-orange-spain-ai-ran-scheduler-20261203",
+          "evidence_id": "e-a9a6713cd732cce12f852ab2",
+          "title": "Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%",
+          "event_date": "2026-12-03",
+          "date_precision": "day",
+          "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-29",
+          "parent": "w-ai-ran"
         },
         {
           "id": "evt-a69d3d228daab6218a8a39f08acab4c1",
@@ -39466,6 +39695,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-0d5f933bdfb4217715f6463b2d1b2f51",
+          "kind": "semantic_enrichment",
+          "target_id": "e-a9a6713cd732cce12f852ab2",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0eabca4d51be5c5d7b2e5585bab2350d",
           "kind": "semantic_enrichment",
           "target_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -40258,6 +40495,7 @@
             "e-w-6g-ran-ericsson-20261221",
             "e-a4de66cea520476845100b4b",
             "e-592ec3119273aa43b72c1122",
+            "e-a9a6713cd732cce12f852ab2",
             "e-09dca9f505e9507929cb97cd",
             "e-acde3a753a27125fd5da21cc",
             "e-w-air",
@@ -40754,15 +40992,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 157,
+        "events": 158,
         "active_assertion_anchors": 94,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 84,
-        "tasks": 150,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "3530acb1275b568f48c3cb8e9de47b409cfa261f904377a433b15f187f30ef27"
+      "snapshot": "830f15d39d680db0df482308150b34d754d2283dd712793a71a1ea75db862a6f"
     }
   },
   "trends": {
@@ -41348,6 +41586,48 @@
       },
       {
         "kind": "entity",
+        "id": "tech-airan",
+        "title": "AI-RAN",
+        "signals": 9,
+        "publishers": 7,
+        "organizations": [
+          "org-1a99ed672ed4cbae",
+          "org-2ab6d53e717a0e0d",
+          "org-2bb670f67d63ea4f",
+          "org-40759d4d4e4e3fe9",
+          "org-71a87c3cd36db8d4",
+          "org-96eebba49dbbf422",
+          "org-aacca8bcb37aefa0",
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          2,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-acde3a753a27125fd5da21cc",
+          "e-09dca9f505e9507929cb97cd",
+          "e-fff172352e9764356a52954a",
+          "e-a9a6713cd732cce12f852ab2",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-592ec3119273aa43b72c1122",
+          "e-a4de66cea520476845100b4b",
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-cpo",
         "title": "Co-Packaged Optics (CPO)",
         "signals": 8,
@@ -41422,47 +41702,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-9a5685a750a3733ac422f1a5",
           "e-fcba3834e3508050619769a9"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-airan",
-        "title": "AI-RAN",
-        "signals": 8,
-        "publishers": 7,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-2ab6d53e717a0e0d",
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-71a87c3cd36db8d4",
-          "org-96eebba49dbbf422",
-          "org-aacca8bcb37aefa0",
-          "org-b652e109ac0596b1",
-          "org-ericsson",
-          "org-nvidia",
-          "org-softbank"
-        ],
-        "first": "2025-10-29",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          2,
-          0,
-          5
-        ],
-        "evidence_ids": [
-          "e-w-air",
-          "e-acde3a753a27125fd5da21cc",
-          "e-09dca9f505e9507929cb97cd",
-          "e-fff172352e9764356a52954a",
-          "e-dbaf909ea5fcbad7450a9d72",
-          "e-592ec3119273aa43b72c1122",
-          "e-a4de66cea520476845100b4b",
-          "e-2067040fec9cdb50683e0733"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -42183,6 +42422,40 @@
       },
       {
         "kind": "node",
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-b652e109ac0596b1",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-11",
+        "quarters": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-09dca9f505e9507929cb97cd",
+          "e-a9a6713cd732cce12f852ab2",
+          "e-a4de66cea520476845100b4b"
+        ],
+        "covered_by": [
+          "w-ai-ran-cpu"
+        ],
+        "state": "已有命题",
+        "candidates": [
+          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
+        ]
+      },
+      {
+        "kind": "node",
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
         "signals": 3,
@@ -42213,39 +42486,6 @@
         "state": "已有命题",
         "candidates": [
           "trends/candidates/2026-12-25-cpo-npo-volume.json"
-        ]
-      },
-      {
-        "kind": "node",
-        "id": "w-ai-ran",
-        "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-b652e109ac0596b1",
-          "org-ericsson",
-          "org-nvidia",
-          "org-softbank"
-        ],
-        "first": "2025-10-29",
-        "last": "2026-12-11",
-        "quarters": [
-          0,
-          1,
-          0,
-          1
-        ],
-        "evidence_ids": [
-          "e-w-air",
-          "e-09dca9f505e9507929cb97cd",
-          "e-a4de66cea520476845100b4b"
-        ],
-        "covered_by": [
-          "w-ai-ran-cpu"
-        ],
-        "state": "已有命题",
-        "candidates": [
-          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
         ]
       },
       {
@@ -42421,7 +42661,7 @@
       {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 7
+        "signals": 8
       },
       {
         "id": "w-core",
@@ -42973,6 +43213,17 @@
           },
           {
             "indicator": "ai-ran-spectral-gain",
+            "evidence_id": "e-a9a6713cd732cce12f852ab2",
+            "metric_label": "AI-RAN频谱效率增益",
+            "value": 10,
+            "subject": "Ericsson AI-native Scheduler for Link Adaptation on Orange Spain live 5G SA",
+            "basis": "厂商自报",
+            "date": "2026-12-03",
+            "file": "leaf",
+            "context": "Orange Spain 马德里现网 5G SA 试验，Ericsson AI 原生链路自适应调度，2026 年 7 月实施"
+          },
+          {
+            "indicator": "ai-ran-spectral-gain",
             "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
             "metric_label": "AI 波束赋形",
             "value": 12,
@@ -42995,8 +43246,8 @@
           }
         ],
         "coverage": {
-          "points": 3,
-          "subjects": 3,
+          "points": 4,
+          "subjects": 4,
           "dates": 1,
           "first": "2026-12-03",
           "last": "2026-12-03",
