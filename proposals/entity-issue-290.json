@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "issue": 290,
+  "base_sha": "7f3b9670699a01963762f3ae62553633230c855a",
+  "agent": "star-digest",
+  "accepted_count": 9,
+  "results": [
+    {
+      "record": 0,
+      "name": "SWiFi",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-ed31761335b98d56",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Siderix",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-5e009b20a4675bb5",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "LEND",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-5d59b2b96755e2c6",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Orange Spain",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-d8d02e583533f33f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Ericsson AI-native Scheduler for Link Adaptation",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-3273b9767d365a6c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Palo Alto Networks",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-f446b610e3e745fa",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Terra Security",
+      "matched_ids": [],
+      "near_ids": [
+        "org-192d5dd8e524addf"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 7,
+      "name": "Colt Technology Services",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ea868b87014143c3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Relativity Networks",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-0600b138b0fb4684",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "ChronoCore",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-deb3e46c67264687",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "SWiFi",
+        "type": "product",
+        "aliases": [
+          "SWiFi"
+        ],
+        "supports": [
+          {
+            "node_id": "e-6176437a8a88cee9e75d3e05",
+            "mention": "SWiFi",
+            "source_url": "https://arxiv.org/abs/2612.44380"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "arXiv 摘要称 SWiFi 为开源独立双频 MLO Wi-Fi 8 系统，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Siderix",
+        "type": "product",
+        "aliases": [
+          "Siderix"
+        ],
+        "supports": [
+          {
+            "node_id": "e-6176437a8a88cee9e75d3e05",
+            "mention": "Siderix",
+            "source_url": "https://arxiv.org/abs/2612.44380"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "arXiv 摘要称 Siderix 为自动软件到硬件编译与验证框架，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "LEND",
+        "type": "technology",
+        "aliases": [
+          "LEND"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2d74ef904bedc3214d6a55be",
+            "mention": "LEND",
+            "source_url": "https://arxiv.org/abs/2612.45079"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "arXiv 摘要称 LEND（learn near, borrow far）为投机解码方法，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Orange Spain",
+        "type": "organization",
+        "aliases": [
+          "Orange Spain"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a9a6713cd732cce12f852ab2",
+            "mention": "Orange Spain",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Ericsson 官网称 Orange Spain 为马德里现网试验运营商，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Ericsson AI-native Scheduler for Link Adaptation",
+        "type": "product",
+        "aliases": [
+          "Ericsson AI-native Scheduler for Link Adaptation",
+          "AI-native Scheduler for Link Adaptation"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a9a6713cd732cce12f852ab2",
+            "mention": "AI-native Scheduler for Link Adaptation",
+            "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Ericsson 官网称该调度器用电信级 AI 模型预测下行传输参数，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Palo Alto Networks",
+        "type": "organization",
+        "aliases": [
+          "Palo Alto Networks"
+        ],
+        "supports": [
+          {
+            "node_id": "e-158405ae5c7b65e1a5a7f1ca",
+            "mention": "Palo Alto Networks",
+            "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "PR Newswire 原文称 Palo Alto Networks 为全球 AI 网络安全厂商，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Terra Security",
+        "type": "organization",
+        "aliases": [
+          "Terra Security"
+        ],
+        "supports": [
+          {
+            "node_id": "e-158405ae5c7b65e1a5a7f1ca",
+            "mention": "Terra Security",
+            "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "PR Newswire 原文称 Terra Security 为智能体进攻性安全先行者，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Colt Technology Services",
+        "type": "organization",
+        "aliases": [
+          "Colt Technology Services",
+          "Colt"
+        ],
+        "supports": [
+          {
+            "node_id": "e-af43e8228c6da80a0b475c0e",
+            "mention": "Colt Technology Services",
+            "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Colt 官网称其为全球数字基础设施公司、欧洲最大 B2B 运营商，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Relativity Networks",
+        "type": "organization",
+        "aliases": [
+          "Relativity Networks"
+        ],
+        "supports": [
+          {
+            "node_id": "e-af43e8228c6da80a0b475c0e",
+            "mention": "Relativity Networks",
+            "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Colt 官网称 Relativity Networks 构建分布式 AI 先进光网络技术，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ChronoCore",
+        "type": "product",
+        "aliases": [
+          "ChronoCore"
+        ],
+        "supports": [
+          {
+            "node_id": "e-af43e8228c6da80a0b475c0e",
+            "mention": "ChronoCore",
+            "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Colt 官网称 ChronoCore 为 Relativity Networks 的专利空芯光纤，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
