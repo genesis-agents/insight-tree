@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "acm.org"
+    "cursor": "amd.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -360,6 +360,36 @@
         "status": "blocked",
         "reason": "content HTTP 403",
         "requests": 3
+      },
+      "ai-ran.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "airia.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -518,16 +548,16 @@
       "route_url": "https://ai-ran.org/",
       "preferred_url": "https://ai-ran.org/",
       "route_kind": "page",
-      "digest": "62c461bb5e17cc97bafbac8b4a7a3dbe3a3c45f33fa59d4efd5c4f65f0efa449",
-      "etag": "W/\"1132-1a2a3a84e30\"",
-      "modified": "Wed, 23 Dec 2026 16:07:26 GMT",
+      "digest": "7c91d65d27724eca36aa733fb935baa7a2dd334121d7e8ccda280c00d7191b0b",
+      "etag": "W/\"1132-1a2c2a797c8\"",
+      "modified": "Tue, 29 Dec 2026 16:34:53 GMT",
       "seen": []
     },
     "akamai.com": {
       "route_url": "https://www.akamai.com/",
       "preferred_url": "https://www.akamai.com/",
       "route_kind": "page",
-      "digest": "044b74205950070fe1226ad4052c9d52471e90782b9f67a0993a19c977b0ea0f",
+      "digest": "8af4c596f2f6fa7146f47494fa3f05bd7060111545e075dc90b17bd4f2368733",
       "etag": null,
       "modified": null,
       "seen": [
@@ -617,7 +647,7 @@
       "route_url": "https://aligneddc.com/",
       "preferred_url": "https://aligneddc.com/",
       "route_kind": "page",
-      "digest": "f2c65f5cb66f6013b69e7238a9e46370396bf22b68ed083f0dbb59be9611daef",
+      "digest": "f9be7861de3377bf34d726fd596b21d8cd509e79e7933c1b618db47e3b56f05b",
       "etag": null,
       "modified": null,
       "seen": [
@@ -668,9 +698,9 @@
       "preferred_url": "https://www.amd.com/en.html",
       "route_url": "https://www.amd.com/en.html",
       "route_kind": "page",
-      "digest": "ccae6c3109ba5089c7ec46a5315cdb7b8a561a8e0d119c3a20146fa256f0397f",
+      "digest": "fdd4fcc4fc60e4def672b43306f3f6d2db026e606ef4d7c018343a502938d45a",
       "etag": null,
-      "modified": "Mon, 28 Dec 2026 06:03:46 GMT",
+      "modified": "Tue, 29 Dec 2026 09:25:47 GMT",
       "seen": [
         "160d5c372b76b0ffeca2cc1f6a752e86a615803000637467a4d84c7c2c307724",
         "e7c4af095482faf699070dce86dd8ce846622026988725914cdf1982f0f07060",
@@ -7811,8 +7841,8 @@
       "route_url": "https://airia.com/",
       "preferred_url": "https://airia.com/",
       "route_kind": "page",
-      "digest": "122abc42452c3f215e12bd3e21574a02490cd5a20c206139f40b02d5a38d22b2",
-      "etag": "\"9da062b839935277f70d9757ccdc775e\"",
+      "digest": "6d36b3b9df314822d7ef315b979f40e0c9264d14abbbb3c340b4e817fbd40838",
+      "etag": "\"03fb3cb87bef0c950fe99a5800b6806a\"",
       "modified": null,
       "seen": [
         "c09848383e71efe89f0723674295e50c68033ea022d3e764f7391872b7596679",
@@ -8026,5 +8056,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T18:54:44.290006Z"
+  "updated_at": "2026-12-29T18:55:36.388291Z"
 }

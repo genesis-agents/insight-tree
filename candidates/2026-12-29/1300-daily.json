@@ -37,6 +37,41 @@
       "status": "blocked",
       "reason": "content HTTP 403",
       "requests": 3
+    },
+    {
+      "domain": "ai-ran.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "airia.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "akamai.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "aligneddc.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "amd.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
