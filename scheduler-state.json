@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-29T16:00",
-    "owner": "scheduled-discovery-20261229-1600",
-    "role": "discovery",
-    "started_at": "2026-12-29T20:58:38Z",
-    "deadline": "2026-12-29T21:08:38Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -79,7 +70,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-29T20:58:38Z",
+  "updated_at": "2026-12-29T21:01:00Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -366,6 +357,19 @@
       "ended_at": "2026-12-29T18:08:24Z",
       "outcome": "budget",
       "note": "OIF historical optical unit: official event listing confirms 2026-10-13 workshop, IA directory lists 1600ZR not ZR+; registry verified OIF 1600ZR prior evidence, no ZR+ direct match. Held pending exact agenda-to-PDF link/current-work, independent event/semantic check. 90/365 partial only, no exhaustive enumeration or formal audit; other lanes and queues unchanged. Collector date 2026-12-28 only, 255 targets/57 attempts/198 unattempted, 27 capacity gap. No business write."
+    },
+    {
+      "slot": "2026-12-29T16:00",
+      "owner": "scheduled-discovery-20261229-1600",
+      "role": "discovery",
+      "started_at": "2026-12-29T20:58:38Z",
+      "deadline": "2026-12-29T21:08:38Z",
+      "requests": 20,
+      "phase": "scan",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+      "ended_at": "2026-12-29T21:01:00Z",
+      "outcome": "budget",
+      "note": "Reviewed 2 Arelion collector URLs from 2026-12-29 13:00 queue: neocloud concept guide rejected as new event; hyperscaler undated provider coverage claims held for dated original news/deployment, no submission. Exact keys, source locators, bounded claims and next check in arelion.com|0. Main 074f0ce 158 verified/266 entities/97 relations. Collector 259 frozen targets, 57 attempted (28 accessed/14 unchanged/7 partial/8 blocked), 202 unattempted; capacity gap 31, two metadata candidates, 105 HTTP. 13+1 partial units; no complete history or formal audit, no business write. Preserve all earlier cursors."
     }
   ],
   "coverage": {
@@ -471,9 +475,16 @@
       "to": "2026-12-24",
       "note": "2026-12-29 historical/optical-device 单元，冻结历史 2025-12-24—2026-12-24。实际 query=site:oiforum.com \"1600ZR+\" \"October\" \"2026\" workshop OIF coherent optical AI infrastructure implementation agreement；实际打开原始 OIF events https://www.oiforum.com/meetings-events/speaking-engagements-and-supported-events/ 的65–69行，确认 OIF Workshop – Enabling an Open, Scalable, Sustainable AI Infrastructure 于2026-10-13在San Jose举行（同OCP Global Summit）；链接为官方活动专页，尚未点击验证该专页与已查研讨会PDF的直接对应。此前台账PDF https://www.oiforum.com/wp-content/uploads/OIF_Coherent_Optics_Solutions_for_AI_Infrastructure_13OCt26_Workshop_Betty.pdf#page=8 的文件名日期与官方活动日期相符，但本轮未重开页8；该研讨会日期已核，具体PDF会议归属仍待专页直接链接确认。实际打开 OIF IA 正式目录 https://www.oiforum.com/technical-work/implementation-agreements-ias/ 的31–42行：1600G coherent条目仅列2026年9月 OIF-1600ZR-01.0，无1600ZR+条目；不能以目录未列证明全球不存在规范或厂商私有实现；仍待current-work/专页。该目录支持将1600ZR首版IA与1600ZR+项目研讨进展区分，不能把目标当量产或实测。实时main 074f0ce02ed707c8863c03486367eb046deb9db4 registry仅见现有1600ZR发布叶 e-abcb0b2df097f7d13c7d4444（2026-09-09，单跨120km）；未见1600ZR+专项叶，OIF规范实体 org-515be83ca6902753，1600ZR standard-2e1df43ce3fca2a2，不将二者混同。候选held: 下一步打开活动专页及 current-work，验证PDF直接映射、具体披露与事件独立性、所有语义近邻及实体/API准入；无Issue/PR。本轮两条原始页面样本，10月13日落冻结90日/365日窗口，仅partial，未穷举域日期和分页；30日未覆盖。未出版独立审计。",
       "updated_at": "2026-12-29T18:08:24Z"
+    },
+    "arelion.com|0": {
+      "domain": "arelion.com",
+      "window": 0,
+      "status": "partial",
+      "note": "2026-12-29 industry/collector 单一域队列复核；真实队列 control/source-crawl:candidates/2026-12-29/1300-daily.json 两项。未进行独立宽检索。本轮分别直接打开原始URL：(1) https://www.arelion.com/resources/guides/what-is-a-neocloud key=5d63fe062fd2453f0f1a295f365a6d605036d01f29157e2b917463ea5adf0103；实际读第179–227行，GPU容量专业云、长周期容量合同、托管机房与自建模式区别、跨站数据/检查点与推理访问约束，网络服务决定跨云工作负载边界；内容为运营商解释性指南，无所见确切发布日/独立新事件或实测。rejected 对新证据提交（概念背景、不是新事件），可作为进一步发现入口；不凭网页通用描述新增规范关系。当前主干已有Neocloud concept-1f26fdb74b53792f，相关 e-96850bdc38071f0593c165dd（2026-12-09 NVIDIA财务/融资事件），不应把指南重复造叶。(2) https://www.arelion.com/resources/guides/what-is-a-hyperscaler key=0802a001c522b4b39c19ca57217b1002c67d59d0ae3ff3b432bba99ea4f8e703；实际读第179–248行，概念对比之外，第222–226行 Arelion自述AS1299跨度逾80,000公里、350多个PoP、最高800G连接，以及400G/800G支持逾95%欧洲和80%美国长途网络（厂商服务覆盖口径，不是所有客户或线路实测，未给确切统计日期/分母和部署事件）。held；需沿官网有日期的新闻、客户部署或网络扩容公告及具体地域链路验证是否独立新事件/重复；核实覆盖口径、时点、边界和全部语义近邻与实体/API后方可入库。实际main 074f0ce02ed707c8863c03486367eb046deb9db4 registry无两指南URL直接匹配；MOFN、DCI相关现有节点为邻域，非同旨事件证据。来源日未明，不作为冻结30/90/365历史窗口覆盖。仅2条同域页面样本，未穷举、未发布独立discovery run。旧Celestica候选与各角色断点未重置。",
+      "updated_at": "2026-12-29T21:01:00Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-checked-schema;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
