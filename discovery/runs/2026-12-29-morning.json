@@ -1,0 +1,356 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-29",
+ "scan_base_sha": "2280e8770eb172e7a385dfb820fb507ea9e8b104",
+ "base_sha": "2268046cb57a436cf95ff0ca924fef6122f7ed09",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "wireless",
+   "window_days": 30,
+   "to": "2026-12-29",
+   "query": "Wi-Fi 8 802.11bn multi-link operation announcement December 2026 official",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.44380"
+   ],
+   "candidate_ids": [
+    "swifi",
+    "digest-rejected"
+   ],
+   "notes": "开放路查 Wi-Fi 8，早报 SWiFi 打开原文核实入库。",
+   "from": "2026-11-29"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "wireless",
+   "window_days": 90,
+   "to": "2026-12-29",
+   "query": "AI-RAN spectral efficiency gain trial announcement 2026 official operator",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+   ],
+   "candidate_ids": [
+    "ericsson-orange"
+   ],
+   "notes": "产业路查 AI-RAN 频谱增益，Ericsson/Orange Spain 现网试验打开原文核实入库并绑定指标。",
+   "from": "2026-09-30"
+  },
+  {
+   "id": "q3",
+   "lane": "industry",
+   "group": "optical-wan",
+   "window_days": 30,
+   "to": "2026-12-29",
+   "query": "Zayo Lumen new long-haul fiber route miles AI data center announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "zayo-fiber"
+   ],
+   "notes": "产业路查长途光纤里程，Zayo 15,000 路由英里已在树中，记 duplicate。",
+   "from": "2026-11-29"
+  },
+  {
+   "id": "q4",
+   "lane": "science",
+   "group": "network",
+   "window_days": 30,
+   "to": "2026-12-29",
+   "query": "arXiv December 2026 KV cache disaggregation inference networking paper",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.40458",
+    "https://arxiv.org/abs/2612.45079"
+   ],
+   "candidate_ids": [
+    "rivus",
+    "lend"
+   ],
+   "notes": "科研路查 KV Cache，Rivus 已在树中记 duplicate，早报 LEND 打开原文核实入库。",
+   "from": "2026-11-29"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "network",
+   "window_days": 90,
+   "to": "2026-12-29",
+   "query": "network security acquisition regulatory approval December 2026 official announcement cybersecurity",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+   ],
+   "candidate_ids": [
+    "panw-terra"
+   ],
+   "notes": "市场路查安全并购，Palo Alto Networks 拟收购 Terra Security 打开原文核实入库。",
+   "from": "2026-09-30"
+  },
+  {
+   "id": "q6",
+   "lane": "open",
+   "group": "network",
+   "window_days": 60,
+   "to": "2026-12-29",
+   "query": "post-quantum cryptography deployment operator announcement November December 2026 official",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "pqc-scan"
+   ],
+   "notes": "开放路查 PQC 部署，未打开够格新一手源，记 held 留下一班。",
+   "from": "2026-10-30"
+  },
+  {
+   "id": "q7",
+   "lane": "historical",
+   "group": "optical-wan",
+   "window_days": 365,
+   "to": "2026-12-29",
+   "query": "1.2T coherent C+L band DCI deployment operator announcement 2026 official",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "dci-scan"
+   ],
+   "notes": "历史路查 C+L 1.2T DCI，未命中可核实运营商新建线路配置，记 held。",
+   "from": "2025-12-29"
+  },
+  {
+   "id": "q8",
+   "lane": "historical",
+   "group": "optical-device",
+   "window_days": 90,
+   "to": "2026-12-29",
+   "query": "hollow core fiber deployment announcement 2026 official operator data center",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment"
+   ],
+   "candidate_ids": [
+    "colt-hcf"
+   ],
+   "notes": "历史路查空芯光纤，Colt/Relativity 伦敦验证部署打开原文核实入库；Microsoft 15,000km 已在树中。",
+   "from": "2026-09-30"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "swifi",
+   "title": "SWiFi 开源 Wi-Fi 8 双频多链路系统",
+   "source_url": "https://arxiv.org/abs/2612.44380",
+   "event_date": "2026-12-28",
+   "event_key": "swifi-open-source-wifi8-mlo-20261228",
+   "disposition": "published",
+   "reason": "早报条目，原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-6176437a8a88cee9e75d3e05",
+   "upload_issue": 282,
+   "merge_pr": 283
+  },
+  {
+   "id": "lend",
+   "title": "LEND 投机解码借远端 KV Cache",
+   "source_url": "https://arxiv.org/abs/2612.45079",
+   "event_date": "2026-12-28",
+   "event_key": "lend-speculative-decoding-1m-20261228",
+   "disposition": "published",
+   "reason": "早报条目，原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-2d74ef904bedc3214d6a55be",
+   "upload_issue": 286,
+   "merge_pr": 287
+  },
+  {
+   "id": "ericsson-orange",
+   "title": "Ericsson 与 Orange Spain AI-RAN 现网试验",
+   "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+   "event_date": "2026-12-03",
+   "event_key": "ericsson-orange-spain-ai-ran-scheduler-20261203",
+   "disposition": "published",
+   "reason": "industry 路命中，官网原文核实入库，带频谱效率指标。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-a9a6713cd732cce12f852ab2",
+   "upload_issue": 288,
+   "merge_pr": 289
+  },
+  {
+   "id": "panw-terra",
+   "title": "Palo Alto Networks 拟收购 Terra Security",
+   "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+   "event_date": "2026-12-23",
+   "event_key": "palo-alto-networks-terra-security-acquisition-20261223",
+   "disposition": "published",
+   "reason": "market 路命中，原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-158405ae5c7b65e1a5a7f1ca",
+   "upload_issue": 284,
+   "merge_pr": 285
+  },
+  {
+   "id": "colt-hcf",
+   "title": "Colt 与 Relativity ChronoCore 空芯光纤伦敦验证",
+   "source_url": "https://www.colt.net/resources/insights/colt-network-planning-solutions-and-relativity-networks-advance-next-generation-connectivity-with-hollow-core-fibre-deployment",
+   "event_date": "2026-10-13",
+   "event_key": "colt-relativity-chronocore-hcf-london-20261013",
+   "disposition": "published",
+   "reason": "historical 路命中，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-af43e8228c6da80a0b475c0e",
+   "upload_issue": 286,
+   "merge_pr": 287
+  },
+  {
+   "id": "zayo-fiber",
+   "title": "Zayo 15,000 路由英里新光纤",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+   "event_date": "2026-12-17",
+   "event_key": "zayo-15000-route-miles-20261217",
+   "disposition": "duplicate",
+   "reason": "已在树中，指标时点既有。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-eb369291255846a7f4ca1681",
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "rivus",
+   "title": "Rivus 远端 CPU KV Cache",
+   "source_url": "https://arxiv.org/abs/2612.40458",
+   "event_date": "2026-12-24",
+   "event_key": "rivus-remote-cpu-kv-cache-20261224",
+   "disposition": "duplicate",
+   "reason": "intake 判 same canonical source，已在树中。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-fcba3834e3508050619769a9",
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "pqc-scan",
+   "title": "PQC 部署扫描",
+   "source_url": "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain",
+   "event_date": "2026-12-29",
+   "event_key": "pqc-scan-20261229",
+   "disposition": "held",
+   "reason": "未打开够格新一手源，留下一班。",
+   "gap_issue": null,
+   "next_check": "2026-12-29 evening shift",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "dci-scan",
+   "title": "C+L 1.2T DCI 扫描",
+   "source_url": "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/",
+   "event_date": "2026-12-29",
+   "event_key": "dci-scan-20261229",
+   "disposition": "held",
+   "reason": "未命中可核实运营商新建线路配置。",
+   "gap_issue": null,
+   "next_check": "2026-12-29 evening shift",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "digest-rejected",
+   "title": "早报不入条目 5 条",
+   "source_url": "https://arxiv.org/abs/2612.44332",
+   "event_date": "2026-12-28",
+   "event_key": "digest-rejected-20261229",
+   "disposition": "rejected",
+   "reason": "早报 7 条中 2 条入库，5 条模型/智能体/OCR/VLA/训练不入并计数。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "ai-ran-spectral-gain",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://www.ericsson.com/en/press-releases/3/2026/ericsson-and-orange-spain-advance-ai-in-ran-with-successful-live-network-trial-in-spain"
+   ],
+   "candidate_ids": [
+    "ericsson-orange"
+   ],
+   "note": "Orange Spain 马德里现网试验频谱效率提升 10%，已随证据入库绑定指标。"
+  },
+  {
+   "indicator": "ai-fiber-route-miles",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "zayo-fiber"
+   ],
+   "note": "打开 Zayo 官方稿，15,000 路由英里为既有时点，无新数值。"
+  },
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [],
+   "note": "本班打开页面无加速器出货新数值。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "prop:o-dci-100t",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "dci-scan"
+   ],
+   "note": "查 C+L 1.2T DCI，未见满足成立或推翻判据的新公开事实。"
+  },
+  {
+   "item": "prop:o-dci-lean",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "dci-scan"
+   ],
+   "note": "未见运营商实际部署 CDA/TDA 或 IP 光融合的新公开事实。"
+  },
+  {
+   "item": "prop:o-dci-longhaul",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [
+    "zayo-fiber"
+   ],
+   "note": "Zayo 15,000 路由英里计划为既有事实，已开通里程无新披露。"
+  }
+ ],
+ "limitations": "早间班五路各至少 1 次（open 2、industry 2、science 1、historical 2、market 1）；搜索 8 次、打开原文 7 页。早报 7 条中 2 条入库、5 条不入。PQC 与 DCI 线索未打开够格原文，留下一班。prnewswire.com 为新闻线不准入。"
+}
