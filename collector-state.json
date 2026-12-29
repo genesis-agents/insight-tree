@@ -65,9 +65,9 @@
       "cornell.edu",
       "corning.com"
     ],
-    "requests": 20,
+    "requests": 29,
     "cap": 171,
-    "cursor": "amd.com"
+    "cursor": "arcticwolf.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -390,6 +390,35 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arcticwolf.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -837,7 +866,7 @@
       "preferred_url": "https://www.anritsu.com/en-us",
       "route_url": "https://www.anritsu.com/en-us",
       "route_kind": "page",
-      "digest": "c5e8a60b0fb6b6ed647c3c4983fd56103d4c23b908341dd656ce7acc43c6ccaf",
+      "digest": "2e16fa941adcc89787a1cd605e013b6a06844d61a773a33430f319fa6b46c0f2",
       "etag": null,
       "modified": null,
       "seen": [
@@ -7873,12 +7902,12 @@
       ]
     },
     "arcticwolf.com": {
-      "route_url": "https://arcticwolf.com/",
+      "route_url": "https://arcticwolf.com/comments/feed/",
       "preferred_url": "https://arcticwolf.com/comments/feed/",
-      "route_kind": "page",
-      "digest": "ae47c9b4afcb305fe01c27c27ffd21641588784fe5e04f46d5443b144df771a5",
-      "etag": null,
-      "modified": "Fri, 18 Dec 2026 10:51:19 GMT",
+      "route_kind": "feed",
+      "digest": "e7127f079b70f8e1feb900857aefd5f7f3bccfbaae5a5930ffb514eb9f75452f",
+      "etag": "\"6c69cdd81b9e6711e23ff8c77a5dbee8\"",
+      "modified": "Tue, 29 Dec 2026 17:38:26 GMT",
       "seen": [
         "cd7f0924aa92c815883ae40add038e13c285be2becfc0805bd31de7f6a5f2727",
         "2fefd6ef5919f89aac8d622c24257576dfc362e841bc8904116792ec528b3e20",
@@ -8056,5 +8085,5 @@
       "queue_path": "candidates/2026-12-28/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T18:55:36.388291Z"
+  "updated_at": "2026-12-29T18:56:23.639789Z"
 }
