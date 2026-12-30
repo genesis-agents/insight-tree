@@ -2,73 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52813388735-1",
-    "slot": "13:00",
-    "started_at": "2026-12-30T18:29:53.947915Z",
-    "selected": [
-      "abb.com",
-      "3gpp.org",
-      "airia.com",
-      "acm.org",
-      "aligneddc.com",
-      "acacia-inc.com",
-      "akamai.com",
-      "arxiv.org",
-      "amd.com",
-      "accelink.com",
-      "arcticwolf.com",
-      "asplos-conference.org",
-      "anl.gov",
-      "ai-ran.org",
-      "aviatrix.ai",
-      "asteralabs.com",
-      "anthropic.com",
-      "amplitechgroup.com",
-      "cloudflare.com",
-      "aws.amazon.com",
-      "arm.com",
-      "anritsu.com",
-      "deepmind.google",
-      "berkeley.edu",
-      "artificialanalysis.ai",
-      "arelion.com",
-      "f5.com",
-      "broadcom.com",
-      "ashrae.org",
-      "arista.com",
-      "fortinet.com",
-      "bt.com",
-      "azure.microsoft.com",
-      "ast-science.com",
-      "nist.gov",
-      "cornell.edu",
-      "cadence.com",
-      "atis.org",
-      "nsa.gov",
-      "darpa.mil",
-      "camus.energy",
-      "att.com",
-      "paloaltonetworks.com",
-      "digitalrealty.com",
-      "canada.ca",
-      "aureon.com",
-      "proofpoint.com",
-      "ecoc2026.org",
-      "carrier.com",
-      "avicena.tech",
-      "equinix.com",
-      "caterpillar.com",
-      "ayarlabs.com",
-      "gatech.edu",
-      "cerebras.ai",
-      "bell.ca",
-      "github.com"
-    ],
-    "requests": 108,
-    "cap": 171,
-    "cursor": "cerebras.ai"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-30",
     "targets": [
@@ -649,6 +583,18 @@
         "route": "page"
       },
       "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -2178,7 +2124,7 @@
       "route_url": "https://www.bell.ca/",
       "preferred_url": "https://www.bell.ca/",
       "route_kind": "page",
-      "digest": "6e779e16116469ed63181b8194047cf883eb0719fdf24dbef5510d73373aefec",
+      "digest": "107544aa80b5b590927465d18fe8a69235f4741fdcdd321dc8500f8ca37a24cb",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2233,8 +2179,10 @@
         "826d7851e5a84e32c1022a36c7a7514aa198642c625ceb6a31b328d88808395d",
         "c4e715a594aa4f17501f211781489ead08d9e245b5159a92da3442b849c93850",
         "c8363c0c193a1b6994d8697a3e2c6d7cd4e7bf8175d9e170bf17bb8ecc805be2",
-        "d60d8283096e422175788aadd55ff48210084d0a08af8a6fb5a1471fced3c450"
-      ]
+        "d60d8283096e422175788aadd55ff48210084d0a08af8a6fb5a1471fced3c450",
+        "13d5189306c9008eac72e202c00bb6e245a16e3dfc4a593cc454c43d310575d3"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "berkeley.edu": {
       "route_url": "https://www.berkeley.edu/comments/feed/",
@@ -5447,8 +5395,8 @@
       "route_url": "https://github.com/",
       "preferred_url": "https://github.com/",
       "route_kind": "page",
-      "digest": "cac2fa85ef2a6a8c84535ed00ef7af35daebc6691924bad03f325ad7c88699d1",
-      "etag": "W/\"7c281308bf1d6cfbda71959fa87f9cfa\"",
+      "digest": "c5306f4eef733e97b4ec9104e2f62c9362cc39b14afb54d110bbafba3755977a",
+      "etag": "W/\"718d4293a15a3575c5ea326228343dfe\"",
       "modified": null,
       "seen": [
         "f6cf006fbdea0d5a2799a174a09900aa29b890998146ed41c9cb71e922a150c7",
@@ -5556,8 +5504,29 @@
         "a9532618bfae0be19dd59a86c5a74b4abee87ada6dd4d74d927b830811735c34",
         "bec68bd795809b5ef51f8b5385259484239ef1c7538187730675e93e968f7037",
         "4d243cef998a0bb0c88efd2b0b0368509f1e55bd71dbfdf3e7abe1f7f39ec022",
-        "d74ab9b2ecb6f3fb5c76337471b548a7c7ac5876d59ffa4728d2abccebb82372"
-      ]
+        "d74ab9b2ecb6f3fb5c76337471b548a7c7ac5876d59ffa4728d2abccebb82372",
+        "f935ce5ab6bcb2dd2defe407def1722ed9cc6db37cd17612ec6a65422b7994d5",
+        "f09cb2ff273df77cf1dd0fb89d2d22dbc87fbb3cc19fd69fa08cd0cb69ff4575",
+        "db979d0ec598c6160ce159459136551eb31357ab0523eebc4df93f0d4d7f9287",
+        "f2c9a347b3efd398cd838c0b1bcd480cb1493421a71ba0052c4b01e1301708b5",
+        "05fbd62ed3ed6f38d34fbb56944b3dc7b23f2f8218a72d575a6a82cd10a0e802",
+        "f9df08c201fdc4c723f480f6be32ab5f9f8d9424ca4d0a3f86318a749c9680b2",
+        "d5d7221777c13fac7b7bed8169d0d779311005d1c29eb192a15e3cd55a95eac9",
+        "b9d7eff9cbaa19a28d2378056e9f5a9b82bfe53b269652bdabedad2481984c7f",
+        "8cd54f38d16776f4c8435d8d2d8fce3544b41e5566ab64e0649f2af1f6ae7568",
+        "cd6f57ee624041a0fe28bc96733aa5ada78ed17bb822cc2c22cd7f6c45936222",
+        "feb8f2dd86544f16586f87e9b3b614f1b70517a4b46ae7b2681d77a6d472d3dd",
+        "6ee2c2a30826817daec2ab993130cf8b401e1465678b6888ba2d490c30e20cc9",
+        "1643157b768c76e76ecc5855f9a23772fc5b4697369d72ccad6aec4ae82a2a43",
+        "d9748a3ecc91239e0659fbc668e549fc21bb5cf2fe009b2d20b56968dd3ee922",
+        "d869a73b949772a221284e46287b6012b6e0d06e821d6362e184c4c7bf2d6bcf",
+        "bee422cc001e2185c0f841b8e1d1e177c7b4412c9afb63e58d471fbdc9ebc868",
+        "ee3131a513e6fb833432a059a18a637cf4db3091ceeb5224fed169813e4a10cc",
+        "92e08c29ab9430064973ace044187aa174e65589ff64254d1ff67965f7a95176",
+        "24d2ebb24ff35b75f31b1ebea440e9a7ede373c9794c62b2d92a1b95f87d8255",
+        "036f10c675f649661da12741545ee1239451adc30000020c79c65d3653dd3803"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "google.com": {
       "route_url": "https://www.google.com/",
@@ -9117,7 +9086,20 @@
       "attempted": 57,
       "candidates": 55,
       "queue_path": "candidates/2026-12-29/1600-daily.json"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "13:00",
+      "owner": "gh-52813388735-1",
+      "started_at": "2026-12-30T18:29:53.947915Z",
+      "ended_at": "2026-12-30T18:39:47.438574Z",
+      "outcome": "completed",
+      "requests": 112,
+      "target": 57,
+      "attempted": 57,
+      "candidates": 346,
+      "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:39:26.331724Z"
+  "updated_at": "2026-12-30T18:39:47.438596Z"
 }

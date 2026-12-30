@@ -2,73 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52813388735-1",
-    "slot": "13:00",
-    "started_at": "2026-12-30T18:29:53.947915Z",
-    "selected": [
-      "abb.com",
-      "3gpp.org",
-      "airia.com",
-      "acm.org",
-      "aligneddc.com",
-      "acacia-inc.com",
-      "akamai.com",
-      "arxiv.org",
-      "amd.com",
-      "accelink.com",
-      "arcticwolf.com",
-      "asplos-conference.org",
-      "anl.gov",
-      "ai-ran.org",
-      "aviatrix.ai",
-      "asteralabs.com",
-      "anthropic.com",
-      "amplitechgroup.com",
-      "cloudflare.com",
-      "aws.amazon.com",
-      "arm.com",
-      "anritsu.com",
-      "deepmind.google",
-      "berkeley.edu",
-      "artificialanalysis.ai",
-      "arelion.com",
-      "f5.com",
-      "broadcom.com",
-      "ashrae.org",
-      "arista.com",
-      "fortinet.com",
-      "bt.com",
-      "azure.microsoft.com",
-      "ast-science.com",
-      "nist.gov",
-      "cornell.edu",
-      "cadence.com",
-      "atis.org",
-      "nsa.gov",
-      "darpa.mil",
-      "camus.energy",
-      "att.com",
-      "paloaltonetworks.com",
-      "digitalrealty.com",
-      "canada.ca",
-      "aureon.com",
-      "proofpoint.com",
-      "ecoc2026.org",
-      "carrier.com",
-      "avicena.tech",
-      "equinix.com",
-      "caterpillar.com",
-      "ayarlabs.com",
-      "gatech.edu",
-      "cerebras.ai",
-      "bell.ca",
-      "github.com"
-    ],
-    "requests": 108,
-    "cap": 171,
-    "cursor": "cerebras.ai"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-30",
     "targets": [
@@ -653,6 +587,18 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "bell.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1041,7 +987,20 @@
       "attempted": 57,
       "candidates": 55,
       "queue_path": "candidates/2026-12-29/1600-daily.json"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "13:00",
+      "owner": "gh-52813388735-1",
+      "started_at": "2026-12-30T18:29:53.947915Z",
+      "ended_at": "2026-12-30T18:39:47.438574Z",
+      "outcome": "completed",
+      "requests": 112,
+      "target": 57,
+      "attempted": 57,
+      "candidates": 346,
+      "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:39:26.331724Z"
+  "updated_at": "2026-12-30T18:39:47.438596Z"
 }
