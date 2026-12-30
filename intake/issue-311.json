@@ -1,9 +1,9 @@
 {
   "version": 1,
   "issue": 311,
-  "base_sha": "f340d4e72eb14f1416595613820dc11fe910bfeb",
+  "base_sha": "fea0ee5e64966fae9a67c48eab3d95e5db3531e0",
   "agent": "star-digest",
-  "accepted_count": 1,
+  "accepted_count": 2,
   "results": [
     {
       "record": 0,
@@ -43,8 +43,14 @@
         "tech-ran"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
     },
     {
       "record": 1,
@@ -53,17 +59,14 @@
       "identity_matches": [],
       "semantic_candidates": [],
       "resolved_entities": [
+        "org-nvidia",
+        "product-61f052e1a60214dd",
         "tech-decode",
         "tech-kv-cache"
       ],
-      "unresolved_entities": [
-        {
-          "id": "product-61f052e1a60214dd",
-          "reason": "submitted entity hint not independently resolved from context"
-        }
-      ],
-      "decision": "held_entity",
-      "reason": "unresolved entity alias or unknown canonical ID"
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid ontology verification"
     },
     {
       "record": 2,
@@ -72,9 +75,22 @@
       "identity_matches": [],
       "semantic_candidates": [
         {
+          "id": "e-2d74ef904bedc3214d6a55be",
+          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+          "score": 0.401,
+          "title_similarity": 0.165,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lend-speculative-decoding-1m-20261228"
+        },
+        {
           "id": "e-e18fd34e3b49d769b93a2363",
           "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
-          "score": 0.367,
+          "score": 0.401,
           "title_similarity": 0.101,
           "shared_entities": [
             "tech-decode",
@@ -84,19 +100,6 @@
           "same_parent": true,
           "same_date": false,
           "event_key": "rampmeter-kv-metastability-agentic-serving-20261223"
-        },
-        {
-          "id": "e-2d74ef904bedc3214d6a55be",
-          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
-          "score": 0.36,
-          "title_similarity": 0.165,
-          "shared_entities": [
-            "tech-decode",
-            "tech-kv-cache"
-          ],
-          "same_parent": false,
-          "same_date": false,
-          "event_key": "lend-speculative-decoding-1m-20261228"
         }
       ],
       "resolved_entities": [
@@ -105,8 +108,8 @@
         "tech-kvdn"
       ],
       "unresolved_entities": [],
-      "decision": "held_semantic",
-      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+      "decision": "held_ontology",
+      "reason": "invalid ontology entity verification"
     },
     {
       "record": 3,
@@ -121,21 +124,10 @@
         "tech-prefix"
       ],
       "unresolved_entities": [],
-      "decision": "held_ontology",
-      "reason": "declare all resolved canonical IDs: tech-kvdn,tech-prefix"
-    },
-    {
-      "record": 4,
-      "candidate_id": "e-e5e4051f4cf8cb7d940ca194",
-      "event_key": "trojan-workers-decentralized-inference-20261229",
-      "identity_matches": [],
-      "semantic_candidates": [],
-      "resolved_entities": [],
-      "unresolved_entities": [],
       "ontology_review": {
-        "entities": 1,
+        "entities": 5,
         "new_entity_candidates": 1,
-        "relations": 0,
+        "relations": 1,
         "trend_candidates": 0
       },
       "decision": "accepted_candidate",
