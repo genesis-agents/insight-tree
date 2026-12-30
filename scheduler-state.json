@@ -66,7 +66,7 @@
       ]
     },
     "2026-12-30": {
-      "reserved": 110,
+      "reserved": 210,
       "slots": [
         "2026-12-30T07:00",
         "2026-12-30T10:00"
@@ -95,6 +95,12 @@
           "reserved": 10,
           "at": "2026-12-30T21:34:55.445691+00:00",
           "note": "Explicit user +10 continuation for PR #323; total temporary allowance +30 ends Toronto midnight. Only PR verification, merge, release, necessary deployment checks. No research; unchanged ordinary hard 80. Owner deploy-four-layer-20261230-extension20. Prior 15 external operations; include this preflight and all CAS calls. Stop at 429."
+        },
+        {
+          "kind": "operator-cleanup",
+          "reserved": 100,
+          "at": "2026-12-30T21:39:53.183996+00:00",
+          "note": "Explicit user one-time +100 maintenance-only on 2026-12-30; identify and resolve remaining open PRs, preserve control branches, complete pending single scheduler configuration (no research trigger); ordinary 80 unchanged; expires Toronto midnight; 429 immediate stop."
         }
       ]
     }
@@ -103,7 +109,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T21:34:55.445691+00:00",
+  "updated_at": "2026-12-30T21:39:53.183996+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
