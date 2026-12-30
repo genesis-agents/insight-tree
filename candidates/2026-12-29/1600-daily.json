@@ -781,6 +781,39 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "hotchips.org",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "hotwirecommunications.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "hpca-conf.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "hpe.com",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "huawei.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

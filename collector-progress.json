@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 90,
+    "requests": 98,
     "cap": 171,
-    "cursor": "hitachienergy.com"
+    "cursor": "huawei.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -945,6 +945,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "hotchips.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotwirecommunications.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "huawei.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1059,5 +1087,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:53:24.800434Z"
+  "updated_at": "2026-12-30T00:54:08.212853Z"
 }
