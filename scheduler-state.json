@@ -2,45 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-30T17:05",
-    "owner": "manual-security-converted-20261230",
-    "role": "trend",
-    "started_at": "2026-12-30T22:05:50.981911Z",
-    "deadline": "2026-12-30T22:15:50.981911Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
-    "layer_plan": {
-      "role": "trend",
-      "subject": "node|sec-pqc",
-      "theme": "security",
-      "base_sha": "d4aec1cebcdcb1afe4fb67f796ae66198964d79f",
-      "evidence_ids": [
-        "e-1173d7fe8c68146d7c3ddcad",
-        "e-1dfa569964c0647af3779200",
-        "e-2dd96597548fa88142766054",
-        "e-5ccd64236276a6b86dfb6baf",
-        "e-5de8a6bf156e00477e08eb74",
-        "e-6fde99dd770f789ebfe185e1",
-        "e-8404fc9e9c942bd9d79bc14d",
-        "e-8b343e94deb09ffab4bc23eb",
-        "e-bc0c70d58eaaf4d898fe71c9"
-      ],
-      "fingerprint": "5221f67cbb54b8579edac02fc44c2b4a8b3126d143d8c701d25f42c9e405c682",
-      "key": "trend:node|sec-pqc"
-    },
-    "maintenance_transfer": {
-      "source_at": "2026-12-30T21:39:53.183996+00:00",
-      "used_before_conversion": 33,
-      "reserved": 20,
-      "authorization": "manual-security-converted-20261230-verified",
-      "slot": "2026-12-30T17:05",
-      "owner": "manual-security-converted-20261230",
-      "role": "trend",
-      "theme": "security"
-    }
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -160,7 +122,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T22:05:50.981911Z",
+  "updated_at": "2026-12-30T22:09:55.040305Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -542,6 +504,52 @@
         ],
         "reason": "实际两次独立开放查询；仅确认一条期内 ARXIV 原始愿景论文，摘要与 HTML 为同一原始事件，不计两条独立证据；第二次查询结果未见可确认期内的北美原始事件（可见结果为旧公告或日期未知），未打开。候选 held，禁止把概念提议或机构共现写成已部署关系。主干公平轮转仅计一次真实 partial 尝试，不算全域/全部日期覆盖。"
       }
+    },
+    {
+      "slot": "2026-12-30T17:05",
+      "owner": "manual-security-converted-20261230",
+      "role": "trend",
+      "started_at": "2026-12-30T22:05:50.981911Z",
+      "deadline": "2026-12-30T22:15:50.981911Z",
+      "requests": 20,
+      "phase": "admitted",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+      "layer_plan": {
+        "role": "trend",
+        "subject": "node|sec-pqc",
+        "theme": "security",
+        "base_sha": "d4aec1cebcdcb1afe4fb67f796ae66198964d79f",
+        "evidence_ids": [
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-1dfa569964c0647af3779200",
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "fingerprint": "5221f67cbb54b8579edac02fc44c2b4a8b3126d143d8c701d25f42c9e405c682",
+        "key": "trend:node|sec-pqc"
+      },
+      "maintenance_transfer": {
+        "source_at": "2026-12-30T21:39:53.183996+00:00",
+        "used_before_conversion": 33,
+        "reserved": 20,
+        "authorization": "manual-security-converted-20261230-verified",
+        "slot": "2026-12-30T17:05",
+        "owner": "manual-security-converted-20261230",
+        "role": "trend",
+        "theme": "security"
+      },
+      "ended_at": "2026-12-30T22:09:55.040305Z",
+      "outcome": "budget",
+      "note": "真实原文验收（Toronto 2026-12-30，main d4aec1cebcdcb1afe4fb67f796ae66198964d79f）。20次封顶：准入及回读5、原始来源11（首次网页工具对 arXiv 2612.35590v1 不可访问，之后直接HTTPS访问成功；9条既有原文和1条新增产品资料均HTTP 200）、关闭并回读4；无429。逐项核对：e-1173d7fe8c68146d7c3ddcad 是5G NR-V2X高速公路仿真签名开销对照，非道路生产实测；e-1dfa569964c0647af3779200 是NIST明确将发布更紧迫的弃用时间表，未来时间表尚不是已发布事实；e-2dd96597548fa88142766054 是BT/Ciena 510公里城际固定网络ML-KEM+L1加密，公告不证明普遍商用；e-5ccd64236276a6b86dfb6baf 真值台13/16服务支持PQC密钥交换，112资产66算法条目的综合CBOM识别0条PQC，作者预印本、非独立复现，静态盘点漏检支持；e-5de8a6bf156e00477e08eb74 Cloudflare WAN/IPsec/Appliance产品功能，非实际客户握手证明；e-6fde99dd770f789ebfe185e1 NSA要求国家安全系统加速迁移及识别依赖，硬件信任根和固件签名更新困难；e-8404fc9e9c942bd9d79bc14d 受限蓝牙测试中握手0.12s至1.25s、序列化残差，作者实验边界，不外推全网；e-8b343e94deb09ffab4bc23eb 六依赖端点支持混合组，11/12已完成握手选混合组，自身出站仍仅X25519；签名通道只经合成记录测试、未观测真实硬件任务签名证明，公开密钥身份认证仍传统；e-bc0c70d58eaaf4d898fe71c9 Aviatrix 10.2 默认混合ML-KEM-1024，厂商提出先加密网络再证明保护连接。额外直接核验 https://aviatrix.ai/post-quantum-readiness/ ：CoPilot据称逐连接/网关显示Quantum Safe/Legacy/Mixed/Unknown及API状态，旧端点仍回落经典算法，双方升级才启用；属同一10.2发布的补强资料而非新独立事件，未独立复现，不新建重复证据。机制提炼：密码能力、配置盘点、真实路径协商状态、端到端认证与证明声称是不同层；静态盘点漏报与异构链路回落并存，迁移治理需直接核验实际协商、认证和链路性能，而非仅数支持算法。候选命题（未正式发布）：2027年底前，至少两家独立云网/安全网络技术提供者公开提供按链路观察实际协商或等价运行加密状态、区分经典回落，并可导出审计；Aviatrix 10.2厂商资料为当前一个基线，须出现至少另一独立主体，若到期无第二主体则不成立。仅限原始产品/技术文档，不能把产品能力当客户实测。研究布局：跨TLS/IPsec/光传输的运行态密码遥测、能力—实际协商—身份认证三层对照、迁移回落可见性和带宽/时延约束的量化评估；指标候选为实际混合协商比例、传统回落可见覆盖率、资产盘点与实际协商偏差，未新增观测点。主干已有20证据、2领域、2分支、0正式安全趋势；PQC运行态核验可能为新的独立子方向，但现有sec-pqc已覆盖密码敏捷/协议/跨组织迁移，不能仅按现有事件数量拆分。L2独立分支评审及L3受保护候选PR、独立Agent复核采纳另需完整准入/CI/合并/释放预算；本轮仅原文复核和候选论证，正式新增证据/分支/趋势均0，未声明完成L1/L2/L3发布，不结案该命题化任务。",
+      "layer_receipt": {
+        "status": "not_attempted",
+        "reason": "正式候选发布未尝试：原文9/9已复核，另查1个同事件补强来源，实际研究结论记录于本轮note；剩余4次须用于安全关闭，无法完成受保护PR、质量门禁和独立复核；未发布、不冻结待命题化输入。"
+      }
     }
   ],
   "coverage": {
@@ -697,6 +705,23 @@
       "requires_review_before_recurring": true,
       "owner": "manual-research-20261225-002818",
       "outcome": "budget"
+    },
+    {
+      "kind": "manual",
+      "status": "closed",
+      "auto_retry": false,
+      "allowed_slot": "2026-12-30T17:05",
+      "authorization": "manual-security-converted-20261230-verified",
+      "theme": "security",
+      "maintenance_transfer": {
+        "source_at": "2026-12-30T21:39:53.183996+00:00",
+        "used_before_conversion": 33,
+        "reserved": 20
+      },
+      "owner": "manual-security-converted-20261230",
+      "outcome": "budget",
+      "closed_at": "2026-12-30T22:09:55.040305Z",
+      "requests": 20
     }
   ],
   "resume_after_manual": {
@@ -752,18 +777,11 @@
     "discovery_attempts": 1,
     "last_maintenance_attempt": 0
   },
-  "trial": {
-    "kind": "manual",
-    "status": "in_progress",
-    "auto_retry": false,
-    "allowed_slot": "2026-12-30T17:05",
-    "authorization": "manual-security-converted-20261230-verified",
-    "theme": "security",
-    "maintenance_transfer": {
-      "source_at": "2026-12-30T21:39:53.183996+00:00",
-      "used_before_conversion": 33,
-      "reserved": 20
-    },
-    "owner": "manual-security-converted-20261230"
+  "layer_growth": {
+    "reviews": {},
+    "turns": {
+      "trend:security": "2026-12-30T22:09:55.040305Z",
+      "trend:node|sec-pqc": "2026-12-30T22:09:55.040305Z"
+    }
   }
 }
