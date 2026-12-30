@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-29",
+ "base_sha": "de4862fbca7eb686738c5629b782baf8a35d290f",
+ "limitations": "本班新域 bt.com、aviatrix.ai、proofpoint.com 3 个，实际打开官方页面核实身份后准入；pytorch.org 与 arxiv.org 已在 radar seeds。准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "bt.com",
+   "group": "optical-wan",
+   "role": "运营商官方新闻稿（城际量子安全光连接试验）",
+   "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+   "title": "BT strengthens cyber resilience by delivering the UK's first intercity quantum-safe connectivity with Ciena",
+   "verification": "2026-12-29 实际打开 newsroom.bt.com 官方新闻稿，核对发布主体为 BT Group、技术范围为 510 公里城际量子安全光连接，与 optical-wan 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-29",
+   "query": "post-quantum cryptography deployment December 2026 operator official",
+   "status": "admitted"
+  },
+  {
+   "domain": "aviatrix.ai",
+   "group": "network",
+   "role": "云网络安全厂商官方新闻稿（后量子密钥交换）",
+   "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+   "title": "Aviatrix Cloud Native Security Fabric 10.2 Makes Post-Quantum Protection a Network Upgrade",
+   "verification": "2026-12-29 实际打开 aviatrix.ai 官网新闻稿，核对发布主体为 Aviatrix、技术范围为云连接混合 ML-KEM-1024 密钥交换，与 network 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-29",
+   "query": "post-quantum key exchange cloud network December 2026 official",
+   "status": "admitted"
+  },
+  {
+   "domain": "proofpoint.com",
+   "group": "network",
+   "role": "网络安全厂商官方新闻稿（数据与 AI 安全并购）",
+   "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+   "title": "Proofpoint Completes Acquisition of Varonis",
+   "verification": "2026-12-29 实际打开 proofpoint.com 官网新闻稿，核对发布主体为 Proofpoint、技术范围为数据与 AI 安全平台合并，与 network 安全责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-29",
+   "query": "networking cybersecurity acquisition December 2026 official announcement",
+   "status": "admitted"
+  }
+ ]
+}
