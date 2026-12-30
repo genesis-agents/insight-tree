@@ -27418,6 +27418,37 @@
         }
       },
       {
+        "id": "r-050b255d6240ee520a8dfc02",
+        "subject": "org-ea3bd73e2b506e00",
+        "predicate": "participates_in_development",
+        "object": "project-e8795e623be803af",
+        "evidence_ids": [
+          "e-a90d9817edae6eaaad1e1eb3"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Meta 贡献者参与重构 PyTorch index_select 反向路径。",
+        "boundary": "限原文所述该内核路径，非 PyTorch 整体开发归属。",
+        "verification": "原文首句称 Meta and AMD contributors redesigned 该路径，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_contributor",
+          "object_role": "software",
+          "mode": "development",
+          "source_locator": {
+            "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR first sentence"
+          },
+          "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
+        },
+        "sources": [
+          {
+            "id": "e-a90d9817edae6eaaad1e1eb3",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-0a8bc54862587c80df14e3c6",
         "subject": "project-2c5bb507fcd72e2d",
         "predicate": "transfers",
@@ -28177,6 +28208,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-30d18d50017adf2d44230b3b",
+        "subject": "project-e8795e623be803af",
+        "predicate": "runs_on",
+        "object": "product-75c5884c9d3bd253",
+        "evidence_ids": [
+          "e-a90d9817edae6eaaad1e1eb3"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI300X 上运行实测，峰值加速 119 倍。",
+        "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+        "verification": "原文 TL;DR 与基准节明确 MI300X 实测，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "production",
+          "source_locator": {
+            "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR and Performance benchmarks"
+          },
+          "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-a90d9817edae6eaaad1e1eb3",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-3550d778d85511a4afa02906",
         "subject": "tech-6eeb227b3937488f",
         "predicate": "uses",
@@ -28243,6 +28305,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-38b3e3d993f061617d59607a",
+        "subject": "org-1db9e4de9eaff213",
+        "predicate": "develops",
+        "object": "product-ab215a828a3fa53a",
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Ciena 开发 Waveserver 光传输加密平台，BT 试验采用其高速加密。",
+        "boundary": "限原文所述产品与试验部署。",
+        "verification": "原文称 Using Ciena's Waveserver high-speed encryption，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-2dd96597548fa88142766054": "Section: opening paragraphs"
+          },
+          "predicate_reason": "原文明确产品归属 Ciena，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-2dd96597548fa88142766054",
+            "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+            "event_date": "2026-12-14"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-39035a51304b4a53e6328914",
@@ -28355,6 +28448,37 @@
             "id": "e-8bae84526f50f2966cf79e6d",
             "source_url": "https://airia.com/blog/airia-extends-its-ai-control-plane-to-agent-identity/",
             "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-40c5634faca003fb355d5cef",
+        "subject": "product-ab215a828a3fa53a",
+        "predicate": "implements",
+        "object": "tech-16e7fcb5f951c374",
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Ciena Waveserver 实现 NIST ML-KEM（FIPS 203）后量子密钥封装并结合 Layer 1 加密。",
+        "boundary": "限原文所述该平台配置，未披露对称算法细节。",
+        "verification": "原文明确 Waveserver combines Layer 1 encryption with ML-KEM，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "hardware",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-2dd96597548fa88142766054": "Section: paragraph on Waveserver ML-KEM"
+          },
+          "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+        },
+        "sources": [
+          {
+            "id": "e-2dd96597548fa88142766054",
+            "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+            "event_date": "2026-12-14"
           }
         ],
         "semantic_contract": "structured"
@@ -29649,6 +29773,37 @@
         }
       },
       {
+        "id": "r-a32508974b38b142d03ea195",
+        "subject": "product-ea39efc985923886",
+        "predicate": "implements",
+        "object": "tech-16e7fcb5f951c374",
+        "evidence_ids": [
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Cloud Native Security Fabric 10.2 实现 ML-KEM-1024 混合后量子密钥交换并默认开启。",
+        "boundary": "限密钥交换环节，认证仍用现有方法。",
+        "verification": "原文 ENCRYPT 节明确 hybrid ML-KEM-1024 on by default，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "production",
+          "source_locator": {
+            "e-bc0c70d58eaaf4d898fe71c9": "Section: ENCRYPT hybrid key exchange"
+          },
+          "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+        },
+        "sources": [
+          {
+            "id": "e-bc0c70d58eaaf4d898fe71c9",
+            "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+            "event_date": "2026-12-22"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-a784ec25de9db75aa3de7927",
         "subject": "tech-isac",
         "predicate": "uses",
@@ -29712,6 +29867,37 @@
             "id": "e-9a5685a750a3733ac422f1a5",
             "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
             "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-a7fd12277e4ca4cdb3d0e2c9",
+        "subject": "tech-edfc338c665f9871",
+        "predicate": "uses",
+        "object": "tech-461aa56ea12005ed",
+        "evidence_ids": [
+          "e-2ffd0169fd31880bc931f62a"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "TempoRank 在光电路交换可重构网络上通过 GPU 放置优化集合通信重构等待。",
+        "boundary": "限论文数值评估场景，未硬件在环验证。",
+        "verification": "摘要明确 TempoRank 面向 OCS 互连集群放置问题，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "technical_mechanism",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-2ffd0169fd31880bc931f62a": "Abstract section"
+          },
+          "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-2ffd0169fd31880bc931f62a",
+            "source_url": "https://arxiv.org/abs/2612.02749",
+            "event_date": "2026-12-01"
           }
         ],
         "semantic_contract": "structured"
@@ -30005,6 +30191,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-ca1d404a64d576d14bbdae74",
+        "subject": "project-e8795e623be803af",
+        "predicate": "runs_on",
+        "object": "product-d2dbd81e604d190c",
+        "evidence_ids": [
+          "e-a90d9817edae6eaaad1e1eb3"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI350X 上运行实测，峰值加速 100 倍。",
+        "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+        "verification": "原文 TL;DR 与基准节明确 MI350X 实测，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "production",
+          "source_locator": {
+            "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR and Performance benchmarks"
+          },
+          "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-a90d9817edae6eaaad1e1eb3",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-cc1bd2bae56da69519ec9683",
         "subject": "tech-d81b26398ec43e5f",
         "predicate": "implements",
@@ -30244,6 +30461,37 @@
             "id": "e-5969d90718702c7df9754d4a",
             "source_url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
             "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-df97f22f1d1dadf6c91a17d2",
+        "subject": "org-ae51843234e102dd",
+        "predicate": "develops",
+        "object": "product-ea39efc985923886",
+        "evidence_ids": [
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "checked_date": "2026-12-29",
+        "statement": "Aviatrix 开发 Cloud Native Security Fabric 并发布 10.2 版。",
+        "boundary": "限原文产品与版本。",
+        "verification": "原文为 Aviatrix 官方发布其平台 10.2 版新闻稿，2026-12-29 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "product",
+          "mode": "development",
+          "source_locator": {
+            "e-bc0c70d58eaaf4d898fe71c9": "Section: title and opening paragraph"
+          },
+          "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-bc0c70d58eaaf4d898fe71c9",
+            "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+            "event_date": "2026-12-22"
           }
         ],
         "semantic_contract": "structured"
@@ -30650,6 +30898,21 @@
         "relation_ids": [
           "r-b9598db8a7a49a952e0b5337",
           "r-dbe67b81352a7f04162e8ce4"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-29-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-29",
+        "relation_ids": [
+          "r-30d18d50017adf2d44230b3b",
+          "r-ca1d404a64d576d14bbdae74",
+          "r-050b255d6240ee520a8dfc02",
+          "r-38b3e3d993f061617d59607a",
+          "r-40c5634faca003fb355d5cef",
+          "r-df97f22f1d1dadf6c91a17d2",
+          "r-a32508974b38b142d03ea195",
+          "r-a7fd12277e4ca4cdb3d0e2c9"
         ]
       },
       {
@@ -31349,10 +31612,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
-        "closed": 67,
+        "pending": 69,
+        "closed": 71,
         "entity_candidates": 54,
-        "relation_candidates": 64,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -31941,28 +32204,9 @@
         },
         {
           "id": "e-2dd96597548fa88142766054",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "waveserver",
-              "predicate": "implements",
-              "object": "ml-kem",
-              "statement": "Ciena Waveserver 实现 NIST ML-KEM（FIPS 203）后量子密钥封装并结合 Layer 1 加密。",
-              "boundary": "限原文所述该平台配置，未披露对称算法细节。",
-              "verification": "原文明确 Waveserver combines Layer 1 encryption with ML-KEM (FIPS 203)。",
-              "semantics": {
-                "subject_role": "hardware",
-                "object_role": "technical_mechanism",
-                "mode": "documented_operation",
-                "source_locator": "Section: 正文第三段",
-                "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
-              },
-              "state": "ready",
-              "subject_id": "product-ab215a828a3fa53a",
-              "object_id": "tech-16e7fcb5f951c374"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -31976,28 +32220,9 @@
         },
         {
           "id": "e-2ffd0169fd31880bc931f62a",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "temporank",
-              "predicate": "uses",
-              "object": "ocs",
-              "statement": "TempoRank 在 OCS 可重构光网络上通过 GPU 放置优化集合通信重构等待。",
-              "boundary": "限论文数值评估场景，未硬件在环验证。",
-              "verification": "摘要明确 TempoRank 面向 OCS 互连集群的集合通信放置问题。",
-              "semantics": {
-                "subject_role": "technical_mechanism",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Abstract",
-                "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
-              },
-              "state": "ready",
-              "subject_id": "tech-edfc338c665f9871",
-              "object_id": "tech-461aa56ea12005ed"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -33346,46 +33571,9 @@
         },
         {
           "id": "e-a90d9817edae6eaaad1e1eb3",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "pytorch",
-              "predicate": "runs_on",
-              "object": "mi300x",
-              "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI300X 上运行并实测。",
-              "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
-              "verification": "原文 TL;DR 与基准节明确新路径面向 MI300X/MI350X 并给出实测加速。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "production",
-                "source_locator": "Section: TL;DR 与 Performance benchmarks 节",
-                "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-e8795e623be803af",
-              "object_id": "product-75c5884c9d3bd253"
-            },
-            {
-              "subject": "meta",
-              "predicate": "participates_in_development",
-              "object": "pytorch",
-              "statement": "Meta 贡献者参与重构 PyTorch index_select 反向路径。",
-              "boundary": "限原文所述该内核路径，非 PyTorch 整体开发归属。",
-              "verification": "原文首句称 Meta and AMD contributors redesigned 该路径。",
-              "semantics": {
-                "subject_role": "research_contributor",
-                "object_role": "software",
-                "mode": "development",
-                "source_locator": "Section: TL;DR 首句",
-                "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
-              },
-              "state": "ready",
-              "subject_id": "org-ea3bd73e2b506e00",
-              "object_id": "project-e8795e623be803af"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -33585,46 +33773,9 @@
         },
         {
           "id": "e-bc0c70d58eaaf4d898fe71c9",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "aviatrix",
-              "predicate": "develops",
-              "object": "fabric",
-              "statement": "Aviatrix 研发 Cloud Native Security Fabric 并发布 10.2 版。",
-              "boundary": "限原文产品与版本。",
-              "verification": "原文为 Aviatrix 官方发布其平台 10.2 版的新闻稿。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "product",
-                "mode": "development",
-                "source_locator": "Section: 标题与首段",
-                "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-ae51843234e102dd",
-              "object_id": "product-ea39efc985923886"
-            },
-            {
-              "subject": "fabric",
-              "predicate": "implements",
-              "object": "ml-kem",
-              "statement": "Cloud Native Security Fabric 10.2 实现 ML-KEM-1024 混合后量子密钥交换并默认开启。",
-              "boundary": "限密钥交换环节，认证仍用现有方法；合作伙伴连接为计划项。",
-              "verification": "原文 ENCRYPT 节明确 hybrid key exchange、ML-KEM-1024、on by default。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "production",
-                "source_locator": "Section: ENCRYPT 节",
-                "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
-              },
-              "state": "ready",
-              "subject_id": "product-ea39efc985923886",
-              "object_id": "tech-16e7fcb5f951c374"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34648,8 +34799,8 @@
     },
     "health": {
       "verified_evidence": 163,
-      "evidence_with_relations": 64,
-      "entities_with_relations": 124,
+      "evidence_with_relations": 68,
+      "entities_with_relations": 135,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -38698,6 +38849,26 @@
       ],
       "assertions": [
         {
+          "id": "ast-030627b36c5632be160e45fef2ff439a",
+          "relation_id": "r-ca1d404a64d576d14bbdae74",
+          "event_id": "evt-81be6fd209e865dd6ffc2e3c3e2c6d8d",
+          "evidence_id": "e-a90d9817edae6eaaad1e1eb3",
+          "subject": "project-e8795e623be803af",
+          "predicate": "runs_on",
+          "object": "product-d2dbd81e604d190c",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "Section: TL;DR and Performance benchmarks",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-078a71503cec1a2414771f5fe621f34e",
           "relation_id": "r-3550d778d85511a4afa02906",
           "event_id": "evt-a965789fa9b7e72ec1858ef2932834ec",
@@ -38773,6 +38944,46 @@
           "source_url": "https://arxiv.org/abs/2612.35240",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-11540044aec8918d662868354c3b82fb",
+          "relation_id": "r-38b3e3d993f061617d59607a",
+          "event_id": "evt-5b416feadc35ee1d079dbf8bfb43bcc0",
+          "evidence_id": "e-2dd96597548fa88142766054",
+          "subject": "org-1db9e4de9eaff213",
+          "predicate": "develops",
+          "object": "product-ab215a828a3fa53a",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Section: opening paragraphs",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+          "source_event_date": "2026-12-14",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-14e7dcdc4a75905c0f45fa0901960db6",
+          "relation_id": "r-a7fd12277e4ca4cdb3d0e2c9",
+          "event_id": "evt-017f11cf453e7b3f776e469623e019fa",
+          "evidence_id": "e-2ffd0169fd31880bc931f62a",
+          "subject": "tech-edfc338c665f9871",
+          "predicate": "uses",
+          "object": "tech-461aa56ea12005ed",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract section",
+          "source_url": "https://arxiv.org/abs/2612.02749",
+          "source_event_date": "2026-12-01",
+          "checked_date": "2026-12-29",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -39378,6 +39589,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-658d66f813fd24923ef793ec9f80f710",
+          "relation_id": "r-a32508974b38b142d03ea195",
+          "event_id": "evt-bafebad2ca3eca0e348a13a1e5bc4ec8",
+          "evidence_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "subject": "product-ea39efc985923886",
+          "predicate": "implements",
+          "object": "tech-16e7fcb5f951c374",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "Section: ENCRYPT hybrid key exchange",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-6864a2c436d1dc55c766fa6c2bca9ab3",
           "relation_id": "r-26836a3885a9b8a33f6f63b2",
           "event_id": "evt-c43da6bcab5922b77bb365761097c450",
@@ -39738,6 +39969,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-890e3f5f966ec3cdf4c12c7829e4f7ae",
+          "relation_id": "r-40c5634faca003fb355d5cef",
+          "event_id": "evt-5b416feadc35ee1d079dbf8bfb43bcc0",
+          "evidence_id": "e-2dd96597548fa88142766054",
+          "subject": "product-ab215a828a3fa53a",
+          "predicate": "implements",
+          "object": "tech-16e7fcb5f951c374",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Section: paragraph on Waveserver ML-KEM",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+          "source_event_date": "2026-12-14",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-8def74f1dc4dc84f86a1c33c80a554f4",
           "relation_id": "r-78a17115ffce046c8c414977",
           "event_id": "evt-def2db349548b6def96391cfda0ee2fe",
@@ -39953,6 +40204,46 @@
           "source_url": "https://investors.credosemi.com/news-events/news/news-details/2025/Credo-to-Acquire-Hyperlume-Inc-/default.aspx",
           "source_event_date": "2025-09-29",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-a0c814545be27a765e9991a9df034107",
+          "relation_id": "r-050b255d6240ee520a8dfc02",
+          "event_id": "evt-81be6fd209e865dd6ffc2e3c3e2c6d8d",
+          "evidence_id": "e-a90d9817edae6eaaad1e1eb3",
+          "subject": "org-ea3bd73e2b506e00",
+          "predicate": "participates_in_development",
+          "object": "project-e8795e623be803af",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Section: TL;DR first sentence",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-a1fdeb02b72149e80d4e14a7b367dfb0",
+          "relation_id": "r-df97f22f1d1dadf6c91a17d2",
+          "event_id": "evt-bafebad2ca3eca0e348a13a1e5bc4ec8",
+          "evidence_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "subject": "org-ae51843234e102dd",
+          "predicate": "develops",
+          "object": "product-ea39efc985923886",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Section: title and opening paragraph",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+          "source_event_date": "2026-12-22",
+          "checked_date": "2026-12-29",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -40618,6 +40909,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-ec76af37c4a3083273b7cab1ba3ba3a6",
+          "relation_id": "r-30d18d50017adf2d44230b3b",
+          "event_id": "evt-81be6fd209e865dd6ffc2e3c3e2c6d8d",
+          "evidence_id": "e-a90d9817edae6eaaad1e1eb3",
+          "subject": "project-e8795e623be803af",
+          "predicate": "runs_on",
+          "object": "product-75c5884c9d3bd253",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "Section: TL;DR and Performance benchmarks",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-ed5da2590aa633f0350487738c20622d",
           "relation_id": "r-1a28087132f3375647132d3b",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -41248,14 +41559,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a8dfe8356d6f3758f6c36b5da19382db",
-          "kind": "semantic_enrichment",
-          "target_id": "e-2dd96597548fa88142766054",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -41267,22 +41570,6 @@
           "id": "task-b55121a430dc168e046f63f01100cd9e",
           "kind": "semantic_enrichment",
           "target_id": "e-4f483ac1f20633d8ac54019e",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-b6441a3dc973a6643a5317510a905ee5",
-          "kind": "semantic_enrichment",
-          "target_id": "e-bc0c70d58eaaf4d898fe71c9",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-b6c96c7cbe7c3389137f344ac51fa50c",
-          "kind": "semantic_enrichment",
-          "target_id": "e-a90d9817edae6eaaad1e1eb3",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -41323,14 +41610,6 @@
           "id": "task-c4a8b5f3670184e885b3e0eaa7d940de",
           "kind": "semantic_enrichment",
           "target_id": "e-04b5d45af1e6fe6028b6ee13",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-c59bb6b9bcd4c01896a31effe7528ed7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-2ffd0169fd31880bc931f62a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -42259,14 +42538,14 @@
       "feedback": [],
       "metrics": {
         "events": 163,
-        "active_assertion_anchors": 97,
+        "active_assertion_anchors": 105,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 87,
-        "tasks": 151,
+        "structured_active_anchors": 95,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "fd458f130185bad344f535c5c02380728b76b8dead58009152c276958f622fbc"
+      "snapshot": "43bdb0315e5021faa8515075a0ec83b01d71aaddac59ede78e74266b8d95c241"
     }
   },
   "trends": {
