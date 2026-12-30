@@ -814,6 +814,20 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "huggingface.co",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "ibm.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
