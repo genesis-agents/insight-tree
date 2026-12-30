@@ -2,16 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-30T07:00",
-    "owner": "scheduled-discovery-20261230-0700",
-    "role": "discovery",
-    "started_at": "2026-12-30T12:03:18Z",
-    "deadline": "2026-12-30T12:13:18Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12"
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -85,7 +76,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T12:03:18Z",
+  "updated_at": "2026-12-30T12:05:49Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -385,6 +376,19 @@
       "ended_at": "2026-12-29T21:01:00Z",
       "outcome": "budget",
       "note": "Reviewed 2 Arelion collector URLs from 2026-12-29 13:00 queue: neocloud concept guide rejected as new event; hyperscaler undated provider coverage claims held for dated original news/deployment, no submission. Exact keys, source locators, bounded claims and next check in arelion.com|0. Main 074f0ce 158 verified/266 entities/97 relations. Collector 259 frozen targets, 57 attempted (28 accessed/14 unchanged/7 partial/8 blocked), 202 unattempted; capacity gap 31, two metadata candidates, 105 HTTP. 13+1 partial units; no complete history or formal audit, no business write. Preserve all earlier cursors."
+    },
+    {
+      "slot": "2026-12-30T07:00",
+      "owner": "scheduled-discovery-20261230-0700",
+      "role": "discovery",
+      "started_at": "2026-12-30T12:03:18Z",
+      "deadline": "2026-12-30T12:13:18Z",
+      "requests": 20,
+      "phase": "verify",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+      "ended_at": "2026-12-30T12:05:49Z",
+      "outcome": "budget",
+      "note": "Cloudflare relation r-02c7c2ab6763c176c4634f1a remains absent/ready; exact main f340d4e72eb14f1416595613820dc11fe910bfeb registry resolves both endpoints in existing evidence. Re-read original source and current semantic contract; prepared full bounded candidate in coverage note (not published). No relation PR in single open PR page; #160 unrelated control ref PR not touched. Cannot safely run full rebuild/quality and writer/PR transport within remaining budget; no business write. Main: 163 verified / 278 entities / 105 relations, 68 evidence anchored. Collector as of 12-29: 259 frozen, 114 attempted, 145 unattempted, capacity gap 31; 12-30 fresh freeze unobserved. Preserve other cursors."
     }
   ],
   "coverage": {
@@ -392,8 +396,8 @@
       "domain": "cloudflare.com",
       "window": 0,
       "status": "partial",
-      "note": "2026-12-26 原始官方公告独立阅读（2026-02-23，https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/），核对公告开头、WAN增量段落及可用性结尾。源支持 Cloudflare One 已集成 PQC 的产品能力，新增 WAN IPsec 与 Appliance 场景；不证明具体标准算法、客户部署实测或性能。当前主干 ff7313b98ac068ceda0955346efee640f3f76b7e 下已有证据与两个正式产品实体，不重提，关系依然待入库。不构成日域枚举。\n2026-12-28在当前main d70b5c07dd15c69fcb306c74dc983f3d934edd04下重新打开官方原始HTTPS https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ ，核实公告日2026-02-23。2026-02-23官方公告第85–86行（平台集成PQ encryption），第90–91行（2025 SWG/Zero Trust及2026 WAN IPsec/Appliance增量），第98行（声明已可用），第106–111行（能力与效果前瞻声明边界）。仅厂商明确披露的产品能力与可用性，不是独立实测或客户部署；无穷举档案/分页或30/90日期边界证据；只为现有关系候选复核、不是新增事件。",
-      "updated_at": "2026-12-28T12:02:41Z"
+      "note": "2026-12-26 原始官方公告独立阅读（2026-02-23，https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/），核对公告开头、WAN增量段落及可用性结尾。源支持 Cloudflare One 已集成 PQC 的产品能力，新增 WAN IPsec 与 Appliance 场景；不证明具体标准算法、客户部署实测或性能。当前主干 ff7313b98ac068ceda0955346efee640f3f76b7e 下已有证据与两个正式产品实体，不重提，关系依然待入库。不构成日域枚举。\n2026-12-28在当前main d70b5c07dd15c69fcb306c74dc983f3d934edd04下重新打开官方原始HTTPS https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ ，核实公告日2026-02-23。2026-02-23官方公告第85–86行（平台集成PQ encryption），第90–91行（2025 SWG/Zero Trust及2026 WAN IPsec/Appliance增量），第98行（声明已可用），第106–111行（能力与效果前瞻声明边界）。仅厂商明确披露的产品能力与可用性，不是独立实测或客户部署；无穷举档案/分页或30/90日期边界证据；只为现有关系候选复核、不是新增事件。\n2026-12-30 ontology/Cloudflare关系复核：实际main f340d4e72eb14f1416595613820dc11fe910bfeb，已核实锚 e-5de8a6bf156e00477e08eb74，两个规范端点已在该锚 resolved_entities 解析。registry enrichment仍pending/关系ready；同一三元组未在当前正式关系出现，开放PR查询仅列#160 control/insight-write、无当前关系PR。未干预该控制分支PR。读取当前 ONTOLOGY.md 与 relation-types.json，uses 的实体类型 product→technology、角色 product→technical_mechanism/mode documented_operation 均允许；实际重新打开原始公告 https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ 。明确了2月23日厂商产品能力与可用性而非实测。待写候选非发布，完整记录（必须以写入时真实main重新去重/复核后重建）：{\"id\":\"r-02c7c2ab6763c176c4634f1a\",\"subject\":\"product-d15f2763e4640e7a\",\"predicate\":\"uses\",\"object\":\"tech-786b8dee6cdbe805\",\"evidence_ids\":[\"e-5de8a6bf156e00477e08eb74\"],\"checked_date\":\"2026-12-30\",\"statement\":\"Cloudflare 在2026-02-23的公告中披露 Cloudflare One SASE 平台已将后量子密码集成于网络连接保护，新增 WAN IPsec 与 Cloudflare One Appliance 场景。\",\"boundary\":\"仅为厂商在公告日明确披露的产品能力及可用性；不代表客户生产部署、具体密码算法或标准实现已独立验证，不采信性能和安全收益的前瞻性声明。\",\"verification\":\"2026-12-30 独立打开官方公告，日期行79；第85–86行描述平台集成后量子加密；第90–91行说明 WAN IPsec 与 Appliance 增量；第98行明确平台当时可用；第106–111行限制前瞻能力与效果表述。\",\"claim_level\":\"source_documented\",\"semantics\":{\"subject_role\":\"product\",\"object_role\":\"technical_mechanism\",\"mode\":\"documented_operation\",\"source_locator\":{\"e-5de8a6bf156e00477e08eb74\":\"官方新闻稿 2026-02-23：第85–86行产品集成，第90–91行新增WAN保护，第98行平台可用，第106–111行前瞻声明边界。\"},\"predicate_reason\":\"公告明确披露该平台采用后量子密码作为连接保护手段并已可用，属于产品使用安全机制；未给出具体标准实现细节、实验条件或客户部署，因此不能写为实现特定标准、实验或生产。\"}}；本轮只有研究租约，未取得writer，不具备全量确定性重建/测试及足够PR写/结案预算，未新建Issue/PR、未合并。禁止重复旧Issue/PR。后续优先从可验证完整main快照运行全套quality/rebuild、当前写入租约及正常保护PR。单源样本，不改变全域/历史完成状态。",
+      "updated_at": "2026-12-30T12:05:49Z"
     },
     "cloudflare.com|365": {
       "domain": "cloudflare.com",
@@ -401,8 +405,8 @@
       "status": "partial",
       "from": "2025-12-24",
       "to": "2026-12-24",
-      "note": "本轮独立重读 2026-02-23 官方公告原始正文，落在冻结365天窗；仅此样本，未穷举或覆盖30/90窗。\n2026-12-28在当前main d70b5c07dd15c69fcb306c74dc983f3d934edd04下重新打开官方原始HTTPS https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ ，核实公告日2026-02-23。2026-02-23官方公告第85–86行（平台集成PQ encryption），第90–91行（2025 SWG/Zero Trust及2026 WAN IPsec/Appliance增量），第98行（声明已可用），第106–111行（能力与效果前瞻声明边界）。仅厂商明确披露的产品能力与可用性，不是独立实测或客户部署；无穷举档案/分页或30/90日期边界证据；只为现有关系候选复核、不是新增事件。",
-      "updated_at": "2026-12-28T12:02:41Z"
+      "note": "本轮独立重读 2026-02-23 官方公告原始正文，落在冻结365天窗；仅此样本，未穷举或覆盖30/90窗。\n2026-12-28在当前main d70b5c07dd15c69fcb306c74dc983f3d934edd04下重新打开官方原始HTTPS https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ ，核实公告日2026-02-23。2026-02-23官方公告第85–86行（平台集成PQ encryption），第90–91行（2025 SWG/Zero Trust及2026 WAN IPsec/Appliance增量），第98行（声明已可用），第106–111行（能力与效果前瞻声明边界）。仅厂商明确披露的产品能力与可用性，不是独立实测或客户部署；无穷举档案/分页或30/90日期边界证据；只为现有关系候选复核、不是新增事件。\n2026-12-30 ontology/Cloudflare关系复核：实际main f340d4e72eb14f1416595613820dc11fe910bfeb，已核实锚 e-5de8a6bf156e00477e08eb74，两个规范端点已在该锚 resolved_entities 解析。registry enrichment仍pending/关系ready；同一三元组未在当前正式关系出现，开放PR查询仅列#160 control/insight-write、无当前关系PR。未干预该控制分支PR。读取当前 ONTOLOGY.md 与 relation-types.json，uses 的实体类型 product→technology、角色 product→technical_mechanism/mode documented_operation 均允许；实际重新打开原始公告 https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/ 。明确了2月23日厂商产品能力与可用性而非实测。待写候选非发布，完整记录（必须以写入时真实main重新去重/复核后重建）：{\"id\":\"r-02c7c2ab6763c176c4634f1a\",\"subject\":\"product-d15f2763e4640e7a\",\"predicate\":\"uses\",\"object\":\"tech-786b8dee6cdbe805\",\"evidence_ids\":[\"e-5de8a6bf156e00477e08eb74\"],\"checked_date\":\"2026-12-30\",\"statement\":\"Cloudflare 在2026-02-23的公告中披露 Cloudflare One SASE 平台已将后量子密码集成于网络连接保护，新增 WAN IPsec 与 Cloudflare One Appliance 场景。\",\"boundary\":\"仅为厂商在公告日明确披露的产品能力及可用性；不代表客户生产部署、具体密码算法或标准实现已独立验证，不采信性能和安全收益的前瞻性声明。\",\"verification\":\"2026-12-30 独立打开官方公告，日期行79；第85–86行描述平台集成后量子加密；第90–91行说明 WAN IPsec 与 Appliance 增量；第98行明确平台当时可用；第106–111行限制前瞻能力与效果表述。\",\"claim_level\":\"source_documented\",\"semantics\":{\"subject_role\":\"product\",\"object_role\":\"technical_mechanism\",\"mode\":\"documented_operation\",\"source_locator\":{\"e-5de8a6bf156e00477e08eb74\":\"官方新闻稿 2026-02-23：第85–86行产品集成，第90–91行新增WAN保护，第98行平台可用，第106–111行前瞻声明边界。\"},\"predicate_reason\":\"公告明确披露该平台采用后量子密码作为连接保护手段并已可用，属于产品使用安全机制；未给出具体标准实现细节、实验条件或客户部署，因此不能写为实现特定标准、实验或生产。\"}}；本轮只有研究租约，未取得writer，不具备全量确定性重建/测试及足够PR写/结案预算，未新建Issue/PR、未合并。禁止重复旧Issue/PR。后续优先从可验证完整main快照运行全套quality/rebuild、当前写入租约及正常保护PR。单源样本，不改变全域/历史完成状态。",
+      "updated_at": "2026-12-30T12:05:49Z"
     },
     "oiforum.com|0": {
       "domain": "oiforum.com",
@@ -499,7 +503,7 @@
       "updated_at": "2026-12-29T21:01:00Z"
     }
   },
-  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-2280e8770eb172e7a385dfb820fb507ea9e8b104:source-checked-2026-12-28:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+  "next_cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
   "checkpoint_issue": "https://github.com/genesis-agents/insight-tree/issues/129",
   "last_manual_trial": {
     "kind": "manual",
