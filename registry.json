@@ -7965,6 +7965,96 @@
       "entity_issues": []
     },
     {
+      "parent": "o-ocs",
+      "source_type": "原始论文（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.02749",
+      "event_key": "temporank-ocs-gpu-placement-20261201",
+      "title": "TempoRank 用 GPU 放置最小化可重构光网络集合通信的重构等待",
+      "event_date": "2026-12-01",
+      "checked_date": "2026-12-29",
+      "summary": "TempoRank 针对光电路交换（OCS）互连 GPU 集群的集合通信，通过 GPU 放置（不改集合算法）最小化 OCS 重构等待：推导重构等待下界与可完全隐藏条件，并给出线性时间全局最优放置构造。",
+      "source_key": "url:https://arxiv.org/abs/2612.02749",
+      "id": "e-2ffd0169fd31880bc931f62a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "TempoRank",
+        "OCS",
+        "光电路交换",
+        "集合通信",
+        "GPU 放置"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "temporank",
+            "mention": "TempoRank",
+            "verification": "摘要称 TempoRank 通过 GPU 放置最小化集合通信完成时间。",
+            "candidate": {
+              "name": "TempoRank",
+              "type": "technology",
+              "aliases": [
+                "TempoRank"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ocs",
+            "mention": "光电路交换",
+            "verification": "摘要称光电路交换（OCS）为 GPU 集群提供高带宽服务器间互连，重构引入等待。",
+            "candidate": {
+              "name": "Optical Circuit Switch",
+              "type": "technology",
+              "aliases": [
+                "Optical Circuit Switch",
+                "OCS",
+                "光电路交换"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "temporank",
+            "predicate": "uses",
+            "object": "ocs",
+            "statement": "TempoRank 在 OCS 可重构光网络上通过 GPU 放置优化集合通信重构等待。",
+            "boundary": "限论文数值评估场景，未硬件在环验证。",
+            "verification": "摘要明确 TempoRank 面向 OCS 互连集群的集合通信放置问题。",
+            "semantics": {
+              "subject_role": "technical_mechanism",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Abstract",
+              "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 296,
+        "base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4"
+      },
+      "path": "nodes/e-2ffd0169fd31880bc931f62a.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "title": "Broadcom 宣布 Tomahawk 6 交换芯片系列量产出货：102.4 Tbps，支持 100G/200G SerDes，面向 Scale-out 与 Scale-up",
       "source_type": "厂商官方新闻稿",
       "checked_date": "2026-12-25",
@@ -17565,6 +17655,79 @@
           ]
         }
       ],
+      "entity_issues": []
+    },
+    {
+      "parent": "sec-ai-native",
+      "source_type": "厂商官方新闻稿（Proofpoint）",
+      "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+      "event_key": "proofpoint-completes-varonis-acquisition-20261228",
+      "title": "Proofpoint 完成约 63 亿美元全现金收购 Varonis，合并数据与 AI 安全平台",
+      "event_date": "2026-12-28",
+      "checked_date": "2026-12-29",
+      "summary": "Proofpoint 于 2026-12-28 完成对数据与 AI 安全厂商 Varonis 的全现金收购，交易价值约 63 亿美元；Varonis 普通股停止在 Nasdaq 交易并转为私有公司。",
+      "source_key": "url:https://proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+      "id": "e-c2da9254bbb6a1798e163c7c",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Proofpoint",
+        "Varonis",
+        "数据安全",
+        "AI 安全",
+        "并购"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "proofpoint",
+            "mention": "Proofpoint",
+            "verification": "原文发布方为 Proofpoint，宣布完成收购 Varonis。",
+            "candidate": {
+              "name": "Proofpoint",
+              "type": "organization",
+              "aliases": [
+                "Proofpoint"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "varonis",
+            "mention": "Varonis",
+            "verification": "原文称 Varonis 为数据与 AI 安全厂商，交易后退市转私有。",
+            "candidate": {
+              "name": "Varonis",
+              "type": "organization",
+              "aliases": [
+                "Varonis",
+                "Varonis Systems"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文核心关系为企业收购完成，现有关系类型表无 acquisition 谓词；develops/uses 等均不能准确表达股权收购方向，故不提取关系边，待类型表扩展后补。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 296,
+        "base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4"
+      },
+      "path": "nodes/e-c2da9254bbb6a1798e163c7c.md",
+      "resolved_entities": [],
       "entity_issues": []
     },
     {
@@ -30500,10 +30663,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 71,
         "closed": 66,
-        "entity_candidates": 54,
-        "relation_candidates": 58,
+        "entity_candidates": 58,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -31095,6 +31258,64 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-2ffd0169fd31880bc931f62a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "temporank",
+              "mention": "TempoRank",
+              "verification": "摘要称 TempoRank 通过 GPU 放置最小化集合通信完成时间。",
+              "candidate": {
+                "name": "TempoRank",
+                "type": "technology",
+                "aliases": [
+                  "TempoRank"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ocs",
+              "mention": "光电路交换",
+              "verification": "摘要称光电路交换（OCS）为 GPU 集群提供高带宽服务器间互连，重构引入等待。",
+              "candidate": {
+                "name": "Optical Circuit Switch",
+                "type": "technology",
+                "aliases": [
+                  "Optical Circuit Switch",
+                  "OCS",
+                  "光电路交换"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "temporank",
+              "predicate": "uses",
+              "object": "ocs",
+              "statement": "TempoRank 在 OCS 可重构光网络上通过 GPU 放置优化集合通信重构等待。",
+              "boundary": "限论文数值评估场景，未硬件在环验证。",
+              "verification": "摘要明确 TempoRank 面向 OCS 互连集群的集合通信放置问题。",
+              "semantics": {
+                "subject_role": "technical_mechanism",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Abstract",
+                "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -32689,6 +32910,44 @@
           "no_relation_reason": "客户未具名，原文只表达 AOI 与未具名客户的供应协议，无法锚定另一规范实体建立方向性关系。"
         },
         {
+          "id": "e-c2da9254bbb6a1798e163c7c",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "proofpoint",
+              "mention": "Proofpoint",
+              "verification": "原文发布方为 Proofpoint，宣布完成收购 Varonis。",
+              "candidate": {
+                "name": "Proofpoint",
+                "type": "organization",
+                "aliases": [
+                  "Proofpoint"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "varonis",
+              "mention": "Varonis",
+              "verification": "原文称 Varonis 为数据与 AI 安全厂商，交易后退市转私有。",
+              "candidate": {
+                "name": "Varonis",
+                "type": "organization",
+                "aliases": [
+                  "Varonis",
+                  "Varonis Systems"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文核心关系为企业收购完成，现有关系类型表无 acquisition 谓词；develops/uses 等均不能准确表达股权收购方向，故不提取关系边，待类型表扩展后补。"
+        },
+        {
           "id": "e-c2eabddef42b1a401de8bc44",
           "state": "pending",
           "entities": [
@@ -33585,6 +33844,7 @@
         "e-04b5d45af1e6fe6028b6ee13",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
+        "e-2ffd0169fd31880bc931f62a",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
@@ -33593,6 +33853,7 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
+        "e-c2da9254bbb6a1798e163c7c",
         "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
@@ -33646,7 +33907,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 158,
+      "verified_evidence": 160,
       "evidence_with_relations": 64,
       "entities_with_relations": 124,
       "trends_with_related_evidence_pending_review": 35,
@@ -35206,6 +35467,54 @@
         "state": "review_existing"
       },
       {
+        "id": "o-ocs",
+        "title": "光路交换与 AI 集群",
+        "related_verified_events": 4,
+        "candidate_evidence": [
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-2ffd0169fd31880bc931f62a",
+            "title": "TempoRank 用 GPU 放置最小化可重构光网络集合通信的重构等待",
+            "source_url": "https://arxiv.org/abs/2612.02749",
+            "source_type": "原始论文（arXiv）",
+            "event_date": "2026-12-01",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-962cbf119bca6d05f82e5942",
+            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
+            "source_type": "公司新闻稿（投资者关系网站）",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-915c151227d89adedf0d9a9b",
+            "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
+            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+            "source_type": "公司财报新闻稿",
+            "event_date": "2026-11-02",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "o-cpo-volume",
         "title": "纵向扩展 NPO/CPO 在 2027 年底前进入量产出货",
         "related_verified_events": 3,
@@ -35276,44 +35585,6 @@
             "event_date": "2025-09-29",
             "reasons": [
               "parent",
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-ocs",
-        "title": "光路交换与 AI 集群",
-        "related_verified_events": 3,
-        "candidate_evidence": [
-          {
-            "id": "e-362826c558e046ae7a7c5388",
-            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
-            "source_type": "公司新闻稿（GlobeNewswire 分发）",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-962cbf119bca6d05f82e5942",
-            "title": "Marvell 与 Lumentum 宣布全股票合并：Lumentum 隐含企业价值 1150 亿美元，预计 2028 年上半年完成",
-            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx",
-            "source_type": "公司新闻稿（投资者关系网站）",
-            "event_date": "2026-11-02",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-915c151227d89adedf0d9a9b",
-            "title": "Lumentum FY2027 第一季度：获第二个大型 NPO/CPO 订单，采购承诺逾 50 亿美元，称光路交换可成数十亿美元年收入",
-            "source_url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
-            "source_type": "公司财报新闻稿",
-            "event_date": "2026-11-02",
-            "reasons": [
               "related"
             ]
           }
@@ -35751,6 +36022,18 @@
           "source_type": "企业或机构官方发布",
           "checked_date": "2026-12-24",
           "parent": "o-hcf"
+        },
+        {
+          "id": "evt-017f11cf453e7b3f776e469623e019fa",
+          "event_key": "temporank-ocs-gpu-placement-20261201",
+          "evidence_id": "e-2ffd0169fd31880bc931f62a",
+          "title": "TempoRank 用 GPU 放置最小化可重构光网络集合通信的重构等待",
+          "event_date": "2026-12-01",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.02749",
+          "source_type": "原始论文（arXiv）",
+          "checked_date": "2026-12-29",
+          "parent": "o-ocs"
         },
         {
           "id": "evt-065ba6555d409398fb89d658c2ca8671",
@@ -37587,6 +37870,18 @@
           "source_type": "云厂商官方技术博客",
           "checked_date": "2026-12-22",
           "parent": "n-scaleout"
+        },
+        {
+          "id": "evt-fb3131636f42d4f783a8acaa8b65a23a",
+          "event_key": "proofpoint-completes-varonis-acquisition-20261228",
+          "evidence_id": "e-c2da9254bbb6a1798e163c7c",
+          "title": "Proofpoint 完成约 63 亿美元全现金收购 Varonis，合并数据与 AI 安全平台",
+          "event_date": "2026-12-28",
+          "date_precision": "day",
+          "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+          "source_type": "厂商官方新闻稿（Proofpoint）",
+          "checked_date": "2026-12-29",
+          "parent": "sec-ai-native"
         },
         {
           "id": "evt-fd20d314138d95b4307ed72313cf0fe0",
@@ -40233,6 +40528,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-c59bb6b9bcd4c01896a31effe7528ed7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2ffd0169fd31880bc931f62a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-c64cad15830908622901ed5e04affec0",
           "kind": "semantic_enrichment",
           "target_id": "e-88e6d2430e56e5470bc9bb2a",
@@ -40356,6 +40659,14 @@
           "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
           "kind": "semantic_enrichment",
           "target_id": "e-9435a4fd45d1b8afd6a14acf",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-f46c91944f4a7f0001b33579da8c85c0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c2da9254bbb6a1798e163c7c",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -40966,6 +41277,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-362826c558e046ae7a7c5388",
+            "e-2ffd0169fd31880bc931f62a",
             "e-962cbf119bca6d05f82e5942",
             "e-915c151227d89adedf0d9a9b"
           ]
@@ -41154,15 +41466,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 158,
+        "events": 160,
         "active_assertion_anchors": 97,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 87,
-        "tasks": 147,
+        "tasks": 149,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "9a179f1db893ed388fc8af5927e434ea6662da3380d08f23e53c30b03c41fdd8"
+      "snapshot": "79b33a97dead553dabb41c9fdd5f719f6ce12536b3430460824b200fc252ed58"
     }
   },
   "trends": {
@@ -42812,7 +43124,7 @@
       {
         "id": "o-ocs",
         "title": "光路交换与 AI 集群",
-        "signals": 1
+        "signals": 2
       },
       {
         "id": "o-physics",
