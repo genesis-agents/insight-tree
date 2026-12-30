@@ -2,7 +2,45 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-30T17:05",
+    "owner": "manual-security-converted-20261230",
+    "role": "trend",
+    "started_at": "2026-12-30T22:05:50.981911Z",
+    "deadline": "2026-12-30T22:15:50.981911Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+    "layer_plan": {
+      "role": "trend",
+      "subject": "node|sec-pqc",
+      "theme": "security",
+      "base_sha": "d4aec1cebcdcb1afe4fb67f796ae66198964d79f",
+      "evidence_ids": [
+        "e-1173d7fe8c68146d7c3ddcad",
+        "e-1dfa569964c0647af3779200",
+        "e-2dd96597548fa88142766054",
+        "e-5ccd64236276a6b86dfb6baf",
+        "e-5de8a6bf156e00477e08eb74",
+        "e-6fde99dd770f789ebfe185e1",
+        "e-8404fc9e9c942bd9d79bc14d",
+        "e-8b343e94deb09ffab4bc23eb",
+        "e-bc0c70d58eaaf4d898fe71c9"
+      ],
+      "fingerprint": "5221f67cbb54b8579edac02fc44c2b4a8b3126d143d8c701d25f42c9e405c682",
+      "key": "trend:node|sec-pqc"
+    },
+    "maintenance_transfer": {
+      "source_at": "2026-12-30T21:39:53.183996+00:00",
+      "used_before_conversion": 33,
+      "reserved": 20,
+      "authorization": "manual-security-converted-20261230-verified",
+      "slot": "2026-12-30T17:05",
+      "owner": "manual-security-converted-20261230",
+      "role": "trend",
+      "theme": "security"
+    }
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -69,7 +107,8 @@
       "reserved": 210,
       "slots": [
         "2026-12-30T07:00",
-        "2026-12-30T10:00"
+        "2026-12-30T10:00",
+        "2026-12-30T17:05"
       ],
       "maintenance_reservations": [
         {
@@ -102,6 +141,18 @@
           "at": "2026-12-30T21:39:53.183996+00:00",
           "note": "Explicit user one-time +100 maintenance-only on 2026-12-30; identify and resolve remaining open PRs, preserve control branches, complete pending single scheduler configuration (no research trigger); ordinary 80 unchanged; expires Toronto midnight; 429 immediate stop."
         }
+      ],
+      "trial_transfers": [
+        {
+          "source_at": "2026-12-30T21:39:53.183996+00:00",
+          "used_before_conversion": 33,
+          "reserved": 20,
+          "authorization": "manual-security-converted-20261230-verified",
+          "slot": "2026-12-30T17:05",
+          "owner": "manual-security-converted-20261230",
+          "role": "trend",
+          "theme": "security"
+        }
       ]
     }
   },
@@ -109,7 +160,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T21:39:53.183996+00:00",
+  "updated_at": "2026-12-30T22:05:50.981911Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -700,5 +751,19 @@
     },
     "discovery_attempts": 1,
     "last_maintenance_attempt": 0
+  },
+  "trial": {
+    "kind": "manual",
+    "status": "in_progress",
+    "auto_retry": false,
+    "allowed_slot": "2026-12-30T17:05",
+    "authorization": "manual-security-converted-20261230-verified",
+    "theme": "security",
+    "maintenance_transfer": {
+      "source_at": "2026-12-30T21:39:53.183996+00:00",
+      "used_before_conversion": 33,
+      "reserved": 20
+    },
+    "owner": "manual-security-converted-20261230"
   }
 }
