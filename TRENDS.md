@@ -5,7 +5,7 @@
 ## 一、五段流水线
 
 ```
-已核实信号 ──► 信号簇（自动） ──► 候选命题（Agent） ──► 命题（人工批准） ──► 追踪 / 结案（人工）
+已核实信号 ──► 信号簇（自动） ──► 候选命题（Agent） ──► 命题（独立 Agent 批准） ──► 追踪 / 结案（独立 Agent）
    证据叶 + 指标观测        scripts/core/trend_engine.py      trends/candidates/        trend 节点 proposition      verdict
 ```
 
@@ -14,8 +14,8 @@
 | 信号 | 每日 Agent（AGENT_API.md 入库） | `nodes/e-*.md`；数值映射到 `metrics/observations/` | intake / ontology / 指标校验 |
 | 信号簇 | `trend_engine.py` 在 rebuild 时确定性计算 | `registry.trends.clusters` | 只是“应一起审阅”的提示，不是事实、关系或趋势 |
 | 候选命题 | 周期 Agent / 结构 Agent | `trends/candidates/YYYY-MM-DD-<slug>.json`（纯追加） | 字段齐全、≥2 个独立事件、≥2 个信源 |
-| 命题 | **人工批准**后的候选 PR | trend 节点 frontmatter `proposition` | 新 trend 节点必须带 `proposition.approval`；未批准不得合入 |
-| 结案 | 到期后人工审核 | trend 节点 `verdict` | 结论须引用已核实证据 |
+| 命题 | **独立 Agent 批准**后的候选 PR | trend 节点 frontmatter `proposition` | 新 trend 节点必须带 `proposition.approval`；未批准不得合入 |
+| 结案 | 到期后独立 Agent 审核 | trend 节点 `verdict` | 结论须引用已核实证据 |
 
 ### 1. 信号簇（自动发现）
 在最新事件日前 730 天内，同时满足：≥3 个独立事件、≥2 个发布方域名、近 180 天仍有新信号。两类：
@@ -33,15 +33,15 @@
  "actors":["具体机构"], "mechanism":"为什么会发生",
  "horizon":"YYYY-MM-DD", "confirm":"可观察的成立判据", "refute":"可观察的推翻判据",
  "indicators":["metrics/indicators.json 中的指标 id"],
- "approval":{"date":"YYYY-MM-DD","basis":"人工审核记录"}}
+ "approval":{"date":"YYYY-MM-DD","basis":"独立 Agent 审核记录"}}
 ```
 
 - 领域名、技术名词（如“跨数据中心光互联”“相干光演进”）**不是命题**，只能作为范围标签。
-- `scripts/core/trend_engine.py` 冻结了 38 个历史方向（`LEGACY_DIRECTIONS`）；除此之外任何 trend 节点没有经人工批准的 `proposition` 都会使 rebuild 失败。历史方向在「命题追踪」页显示为“待命题化”，逐个拆分，每次拆分都是候选 PR。
-- 候选文件不含 `approval`；只有维护者明确批准后，才在独立候选 PR 中创建 trend 节点、写入 `approval` 并按需迁移证据父节点。Agent 不得自行填写批准。
+- `scripts/core/trend_engine.py` 冻结了 38 个历史方向（`LEGACY_DIRECTIONS`）；除此之外任何 trend 节点没有经独立 Agent 批准的 `proposition` 都会使 rebuild 失败。历史方向在「命题追踪」页显示为“待命题化”，逐个拆分，每次拆分都是候选 PR。
+- 候选文件不含 `approval`；只有独立审核 Agent 明确批准后，才在独立候选 PR 中创建 trend 节点、写入 `approval` 并按需迁移证据父节点。提案 Agent 不得自批；必须引用已合入的独立审核记录。
 
 ### 3. 追踪与结案
-rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度信号分布、最新信号日期、距期限天数，状态为 `追踪中 / 临近期限（≤90 天）/ 已到期待结案 / 已结案`。到期后由人工依据成立/推翻判据写 `verdict`（成立、部分成立、推翻、延期），必须引用已核实证据。
+rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度信号分布、最新信号日期、距期限天数，状态为 `追踪中 / 临近期限（≤90 天）/ 已到期待结案 / 已结案`。到期后由独立 Agent 依据成立/推翻判据写 `verdict`（成立、部分成立、推翻、延期），必须引用已核实证据。
 
 ## 二、指标演进
 
@@ -60,7 +60,7 @@ rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度
    - 各类周期报告最新一期中还没放上期望曲线的项（`hype_gap`）；
    - 定位依据超过 120 天的项。
 
-   同一类内最久没查过的排前面。每日 discovery 自 2026-12-28 起必须带 market 检索路径，并在 `expectation_checks` 记录至少 3 项核查（DISCOVERY.md）。找到的事实作为普通证据入库后，周期 Agent 下一期用它定位或更新期望曲线、判断命题进度。这样期望定位不再依赖临时的人工专项检索。
+   同一类内最久没查过的排前面。每日 discovery 自 2026-12-28 起必须带 market 检索路径，并在 `expectation_checks` 记录至少 3 项核查（DISCOVERY.md）。找到的事实作为普通证据入库后，周期 Agent 下一期用它定位或更新期望曲线、判断命题进度。这样期望定位不再依赖临时的独立 Agent专项检索。
 5. **只收原文披露**：出货量等多数厂商不公开的数字，宁可长期“无新数值”，也不填估算；以集群规模、GW 承诺、财报营收等可核实的相关量反映同一趋势。
 
 ## 三、各 Agent 的职责
@@ -68,10 +68,17 @@ rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度
 - **每日 Agent**：入库时为有原文数值的证据填写 `metrics`，能对应指标的直接带上 `indicator/number/basis/subject`。每日先处理 `registry.trends.indicator_queue` 前列（至少 3 项），结果写入 discovery 运行的 `indicator_checks`。
 - **周期 Agent**（SYNTHESIS.md v3）：报告必须包含 `intake_triage`（上一份报告基线之后新入库的每条已核实证据：纳入研判 / 并入既有判断 / 暂不纳入 + 理由）和 `cluster_review`（基线上每个 `待命题化` 信号簇：提出候选命题 / 已有命题覆盖 / 暂不命题 + 理由）。决定“提出候选命题”的，另开 `trends/` 纯追加 PR 提交候选文件。
 - **每周结构 Agent**：按信号数从高到低处理待命题化的历史方向，为每个方向提出 1–4 个候选命题。
-- **维护者**：审批候选命题；批准后由 Agent 开候选 PR 创建命题节点；到期结案。
+- **独立审核 Agent**：审批候选命题；批准后由 Agent 开候选 PR 创建命题节点；到期结案。
 
 ## 四、门禁与分支
 
 - 候选与观测文件纯追加，路径变更由 `python3 scripts/core/trend_engine.py --append-guard` 在非 main 分支检查；内容校验在 rebuild 中执行（任何分支都会跑）。
 - 候选命题 PR 使用 `trends/candidates-<date>` 分支，只新增候选 JSON 与生成的 registry.json、TREE.md、tree.html。观测映射使用 `metrics/obs-<date>` 分支。两者都须走写锁、latest main、required quality、expected_head_sha。
-- 命题节点创建、证据迁移、结案属于“重大趋势命题与既有结构修改”，只能是候选 PR，未经人工批准不得合并。
+- 命题节点创建、证据迁移、结案属于“重大趋势命题与既有结构修改”，只能是候选 PR，未经独立 Agent 审核批准不得合并。
+
+## 自主趋势研究与审核责任（四层独立生长）
+候选历史记录与正式命题逐项按 exact parent 和完整 proposition 内容对账；匹配真实批准记录即为已批准，不再显示等待确认或重复审核。未命题化信号是 Agent 的工作，不是用户待办。L3 由 scheduler dispatch 独立分配：对真实信号簇形成候选、并入现有命题或说明证据缺口，逐个持久化指纹与处置，不要求整轮消耗全部29项。真正新增候选继续走原候选门禁及纯追加受保护 PR。
+候选发布后由不同职责的后续 trend-review-agent 独立重新读原始来源、核对候选的全部证据、检索反例及替代机制，在 `trends/reviews/YYYY-MM-DD-<slug>.json` 纯追加审视。通过更强门禁（至少3个独立原始事件及URL、2个信源域、逐条审视、反例检索、边界、确认/推翻判据）可标为 **Agent研究追踪**，无需用户逐条确认；不足为继续补证或明确拒绝。真实审视路径与合并 SHA 可追溯。Agent研究追踪是一种独立可持续的研究假设，不伪造历史人工 approval，不等同已批准正式命题或证实事实；正式命题治理（批准、结案、迁移与改写）由独立 Agent 按原高门槛执行。后续 L3/L4 按实际新证据持续更新其研究判断。具体字段与发布范围以 trend_work_guard.py 为准。
+
+### 正式命题的 Agent 自主采纳
+提案 Agent 与审核 Agent 是独立职责，不得同一提案自批。通过独立复核的候选进入 L3 采纳任务，另开 trends/adopt-* 受保护 PR，仅新增 trend 节点与派生索引，禁止迁移证据或修改旧节点。审批字段为 {date,basis,mode:"agent",review:"trends/reviews/...json"}；精确引用已合入且复核通过的记录；命题与父节点必须与候选完全相同；related 必须引用原始证据。命题正式进入追踪时状态仍为待核实，不代表事实成立。trend_work_guard.py 验证最新 main、独立审核记录、范围和纯新增；trend_engine.py 重新验证完整关联并将复核证据纳入命题追踪。结案、已核实状态提升及历史结构/关系修改继续另案独立审核、反证、原门禁及受保护 PR，不能依据本采纳通道直接执行。不存在日常研究必须等待用户确认的队列。

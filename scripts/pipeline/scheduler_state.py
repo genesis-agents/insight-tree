@@ -14,12 +14,13 @@ import argparse, json, re, sys
 TZ=ZoneInfo("America/Toronto")
 HOURS=(7,10,13,16)
 WINDOWS=(0,30,90,365)
-ROLES=("discovery","structure","synthesis","maintenance")
+ROLES=("discovery","structure","trend","synthesis","maintenance")
 LIMIT=20
 MAX_DAILY=80
 
 from growth_policy import discovery_plan, maintenance_plan, close_growth
 from synthesis_cycle import validate_unit, record_close
+from layer_growth import validate_unit as validate_layer_unit, close_layer, choose as choose_layer
 
 class Hold(ValueError): pass
 
@@ -36,7 +37,7 @@ def initial(as_of):
                 updated_at=None, rounds=[], coverage={}, next_cursor=None,
                 checkpoint_issue="https://github.com/genesis-agents/insight-tree/issues/129")
 
-def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context=None):
+def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context=None, layer_context=None):
     s=deepcopy(s); t=dt(now)
     if s["version"]!=1 or s["halted"] or s["lease"]: raise Hold("held or active lease")
     if s["cooldown_until"] and t<dt(s["cooldown_until"]): raise Hold("cooldown")
@@ -83,23 +84,43 @@ def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context
         try:synth=validate_unit(synthesis_context,planned.date())
         except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
     elif synthesis_context is not None:raise Hold("synthesis plan requires synthesis role")
+    layer=None
+    if role in ("structure","trend"):
+        try:
+            if not isinstance(layer_context,dict) or set(layer_context)!={"registry","base_sha","unit"}:raise ValueError("exact layer context required")
+            layer=validate_layer_unit(layer_context["unit"],layer_context["registry"],layer_context["base_sha"],s,role)
+        except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
+    elif layer_context is not None:raise Hold("layer context requires structure or trend role")
     b["slots"].append(slot); b["reserved"]+=LIMIT
     s["lease"]={"slot":slot,"owner":owner,"role":role,"started_at":iso(t),
                 "deadline":iso(t+timedelta(minutes=10)),"requests":None,"phase":"admitted",
                 "cursor":s["next_cursor"]}
     if plan is not None:s["lease"]["growth_plan"]=plan
     if synth is not None:s["lease"]["synthesis_plan"]=synth
+    if layer is not None:s["lease"]["layer_plan"]=layer
     if trial is not None:
         trial.update(status="in_progress",owner=owner)
     s["updated_at"]=iso(t)
     return s
+
+def dispatch(s,*,slot,owner,now,registry,radar,base_sha,synthesis_units):
+    """The sole ordinary entrance derives role and exact unit; no manual role preference."""
+    if s.get("lease") or s.get("halted"):raise Hold("held or active lease")
+    try:selection=choose_layer(s,registry,base_sha,synthesis_units,slot[:10])
+    except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
+    role=selection["role"];unit=selection["unit"]
+    kw={}
+    if role=="discovery":kw["growth_context"]={"registry":registry,"radar":radar,"base_sha":base_sha}
+    elif role=="synthesis":kw["synthesis_context"]=unit
+    else:kw["layer_context"]={"registry":registry,"base_sha":base_sha,"unit":unit}
+    return reserve(s,slot=slot,owner=owner,role=role,now=now,**kw)
 
 def progress(s, *, owner, now, requests, phase, cursor=None, units=()):
     s=deepcopy(s); t=dt(now); l=s["lease"]
     if not l or l["owner"]!=owner: raise Hold("stale owner")
     if t<dt(l["started_at"]): raise Hold("time reversed")
     if type(requests) is not int or not 0<=requests<=LIMIT or (l["requests"] is not None and requests<l["requests"]): raise Hold("bad request count")
-    if phase not in ("admitted","scan","historical","intake","structure","synthesis","checkpoint","verify"):
+    if phase not in ("admitted","scan","historical","intake","structure","trend","synthesis","checkpoint","verify"):
         raise Hold("unknown phase")
     if cursor is not None and (not isinstance(cursor,str) or len(cursor)>512): raise Hold("bad cursor")
     # A late checkpoint is allowed, but not new active research past the deadline.
@@ -122,7 +143,7 @@ def progress(s, *, owner, now, requests, phase, cursor=None, units=()):
     s["next_cursor"]=cursor; s["updated_at"]=iso(t)
     return s
 
-def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_seconds=0, previous_terminated=False, growth_receipt=None, synthesis_receipt=None):
+def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_seconds=0, previous_terminated=False, growth_receipt=None, synthesis_receipt=None, layer_receipt=None):
     s=deepcopy(s); t=dt(now); l=s["lease"]
     if not l or l["owner"]!=owner: raise Hold("stale owner")
     if t<dt(l["started_at"]): raise Hold("time reversed")
@@ -151,9 +172,16 @@ def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_se
         try:record_close(s,sp,synthesis_receipt,iso(t))
         except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
     elif synthesis_receipt is not None:raise Hold("no usable synthesis plan")
+    lp=l.get("layer_plan")
+    if lp is not None and outcome not in ("429","uncertain"):
+        if isinstance(layer_receipt,dict) and layer_receipt.get("status")!="not_attempted" and not requests:raise Hold("actual review requires recorded requests")
+        try:close_layer(s,lp,layer_receipt,iso(t))
+        except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
+    elif layer_receipt is not None:raise Hold("no usable layer plan or uncertain outcome")
     s["rounds"].append({**l,"requests":requests,"ended_at":iso(t),"outcome":outcome,"note":note,"cursor":cursor,
                         **({"growth_receipt":growth_receipt} if plan is not None and growth_receipt is not None else {}),
-                        **({"synthesis_receipt":synthesis_receipt} if sp is not None and synthesis_receipt is not None else {})})
+                        **({"synthesis_receipt":synthesis_receipt} if sp is not None and synthesis_receipt is not None else {}),
+                        **({"layer_receipt":layer_receipt} if lp is not None and layer_receipt is not None else {})})
     trial=s.get("trial")
     if trial is not None:
         if trial.get("status")!="in_progress" or trial.get("owner")!=owner: raise Hold("trial ownership mismatch")
@@ -165,12 +193,12 @@ def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_se
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action",choices=["init","reserve","progress","close"])
+    p.add_argument("action",choices=["init","dispatch","reserve","progress","close"])
     p.add_argument("input",help="JSON arguments or '-' to read stdin")
     args=p.parse_args()
     payload=json.load(sys.stdin) if args.input=="-" else json.loads(args.input)
     if args.action=="init": result=initial(**payload)
     else:
         state=payload.pop("state")
-        result={"reserve":reserve,"progress":progress,"close":close}[args.action](state,**payload)
+        result={"dispatch":dispatch,"reserve":reserve,"progress":progress,"close":close}[args.action](state,**payload)
     print(json.dumps(result,ensure_ascii=False,indent=2))

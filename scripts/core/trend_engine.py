@@ -5,7 +5,7 @@ signals (verified evidence + mapped indicator observations)
   -> signal clusters   (deterministic, structural; review prompts, never facts)
   -> candidate propositions (append-only trends/candidates/*.json)
   -> approved propositions (trend nodes carrying the `proposition` contract)
-  -> tracking (evidence, indicators, horizon) -> verdict (human).
+  -> tracking (evidence, indicators, horizon) -> verdict (independently reviewed).
 
 Everything here is derived from the repository and recomputed by rebuild.py.
 Clusters are produced from tree position and canonical entity resolution; they
@@ -272,8 +272,9 @@ def validate_proposition(n, by, indicator_ids):
     iso(p['horizon'], pre + 'horizon')
     require(isinstance(p['indicators'], list) and all(i in indicator_ids for i in p['indicators']), pre + 'unknown indicator')
     a = p['approval']
-    require(isinstance(a, dict) and set(a) == {'date', 'basis'} and a['basis'].strip(), pre + 'approval must record human approval date/basis')
+    require(isinstance(a, dict) and set(a) in ({'date', 'basis'}, {'date','basis','mode','review'}) and a['basis'].strip(), pre + 'approval must record traceable date/basis')
     iso(a['date'], pre + 'approval date')
+    if 'mode' in a: require(a['mode']=='agent' and isinstance(a['review'],str), pre + 'Agent approval requires an exact review artifact')
     v = n.get('verdict')
     if v is not None:
         require(isinstance(v, dict) and set(v) == {'result', 'date', 'basis', 'evidence_ids'} and v['result'] in VERDICTS, pre + 'invalid verdict')
@@ -391,6 +392,12 @@ def build(root, rows):
     for path, c in load_json_dir(root, 'trends/candidates'):
         validate_candidate(path, c, by, ids)
         candidates.append({'path': path, **c})
+    from trend_work_guard import validate_review
+    candidates_by_path={c['path']:c for c in candidates};reviews={}
+    for path,r in load_json_dir(root,'trends/reviews'):
+        require(r.get('candidate') in candidates_by_path,'review candidate must exist')
+        reviewed=validate_review(path,r,candidates_by_path[r['candidate']],by)
+        reviews.setdefault(r['candidate'],[]).append({'path':path,'reviewed_ids':reviewed,**r})
     dated = [date.fromisoformat(n['event_date']) for n in rows if verified(n)]
     asof = max(dated) if dated else date(1970, 1, 1)
     props = []
@@ -399,17 +406,36 @@ def build(root, rows):
             continue
         evs = sorted((x for x in descendants(by, kids, n['id']) if verified(x)), key=lambda x: x['event_date'])
         p = n['proposition']
+        if p['approval'].get('mode')=='agent':
+            from trend_work_guard import validate_adoption
+            review=next((r for rs in reviews.values() for r in rs if r['path']==p['approval']['review']),None)
+            require(review is not None,'Agent proposition review does not exist')
+            candidate=candidates_by_path[review['candidate']]
+            validate_adoption(n,candidate,review,by)
+            evs=sorted({x['id']:x for x in evs+[by[i] for i in review['reviewed_ids']]}.values(),key=lambda x:x['event_date'])
         left = (date.fromisoformat(p['horizon']) - asof).days
         props.append({'id': n['id'], 'title': n['title'], 'parent': n['parent'], **p,
                       'evidence_ids': [x['id'] for x in evs], 'publishers': len({host(x['source_url']) for x in evs}),
                       'last_signal': evs[-1]['event_date'] if evs else None, 'quarters': quarters(evs, asof),
                       'days_to_horizon': left, 'verdict': n.get('verdict'),
                       'state': '已结案' if n.get('verdict') else ('已到期待结案' if left < 0 else ('临近期限' if left <= 90 else '追踪中'))})
+    # Existing candidate files are historical, not a pending approval queue.
+    # Exact parent and all proposition fields must match an approved real node.
+    for c in candidates:
+        matched=[p['id'] for p in props if p['parent']==c['parent'] and all(p.get(k)==v for k,v in c['proposition'].items())]
+        latest=sorted(reviews.get(c['path'],[]),key=lambda x:(x['review_date'],x['path']))
+        c['approved_proposition_id']=matched[0] if matched else None
+        c['review_state']='已批准' if matched else latest[-1]['decision'] if latest else '待Agent复核'
+        c['latest_review']=latest[-1] if latest else None
     cl = clusters(rows, by, kids, ents, asof)
     for c in cl:
+        linked=[p['id'] for p in props if p['approval'].get('mode')=='agent' and set(c['evidence_ids'])<=set(p['evidence_ids'])]
+        if linked:
+            c['covered_by']=sorted(set(c['covered_by'])|set(linked));c['state']='已有命题'
         c['candidates'] = [x['path'] for x in candidates if x['cluster']['id'] == c['id'] or (c['kind'] == 'node' and x['parent'] == c['id'])]
-        if c['state'] == '待命题化' and c['candidates']:
-            c['state'] = '候选待批'
+        active=[x for x in candidates if x['path'] in c['candidates'] and x['review_state'] not in ('已批准','明确拒绝')]
+        if c['state']=='待命题化' and active:
+            c['state']='Agent研究追踪' if any(x['review_state']=='Agent研究追踪' for x in active) else '候选待批'
     legacy = [{'id': i, 'title': by[i]['title'], 'signals': sum(verified(x) for x in descendants(by, kids, i))}
               for i in sorted(LEGACY_DIRECTIONS) if i in by and by[i]['kind'] == 'trend']
     return {'as_of': asof.isoformat(), 'propositions': sorted(props, key=lambda p: p['days_to_horizon']),
@@ -434,7 +460,7 @@ def append_guard(root):
             old = json.loads(git('show', base + ':' + path)); new = json.loads((root / path).read_text(encoding='utf-8'))
             require('headline' not in old and {k: v for k, v in new.items() if k != 'headline'} == old, 'candidate files are append-only (only adding a headline is allowed): ' + path)
             continue
-        if path.startswith(('trends/candidates/', 'metrics/observations/')):
+        if path.startswith(('trends/candidates/', 'trends/reviews/', 'metrics/observations/')):
             require(st == 'A', 'append-only file changed: ' + path)
         if path == 'metrics/indicators.json' and st == 'M':
             old = {i['id']: i for i in json.loads(git('show', base + ':' + path))['indicators']}

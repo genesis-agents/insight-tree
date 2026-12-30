@@ -4,13 +4,14 @@ import copy,json,unittest
 from collections import Counter
 from growth_policy import catalog,collector_lanes,collector_order,discovery_plan
 from scheduler_state import initial,reserve,close,Hold
-from source_daily import initial as collector_initial,run_batch,admit,BATCH
+from source_daily import initial as collector_initial,run_batch,admit,BATCH,SLOT_CAP
+from layer_growth import tasks
 
 BASE="a"*40
 D="2026-12-30"
 R={"root":"root","nodes":[{"id":k,"kind":"theme","title":k,"parent":"root"} for k in ("communication","ai-infrastructure","security")]}
 for k,c in (("communication",12),("ai-infrastructure",5),("security",1)):
-    R["nodes"] += [{"id":f"e-{k}-{i}","parent":k,"kind":"evidence","status":"已核实",
+    R["nodes"] += [{"id":f"e-{k}-{i}","parent":k,"kind":"evidence","status":"已核实","event_key":f"event-{k}-{i}",
                     "source_url":"https://cloudflare.com/news" if k=="security" else "https://other.example.com/news"} for i in range(c)]
 RAD={"groups":[{"id":"network","seeds":["cloudflare.com","cisco.com","other.example.com"]},
                {"id":"compute","seeds":["amd.com","intel.com"]},{"id":"research","seeds":["nist.gov","arxiv.org"]}]}
@@ -18,6 +19,7 @@ CTX={"registry":R,"radar":RAD,"base_sha":BASE}
 def turn(s,day,h,role="discovery",context=CTX):
     owner=f"test-{day}-{h}-{role}"
     kw={"growth_context":context} if role in ("discovery","maintenance") else {}
+    if role=="structure":kw["layer_context"]={"registry":context["registry"],"base_sha":context["base_sha"],"unit":tasks(context["registry"],context["base_sha"],s,"structure")[0]}
     if role=="synthesis":kw["synthesis_context"]={"action":"initial","cadence":"quarterly","period_start":"2026-07-01","period_end":"2026-09-30","path":"synthesis/quarterly-2026-09-30.json","base_sha":BASE}
     return reserve(s,slot=f"{day}T{h:02}:00",owner=owner,role=role,now=f"{day}T{h+5:02}:00:00Z",**kw)
 def receipt(p,status="attempted",**kwargs):
@@ -28,6 +30,7 @@ def receipt(p,status="attempted",**kwargs):
     return r
 def finish(s,r=None,outcome="budget",**kwargs):
     l=s["lease"]
+    if l.get("layer_plan") and outcome not in ("429","uncertain"):kwargs.setdefault("layer_receipt",{"status":"not_attempted","reason":"synthetic"})
     if l.get("synthesis_plan") and outcome not in ("429","uncertain"):kwargs.setdefault("synthesis_receipt",{"status":"not_attempted","reason":"synthetic"})
     return close(s,owner=l["owner"],now=l["started_at"],requests=20,outcome=outcome,note="local synthetic fixture",growth_receipt=r,**kwargs)
 
@@ -116,8 +119,8 @@ class CollectorFair(unittest.TestCase):
         domains=[f"a{i:03}.example.com" for i in range(250)]+["z-security.example.com","z-ai.example.com"]
         lanes={d:"communication" for d in domains};lanes[domains[-2]]="security";lanes[domains[-1]]="ai-infrastructure"
         s=collector_initial();admit(s,domains,D,"07:00","one",lane_by_domain=lanes)
-        self.assertIn(domains[-2],s["lease"]["selected"]);self.assertEqual(len(s["lease"]["selected"]),BATCH)
-        self.assertEqual(s["day"]["targets"],domains);self.assertEqual(s["day"]["reserved"],BATCH*3)
+        self.assertIn(domains[-2],s["lease"]["selected"]);self.assertEqual(len(s["lease"]["selected"]),63)
+        self.assertEqual(s["day"]["targets"],domains);self.assertEqual(s["day"]["reserved"],SLOT_CAP)
     def test_unattempted_domains_go_first_next_day(self):
         domains=["a.com","b.com","z.com"];lanes=dict.fromkeys(domains,"security")
         self.assertEqual(collector_order(domains,{},{"a.com":{"last_attempt_day":D},"b.com":{"last_attempt_day":D}},lanes,1),["z.com"])

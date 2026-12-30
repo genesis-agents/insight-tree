@@ -14,7 +14,7 @@ from structure_guard import git, require, text_field, normalized
 
 ROOT=Path(__file__).resolve().parents[2]
 from synthesis_cycle import REPORT, report_file, report_parts, published_periods, predecessor, verified_events
-from synthesis_depth_guard import validate_depth, depth_refs
+from synthesis_depth_guard import validate_depth, depth_refs, validate_theme_coverage
 SECTIONS={'key_trends':(2,6),'clues':(1,8),'major_topics':(3,4)}
 CHANGES={'新兴','增强','减弱','延续','待验证'}
 FIELDS={'version','agent','cadence','period_start','period_end','review_date','base_sha','title','coverage','comparison','summary','stats',*SECTIONS}
@@ -184,11 +184,12 @@ def validate_triage(reg,report,newly):
 
 def validate(reg,report,base_sha,path,newly=None,previous=None,previous_path=None):
     cadence,end_day,number=report_parts(path)
-    fields=FIELDS|({'intake_triage','cluster_review'} if report.get('version') in (3,4) else set())
-    if report.get('version')==4:fields|={'deep_insights','depth_gap'}
+    fields=FIELDS|({'intake_triage','cluster_review'} if report.get('version') in (3,4,5) else set())
+    if report.get('version') in (4,5):fields|={'deep_insights','depth_gap'}
+    if report.get('version')==5:fields|={'theme_review'}
     if number>1:fields|={'revision'}
     require(isinstance(report,dict) and set(report)==fields,'Invalid synthesis fields')
-    require(report.get('version') in (1,2,3,4) and report.get('agent')=='periodic-synthesis','Invalid synthesis author/version')
+    require(report.get('version') in (1,2,3,4,5) and report.get('agent')=='periodic-synthesis','Invalid synthesis author/version')
     if number>1:validate_revision(reg,report,path,newly,previous,previous_path)
     else:require(previous is None and previous_path is None,'Initial publication must not replace a predecessor')
     review_day=exact_date(report['review_date'])
@@ -201,7 +202,7 @@ def validate(reg,report,base_sha,path,newly=None,previous=None,previous_path=Non
     require(m and m.group(1)==report['cadence'] and m.group(2)==report['period_end'],'Report path/cadence mismatch')
     start,end,review=(exact_date(report[x]) for x in ('period_start','period_end','review_date'))
     period(report['cadence'],start,end,review)
-    if report['version']==4:require(report['cadence']=='baseline' or end<review,'Calendar period must close before publication')
+    if report['version']>=4:require(report['cadence']=='baseline' or end<review,'Calendar period must close before publication')
     for field in ('title','coverage','comparison','summary'):text_field(report,field)
     require(report['stats']==snapshot_stats(reg,start,end),'Snapshot statistics must be recomputed from base registry')
     by={n['id']:n for n in reg['nodes']}
@@ -244,7 +245,8 @@ def validate(reg,report,base_sha,path,newly=None,previous=None,previous_path=Non
             ranks=[PRIORITIES[i['priority']] for i in items]
             require(ranks==sorted(ranks,reverse=True),f'{section} must be ordered from highest to lowest priority')
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
-    if report['version']==4:validate_depth(reg,report)
+    if report['version']>=4:validate_depth(reg,report)
+    if report['version']==5:validate_theme_coverage(reg,report)
     if report['version']>=3:validate_triage(reg,report,set(newly or ()))
     return sum(len(report[s]) for s in SECTIONS)
 
@@ -272,7 +274,7 @@ def material_signature(report):
 
 def validate_revision(reg,report,path,newly,previous,previous_path):
     c,e,n=report_parts(path);rev=report.get('revision')
-    require(report.get('version')==4 and isinstance(rev,dict) and set(rev)==REV_FIELDS,'Revision must use v4 and explicit metadata')
+    require(report.get('version') in (4,5) and isinstance(rev,dict) and set(rev)==REV_FIELDS,'Revision must use v4+ and explicit metadata')
     require(type(rev['number']) is int and rev['number']==n and previous is not None and rev['previous_report']==previous_path,
             'Wrong revision or predecessor')
     require(report_parts(previous_path)==(c,e,n-1),'Predecessor must be same period and exact preceding revision')
@@ -318,7 +320,7 @@ def main():
         return
     registry=json.loads(git('show',f'{base}:registry.json'))
     report=json.loads((ROOT/path).read_text(encoding='utf-8'))
-    require(report.get('version')==4,'All newly published reports/revisions must use v4')
+    require(report.get('version')==5,'New reports/revisions require v5 explicit strategic review of every root theme')
     reports=base_reports(base);prior=predecessor(reports,path)
     revision=report_parts(path)[2]>1
     count=validate(registry,report,base,path,newly_ingested(base,registry,path,reports),

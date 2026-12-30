@@ -3,7 +3,7 @@
 任务：持续增量构建可审计的研究知识树。任何操作前读取 DISCOVERY.md、GROWTH.md、DEDUP.md、entities.json、TREE.md、registry.json 和当前 Git 状态。
 
 - nodes/ 的 Markdown 是知识源，前置 YAML 使用 JSON 兼容值。
-- 新证据通过 AGENT_API.md 的统一 Issue 接口提交，由服务端生成受保护 PR；重大趋势命题与既有结构修改只允许形成候选 PR，未经人工批准不得合并。每周结构演进 Agent 可按 STRUCTURE.md 自动合入纯新增主题、领域、技术分支，禁止与证据入库混合。
+- 新证据通过 AGENT_API.md 的统一 Issue 接口提交，由服务端生成受保护 PR；重大趋势命题与既有结构修改只允许形成候选 PR，未经独立 Agent 审核批准不得合并。每周结构演进 Agent 可按 STRUCTURE.md 自动合入纯新增主题、领域、技术分支，禁止与证据入库混合。
 - 每日只处理新出现或之前漏检的公开可验证信息，优先北美无线、光、网络通信；不制造虚假增长。
 - 仅在本仓库操作；不写入其他仓库，不改可见性、不添加权限、不处理秘密。
 - 使用从当前 main 创建的唯一暂存分支，完成验证后仅通过受保护 PR 合入 main；不直接推送、不强制推送、不覆盖人工改动、不删除已存在节点。重大修正通过独立候选 PR 处理。纯新增结构必须通过 structure/ 分支和专门增量门禁。
@@ -18,23 +18,23 @@
 
 - 每周结构 Agent 遵循 STRUCTURE.md v2 的分级实证、时间跨度、同类比较与批次门禁；每天覆盖已合入的新主干及分支，不制造空壳。周期洞察 Agent 按 [SYNTHESIS.md](SYNTHESIS.md) 自主发布独立只增报告，以验证证据锚定关键趋势、重点线索和跨分支大颗粒研究机会，反哺下一期增长。报告不变更任何正式命题、证据、结构或字典。
 
-- 科研本体按 [ONTOLOGY.md](ONTOLOGY.md) 运行：每日独立发现原始证据明确支持的语义关系，检查知识缺口与公开反馈；纯新增 source_documented 关系单独走 ontology/relations- 分支、最新基线及 required quality，授权 Agent 逐条核查后正常合入。研究判断、矛盾、关系修订和类型演进需人工审核。每周结构 Agent 扫描本体类型缺口，周期 Agent 归纳关系覆盖和研究缺口，不伪造使用反馈。不得从共现推导事实。
+- 科研本体按 [ONTOLOGY.md](ONTOLOGY.md) 运行：每日独立发现原始证据明确支持的语义关系，检查知识缺口与公开反馈；纯新增 source_documented 关系单独走 ontology/relations- 分支、最新基线及 required quality，授权 Agent 逐条核查后正常合入。研究判断、矛盾、关系修订和类型演进需独立 Agent 审核。每周结构 Agent 扫描本体类型缺口，周期 Agent 归纳关系覆盖和研究缺口，不伪造使用反馈。不得从共现推导事实。
 
 ## 每次生长的语义闭环（强制）
 
 新增证据必须通过 [AGENT_API.md](AGENT_API.md) 的 `ontology_review` 服务端校验；缺失清单、已识别实体遗漏、无解释的零关系、空 insight/research 均不得作为新证据入库。硬重复仍跳过。Agent 逐条打开原始公开来源，独立核实实体身份、事件、方向性关系及边界；自动检查是结构检查，不是事实证明。禁止把共现、导航、相似性当成真实关系。
 
-每日先按 DISCOVERY.md 完成四路发现及历史补全（已可合入证据队列不延误），再处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供人工审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。
+每日先按 DISCOVERY.md 完成四路发现及历史补全（已可合入证据队列不延误），再处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供独立 Agent 审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。
 
 ## 趋势生成与指标演进（强制）
-遵照 [TRENDS.md](TRENDS.md)：趋势按“已核实信号 → 自动信号簇 → 候选命题 → 人工批准的命题 → 追踪结案”产生。领域名、技术名词只是范围标签，不是趋势；新 trend 节点必须带经人工批准的 `proposition`（主体、机制、期限、成立/推翻判据、指标）。周期报告 v3 必须逐条处置新入库证据与待命题化信号簇。数值指标按 `metrics/indicators.json` 目录积累时间序列：证据 `metrics` 可直接绑定指标，合入即成为观测点；每日 discovery 必须处理 `registry.trends.indicator_queue` 并记录 `indicator_checks`（含“无新数值”）。不从二手汇总或记忆填数，研究机构数据库只作线索。Agent 不得自行写入命题批准。
+遵照 [TRENDS.md](TRENDS.md)：趋势按“已核实信号 → 自动信号簇 → 候选命题 → 独立 Agent 批准的命题 → 追踪结案”产生。领域名、技术名词只是范围标签，不是趋势；新 trend 节点必须带经独立 Agent 批准的 `proposition`（主体、机制、期限、成立/推翻判据、指标）。周期报告 v3 必须逐条处置新入库证据与待命题化信号簇。数值指标按 `metrics/indicators.json` 目录积累时间序列：证据 `metrics` 可直接绑定指标，合入即成为观测点；每日 discovery 必须处理 `registry.trends.indicator_queue` 并记录 `indicator_checks`（含“无新数值”）。不从二手汇总或记忆填数，研究机构数据库只作线索。提案 Agent 不得自批；正式命题必须引用已合入的独立复核记录。
 
 ## UI 生长与数据规模
 遵照 [SCALING.md](SCALING.md)：禁止按数据规模增长的全量下拉框、列表 DOM 和本体关系追溯图；必须检索/过滤、分页、按需展开及限制关系扇出。生成页面当前是小型静态快照，不宣称支持 1 亿条；达到迁移检查点前先压测，规划授权后的独立索引查询服务，保持现有受保护数据入库控制面。
 
-关系不得以泛化“采用”回避明确的执行平台和参与研发角色；优先精确谓词，缺失类型则保留候选。既有谓词修订使用 ONTOLOGY.md 的 append-only precision 人工审核通道，维护旧 ID、替代 ID 和来源链，修订不计新增。
+关系不得以泛化“采用”回避明确的执行平台和参与研发角色；优先精确谓词，缺失类型则保留候选。既有谓词修订使用 ONTOLOGY.md 的 append-only precision 独立 Agent 审核通道，维护旧 ID、替代 ID 和来源链，修订不计新增。
 
-每日执行强制关系语义契约的角色、状态、原文定位和谓词判据检查，并优先清理 registry.ontology.precision_queue。符合既有事实的 source_documented 关系仅可纯新增 confirmation 独立 PR，latest main + push quality + expected_head_sha；不会增加关系总数。必须独立读源，不能把校验通过当成事实正确。需要纠正谓词和类型继续使用人工审核 precision PR。
+每日执行强制关系语义契约的角色、状态、原文定位和谓词判据检查，并优先清理 registry.ontology.precision_queue。符合既有事实的 source_documented 关系仅可纯新增 confirmation 独立 PR，latest main + push quality + expected_head_sha；不会增加关系总数。必须独立读源，不能把校验通过当成事实正确。需要纠正谓词和类型继续使用独立 Agent 审核 precision PR。
 
 ## Research Ontology（强制）
 每次操作先读 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md) 与当前 main 的 `registry.ontology.research`（若暂未部署则仍执行上述原流程）。按 research.tasks 的实际优先级独立查源核验；经过既有证据、实体、精度、关系、结构、趋势及周期归纳门禁再发布，重新取 main。事件与断言锚点是自动投影而非新事实；不得填造有效期、独立复现或关系。反馈登记/结案走独立受保护 research/feedback- PR，严禁将反馈当事实或把用户对话存入公开库。每日汇报未结案任务、实际解决及原因；每周与周期 Agent 用知识缺口引导研究，不按数量目标制造增长。
@@ -63,3 +63,6 @@
 
 ### 周期洞察 v4
 周期归纳从统一调度的 exact synthesis_plan 执行独立周/月/季闭合期补缺及证据驱动修订；必须按 SYNTHESIS.md 从事件提炼核心矛盾、共性机制、战略判断与可证伪研究布局，明确假设、反证与实验边界。不得覆盖历史报告、空修订、伪造研究深度或把研究假设当已核实事实；无实质变化按调度台账记录审视回执。
+
+## 四层独立增长候选协议
+同一统一入口依据 SCHEDULER.md 的 dispatch 分配证据（L1）、结构（L2）、趋势（L3）和战略（L4），不得新增任务、突破配额或降低证据门槛。待命题化、纯增结构、语义、信源与关系精度的日常复核属于 Agent；已批准历史候选不再等人工确认。新增 Agent 自主复核通过的趋势作为研究假设独立追踪，正式批准由独立 Agent 执行，与事实证实及不可逆治理严格区分。所有实际写入遵守既有全部门禁、全局写锁、受保护 PR 与独立回读。

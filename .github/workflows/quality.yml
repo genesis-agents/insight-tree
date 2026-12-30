@@ -28,6 +28,7 @@ jobs:
           python3 scripts/tests/test_source_guard.py
           python3 scripts/tests/test_write_lease.py
           python3 scripts/tests/test_growth_policy.py
+          python3 scripts/tests/test_layer_growth.py
           python3 scripts/tests/test_scheduler_state.py
           python3 scripts/tests/test_source_daily.py
           python3 -m unittest discover -s scripts/tests -p test_ui_scaling.py
@@ -52,6 +53,13 @@ jobs:
           git fetch --no-tags origin main:refs/remotes/origin/main
           changed=$(git diff --name-only --no-renames refs/remotes/origin/main...HEAD)
           python3 scripts/core/trend_engine.py --append-guard
+          if grep -Eq '^trends/(candidates|reviews)/' <<< "$changed"; then
+            if [[ "$GITHUB_REF_NAME" != trends/* ]]; then
+              echo "Trend work requires trends/ branch and independent append guard." >&2
+              exit 1
+            fi
+          fi
+          python3 scripts/guards/trend_work_guard.py
           if [[ "$GITHUB_REF_NAME" == synthesis/* ]] || grep -q '^synthesis/' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != synthesis/* ]]; then
               echo "Synthesis reports require synthesis/ branch and v4 depth guard." >&2

@@ -43892,7 +43892,10 @@
           "e-1c1705d32c94bf85bdbec373",
           "e-0f1b24afbbae4bd95e5fc1a3"
         ],
-        "rationale": "UALink 1.0 规范于 2025-04 发布；2026-12-01 Marvell 以客户决策为由称专用 UAL 交换已无市场、团队转投以太网；Astera Labs Orion 以模块化机架互联为主线。规范发布后的厂商实际投入方向，构成“专用协议交换是否还能量产”的可检验问题。"
+        "rationale": "UALink 1.0 规范于 2025-04 发布；2026-12-01 Marvell 以客户决策为由称专用 UAL 交换已无市场、团队转投以太网；Astera Labs Orion 以模块化机架互联为主线。规范发布后的厂商实际投入方向，构成“专用协议交换是否还能量产”的可检验问题。",
+        "approved_proposition_id": "n-scaleup-eth",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-dci-mofn.json",
@@ -43925,7 +43928,10 @@
           "e-071a7ad4a0538da550b9400c",
           "e-21aa1cbcea3487ebf8063488"
         ],
-        "rationale": "三家独立主体在 14 个月内先后公开 MOFN：Lumen（2025-10，暗纤上的托管专用光网络）、Ciena（2026-05，面向 hyperscaler 的 MOFN 光层设计）、Zayo（2026-12，Flexible MOFN 正式产品）。这是同一交付形态的持续出现，而「跨数据中心光互联」标签无法表达它。"
+        "rationale": "三家独立主体在 14 个月内先后公开 MOFN：Lumen（2025-10，暗纤上的托管专用光网络）、Ciena（2026-05，面向 hyperscaler 的 MOFN 光层设计）、Zayo（2026-12，Flexible MOFN 正式产品）。这是同一交付形态的持续出现，而「跨数据中心光互联」标签无法表达它。",
+        "approved_proposition_id": "o-dci-mofn",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-dci-lean-optical.json",
@@ -43957,7 +43963,10 @@
           "e-071a7ad4a0538da550b9400c",
           "e-4ada081877438011cdbc4ee5"
         ],
-        "rationale": "Ciena 描述 MOFN 光层从 CDC ROADM 向 CDA ROADM 或转发器直连（TDA）与可插拔相干演进；Nokia 7750 在 Hotwire 网络把 IP 与光能力集中到单平台（预计 2027 年初上线）。两者都在减少光层网元，方向一致但目前只有厂商方案与计划。"
+        "rationale": "Ciena 描述 MOFN 光层从 CDC ROADM 向 CDA ROADM 或转发器直连（TDA）与可插拔相干演进；Nokia 7750 在 Hotwire 网络把 IP 与光能力集中到单平台（预计 2027 年初上线）。两者都在减少光层网元，方向一致但目前只有厂商方案与计划。",
+        "approved_proposition_id": "o-dci-lean",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-dci-ai-longhaul.json",
@@ -43991,7 +44000,10 @@
           "e-eb369291255846a7f4ca1681",
           "e-2b2fb65a6d9c0ccc5f14a416"
         ],
-        "rationale": "Zayo 宣布至 2030 年新建 15,000 路由英里（与 NVIDIA 合作超过 8,000 英里、622 英里已开通），Aureon 新建北达科他至芝加哥 100 Tb/s 线路：新建路由而非扩容，指向 AI 园区选址带来的长途结构变化。"
+        "rationale": "Zayo 宣布至 2030 年新建 15,000 路由英里（与 NVIDIA 合作超过 8,000 英里、622 英里已开通），Aureon 新建北达科他至芝加哥 100 Tb/s 线路：新建路由而非扩容，指向 AI 园区选址带来的长途结构变化。",
+        "approved_proposition_id": "o-dci-longhaul",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-dci-100t-line.json",
@@ -44024,7 +44036,10 @@
           "e-2b2fb65a6d9c0ccc5f14a416",
           "e-o-dci-tejas-20261221"
         ],
-        "rationale": "Aureon 线路初始设计 100 Tb/s、可扩展 400 Tb/s，采用 Super C/L 与 ICE7 1.2T 相干；Tejas 长途 DCI 仍以 400G/800G 波长达到 7 Tbps 以上。两者构成「新建线路是否以 C+L 与 1.2T 级单波为基线」的正反对照。"
+        "rationale": "Aureon 线路初始设计 100 Tb/s、可扩展 400 Tb/s，采用 Super C/L 与 ICE7 1.2T 相干；Tejas 长途 DCI 仍以 400G/800G 波长达到 7 Tbps 以上。两者构成「新建线路是否以 C+L 与 1.2T 级单波为基线」的正反对照。",
+        "approved_proposition_id": "o-dci-100t",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-cpo-npo-volume.json",
@@ -44056,7 +44071,10 @@
           "e-e854e30e4ae76d51d9ef653b",
           "e-o-cpo-senko-jpt-20261221"
         ],
-        "rationale": "Lumentum 获逾 50 亿美元 NPO/CPO 采购承诺（2026-11-02）；Coherent 把 NPO 定位为独立架构（2026-12-22）；SENKO 与杰普特推进光纤到芯片量产检测（2026-12-21）；而 Marvell 称其纵向扩展光学收入目前接近零、仍在预量产。承诺与出货之间的落差可在期限内检验。"
+        "rationale": "Lumentum 获逾 50 亿美元 NPO/CPO 采购承诺（2026-11-02）；Coherent 把 NPO 定位为独立架构（2026-12-22）；SENKO 与杰普特推进光纤到芯片量产检测（2026-12-21）；而 Marvell 称其纵向扩展光学收入目前接近零、仍在预量产。承诺与出货之间的落差可在期限内检验。",
+        "approved_proposition_id": "o-cpo-volume",
+        "review_state": "已批准",
+        "latest_review": null
       },
       {
         "path": "trends/candidates/2026-12-25-ai-ran-cpu-first.json",
@@ -44090,7 +44108,10 @@
           "e-2067040fec9cdb50683e0733",
           "e-fff172352e9764356a52954a"
         ],
-        "rationale": "T-Mobile 以 GPU 平台在少数商用站点承载真实流量（2026-12-03）；Samsung 与 Intel 宣布 CPU 原生 AI vRAN 商用就绪（2026-12-22）；SoftBank 与 Nokia 的 GPU 平台商用网络试验定在 2027 年，晚于其 2025 年“自 2026 年起引入商用网络”的表述。两条路线的商用时间顺序可在期限内检验。"
+        "rationale": "T-Mobile 以 GPU 平台在少数商用站点承载真实流量（2026-12-03）；Samsung 与 Intel 宣布 CPU 原生 AI vRAN 商用就绪（2026-12-22）；SoftBank 与 Nokia 的 GPU 平台商用网络试验定在 2027 年，晚于其 2025 年“自 2026 年起引入商用网络”的表述。两条路线的商用时间顺序可在期限内检验。",
+        "approved_proposition_id": "w-ai-ran-cpu",
+        "review_state": "已批准",
+        "latest_review": null
       }
     ],
     "clusters": [
