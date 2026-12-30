@@ -2,47 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2026-12-30T10:00",
-    "owner": "discovery-20261230-1000-balanced",
-    "role": "discovery",
-    "started_at": "2026-12-30T15:04:12.129665Z",
-    "deadline": "2026-12-30T15:14:12.129665Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
-    "growth_plan": {
-      "kind": "discovery",
-      "theme": "security",
-      "title": "网络安全",
-      "base_sha": "b221dc10f17fd343fff752435a4da411b17b1a77",
-      "domain": "sec-ai-native",
-      "domain_title": "AI 原生与应用网络安全",
-      "lane": "open",
-      "audit_group": "network",
-      "window_days": 7,
-      "approved_sources": [
-        "airia.com",
-        "akamai.com",
-        "arcticwolf.com",
-        "arxiv.org",
-        "aviatrix.ai",
-        "bt.com",
-        "cloudflare.com",
-        "deepmind.google",
-        "f5.com",
-        "fortinet.com",
-        "nist.gov",
-        "nsa.gov",
-        "paloaltonetworks.com",
-        "proofpoint.com",
-        "sec.gov"
-      ],
-      "excluded_work_ids": [
-        "r-02c7c2ab6763c176c4634f1a"
-      ]
-    }
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -131,7 +91,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T15:04:12.129665Z",
+  "updated_at": "2026-12-30T15:07:15.144365Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -444,6 +404,75 @@
       "ended_at": "2026-12-30T12:05:49Z",
       "outcome": "budget",
       "note": "Cloudflare relation r-02c7c2ab6763c176c4634f1a remains absent/ready; exact main f340d4e72eb14f1416595613820dc11fe910bfeb registry resolves both endpoints in existing evidence. Re-read original source and current semantic contract; prepared full bounded candidate in coverage note (not published). No relation PR in single open PR page; #160 unrelated control ref PR not touched. Cannot safely run full rebuild/quality and writer/PR transport within remaining budget; no business write. Main: 163 verified / 278 entities / 105 relations, 68 evidence anchored. Collector as of 12-29: 259 frozen, 114 attempted, 145 unattempted, capacity gap 31; 12-30 fresh freeze unobserved. Preserve other cursors."
+    },
+    {
+      "slot": "2026-12-30T10:00",
+      "owner": "discovery-20261230-1000-balanced",
+      "role": "discovery",
+      "started_at": "2026-12-30T15:04:12.129665Z",
+      "deadline": "2026-12-30T15:14:12.129665Z",
+      "requests": 19,
+      "phase": "admitted",
+      "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+      "growth_plan": {
+        "kind": "discovery",
+        "theme": "security",
+        "title": "网络安全",
+        "base_sha": "b221dc10f17fd343fff752435a4da411b17b1a77",
+        "domain": "sec-ai-native",
+        "domain_title": "AI 原生与应用网络安全",
+        "lane": "open",
+        "audit_group": "network",
+        "window_days": 7,
+        "approved_sources": [
+          "airia.com",
+          "akamai.com",
+          "arcticwolf.com",
+          "arxiv.org",
+          "aviatrix.ai",
+          "bt.com",
+          "cloudflare.com",
+          "deepmind.google",
+          "f5.com",
+          "fortinet.com",
+          "nist.gov",
+          "nsa.gov",
+          "paloaltonetworks.com",
+          "proofpoint.com",
+          "sec.gov"
+        ],
+        "excluded_work_ids": [
+          "r-02c7c2ab6763c176c4634f1a"
+        ]
+      },
+      "ended_at": "2026-12-30T15:07:15.144365Z",
+      "outcome": "budget",
+      "note": "PR #322 exact main b221dc10f17fd343fff752435a4da411b17b1a77 本地完整 git 历史校验；growth/scheduler/synthesis/discovery 相关测试通过。scheduler/collector/writer 准入时均无租约、未见停机；本次真实研究 CAS 已成功。预留20（当日含两笔 operator maintenance 共80，不退款），实际计划19含这次CAS三写和结案读回一次。网络安全独立 open 7日样本，1条原创愿景论文已读，held 非发布；其余 lane、指标/预期核查、30/90/365 全量回溯本轮未执行。最新 radar 唯一域262，容量228，至少34域每日容量缺口，不调整采集器；collector仅见上日状态，不声称当日已覆盖。无新 intake/PR、实体、关系、正式趋势、周期报告、完整发现审计或 Pages 发布；未见429。保留既有 next_cursor，Cloudflare 阻塞 relation 已由确定性 growth_policy 迁入 deferred，不重复审查。",
+      "growth_receipt": {
+        "theme": "security",
+        "domain": "sec-ai-native",
+        "lane": "open",
+        "audit_group": "network",
+        "window_days": 7,
+        "status": "partial",
+        "query": "December 23–30 2026 enterprise autonomous AI agent security runtime controls tool access prompt injection deployment isolation audit new architecture research\nafter:2026-12-22 before:2026-12-31 AI agent runtime authorization security sandbox enterprise tool isolation United States Canada research announcement deployment",
+        "opened_urls": [
+          "https://arxiv.org/abs/2612.38895",
+          "https://arxiv.org/html/2612.38895v1"
+        ],
+        "work_ids": [
+          "arxiv:2612.38895"
+        ],
+        "deferred": [
+          {
+            "id": "arxiv:2612.38895",
+            "reason": "2026-12-23 arXiv v1，原始摘要及正文已读；葡萄牙、瑞士机构的 OS 级任务意图授权愿景，不是实施、测量结果或北美部署。与已入库 ATLAS-Scope 等工具权限研究有机制差异，无硬重复；当前仅保留研究线索，不上传事实叶。",
+            "unblock_condition": "出现独立原始可复现实验或实际北美部署证据，明确任务意图到 OS 资源权限映射、执行层验证与误授权/任务完成边界；再按最新主干和语义清单核验。",
+            "evidence_id": ""
+          }
+        ],
+        "reason": "实际两次独立开放查询；仅确认一条期内 ARXIV 原始愿景论文，摘要与 HTML 为同一原始事件，不计两条独立证据；第二次查询结果未见可确认期内的北美原始事件（可见结果为旧公告或日期未知），未打开。候选 held，禁止把概念提议或机构共现写成已部署关系。主干公平轮转仅计一次真实 partial 尝试，不算全域/全部日期覆盖。"
+      }
     }
   ],
   "coverage": {
@@ -611,7 +640,24 @@
   },
   "growth": {
     "version": 1,
-    "themes": {},
+    "themes": {
+      "security": {
+        "attempts": 1,
+        "last_attempt_at": "2026-12-30T15:07:15.144365Z",
+        "last_status": "partial",
+        "last_lane": "open",
+        "last_base": "b221dc10f17fd343fff752435a4da411b17b1a77",
+        "last_reason": "实际两次独立开放查询；仅确认一条期内 ARXIV 原始愿景论文，摘要与 HTML 为同一原始事件，不计两条独立证据；第二次查询结果未见可确认期内的北美原始事件（可见结果为旧公告或日期未知），未打开。候选 held，禁止把概念提议或机构共现写成已部署关系。主干公平轮转仅计一次真实 partial 尝试，不算全域/全部日期覆盖。",
+        "domains": {
+          "sec-ai-native": {
+            "attempts": 1,
+            "last_attempt_at": "2026-12-30T15:07:15.144365Z",
+            "last_status": "partial"
+          }
+        },
+        "last_domain": "sec-ai-native"
+      }
+    },
     "deferred": {
       "r-02c7c2ab6763c176c4634f1a": {
         "theme": "security",
@@ -622,9 +668,19 @@
         "status": "blocked",
         "last_proof": null,
         "blocked_at": "2026-12-30T14:54:15.654558Z"
+      },
+      "arxiv:2612.38895": {
+        "reason": "2026-12-23 arXiv v1，原始摘要及正文已读；葡萄牙、瑞士机构的 OS 级任务意图授权愿景，不是实施、测量结果或北美部署。与已入库 ATLAS-Scope 等工具权限研究有机制差异，无硬重复；当前仅保留研究线索，不上传事实叶。",
+        "unblock_condition": "出现独立原始可复现实验或实际北美部署证据，明确任务意图到 OS 资源权限映射、执行层验证与误授权/任务完成边界；再按最新主干和语义清单核验。",
+        "evidence_id": "",
+        "theme": "security",
+        "blocked_base": "b221dc10f17fd343fff752435a4da411b17b1a77",
+        "blocked_at": "2026-12-30T15:07:15.144365Z",
+        "status": "blocked",
+        "last_proof": null
       }
     },
-    "discovery_attempts": 0,
+    "discovery_attempts": 1,
     "last_maintenance_attempt": 0
   }
 }
