@@ -2,9 +2,75 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
+  "lease": {
+    "owner": "gh-52813388735-1",
+    "slot": "13:00",
+    "started_at": "2026-12-30T18:29:53.947915Z",
+    "selected": [
+      "abb.com",
+      "3gpp.org",
+      "airia.com",
+      "acm.org",
+      "aligneddc.com",
+      "acacia-inc.com",
+      "akamai.com",
+      "arxiv.org",
+      "amd.com",
+      "accelink.com",
+      "arcticwolf.com",
+      "asplos-conference.org",
+      "anl.gov",
+      "ai-ran.org",
+      "aviatrix.ai",
+      "asteralabs.com",
+      "anthropic.com",
+      "amplitechgroup.com",
+      "cloudflare.com",
+      "aws.amazon.com",
+      "arm.com",
+      "anritsu.com",
+      "deepmind.google",
+      "berkeley.edu",
+      "artificialanalysis.ai",
+      "arelion.com",
+      "f5.com",
+      "broadcom.com",
+      "ashrae.org",
+      "arista.com",
+      "fortinet.com",
+      "bt.com",
+      "azure.microsoft.com",
+      "ast-science.com",
+      "nist.gov",
+      "cornell.edu",
+      "cadence.com",
+      "atis.org",
+      "nsa.gov",
+      "darpa.mil",
+      "camus.energy",
+      "att.com",
+      "paloaltonetworks.com",
+      "digitalrealty.com",
+      "canada.ca",
+      "aureon.com",
+      "proofpoint.com",
+      "ecoc2026.org",
+      "carrier.com",
+      "avicena.tech",
+      "equinix.com",
+      "caterpillar.com",
+      "ayarlabs.com",
+      "gatech.edu",
+      "cerebras.ai",
+      "bell.ca",
+      "github.com"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "abb.com"
+  },
   "day": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "targets": [
       "3gpp.org",
       "abb.com",
@@ -33,6 +99,7 @@
       "atis.org",
       "att.com",
       "aureon.com",
+      "aviatrix.ai",
       "avicena.tech",
       "aws.amazon.com",
       "ayarlabs.com",
@@ -40,6 +107,7 @@
       "bell.ca",
       "berkeley.edu",
       "broadcom.com",
+      "bt.com",
       "cablelabs.com",
       "cadence.com",
       "camus.energy",
@@ -197,6 +265,7 @@
       "pnnl.gov",
       "poet-technologies.com",
       "princeton.edu",
+      "proofpoint.com",
       "prysmian.com",
       "pytorch.org",
       "qualcomm.com",
@@ -266,666 +335,275 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {
-      "3gpp.org": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "abb.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "acacia-inc.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "accelink.com": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "acm.org": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 3
-      },
-      "ai-ran.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "airia.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "akamai.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "aligneddc.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "amd.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "amplitechgroup.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "anl.gov": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "anritsu.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "anthropic.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "arcticwolf.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "arelion.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "arista.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "arm.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "artificialanalysis.ai": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "arxiv.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "ashrae.org": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "asplos-conference.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 415",
-        "requests": 1
-      },
-      "ast-science.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "asteralabs.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "atis.org": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "att.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "aureon.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "avicena.tech": {
-        "status": "blocked",
-        "reason": "robots HTTP 415",
-        "requests": 1
-      },
-      "aws.amazon.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ayarlabs.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 202",
-        "requests": 1
-      },
-      "azure.microsoft.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "bell.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "berkeley.edu": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "broadcom.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cablelabs.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "cadence.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "camus.energy": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "canada.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "carrier.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "caterpillar.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "celestica.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cerebras.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "chipsandcheese.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ciena.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "cisco.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cloud.google.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cloudflare.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cogentco.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "cohere.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "coherent.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "colt.net": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "computeexpresslink.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "connect.geant.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "consoleconnect.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "coreweave.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cornell.edu": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "corning.com": {
-        "status": "partial",
-        "reason": "TimeoutError",
-        "requests": 2
-      },
-      "credosemi.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "crowncastle.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "crusoe.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "cummins.com": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "cyrusone.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "d-matrix.ai": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "darpa.mil": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "databricks.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "deepmind.google": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "deepspeed.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "dell.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "delloro.com": {
-        "status": "blocked",
-        "reason": "content HTTP 404",
-        "requests": 2
-      },
-      "deltaww.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "digitalocean.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "digitalrealty.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "dish.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "eaton.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "echostar.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "ecoc2026.org": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "eia.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "energy.gov": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "epoch.ai": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "epri.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "equinix.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "ercot.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ericsson.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "etched.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "ethernetalliance.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "everstream.net": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "exfo.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "f5.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "fcc.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "fiberlight.com": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "fireworks.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "firstnet.gov": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "flexential.com": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "fortinet.com": {
-        "status": "blocked",
-        "reason": "robots disallow",
-        "requests": 2
-      },
-      "fujikura.co.jp": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "furukawa.co.jp": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "gatech.edu": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "gcore.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "gevernova.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "github.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "google.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "groq.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "gsma.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "gtt.net": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "hai.stanford.edu": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hamamatsu.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "hitachienergy.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "hotchips.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "hotwirecommunications.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hpca-conf.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "hpe.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "huawei.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "huggingface.co": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "ibm.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      }
-    },
+    "attempts": {},
     "slots": [
-      "13:00",
-      "16:00"
+      "13:00"
     ],
-    "reserved": 342
+    "reserved": 171,
+    "lane_by_domain": {
+      "3gpp.org": "communication",
+      "abb.com": "ai-infrastructure",
+      "acacia-inc.com": "communication",
+      "accelink.com": "communication",
+      "acm.org": "shared",
+      "ai-ran.org": "communication",
+      "airia.com": "security",
+      "akamai.com": "security",
+      "aligneddc.com": "ai-infrastructure",
+      "amd.com": "ai-infrastructure",
+      "amplitechgroup.com": "communication",
+      "anl.gov": "ai-infrastructure",
+      "anritsu.com": "communication",
+      "anthropic.com": "ai-infrastructure",
+      "arcticwolf.com": "security",
+      "arelion.com": "communication",
+      "arista.com": "communication",
+      "arm.com": "ai-infrastructure",
+      "artificialanalysis.ai": "ai-infrastructure",
+      "arxiv.org": "shared",
+      "ashrae.org": "ai-infrastructure",
+      "asplos-conference.org": "shared",
+      "ast-science.com": "communication",
+      "asteralabs.com": "shared",
+      "atis.org": "communication",
+      "att.com": "communication",
+      "aureon.com": "communication",
+      "aviatrix.ai": "security",
+      "avicena.tech": "communication",
+      "aws.amazon.com": "shared",
+      "ayarlabs.com": "communication",
+      "azure.microsoft.com": "ai-infrastructure",
+      "bell.ca": "communication",
+      "berkeley.edu": "shared",
+      "broadcom.com": "shared",
+      "bt.com": "shared",
+      "cablelabs.com": "communication",
+      "cadence.com": "ai-infrastructure",
+      "camus.energy": "ai-infrastructure",
+      "canada.ca": "ai-infrastructure",
+      "carrier.com": "ai-infrastructure",
+      "caterpillar.com": "ai-infrastructure",
+      "celestica.com": "communication",
+      "cerebras.ai": "ai-infrastructure",
+      "chipsandcheese.com": "ai-infrastructure",
+      "ciena.com": "communication",
+      "cisco.com": "communication",
+      "cloud.google.com": "ai-infrastructure",
+      "cloudflare.com": "security",
+      "cogentco.com": "communication",
+      "cohere.com": "ai-infrastructure",
+      "coherent.com": "communication",
+      "colt.net": "communication",
+      "computeexpresslink.org": "ai-infrastructure",
+      "connect.geant.org": "communication",
+      "consoleconnect.com": "communication",
+      "coreweave.com": "ai-infrastructure",
+      "cornell.edu": "shared",
+      "corning.com": "communication",
+      "credosemi.com": "communication",
+      "crowncastle.com": "communication",
+      "crusoe.ai": "ai-infrastructure",
+      "cummins.com": "ai-infrastructure",
+      "cyrusone.com": "communication",
+      "d-matrix.ai": "ai-infrastructure",
+      "darpa.mil": "shared",
+      "databricks.com": "ai-infrastructure",
+      "deepmind.google": "security",
+      "deepspeed.ai": "ai-infrastructure",
+      "dell.com": "communication",
+      "delloro.com": "ai-infrastructure",
+      "deltaww.com": "ai-infrastructure",
+      "digitalocean.com": "ai-infrastructure",
+      "digitalrealty.com": "shared",
+      "dish.com": "communication",
+      "eaton.com": "ai-infrastructure",
+      "echostar.com": "communication",
+      "ecoc2026.org": "shared",
+      "eia.gov": "ai-infrastructure",
+      "energy.gov": "ai-infrastructure",
+      "epoch.ai": "ai-infrastructure",
+      "epri.com": "ai-infrastructure",
+      "equinix.com": "shared",
+      "ercot.com": "ai-infrastructure",
+      "ericsson.com": "communication",
+      "etched.com": "ai-infrastructure",
+      "ethernetalliance.org": "communication",
+      "everstream.net": "communication",
+      "exfo.com": "communication",
+      "f5.com": "security",
+      "fcc.gov": "communication",
+      "fiberlight.com": "communication",
+      "fireworks.ai": "ai-infrastructure",
+      "firstnet.gov": "communication",
+      "flexential.com": "ai-infrastructure",
+      "fortinet.com": "security",
+      "fujikura.co.jp": "communication",
+      "furukawa.co.jp": "communication",
+      "gatech.edu": "shared",
+      "gcore.com": "ai-infrastructure",
+      "gevernova.com": "ai-infrastructure",
+      "github.com": "shared",
+      "google.com": "communication",
+      "groq.com": "ai-infrastructure",
+      "gsma.com": "communication",
+      "gtt.net": "communication",
+      "hai.stanford.edu": "shared",
+      "hamamatsu.com": "communication",
+      "hitachienergy.com": "ai-infrastructure",
+      "hotchips.org": "shared",
+      "hotwirecommunications.com": "communication",
+      "hpca-conf.org": "shared",
+      "hpe.com": "communication",
+      "huawei.com": "communication",
+      "huggingface.co": "ai-infrastructure",
+      "ibm.com": "ai-infrastructure",
+      "iea.org": "ai-infrastructure",
+      "ieee.org": "communication",
+      "ietf.org": "communication",
+      "illinois.edu": "shared",
+      "imec-int.com": "communication",
+      "infinibandta.org": "communication",
+      "innolight.com": "communication",
+      "inrs.ca": "shared",
+      "intel.com": "shared",
+      "investors.ao-inc.com": "communication",
+      "ised-isde.canada.ca": "communication",
+      "isscc.org": "shared",
+      "juniper.net": "communication",
+      "keysight.com": "communication",
+      "lambda.ai": "ai-infrastructure",
+      "lbl.gov": "ai-infrastructure",
+      "lightcounting.com": "communication",
+      "lightelligence.ai": "communication",
+      "lightmatter.co": "communication",
+      "lightmatter.com": "communication",
+      "lightpathfiber.com": "communication",
+      "linaro.org": "ai-infrastructure",
+      "linuxfoundation.org": "communication",
+      "llm-d.ai": "shared",
+      "lmcache.ai": "ai-infrastructure",
+      "lumen.com": "communication",
+      "lumentum.com": "communication",
+      "lunainc.com": "communication",
+      "lynk.world": "communication",
+      "macom.com": "communication",
+      "marvell.com": "communication",
+      "mcgill.ca": "shared",
+      "mediatek.com": "communication",
+      "megaport.com": "communication",
+      "meta.com": "ai-infrastructure",
+      "microarch.org": "shared",
+      "micron.com": "ai-infrastructure",
+      "microsoft.com": "shared",
+      "mistral.ai": "ai-infrastructure",
+      "mit.edu": "shared",
+      "mitsubishielectric.com": "ai-infrastructure",
+      "mks.com": "communication",
+      "mlcommons.org": "ai-infrastructure",
+      "nebius.com": "ai-infrastructure",
+      "nec.com": "communication",
+      "nist.gov": "security",
+      "nokia.com": "communication",
+      "northeastern.edu": "shared",
+      "nrc.canada.ca": "shared",
+      "nrel.gov": "ai-infrastructure",
+      "nsa.gov": "security",
+      "nsf.gov": "shared",
+      "ntia.gov": "communication",
+      "nvidia.com": "shared",
+      "o-ran.org": "communication",
+      "ofcconference.org": "communication",
+      "oiforum.com": "communication",
+      "ookla.com": "communication",
+      "openai.com": "ai-infrastructure",
+      "opencompute.org": "shared",
+      "openlightphotonics.com": "communication",
+      "opennetworking.org": "communication",
+      "openrouter.ai": "ai-infrastructure",
+      "openvswitch.org": "communication",
+      "openxla.org": "ai-infrastructure",
+      "openzrplus.org": "communication",
+      "optica.org": "shared",
+      "oracle.com": "ai-infrastructure",
+      "ornl.gov": "ai-infrastructure",
+      "p4.org": "communication",
+      "packetfabric.com": "communication",
+      "paloaltonetworks.com": "security",
+      "patents.google.com": "communication",
+      "pjm.com": "ai-infrastructure",
+      "pnnl.gov": "ai-infrastructure",
+      "poet-technologies.com": "communication",
+      "princeton.edu": "shared",
+      "proofpoint.com": "security",
+      "prysmian.com": "communication",
+      "pytorch.org": "ai-infrastructure",
+      "qualcomm.com": "communication",
+      "rambus.com": "ai-infrastructure",
+      "ranovus.com": "communication",
+      "ray.io": "ai-infrastructure",
+      "riscv.org": "ai-infrastructure",
+      "rogers.com": "communication",
+      "rohde-schwarz.com": "communication",
+      "sambanova.ai": "ai-infrastructure",
+      "samsung.com": "communication",
+      "sandia.gov": "ai-infrastructure",
+      "santec.com": "communication",
+      "scaleway.com": "ai-infrastructure",
+      "schneider-electric.com": "ai-infrastructure",
+      "sec.gov": "shared",
+      "semianalysis.com": "ai-infrastructure",
+      "semtech.com": "communication",
+      "servethehome.com": "communication",
+      "siemens.com": "ai-infrastructure",
+      "sigcomm.org": "shared",
+      "sigops.org": "shared",
+      "sivers-semiconductors.com": "communication",
+      "slac.stanford.edu": "ai-infrastructure",
+      "snia.org": "communication",
+      "sonicfoundation.dev": "communication",
+      "spirent.com": "communication",
+      "srsran.com": "communication",
+      "stackinfra.com": "communication",
+      "stanford.edu": "shared",
+      "sumitomoelectric.com": "communication",
+      "supermicro.com": "communication",
+      "switch.com": "ai-infrastructure",
+      "synopsys.com": "ai-infrastructure",
+      "t-mobile.com": "communication",
+      "t3broadband.com": "communication",
+      "telegeography.com": "communication",
+      "telus.com": "communication",
+      "tenstorrent.com": "ai-infrastructure",
+      "terraflowenergy.com": "ai-infrastructure",
+      "thegreengrid.org": "ai-infrastructure",
+      "thorlabs.com": "communication",
+      "tierpoint.com": "ai-infrastructure",
+      "together.ai": "ai-infrastructure",
+      "top500.org": "ai-infrastructure",
+      "towersemi.com": "communication",
+      "trane.com": "ai-infrastructure",
+      "trendforce.com": "ai-infrastructure",
+      "triton-lang.org": "ai-infrastructure",
+      "ualinkconsortium.org": "communication",
+      "ubc.ca": "shared",
+      "ucsd.edu": "shared",
+      "ulaval.ca": "shared",
+      "ultraethernet.org": "communication",
+      "uottawa.ca": "shared",
+      "uptimeinstitute.com": "ai-infrastructure",
+      "usenix.org": "shared",
+      "uspto.gov": "shared",
+      "utoronto.ca": "shared",
+      "uwaterloo.ca": "shared",
+      "verizon.com": "communication",
+      "vertiv.com": "ai-infrastructure",
+      "viavisolutions.com": "communication",
+      "vistracorp.com": "ai-infrastructure",
+      "vllm.ai": "ai-infrastructure",
+      "vultr.com": "ai-infrastructure",
+      "windstreamwholesale.com": "communication",
+      "zayo.com": "communication"
+    }
   },
   "sources": {
     "3gpp.org": {
@@ -8680,5 +8358,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:54:28.833351Z"
+  "updated_at": "2026-12-30T18:29:53.947943Z"
 }
