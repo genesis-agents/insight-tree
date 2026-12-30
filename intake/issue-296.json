@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "issue": 296,
+  "base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-a90d9817edae6eaaad1e1eb3",
+      "event_key": "pytorch-index-select-backward-amd-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "org-240389f4b730bad4",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-2dd96597548fa88142766054",
+      "event_key": "bt-ciena-quantum-safe-510km-20261214",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "org-1db9e4de9eaff213",
+          "reason": "submitted entity hint not independently resolved from context"
+        },
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-bc0c70d58eaaf4d898fe71c9",
+      "event_key": "aviatrix-fabric-10-2-mlkem1024-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-c2da9254bbb6a1798e163c7c",
+      "event_key": "proofpoint-completes-varonis-acquisition-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-2ffd0169fd31880bc931f62a",
+      "event_key": "temporank-ocs-gpu-placement-20261201",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
