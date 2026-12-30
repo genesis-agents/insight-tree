@@ -4243,6 +4243,22 @@
           "source_url": "https://arxiv.org/abs/2612.02749"
         }
       ]
+    },
+    {
+      "id": "product-75c5884c9d3bd253",
+      "name": "AMD Instinct MI300X",
+      "type": "product",
+      "aliases": [
+        "AMD Instinct MI300X",
+        "MI300X"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "MI300X",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
     }
   ]
 }

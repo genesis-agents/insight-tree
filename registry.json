@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 277,
+    "canonical_entity_count": 278,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4246,6 +4246,22 @@
           "node_id": "e-2ffd0169fd31880bc931f62a",
           "mention": "光电路交换",
           "source_url": "https://arxiv.org/abs/2612.02749"
+        }
+      ]
+    },
+    {
+      "id": "product-75c5884c9d3bd253",
+      "name": "AMD Instinct MI300X",
+      "type": "product",
+      "aliases": [
+        "AMD Instinct MI300X",
+        "MI300X"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "MI300X",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
         }
       ]
     }
@@ -16414,6 +16430,15 @@
           "type": "organization",
           "matched_aliases": [
             "Meta"
+          ]
+        },
+        {
+          "id": "product-75c5884c9d3bd253",
+          "name": "AMD Instinct MI300X",
+          "type": "product",
+          "matched_aliases": [
+            "AMD Instinct MI300X",
+            "MI300X"
           ]
         },
         {
@@ -31326,7 +31351,7 @@
         "legacy_unreviewed": 23,
         "pending": 73,
         "closed": 67,
-        "entity_candidates": 55,
+        "entity_candidates": 54,
         "relation_candidates": 64,
         "trend_candidates": 4
       },
@@ -33322,23 +33347,7 @@
         {
           "id": "e-a90d9817edae6eaaad1e1eb3",
           "state": "pending",
-          "entities": [
-            {
-              "key": "mi300x",
-              "mention": "MI300X",
-              "verification": "原文基准硬件之一，峰值加速 119 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "AMD Instinct MI300X",
-                "type": "product",
-                "aliases": [
-                  "AMD Instinct MI300X",
-                  "MI300X"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "pytorch",
@@ -33354,9 +33363,9 @@
                 "source_locator": "Section: TL;DR 与 Performance benchmarks 节",
                 "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "project-e8795e623be803af",
-              "object_id": null
+              "object_id": "product-75c5884c9d3bd253"
             },
             {
               "subject": "meta",

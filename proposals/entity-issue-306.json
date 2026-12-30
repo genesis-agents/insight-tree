@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "issue": 306,
+  "base_sha": "e1ba460435bd0f1f67d5398941f7c54bf06f4192",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "name": "AMD Instinct MI300X",
+      "matched_ids": [],
+      "near_ids": [
+        "product-b44b0fdeea656059",
+        "product-d2dbd81e604d190c"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-75c5884c9d3bd253",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "AMD Instinct MI300X",
+        "type": "product",
+        "aliases": [
+          "AMD Instinct MI300X",
+          "MI300X"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a90d9817edae6eaaad1e1eb3",
+            "mention": "MI300X",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文基准硬件之一，峰值加速 119 倍，与 MI350X 分别报告，2026-12-29 打开原文核对。",
+        "distinct_from": {
+          "product-b44b0fdeea656059": "MI350 为既有实体，MI300X 是上一代 Instinct 型号，原文与 MI350X 并列为不同硬件。",
+          "product-d2dbd81e604d190c": "MI350X 为新一代型号，MI300X 为上一代，原文分别给出 119 倍与 100 倍峰值加速。"
+        }
+      }
+    ]
+  }
+}
