@@ -45330,6 +45330,28 @@
     ],
     "indicator_queue": [
       {
+        "id": "accelerator-shipments",
+        "name": "AI 加速器出货量",
+        "state": "未覆盖",
+        "cadence": "事件",
+        "last": null,
+        "age_days": null,
+        "reason": "还没有任何数值",
+        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
+        "watch": [
+          {
+            "name": "NVIDIA 投资者关系",
+            "url": "https://investor.nvidia.com/"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/edgar/search/"
+          }
+        ],
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新数值"
+      },
+      {
         "id": "ai-cluster-accelerators",
         "name": "单个 AI 集群或部署的加速器数量",
         "state": "未覆盖",
@@ -45352,7 +45374,7 @@
             "url": "https://www.aboutamazon.com/news"
           }
         ],
-        "last_checked": "2026-12-28",
+        "last_checked": "2026-12-29",
         "last_outcome": "无新数值"
       },
       {
@@ -45376,28 +45398,6 @@
           {
             "name": "AMD 新闻",
             "url": "https://www.amd.com/en/newsroom.html"
-          }
-        ],
-        "last_checked": "2026-12-28",
-        "last_outcome": "无新数值"
-      },
-      {
-        "id": "accelerator-shipments",
-        "name": "AI 加速器出货量",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "厂商主题演讲页、新闻稿、财报电话会官方纪要中的加速器出货/部署/订单数量原句；分析师估算只作线索。",
-        "watch": [
-          {
-            "name": "NVIDIA 投资者关系",
-            "url": "https://investor.nvidia.com/"
-          },
-          {
-            "name": "SEC EDGAR",
-            "url": "https://www.sec.gov/edgar/search/"
           }
         ],
         "last_checked": "2026-12-29",
@@ -45726,36 +45726,6 @@
     ],
     "expectation_queue": [
       {
-        "id": "prop:o-dci-mofn",
-        "kind": "命题检验",
-        "title": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
-        "node": "o-dci-mofn",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。 推翻：期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "gap:baseline-2026-12-23:clues:1",
-        "kind": "期望定位缺口",
-        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-26",
-        "last_outcome": "无新事实"
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:0",
-        "kind": "期望定位缺口",
-        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-26",
-        "last_outcome": "找到事实"
-      },
-      {
         "id": "prop:n-scaleup-eth",
         "kind": "命题检验",
         "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
@@ -45846,6 +45816,26 @@
         "last_outcome": "找到事实"
       },
       {
+        "id": "gap:baseline-2026-12-23:clues:1",
+        "kind": "期望定位缺口",
+        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-29",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:0",
+        "kind": "期望定位缺口",
+        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
+      },
+      {
         "id": "prop:o-dci-100t",
         "kind": "命题检验",
         "title": "新建 AI DCI 线路以 C+L 与 1.2T 单波为基线",
@@ -45872,6 +45862,16 @@
         "node": "o-dci-longhaul",
         "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2028-12-31）",
         "look_for": "成立：到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。 推翻：新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
+        "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:o-dci-mofn",
+        "kind": "命题检验",
+        "title": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
+        "node": "o-dci-mofn",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。 推翻：期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
         "last_checked": "2026-12-29",
         "last_outcome": "无新事实"
       }
