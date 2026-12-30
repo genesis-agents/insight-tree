@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-30",
+ "scan_base_sha": "f340d4e72eb14f1416595613820dc11fe910bfeb",
+ "base_sha": "666e5012768a33ec81088148c7f39b5bbb55e687",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "wireless",
+   "window_days": 30,
+   "from": "2026-11-30",
+   "to": "2026-12-30",
+   "query": "AI-RAN GPU sharing private 5G December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.47152"
+   ],
+   "candidate_ids": [
+    "arise"
+   ],
+   "notes": "开放路查 AI-RAN GPU 共享，早报 ARISE 打开原文核实入库。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "wireless",
+   "window_days": 90,
+   "from": "2026-10-01",
+   "to": "2026-12-30",
+   "query": "Ericsson Nokia AI RAN deployment December 2026 site:ericsson.com OR site:nokia.com",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "ericsson-60k"
+   ],
+   "notes": "产业路 wireless 组，Ericsson 6 万站已在树中记 duplicate。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-30",
+   "to": "2026-12-30",
+   "query": "arXiv KV cache reuse speculative decoding December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.47059",
+    "https://arxiv.org/abs/2612.46785",
+    "https://arxiv.org/abs/2612.47041"
+   ],
+   "candidate_ids": [
+    "bifocal",
+    "redknot",
+    "zerolattice"
+   ],
+   "notes": "科研路查 KV 状态复用，早报三条打开原文核实入库。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "network",
+   "window_days": 365,
+   "from": "2025-12-30",
+   "to": "2026-12-30",
+   "query": "UALink ethernet scale-up switch volume production December 2026",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "ualink-scan"
+   ],
+   "notes": "历史路 network 365 日，查专用 UALink 交换量产，无一手量产公告，记 held。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "network",
+   "window_days": 90,
+   "from": "2026-10-01",
+   "to": "2026-12-30",
+   "query": "cybersecurity networking acquisition completed December 2026",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "proofpoint-varonis"
+   ],
+   "notes": "市场路 90 日，Proofpoint 收购 Varonis 已在树中记 duplicate。"
+  },
+  {
+   "id": "q6",
+   "lane": "open",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-30",
+   "to": "2026-12-30",
+   "query": "Trojan Workers decentralized LLM inference December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.47153",
+    "https://arxiv.org/abs/2612.47105",
+    "https://arxiv.org/abs/2612.47147",
+    "https://arxiv.org/abs/2612.44245"
+   ],
+   "candidate_ids": [
+    "trojan",
+    "digest-rejected"
+   ],
+   "notes": "开放路兼早报分类：Trojan Workers 入库，模型/智能体 3 条不入。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "arise",
+   "title": "ARISE AI-RAN GPU 共享",
+   "source_url": "https://arxiv.org/abs/2612.47152",
+   "event_date": "2026-12-29",
+   "event_key": "arise-ai-ran-gpu-sharing-20261229",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-479d73e703b9091a41da3823",
+   "upload_issue": 314,
+   "merge_pr": 315
+  },
+  {
+   "id": "zerolattice",
+   "title": "ZeroLattice 单卡 95.2B 推理",
+   "source_url": "https://arxiv.org/abs/2612.47041",
+   "event_date": "2026-12-29",
+   "event_key": "zerolattice-95b-rtx5090-20261229",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-f78c7784cc5d8bcff6ffb950",
+   "upload_issue": 316,
+   "merge_pr": 317
+  },
+  {
+   "id": "bifocal",
+   "title": "BIFOCAL 远端 KV 草稿",
+   "source_url": "https://arxiv.org/abs/2612.47059",
+   "event_date": "2026-12-29",
+   "event_key": "bifocal-kv-drafting-20261229",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-8fa23614d18ed76e48b6b7e0",
+   "upload_issue": 314,
+   "merge_pr": 315
+  },
+  {
+   "id": "redknot",
+   "title": "REDKNOT-MLA 跨前缀复用",
+   "source_url": "https://arxiv.org/abs/2612.46785",
+   "event_date": "2026-12-29",
+   "event_key": "redknot-mla-cross-prefix-20261229",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-44805219d7be23ed2ea9c046",
+   "upload_issue": 314,
+   "merge_pr": 315
+  },
+  {
+   "id": "trojan",
+   "title": "Trojan Workers 分布式推理",
+   "source_url": "https://arxiv.org/abs/2612.47153",
+   "event_date": "2026-12-29",
+   "event_key": "trojan-workers-decentralized-inference-20261229",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-e5e4051f4cf8cb7d940ca194",
+   "upload_issue": 311,
+   "merge_pr": 312
+  },
+  {
+   "id": "ericsson-60k",
+   "title": "Ericsson AI RAN 6 万站",
+   "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+   "event_date": "2026-12-11",
+   "event_key": "ericsson-ai-ran-live-60000-sites-20261211",
+   "disposition": "duplicate",
+   "reason": "已在树中，产业路命中不重复提交。",
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "proofpoint-varonis",
+   "title": "Proofpoint 完成收购 Varonis",
+   "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+   "event_date": "2026-12-28",
+   "event_key": "proofpoint-completes-varonis-acquisition-20261228",
+   "disposition": "duplicate",
+   "reason": "已在树中，市场路命中不重复提交。",
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "ualink-scan",
+   "title": "UALink 专用交换量产核查",
+   "source_url": "https://www.simpletechtrend.com/en/post/ualink-memory-semantics-ualoe-primer-en",
+   "event_date": "",
+   "event_key": "",
+   "disposition": "held",
+   "reason": "仅二手分析，无厂商一手量产出货公告。",
+   "gap_issue": null,
+   "next_check": "下一班查 Astera/Marvell 官方公告专用 UALink 交换量产与客户。"
+  },
+  {
+   "id": "digest-rejected",
+   "title": "早报模型/智能体条目 3 条",
+   "source_url": "https://arxiv.org/abs/2612.47105",
+   "event_date": "2026-12-29",
+   "event_key": "",
+   "disposition": "rejected",
+   "reason": "EchoCUA、PixelWorld、权重编辑为模型/智能体条目，不入树。",
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者页，无加速器出货新数值。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA Newsroom，最新 2026-12-14，无单集群加速器数量新数值。"
+  },
+  {
+   "indicator": "ai-compute-commitment-gw",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://openai.com/news/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 OpenAI News，最新 2026-12-23，无算力承诺 GW 新数值。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "prop:n-scaleup-eth",
+   "outcome": "无新事实",
+   "opened_urls": [],
+   "candidate_ids": [
+    "ualink-scan"
+   ],
+   "note": "检索未见专用 UALink 交换量产出货一手公告，Marvell 转 Ethernet 为二手转述。"
+  },
+  {
+   "item": "prop:o-cpo-volume",
+   "outcome": "无新事实",
+   "opened_urls": [],
+   "candidate_ids": [],
+   "note": "检索 CPO/NPO 量产，仅需求预期与二手报道，无厂商量产出货点名客户一手公告。"
+  },
+  {
+   "item": "prop:w-ai-ran-cpu",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.47152"
+   ],
+   "candidate_ids": [
+    "arise",
+    "ericsson-60k"
+   ],
+   "note": "Ericsson CPU/硅原生 AI RAN 6 万站已在树中；ARISE 为 GPU 型原型，未达 100 站商用。"
+  }
+ ],
+ "limitations": "早间班五路齐（open 2、industry 1、science 1、historical network 365 日、market 90 日），搜索 7 次、打开原文 8 页。早报 8 条中 5 条入库、3 条模型/智能体不入。证据经 Issue #311/#314/#316 三批合入（held 修正后新 Issue 重提，同 Issue 重触发回执修改致 quality 失败已关闭 PR #313），实体 Issue #318，关系 PR #320。无新信源域名。"
+}
