@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "deploy-autonomous-signal-review-20261230",
+    "branch": "maintenance/autonomous-signal-review-20261230",
+    "base_sha": "d4aec1cebcdcb1afe4fb67f796ae66198964d79f",
+    "acquired_at": "2026-12-30T22:43:09.415004+00:00"
+  },
   "last_release": {
     "owner": "deploy-converted-security-trial-20261230",
     "branch": "maintenance/converted-security-trial-20261230",
