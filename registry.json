@@ -23191,6 +23191,151 @@
       "entity_issues": []
     },
     {
+      "parent": "ai-operator-compiler",
+      "checked_date": "2026-12-30",
+      "event_key": "zerolattice-95b-rtx5090-20261229",
+      "source_type": "预印本论文（arXiv）",
+      "summary": "ZeroLattice 独立 C++20/CUDA 引擎以混合精度压缩、2-bit 稀疏 KV 与 NVMe 分层把 95.2B 模型整体留在 32GB 显存内，零权重主机卸载，2M token 上下文驻留。",
+      "title": "ZeroLattice 在单张 32GB RTX 5090 上运行 95.2B 模型：2M 上下文、解码 320–333 token/s",
+      "event_date": "2026-12-29",
+      "source_url": "https://arxiv.org/abs/2612.47041",
+      "source_key": "url:https://arxiv.org/abs/2612.47041",
+      "id": "e-f78c7784cc5d8bcff6ffb950",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ZeroLattice",
+        "RTX 5090",
+        "KV Cache",
+        "长上下文推理",
+        "NVIDIA GeForce RTX 5090"
+      ],
+      "related": [],
+      "entities": [
+        "org-nvidia",
+        "product-61f052e1a60214dd",
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "解码速度",
+          "value": "320–333 token/s",
+          "context": "单张 32GB RTX 5090、420W 锁定、原厂频率，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "zerolattice",
+            "mention": "ZeroLattice",
+            "verification": "原文称 ZeroLattice 为独立 C++20 与 CUDA 推理引擎。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "ZeroLattice",
+              "type": "project",
+              "aliases": [
+                "ZeroLattice"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "rtx5090",
+            "mention": "NVIDIA GeForce RTX 5090",
+            "verification": "原文称整模型留在 32GB RTX 5090 显存内，规范名称为 NVIDIA GeForce RTX 5090。",
+            "canonical_id": "product-61f052e1a60214dd"
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文称采用 2-bit 稀疏 KV 压缩并以 NVMe 分层支撑。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "原文标题与摘要给出解码速度 320-333 token/s，解码为生成阶段。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-decode"
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "原文硬件为 NVIDIA GeForce RTX 5090，NVIDIA 为该显卡厂商，身份已按原文核对。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "zerolattice",
+            "predicate": "runs_on",
+            "object": "rtx5090",
+            "statement": "ZeroLattice 引擎在单张 32GB RTX 5090 上运行 95.2B 模型并实测解码速度。",
+            "boundary": "限原文单卡、420W 锁定与该模型配置。",
+            "verification": "原文摘要明确给出单张 32GB RTX 5090 硬件、显存占用与实测解码速度，运行平台无歧义。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "experiment",
+              "source_locator": "Abstract 全文",
+              "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 316,
+        "base_sha": "56ae2e65bf2b3218b1fbcf15224572ac6d95ec81"
+      },
+      "path": "nodes/e-f78c7784cc5d8bcff6ffb950.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "product-61f052e1a60214dd",
+          "name": "NVIDIA GeForce RTX 5090",
+          "type": "product",
+          "matched_aliases": [
+            "NVIDIA GeForce RTX 5090",
+            "RTX 5090"
+          ]
+        },
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-22",
       "parent": "n-intel",
       "source_type": "厂商官方技术博客",
@@ -32081,10 +32226,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
+        "pending": 74,
         "closed": 71,
-        "entity_candidates": 58,
-        "relation_candidates": 61,
+        "entity_candidates": 59,
+        "relation_candidates": 62,
         "trend_candidates": 4
       },
       "items": [
@@ -35133,6 +35278,48 @@
           "no_relation_reason": "论文为单一系统提出与自评对照，未表达与另一规范实体之间可独立锚定的方向性关系；评审工具仅为评估手段。"
         },
         {
+          "id": "e-f78c7784cc5d8bcff6ffb950",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "zerolattice",
+              "mention": "ZeroLattice",
+              "verification": "原文称 ZeroLattice 为独立 C++20 与 CUDA 推理引擎。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "ZeroLattice",
+                "type": "project",
+                "aliases": [
+                  "ZeroLattice"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "zerolattice",
+              "predicate": "runs_on",
+              "object": "rtx5090",
+              "statement": "ZeroLattice 引擎在单张 32GB RTX 5090 上运行 95.2B 模型并实测解码速度。",
+              "boundary": "限原文单卡、420W 锁定与该模型配置。",
+              "verification": "原文摘要明确给出单张 32GB RTX 5090 硬件、显存占用与实测解码速度，运行平台无歧义。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "experiment",
+                "source_locator": "Abstract 全文",
+                "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "product-61f052e1a60214dd"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-f8a23a4c24b2069a2e5bdda8",
           "state": "legacy_unreviewed",
           "entities": [],
@@ -35417,7 +35604,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 167,
+      "verified_evidence": 168,
       "evidence_with_relations": 68,
       "entities_with_relations": 135,
       "trends_with_related_evidence_pending_review": 35,
@@ -38108,6 +38295,18 @@
           "source_type": "公司新闻稿（Business Wire 分发）",
           "checked_date": "2026-12-26",
           "parent": "n-kvdn"
+        },
+        {
+          "id": "evt-5866550493683d4921a8f058ce5dd7fe",
+          "event_key": "zerolattice-95b-rtx5090-20261229",
+          "evidence_id": "e-f78c7784cc5d8bcff6ffb950",
+          "title": "ZeroLattice 在单张 32GB RTX 5090 上运行 95.2B 模型：2M 上下文、解码 320–333 token/s",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.47041",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-586f1614149a1157e936013553a5b3a4",
@@ -42226,6 +42425,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-a2596b1c5642065669e785122c27ef1d",
+          "kind": "semantic_enrichment",
+          "target_id": "e-f78c7784cc5d8bcff6ffb950",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -43236,15 +43443,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 167,
+        "events": 168,
         "active_assertion_anchors": 105,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 95,
-        "tasks": 151,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "393084cd5a37e778cc45e578e0b4c9d144239177d59bbf2db29bca7c8c71f210"
+      "snapshot": "89cc6a128cb984508f2ff624e7ac71918925c337e73b3f024b6ca6a932f3695c"
     }
   },
   "trends": {
@@ -43752,7 +43959,7 @@
         "kind": "node",
         "id": "ai-operator-compiler",
         "title": "AI 推理算子与编译优化",
-        "signals": 14,
+        "signals": 15,
         "publishers": 4,
         "organizations": [
           "org-240389f4b730bad4",
@@ -43765,7 +43972,7 @@
           0,
           0,
           0,
-          14
+          15
         ],
         "evidence_ids": [
           "e-21547162b31307a3991e1f4c",
@@ -43781,7 +43988,8 @@
           "e-343aa5d0d7e98e8c64c0837a",
           "e-783ae33a25c4813369710336",
           "e-c4b638a9f3dc90e28b7e6281",
-          "e-a90d9817edae6eaaad1e1eb3"
+          "e-a90d9817edae6eaaad1e1eb3",
+          "e-f78c7784cc5d8bcff6ffb950"
         ],
         "covered_by": [],
         "state": "待命题化",
