@@ -28179,6 +28179,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-0797f582ce5644e42159368c",
+        "subject": "project-0f0e0abe65d7c0b7",
+        "predicate": "uses",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-8fa23614d18ed76e48b6b7e0"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "BIFOCAL 直接读取目标模型 KV Cache 的远端状态做长上下文投机解码草稿。",
+        "boundary": "限论文 MLA/GQA 目标模型实验配置。",
+        "verification": "arXiv 原文摘要明确近端 O(1) 环加远端目标 KV 读取机制，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-8fa23614d18ed76e48b6b7e0": "Abstract 全文"
+          },
+          "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用。"
+        },
+        "sources": [
+          {
+            "id": "e-8fa23614d18ed76e48b6b7e0",
+            "source_url": "https://arxiv.org/abs/2612.47059",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-0a8bc54862587c80df14e3c6",
         "subject": "project-2c5bb507fcd72e2d",
         "predicate": "transfers",
@@ -28553,6 +28584,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-1a3eb21c495ed107de4f64a7",
+        "subject": "project-a0f3c3ee1cd28c45",
+        "predicate": "runs_on",
+        "object": "product-82f120268711dc99",
+        "evidence_ids": [
+          "e-44805219d7be23ed2ea9c046"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "REDKNOT-MLA 运行时部署在 8 张昇腾 950DT NPU 集群上运行。",
+        "boundary": "限原文所述该集群部署，非其他硬件。",
+        "verification": "arXiv 原文摘要明确 deployed on 8x Ascend 950DT clusters，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-44805219d7be23ed2ea9c046": "Abstract 全文"
+          },
+          "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-44805219d7be23ed2ea9c046",
+            "source_url": "https://arxiv.org/abs/2612.46785",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-1dcf6e471c71e6b5dcb5558c",
@@ -30633,6 +30695,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-a831b74955e8c8afb8359504",
+        "subject": "project-f473c8b5d87d636a",
+        "predicate": "runs_on",
+        "object": "product-61f052e1a60214dd",
+        "evidence_ids": [
+          "e-f78c7784cc5d8bcff6ffb950"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "ZeroLattice 引擎在单张 32GB RTX 5090 上运行 95.2B 模型并实测解码速度。",
+        "boundary": "限原文单卡、420W 锁定与该模型配置。",
+        "verification": "arXiv 原文摘要明确单张 RTX 5090 硬件与实测速度，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "compute_platform",
+          "mode": "experiment",
+          "source_locator": {
+            "e-f78c7784cc5d8bcff6ffb950": "Abstract 全文"
+          },
+          "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-f78c7784cc5d8bcff6ffb950",
+            "source_url": "https://arxiv.org/abs/2612.47041",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-a832b1357d21b161f8b96f3c",
         "subject": "tech-cpo",
         "predicate": "uses",
@@ -30854,6 +30947,37 @@
             "id": "e-d5e8d0f5f53af1dfb8102226",
             "source_url": "https://arxiv.org/abs/2612.35240",
             "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-c296be4241a12c0dc48794a1",
+        "subject": "project-877d41bc540c57e0",
+        "predicate": "uses",
+        "object": "tech-airan",
+        "evidence_ids": [
+          "e-479d73e703b9091a41da3823"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "ARISE 在 AI-RAN 场景中实现 GPU 基础设施共享与弹性编排。",
+        "boundary": "限论文私有 5G 测试床原型与仿真，非商用部署。",
+        "verification": "arXiv 原文摘要明确 ARISE 是面向 AI-RAN 的全栈资源管理框架，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-479d73e703b9091a41da3823": "Abstract 全文"
+          },
+          "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
+        },
+        "sources": [
+          {
+            "id": "e-479d73e703b9091a41da3823",
+            "source_url": "https://arxiv.org/abs/2612.47152",
+            "event_date": "2026-12-29"
           }
         ],
         "semantic_contract": "structured"
@@ -31654,6 +31778,17 @@
           "r-7e59db5b56a4a041adca7d01",
           "r-4152637094f8161a3eba8d11"
         ]
+      },
+      {
+        "path": "ontology/relations/2026-12-30-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-30",
+        "relation_ids": [
+          "r-c296be4241a12c0dc48794a1",
+          "r-a831b74955e8c8afb8359504",
+          "r-0797f582ce5644e42159368c",
+          "r-1a3eb21c495ed107de4f64a7"
+        ]
       }
     ],
     "precision_confirmations": [
@@ -32342,10 +32477,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
-        "closed": 72,
+        "pending": 69,
+        "closed": 76,
         "entity_candidates": 54,
-        "relation_candidates": 62,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -33189,28 +33324,9 @@
         },
         {
           "id": "e-44805219d7be23ed2ea9c046",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "redknot",
-              "predicate": "runs_on",
-              "object": "ascend",
-              "statement": "REDKNOT-MLA 运行时部署在 8 张昇腾 950DT NPU 集群上运行。",
-              "boundary": "限原文所述该集群部署，非其他硬件。",
-              "verification": "原文摘要明确 deployed on 8x Huawei Ascend 950DT NPU clusters。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "documented_operation",
-                "source_locator": "Abstract 全文",
-                "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-a0f3c3ee1cd28c45",
-              "object_id": "product-82f120268711dc99"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -33255,28 +33371,9 @@
         },
         {
           "id": "e-479d73e703b9091a41da3823",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "arise",
-              "predicate": "uses",
-              "object": "airan",
-              "statement": "ARISE 在 AI-RAN 场景中实现 GPU 基础设施共享与弹性编排。",
-              "boundary": "限论文私有 5G 测试床原型与仿真，非商用部署。",
-              "verification": "原文摘要明确 ARISE 是面向 AI-RAN 的全栈资源管理框架并给出实验。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Abstract 全文",
-                "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
-              },
-              "state": "ready",
-              "subject_id": "project-877d41bc540c57e0",
-              "object_id": "tech-airan"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34033,28 +34130,9 @@
         },
         {
           "id": "e-8fa23614d18ed76e48b6b7e0",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "bifocal",
-              "predicate": "uses",
-              "object": "kvcache",
-              "statement": "BIFOCAL 直接读取目标模型 KV Cache 的远端状态做长上下文投机解码草稿。",
-              "boundary": "限论文 MLA/GQA 目标模型实验配置。",
-              "verification": "原文摘要明确近端 O(1) 环加远端目标 KV 读取机制。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "information_state",
-                "mode": "experiment",
-                "source_locator": "Abstract 全文",
-                "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用而非运行平台。"
-              },
-              "state": "ready",
-              "subject_id": "project-0f0e0abe65d7c0b7",
-              "object_id": "tech-kv-cache"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -35335,28 +35413,9 @@
         },
         {
           "id": "e-f78c7784cc5d8bcff6ffb950",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "zerolattice",
-              "predicate": "runs_on",
-              "object": "rtx5090",
-              "statement": "ZeroLattice 引擎在单张 32GB RTX 5090 上运行 95.2B 模型并实测解码速度。",
-              "boundary": "限原文单卡、420W 锁定与该模型配置。",
-              "verification": "原文摘要明确给出单张 32GB RTX 5090 硬件、显存占用与实测解码速度，运行平台无歧义。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "compute_platform",
-                "mode": "experiment",
-                "source_locator": "Abstract 全文",
-                "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-f473c8b5d87d636a",
-              "object_id": "product-61f052e1a60214dd"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -35645,8 +35704,8 @@
     },
     "health": {
       "verified_evidence": 168,
-      "evidence_with_relations": 68,
-      "entities_with_relations": 135,
+      "evidence_with_relations": 72,
+      "entities_with_relations": 140,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -40215,6 +40274,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-369891b67aedc83f933ebfac091e4236",
+          "relation_id": "r-a831b74955e8c8afb8359504",
+          "event_id": "evt-5866550493683d4921a8f058ce5dd7fe",
+          "evidence_id": "e-f78c7784cc5d8bcff6ffb950",
+          "subject": "project-f473c8b5d87d636a",
+          "predicate": "runs_on",
+          "object": "product-61f052e1a60214dd",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract 全文",
+          "source_url": "https://arxiv.org/abs/2612.47041",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-3e4fb18ff04d88f734225a561db80377",
           "relation_id": "r-229bda9e930cb17f174a38d2",
           "event_id": "evt-e09951b3d1f6f160d4a5347a2f0342b9",
@@ -40655,6 +40734,26 @@
           "replacement_relation_id": "r-d2e20f1011977ff9117a23c3"
         },
         {
+          "id": "ast-7898306018c00c5869b0e8a49524f0da",
+          "relation_id": "r-1a3eb21c495ed107de4f64a7",
+          "event_id": "evt-0b60840c7ccef8a3559bc57bf297cc17",
+          "evidence_id": "e-44805219d7be23ed2ea9c046",
+          "subject": "project-a0f3c3ee1cd28c45",
+          "predicate": "runs_on",
+          "object": "product-82f120268711dc99",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Abstract 全文",
+          "source_url": "https://arxiv.org/abs/2612.46785",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-7ab55417c3f8c5f4879fd8e17ce327d6",
           "relation_id": "r-14a9ce9826c6dba55111b019",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -40750,6 +40849,26 @@
           "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-7da86629f6084b4e8ecb70bd33e2b341",
+          "relation_id": "r-0797f582ce5644e42159368c",
+          "event_id": "evt-7806d47ef6b36995e4c90a6918308ff0",
+          "evidence_id": "e-8fa23614d18ed76e48b6b7e0",
+          "subject": "project-0f0e0abe65d7c0b7",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract 全文",
+          "source_url": "https://arxiv.org/abs/2612.47059",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -41815,6 +41934,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-ea3618ee7ce168ba227fb5161d479485",
+          "relation_id": "r-c296be4241a12c0dc48794a1",
+          "event_id": "evt-eb527e8f23afc052a699c26479abc8a0",
+          "evidence_id": "e-479d73e703b9091a41da3823",
+          "subject": "project-877d41bc540c57e0",
+          "predicate": "uses",
+          "object": "tech-airan",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract 全文",
+          "source_url": "https://arxiv.org/abs/2612.47152",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-ec76af37c4a3083273b7cab1ba3ba3a6",
           "relation_id": "r-30d18d50017adf2d44230b3b",
           "event_id": "evt-81be6fd209e865dd6ffc2e3c3e2c6d8d",
@@ -42209,14 +42348,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-1c28006ca9bcf693042d0a19319eb4d8",
-          "kind": "semantic_enrichment",
-          "target_id": "e-8fa23614d18ed76e48b6b7e0",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -42292,14 +42423,6 @@
           "id": "task-445902be8d8660cee0b1bf33bb291cbe",
           "kind": "semantic_enrichment",
           "target_id": "e-c2eabddef42b1a401de8bc44",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-4a232fd25f89bcba8d245d97ab2db7aa",
-          "kind": "semantic_enrichment",
-          "target_id": "e-44805219d7be23ed2ea9c046",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -42465,14 +42588,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a2596b1c5642065669e785122c27ef1d",
-          "kind": "semantic_enrichment",
-          "target_id": "e-f78c7784cc5d8bcff6ffb950",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -42572,14 +42687,6 @@
           "id": "task-cf36b36694e3f856737dc313e2a8a02a",
           "kind": "semantic_enrichment",
           "target_id": "e-5de8a6bf156e00477e08eb74",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-d33fc1f9c824bca79c893e63d884f354",
-          "kind": "semantic_enrichment",
-          "target_id": "e-479d73e703b9091a41da3823",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -43476,14 +43583,14 @@
       "feedback": [],
       "metrics": {
         "events": 168,
-        "active_assertion_anchors": 105,
+        "active_assertion_anchors": 109,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 95,
-        "tasks": 151,
+        "structured_active_anchors": 99,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "4356b39564403a9c72b9af5efb104b4b94be23bb0a88e7fe65a602cdb6ba44e9"
+      "snapshot": "c9f859ce27d15b1ab4c913e8ad60f4c1641100ae5fe043b5aaef26906eb32c03"
     }
   },
   "trends": {

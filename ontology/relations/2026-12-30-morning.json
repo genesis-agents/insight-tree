@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "9335df6de60ea72580edb5e038dec6ff374c042a",
+ "records": [
+  {
+   "id": "r-c296be4241a12c0dc48794a1",
+   "subject": "project-877d41bc540c57e0",
+   "predicate": "uses",
+   "object": "tech-airan",
+   "evidence_ids": [
+    "e-479d73e703b9091a41da3823"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "ARISE 在 AI-RAN 场景中实现 GPU 基础设施共享与弹性编排。",
+   "boundary": "限论文私有 5G 测试床原型与仿真，非商用部署。",
+   "verification": "arXiv 原文摘要明确 ARISE 是面向 AI-RAN 的全栈资源管理框架，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-479d73e703b9091a41da3823": "Abstract 全文"
+    },
+    "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
+   }
+  },
+  {
+   "id": "r-a831b74955e8c8afb8359504",
+   "subject": "project-f473c8b5d87d636a",
+   "predicate": "runs_on",
+   "object": "product-61f052e1a60214dd",
+   "evidence_ids": [
+    "e-f78c7784cc5d8bcff6ffb950"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "ZeroLattice 引擎在单张 32GB RTX 5090 上运行 95.2B 模型并实测解码速度。",
+   "boundary": "限原文单卡、420W 锁定与该模型配置。",
+   "verification": "arXiv 原文摘要明确单张 RTX 5090 硬件与实测速度，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "experiment",
+    "source_locator": {
+     "e-f78c7784cc5d8bcff6ffb950": "Abstract 全文"
+    },
+    "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
+   }
+  },
+  {
+   "id": "r-0797f582ce5644e42159368c",
+   "subject": "project-0f0e0abe65d7c0b7",
+   "predicate": "uses",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-8fa23614d18ed76e48b6b7e0"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "BIFOCAL 直接读取目标模型 KV Cache 的远端状态做长上下文投机解码草稿。",
+   "boundary": "限论文 MLA/GQA 目标模型实验配置。",
+   "verification": "arXiv 原文摘要明确近端 O(1) 环加远端目标 KV 读取机制，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "information_state",
+    "mode": "experiment",
+    "source_locator": {
+     "e-8fa23614d18ed76e48b6b7e0": "Abstract 全文"
+    },
+    "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用。"
+   }
+  },
+  {
+   "id": "r-1a3eb21c495ed107de4f64a7",
+   "subject": "project-a0f3c3ee1cd28c45",
+   "predicate": "runs_on",
+   "object": "product-82f120268711dc99",
+   "evidence_ids": [
+    "e-44805219d7be23ed2ea9c046"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "REDKNOT-MLA 运行时部署在 8 张昇腾 950DT NPU 集群上运行。",
+   "boundary": "限原文所述该集群部署，非其他硬件。",
+   "verification": "arXiv 原文摘要明确 deployed on 8x Ascend 950DT clusters，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-44805219d7be23ed2ea9c046": "Abstract 全文"
+    },
+    "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
+   }
+  }
+ ]
+}
