@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 57,
+    "requests": 68,
     "cap": 171,
-    "cursor": "arista.com"
+    "cursor": "nist.gov"
   },
   "day": {
     "date": "2026-12-30",
@@ -508,6 +508,35 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ast-science.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "nist.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1573,7 +1602,8 @@
         "f48c8eacbe1b3bfa31e020dc9eefb732638f9395691a3ab1ecba37c265e4fac0",
         "bc2e528506a39efdaf574f09c300188c672006e136108953b233f7c084634e6b",
         "e19f1c5fff7366566cd1f24926d666b61103cfe105b8d851f2632ccbc8d709ae"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "asteralabs.com": {
       "preferred_url": "https://www.asteralabs.com/",
@@ -1936,7 +1966,7 @@
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "9a6b2bec8a3d748b73c9c954b379c4fac35c872a6dd71552d1d53b51c4e998f7",
+      "digest": "519bd985f7e0d56ce6fed6d83de427cab62b75af4adcd6798e8c17097c1168d2",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2020,7 +2050,8 @@
         "b23d3748d5c73e0ccdadc08a3265782fb6ddfe3ecca538ddf66de89ad6e79f1e",
         "54ddf266992b88c9709c86f29a2a835b8007f0a6ab8940a68a4088a9030fa425",
         "b23fa809890e113a03613dec21074fa47cc190edf7416d606837a1e435087b14"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "bell.ca": {
       "route_url": "https://www.bell.ca/",
@@ -5093,7 +5124,9 @@
       ]
     },
     "flexential.com": {},
-    "fortinet.com": {},
+    "fortinet.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "fujikura.co.jp": {},
     "furukawa.co.jp": {},
     "gatech.edu": {
@@ -7441,9 +7474,9 @@
       "route_url": "https://www.nist.gov/",
       "preferred_url": "https://www.nist.gov/",
       "route_kind": "page",
-      "digest": "13012b8979a0cdd3fc803efbc86c66f2865660aaf16eafe68966969b156eb5f1",
+      "digest": "f39e26605988178a0d84fbfd7a06d2c26a15a95e52d67dd8924ab343bfd3c061",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 09:52:25 GMT",
+      "modified": "Wed, 30 Dec 2026 10:01:31 GMT",
       "seen": [
         "cdae5a7c96a4835befb5947850992eca951089681b00e187d87cdb27bb9b97d7",
         "3b963706b39fdbcc1a594051b862feae2692a22ad7d2711970cbec2d68f6ecd6",
@@ -7525,7 +7558,8 @@
         "8b7d61aba20bbe459604c3d3c6ed913abf70e8173a9f4927c9aa0b8efae789dd",
         "b6633a49c5f2bf9c50b74b8b0eeb83fc114cb3775756ae9222606b81de70e1b7",
         "48af4181ac1ee7d02789f4c797d1476a2ba6a3d0231304addfe32be5058d3d45"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "nokia.com": {
       "route_url": "https://www.nokia.com/",
@@ -8616,6 +8650,23 @@
         "fc139db3803612807ed4ffa848eb90031763f290dd9e46ccaf4565553cd648e8"
       ],
       "last_attempt_day": "2026-12-30"
+    },
+    "bt.com": {
+      "route_url": "https://www.bt.com/",
+      "preferred_url": "https://www.bt.com/",
+      "route_kind": "page",
+      "digest": "49b2b6916627b78a3e40203be1bf0fe17dd06eb3ebaa46b641d9c0311bfc99c7",
+      "etag": "\"umy38yarmf4t8e:dtagent10351261123132658Y+DK\"",
+      "modified": null,
+      "seen": [
+        "175c01a4766fbbf70b76410e765a1282a9c19fab506acf75eae674e075758553",
+        "b099afc6e4400f242309b1459d0b5914938444222b3c52396e2c1de01a9d146e",
+        "59766d632d16bbd977b4068670c0486c57395b2d2884c680a1507dde237a74d3",
+        "6887dc250b7045305fae6ace494a488ec2e5938f3fa91a74f116f7b9e8a3dd70",
+        "325daf878f7ceb19e05cd5c8643504b6fbaaaedd91198bbb29c29bafbe8f42fc",
+        "a084917edeb77b3241e7baa0e38f30bfc486310173c26ce897a2a84cff80b09b"
+      ],
+      "last_attempt_day": "2026-12-30"
     }
   },
   "rounds": [
@@ -8737,5 +8788,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:34:48.672835Z"
+  "updated_at": "2026-12-30T18:35:48.400414Z"
 }

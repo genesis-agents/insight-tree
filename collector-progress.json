@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 57,
+    "requests": 68,
     "cap": 171,
-    "cursor": "arista.com"
+    "cursor": "nist.gov"
   },
   "day": {
     "date": "2026-12-30",
@@ -508,6 +508,35 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "azure.microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ast-science.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "nist.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -898,5 +927,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:34:48.672835Z"
+  "updated_at": "2026-12-30T18:35:48.400414Z"
 }

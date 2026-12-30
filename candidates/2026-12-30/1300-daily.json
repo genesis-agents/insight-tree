@@ -1267,6 +1267,54 @@
       "domain": "artificialanalysis.ai",
       "key": "798bcfe05f85bbb3d1246d40d28e6e0cf501ec1a36fbf6b82b3af53069e3830d",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/talktalk",
+      "title": "FAQs and support",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "175c01a4766fbbf70b76410e765a1282a9c19fab506acf75eae674e075758553",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/broadband/deals",
+      "title": "See your deals",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "b099afc6e4400f242309b1459d0b5914938444222b3c52396e2c1de01a9d146e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/security",
+      "title": "Learn about security",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "59766d632d16bbd977b4068670c0486c57395b2d2884c680a1507dde237a74d3",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/tv/packages",
+      "title": "BT TV Simply brilliant TV Enjoy the TV you love, without the fuss. Get TV with BT Broadband",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "6887dc250b7045305fae6ace494a488ec2e5938f3fa91a74f116f7b9e8a3dd70",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/sport",
+      "title": "Sports Live sports action Watch TNT Sports in HD and Sky Sports on NOW. Get Sports",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "325daf878f7ceb19e05cd5c8643504b6fbaaaedd91198bbb29c29bafbe8f42fc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.bt.com/downloadmybtapp",
+      "title": "My BT app",
+      "published_hint": "",
+      "domain": "bt.com",
+      "key": "a084917edeb77b3241e7baa0e38f30bfc486310173c26ce897a2a84cff80b09b",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -1472,6 +1520,40 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 2
+    },
+    {
+      "domain": "fortinet.com",
+      "status": "blocked",
+      "reason": "robots disallow",
+      "requests": 2
+    },
+    {
+      "domain": "bt.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "azure.microsoft.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ast-science.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "nist.gov",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
