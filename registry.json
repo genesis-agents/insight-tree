@@ -21666,6 +21666,64 @@
       "entity_issues": []
     },
     {
+      "title": "Trojan Workers 实证分布式推理单层节点可隐蔽扰动激活：检测 AUROC 从近完美降至近随机",
+      "parent": "sec-runtime-defense",
+      "source_type": "预印本论文（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.47153",
+      "event_date": "2026-12-29",
+      "summary": "Trojan Workers 在 Ministral-3-8B 与 Qwen3-4B 分层推理精确本地模拟中，防御方蜜罐节点只托管一个内层，沿正常激活方向小幅扰动即可逃逸统计异常监控并改变生成代码。",
+      "checked_date": "2026-12-30",
+      "event_key": "trojan-workers-decentralized-inference-20261229",
+      "source_key": "url:https://arxiv.org/abs/2612.47153",
+      "id": "e-e5e4051f4cf8cb7d940ca194",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Trojan Workers",
+        "分布式推理",
+        "运行时防护",
+        "激活监控"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "trojan",
+            "mention": "Trojan Workers",
+            "verification": "原文称 Trojan worker 为防御方蜜罐节点，托管一个内层扰动激活。",
+            "candidate": {
+              "name": "Trojan Workers",
+              "type": "concept",
+              "aliases": [
+                "Trojan Workers"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文只描述单一概念在模拟中的行为，未给出两个可规范化实体之间的方向性关系，强行建边会把共现当关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 311,
+        "base_sha": "f340d4e72eb14f1416595613820dc11fe910bfeb"
+      },
+      "path": "nodes/e-e5e4051f4cf8cb7d940ca194.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "2026-12-23 提交的 arXiv 论文提出 SymbolicLight V3（197.45M 参数），原生预训练的三站点激活稀疏双路径架构以 UnitRMSNorm 配连续 2 倍 FirmShrink 建立高斯稀疏固定点，每块并行运行局部注意力与因果 Conv1d 加 Griffin RG-LRU。500 亿 token 预训练后跳过 59.94% 骨干权重读取（64.26 MB/token 激活 INT8 读取），11 域困惑度 35.53 优于同配方稠密 GPT-2 194M 基线 37.82，协同设计内核在 RTX 5090 上达最高 1,400.7 token/s。",
       "parent": "ai-operator-compiler",
       "source_url": "https://arxiv.org/abs/2612.38845",
@@ -31612,9 +31670,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 71,
-        "entity_candidates": 54,
+        "entity_candidates": 55,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -34349,6 +34407,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-e5e4051f4cf8cb7d940ca194",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "trojan",
+              "mention": "Trojan Workers",
+              "verification": "原文称 Trojan worker 为防御方蜜罐节点，托管一个内层扰动激活。",
+              "candidate": {
+                "name": "Trojan Workers",
+                "type": "concept",
+                "aliases": [
+                  "Trojan Workers"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文只描述单一概念在模拟中的行为，未给出两个可规范化实体之间的方向性关系，强行建边会把共现当关系。"
+        },
+        {
           "id": "e-e69b0cf5471056e2980f6b7c",
           "state": "pending",
           "entities": [],
@@ -34745,7 +34826,8 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-e5e4051f4cf8cb7d940ca194"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -34798,7 +34880,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 163,
+      "verified_evidence": 164,
       "evidence_with_relations": 68,
       "entities_with_relations": 135,
       "trends_with_related_evidence_pending_review": 35,
@@ -37381,6 +37463,18 @@
           "source_type": "行业组织官方发布（GSMA，Mobile Economy Canada 2026）",
           "checked_date": "2026-12-26",
           "parent": "w-core"
+        },
+        {
+          "id": "evt-473214d6dc0d6fbfdb54ba466b54962b",
+          "event_key": "trojan-workers-decentralized-inference-20261229",
+          "evidence_id": "e-e5e4051f4cf8cb7d940ca194",
+          "title": "Trojan Workers 实证分布式推理单层节点可隐蔽扰动激活：检测 AUROC 从近完美降至近随机",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.47153",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "sec-runtime-defense"
         },
         {
           "id": "evt-47de32eddc5d99cc93713b3c7cd0f125",
@@ -41559,6 +41653,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-aa48edc408add626a7dd96414b3ca6b2",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e5e4051f4cf8cb7d940ca194",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -42537,15 +42639,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 163,
+        "events": 164,
         "active_assertion_anchors": 105,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 95,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "43bdb0315e5021faa8515075a0ec83b01d71aaddac59ede78e74266b8d95c241"
+      "snapshot": "070f5c216d9da0578e98373a1e48a647976e3c80ca81fd81ea06a9e9b7521931"
     }
   },
   "trends": {
@@ -43176,6 +43278,44 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "signals": 8,
+        "publishers": 7,
+        "organizations": [
+          "org-1893e6f73e1d0144",
+          "org-192d5dd8e524addf",
+          "org-4120b6204c9bb983",
+          "org-5926e79c686d177c",
+          "org-9fbf261b62c1d7c0",
+          "org-e1146451a6d97e36",
+          "org-f446b610e3e745fa",
+          "org-google"
+        ],
+        "first": "2026-11-03",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "evidence_ids": [
+          "e-7c64d7d26390da4bff724495",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-158405ae5c7b65e1a5a7f1ca",
+          "e-6a72acb5c44da8692e9cf625",
+          "e-8b508ad6297b88319f6ee614",
+          "e-e5e4051f4cf8cb7d940ca194"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-cpo",
         "title": "Co-Packaged Optics (CPO)",
@@ -43287,43 +43427,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-9a5685a750a3733ac422f1a5",
           "e-fcba3834e3508050619769a9"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-runtime-defense",
-        "title": "智能攻击面与运行时主动防护",
-        "signals": 7,
-        "publishers": 7,
-        "organizations": [
-          "org-1893e6f73e1d0144",
-          "org-192d5dd8e524addf",
-          "org-4120b6204c9bb983",
-          "org-5926e79c686d177c",
-          "org-9fbf261b62c1d7c0",
-          "org-e1146451a6d97e36",
-          "org-f446b610e3e745fa",
-          "org-google"
-        ],
-        "first": "2026-11-03",
-        "last": "2026-12-27",
-        "quarters": [
-          0,
-          0,
-          0,
-          7
-        ],
-        "evidence_ids": [
-          "e-7c64d7d26390da4bff724495",
-          "e-2a83a69dd980f1033c0dc40d",
-          "e-5969d90718702c7df9754d4a",
-          "e-8bae84526f50f2966cf79e6d",
-          "e-158405ae5c7b65e1a5a7f1ca",
-          "e-6a72acb5c44da8692e9cf625",
-          "e-8b508ad6297b88319f6ee614"
         ],
         "covered_by": [],
         "state": "待命题化",
