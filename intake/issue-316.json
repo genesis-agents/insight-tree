@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "issue": 316,
+  "base_sha": "56ae2e65bf2b3218b1fbcf15224572ac6d95ec81",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-f78c7784cc5d8bcff6ffb950",
+      "event_key": "zerolattice-95b-rtx5090-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia",
+        "product-61f052e1a60214dd",
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
