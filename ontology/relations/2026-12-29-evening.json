@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "0a0e1fc6469c1d241ba7666af5347f03ca9b8f32",
+ "records": [
+  {
+   "id": "r-30d18d50017adf2d44230b3b",
+   "subject": "project-e8795e623be803af",
+   "predicate": "runs_on",
+   "object": "product-75c5884c9d3bd253",
+   "evidence_ids": [
+    "e-a90d9817edae6eaaad1e1eb3"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI300X 上运行实测，峰值加速 119 倍。",
+   "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+   "verification": "原文 TL;DR 与基准节明确 MI300X 实测，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "production",
+    "source_locator": {
+     "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR and Performance benchmarks"
+    },
+    "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+   }
+  },
+  {
+   "id": "r-ca1d404a64d576d14bbdae74",
+   "subject": "project-e8795e623be803af",
+   "predicate": "runs_on",
+   "object": "product-d2dbd81e604d190c",
+   "evidence_ids": [
+    "e-a90d9817edae6eaaad1e1eb3"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI350X 上运行实测，峰值加速 100 倍。",
+   "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+   "verification": "原文 TL;DR 与基准节明确 MI350X 实测，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "compute_platform",
+    "mode": "production",
+    "source_locator": {
+     "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR and Performance benchmarks"
+    },
+    "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+   }
+  },
+  {
+   "id": "r-050b255d6240ee520a8dfc02",
+   "subject": "org-ea3bd73e2b506e00",
+   "predicate": "participates_in_development",
+   "object": "project-e8795e623be803af",
+   "evidence_ids": [
+    "e-a90d9817edae6eaaad1e1eb3"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Meta 贡献者参与重构 PyTorch index_select 反向路径。",
+   "boundary": "限原文所述该内核路径，非 PyTorch 整体开发归属。",
+   "verification": "原文首句称 Meta and AMD contributors redesigned 该路径，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "research_contributor",
+    "object_role": "software",
+    "mode": "development",
+    "source_locator": {
+     "e-a90d9817edae6eaaad1e1eb3": "Section: TL;DR first sentence"
+    },
+    "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
+   }
+  },
+  {
+   "id": "r-38b3e3d993f061617d59607a",
+   "subject": "org-1db9e4de9eaff213",
+   "predicate": "develops",
+   "object": "product-ab215a828a3fa53a",
+   "evidence_ids": [
+    "e-2dd96597548fa88142766054"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Ciena 开发 Waveserver 光传输加密平台，BT 试验采用其高速加密。",
+   "boundary": "限原文所述产品与试验部署。",
+   "verification": "原文称 Using Ciena's Waveserver high-speed encryption，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-2dd96597548fa88142766054": "Section: opening paragraphs"
+    },
+    "predicate_reason": "原文明确产品归属 Ciena，故用 develops。"
+   }
+  },
+  {
+   "id": "r-40c5634faca003fb355d5cef",
+   "subject": "product-ab215a828a3fa53a",
+   "predicate": "implements",
+   "object": "tech-16e7fcb5f951c374",
+   "evidence_ids": [
+    "e-2dd96597548fa88142766054"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Ciena Waveserver 实现 NIST ML-KEM（FIPS 203）后量子密钥封装并结合 Layer 1 加密。",
+   "boundary": "限原文所述该平台配置，未披露对称算法细节。",
+   "verification": "原文明确 Waveserver combines Layer 1 encryption with ML-KEM，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "hardware",
+    "object_role": "technical_mechanism",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-2dd96597548fa88142766054": "Section: paragraph on Waveserver ML-KEM"
+    },
+    "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+   }
+  },
+  {
+   "id": "r-df97f22f1d1dadf6c91a17d2",
+   "subject": "org-ae51843234e102dd",
+   "predicate": "develops",
+   "object": "product-ea39efc985923886",
+   "evidence_ids": [
+    "e-bc0c70d58eaaf4d898fe71c9"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Aviatrix 开发 Cloud Native Security Fabric 并发布 10.2 版。",
+   "boundary": "限原文产品与版本。",
+   "verification": "原文为 Aviatrix 官方发布其平台 10.2 版新闻稿，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "product",
+    "mode": "development",
+    "source_locator": {
+     "e-bc0c70d58eaaf4d898fe71c9": "Section: title and opening paragraph"
+    },
+    "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
+   }
+  },
+  {
+   "id": "r-a32508974b38b142d03ea195",
+   "subject": "product-ea39efc985923886",
+   "predicate": "implements",
+   "object": "tech-16e7fcb5f951c374",
+   "evidence_ids": [
+    "e-bc0c70d58eaaf4d898fe71c9"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "Cloud Native Security Fabric 10.2 实现 ML-KEM-1024 混合后量子密钥交换并默认开启。",
+   "boundary": "限密钥交换环节，认证仍用现有方法。",
+   "verification": "原文 ENCRYPT 节明确 hybrid ML-KEM-1024 on by default，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "production",
+    "source_locator": {
+     "e-bc0c70d58eaaf4d898fe71c9": "Section: ENCRYPT hybrid key exchange"
+    },
+    "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+   }
+  },
+  {
+   "id": "r-a7fd12277e4ca4cdb3d0e2c9",
+   "subject": "tech-edfc338c665f9871",
+   "predicate": "uses",
+   "object": "tech-461aa56ea12005ed",
+   "evidence_ids": [
+    "e-2ffd0169fd31880bc931f62a"
+   ],
+   "checked_date": "2026-12-29",
+   "statement": "TempoRank 在光电路交换可重构网络上通过 GPU 放置优化集合通信重构等待。",
+   "boundary": "限论文数值评估场景，未硬件在环验证。",
+   "verification": "摘要明确 TempoRank 面向 OCS 互连集群放置问题，2026-12-29 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "technical_mechanism",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-2ffd0169fd31880bc931f62a": "Abstract section"
+    },
+    "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
+   }
+  }
+ ]
+}
