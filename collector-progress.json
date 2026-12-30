@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 71,
+    "requests": 81,
     "cap": 171,
-    "cursor": "gatech.edu"
+    "cursor": "groq.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -886,6 +886,36 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "gcore.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "groq.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1000,5 +1030,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:51:44.039311Z"
+  "updated_at": "2026-12-30T00:52:36.052871Z"
 }
