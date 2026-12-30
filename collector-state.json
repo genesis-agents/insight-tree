@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 64,
+    "requests": 71,
     "cap": 171,
-    "cursor": "firstnet.gov"
+    "cursor": "gatech.edu"
   },
   "day": {
     "date": "2026-12-29",
@@ -856,6 +856,32 @@
         "route": "page"
       },
       "firstnet.gov": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "gatech.edu": {
         "status": "unchanged",
         "reason": "conditional response",
         "requests": 2,
@@ -8593,5 +8619,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:50:59.013028Z"
+  "updated_at": "2026-12-30T00:51:44.039311Z"
 }

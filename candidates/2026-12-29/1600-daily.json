@@ -561,6 +561,37 @@
       "reason": "conditional response",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "flexential.com",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "fortinet.com",
+      "status": "blocked",
+      "reason": "robots disallow",
+      "requests": 2
+    },
+    {
+      "domain": "fujikura.co.jp",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
+    },
+    {
+      "domain": "furukawa.co.jp",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "gatech.edu",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
