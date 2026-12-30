@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-29",
+ "scan_base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4",
+ "base_sha": "d4f07dc75d0805eb948a072d545bb1f50cbe4c48",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-11-29",
+   "to": "2026-12-29",
+   "query": "post-quantum cryptography deployment December 2026 operator official",
+   "status": "completed",
+   "opened_urls": [
+    "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+    "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+   ],
+   "candidate_ids": [
+    "bt-ciena",
+    "aviatrix"
+   ],
+   "notes": "开放路查 PQC 部署，BT/Ciena 城际量子安全与 Aviatrix 混合 ML-KEM-1024 打开官方原文核实入库。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-29",
+   "to": "2026-12-29",
+   "query": "optical interconnect CPO announcement December 2026 official",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.02749"
+   ],
+   "candidate_ids": [
+    "temporank"
+   ],
+   "notes": "产业路查光互连/CPO，TempoRank OCS 放置论文打开原文核实入库。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-11-29",
+   "to": "2026-12-29",
+   "query": "arXiv optical interconnect collective communication December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.02749",
+    "https://arxiv.org/abs/2612.36314"
+   ],
+   "candidate_ids": [
+    "temporank",
+    "cbrs"
+   ],
+   "notes": "科研路查光互连论文，TempoRank 入库；CBRS 相邻频段实测已在树中记 duplicate。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "compute",
+   "window_days": 90,
+   "from": "2026-09-30",
+   "to": "2026-12-29",
+   "query": "UALink ethernet scale-up interconnect 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+   ],
+   "candidate_ids": [
+    "pytorch-index-select",
+    "digest-rejected"
+   ],
+   "notes": "历史路查 scale-up 互连，晚报 PyTorch AMD index_select 打开官网原文核实入库。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "network",
+   "window_days": 90,
+   "from": "2026-09-30",
+   "to": "2026-12-29",
+   "query": "networking cybersecurity acquisition December 2026 official announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+   ],
+   "candidate_ids": [
+    "proofpoint-varonis"
+   ],
+   "notes": "市场路查安全并购，Proofpoint 完成收购 Varonis 打开官网原文核实入库。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "pytorch-index-select",
+   "title": "PyTorch 重构 AMD GPU index_select 反向路径",
+   "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+   "event_date": "2026-12-29",
+   "event_key": "pytorch-index-select-backward-amd-20261229",
+   "disposition": "published",
+   "reason": "晚报条目，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-a90d9817edae6eaaad1e1eb3",
+   "upload_issue": 299,
+   "merge_pr": 300
+  },
+  {
+   "id": "bt-ciena",
+   "title": "BT 与 Ciena 510 公里城际量子安全连接",
+   "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+   "event_date": "2026-12-14",
+   "event_key": "bt-ciena-quantum-safe-510km-20261214",
+   "disposition": "published",
+   "reason": "open 路命中，BT Newsroom 原文核实入库（英国对比样本）。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-2dd96597548fa88142766054",
+   "upload_issue": 302,
+   "merge_pr": 303
+  },
+  {
+   "id": "aviatrix",
+   "title": "Aviatrix Fabric 10.2 混合 ML-KEM-1024 默认开启",
+   "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+   "event_date": "2026-12-22",
+   "event_key": "aviatrix-fabric-10-2-mlkem1024-20261222",
+   "disposition": "published",
+   "reason": "open 路命中，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+   "upload_issue": 299,
+   "merge_pr": 300
+  },
+  {
+   "id": "proofpoint-varonis",
+   "title": "Proofpoint 完成收购 Varonis",
+   "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+   "event_date": "2026-12-28",
+   "event_key": "proofpoint-completes-varonis-acquisition-20261228",
+   "disposition": "published",
+   "reason": "market 路命中，官网原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-c2da9254bbb6a1798e163c7c",
+   "upload_issue": 296,
+   "merge_pr": 297
+  },
+  {
+   "id": "temporank",
+   "title": "TempoRank OCS 集合通信 GPU 放置",
+   "source_url": "https://arxiv.org/abs/2612.02749",
+   "event_date": "2026-12-01",
+   "event_key": "temporank-ocs-gpu-placement-20261201",
+   "disposition": "published",
+   "reason": "industry/science 路命中，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-2ffd0169fd31880bc931f62a",
+   "upload_issue": 296,
+   "merge_pr": 297
+  },
+  {
+   "id": "cbrs",
+   "title": "CBRS 相邻频段干扰实测",
+   "source_url": "https://arxiv.org/abs/2612.36314",
+   "event_date": "2026-12-22",
+   "event_key": "cbrs-adjacent-channel-field-measurement-20261222",
+   "disposition": "duplicate",
+   "reason": "已在树中（e-f99137abcc898b894d4d0e46），跳过。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-f99137abcc898b894d4d0e46",
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "digest-rejected",
+   "title": "晚报不入条目 5 条",
+   "source_url": "https://arxiv.org/abs/2612.45239",
+   "event_date": "2026-12-28",
+   "event_key": "digest-rejected-20261229-evening",
+   "disposition": "rejected",
+   "reason": "晚报 6 条中 1 条入库，5 条模型/智能体/视频生成不入并计数。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA Newsroom，无单集群加速器数量新数值。"
+  },
+  {
+   "indicator": "ai-compute-commitment-gw",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://openai.com/news/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 OpenAI News，无算力承诺 GW 新数值。"
+  },
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者页，无加速器出货新数值。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "prop:o-dci-mofn",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+   ],
+   "candidate_ids": [
+    "bt-ciena"
+   ],
+   "note": "仅既有 Zayo Flexible MOFN（2026-12-04），无新托管光网络事实。"
+  },
+  {
+   "item": "gap:baseline-2026-12-23:clues:1",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.36314"
+   ],
+   "candidate_ids": [
+    "cbrs"
+   ],
+   "note": "CBRS 相邻频段实测为已入库证据 e-f99137abcc898b894d4d0e46。"
+  },
+  {
+   "item": "gap:baseline-2026-12-23:major_topics:0",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+   ],
+   "candidate_ids": [
+    "pytorch-index-select"
+   ],
+   "note": "Rivus 已在树中，无新官方 KVDN 部署事实。"
+  }
+ ],
+ "limitations": "晚间班五路各 1 次（open/industry/science/historical compute 90 日/market 90 日）；原班搜索 8 次、打开 3 页后因执行风险检查中断，续跑补开一手源 5 页核实 held candidates。晚报 6 条中 1 条入库、5 条不入；CBRS 重复跳过。证据经 Issue #296/#299/#302 三批合入（held_entity/held_ontology 修正后新 Issue 重提），实体 Issue #304/#306，关系 PR #308，信源准入 PR #309（bt.com、aviatrix.ai、proofpoint.com）。"
+}
