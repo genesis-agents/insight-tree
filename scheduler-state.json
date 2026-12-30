@@ -66,7 +66,7 @@
       ]
     },
     "2026-12-30": {
-      "reserved": 40,
+      "reserved": 60,
       "slots": [
         "2026-12-30T07:00"
       ],
@@ -76,6 +76,12 @@
           "reserved": 20,
           "at": "2026-12-30T14:45:42.578515Z",
           "note": "Explicit operator-authorized maintenance only; deploy owner deploy-balanced-20261230; candidate 358ae48; no research or coverage. Prior operator-activation reservation precedent."
+        },
+        {
+          "kind": "operator-deployment",
+          "reserved": 20,
+          "at": "2026-12-30T14:48:44.678700Z",
+          "note": "Sequential continuation of deploy-balanced-20261230, exact PR #322; CI, protected merge, verification, activation and lock closure only; no research or coverage. Prior stage exhausted by preflight, CAS and PR creation."
         }
       ]
     }
@@ -84,7 +90,7 @@
   "consecutive_429": 0,
   "halted": true,
   "halt_reason": "deployment_hold",
-  "updated_at": "2026-12-30T14:45:42.578515Z",
+  "updated_at": "2026-12-30T14:48:44.678700Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
