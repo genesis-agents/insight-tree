@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 48,
+    "requests": 55,
     "cap": 171,
-    "cursor": "ercot.com"
+    "cursor": "exfo.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -800,6 +800,33 @@
         "route": "page"
       },
       "ercot.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ericsson.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "etched.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ethernetalliance.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "everstream.net": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "exfo.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
@@ -4681,7 +4708,7 @@
       "route_url": "https://www.exfo.com/",
       "preferred_url": "https://www.exfo.com/",
       "route_kind": "page",
-      "digest": "44ea10a6154fa51dc8cbb807efd69cdfc9e73afd84fbc55bba1803a2247523cb",
+      "digest": "e0f31c0c8d7a65d0eff78844a054eb6400468913f7b6435eeaf5cd7ec6afc1ce",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8536,5 +8563,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:49:34.294070Z"
+  "updated_at": "2026-12-30T00:50:11.277411Z"
 }
