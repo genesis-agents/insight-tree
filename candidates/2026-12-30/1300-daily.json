@@ -1439,6 +1439,39 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "arelion.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "f5.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "broadcom.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ashrae.org",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "arista.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
     }
   ]
 }

@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 47,
+    "requests": 57,
     "cap": 171,
-    "cursor": "artificialanalysis.ai"
+    "cursor": "arista.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -480,6 +480,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ashrae.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -870,5 +898,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:33:55.680424Z"
+  "updated_at": "2026-12-30T18:34:48.672835Z"
 }

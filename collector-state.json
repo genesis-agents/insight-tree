@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 47,
+    "requests": 57,
     "cap": 171,
-    "cursor": "artificialanalysis.ai"
+    "cursor": "arista.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -480,6 +480,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "arelion.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ashrae.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "arista.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -1318,7 +1346,7 @@
       "route_url": "https://www.arelion.com/",
       "preferred_url": "https://www.arelion.com/",
       "route_kind": "page",
-      "digest": "b3a124e92dab2623833f9d2b4c4912356f213b241d74af6f3b31897066333a5c",
+      "digest": "4067c9c34760cade964e6e4721a2358a5e3ff27c216a8ab1429a083317519512",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1404,9 +1432,12 @@
         "57d3a79df4d60240bfe4cd06f04d728e3d02ef5548e367ff544c0ff1ae887b6c",
         "0802a001c522b4b39c19ca57217b1002c67d59d0ae3ff3b432bba99ea4f8e703",
         "5d63fe062fd2453f0f1a295f365a6d605036d01f29157e2b917463ea5adf0103"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
-    "arista.com": {},
+    "arista.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "arm.com": {
       "route_url": "https://www.arm.com/",
       "preferred_url": "https://www.arm.com/",
@@ -1501,7 +1532,9 @@
     "arxiv.org": {
       "last_attempt_day": "2026-12-30"
     },
-    "ashrae.org": {},
+    "ashrae.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "asplos-conference.org": {
       "last_attempt_day": "2026-12-30"
     },
@@ -2094,10 +2127,11 @@
       "route_url": "https://www.broadcom.com/",
       "preferred_url": "https://www.broadcom.com/",
       "route_kind": "page",
-      "digest": "4b97561dbacb448336849539a57737fb1ca055f04ccfa376e9f7480428c49642",
+      "digest": "6088e4b5a0944164f82036a717ff8dd8743e564f80558e7da120299a45374107",
       "etag": null,
-      "modified": "Mon, 28 Dec 2026 18:13:43 GMT",
-      "seen": []
+      "modified": "Tue, 29 Dec 2026 08:58:38 GMT",
+      "seen": [],
+      "last_attempt_day": "2026-12-30"
     },
     "cablelabs.com": {},
     "cadence.com": {},
@@ -4737,8 +4771,8 @@
       "route_url": "https://www.f5.com/",
       "preferred_url": "https://www.f5.com/",
       "route_kind": "page",
-      "digest": "20e6f171a0bcda462bb1d5ea2f34374150989a52f53ff070e22e87aa91339887",
-      "etag": "\"977fa858f5a6cb83be05ccd0242ed5ac\"",
+      "digest": "d30e72bcf85f8a9153d70b8a8338e965418855468740ecedf0bcdb1aa7fdf139",
+      "etag": "\"122mheyatynfk1x\"",
       "modified": null,
       "seen": [
         "5c0e3416616fc48a21688dbf2e931907285357956ddf3cc0c7b1cfa56414a425",
@@ -4821,7 +4855,8 @@
         "a1cd7e4d63accc02cf172a0cfacde4676c16ed899c1de44ad35b0448b110f441",
         "afc925de313fff675b265dccfd69f678f0227c9ce0e2660d7f008c137df02ca5",
         "9c90945f462ddab0a41e2809cbfba73538c2c201e2520cf1c408f40cb3478497"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "fcc.gov": {
       "route_url": "https://www.fcc.gov/",
@@ -8702,5 +8737,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:33:55.680424Z"
+  "updated_at": "2026-12-30T18:34:48.672835Z"
 }
