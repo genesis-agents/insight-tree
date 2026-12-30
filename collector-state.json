@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 11,
+    "requests": 19,
     "cap": 171,
-    "cursor": "aligneddc.com"
+    "cursor": "accelink.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -364,6 +364,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "acacia-inc.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "accelink.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
       }
     },
     "slots": [
@@ -780,9 +808,12 @@
         "5d8f8ec192ee1185eefe29a065eaf167af9e4f43d41eee0fa6591c952bfe1050",
         "538d2e92c2f12b0f5504427bc080e67d9b2583d0b4f07bca23dd78382a85e3b5",
         "34420e3a6303fb21db218d0164078838cb3a864bfc07639bb63be52a97ed44d2"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
-    "accelink.com": {},
+    "accelink.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "acm.org": {
       "last_attempt_day": "2026-12-30"
     },
@@ -799,7 +830,7 @@
       "route_url": "https://www.akamai.com/",
       "preferred_url": "https://www.akamai.com/",
       "route_kind": "page",
-      "digest": "8af4c596f2f6fa7146f47494fa3f05bd7060111545e075dc90b17bd4f2368733",
+      "digest": "d6f58eed3425c3a161ae8082314713915d5d5c97017289bb1b343e41eefb465c",
       "etag": null,
       "modified": null,
       "seen": [
@@ -883,7 +914,8 @@
         "ac958972ffca0e5921396f4498dc70940de8612c158121899fa62d3c4c2f14f4",
         "42f8810a965807f2f0b327accad397b3c3cf64cace4b28d7c49d140ce5779a20",
         "42071501460939b9670044c0cf087c65fd63e19afcf61eea3ce1294690e7a556"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "aligneddc.com": {
       "route_url": "https://aligneddc.com/",
@@ -941,9 +973,9 @@
       "preferred_url": "https://www.amd.com/en.html",
       "route_url": "https://www.amd.com/en.html",
       "route_kind": "page",
-      "digest": "fdd4fcc4fc60e4def672b43306f3f6d2db026e606ef4d7c018343a502938d45a",
+      "digest": "a0356f216d098cee468c8d476fbe2e7f6e45dac5afd1646d3d0dc1aa4baea1ce",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 09:25:47 GMT",
+      "modified": "Wed, 30 Dec 2026 17:42:16 GMT",
       "seen": [
         "160d5c372b76b0ffeca2cc1f6a752e86a615803000637467a4d84c7c2c307724",
         "e7c4af095482faf699070dce86dd8ce846622026988725914cdf1982f0f07060",
@@ -1025,7 +1057,8 @@
         "8c429a05dddb67adf644a747279f9788662ea87f21f9efc763b7d9ff46e50bfd",
         "c2965e83f7a9af0c7ab689f094c333ce00c87b5af7e6c4fc48c0ce728f2a067e",
         "ebe283520bcc3e5420a1e84f755a706be69c80267a7a45e6c48ad53e4cde1916"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "amplitechgroup.com": {
       "route_url": "https://www.amplitechgroup.com/comments/feed/",
@@ -1370,7 +1403,9 @@
         "215ae9b788e954eafd7c673a27a2a15c61a0458b967732990fdee21464ad57d2"
       ]
     },
-    "arxiv.org": {},
+    "arxiv.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "ashrae.org": {},
     "asplos-conference.org": {},
     "ast-science.com": {
@@ -8394,5 +8429,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:30:47.862965Z"
+  "updated_at": "2026-12-30T18:31:29.090656Z"
 }

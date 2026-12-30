@@ -38,6 +38,39 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "acacia-inc.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "akamai.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arxiv.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "amd.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "accelink.com",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
     }
   ]
 }

@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 11,
+    "requests": 19,
     "cap": 171,
-    "cursor": "aligneddc.com"
+    "cursor": "accelink.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -364,6 +364,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "acacia-inc.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "accelink.com": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
       }
     },
     "slots": [
@@ -754,5 +782,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:30:47.862965Z"
+  "updated_at": "2026-12-30T18:31:29.090656Z"
 }
