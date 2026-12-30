@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 89,
+    "requests": 99,
     "cap": 171,
-    "cursor": "canada.ca"
+    "cursor": "avicena.tech"
   },
   "day": {
     "date": "2026-12-30",
@@ -591,6 +591,35 @@
         "route": "page"
       },
       "canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aureon.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "proofpoint.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "avicena.tech": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -1928,7 +1957,8 @@
         "c17c8fc637a5e18a82d099032c62155bcddf35301cfa095a0ff429146d3f8fe8",
         "d18ff567093b8010b4924d8e2ab3e79103aff24c2ddb2ae8324d92b1c6a67ca2",
         "c28de691ac4dc228fe3f77564b88554e0b387d2305502d6ba81dd2785a9ceed7"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "aws.amazon.com": {
       "route_url": "https://aws.amazon.com/",
@@ -2273,7 +2303,7 @@
       "route_kind": "page",
       "digest": "2fbdf9f9ea61fb49ef90b4200f97397a9a549cfc1e8f7f070b6c0e06fe0d1bfc",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 07:23:47 GMT",
+      "modified": "Wed, 30 Dec 2026 07:24:50 GMT",
       "seen": [
         "1ca6db278cc2306fe61a240c3bba131a6fafd73096925967b7bb02b1f0250c1d",
         "502e7ec77197a2dc4184d86401c6f3c6a6f5ca307132fccfb870925a9adbebf9",
@@ -2355,7 +2385,8 @@
         "690087a56ccf6830bedbd477a584cb47ad9473a867b5dda9fe38b855344a0d6d",
         "daeadf40497da73f8cf57d7570fa8dabadf552c3ba572a17e541bfc975292522",
         "79fc4a31a30117adc6124453c52c232bc820f79565ec1cb414a9efd15d867aba"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "caterpillar.com": {
       "route_url": "https://www.caterpillar.com/",
@@ -4390,7 +4421,8 @@
         "60e7eba93e6b1df7513a35b85e3d59e4d1827781c7be99e78358e7cfea445849",
         "139a42e5ce421d14de7eac01d78f5dfca8d6dd59d9be184efdfc5f164710c76f",
         "ff37fab547551f3c329fcc6ea5c781d42c27ae029d72730a65e1fc5378151d71"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "eia.gov": {
       "route_url": "https://www.eia.gov/",
@@ -8504,7 +8536,34 @@
       ],
       "last_attempt_day": "2026-12-30"
     },
-    "avicena.tech": {},
+    "avicena.tech": {
+      "route_url": "https://avicena.tech/",
+      "preferred_url": "https://avicena.tech/comments/feed/",
+      "route_kind": "page",
+      "digest": "bab75ac4418019a00227cdd9fab88044d548aa71f7e4e8375fafa6f1b8f09409",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "bc3a4bad10655eee6b0230d8509bb51069593ed388aab8eb6105eb5c3113d725",
+        "84a5fba7f2f9bd53dedd83d823ec67ee43ba6ad8193a72b22bc14476d63d36c3",
+        "d25907e4973f6b84f64ad38d30ac5c9e7e6275feeee163caeaae6f61d463e95f",
+        "37eda94203d778dd05d0616d04d369741cc7c71069695b63ffcfd21deda969e8",
+        "f2b6b944f1ab0791fd69a57316fc7fef55b536139d7efd7309a4721b51cf3bc3",
+        "cafc0bdc39b367c3362220fdfb8397bc5810699d362e2f6138d0721ff689c61a",
+        "4a5f2ff6211c0887a069e92cedaa32275411d7fdfdbe905307bc7e98cde53489",
+        "faf8c96ec35099a1fb8aa418ee91a5e7fe1d8e00b56c4ff5ccffbef53939055d",
+        "963c8cb0f45358d3932b9f1358f48558a03895216d6176888b2cbaa3774a7171",
+        "ed9f5f309fe3df156669f9c14f3c297b17b21adb8f2c83b3c08bde79ac5c7b9b",
+        "c8afa1a9749ed651bb955c3447e9c5d05e68caf15a6052aab32dca0cf6b000e4",
+        "ade7767e1f25ab5e77cf88cafde3690c2d12df999961f7c675d9ab124ef00360",
+        "fdae664b1f0499b765a9019cf655d183a41191fc81e18cb0312b20e7eb9cd2a8",
+        "7b17cf4392bdf607775c4fa47b88b5b6fcc8e20833a5bfea30220355af8af8ff",
+        "b8e348895325700c99cfa7b49394076c7d446dd4a88fa44cd894ee703b81e391",
+        "4bcd3f78712576ef40387a5bfc97441c1edb0b28ac85bc0210003ef4c0e4b0b6",
+        "5b4b1d2193e964c6457663d0b61af6f2eb08d01751045ed55abddd9dedc2058c"
+      ],
+      "last_attempt_day": "2026-12-30"
+    },
     "deepmind.google": {
       "route_url": "https://deepmind.google/blog/rss.xml",
       "preferred_url": "https://deepmind.google/blog/rss.xml",
@@ -8901,6 +8960,9 @@
         "0f94aec7a98d0d29dc57b0bea2efbef7d1babd29b30b283975dd838f1c20fad4"
       ],
       "last_attempt_day": "2026-12-30"
+    },
+    "proofpoint.com": {
+      "last_attempt_day": "2026-12-30"
     }
   },
   "rounds": [
@@ -9022,5 +9084,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:37:37.502070Z"
+  "updated_at": "2026-12-30T18:38:39.654993Z"
 }

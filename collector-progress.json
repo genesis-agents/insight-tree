@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 89,
+    "requests": 99,
     "cap": 171,
-    "cursor": "canada.ca"
+    "cursor": "avicena.tech"
   },
   "day": {
     "date": "2026-12-30",
@@ -595,6 +595,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "aureon.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "proofpoint.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "carrier.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "avicena.tech": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -985,5 +1014,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:37:37.502070Z"
+  "updated_at": "2026-12-30T18:38:39.654993Z"
 }
