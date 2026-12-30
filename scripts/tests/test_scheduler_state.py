@@ -2,6 +2,21 @@ import sys as _sys, pathlib as _pl  # scripts/ is grouped into subfolders; make 
 _sys.path[:0] = [str(_pl.Path(__file__).resolve().parents[1] / _d) for _d in ('core', 'guards', 'pipeline', 'tests')]
 import pathlib, subprocess, tempfile, unittest
 from scheduler_state import *
+# Existing mutex/budget tests retain their original assertions while supplying
+# an entirely synthetic, offline growth context. New tests exercise receipt
+# admission directly (not through these helpers).
+from scheduler_state import reserve as canonical_reserve, close as canonical_close
+TEST_CONTEXT={"registry":{"root":"root","nodes":[{"id":"theme","kind":"theme","title":"Test","parent":"root"}]},
+              "radar":{"groups":[{"id":"theme","seeds":["example.com"]}]},"base_sha":"a"*40}
+def reserve(s,**kwargs):
+    if kwargs.get("role")=="discovery":kwargs.setdefault("growth_context",TEST_CONTEXT)
+    return canonical_reserve(s,**kwargs)
+def close(s,**kwargs):
+    p=(s.get("lease") or {}).get("growth_plan")
+    if p and kwargs.get("outcome") not in ("429","uncertain"):
+        kwargs.setdefault("growth_receipt",{**{k:p[k] for k in ("theme","domain","lane","audit_group","window_days")},"status":"not_attempted",
+                              "query":"","opened_urls":[],"reason":"synthetic no network","work_ids":[],"deferred":[]})
+    return canonical_close(s,**kwargs)
 D="2026-12-25"
 T="2026-12-25T12:00:00Z"
 def start(s,h=7,owner="test-run-0001"):

@@ -22,10 +22,12 @@ jobs:
           python3 scripts/tests/test_structure_guard.py
           python3 scripts/tests/test_entity_review.py
           python3 scripts/tests/test_synthesis_guard.py
+          python3 scripts/tests/test_synthesis_cycle.py
           python3 scripts/tests/test_trend_engine.py
           python3 scripts/tests/test_discovery_guard.py
           python3 scripts/tests/test_source_guard.py
           python3 scripts/tests/test_write_lease.py
+          python3 scripts/tests/test_growth_policy.py
           python3 scripts/tests/test_scheduler_state.py
           python3 scripts/tests/test_source_daily.py
           python3 -m unittest discover -s scripts/tests -p test_ui_scaling.py
@@ -44,18 +46,19 @@ jobs:
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           python3 scripts/pipeline/entity_review.py --guard
-      - name: Enforce evidence-anchored immutable synthesis report
-        if: startsWith(github.ref_name, 'synthesis/')
-        run: |
-          git fetch --no-tags origin main:refs/remotes/origin/main
-          python3 scripts/guards/synthesis_guard.py
-
       - name: Enforce discovery and source admission guards by changed paths
         if: github.ref_name != 'main'
         run: |
           git fetch --no-tags origin main:refs/remotes/origin/main
           changed=$(git diff --name-only --no-renames refs/remotes/origin/main...HEAD)
           python3 scripts/core/trend_engine.py --append-guard
+          if [[ "$GITHUB_REF_NAME" == synthesis/* ]] || grep -q '^synthesis/' <<< "$changed"; then
+            if [[ "$GITHUB_REF_NAME" != synthesis/* ]]; then
+              echo "Synthesis reports require synthesis/ branch and v4 depth guard." >&2
+              exit 1
+            fi
+            python3 scripts/guards/synthesis_guard.py
+          fi
           if [[ "$GITHUB_REF_NAME" == discovery/run-* ]] || grep -q '^discovery/runs/' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != discovery/run-* ]]; then
               echo "Discovery audits require discovery/run- branch and append guard." >&2

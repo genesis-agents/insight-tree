@@ -115,3 +115,16 @@ cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同�
 
 ## 独立漏检审计（强制，不改变报告契约）
 先按 [DISCOVERY.md](DISCOVERY.md) 做树外独立抽样和历史缺口复核，发布独立 discovery audit run。coverage 字段须区分真实查询样本、漏检样本、未关闭缺口及已入库事实；将未核实线索通过受保护 Agent Upload / Ontology Feedback 入口交给每日或结构 Agent。正式周期判断仍仅锚定 main 已核实证据；不把样本遗漏率或未入库候选当行业总体统计。
+
+## 独立闭合周期与持续迭代（v4，新发布强制）
+
+按 America/Toronto 的真实日历，周为周一至周日，月和季度按自然月；仅在窗口结束后生成。每个周期独立，可共用证据而不共用水位。用最新 main 和统一调度状态执行 `python3 scripts/core/synthesis_cycle.py --today YYYY-MM-DD --state scheduler-state.json`；优先补最早缺失的已闭合期，再审视有新增期内已核实证据的历史期。已有期不覆盖；实质判断变化时追加 `synthesis/<cadence>-<period_end>-r002.json`（顺序递增）。revision 包含 number、previous_report、new_evidence_ids、change_summary，按 guard 实际字段校验。无实质变化时，记录逐项审视的证据 ID 与理由到同一原子调度台账，禁止空修订和反复审核；未完成不得推进。不同周期独立计算 v3 新入库差异。
+
+新报告在 v3 基础加 `deep_insights`（0–3 条）及 `depth_gap`（非空 insights 时为 null，否则必须写 reason、missing_evidence、next_research）。每条必须完整串联：
+- signals：3–10 个独立已核实技术事件及 observation，至少 3 个独立 event_key/URL、2 个来源 host、2 个结构分支，至少一个期内事件；
+- contradiction：driver、constraint 与两侧独立 evidence IDs；
+- mechanism：2–4 个连通步骤 from/to/explanation/claim_type/evidence_ids，明确区分直接证据、解释性假设，给 alternative、boundary；
+- strategic_judgment：claim、why_now、decision、decision_boundary、falsifier、status=研究假设，必须超越事件描述；
+- research_layout：1–3 个具体研究控制点，P0/P1/P2、question、method、baseline、2–6 个指标 name/unit/direction、success_criterion、stop_criterion、evidence_ids；描述拟验证条件，不把目标当成实验结果；
+- counter_evidence_ids、counter_case：显式反证或反证缺口；related_items 用 section/index 与本期已有判断关联。
+结构验证不是事实或语义的自动证明，Agent 必须复核跨事件机制及替代解释。先读完整 v4 校验器的字段、再生成报告；没有足够证据就输出诚实缺口而非虚构深度。每次发布仍须独立审计、写锁、受保护 PR、CI/合并/网页回读。

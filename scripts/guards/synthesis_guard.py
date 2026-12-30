@@ -13,7 +13,8 @@ from dedup import normurl, normalize
 from structure_guard import git, require, text_field, normalized
 
 ROOT=Path(__file__).resolve().parents[2]
-REPORT=re.compile(r'synthesis/(baseline|weekly|monthly|quarterly)-(\d{4}-\d{2}-\d{2})\.json')
+from synthesis_cycle import REPORT, report_file, report_parts, published_periods, predecessor, verified_events
+from synthesis_depth_guard import validate_depth, depth_refs
 SECTIONS={'key_trends':(2,6),'clues':(1,8),'major_topics':(3,4)}
 CHANGES={'新兴','增强','减弱','延续','待验证'}
 FIELDS={'version','agent','cadence','period_start','period_end','review_date','base_sha','title','coverage','comparison','summary','stats',*SECTIONS}
@@ -110,7 +111,7 @@ def validate_stages(stages,support):
         require(isinstance(ids,list) and ids and all(isinstance(i,str) for i in ids) and len(ids)==len(set(ids)) and set(ids)<=set(support),
                 'Stage placement must cite its own supporting evidence')
 
-ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2})\.json')
+ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.json')
 ADD_FIELDS={'version','agent','report','review_date','base_sha','method','items'}
 ADD_ITEM={'section','index','title','priority','stages'}  # optional 'short' (same rule as v3 items)
 
@@ -136,7 +137,7 @@ def validate_addendum(report,add,base_sha,path):
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
     return len(items)
 
-HYPE_ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2})\.hype\.json')
+HYPE_ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.hype\.json')
 HYPE_ITEM={'section','index','title','stage'}
 
 def validate_hype_addendum(report,add,base_sha,path):
@@ -165,7 +166,7 @@ def validate_hype_addendum(report,add,base_sha,path):
 
 def validate_triage(reg,report,newly):
     """v3: explicit disposition of every newly ingested leaf and every open signal cluster."""
-    cited={i for s in SECTIONS for it in report[s] for i in it['evidence_ids']+it['counter_evidence_ids']}
+    cited={i for s in SECTIONS for it in report[s] for i in it['evidence_ids']+it['counter_evidence_ids']}|depth_refs(report)
     seen=set()
     for t in report['intake_triage']:
         require(isinstance(t,dict) and set(t)=={'id','decision','reason'} and t['decision'] in TRIAGE,'Invalid intake_triage entry')
@@ -181,12 +182,18 @@ def validate_triage(reg,report,newly):
         text_field(c,'reason');done.add(c['cluster_id'])
     require(done==open_clusters,'Open signal clusters lack review: '+', '.join(sorted(open_clusters-done)[:8]))
 
-def validate(reg,report,base_sha,path,newly=None):
-    require(isinstance(report,dict) and set(report)==(FIELDS|{'intake_triage','cluster_review'} if report.get('version')==3 else FIELDS),'Invalid synthesis fields')
-    require(isinstance(report,dict) and report.get('version') in (1,2,3) and report.get('agent')=='periodic-synthesis','Invalid synthesis author/version')
+def validate(reg,report,base_sha,path,newly=None,previous=None,previous_path=None):
+    cadence,end_day,number=report_parts(path)
+    fields=FIELDS|({'intake_triage','cluster_review'} if report.get('version') in (3,4) else set())
+    if report.get('version')==4:fields|={'deep_insights','depth_gap'}
+    if number>1:fields|={'revision'}
+    require(isinstance(report,dict) and set(report)==fields,'Invalid synthesis fields')
+    require(report.get('version') in (1,2,3,4) and report.get('agent')=='periodic-synthesis','Invalid synthesis author/version')
+    if number>1:validate_revision(reg,report,path,newly,previous,previous_path)
+    else:require(previous is None and previous_path is None,'Initial publication must not replace a predecessor')
     review_day=exact_date(report['review_date'])
     require(report['version']>=2 or review_day<V2_FROM,'Reports reviewed from 2026-12-26 must use synthesis contract v2')
-    require(report['version']==3 or review_day<V3_FROM,'Reports reviewed from 2026-12-27 must use synthesis contract v3 (intake_triage, cluster_review)')
+    require(report['version']>=3 or review_day<V3_FROM,'Reports reviewed from 2026-12-27 must use synthesis contract v3 (intake_triage, cluster_review)')
     fields=ITEM_V3 if report['version']>=3 else ITEM_V2 if report['version']>=2 else ITEM
     highs=0;shorts=set()
     require(report['base_sha']==base_sha,'Stale synthesis base')
@@ -194,6 +201,7 @@ def validate(reg,report,base_sha,path,newly=None):
     require(m and m.group(1)==report['cadence'] and m.group(2)==report['period_end'],'Report path/cadence mismatch')
     start,end,review=(exact_date(report[x]) for x in ('period_start','period_end','review_date'))
     period(report['cadence'],start,end,review)
+    if report['version']==4:require(report['cadence']=='baseline' or end<review,'Calendar period must close before publication')
     for field in ('title','coverage','comparison','summary'):text_field(report,field)
     require(report['stats']==snapshot_stats(reg,start,end),'Snapshot statistics must be recomputed from base registry')
     by={n['id']:n for n in reg['nodes']}
@@ -236,23 +244,51 @@ def validate(reg,report,base_sha,path,newly=None):
             ranks=[PRIORITIES[i['priority']] for i in items]
             require(ranks==sorted(ranks,reverse=True),f'{section} must be ordered from highest to lowest priority')
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
-    if report['version']==3:validate_triage(reg,report,set(newly or ()))
+    if report['version']==4:validate_depth(reg,report)
+    if report['version']>=3:validate_triage(reg,report,set(newly or ()))
     return sum(len(report[s]) for s in SECTIONS)
 
-def newly_ingested(base,reg,review_date):
-    """Verified leaves present at base but absent from the base of the latest earlier report."""
-    prior=[]
-    for p in git('ls-tree','-r','--name-only',base,'synthesis').splitlines():
-        if REPORT.fullmatch(p):
-            r=json.loads(git('show',f'{base}:{p}'))
-            if r['review_date']<=review_date:prior.append((r['review_date'],r['base_sha']))
-    ids=lambda g:{n['id'] for n in g['nodes'] if n['kind']=='evidence' and n['status']=='已核实'}
-    if not prior:return ids(reg)
-    old=json.loads(git('show',f'{max(prior)[1]}:registry.json'))
+def base_reports(base):
+    return {p:json.loads(git('show',f'{base}:{p}')) for p in git('ls-tree','-r','--name-only',base,'synthesis').splitlines() if report_file(p)}
+
+def newly_ingested(base,reg,path,reports=None):
+    reports=base_reports(base) if reports is None else reports
+    prev=predecessor(reports,path);ids=lambda g:set(verified_events(g))
+    if prev is None:return ids(reg)
+    old=json.loads(git('show',f"{reports[prev]['base_sha']}:registry.json"))
     return ids(reg)-ids(old)
 
+REV_FIELDS={'number','previous_report','change_summary','new_evidence_ids'}
+MATERIAL_FIELDS={'title','headline','change','assessment','boundary','implication','signals','stages','next_check','priority','hype_gap'}
+def material_signature(report):
+    def item_fields(item):
+        v={k:w for k,w in item.items() if k in MATERIAL_FIELDS}
+        if 'stages' in v:v['stages']=[{k:w for k,w in st.items() if k!='evidence_ids'} for st in v['stages']]
+        return v
+    result={s:sorted(json.dumps(item_fields(it),ensure_ascii=False,sort_keys=True) for it in report[s]) for s in SECTIONS}
+    result['deep_insights']=sorted(json.dumps({'claim':i['strategic_judgment']['claim'],'decision':i['strategic_judgment']['decision'],
+       'control_points':sorted(q['control_point'] for q in i['research_layout'])},ensure_ascii=False,sort_keys=True) for i in report.get('deep_insights',[]))
+    return result
+
+def validate_revision(reg,report,path,newly,previous,previous_path):
+    c,e,n=report_parts(path);rev=report.get('revision')
+    require(report.get('version')==4 and isinstance(rev,dict) and set(rev)==REV_FIELDS,'Revision must use v4 and explicit metadata')
+    require(type(rev['number']) is int and rev['number']==n and previous is not None and rev['previous_report']==previous_path,
+            'Wrong revision or predecessor')
+    require(report_parts(previous_path)==(c,e,n-1),'Predecessor must be same period and exact preceding revision')
+    require(previous['period_start']==report['period_start'] and previous['period_end']==report['period_end'] and
+            previous['cadence']==report['cadence'] and exact_date(previous['review_date'])<=exact_date(report['review_date']),'Revision may not change period or predate predecessor')
+    text_field(rev,'change_summary');ids=rev['new_evidence_ids']
+    require(isinstance(ids,list) and ids and all(isinstance(i,str) for i in ids) and len(ids)==len(set(ids)),'Revision requires new evidence')
+    events=verified_events(reg);start=exact_date(report['period_start'])
+    require(all(i in set(newly or ()) and events.get(i) is not None and start<=events[i]<=e for i in ids),'Revision triggers must be newly verified dated evidence in the exact period')
+    require(material_signature(previous)!=material_signature(report),'No material change: record review instead')
+    cited={i for s in SECTIONS for it in report[s] for i in it['evidence_ids']+it['counter_evidence_ids']}|depth_refs(report)
+    included={t['id'] for t in report.get('intake_triage',[]) if t.get('decision') in ('纳入研判','并入既有判断')}
+    require(set(ids)<=(cited|included),'Revision trigger not used in judgment')
+
 def changed_paths(changes):
-    added=[p for status,p in changes if status=='A' and (REPORT.fullmatch(p) or ADDENDUM.fullmatch(p) or HYPE_ADDENDUM.fullmatch(p))]
+    added=[p for status,p in changes if status=='A' and (report_file(p) or ADDENDUM.fullmatch(p) or HYPE_ADDENDUM.fullmatch(p))]
     # A new report feeds registry.trends.expectation_queue (its unplaced items become gaps), so the
     # regenerated registry.json / TREE.md may change with it; quality rebuilds and diffs them.
     rest=set(map(tuple,changes))-{('A',added[0]) if added else None,('M','tree.html')}
@@ -282,8 +318,12 @@ def main():
         return
     registry=json.loads(git('show',f'{base}:registry.json'))
     report=json.loads((ROOT/path).read_text(encoding='utf-8'))
-    count=validate(registry,report,base,path,newly_ingested(base,registry,report['review_date']) if report.get('version')==3 else None)
-    print(f'Synthesis gate: {count} evidence-anchored research items, exact base {base}; no knowledge nodes edited.')
+    require(report.get('version')==4,'All newly published reports/revisions must use v4')
+    reports=base_reports(base);prior=predecessor(reports,path)
+    revision=report_parts(path)[2]>1
+    count=validate(registry,report,base,path,newly_ingested(base,registry,path,reports),
+                   reports[prior] if revision else None,prior if revision else None)
+    print(f'Synthesis gate: {count} anchored research items; {len(report["deep_insights"])} deep insights; exact base {base}; no knowledge nodes edited.')
 
 if __name__=='__main__':
     try:main()

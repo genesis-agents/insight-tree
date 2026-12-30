@@ -59,3 +59,7 @@ daily/manual 必须记录四条路径（2026-12-28 起加 market 共五条；不
 
 ## 动态信源独立审核
 遵循 [SOURCE_RADAR.md](SOURCE_RADAR.md)；实际打开原始来源、同域审查后，由来源发现 Agent 通过独立受保护 source-admission/ PR 纯追加信源与审计。每次 discovery 根据实际覆盖交错轮转，准入不计已访问。
+
+
+## 独立主干轮转与待发布隔离
+每个 discovery 调度槽遵循 SCHEDULER.md 的实时 `growth_plan`，以该主干独立检索、按 lane/window 延续审计；网络安全不得被网络互联事件替代。未完成原始查询的槽不算覆盖。待发布的已核实候选如阻塞于构建、写锁或预算，使用稳定 ID 和明确前置条件放入同一调度台账的 deferred 队列，不能在新发现槽反复重新核实。其余原始资料、语义去重、指标、期望及完整审计门禁不变。

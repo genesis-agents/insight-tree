@@ -262,4 +262,49 @@ class ResearchFirstPresentationTests(unittest.TestCase):
         self.assertIn('related_verified_events',review)
         self.assertIn('非支撑结论',review)
         self.assertIn('结构演进、实时审核队列与规则',review)
+class DepthV4Tests(unittest.TestCase):
+    def setUp(self):
+        self.r=deepcopy(REPORT);self.r['version']=4;self.r['depth_gap']=None
+        self.d={'headline':'共享控制与局部约束',
+            'signals':[{'evidence_id':f'e-{i}','observation':f'Observation {i}'} for i in (1,2,3)],
+            'contradiction':{'driver':'Shared access','constraint':'Tail latency','driver_evidence_ids':['e-1'],'constraint_evidence_ids':['e-2']},
+            'mechanism':{'steps':[{'from':'A','to':'B','explanation':'Observed access','claim_type':'直接证据','evidence_ids':['e-1']},
+                {'from':'B','to':'C','explanation':'Possible contention','claim_type':'解释性假设','evidence_ids':['e-2','e-3']}],
+                'alternative':'Different workloads','boundary':'Only observed settings'},
+            'strategic_judgment':{'claim':'Prioritize admission controls','why_now':'Three new observations','decision':'Compare isolation policies','decision_boundary':'Under mixed load','falsifier':'No improvement after isolation','status':'研究假设'},
+            'research_layout':[{'priority':'P0','control_point':'Admission','question':'Where to isolate?','method':'Controlled mixed workload','baseline':'FIFO',
+                'metrics':[{'name':'P99','unit':'ms','direction':'降低'},{'name':'Throughput','unit':'req/s','direction':'不恶化'}],
+                'success_criterion':'Tail lower with throughput preserved','stop_criterion':'Tail or throughput worse','evidence_ids':['e-2']}],
+            'counter_evidence_ids':[],'counter_case':'No direct counterexample yet; compare no-contention case',
+            'related_items':[{'section':'key_trends','index':0}]}
+        self.r['deep_insights']=[self.d]
+    def test_depth_chain(self):
+        self.assertEqual(validate(R,self.r,'base',PATH,{'e-3'}),1)
+    def test_depth_gap(self):
+        self.r['deep_insights']=[]
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+        self.r['depth_gap']={'reason':'Insufficient comparable evidence','missing_evidence':'Field results','next_research':'Compare operators'}
+        self.assertEqual(validate(R,self.r,'base',PATH),1)
+    def test_reject_disconnected(self):
+        self.d['mechanism']['steps'][1]['from']='X'
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_reject_duplicate_evidence(self):
+        self.d['signals'][2]['evidence_id']='e-1'
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_reject_same_side_anchors(self):
+        self.d['contradiction']['constraint_evidence_ids']=['e-1']
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_reject_unlabelled_inference(self):
+        self.d['mechanism']['steps'][1]['claim_type']='事实'
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_reject_unmeasurable(self):
+        self.d['research_layout'][0]['metrics'].pop()
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_reject_repeated_description(self):
+        self.d['strategic_judgment']['claim']='Observation 1'
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+    def test_open_period(self):
+        self.r['review_date']='2026-12-27'
+        with self.assertRaises(ValueError):validate(R,self.r,'base',PATH)
+
 if __name__=='__main__':unittest.main(verbosity=2)
