@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 81,
+    "requests": 90,
     "cap": 171,
-    "cursor": "groq.com"
+    "cursor": "hitachienergy.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -916,6 +916,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "gsma.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "gtt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "hai.stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hamamatsu.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "hitachienergy.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1030,5 +1059,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:52:36.052871Z"
+  "updated_at": "2026-12-30T00:53:24.800434Z"
 }

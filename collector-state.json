@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 81,
+    "requests": 90,
     "cap": 171,
-    "cursor": "groq.com"
+    "cursor": "hitachienergy.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -914,6 +914,35 @@
       "groq.com": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "gsma.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "gtt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "hai.stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hamamatsu.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "hitachienergy.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -5629,7 +5658,7 @@
       "route_url": "https://hai.stanford.edu/",
       "preferred_url": "https://hai.stanford.edu/",
       "route_kind": "page",
-      "digest": "e157889bef37198686c0da39c94fb66d6b051a58683aff663bb8e64675150c3a",
+      "digest": "bf9dd9aefd25983e3f56eb15bf607f0b49e8cef9f3563da3f7a8b2ea384149ca",
       "etag": null,
       "modified": null,
       "seen": [
@@ -5702,7 +5731,7 @@
       "route_kind": "page",
       "digest": "eea670edc4a85009e5e5346902a3c7f64058e059010c368f6269d44f0a31db6f",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 22:29:15 GMT",
+      "modified": "Wed, 30 Dec 2026 00:53:14 GMT",
       "seen": [
         "67f49c1c508458ca17903caea8799f6464591024220b1d43377b4be2de96f194",
         "b8976bd9d77889e44430dc950b42c26e4813e059ce92cd89bbee93be9556fe87",
@@ -5792,7 +5821,7 @@
       "route_kind": "page",
       "digest": "5b95eb415c7f1af40e1bb76f6d1acb16f38c3b9c241500ba61f5113221f87c46",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 22:03:32 GMT",
+      "modified": "Wed, 30 Dec 2026 00:29:20 GMT",
       "seen": [
         "70edceac75e3345019e39f3383edce36afa31bf0b5fedf116417114f646a00cd",
         "1b35d1b04cb83698ef87d729f38314e5c30a9c21409f795ee6acd61a4cc97ccc",
@@ -8664,5 +8693,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:52:36.052871Z"
+  "updated_at": "2026-12-30T00:53:24.800434Z"
 }

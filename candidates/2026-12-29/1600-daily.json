@@ -747,6 +747,40 @@
       "reason": "conditional response",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "gsma.com",
+      "status": "blocked",
+      "reason": "robots HTTP 403",
+      "requests": 1
+    },
+    {
+      "domain": "gtt.net",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "hai.stanford.edu",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "hamamatsu.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "hitachienergy.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
