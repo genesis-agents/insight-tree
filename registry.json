@@ -7822,6 +7822,129 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+      "title": "BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM 量子安全连接",
+      "source_type": "运营商官方新闻稿（BT Newsroom）",
+      "event_date": "2026-12-14",
+      "event_key": "bt-ciena-quantum-safe-510km-20261214",
+      "parent": "sec-pqc",
+      "summary": "BT Group 在 Manchester 至 Croydon 的 510 公里固定网络光纤路由上开通英国首条城际量子安全连接试验，采用 Ciena Waveserver 高速 Layer 1 加密结合 NIST 标准 ML-KEM（FIPS 203）后量子算法。",
+      "checked_date": "2026-12-29",
+      "source_key": "url:https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+      "id": "e-2dd96597548fa88142766054",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "BT Group",
+        "Ciena",
+        "Waveserver",
+        "ML-KEM",
+        "量子安全"
+      ],
+      "related": [],
+      "entities": [
+        "org-1db9e4de9eaff213",
+        "tech-16e7fcb5f951c374"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "bt",
+            "mention": "BT Group",
+            "verification": "原文发布方为 BT，连接部署在其固定网络上。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "BT Group",
+              "type": "organization",
+              "aliases": [
+                "BT Group"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ciena",
+            "mention": "Ciena",
+            "verification": "原文称使用 Ciena Waveserver 高速加密技术。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "canonical_id": "org-1db9e4de9eaff213"
+          },
+          {
+            "key": "waveserver",
+            "mention": "Waveserver",
+            "verification": "原文称 Ciena Waveserver 结合 Layer 1 加密与 ML-KEM。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "Ciena Waveserver",
+              "type": "product",
+              "aliases": [
+                "Ciena Waveserver",
+                "Waveserver"
+              ],
+              "distinct_from": {
+                "product-e4f2cf70c8466764": "WaveLogic 6 Nano 为相干光模块，Waveserver 为光传输加密平台，不同产品。"
+              }
+            }
+          },
+          {
+            "key": "ml-kem",
+            "mention": "ML-KEM",
+            "verification": "原文称 Waveserver 采用 NIST 标准 ML-KEM（FIPS 203）后量子算法。",
+            "canonical_id": "tech-16e7fcb5f951c374"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "waveserver",
+            "predicate": "implements",
+            "object": "ml-kem",
+            "statement": "Ciena Waveserver 实现 NIST ML-KEM（FIPS 203）后量子密钥封装并结合 Layer 1 加密。",
+            "boundary": "限原文所述该平台配置，未披露对称算法细节。",
+            "verification": "原文明确 Waveserver combines Layer 1 encryption with ML-KEM (FIPS 203)。",
+            "semantics": {
+              "subject_role": "hardware",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Section: 正文第三段",
+              "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 302,
+        "base_sha": "143ea3fb4e5bd3d7a6da15cf40b238150e43405d"
+      },
+      "path": "nodes/e-2dd96597548fa88142766054.md",
+      "resolved_entities": [
+        {
+          "id": "org-1db9e4de9eaff213",
+          "name": "Ciena",
+          "type": "organization",
+          "matched_aliases": [
+            "Ciena"
+          ]
+        },
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "name": "ML-KEM",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-KEM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "checked_date": "2026-12-28",
       "summary": "Avicena 与 Ennostar 宣布合作，由 Ennostar 代工制造并供应 microLED 产品用于 Avicena LightBundle 光互联方案，合作覆盖代工、工艺开发与量产，面向 AI scale-up 与 scale-in 基础设施。",
       "parent": "o-microled",
@@ -30936,10 +31059,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
+        "pending": 74,
         "closed": 66,
-        "entity_candidates": 64,
-        "relation_candidates": 63,
+        "entity_candidates": 66,
+        "relation_candidates": 64,
         "trend_candidates": 4
       },
       "items": [
@@ -31523,6 +31646,65 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-2dd96597548fa88142766054",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "bt",
+              "mention": "BT Group",
+              "verification": "原文发布方为 BT，连接部署在其固定网络上。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "BT Group",
+                "type": "organization",
+                "aliases": [
+                  "BT Group"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "waveserver",
+              "mention": "Waveserver",
+              "verification": "原文称 Ciena Waveserver 结合 Layer 1 加密与 ML-KEM。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "Ciena Waveserver",
+                "type": "product",
+                "aliases": [
+                  "Ciena Waveserver",
+                  "Waveserver"
+                ],
+                "distinct_from": {
+                  "product-e4f2cf70c8466764": "WaveLogic 6 Nano 为相干光模块，Waveserver 为光传输加密平台，不同产品。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "waveserver",
+              "predicate": "implements",
+              "object": "ml-kem",
+              "statement": "Ciena Waveserver 实现 NIST ML-KEM（FIPS 203）后量子密钥封装并结合 Layer 1 加密。",
+              "boundary": "限原文所述该平台配置，未披露对称算法细节。",
+              "verification": "原文明确 Waveserver combines Layer 1 encryption with ML-KEM (FIPS 203)。",
+              "semantics": {
+                "subject_role": "hardware",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Section: 正文第三段",
+                "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-16e7fcb5f951c374"
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34364,7 +34546,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 162,
+      "verified_evidence": 163,
       "evidence_with_relations": 64,
       "entities_with_relations": 124,
       "trends_with_related_evidence_pending_review": 35,
@@ -37078,6 +37260,18 @@
           "source_url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-becomes-the-first-and-only-sase-platform-to-support-modern-post/",
           "source_type": "厂商官方公告",
           "checked_date": "2026-12-24",
+          "parent": "sec-pqc"
+        },
+        {
+          "id": "evt-5b416feadc35ee1d079dbf8bfb43bcc0",
+          "event_key": "bt-ciena-quantum-safe-510km-20261214",
+          "evidence_id": "e-2dd96597548fa88142766054",
+          "title": "BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM 量子安全连接",
+          "event_date": "2026-12-14",
+          "date_precision": "day",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
+          "source_type": "运营商官方新闻稿（BT Newsroom）",
+          "checked_date": "2026-12-29",
           "parent": "sec-pqc"
         },
         {
@@ -40953,6 +41147,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-a8dfe8356d6f3758f6c36b5da19382db",
+          "kind": "semantic_enrichment",
+          "target_id": "e-2dd96597548fa88142766054",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -41963,15 +42165,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 162,
+        "events": 163,
         "active_assertion_anchors": 97,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 87,
-        "tasks": 151,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "d842fe925b02d602d9a65885a9d83c8e9ddb75fed5b1afaded6783f4b40168c5"
+      "snapshot": "df2118e749de3faa66c36df33ee4cf57b7bd2c73ad10bab89d3af153da025369"
     }
   },
   "trends": {
@@ -42757,6 +42959,40 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 9,
+        "publishers": 6,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          8
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-2dd96597548fa88142766054",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-786b8dee6cdbe805",
         "title": "Post-Quantum Cryptography",
@@ -42784,38 +43020,6 @@
           "e-8404fc9e9c942bd9d79bc14d",
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 8,
-        "publishers": 5,
-        "organizations": [
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          7
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-1173d7fe8c68146d7c3ddcad",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-bc0c70d58eaaf4d898fe71c9",
           "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
