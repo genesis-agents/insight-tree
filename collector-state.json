@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 0,
+    "requests": 11,
     "cap": 171,
-    "cursor": "abb.com"
+    "cursor": "aligneddc.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -335,7 +335,37 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "3gpp.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "airia.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      }
+    },
     "slots": [
       "13:00"
     ],
@@ -610,9 +640,9 @@
       "route_url": "https://www.3gpp.org/",
       "preferred_url": "https://www.3gpp.org/",
       "route_kind": "page",
-      "digest": "60c80e6c2c81692673bc26a5e6c2424f65f1c4442eba0ef54d2705df5e657647",
+      "digest": "172761daeea1c41aa1ab355a92ec9f28ea8d6c970b0980f8ec0e28b02ebcc584",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 18:54:03 GMT",
+      "modified": "Wed, 30 Dec 2026 18:30:11 GMT",
       "seen": [
         "40133b8c44eeec4f2df47848bc2b81095c6d0f3c6bd0435b450c62531d73c166",
         "146f9ade822b5fbd1e3db5016d4dfefd9f02a2054bf46545d6ac2e25cf7d0dac",
@@ -694,16 +724,18 @@
         "a47b74f44e3564c3192e36d6401b9510b8ed51bc2010a650ed3fa377aeef1b75",
         "fcef7043969a2ce4e04d589f5e9270a84d080e03e18f37c2313d9364f951fe65",
         "b3baa2877e18d4b83ce817c442adfa6116153e0f048443572fb8f8e01a08eabc"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "abb.com": {
       "preferred_url": "https://www.abb.com/global/en",
       "route_url": "https://www.abb.com/global/en",
       "route_kind": "page",
-      "digest": "a22126e03d6ecbc6619bd570e1fdee054cdaf4930059bd45640915cccc01c8ea",
-      "etag": "\"5dd7-663c90b22cefb-gzip\"",
-      "modified": "Tue, 29 Dec 2026 17:23:06 GMT",
-      "seen": []
+      "digest": "6ce2854f3d44287409a25f2cd2192ddc99a8492583fcf2f0f6d0258a3749aff7",
+      "etag": "W/\"5dd7-663dddde140a0-gzip\"",
+      "modified": "Wed, 30 Dec 2026 18:13:41 GMT",
+      "seen": [],
+      "last_attempt_day": "2026-12-30"
     },
     "acacia-inc.com": {
       "route_url": "https://acacia-inc.com/comments/feed/",
@@ -751,7 +783,9 @@
       ]
     },
     "accelink.com": {},
-    "acm.org": {},
+    "acm.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "ai-ran.org": {
       "route_url": "https://ai-ran.org/",
       "preferred_url": "https://ai-ran.org/",
@@ -855,7 +889,7 @@
       "route_url": "https://aligneddc.com/",
       "preferred_url": "https://aligneddc.com/",
       "route_kind": "page",
-      "digest": "f9be7861de3377bf34d726fd596b21d8cd509e79e7933c1b618db47e3b56f05b",
+      "digest": "02787c0991428070eee393346f8ccc6622b69cdb2f35ad8e75c323d5e9e992d7",
       "etag": null,
       "modified": null,
       "seen": [
@@ -900,7 +934,8 @@
         "f0af2c6173cf7ed7f82ad79a686be4c6781dee9eb0cda3fffd1cbe0df6b6ca2d",
         "8259083d7460e09db99293fb8d7edc049bc10fc46e49c010efd35f7127301250",
         "2386fecdabe9e6e6d04298c1b0b58bb33094f10943e507932a2e154b3c8893cb"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "amd.com": {
       "preferred_url": "https://www.amd.com/en.html",
@@ -8071,8 +8106,8 @@
       "route_url": "https://airia.com/",
       "preferred_url": "https://airia.com/",
       "route_kind": "page",
-      "digest": "6d36b3b9df314822d7ef315b979f40e0c9264d14abbbb3c340b4e817fbd40838",
-      "etag": "\"03fb3cb87bef0c950fe99a5800b6806a\"",
+      "digest": "d663af8e08d0707b244ab9c81294601114712a243f7f9834da8e32ca61bfc1ef",
+      "etag": "\"3de5c60923439f4de8abecb2f55ad6b9\"",
       "modified": null,
       "seen": [
         "c09848383e71efe89f0723674295e50c68033ea022d3e764f7391872b7596679",
@@ -8100,7 +8135,8 @@
         "37065406542c332b89050932a850ad2e7864a7631442f7895ff4685a5fa4b08f",
         "e2016382f91779b616399ba1303131cbfd413f9be33fe931a1b34d9914f63951",
         "4d57fe8493eb2495e553ff7fd681f30c9d646cbcd2d541ae4b2adadf40f71120"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "arcticwolf.com": {
       "route_url": "https://arcticwolf.com/comments/feed/",
@@ -8358,5 +8394,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:29:53.947943Z"
+  "updated_at": "2026-12-30T18:30:47.862965Z"
 }

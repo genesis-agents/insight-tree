@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 0,
+    "requests": 11,
     "cap": 171,
-    "cursor": "abb.com"
+    "cursor": "aligneddc.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -335,7 +335,37 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "3gpp.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "airia.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      }
+    },
     "slots": [
       "13:00"
     ],
@@ -724,5 +754,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:29:53.947943Z"
+  "updated_at": "2026-12-30T18:30:47.862965Z"
 }
