@@ -2,7 +2,7 @@ import sys,pathlib,unittest,copy,json
 sys.path[:0]=[str(pathlib.Path(__file__).resolve().parents[1]/d) for d in ('core','pipeline','guards','tests')]
 from datetime import date
 from layer_growth import tasks,choose,close_layer
-from scheduler_state import initial,dispatch,close,Hold
+from scheduler_state import initial,dispatch,close,Hold,reserve_converted_trial
 from synthesis_cycle import plan
 from synthesis_depth_guard import validate_theme_coverage
 from trend_work_guard import validate_review,validate_adoption
@@ -31,6 +31,21 @@ class FourLayer(unittest.TestCase):
    self.assertEqual(s['days'][day]['reserved'],80)
   self.assertEqual(set(roles),{'discovery','structure','trend','synthesis'})
   self.assertEqual(roles.count('discovery'),6)
+ def test_single_converted_maintenance_trial_no_new_daily_budget(self):
+  day='2026-12-31';slot=day+'T17:00';now=day+'T22:00:00Z';at=day+'T21:00:00Z'
+  s=initial('2026-12-24');s['days'][day]={'reserved':180,'slots':[],'maintenance_reservations':[{'kind':'operator-cleanup','reserved':100,'at':at}]}
+  args=dict(slot=slot,owner='test-converted-001',now=now,registry=R,base_sha=BASE,authorization='manual-converted-research-001',source_at=at,used_before_conversion=35)
+  with self.assertRaises(Hold):dispatch(s,slot=slot,owner=args['owner'],now=now,registry=R,radar=RAD,base_sha=BASE,synthesis_units=[])
+  with self.assertRaises(Hold):reserve_converted_trial(s,**{**args,'used_before_conversion':81})
+  x=reserve_converted_trial(s,**args);self.assertEqual(x['days'][day]['reserved'],180);self.assertEqual(x['lease']['layer_plan']['theme'],'security')
+  self.assertEqual(x['lease']['role'],'trend');self.assertIsNone(s['lease']);self.assertEqual(len(x['days'][day]['trial_transfers']),1)
+  with self.assertRaises(Hold):reserve_converted_trial(x,**args)
+  with self.assertRaises(Hold):close(x,owner=args['owner'],now=now,requests=21,outcome='budget',note='overflow')
+  y=close(x,owner=args['owner'],now=now,requests=15,outcome='budget',note='source review; publication pending',layer_receipt={'status':'not_attempted','reason':'not published'})
+  self.assertFalse(y['halted']);self.assertIsNone(y['lease']);self.assertNotIn('trial',y);self.assertEqual(y['days'][day]['reserved'],180)
+  with self.assertRaises(Hold):reserve_converted_trial(y,**{**args,'slot':day+'T17:01','owner':'test-converted-002','authorization':'manual-converted-research-002'})
+  z=close(x,owner=args['owner'],now=now,requests=3,outcome='429',note='verified termination recovery only',previous_terminated=True)
+  self.assertTrue(z['halted']);self.assertIn('trial',z)
  def test_no_repeated_review_on_daily_main_change(self):
   s=initial('2026-12-24');u=tasks(R,BASE,s,'trend')[0]
   self.assertEqual(u['theme'],'security')

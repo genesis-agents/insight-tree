@@ -20,7 +20,7 @@ MAX_DAILY=80
 
 from growth_policy import discovery_plan, maintenance_plan, close_growth
 from synthesis_cycle import validate_unit, record_close
-from layer_growth import validate_unit as validate_layer_unit, close_layer, choose as choose_layer
+from layer_growth import validate_unit as validate_layer_unit, close_layer, choose as choose_layer, tasks as layer_tasks
 
 class Hold(ValueError): pass
 
@@ -57,11 +57,24 @@ def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context
     if role not in ROLES or not re.fullmatch(r"[A-Za-z0-9_-]{8,128}",owner): raise Hold("invalid owner/role")
     day=planned.date().isoformat()
     b=s["days"].setdefault(day,{"reserved":0,"slots":[]})
-    if slot in b["slots"] or b["reserved"]+LIMIT>MAX_DAILY: raise Hold("slot or daily limit exhausted")
+    transfer=None
+    if manual and trial.get("maintenance_transfer") is not None:
+        x=trial["maintenance_transfer"]
+        if not isinstance(x,dict) or set(x)!={"source_at","used_before_conversion","reserved"} or x["reserved"]!=LIMIT:
+            raise Hold("invalid maintenance transfer")
+        if role!="trend" or trial.get("theme")!="security" or t.astimezone(TZ).date().isoformat()!=day:
+            raise Hold("converted trial only permits current-day security trend validation")
+        matches=[r for r in b.get("maintenance_reservations",[]) if r.get("at")==x["source_at"] and r.get("kind")=="operator-cleanup"]
+        if len(matches)!=1 or type(x["used_before_conversion"]) is not int or not 0<=x["used_before_conversion"]<=matches[0].get("reserved",0)-LIMIT:
+            raise Hold("insufficient unused authorized maintenance reservation")
+        if b["reserved"]<matches[0]["reserved"] or any(y.get("source_at")==x["source_at"] or y.get("authorization")==trial["authorization"] for v in s["days"].values() for y in v.get("trial_transfers",[])):
+            raise Hold("maintenance reservation already converted or inconsistent")
+        transfer={**x,"authorization":trial["authorization"],"slot":slot,"owner":owner,"role":role,"theme":"security"}
+    if slot in b["slots"] or (transfer is None and b["reserved"]+LIMIT>MAX_DAILY): raise Hold("slot or daily limit exhausted")
     if any(x["owner"]==owner for x in s["rounds"]): raise Hold("duplicate owner")
     # Reserve at least two of the four ordinary turns for fresh discovery
     # if all slots run; non-discovery roles share the remaining two.
-    if role!="discovery" and sum(r.get("slot","")[:10]==day and r.get("role")!="discovery"
+    if transfer is None and role!="discovery" and sum(r.get("slot","")[:10]==day and r.get("role")!="discovery"
                                 for r in s["rounds"])>=2:
         raise Hold("two non-discovery turns already used; preserve fresh discovery")
     plan=None
@@ -91,13 +104,18 @@ def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context
             layer=validate_layer_unit(layer_context["unit"],layer_context["registry"],layer_context["base_sha"],s,role)
         except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
     elif layer_context is not None:raise Hold("layer context requires structure or trend role")
-    b["slots"].append(slot); b["reserved"]+=LIMIT
+    if transfer is not None and (layer is None or layer.get("theme")!="security"):
+        raise Hold("trial must use exact security trend work unit")
+    b["slots"].append(slot)
+    if transfer is None:b["reserved"]+=LIMIT
+    else:b.setdefault("trial_transfers",[]).append(transfer) # already reserved: no double charge, no refund
     s["lease"]={"slot":slot,"owner":owner,"role":role,"started_at":iso(t),
                 "deadline":iso(t+timedelta(minutes=10)),"requests":None,"phase":"admitted",
                 "cursor":s["next_cursor"]}
     if plan is not None:s["lease"]["growth_plan"]=plan
     if synth is not None:s["lease"]["synthesis_plan"]=synth
     if layer is not None:s["lease"]["layer_plan"]=layer
+    if transfer is not None:s["lease"]["maintenance_transfer"]=transfer
     if trial is not None:
         trial.update(status="in_progress",owner=owner)
     s["updated_at"]=iso(t)
@@ -114,6 +132,25 @@ def dispatch(s,*,slot,owner,now,registry,radar,base_sha,synthesis_units):
     elif role=="synthesis":kw["synthesis_context"]=unit
     else:kw["layer_context"]={"registry":registry,"base_sha":base_sha,"unit":unit}
     return reserve(s,slot=slot,owner=owner,role=role,now=now,**kw)
+
+def reserve_converted_trial(s,*,slot,owner,now,registry,base_sha,authorization,source_at,used_before_conversion):
+    """One exact security trend trial using 20 already-reserved maintenance calls.
+    The only state transition creates both the trial authorization and its lease;
+    commit the result using normal control-ref CAS before any research.
+    Ordinary dispatch and its 80/day limit are unchanged.
+    """
+    if s.get("trial") is not None or s.get("lease") or s.get("halted"):
+        raise Hold("existing trial, active lease or halt")
+    try:units=layer_tasks(registry,base_sha,s,"trend")
+    except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
+    if not units or units[0]["theme"]!="security":raise Hold("no exact next security trend unit")
+    x=deepcopy(s)
+    x["trial"]={"kind":"manual","status":"armed","auto_retry":False,"allowed_slot":slot,
+                "authorization":authorization,"theme":"security","maintenance_transfer":{
+                   "source_at":source_at,"used_before_conversion":used_before_conversion,"reserved":LIMIT}}
+    return reserve(x,slot=slot,owner=owner,role="trend",now=now,
+                   layer_context={"registry":registry,"base_sha":base_sha,"unit":units[0]})
+
 
 def progress(s, *, owner, now, requests, phase, cursor=None, units=()):
     s=deepcopy(s); t=dt(now); l=s["lease"]
@@ -186,19 +223,24 @@ def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_se
     if trial is not None:
         if trial.get("status")!="in_progress" or trial.get("owner")!=owner: raise Hold("trial ownership mismatch")
         trial.update(status="awaiting_review",outcome=outcome)
-        s["halted"]=True
-        s["halt_reason"]="trial_429" if outcome=="429" else "trial_complete" if outcome!="uncertain" else "uncertain"
+        if trial.get("maintenance_transfer") is not None and outcome not in ("429","uncertain"):
+            # User explicitly authorized automatic restoration after clean close.
+            s.setdefault("manual_trial_history",[]).append({**trial,"status":"closed","closed_at":iso(t),"requests":requests})
+            s.pop("trial")
+        else:
+            s["halted"]=True
+            s["halt_reason"]="trial_429" if outcome=="429" else "trial_complete" if outcome!="uncertain" else "uncertain"
     s["lease"]=None; s["next_cursor"]=cursor; s["updated_at"]=iso(t)
     return s
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action",choices=["init","dispatch","reserve","progress","close"])
+    p.add_argument("action",choices=["init","dispatch","reserve","reserve_converted_trial","progress","close"])
     p.add_argument("input",help="JSON arguments or '-' to read stdin")
     args=p.parse_args()
     payload=json.load(sys.stdin) if args.input=="-" else json.loads(args.input)
     if args.action=="init": result=initial(**payload)
     else:
         state=payload.pop("state")
-        result={"dispatch":dispatch,"reserve":reserve,"progress":progress,"close":close}[args.action](state,**payload)
+        result={"dispatch":dispatch,"reserve":reserve,"reserve_converted_trial":reserve_converted_trial,"progress":progress,"close":close}[args.action](state,**payload)
     print(json.dumps(result,ensure_ascii=False,indent=2))
