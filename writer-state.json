@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "deploy-balanced-20261230",
+    "branch": "maintenance/balanced-growth-20261230",
+    "base_sha": "43790c76c3861ad46c987eed6054ffd404a9e340",
+    "acquired_at": "2026-12-30T14:45:42.578515Z"
+  },
   "last_release": {
     "owner": "star-digest-morning-2026-12-30-audit",
     "branch": "discovery/run-2026-12-30-morning",
