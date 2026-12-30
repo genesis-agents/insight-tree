@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 99,
+    "requests": 108,
     "cap": 171,
-    "cursor": "avicena.tech"
+    "cursor": "cerebras.ai"
   },
   "day": {
     "date": "2026-12-30",
@@ -620,6 +620,35 @@
         "route": "page"
       },
       "avicena.tech": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "equinix.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "gatech.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cerebras.ai": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -2051,7 +2080,9 @@
       ],
       "last_attempt_day": "2026-12-30"
     },
-    "ayarlabs.com": {},
+    "ayarlabs.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "azure.microsoft.com": {
       "preferred_url": "https://azure.microsoft.com/en-us",
       "route_url": "https://azure.microsoft.com/en-us",
@@ -2392,9 +2423,9 @@
       "route_url": "https://www.caterpillar.com/",
       "preferred_url": "https://www.caterpillar.com/",
       "route_kind": "page",
-      "digest": "584cea7447e3b9e5cc814dc9129cef2f542cb00c5170b458a841f2b6db173ca5",
-      "etag": "\"51b55-663c72f4bee58-gzip\"",
-      "modified": "Tue, 29 Dec 2026 15:10:03 GMT",
+      "digest": "82dabf970e9125bcee68b6435c7f2d835b31f54421da911f9c38f64ad0acd0d8",
+      "etag": "W/\"51b55-663db4d650a77-gzip\"",
+      "modified": "Wed, 30 Dec 2026 15:10:07 GMT",
       "seen": [
         "680e88ba42df722ba8a79af3f8eaeefde708def0c777c541c5c069cc8d53a331",
         "8aaf5f95237637fb07c87a158b13ecc4d19f89a6a66f25665b8d1218debd2ea1",
@@ -2476,7 +2507,8 @@
         "0aa30cfe46d62d72c7e7d6a888cc9145ad9d73b79d8caae0a1f83f104922af25",
         "790f4f5fe1b9c02a419a92e9771c866daeaf8cd77ad866f686dcfe8ad3f8b567",
         "5a36b818ccc330c7ff352058aba7468e16d165633b109b963465b171ef5d794b"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "celestica.com": {
       "route_url": "https://www.celestica.com/",
@@ -2542,8 +2574,8 @@
       "route_url": "https://www.cerebras.ai/",
       "preferred_url": "https://www.cerebras.ai/",
       "route_kind": "page",
-      "digest": "a43b727be34d2e0fc1a838a9368b13d1bb97c38eae97c67b4ffbcc4929a2a4d3",
-      "etag": "\"11b37lam5l9bso9\"",
+      "digest": "56228d0951bb46f5f6ef68d98fb92bae9ebd8ba32dc752c23b2321e64a0c049d",
+      "etag": "\"mcwql6pai5bsp6\"",
       "modified": null,
       "seen": [
         "c7518c16195a3e6efcd171b545d2064320176b5d83d1df3248cca0c819729c07",
@@ -2573,7 +2605,8 @@
         "2882257f0bfb5c1a40bb0d81d31df76ddc94a35bd43817b4f83eba21eb6e94f3",
         "b4642949fd94d367e949f85eaa3c10d67f20e6652d3faec6a8f3fb6e0907d66e",
         "c5b8de5c637e4a88d983b217d4332f3353f9ab1a7be14ac97a85403b57f0fbd0"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "ciena.com": {},
     "cisco.com": {
@@ -4628,9 +4661,9 @@
       "route_url": "https://www.equinix.com/",
       "preferred_url": "https://www.equinix.com/",
       "route_kind": "page",
-      "digest": "5eead9af1e3f308004d5cf29766cad5a036a0d1eb99198a0d8ffdf62ebe16050",
-      "etag": "\"2c2c5-662a053f35994-gzip\"",
-      "modified": "Mon, 14 Dec 2026 23:23:23 GMT",
+      "digest": "46c7bd68ab3b54716b5475cbb9a7f71c9a83039b7f252dccf80b3cd9182a1fdd",
+      "etag": "W/\"2c2c5-662a05402f7ac-gzip\"",
+      "modified": "Mon, 14 Dec 2026 23:23:24 GMT",
       "seen": [
         "290f1500a74825506ed9986b147070fba0eb03bf71396cc53ce4fa8bdc6bc80f",
         "a0387c0ee7e7c476f0b4344e0afa06c5aa71b3de20da2915a8680c130e953753",
@@ -4696,7 +4729,8 @@
         "10586ee89f49776b1cb3650d2b6e028c6e7940ad5401d88eb911747db496de9d",
         "0579003aa6a05ebef4a2ebb11b3e1b550fc7f5b15891f4a94095bda76b286a4e",
         "a18202050e08c242be5b01dfe51d4ef2cbe68e38dc51a8f9f1753f869116c596"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "ercot.com": {
       "route_url": "https://www.ercot.com/",
@@ -5261,7 +5295,8 @@
         "55406c4874a20996f3025969cdd795f3bcfd32ee4c21e9efb303b36c98cf6bce",
         "f5b8b8aefadbdbb12eb3d26676139ce36924ae01621fc31c7749c0616392b14b",
         "0405fdc352640712a54f35bd6951d55f0f5a6a877266608643a1b680305dfa05"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "gcore.com": {
       "route_url": "https://gcore.com/",
@@ -9084,5 +9119,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:38:39.654993Z"
+  "updated_at": "2026-12-30T18:39:26.331724Z"
 }

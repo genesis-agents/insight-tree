@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 99,
+    "requests": 108,
     "cap": 171,
-    "cursor": "avicena.tech"
+    "cursor": "cerebras.ai"
   },
   "day": {
     "date": "2026-12-30",
@@ -624,6 +624,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "equinix.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "caterpillar.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ayarlabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "gatech.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cerebras.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1014,5 +1043,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:38:39.654993Z"
+  "updated_at": "2026-12-30T18:39:26.331724Z"
 }
