@@ -177,3 +177,5 @@ page reads this state without extra external polls.
 
 ### L3 联合复核断点
 最新 main 的 registry.trends.review_groups 是待命题化的精确分组；全部 raw member/evidence 保留。layer_plan 含 group、source_urls、source_checks 和 remaining_evidence_ids。以控制分支 CAS 原子保存 partial 回执，每个检查提供实际原始 URL、发现和边界；提案和候选独立复核用不同 key/指纹，不能互相抄用。预留关闭请求；额度不足或源不可达不结案。输入变化重开。已完成联合组必须提交并验证真实候选 version:2 或 trends/dispositions 纯追加 PR 后才标 published；正式命题仍经独立复核与独立采纳。保持现有日期/槽/20次及80次上限、半数发现和周期公平轮转，不创建平行调度入口。
+
+L3 每个工作单元的最近尝试时间优先于主干轮转，平手再按主干与密度，保证未尝试任务不被反复阻塞项挤占。完成全部 source_checks 后优先一次发布机会；发布仍阻塞即返回公平队列，不反复占槽。

@@ -54,6 +54,7 @@ def tasks(reg,base,state,role):
             prior=state.get('layer_growth',{}).get('checkpoints',{}).get(key,{})
             checks=prior.get('checks',[]) if prior.get('fingerprint')==fp else []
             unit['source_checks']=checks
+            unit['checkpoint_at']=prior.get('checked_at') if checks else None
             unit['remaining_evidence_ids']=sorted(set(ids)-{x['evidence_id'] for x in checks})
         out.append(unit)
     def cluster_theme(c):
@@ -90,8 +91,14 @@ def tasks(reg,base,state,role):
     # and never-served work rather than perpetually favoring high-volume areas.
     density=Counter(root(i) for i in ev)
     def sort(x):
-        return (turns.get(role+':'+x['theme'],''),turns.get(x['key'],''),density[x['theme']],
-                0 if x['subject'].startswith(('trends/candidates/','adopt|')) else 1 if x['subject'].startswith('node|') else 2,-len(x['evidence_ids']),x['subject'])
+        turn=turns.get(x['key'],'');theme_turn=turns.get(role+':'+x['theme'],'')
+        kind=0 if x['subject'].startswith(('trends/candidates/','adopt|')) else 1 if x['subject'].startswith('node|') else 2
+        if role=='trend':
+            # Give a fully checkpointed unit ONE timely publication opportunity;
+            # if publishing blocks, subsequent attempts return to the fair queue.
+            ready=(bool(x.get('source_checks')) and not x.get('remaining_evidence_ids') and x.get('checkpoint_at')==turn) or (x['subject'].startswith('adopt|') and not turn)
+            return (not ready,turn,theme_turn,density[x['theme']],kind,-len(x['evidence_ids']),x['subject'])
+        return (theme_turn,turn,density[x['theme']],kind,-len(x['evidence_ids']),x['subject'])
     return sorted(out,key=sort)
 def choose(state,reg,base,units,day):
     """Route an existing slot, without inventing another slot or quota."""
@@ -137,7 +144,7 @@ def close_layer(state,unit,receipt,now):
             check(set(x)=={'evidence_id','source_url','finding','boundary'} and x['evidence_id'] in unit['remaining_evidence_ids'] and x['evidence_id'] not in seen,'unique exact remaining source check required')
             check(isinstance(x['source_url'],str) and x['source_url']==unit['source_urls'][x['evidence_id']] and all(isinstance(x[k],str) and len(x[k].strip())>=8 for k in ('finding','boundary')),'source check requires URL, finding and boundary')
             seen.add(x['evidence_id'])
-        g.setdefault('checkpoints',{})[unit['key']]={'fingerprint':unit['fingerprint'],'checks':prior+new}
+        g.setdefault('checkpoints',{})[unit['key']]={'fingerprint':unit['fingerprint'],'checks':prior+new,'checked_at':now}
         return
     if status=='not_attempted':
         check(set(receipt)==common,'unused work cannot claim evidence')

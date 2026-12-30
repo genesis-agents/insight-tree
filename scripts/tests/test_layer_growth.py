@@ -80,6 +80,27 @@ class FourLayer(unittest.TestCase):
   d={'version':1,'agent':'trend-proposal-agent','review_date':D,'base_sha':BASE,'decision':'暂不命题','group_review':a,'existing_ids':[],'reopen_condition':'Independent real production outcome'}
   self.assertEqual(validate_disposition('trends/dispositions/2026-12-31-test.json',d,by,[]),set(g['evidence_ids']))
   with self.assertRaises(ValueError):validate_disposition('trends/dispositions/2026-12-31-test.json',{**d,'decision':'已有命题覆盖'},by,[])
+ def test_trend_never_served_group_before_repeated_blocked_work(self):
+  r=copy.deepcopy(R)
+  for k in range(5):
+   nid=f'comm-branch-{k}';r['nodes'].append({'id':nid,'kind':'branch','parent':'communication'})
+   ids=[]
+   for i in range(3):
+    e=f'e-comm-{k}-{i}';ids.append(e);r['nodes'].append({'id':e,'kind':'evidence','parent':nid,'status':'已核实','event_key':e,'source_url':f'https://{e}.example.org/news','event_date':'2026-12-20'})
+   r['trends']['clusters'].append({'id':nid,'kind':'node','state':'待命题化','evidence_ids':ids})
+  s=initial('2026-12-24');all_keys={u['key'] for u in tasks(r,BASE,s,'trend')};seen=[]
+  for k in range(len(all_keys)):
+   u=tasks(r,BASE,s,'trend')[0];seen.append(u['key'])
+   close_layer(s,u,{'status':'not_attempted','reason':'Fixture blocked; never claim completion'},f'2026-12-31T12:{k:02}:00Z')
+  self.assertEqual(set(seen),all_keys)
+  self.assertEqual(len(seen),len(set(seen)))
+ def test_checkpoint_publication_once_then_fair(self):
+  s=initial('2026-12-24');u=tasks(R,BASE,s,'trend')[0]
+  checks=[{'evidence_id':i,'source_url':u['source_urls'][i],'finding':'Actual fixture observation','boundary':'Limited to this sample'} for i in u['evidence_ids']]
+  close_layer(s,u,{'status':'partial','source_checks':checks,'reason':'Ready for real publication in later slot'},'2026-12-31T12:00:00Z')
+  ready=tasks(R,BASE,s,'trend')[0];self.assertEqual(ready['key'],u['key']);self.assertEqual(ready['remaining_evidence_ids'],[])
+  close_layer(s,ready,{'status':'not_attempted','reason':'Publication blocked, preserve source checks'},'2026-12-31T15:00:00Z')
+  self.assertNotEqual(tasks(R,BASE,s,'trend')[0]['key'],u['key'])
  def test_wrong_receipt_rejected(self):
   s=initial('2026-12-24');u=tasks(R,BASE,s,'structure')[0]
   with self.assertRaises(ValueError):close_layer(s,u,{'status':'published','reviewed_ids':[],'reason':'fake','path':'proposals/structure-x.json','merge_commit':BASE},'now')
