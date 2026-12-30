@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "issue": 299,
+  "base_sha": "a735dbcd4f789e7990a6a846337232f78a7a63b3",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-a90d9817edae6eaaad1e1eb3",
+      "event_key": "pytorch-index-select-backward-amd-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-240389f4b730bad4"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 5,
+        "new_entity_candidates": 4,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-2dd96597548fa88142766054",
+      "event_key": "bt-ciena-quantum-safe-510km-20261214",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid candidate aliases"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-bc0c70d58eaaf4d898fe71c9",
+      "event_key": "aviatrix-fabric-10-2-mlkem1024-20261222",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-16e7fcb5f951c374"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 2,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
