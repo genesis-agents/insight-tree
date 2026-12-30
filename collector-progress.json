@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 40,
+    "requests": 48,
     "cap": 171,
-    "cursor": "eia.gov"
+    "cursor": "ercot.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -776,6 +776,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "energy.gov": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "epoch.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "epri.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "equinix.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ercot.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -890,5 +918,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:48:52.366045Z"
+  "updated_at": "2026-12-30T00:49:34.294070Z"
 }
