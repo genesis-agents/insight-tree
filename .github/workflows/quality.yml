@@ -53,7 +53,7 @@ jobs:
           git fetch --no-tags origin main:refs/remotes/origin/main
           changed=$(git diff --name-only --no-renames refs/remotes/origin/main...HEAD)
           python3 scripts/core/trend_engine.py --append-guard
-          if grep -Eq '^trends/(candidates|reviews)/' <<< "$changed"; then
+          if grep -Eq '^trends/(candidates|reviews|dispositions)/' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != trends/* ]]; then
               echo "Trend work requires trends/ branch and independent append guard." >&2
               exit 1

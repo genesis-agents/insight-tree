@@ -212,6 +212,7 @@ def close(s, *, owner, now, requests, outcome, note, cursor=None, retry_after_se
     lp=l.get("layer_plan")
     if lp is not None and outcome not in ("429","uncertain"):
         if isinstance(layer_receipt,dict) and layer_receipt.get("status")!="not_attempted" and not requests:raise Hold("actual review requires recorded requests")
+        if isinstance(layer_receipt,dict) and layer_receipt.get('status')=='partial' and (requests is None or requests<len(layer_receipt.get('source_checks',[]))):raise Hold('one real request per recorded source check required')
         try:close_layer(s,lp,layer_receipt,iso(t))
         except (ValueError,KeyError,TypeError) as e:raise Hold(str(e)) from e
     elif layer_receipt is not None:raise Hold("no usable layer plan or uncertain outcome")

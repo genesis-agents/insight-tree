@@ -7,6 +7,23 @@ ROOT=Path(__file__).resolve().parents[2]
 TEMPLATE=(ROOT/'scripts/templates/tree-template.html').read_text()
 class UIScalingTest(unittest.TestCase):
     @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
+    def test_signal_review_status_distinguishes_report_and_claim(self):
+        w=(ROOT/'scripts/templates/workspace-template.html').read_text()
+        js=w[w.index('function clusterReviewState('):w.index('function emergingItems(')]
+        fixture="""const a={kind:'node',id:'pqc',title:'PQC',state:'待命题化',last:'2026-12-24',organizations:[],evidence_ids:['a','b','c']};
+const b={...a,kind:'entity',id:'pq',title:'PQC entity'};
+const TR={clusters:[a,b],review_groups:[{key:'node|pqc',title:'PQC',members:[{key:'node|pqc'},{key:'entity|pq'}],evidence_ids:['a','b','c']}]},E=new Map();
+const r={review_date:'2026-12-27',cluster_review:[{cluster_id:'pqc',decision:'已有命题覆盖',reason:'Report-level reasoning'},{cluster_id:'pq',decision:'已有命题覆盖',reason:'Report-level reasoning'}],key_trends:[{evidence_ids:['a']}]};
+"""
+        probe="""if(clusterReviewState(a,r).label!=='已归纳 · 待命题化')throw Error('report coverage mistaken for formal proposition');
+if(clusterReviewState({...a,last:'2026-12-29'},r).label!=='待增量研判')throw Error('new evidence hidden');
+if(clusterReviewState({...a,state:'已有命题'},r).label!=='正式命题')throw Error('formal state');
+if(clusterReviewState({...a,state:'暂不命题'},r).label!=='暂不立项')throw Error('disposition state');
+const g=pendingGroupRows(r);if(g.length!==1||g[0].members.length!==2||g[0].n!==3||g[0].state!=='已归纳 · 待命题化')throw Error('joint group lost or duplicated');
+"""
+        subprocess.run(['node','-'],input=fixture+js+probe,text=True,check=True,timeout=15)
+
+    @unittest.skipUnless(shutil.which('node'),'Node runtime not available')
     def test_page_workspace_sections_keyboard_and_memory(self):
         expected={
             'growth':['新增知识','增长分析','入库审计'],

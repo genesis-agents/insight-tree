@@ -82,3 +82,14 @@ rebuild 为每个命题计算：支撑信号数、独立信源数、近四季度
 
 ### 正式命题的 Agent 自主采纳
 提案 Agent 与审核 Agent 是独立职责，不得同一提案自批。通过独立复核的候选进入 L3 采纳任务，另开 trends/adopt-* 受保护 PR，仅新增 trend 节点与派生索引，禁止迁移证据或修改旧节点。审批字段为 {date,basis,mode:"agent",review:"trends/reviews/...json"}；精确引用已合入且复核通过的记录；命题与父节点必须与候选完全相同；related 必须引用原始证据。命题正式进入追踪时状态仍为待核实，不代表事实成立。trend_work_guard.py 验证最新 main、独立审核记录、范围和纯新增；trend_engine.py 重新验证完整关联并将复核证据纳入命题追踪。结案、已核实状态提升及历史结构/关系修改继续另案独立审核、反证、原门禁及受保护 PR，不能依据本采纳通道直接执行。不存在日常研究必须等待用户确认的队列。
+
+### 联合复核与深度提炼（自动续跑）
+`registry.trends.review_groups` 保留每个原始待命题化簇与独立证据 ID；同主干、至少 3 个共同证据且显著重叠的簇以 complete-link 组成联合复核任务。它只是检索工作合并，不是语义、事实或命题自动归并。Agent 逐个成员给出 joint（共同判断）或 separate（单独续跑）及实质理由；不能因重叠压掉不同机制。正式命题覆盖须有全部精确证据，不再因有子命题就把后续新信号标已覆盖。
+
+提案 Agent 在同一 L3 原子租约内按 `layer_plan.remaining_evidence_ids` 逐条打开原始 URL，保存 evidence_id/source_url/finding/boundary。按真实请求余额预留关闭和发布操作；未完成用 `layer_receipt:{status:"partial",reason,source_checks:[...]}` 原子续跑，已核验 ID/URL 不重复计入同任务，输入变化自动失效。独立审核 Agent 的检查点使用不同候选路径/指纹，必须重新开放原文并实际查反例，不借用提案检查结果。无法访问或429不算已核验。每个合法槽最多20次、日80次，仍保留一半发现槽。
+
+新候选必须为 version:2，原有字段不变，另含 group_review：完整 members 与 fingerprint（exact current review_groups）、逐条 evidence_checks、member_reviews（每成员 key/decision/reason）、contradiction（核心矛盾）、mechanism（共性机制）、strategic_judgment（战略判断）、research_layout（研究布局及可检验路径）、alternative（替代解释）、boundary（局限）、reason（处置依据）。对每个成员明确 joint 或 separate，不用模板填充或空洞趋势。候选 evidence_ids 只选真实支撑该命题的证据；独立审核必须复核全部 group_review 原文及反证，后续仍按已合入独立复核采纳，不降低门槛。
+
+已有正式命题完整覆盖或确不具备独立命题条件时，提案 Agent 用独立 `trends/dispositions/YYYY-MM-DD-<slug>.json` 纯追加 PR：version:1, agent:"trend-proposal-agent", review_date, base_sha, decision（已有命题覆盖/暂不命题）, group_review（同候选）, existing_ids（真实正式命题ID，暂不命题为空）, reopen_condition（可观察的补证触发条件）。联合组结案必须有真实合入候选或处置记录，不允许控制台账 gap/covered 代替公开审计。独立候选拒绝也可标暂不立项，但新证据改变成员指纹会重新排队。独立复核通过前不声称正式命题成立。
+
+UI 区分报告 `cluster_review`、实际引用覆盖和知识树候选/正式命题状态。周期报告已归纳不等于已命题化；单组可显示已归纳·待命题化、待增量研判、待归纳、待Agent复核、研究追踪中、正式命题、暂不立项。历史报告不改写。

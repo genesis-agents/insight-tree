@@ -18,6 +18,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 import json, re
+from signal_review import groups as review_groups, validate_analysis, member_current
 
 # Research directions that predate the proposition contract. They may stay as
 # scope labels but are shown as "待命题化"; any trend node not listed here must
@@ -285,7 +286,7 @@ def validate_proposition(n, by, indicator_ids):
 def validate_candidate(path, c, by, indicator_ids):
     pre = path + ': '
     require(re.fullmatch(r'trends/candidates/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json', path), pre + 'bad candidate file name')
-    require(CAND_FIELDS <= set(c) <= CAND_FIELDS | {'headline'} and c['version'] == 1, pre + 'fields must be ' + ','.join(sorted(CAND_FIELDS)) + ' (+ optional headline)')
+    require(CAND_FIELDS <= set(c) <= CAND_FIELDS | {'headline','group_review'} and c['version'] in (1,2), pre + 'fields must be ' + ','.join(sorted(CAND_FIELDS)) + ' (+ optional headline)')
     if 'headline' in c:
         require(isinstance(c['headline'], str) and 6 <= len(c['headline'].strip()) <= 36, pre + 'headline must be 6-36 characters')
     iso(c['created'], pre + 'created')
@@ -299,6 +300,11 @@ def validate_candidate(path, c, by, indicator_ids):
     require(isinstance(ids, list) and len(ids) >= 2 and len(set(ids)) == len(ids) and all(verified(by.get(i, {'kind': ''})) for i in ids), pre + 'needs >=2 distinct verified evidence')
     require(len({by[i]['event_key'] for i in ids}) == len(ids) and len({host(by[i]['source_url']) for i in ids}) >= 2, pre + 'evidence must be independent events from >=2 publishers')
     text(c['rationale'], pre + 'rationale', 20)
+    if c['version']==2:
+        reviewed=validate_analysis(c.get('group_review'),by)
+        require(set(ids)<=set(reviewed),pre+'candidate anchors outside reviewed group')
+        require(any(m['key']==cl['kind']+'|'+cl['id'] and m['decision']=='joint' for m in c['group_review']['member_reviews']),pre+'candidate is not anchored to reviewed group')
+    else:require('group_review' not in c,pre+'legacy candidate cannot claim group review')
 
 
 def descendants(by, kids, nid):
@@ -345,7 +351,7 @@ def clusters(rows, by, kids, ents, asof):
             continue
         L = [c for c in kids.get(nid, []) if c['id'] in in_window]
         if qualifies(L):
-            props = [c['id'] for c in kids.get(nid, []) if c['kind'] == 'trend' and c.get('proposition')]
+            props = [c['id'] for c in kids.get(nid, []) if c['kind'] == 'trend' and c.get('proposition') and set(x['id'] for x in L)<=set(x['id'] for x in descendants(by,kids,c['id']) if verified(x))]
             out.append(summary('node', nid, n['title'], L, props))
     # 2) Entity: a specific (non-organization) canonical entity recurring across
     #    independent publishers and organizations. Very common entities are scope
@@ -427,20 +433,36 @@ def build(root, rows):
         c['approved_proposition_id']=matched[0] if matched else None
         c['review_state']='已批准' if matched else latest[-1]['decision'] if latest else '待Agent复核'
         c['latest_review']=latest[-1] if latest else None
+    dispositions=[]
+    from trend_work_guard import validate_disposition
+    for path,d in load_json_dir(root,'trends/dispositions'):
+        validate_disposition(path,d,by,props)
+        dispositions.append({'path':path,**d})
     cl = clusters(rows, by, kids, ents, asof)
     for c in cl:
         linked=[p['id'] for p in props if p['approval'].get('mode')=='agent' and set(c['evidence_ids'])<=set(p['evidence_ids'])]
         if linked:
             c['covered_by']=sorted(set(c['covered_by'])|set(linked));c['state']='已有命题'
-        c['candidates'] = [x['path'] for x in candidates if x['cluster']['id'] == c['id'] or (c['kind'] == 'node' and x['parent'] == c['id'])]
+        c['candidates'] = [x['path'] for x in candidates if (x.get('group_review') and member_current(x['group_review'],c)) or (not x.get('group_review') and x['cluster']['kind']==c['kind'] and x['cluster']['id']==c['id'])]
         active=[x for x in candidates if x['path'] in c['candidates'] and x['review_state'] not in ('已批准','明确拒绝')]
         if c['state']=='待命题化' and active:
             c['state']='Agent研究追踪' if any(x['review_state']=='Agent研究追踪' for x in active) else '候选待批'
+        rejected=[x for x in candidates if x['path'] in c['candidates'] and x['review_state']=='明确拒绝' and x.get('group_review')]
+        if rejected and c['state']=='待命题化':
+            rr=max(rejected,key=lambda x:(x['latest_review']['review_date'],x['path']))['latest_review']
+            c['disposition']={'path':rr['path'],'decision':'暂不命题','reason':rr['reason'],'review_date':rr['review_date']}
+            c['state']='暂不命题'
+        current=[d for d in dispositions if member_current(d['group_review'],c)]
+        if current and c['state']=='待命题化':
+            d=max(current,key=lambda x:(x['review_date'],x['path']))
+            c['disposition']={'path':d['path'],'decision':d['decision'],'reason':d['group_review']['reason'],'review_date':d['review_date']}
+            c['state']='已有命题' if d['decision']=='已有命题覆盖' else '暂不命题'
+    pending_groups=review_groups(cl,by)
     legacy = [{'id': i, 'title': by[i]['title'], 'signals': sum(verified(x) for x in descendants(by, kids, i))}
               for i in sorted(LEGACY_DIRECTIONS) if i in by and by[i]['kind'] == 'trend']
     return {'as_of': asof.isoformat(), 'propositions': sorted(props, key=lambda p: p['days_to_horizon']),
             'candidates': sorted(candidates, key=lambda c: c['path'], reverse=True),
-            'clusters': cl, 'legacy_directions': legacy,
+            'clusters': cl, 'review_groups':pending_groups, 'dispositions':dispositions, 'legacy_directions': legacy,
             'indicators': (view := indicator_view(indicators, obs)),
             'indicator_queue': indicator_queue(view, asof, indicator_checks(root)),
             'expectation_queue': expectation_queue(root, by, props, asof, expectation_checks(root)),
@@ -460,7 +482,7 @@ def append_guard(root):
             old = json.loads(git('show', base + ':' + path)); new = json.loads((root / path).read_text(encoding='utf-8'))
             require('headline' not in old and {k: v for k, v in new.items() if k != 'headline'} == old, 'candidate files are append-only (only adding a headline is allowed): ' + path)
             continue
-        if path.startswith(('trends/candidates/', 'trends/reviews/', 'metrics/observations/')):
+        if path.startswith(('trends/candidates/', 'trends/reviews/', 'trends/dispositions/', 'metrics/observations/')):
             require(st == 'A', 'append-only file changed: ' + path)
         if path == 'metrics/indicators.json' and st == 'M':
             old = {i['id']: i for i in json.loads(git('show', base + ':' + path))['indicators']}

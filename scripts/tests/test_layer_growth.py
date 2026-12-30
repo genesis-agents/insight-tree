@@ -49,11 +49,37 @@ class FourLayer(unittest.TestCase):
  def test_no_repeated_review_on_daily_main_change(self):
   s=initial('2026-12-24');u=tasks(R,BASE,s,'trend')[0]
   self.assertEqual(u['theme'],'security')
-  close_layer(s,u,{'status':'gap','reviewed_ids':u['evidence_ids'],'reason':'Independent validation still missing','unblock_condition':'Field data'},'2026-12-31T12:00:00Z')
-  self.assertNotIn(u['key'],[x['key'] for x in tasks(R,'b'*40,s,'trend')])
+  # A terminal gap in the control ledger alone cannot hide an open cluster.
+  with self.assertRaises(ValueError):close_layer(copy.deepcopy(s),u,{'status':'gap','reviewed_ids':u['evidence_ids'],'reason':'Independent validation still missing','unblock_condition':'Field data'},'2026-12-31T12:00:00Z')
+  i=u['evidence_ids'][0];check={'evidence_id':i,'source_url':u['source_urls'][i],'finding':'Verified factual observation','boundary':'Restricted to fixture subject'}
+  close_layer(s,u,{'status':'partial','source_checks':[check],'reason':'One source reviewed; await remaining budget'},'2026-12-31T12:00:00Z')
+  again=next(x for x in tasks(R,'b'*40,s,'trend') if x['key']==u['key'])
+  self.assertEqual(again['source_checks'],[check]);self.assertNotIn(i,again['remaining_evidence_ids'])
+  with self.assertRaises(ValueError):close_layer(s,again,{'status':'partial','source_checks':[check],'reason':'Duplicate source'},'2026-12-31T12:00:00Z')
   r=copy.deepcopy(R);n=copy.deepcopy(r['nodes'][3]);n.update(id='e-new',event_key='new',source_url='https://new.example.org/')
   r['nodes'].append(n);r['trends']['clusters'][0]['evidence_ids'].append(n['id'])
-  self.assertIn(u['key'],[x['key'] for x in tasks(r,'b'*40,s,'trend')])
+  self.assertFalse(next(x for x in tasks(r,'b'*40,s,'trend') if x['key']==u['key'])['source_checks'])
+ def test_joint_group_no_signal_loss_and_scope_split(self):
+  from signal_review import groups,validate_analysis,member_current,exact_group
+  r=copy.deepcopy(R);cs=r['trends']['clusters'];cs.append({'id':'pqc','kind':'entity','state':'待命题化','evidence_ids':cs[0]['evidence_ids'][:]})
+  by={n['id']:n for n in r['nodes']};gs=groups(cs,by)
+  self.assertEqual(len(gs),3)
+  self.assertEqual(sorted(m['key'] for g in gs for m in g['members']),sorted(c['kind']+'|'+c['id'] for c in cs))
+  g=next(g for g in gs if g['theme']=='security');self.assertEqual(len(g['members']),2)
+  a={k:g[k] for k in ('members','fingerprint')}
+  a.update(evidence_checks=[{'evidence_id':i,'source_url':by[i]['source_url'],'finding':'Source-specific verified finding','boundary':'Fixture observed scope only'} for i in g['evidence_ids']],
+           member_reviews=[{'key':m['key'],'decision':'joint' if m['key']=='node|security' else 'separate','reason':'Independent scope remains separately tracked'} for m in g['members']])
+  for k in ('contradiction','mechanism','strategic_judgment','research_layout','alternative','boundary','reason'):a[k]='Substantive distinct fixture analysis '+k
+  self.assertEqual(validate_analysis(a,by),g['evidence_ids']);self.assertIs(exact_group(a,gs),g)
+  self.assertTrue(member_current(a,cs[0]));self.assertFalse(member_current(a,cs[-1]))
+  d=copy.deepcopy(a);d['evidence_checks'].pop()
+  with self.assertRaises(ValueError):validate_analysis(d,by)
+  d=copy.deepcopy(a);d['member_reviews'].pop()
+  with self.assertRaises(ValueError):validate_analysis(d,by)
+  from trend_work_guard import validate_disposition
+  d={'version':1,'agent':'trend-proposal-agent','review_date':D,'base_sha':BASE,'decision':'暂不命题','group_review':a,'existing_ids':[],'reopen_condition':'Independent real production outcome'}
+  self.assertEqual(validate_disposition('trends/dispositions/2026-12-31-test.json',d,by,[]),set(g['evidence_ids']))
+  with self.assertRaises(ValueError):validate_disposition('trends/dispositions/2026-12-31-test.json',{**d,'decision':'已有命题覆盖'},by,[])
  def test_wrong_receipt_rejected(self):
   s=initial('2026-12-24');u=tasks(R,BASE,s,'structure')[0]
   with self.assertRaises(ValueError):close_layer(s,u,{'status':'published','reviewed_ids':[],'reason':'fake','path':'proposals/structure-x.json','merge_commit':BASE},'now')

@@ -44811,6 +44811,39 @@
       },
       {
         "kind": "node",
+        "id": "w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-b652e109ac0596b1",
+          "org-d8d02e583533f33f",
+          "org-ericsson",
+          "org-nvidia",
+          "org-softbank"
+        ],
+        "first": "2025-10-29",
+        "last": "2026-12-11",
+        "quarters": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "evidence_ids": [
+          "e-w-air",
+          "e-09dca9f505e9507929cb97cd",
+          "e-a9a6713cd732cce12f852ab2",
+          "e-a4de66cea520476845100b4b"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": [
+          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
+        ]
+      },
+      {
+        "kind": "node",
         "id": "o-sip",
         "title": "硅光与异质集成",
         "signals": 4,
@@ -45011,6 +45044,38 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "o-cpo",
+        "title": "CPO / 光 I/O",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-665c5d137a19ab1c",
+          "org-832e91e5a273d861",
+          "org-96aee8d677e77aa4",
+          "org-f592b4ba6aa4085a",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-28",
+        "quarters": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-1b8ea66d21f27412401f023c"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": [
+          "trends/candidates/2026-12-25-cpo-npo-volume.json"
+        ]
+      },
+      {
         "kind": "entity",
         "id": "tech-dwdm",
         "title": "Dense Wavelength Division Multiplexing",
@@ -45068,75 +45133,6 @@
         "candidates": []
       },
       {
-        "kind": "node",
-        "id": "w-ai-ran",
-        "title": "AI-RAN 与 RAN 计算融合",
-        "signals": 4,
-        "publishers": 3,
-        "organizations": [
-          "org-b652e109ac0596b1",
-          "org-d8d02e583533f33f",
-          "org-ericsson",
-          "org-nvidia",
-          "org-softbank"
-        ],
-        "first": "2025-10-29",
-        "last": "2026-12-11",
-        "quarters": [
-          0,
-          1,
-          0,
-          2
-        ],
-        "evidence_ids": [
-          "e-w-air",
-          "e-09dca9f505e9507929cb97cd",
-          "e-a9a6713cd732cce12f852ab2",
-          "e-a4de66cea520476845100b4b"
-        ],
-        "covered_by": [
-          "w-ai-ran-cpu"
-        ],
-        "state": "已有命题",
-        "candidates": [
-          "trends/candidates/2026-12-25-ai-ran-cpu-first.json"
-        ]
-      },
-      {
-        "kind": "node",
-        "id": "o-cpo",
-        "title": "CPO / 光 I/O",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-665c5d137a19ab1c",
-          "org-832e91e5a273d861",
-          "org-96aee8d677e77aa4",
-          "org-f592b4ba6aa4085a",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-28",
-        "quarters": [
-          1,
-          0,
-          0,
-          1
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-d7ffd49f5b17128dce3445b5",
-          "e-1b8ea66d21f27412401f023c"
-        ],
-        "covered_by": [
-          "o-cpo-volume"
-        ],
-        "state": "已有命题",
-        "candidates": [
-          "trends/candidates/2026-12-25-cpo-npo-volume.json"
-        ]
-      },
-      {
         "kind": "entity",
         "id": "concept-7ec6d3bba6ebb771",
         "title": "Managed Optical Fiber Network",
@@ -45170,6 +45166,723 @@
         ]
       }
     ],
+    "review_groups": [
+      {
+        "key": "node|ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "theme": "ai-infrastructure",
+        "members": [
+          {
+            "key": "node|ai-operator-compiler",
+            "evidence_ids": [
+              "e-053c0d469e99d571747ac2fc",
+              "e-0a52ba949465d704a45a60b0",
+              "e-21547162b31307a3991e1f4c",
+              "e-23e371bbda7ab66114b3cd42",
+              "e-279ee1d8ae8417a8466bf4b9",
+              "e-295b63f4e4db8e3dbd464b19",
+              "e-343aa5d0d7e98e8c64c0837a",
+              "e-4f483ac1f20633d8ac54019e",
+              "e-783ae33a25c4813369710336",
+              "e-a90d9817edae6eaaad1e1eb3",
+              "e-c4b638a9f3dc90e28b7e6281",
+              "e-d90644965dde0f44e3f77d25",
+              "e-e69b0cf5471056e2980f6b7c",
+              "e-f78c7784cc5d8bcff6ffb950",
+              "e-fc8b2fc28c1b22ed593247f1"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-053c0d469e99d571747ac2fc",
+          "e-0a52ba949465d704a45a60b0",
+          "e-21547162b31307a3991e1f4c",
+          "e-23e371bbda7ab66114b3cd42",
+          "e-279ee1d8ae8417a8466bf4b9",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-343aa5d0d7e98e8c64c0837a",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-783ae33a25c4813369710336",
+          "e-a90d9817edae6eaaad1e1eb3",
+          "e-c4b638a9f3dc90e28b7e6281",
+          "e-d90644965dde0f44e3f77d25",
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-f78c7784cc5d8bcff6ffb950",
+          "e-fc8b2fc28c1b22ed593247f1"
+        ],
+        "fingerprint": "011cbd43402a0e1ce79385bd205ed128f3018155bb35e8afe739f76baf0c3a4c"
+      },
+      {
+        "key": "node|w-arch",
+        "title": "无线网络架构",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-arch",
+            "evidence_ids": [
+              "e-01b1c0fbc69f68fb5e90d0d5",
+              "e-479d73e703b9091a41da3823",
+              "e-5a6e57f50f0a04b7f813da1d",
+              "e-5abba90b18557cab50ea147f",
+              "e-6900552ab1e1bb3e5d9df263",
+              "e-8978553a8ccbe4bd38c91713",
+              "e-a8efab6ffd25211bf6079aee",
+              "e-c596ea01893fe07357c99198",
+              "e-dc29a268c7324ee8939eabde",
+              "e-f0c5cf8eec70d71e4d2c0183",
+              "e-w-6g-ran-ericsson-20261221"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-479d73e703b9091a41da3823",
+          "e-5a6e57f50f0a04b7f813da1d",
+          "e-5abba90b18557cab50ea147f",
+          "e-6900552ab1e1bb3e5d9df263",
+          "e-8978553a8ccbe4bd38c91713",
+          "e-a8efab6ffd25211bf6079aee",
+          "e-c596ea01893fe07357c99198",
+          "e-dc29a268c7324ee8939eabde",
+          "e-f0c5cf8eec70d71e4d2c0183",
+          "e-w-6g-ran-ericsson-20261221"
+        ],
+        "fingerprint": "ff6b9cb84084e39fa8f897810e0eacb466ee26a966b2610c45e43b6d2a87ee9f"
+      },
+      {
+        "key": "node|sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "theme": "security",
+        "members": [
+          {
+            "key": "entity|tech-786b8dee6cdbe805",
+            "evidence_ids": [
+              "e-01b1c0fbc69f68fb5e90d0d5",
+              "e-0647524e5e0bb6d4cc3dc817",
+              "e-1dfa569964c0647af3779200",
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-5de8a6bf156e00477e08eb74",
+              "e-6fde99dd770f789ebfe185e1",
+              "e-8404fc9e9c942bd9d79bc14d",
+              "e-8b343e94deb09ffab4bc23eb"
+            ]
+          },
+          {
+            "key": "node|sec-pqc",
+            "evidence_ids": [
+              "e-1173d7fe8c68146d7c3ddcad",
+              "e-1dfa569964c0647af3779200",
+              "e-2dd96597548fa88142766054",
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-5de8a6bf156e00477e08eb74",
+              "e-6fde99dd770f789ebfe185e1",
+              "e-8404fc9e9c942bd9d79bc14d",
+              "e-8b343e94deb09ffab4bc23eb",
+              "e-bc0c70d58eaaf4d898fe71c9"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-1dfa569964c0647af3779200",
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "fingerprint": "95a1926208b0d072da336666f98a3e0f2a3d1ea88e04d27bf862add59db4ee90"
+      },
+      {
+        "key": "node|sec-runtime-defense",
+        "title": "智能攻击面与运行时主动防护",
+        "theme": "security",
+        "members": [
+          {
+            "key": "node|sec-runtime-defense",
+            "evidence_ids": [
+              "e-158405ae5c7b65e1a5a7f1ca",
+              "e-2a83a69dd980f1033c0dc40d",
+              "e-5969d90718702c7df9754d4a",
+              "e-6a72acb5c44da8692e9cf625",
+              "e-7c64d7d26390da4bff724495",
+              "e-8b508ad6297b88319f6ee614",
+              "e-8bae84526f50f2966cf79e6d",
+              "e-e5e4051f4cf8cb7d940ca194"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-158405ae5c7b65e1a5a7f1ca",
+          "e-2a83a69dd980f1033c0dc40d",
+          "e-5969d90718702c7df9754d4a",
+          "e-6a72acb5c44da8692e9cf625",
+          "e-7c64d7d26390da4bff724495",
+          "e-8b508ad6297b88319f6ee614",
+          "e-8bae84526f50f2966cf79e6d",
+          "e-e5e4051f4cf8cb7d940ca194"
+        ],
+        "fingerprint": "e9978540422e6c1509ab24375e46c7e18a04d9055afbf65d358f4b633c4b2fe0"
+      },
+      {
+        "key": "node|n-kv2",
+        "title": "集群内共享与迁移",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-prefill",
+            "evidence_ids": [
+              "e-36a73e7707ac3599d2a0e1fc",
+              "e-470ae3b79587f43bb8f101c5",
+              "e-962bd363a12fcfc2238487d9",
+              "e-9a5685a750a3733ac422f1a5",
+              "e-d5e8d0f5f53af1dfb8102226",
+              "e-fcba3834e3508050619769a9",
+              "e-n-dynamo",
+              "e-n-layer"
+            ]
+          },
+          {
+            "key": "node|n-kv2",
+            "evidence_ids": [
+              "e-470ae3b79587f43bb8f101c5",
+              "e-962bd363a12fcfc2238487d9",
+              "e-b873343eed9733be921f40ca",
+              "e-d5e8d0f5f53af1dfb8102226",
+              "e-fcba3834e3508050619769a9",
+              "e-n-dynamo",
+              "e-n-kv-llmd-tpu-20261222"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-470ae3b79587f43bb8f101c5",
+          "e-962bd363a12fcfc2238487d9",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-b873343eed9733be921f40ca",
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-fcba3834e3508050619769a9",
+          "e-n-dynamo",
+          "e-n-kv-llmd-tpu-20261222",
+          "e-n-layer"
+        ],
+        "fingerprint": "a178bfd2f1a36e041278539e489c0c54b96a99dd7f0b9e855125ee4fbecd02b0"
+      },
+      {
+        "key": "node|n-kvdn",
+        "title": "KVDN 与推理状态网络",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-kvdn",
+            "evidence_ids": [
+              "e-44805219d7be23ed2ea9c046",
+              "e-8fa23614d18ed76e48b6b7e0",
+              "e-9a5685a750a3733ac422f1a5",
+              "e-bb4d7efd13eaab2b6cf6b50d",
+              "e-c44bd06533fb5bacb728c4f1",
+              "e-e18fd34e3b49d769b93a2363",
+              "e-n-patent"
+            ]
+          },
+          {
+            "key": "node|n-kvdn",
+            "evidence_ids": [
+              "e-44805219d7be23ed2ea9c046",
+              "e-8fa23614d18ed76e48b6b7e0",
+              "e-9a5685a750a3733ac422f1a5",
+              "e-bb4d7efd13eaab2b6cf6b50d",
+              "e-c44bd06533fb5bacb728c4f1",
+              "e-e18fd34e3b49d769b93a2363"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-44805219d7be23ed2ea9c046",
+          "e-8fa23614d18ed76e48b6b7e0",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-e18fd34e3b49d769b93a2363",
+          "e-n-patent"
+        ],
+        "fingerprint": "bb2e40ed24d6df9fe100276a5128ad8e6deb3e4cd14f77efa0dc59e3ac1bb086"
+      },
+      {
+        "key": "node|n-scaleout",
+        "title": "Scale-out / AI 以太网",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|n-scaleout",
+            "evidence_ids": [
+              "e-33e145d5b538ea9f109a1d33",
+              "e-36a73e7707ac3599d2a0e1fc",
+              "e-623b39b71cc769727be98a3b",
+              "e-9435a4fd45d1b8afd6a14acf",
+              "e-n-uec-11-20261012"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-33e145d5b538ea9f109a1d33",
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-623b39b71cc769727be98a3b",
+          "e-9435a4fd45d1b8afd6a14acf",
+          "e-n-uec-11-20261012"
+        ],
+        "fingerprint": "cd501515da0e302e91cfa67242383622ca596ad83778261e99c2d2a1afa47657"
+      },
+      {
+        "key": "node|o-device",
+        "title": "光器件与集成光子",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|o-device",
+            "evidence_ids": [
+              "e-07813a07f4ab38de7d0e085d",
+              "e-91ad05a9298763223a9f9333",
+              "e-962cbf119bca6d05f82e5942",
+              "e-c1d60d9d061cf2ba20a538cb"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-07813a07f4ab38de7d0e085d",
+          "e-91ad05a9298763223a9f9333",
+          "e-962cbf119bca6d05f82e5942",
+          "e-c1d60d9d061cf2ba20a538cb"
+        ],
+        "fingerprint": "c63e61a8e4b97a61109b05b767e83cba4f11e0ead81e992462c1a9925d7a049f"
+      },
+      {
+        "key": "node|o-sip",
+        "title": "硅光与异质集成",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-silicon-photonics",
+            "evidence_ids": [
+              "e-157741701ab0bf5f9200b144",
+              "e-362826c558e046ae7a7c5388",
+              "e-71636bdf3605352a4ea33ebc",
+              "e-d843efc125f297447c3db377",
+              "e-d9fd6d8f5ac14dd2851fe5d2",
+              "e-e854e30e4ae76d51d9ef653b",
+              "e-o-cpo-nvidia-20250318"
+            ]
+          },
+          {
+            "key": "node|o-sip",
+            "evidence_ids": [
+              "e-157741701ab0bf5f9200b144",
+              "e-71636bdf3605352a4ea33ebc",
+              "e-d843efc125f297447c3db377",
+              "e-d9fd6d8f5ac14dd2851fe5d2"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-157741701ab0bf5f9200b144",
+          "e-362826c558e046ae7a7c5388",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-d9fd6d8f5ac14dd2851fe5d2",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-o-cpo-nvidia-20250318"
+        ],
+        "fingerprint": "b39038454917e9797935a2f962c28869468e83e9db15f955461dc69de26ee556"
+      },
+      {
+        "key": "node|w-ai-ran",
+        "title": "AI-RAN 与 RAN 计算融合",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-ai-ran",
+            "evidence_ids": [
+              "e-09dca9f505e9507929cb97cd",
+              "e-a4de66cea520476845100b4b",
+              "e-a9a6713cd732cce12f852ab2",
+              "e-w-air"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-09dca9f505e9507929cb97cd",
+          "e-a4de66cea520476845100b4b",
+          "e-a9a6713cd732cce12f852ab2",
+          "e-w-air"
+        ],
+        "fingerprint": "652978fd878e03096dd412506e490bcfad311a3cf7063fd5ac8a7b5e5a51cc11"
+      },
+      {
+        "key": "node|w-spectrum",
+        "title": "频谱与新频段",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-spectrum",
+            "evidence_ids": [
+              "e-8ef1c5df8e7e20313cb874c4",
+              "e-cce08ead73a5c8ed2839002b",
+              "e-e9236de18ed25c5e5b7946b1",
+              "e-f99137abcc898b894d4d0e46"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-f99137abcc898b894d4d0e46"
+        ],
+        "fingerprint": "3d352754aa4075b20968aaba2087715edf9fb58f82036587b4f31634f787d208"
+      },
+      {
+        "key": "node|w-test",
+        "title": "无线自主测试床与数字孪生",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-test",
+            "evidence_ids": [
+              "e-1b1f35eb141e39157d9a7a5a",
+              "e-3b766ca0beec4ed8ae84bbac",
+              "e-6176437a8a88cee9e75d3e05",
+              "e-acde3a753a27125fd5da21cc"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-1b1f35eb141e39157d9a7a5a",
+          "e-3b766ca0beec4ed8ae84bbac",
+          "e-6176437a8a88cee9e75d3e05",
+          "e-acde3a753a27125fd5da21cc"
+        ],
+        "fingerprint": "5211b905a62f22098c9c6a2dd2b43d33eb873cf054b40cf0330efd4526dde4e8"
+      },
+      {
+        "key": "node|ai-modular-power-cooling",
+        "title": "模块化供电与液冷",
+        "theme": "ai-infrastructure",
+        "members": [
+          {
+            "key": "node|ai-modular-power-cooling",
+            "evidence_ids": [
+              "e-175f8ca8a40ec601746d2909",
+              "e-57e1be1d2632667eb37ac04b",
+              "e-ac93d383b606cb804ac35eae"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-175f8ca8a40ec601746d2909",
+          "e-57e1be1d2632667eb37ac04b",
+          "e-ac93d383b606cb804ac35eae"
+        ],
+        "fingerprint": "7e737f73aa97c1f377f3d2d966c80d6ea806f45b6b34bd58838be13cbb6d75b9"
+      },
+      {
+        "key": "node|o-cpo",
+        "title": "CPO / 光 I/O",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-cpo",
+            "evidence_ids": [
+              "e-1b8ea66d21f27412401f023c",
+              "e-915c151227d89adedf0d9a9b",
+              "e-91ad05a9298763223a9f9333",
+              "e-c1d60d9d061cf2ba20a538cb",
+              "e-d7ffd49f5b17128dce3445b5",
+              "e-e854e30e4ae76d51d9ef653b",
+              "e-o-cpo-nvidia-20250318",
+              "e-o-cpo-senko-jpt-20261221"
+            ]
+          },
+          {
+            "key": "node|o-cpo",
+            "evidence_ids": [
+              "e-1b8ea66d21f27412401f023c",
+              "e-d7ffd49f5b17128dce3445b5",
+              "e-o-cpo-nvidia-20250318"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-1b8ea66d21f27412401f023c",
+          "e-915c151227d89adedf0d9a9b",
+          "e-91ad05a9298763223a9f9333",
+          "e-c1d60d9d061cf2ba20a538cb",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-o-cpo-nvidia-20250318",
+          "e-o-cpo-senko-jpt-20261221"
+        ],
+        "fingerprint": "2028a3f586d489a1d81b1802fdfc5c64107b73012c62e9da9b9960e7b776a5b8"
+      },
+      {
+        "key": "node|o-microled",
+        "title": "短距 microLED 光互联",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-microled",
+            "evidence_ids": [
+              "e-2e34535db642df76aaf9111f",
+              "e-641b369ac302c83f8bdb2d91",
+              "e-o-micro"
+            ]
+          },
+          {
+            "key": "node|o-microled",
+            "evidence_ids": [
+              "e-2e34535db642df76aaf9111f",
+              "e-641b369ac302c83f8bdb2d91",
+              "e-o-micro"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-2e34535db642df76aaf9111f",
+          "e-641b369ac302c83f8bdb2d91",
+          "e-o-micro"
+        ],
+        "fingerprint": "1e4159ce1f95e38f54bdf198618fe82b12522e361b035cd2b5fbaf1438ce3611"
+      },
+      {
+        "key": "node|o-transport",
+        "title": "高速光传输与相干系统",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|o-transport",
+            "evidence_ids": [
+              "e-42ad5697a6e501960ecf7d7a",
+              "e-e32808120d4db0d372a5feaa",
+              "e-e9064eba74468bcc57e123d3"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-42ad5697a6e501960ecf7d7a",
+          "e-e32808120d4db0d372a5feaa",
+          "e-e9064eba74468bcc57e123d3"
+        ],
+        "fingerprint": "80c86df71877b06d802e0830ecea11b810bcaa1e6bc74488b78c19e3032dd7e0"
+      },
+      {
+        "key": "node|w-air",
+        "title": "6G 空口与物理层",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-air",
+            "evidence_ids": [
+              "e-448afa0de3b15b69129e8bbe",
+              "e-6da6d9419225b73afb83dc1f",
+              "e-afca875542e299df4d52457a"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-448afa0de3b15b69129e8bbe",
+          "e-6da6d9419225b73afb83dc1f",
+          "e-afca875542e299df4d52457a"
+        ],
+        "fingerprint": "2854292b429db9126288e50952b80ca3098bafdd80eb9ad7e7bf948c389c0d39"
+      },
+      {
+        "key": "entity|tech-523964194daadaf3",
+        "title": "Direct-to-device satellite connectivity",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-523964194daadaf3",
+            "evidence_ids": [
+              "e-8978553a8ccbe4bd38c91713",
+              "e-a8efab6ffd25211bf6079aee",
+              "e-cce08ead73a5c8ed2839002b",
+              "e-dc29a268c7324ee8939eabde",
+              "e-e9236de18ed25c5e5b7946b1"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-8978553a8ccbe4bd38c91713",
+          "e-a8efab6ffd25211bf6079aee",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-dc29a268c7324ee8939eabde",
+          "e-e9236de18ed25c5e5b7946b1"
+        ],
+        "fingerprint": "68e191c70c5b58e8286fb8417df0ecf449358c1ec9ab1b4836e5a4b6108c8c3e"
+      },
+      {
+        "key": "entity|tech-6ae6315ef818c054",
+        "title": "Massive MIMO",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-6ae6315ef818c054",
+            "evidence_ids": [
+              "e-5abba90b18557cab50ea147f",
+              "e-6900552ab1e1bb3e5d9df263",
+              "e-85f3e7bc5ced21cf21b4c4b3",
+              "e-acde3a753a27125fd5da21cc",
+              "e-d779c48c530416b328988429"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-5abba90b18557cab50ea147f",
+          "e-6900552ab1e1bb3e5d9df263",
+          "e-85f3e7bc5ced21cf21b4c4b3",
+          "e-acde3a753a27125fd5da21cc",
+          "e-d779c48c530416b328988429"
+        ],
+        "fingerprint": "083ec2ed2a29ee5a8210f32e1af8f69ff84297687dbd1045af366acbe5c4069a"
+      },
+      {
+        "key": "entity|tech-16e7fcb5f951c374",
+        "title": "ML-KEM",
+        "theme": "security",
+        "members": [
+          {
+            "key": "entity|tech-16e7fcb5f951c374",
+            "evidence_ids": [
+              "e-2dd96597548fa88142766054",
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-8b343e94deb09ffab4bc23eb",
+              "e-bc0c70d58eaaf4d898fe71c9"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "fingerprint": "39d78619452e787f7a5674299d2010fb8b8fc8c6ba0638d69f740c2981d7298b"
+      },
+      {
+        "key": "entity|tech-96dffd307f7b4bcc",
+        "title": "Transport Layer Security",
+        "theme": "security",
+        "members": [
+          {
+            "key": "entity|tech-96dffd307f7b4bcc",
+            "evidence_ids": [
+              "e-01b1c0fbc69f68fb5e90d0d5",
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-8404fc9e9c942bd9d79bc14d",
+              "e-8b343e94deb09ffab4bc23eb"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "fingerprint": "4e39d054ffe194113e418887cd2b3d1b43a7628d1e00729dc3cde8042fa471ad"
+      },
+      {
+        "key": "entity|tech-ualink",
+        "title": "UALink",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-ualink",
+            "evidence_ids": [
+              "e-1c1705d32c94bf85bdbec373",
+              "e-592b203ed43f7f2011bb1f6f",
+              "e-8bff4427c697046b8f0d201b",
+              "e-bb82a00a82ccf8aaf475c05a"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-1c1705d32c94bf85bdbec373",
+          "e-592b203ed43f7f2011bb1f6f",
+          "e-8bff4427c697046b8f0d201b",
+          "e-bb82a00a82ccf8aaf475c05a"
+        ],
+        "fingerprint": "b8d5d7789cd8df7aa85ab75b2318fe66b66fc83a3d6a033c3daee96c3da4400d"
+      },
+      {
+        "key": "entity|tech-dwdm",
+        "title": "Dense Wavelength Division Multiplexing",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-dwdm",
+            "evidence_ids": [
+              "e-abcb0b2df097f7d13c7d4444",
+              "e-d7ffd49f5b17128dce3445b5",
+              "e-o-dci-tejas-20261221"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-abcb0b2df097f7d13c7d4444",
+          "e-d7ffd49f5b17128dce3445b5",
+          "e-o-dci-tejas-20261221"
+        ],
+        "fingerprint": "081aac4da7c464f97e0bda047559bf67e33b4e7ac52f5eaced51b7946e37ff94"
+      },
+      {
+        "key": "entity|tech-isac",
+        "title": "Integrated Sensing and Communication",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-isac",
+            "evidence_ids": [
+              "e-3b766ca0beec4ed8ae84bbac",
+              "e-6da6d9419225b73afb83dc1f",
+              "e-w-6g-ran-ericsson-20261221"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-3b766ca0beec4ed8ae84bbac",
+          "e-6da6d9419225b73afb83dc1f",
+          "e-w-6g-ran-ericsson-20261221"
+        ],
+        "fingerprint": "90cf024ac164257f87aebe69c4671d9345ce61540a06524de41a3e781c45de57"
+      },
+      {
+        "key": "entity|tech-prefix",
+        "title": "Prefix Caching",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "entity|tech-prefix",
+            "evidence_ids": [
+              "e-44805219d7be23ed2ea9c046",
+              "e-d5e8d0f5f53af1dfb8102226",
+              "e-n-kv-llmd-tpu-20261222"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-44805219d7be23ed2ea9c046",
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-n-kv-llmd-tpu-20261222"
+        ],
+        "fingerprint": "86d56513356d4ca2a4651db48c93fd3f9eb26e4689100751be5389d78e7c5d48"
+      }
+    ],
+    "dispositions": [],
     "legacy_directions": [
       {
         "id": "n-autonomy",
