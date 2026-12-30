@@ -9343,6 +9343,152 @@
       "entity_issues": []
     },
     {
+      "title": "REDKNOT-MLA 复用多智能体工作流跨前缀深层状态，已部署于 8 张昇腾 950DT 集群",
+      "source_type": "预印本论文（arXiv）",
+      "checked_date": "2026-12-30",
+      "event_key": "redknot-mla-cross-prefix-20261229",
+      "event_date": "2026-12-29",
+      "summary": "REDKNOT-MLA 是面向 DeepSeek-V4.1-Flash 的非侵入式跨前缀深层状态复用运行时，建于 DeepInfer 之上并部署在 8 张华为昇腾 950DT NPU 集群。",
+      "source_url": "https://arxiv.org/abs/2612.46785",
+      "parent": "n-kvdn",
+      "source_key": "url:https://arxiv.org/abs/2612.46785",
+      "id": "e-44805219d7be23ed2ea9c046",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "REDKNOT-MLA",
+        "KV Cache",
+        "昇腾 950DT",
+        "跨前缀复用",
+        "KVDN",
+        "前缀缓存"
+      ],
+      "related": [],
+      "entities": [
+        "product-82f120268711dc99",
+        "tech-kv-cache",
+        "tech-kvdn",
+        "tech-prefix"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "精确前缀缓存遗漏",
+          "value": "44%–69%",
+          "context": "多智能体工作流未缓存预填充 token 占比，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "redknot",
+            "mention": "REDKNOT-MLA",
+            "verification": "原文称 REDKNOT-MLA 为跨前缀深层状态复用运行时。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "REDKNOT-MLA",
+              "type": "project",
+              "aliases": [
+                "REDKNOT-MLA"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ascend",
+            "mention": "昇腾 950DT",
+            "verification": "原文称运行时部署于 8 张华为昇腾 950DT NPU 集群。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "product-82f120268711dc99"
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文讨论精确前缀缓存遗漏与深层状态复用，属 KV 状态复用机制。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "kvdn",
+            "mention": "KVDN",
+            "verification": "该证据挂在 KVDN 推理状态网络分支，机制是跨前缀状态复用。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kvdn"
+          },
+          {
+            "key": "prefix",
+            "mention": "前缀缓存",
+            "verification": "原文称传统精确前缀缓存遗漏跨前缀共享，前缀缓存为既有机制。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-prefix"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "redknot",
+            "predicate": "runs_on",
+            "object": "ascend",
+            "statement": "REDKNOT-MLA 运行时部署在 8 张昇腾 950DT NPU 集群上运行。",
+            "boundary": "限原文所述该集群部署，非其他硬件。",
+            "verification": "原文摘要明确 deployed on 8x Huawei Ascend 950DT NPU clusters。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "documented_operation",
+              "source_locator": "Abstract 全文",
+              "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 314,
+        "base_sha": "fea0ee5e64966fae9a67c48eab3d95e5db3531e0"
+      },
+      "path": "nodes/e-44805219d7be23ed2ea9c046.md",
+      "resolved_entities": [
+        {
+          "id": "product-82f120268711dc99",
+          "name": "Ascend 950DT",
+          "type": "product",
+          "matched_aliases": [
+            "昇腾 950DT"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-kvdn",
+          "name": "KV Distribution Network",
+          "type": "concept",
+          "matched_aliases": [
+            "KVDN"
+          ]
+        },
+        {
+          "id": "tech-prefix",
+          "name": "Prefix Caching",
+          "type": "concept",
+          "matched_aliases": [
+            "前缀复用",
+            "前缀缓存"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_url": "https://doi.org/10.37376/sjuob.v39i2.8075",
       "source_type": "期刊论文（Scientific Journal of University of Benghazi）",
       "title": "实用非均匀相位量化暴露 RIS 毫米波损失：28 GHz 四态相位 RMS 误差升至 45.9°，81 单元频谱效率为理想参考 36.85%–77.16%",
@@ -9743,6 +9889,138 @@
           "type": "concept",
           "matched_aliases": [
             "prefill"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "ARISE 在商用射频单元私有 5G 测试床验证 AI-RAN GPU 共享：64 并发推理用户、功耗降 28%–44%",
+      "source_type": "预印本论文（arXiv）",
+      "checked_date": "2026-12-30",
+      "event_key": "arise-ai-ran-gpu-sharing-20261229",
+      "event_date": "2026-12-29",
+      "summary": "ARISE 全栈资源管理框架在多节点 GPU 集群与商用射频单元私有 5G 测试床上做 AI-RAN 基础设施共享，共置 LLM 的 KV Cache 扩大 6.3 倍、上下文扩大 4 倍，支撑 64 个并发推理用户且不降低 RAN 性能。",
+      "source_url": "https://arxiv.org/abs/2612.47152",
+      "parent": "w-arch",
+      "source_key": "url:https://arxiv.org/abs/2612.47152",
+      "id": "e-479d73e703b9091a41da3823",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ARISE",
+        "AI-RAN",
+        "KV Cache",
+        "GPU共享",
+        "私有5G"
+      ],
+      "related": [],
+      "entities": [
+        "tech-airan",
+        "tech-kv-cache",
+        "tech-ran"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "并发推理用户",
+          "value": "64 个并发推理用户",
+          "context": "私有 5G 测试床实验，基线 MIG 16 用户以上饱和，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "arise",
+            "mention": "ARISE",
+            "verification": "原文标题与摘要称 ARISE 为 AI-RAN 全栈资源管理框架。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "ARISE",
+              "type": "project",
+              "aliases": [
+                "ARISE"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "airan",
+            "mention": "AI-RAN",
+            "verification": "原文称 AI-RAN 范式以共享 GPU 基础设施同时服务 RAN 与 AI 负载。",
+            "canonical_id": "tech-airan"
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文称共置 LLM 的 KV cache 扩大 6.3 倍。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "原文摘要称共享 GPU 同时服务 RAN 与 AI 负载，RAN 为无线接入网。",
+            "canonical_id": "tech-ran"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "arise",
+            "predicate": "uses",
+            "object": "airan",
+            "statement": "ARISE 在 AI-RAN 场景中实现 GPU 基础设施共享与弹性编排。",
+            "boundary": "限论文私有 5G 测试床原型与仿真，非商用部署。",
+            "verification": "原文摘要明确 ARISE 是面向 AI-RAN 的全栈资源管理框架并给出实验。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Abstract 全文",
+              "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-w-6g-ran-ericsson-20261221",
+          "e-w-air-alliance"
+        ],
+        "rationale": "ARISE 是 2026-12-29 新论文的 GPU 共享框架实验，与 AI-RAN Alliance 方向综述、Ericsson 6G RAN 架构披露主体、机制、事件日期均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 314,
+        "base_sha": "fea0ee5e64966fae9a67c48eab3d95e5db3531e0"
+      },
+      "path": "nodes/e-479d73e703b9091a41da3823.md",
+      "resolved_entities": [
+        {
+          "id": "tech-airan",
+          "name": "AI-RAN",
+          "type": "concept",
+          "matched_aliases": [
+            "AI-RAN"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
           ]
         }
       ],
@@ -14852,6 +15130,139 @@
       },
       "path": "nodes/e-8f518bb6e4183958096d6c86.md",
       "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
+      "title": "BIFOCAL 直接读取目标模型远端 KV 状态做长上下文投机解码：128K 下草稿 KV 减少超过 99.6%",
+      "source_type": "预印本论文（arXiv）",
+      "checked_date": "2026-12-30",
+      "event_key": "bifocal-kv-drafting-20261229",
+      "event_date": "2026-12-29",
+      "summary": "BIFOCAL 近端只留 O(1) 私有环形缓存，远端 KV 直接从目标模型缓存读取并以目标层作无参数选择器；GQA 目标另有 BIFOCAL-ANCHOR 对齐近远子空间。",
+      "source_url": "https://arxiv.org/abs/2612.47059",
+      "parent": "n-kvdn",
+      "source_key": "url:https://arxiv.org/abs/2612.47059",
+      "id": "e-8fa23614d18ed76e48b6b7e0",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "BIFOCAL",
+        "KV Cache",
+        "投机解码",
+        "长上下文",
+        "KVDN",
+        "解码"
+      ],
+      "related": [],
+      "entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "私有草稿 KV 减少",
+          "value": "超过 99.6%",
+          "context": "128K token、MLA 与 GQA 两种设计、无主机卸载，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "bifocal",
+            "mention": "BIFOCAL",
+            "verification": "原文称 BIFOCAL 为近端私有加远端共享的 KV 草稿设计。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "BIFOCAL",
+              "type": "project",
+              "aliases": [
+                "BIFOCAL"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文核心机制是直接读取目标模型 KV cache 的远端状态。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "原文为长上下文投机解码设计，解码指生成阶段。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-decode"
+          },
+          {
+            "key": "kvdn",
+            "mention": "KVDN",
+            "verification": "该证据挂在 KVDN 推理状态网络分支，机制是远端 KV 状态读取。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kvdn"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "bifocal",
+            "predicate": "uses",
+            "object": "kvcache",
+            "statement": "BIFOCAL 直接读取目标模型 KV Cache 的远端状态做长上下文投机解码草稿。",
+            "boundary": "限论文 MLA/GQA 目标模型实验配置。",
+            "verification": "原文摘要明确近端 O(1) 环加远端目标 KV 读取机制。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "Abstract 全文",
+              "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用而非运行平台。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-2d74ef904bedc3214d6a55be",
+          "e-e18fd34e3b49d769b93a2363"
+        ],
+        "rationale": "BIFOCAL 是 2026-12-29 新论文的近端私有加远端共享 KV 草稿设计，与 RampMeter 容量崩溃防治、LEND 注意力头读远端 KV 机制与主体不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 314,
+        "base_sha": "fea0ee5e64966fae9a67c48eab3d95e5db3531e0"
+      },
+      "path": "nodes/e-8fa23614d18ed76e48b6b7e0.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-kvdn",
+          "name": "KV Distribution Network",
+          "type": "concept",
+          "matched_aliases": [
+            "KVDN"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -31670,10 +32081,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
+        "pending": 73,
         "closed": 71,
-        "entity_candidates": 55,
-        "relation_candidates": 58,
+        "entity_candidates": 58,
+        "relation_candidates": 61,
         "trend_candidates": 4
       },
       "items": [
@@ -32516,6 +32927,48 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-44805219d7be23ed2ea9c046",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "redknot",
+              "mention": "REDKNOT-MLA",
+              "verification": "原文称 REDKNOT-MLA 为跨前缀深层状态复用运行时。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "REDKNOT-MLA",
+                "type": "project",
+                "aliases": [
+                  "REDKNOT-MLA"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "redknot",
+              "predicate": "runs_on",
+              "object": "ascend",
+              "statement": "REDKNOT-MLA 运行时部署在 8 张昇腾 950DT NPU 集群上运行。",
+              "boundary": "限原文所述该集群部署，非其他硬件。",
+              "verification": "原文摘要明确 deployed on 8x Huawei Ascend 950DT NPU clusters。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "documented_operation",
+                "source_locator": "Abstract 全文",
+                "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "product-82f120268711dc99"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-448afa0de3b15b69129e8bbe",
           "state": "closed",
           "entities": [],
@@ -32551,6 +33004,48 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-479d73e703b9091a41da3823",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "arise",
+              "mention": "ARISE",
+              "verification": "原文标题与摘要称 ARISE 为 AI-RAN 全栈资源管理框架。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "ARISE",
+                "type": "project",
+                "aliases": [
+                  "ARISE"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "arise",
+              "predicate": "uses",
+              "object": "airan",
+              "statement": "ARISE 在 AI-RAN 场景中实现 GPU 基础设施共享与弹性编排。",
+              "boundary": "限论文私有 5G 测试床原型与仿真，非商用部署。",
+              "verification": "原文摘要明确 ARISE 是面向 AI-RAN 的全栈资源管理框架并给出实验。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Abstract 全文",
+                "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-airan"
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -33304,6 +33799,48 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
+        },
+        {
+          "id": "e-8fa23614d18ed76e48b6b7e0",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "bifocal",
+              "mention": "BIFOCAL",
+              "verification": "原文称 BIFOCAL 为近端私有加远端共享的 KV 草稿设计。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "BIFOCAL",
+                "type": "project",
+                "aliases": [
+                  "BIFOCAL"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "bifocal",
+              "predicate": "uses",
+              "object": "kvcache",
+              "statement": "BIFOCAL 直接读取目标模型 KV Cache 的远端状态做长上下文投机解码草稿。",
+              "boundary": "限论文 MLA/GQA 目标模型实验配置。",
+              "verification": "原文摘要明确近端 O(1) 环加远端目标 KV 读取机制。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "Abstract 全文",
+                "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用而非运行平台。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-915c151227d89adedf0d9a9b",
@@ -34880,7 +35417,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 164,
+      "verified_evidence": 167,
       "evidence_with_relations": 68,
       "entities_with_relations": 135,
       "trends_with_related_evidence_pending_review": 35,
@@ -37069,6 +37606,18 @@
           "parent": "o-coherent"
         },
         {
+          "id": "evt-0b60840c7ccef8a3559bc57bf297cc17",
+          "event_key": "redknot-mla-cross-prefix-20261229",
+          "evidence_id": "e-44805219d7be23ed2ea9c046",
+          "title": "REDKNOT-MLA 复用多智能体工作流跨前缀深层状态，已部署于 8 张昇腾 950DT 集群",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.46785",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "n-kvdn"
+        },
+        {
           "id": "evt-0fd90f0129de183705381858c6a40807",
           "event_key": "intel-gpu-d270-qwen4-inference-20261223",
           "evidence_id": "e-d541cd30592eaed7e483cabd",
@@ -37763,6 +38312,18 @@
           "source_type": "厂商官方新闻稿（Avicena）",
           "checked_date": "2026-12-28",
           "parent": "o-microled"
+        },
+        {
+          "id": "evt-7806d47ef6b36995e4c90a6918308ff0",
+          "event_key": "bifocal-kv-drafting-20261229",
+          "evidence_id": "e-8fa23614d18ed76e48b6b7e0",
+          "title": "BIFOCAL 直接读取目标模型远端 KV 状态做长上下文投机解码：128K 下草稿 KV 减少超过 99.6%",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.47059",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "n-kvdn"
         },
         {
           "id": "evt-792d812c1080b89a227f1c664b3e617b",
@@ -38735,6 +39296,18 @@
           "source_type": "厂商官方技术文章",
           "checked_date": "2026-12-23",
           "parent": "ai-compute-memory"
+        },
+        {
+          "id": "evt-eb527e8f23afc052a699c26479abc8a0",
+          "event_key": "arise-ai-ran-gpu-sharing-20261229",
+          "evidence_id": "e-479d73e703b9091a41da3823",
+          "title": "ARISE 在商用射频单元私有 5G 测试床验证 AI-RAN GPU 共享：64 并发推理用户、功耗降 28%–44%",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.47152",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "w-arch"
         },
         {
           "id": "evt-eb69127b10cdf47fedf9b13af19e4bde",
@@ -41397,6 +41970,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-1c28006ca9bcf693042d0a19319eb4d8",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8fa23614d18ed76e48b6b7e0",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -41472,6 +42053,14 @@
           "id": "task-445902be8d8660cee0b1bf33bb291cbe",
           "kind": "semantic_enrichment",
           "target_id": "e-c2eabddef42b1a401de8bc44",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-4a232fd25f89bcba8d245d97ab2db7aa",
+          "kind": "semantic_enrichment",
+          "target_id": "e-44805219d7be23ed2ea9c046",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -41744,6 +42333,14 @@
           "id": "task-cf36b36694e3f856737dc313e2a8a02a",
           "kind": "semantic_enrichment",
           "target_id": "e-5de8a6bf156e00477e08eb74",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-d33fc1f9c824bca79c893e63d884f354",
+          "kind": "semantic_enrichment",
+          "target_id": "e-479d73e703b9091a41da3823",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -42639,15 +43236,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 164,
+        "events": 167,
         "active_assertion_anchors": 105,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 95,
-        "tasks": 148,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "070f5c216d9da0578e98373a1e48a647976e3c80ca81fd81ea06a9e9b7521931"
+      "snapshot": "393084cd5a37e778cc45e578e0b4c9d144239177d59bbf2db29bca7c8c71f210"
     }
   },
   "trends": {
@@ -43194,7 +43791,7 @@
         "kind": "node",
         "id": "w-arch",
         "title": "无线网络架构",
-        "signals": 10,
+        "signals": 11,
         "publishers": 6,
         "organizations": [
           "org-1a99ed672ed4cbae",
@@ -43211,12 +43808,12 @@
           "org-f745a15153c4dacf"
         ],
         "first": "2026-10-13",
-        "last": "2026-12-24",
+        "last": "2026-12-29",
         "quarters": [
           0,
           0,
           0,
-          10
+          11
         ],
         "evidence_ids": [
           "e-c596ea01893fe07357c99198",
@@ -43228,50 +43825,8 @@
           "e-f0c5cf8eec70d71e4d2c0183",
           "e-5abba90b18557cab50ea147f",
           "e-5a6e57f50f0a04b7f813da1d",
-          "e-6900552ab1e1bb3e5d9df263"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-airan",
-        "title": "AI-RAN",
-        "signals": 9,
-        "publishers": 7,
-        "organizations": [
-          "org-1a99ed672ed4cbae",
-          "org-2ab6d53e717a0e0d",
-          "org-2bb670f67d63ea4f",
-          "org-40759d4d4e4e3fe9",
-          "org-71a87c3cd36db8d4",
-          "org-96eebba49dbbf422",
-          "org-aacca8bcb37aefa0",
-          "org-b652e109ac0596b1",
-          "org-d8d02e583533f33f",
-          "org-ericsson",
-          "org-nvidia",
-          "org-softbank"
-        ],
-        "first": "2025-10-29",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          2,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-w-air",
-          "e-acde3a753a27125fd5da21cc",
-          "e-09dca9f505e9507929cb97cd",
-          "e-fff172352e9764356a52954a",
-          "e-a9a6713cd732cce12f852ab2",
-          "e-dbaf909ea5fcbad7450a9d72",
-          "e-592ec3119273aa43b72c1122",
-          "e-a4de66cea520476845100b4b",
-          "e-2067040fec9cdb50683e0733"
+          "e-6900552ab1e1bb3e5d9df263",
+          "e-479d73e703b9091a41da3823"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -43579,6 +44134,67 @@
       },
       {
         "kind": "entity",
+        "id": "tech-kvdn",
+        "title": "KV Distribution Network",
+        "signals": 7,
+        "publishers": 5,
+        "organizations": [
+          "org-738e22f0acab814c",
+          "org-nvidia"
+        ],
+        "first": "2026-08-06",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          0,
+          1,
+          6
+        ],
+        "evidence_ids": [
+          "e-n-patent",
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-e18fd34e3b49d769b93a2363",
+          "e-44805219d7be23ed2ea9c046",
+          "e-8fa23614d18ed76e48b6b7e0"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "n-kvdn",
+        "title": "KVDN 与推理状态网络",
+        "signals": 6,
+        "publishers": 4,
+        "organizations": [
+          "org-738e22f0acab814c",
+          "org-nvidia"
+        ],
+        "first": "2026-11-05",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "evidence_ids": [
+          "e-c44bd06533fb5bacb728c4f1",
+          "e-bb4d7efd13eaab2b6cf6b50d",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-e18fd34e3b49d769b93a2363",
+          "e-44805219d7be23ed2ea9c046",
+          "e-8fa23614d18ed76e48b6b7e0"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-523964194daadaf3",
         "title": "Direct-to-device satellite connectivity",
         "signals": 5,
@@ -43707,6 +44323,38 @@
       },
       {
         "kind": "entity",
+        "id": "tech-prefix",
+        "title": "Prefix Caching",
+        "signals": 3,
+        "publishers": 2,
+        "organizations": [
+          "org-71f532cf0a4272bb",
+          "org-9fbf261b62c1d7c0",
+          "org-b3eee86d7071fe27",
+          "org-c47db7d91e32416a",
+          "org-cdfbd50464948366",
+          "org-google",
+          "org-nvidia"
+        ],
+        "first": "2026-12-21",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-n-kv-llmd-tpu-20261222",
+          "e-44805219d7be23ed2ea9c046"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-16e7fcb5f951c374",
         "title": "ML-KEM",
         "signals": 4,
@@ -43760,63 +44408,6 @@
           "e-6da6d9419225b73afb83dc1f",
           "e-w-6g-ran-ericsson-20261221",
           "e-3b766ca0beec4ed8ae84bbac"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-kvdn",
-        "title": "KV Distribution Network",
-        "signals": 5,
-        "publishers": 5,
-        "organizations": [
-          "org-738e22f0acab814c",
-          "org-nvidia"
-        ],
-        "first": "2026-08-06",
-        "last": "2026-12-23",
-        "quarters": [
-          0,
-          0,
-          1,
-          4
-        ],
-        "evidence_ids": [
-          "e-n-patent",
-          "e-c44bd06533fb5bacb728c4f1",
-          "e-bb4d7efd13eaab2b6cf6b50d",
-          "e-9a5685a750a3733ac422f1a5",
-          "e-e18fd34e3b49d769b93a2363"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "n-kvdn",
-        "title": "KVDN 与推理状态网络",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-738e22f0acab814c",
-          "org-nvidia"
-        ],
-        "first": "2026-11-05",
-        "last": "2026-12-23",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-c44bd06533fb5bacb728c4f1",
-          "e-bb4d7efd13eaab2b6cf6b50d",
-          "e-9a5685a750a3733ac422f1a5",
-          "e-e18fd34e3b49d769b93a2363"
         ],
         "covered_by": [],
         "state": "待命题化",
