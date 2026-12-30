@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "issue": 302,
+  "base_sha": "143ea3fb4e5bd3d7a6da15cf40b238150e43405d",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-2dd96597548fa88142766054",
+      "event_key": "bt-ciena-quantum-safe-510km-20261214",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-1db9e4de9eaff213",
+        "tech-16e7fcb5f951c374"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}

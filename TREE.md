@@ -62,6 +62,7 @@
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实
         - [Aviatrix Cloud Native Security Fabric 10.2 默认开启混合 ML-KEM-1024 后量子密钥交换](nodes/e-bc0c70d58eaaf4d898fe71c9.md) · 已核实
+        - [BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM 量子安全连接](nodes/e-2dd96597548fa88142766054.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
