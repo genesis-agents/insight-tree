@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 19,
+    "requests": 27,
     "cap": 171,
-    "cursor": "accelink.com"
+    "cursor": "aviatrix.ai"
   },
   "day": {
     "date": "2026-12-30",
@@ -392,6 +392,34 @@
         "status": "partial",
         "reason": "gaierror",
         "requests": 1
+      },
+      "arcticwolf.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "ai-ran.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "aviatrix.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -782,5 +810,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:31:29.090656Z"
+  "updated_at": "2026-12-30T18:32:10.715010Z"
 }
