@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 10,
+    "requests": 20,
     "cap": 171,
-    "cursor": "cyrusone.com"
+    "cursor": "deepspeed.ai"
   },
   "day": {
     "date": "2026-12-29",
@@ -688,6 +688,36 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "d-matrix.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "databricks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "deepmind.google": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "deepspeed.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -3403,9 +3433,9 @@
       "route_url": "https://www.darpa.mil/",
       "preferred_url": "https://www.darpa.mil/",
       "route_kind": "page",
-      "digest": "5d895b7a7e1d1aea6ac486cf965709a926077d273d2b68a6aaa8d40817efba84",
-      "etag": "\"aed1682763b69c1142ba7c79144fb7ce\"",
-      "modified": "Sun, 27 Dec 2026 09:04:08 GMT",
+      "digest": "b2bfe942af2b09cd6c25bf5811f32b36b4e7d6fcfa2948b8c9d2216f0f5e9606",
+      "etag": "\"faeb213a4928f1b21f49e257d6317635\"",
+      "modified": "Tue, 29 Dec 2026 09:04:02 GMT",
       "seen": [
         "399c83325a525c56d69f7e63e9c345eec43edfd071915f792ee0f4c52ea3f6a2",
         "8110d1e0d57e8128a569489e3343dba4ff68de806e29b0bc0419bfd9eb60c2da",
@@ -3465,9 +3495,9 @@
       "route_url": "https://www.databricks.com/",
       "preferred_url": "https://www.databricks.com/",
       "route_kind": "page",
-      "digest": "45274923b147604aa8fa6e3f6f79786853a68195e3fc80cfcbd466005da64c1b",
+      "digest": "7d7f82a67bceac6673ff95ac2c2ad83b3f513b68e3d5bfebee962b5e8eb99ddc",
       "etag": null,
-      "modified": "Fri, 25 Dec 2026 14:43:05 GMT",
+      "modified": "Tue, 29 Dec 2026 23:12:35 GMT",
       "seen": [
         "ea77fa8ee502d2c05571d8a911b50134e37580d41233af723e23fb1d5a93d7d4",
         "3158c10e81be2468d233462f16597fece461856eb9d71c3ccb2da8c34dadad66",
@@ -3543,9 +3573,9 @@
       "route_url": "https://www.deepspeed.ai/feed.xml",
       "preferred_url": "https://www.deepspeed.ai/feed.xml",
       "route_kind": "feed",
-      "digest": "02b42465aa87f4f44e42c0002c6bb405b4331d34333219dd9f5ed6fcfb0cd464",
-      "etag": "\"6b312bbf-20f6\"",
-      "modified": "Sun, 27 Dec 2026 15:16:15 GMT",
+      "digest": "86e0a634354208684feaa725d4726ea7cff3c03dff2bf9257f68050d6326de8d",
+      "etag": "\"6b33c8d2-20f6\"",
+      "modified": "Tue, 29 Dec 2026 14:50:58 GMT",
       "seen": [
         "f253c30f1abcd680dc925471b456dce0fe096f472a62a65e4406c4465108bf4a",
         "84049a5629b194ba5c0219f10c57397fb2024224acf71e5f7ccfde93e1639afa",
@@ -8264,7 +8294,52 @@
         "8ececc68ace4da518770ef728a36f238ab46f7a7c3ead41632e67c26252fd66a"
       ]
     },
-    "avicena.tech": {}
+    "avicena.tech": {},
+    "deepmind.google": {
+      "route_url": "https://deepmind.google/",
+      "preferred_url": "https://deepmind.google/blog/rss.xml",
+      "route_kind": "page",
+      "digest": "4d50fa868e20f3d76ae25c461027f5aa902ddb28bb44114185856ca3da3b0fe2",
+      "etag": "\"NmExxg\"",
+      "modified": null,
+      "seen": [
+        "7bddb731cc135da774ee252351af703dff03a4a1888914985c92955a5aef48e3",
+        "7a89d3ba2a72b6c4334c68c9afe0f57e3295f3d61602f1a3f021bcfdc037ecfb",
+        "9d85e3d7fde1de0cf597306e7af5da6e8edd63a8d9c38cc64b816b4a35d7bd3f",
+        "7de2163875bfae7945358ef4776d9adf08eacab22097d964024e39a0ecd39911",
+        "f9d73098a915b6fa0e4910b65238a4ba60ec52dd8889ba731005ae58058c19d0",
+        "1ccfb1085c2917e1986ede21fc5276335c317c33f5798cc5bf3bfda38dc83f23",
+        "92c37fbf43c71c27498a8faeaa007035220f070938056fc28c54b56ae8c5df8d",
+        "1bd2db10de2a420cb3f44918e987fa701b1af155d6d9346418b7cd17f08c9eb3",
+        "046e232ffbd065ca3f0a4d52bb10ff55860e02a7cb4328ee8fb08b1a1f49f551",
+        "ae35bf07a68225bcbd6a28577daf06867959531499c2722e2867a8aaa9cc6d32",
+        "93776140180d8185e8746712b5578d28c2e9a28d3b42e6515748da0d3ac75603",
+        "73e1e385eec202cf8af2271b9a523c91e77d3f107dfb47db4b746194e8731d40",
+        "b3bac15775cf1a5755e1f940622e85f788196a8ea5a2c8de855c262c34561ef5",
+        "13c19358e68bfa030e71b1ecc337e9b3691f49cb62649f04c309f9e6aebb11b5",
+        "6fd8482399ae6f625b528f836f981c432f7cd72ca6d3e5c96db5ae7f0125c4b9",
+        "8efc32482ad665b88884750238f2ce71360086e1cbebe860039dbac9a5b19dc2",
+        "c8cc417dc9c90cf8915e897d9ea6b3ec348ef6b4761577fdbbf6009ca83a6e5d",
+        "2016e3a7ed7dc98df74799f0211bc403ef1ffb903c476c56b538ac7230a3cfaf",
+        "2641decc3e38d35d7a74a1e08e2fe3d1d16e23015ad2b73662a909f609954df4",
+        "9ff0ec31eb6a9ee24817a33ab99d25b8713c03360d0ab4365a8ca0983da2c7d7",
+        "bd2131a9f2070c645b1d5ff019799180e7244728d3d8e7343a1ec89b5bbf3ffe",
+        "c19ecf1b92dd445cb4fedb9c0c76dd392fa451314aba7fee7ac7da0220236443",
+        "1b5c7b499756dd8f247b3d01a549076571c8547e89d089588203a5d2d47fc3e5",
+        "0aa0a6bca395d36d7c1c67f4a5714f29ffeffd02878839046c3cdbd8f89a5c0b",
+        "dd5d9b8662f33e9fcdfbf573bf14732e94985ea3b145c8524ce4c8e8bb7a4ecc",
+        "0413e5cc1b5da017609b9b745d4d413984bfdc1dda158c4737afc101d6c41062",
+        "a0c259db638a10b9fb777f72d932d0bcac9a8777296faace7fa30247a59385ac",
+        "c11dd49d9a66214ba92660b2381486915189be795766aae2db8cff7d44924a05",
+        "cd1fa7493252574f93f4328daa967bf5f34d30bd07fab18874d6edbdeb55c2c7",
+        "61a7b3a6abac94d7589ee68ce8030037b1d498e91639412a9be45e9c7cc0b10d",
+        "d5dcfc55d67f9316a909ed2c96d0b7e935c0fb04a923e4222dc08bd72750ef05",
+        "a696edd28276d6cb91fad21d5e7233102da96e3207a0570129ca6818d7a5b962",
+        "3df0162a4f68cdb9525d10c6f44e0cb78eb187f9bb46e9d008f0861d39c41842",
+        "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630",
+        "827e3428bf011b1205b0c20f37e5927ff15b767950f7c50466f2f23aaa1026f0"
+      ]
+    }
   },
   "rounds": [
     {
@@ -8372,5 +8447,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:46:08.230202Z"
+  "updated_at": "2026-12-30T00:47:01.783977Z"
 }
