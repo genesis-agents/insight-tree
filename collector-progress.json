@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 78,
+    "requests": 89,
     "cap": 171,
-    "cursor": "darpa.mil"
+    "cursor": "canada.ca"
   },
   "day": {
     "date": "2026-12-30",
@@ -565,6 +565,36 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "camus.energy": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "att.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "paloaltonetworks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "canada.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -955,5 +985,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:36:40.287359Z"
+  "updated_at": "2026-12-30T18:37:37.502070Z"
 }
