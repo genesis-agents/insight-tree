@@ -171,3 +171,6 @@ page reads this state without extra external polls.
 - L1 按实际已有候选与来源缺口，优先证据核查、入库及其 Agent 自主语义核验，不把所有例行层级职责堆到一个槽。已有待确认任务分配给真实责任：semantic_enrichment/source_review/relation_precision/research_gap 由 Agent 在合法槽有证据地核实；trend_review 进入 L3/L4；既有命题改写、迁移、删除、正式批准/结案等不可逆治理仍需要明确维护者授权，不把正常证据与纯新增结构审核等同人工审批。所有跨槽工作持久化稳定身份与具体阻塞理由。
 
 通过独立复核的候选下一次 L3 进入 adopt| 工作单元，走 TRENDS.md 自主采纳门禁；无需等待用户。
+
+## 一次性维护额度转研究验收（仅经用户明确授权）
+普通 dispatch 的 20/80、四槽和单次手工 trial 原限制不变。仅当用户明确将当天尚未使用的既有 operator-cleanup 维护预留中的20次转为一次性网络安全真实验收，才允许执行 `reserve_converted_trial`。必须使用真实当前日期及精确分钟、唯一授权 ID、真实来源维护预留 at、已消费数和 exact main registry；只能领取当前第一项网络安全 trend 工作。原维护预留与当日 reserved 总数不变，追加 trial_transfers 追溯转入20次，既不退款也不叠加，单笔预留最多转一次。原子 CAS 生成实时 trial+lease，预留完整查源/准入/收尾请求，任何429立即停止并保存租约。正常完成经确定性 close 记录历史、清除一次性 trial，恢复普通准入；429/不确定不自动恢复。只验证本轮实际工作，不凭试跑证明三层均发布；未合入不得声称生长。不可使用此通道自动增额或挤占未来普通槽。
