@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 37,
+    "requests": 47,
     "cap": 171,
-    "cursor": "aws.amazon.com"
+    "cursor": "artificialanalysis.ai"
   },
   "day": {
     "date": "2026-12-30",
@@ -446,6 +446,36 @@
         "route": "page"
       },
       "aws.amazon.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "deepmind.google": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "berkeley.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "artificialanalysis.ai": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
@@ -840,5 +870,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:33:02.884143Z"
+  "updated_at": "2026-12-30T18:33:55.680424Z"
 }

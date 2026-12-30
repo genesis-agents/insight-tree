@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 37,
+    "requests": 47,
     "cap": 171,
-    "cursor": "aws.amazon.com"
+    "cursor": "artificialanalysis.ai"
   },
   "day": {
     "date": "2026-12-30",
@@ -446,6 +446,36 @@
         "route": "page"
       },
       "aws.amazon.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "arm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "anritsu.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "deepmind.google": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "berkeley.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "artificialanalysis.ai": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
@@ -1175,7 +1205,7 @@
       "preferred_url": "https://www.anritsu.com/en-us",
       "route_url": "https://www.anritsu.com/en-us",
       "route_kind": "page",
-      "digest": "2e16fa941adcc89787a1cd605e013b6a06844d61a773a33430f319fa6b46c0f2",
+      "digest": "e5d0ae003ec7fcb768080d1b71b3f41e10c850ce142173e1bc9866c75a66be18",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1251,7 +1281,8 @@
         "f3ae7cc7683db68b31ab54aa3ce93ded4e40759f097efce664a5a5c146c210c5",
         "963ce3ab5927fc49a1d6b1f97a9599b6db9f883da17920b739365b96aee45c02",
         "42ad273ed368d72167650ad3058fe19e55bc89f41d3422160b0b4da9e7d42cba"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "anthropic.com": {
       "route_url": "https://www.anthropic.com/",
@@ -1380,7 +1411,7 @@
       "route_url": "https://www.arm.com/",
       "preferred_url": "https://www.arm.com/",
       "route_kind": "page",
-      "digest": "88c2dbf93ea88efdcff0102ee0b64fa947839c518f03c18069d03b02ecf01603",
+      "digest": "532ac4c305bbc36c80145f8ce26dcaa5937606471e9f9ff8e2d227d073b8086a",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1464,7 +1495,8 @@
         "3cd9521a84e2dce42bbf954d9e0010af2fa0df0e1f35f91bc7c0e79fd881351f",
         "e9008a19e53c881abc556abe8fd037cec45bbddbec513176759f8d6e078a7f05",
         "215ae9b788e954eafd7c673a27a2a15c61a0458b967732990fdee21464ad57d2"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "arxiv.org": {
       "last_attempt_day": "2026-12-30"
@@ -2023,9 +2055,9 @@
       "route_url": "https://www.berkeley.edu/comments/feed/",
       "preferred_url": "https://www.berkeley.edu/comments/feed/",
       "route_kind": "feed",
-      "digest": "958e8f486f65800189bc09bd63d80e0198981cbe26ddcc7f6989a266f93e4b7c",
-      "etag": "W/\"033a1a8c4ea83cc54e001dca103044c3-gzip\"",
-      "modified": "Thu, 17 Dec 2026 21:08:02 GMT",
+      "digest": "dbb92da3de8c906ed6b0561aae226252b0ca6000d2573f0a1fab3d4c0c264cbe",
+      "etag": "W/\"feb85da639796cb2833339d6feaa7da1-gzip\"",
+      "modified": "Tue, 29 Dec 2026 21:01:41 GMT",
       "seen": [
         "1102d3d3a993bc1e527f940925e5367f04a51b48550ca160112baa5331849bf0",
         "1f39b417c26c933fb200aea49e4d44fa62e4dbc4196dc6324871984e8a752e88",
@@ -2055,7 +2087,8 @@
         "f9a57314a6273ca7b403a76d14a345f66da75d6e306a798a6bfaa2d33b0b3a46",
         "3c3d39da9ae59fb68b11742c21b25be2f09ce773c55ff6f4f1e3f697b067a3a8",
         "be1e8cc8bd7d0a272f2f78ece2242d06b883ad303158662cb32652d0104b8a56"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "broadcom.com": {
       "route_url": "https://www.broadcom.com/",
@@ -3354,8 +3387,8 @@
       "route_url": "https://artificialanalysis.ai/",
       "preferred_url": "https://artificialanalysis.ai/",
       "route_kind": "page",
-      "digest": "f0e22e721001c1bc886fc30345754e19e2b7f4250ddf30a5ff63e059666211c2",
-      "etag": "\"9e8a9eacbaef3cd6e69451d9dcd69c2f\"",
+      "digest": "76a9ad7759491236bcf00560cff8155dd9cdd813f191238160d523eb46698aff",
+      "etag": "\"5020e6fb594c9ffc37919a95abc0b306\"",
       "modified": null,
       "seen": [
         "cdf1260adb8e75179e4c3eaffac4869485efe3f00fbcf42d68a868245bdc4291",
@@ -3434,8 +3467,10 @@
         "5cae9c074ce5ab0c28d7c03d0b1feac0a5bcf1c79bb4f58a2fe8a201610cc815",
         "3eae2290fba61e1ecd7bbeaae6813d3c5dd3cf47cf66ef081d60dc39d5be1489",
         "1d31ec9ff3aeab600b26f9c3c7e5eed77eb888d553821303c23ece6a847c2310",
-        "2034e17f9f4e6ffc7de09d31c6439005f997d9d936cfd8d671f9694e23d3ea3c"
-      ]
+        "2034e17f9f4e6ffc7de09d31c6439005f997d9d936cfd8d671f9694e23d3ea3c",
+        "798bcfe05f85bbb3d1246d40d28e6e0cf501ec1a36fbf6b82b3af53069e3830d"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "chipsandcheese.com": {
       "route_url": "https://chipsandcheese.com/feed",
@@ -8334,11 +8369,11 @@
     },
     "avicena.tech": {},
     "deepmind.google": {
-      "route_url": "https://deepmind.google/",
+      "route_url": "https://deepmind.google/blog/rss.xml",
       "preferred_url": "https://deepmind.google/blog/rss.xml",
-      "route_kind": "page",
-      "digest": "4d50fa868e20f3d76ae25c461027f5aa902ddb28bb44114185856ca3da3b0fe2",
-      "etag": "\"NmExxg\"",
+      "route_kind": "feed",
+      "digest": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd",
+      "etag": "\"H7IipQ\"",
       "modified": null,
       "seen": [
         "7bddb731cc135da774ee252351af703dff03a4a1888914985c92955a5aef48e3",
@@ -8375,8 +8410,86 @@
         "a696edd28276d6cb91fad21d5e7233102da96e3207a0570129ca6818d7a5b962",
         "3df0162a4f68cdb9525d10c6f44e0cb78eb187f9bb46e9d008f0861d39c41842",
         "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630",
-        "827e3428bf011b1205b0c20f37e5927ff15b767950f7c50466f2f23aaa1026f0"
-      ]
+        "827e3428bf011b1205b0c20f37e5927ff15b767950f7c50466f2f23aaa1026f0",
+        "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
+        "ec20092f3711ddfada3f3af4b7b42702c3b663911c471d80186411865eeff42f",
+        "6b2e7b3a5c370fec9ac52ac45c6243a68cdb5fe98edd2202a1b4e3822d364a21",
+        "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07",
+        "5efddc4eda891ef0d9d48ba75edd277a4468f9b0757ba173654059e3673b3cd5",
+        "6aa30f785d4a7dc835918b75c1c0fb940fb24d0bdb3ca071cf7adb1b34845dcf",
+        "454c1a6080b4d980ec7bd0eae85b0dc33ff1605f839f4891d57905f9c925a342",
+        "dc8607cd040230b3eae8da4c95aada73a5ce4dde7268dcc7766d56d1de456f86",
+        "bc6025967d0f52e622b20798cdb04ffa3efde92657af8dbe61b55f9869eb2baf",
+        "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd",
+        "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
+        "10ef75306f1db512480f0ddb83729e99e3809c2db3b0800b6d0a173f710eb4b6",
+        "3ffa5c39e01e3431aafb68b86f47a423cad3918397f531b6569292d3719a69a5",
+        "95da0fde7d56c751139e0cc7dfc6322f755c734e8b60661e4e9abc5c82ecbba0",
+        "038b605491b0a4a8e08226c151eec61b9df805aa19ffa4d30db52cf9eefacae4",
+        "cac57b5217ba2caa29c847df5f685476e5b042501a45158c9c1b997004f38006",
+        "c7a410ad3b8628097c7278673e6a34ddff7e2c0f2dee6f72d49256797258779d",
+        "833534b672b8daa32acea1a5287042b791e6b060346eb3c7ba1affd8abb3fd3c",
+        "6d8eb3bcd497222db1584f1aa2993835a109f04276471f75e3d9dbc836822f75",
+        "f321c904268bcef29356d2d155bbcafcddbf602b9c293f4ee1395ec1aeca5a94",
+        "d0f9bf46fa9dba7cc8efaedfd242bd87fcfd2424508bec21de1f7baf642d26dc",
+        "8827aad4505e69ef98eb5a35323bf36ab3ed2a3bb0a72d80b78337fc2eae5ce7",
+        "f09d7876c1e95fcaa2b60c323af19ad289d82ef6491e6c110393ed00f6fe0f95",
+        "da38bc697163569b34347a26c22a149b3e4e25a121038cd810ababffbf5d3427",
+        "1b296d8bb115085d301f1a9a89965d4fd7fce9d0aacb1619ed7e5b86e4dbf866",
+        "e8e0cb1d0e685ced8c0e7ac9d1fec69ff1aeb58dda3bc427572a678f29f8cd65",
+        "393575ee7d83ff0a65d333d8be46ec5237c4c4f8ffd65a18f4b5764a81e08f2c",
+        "301925b8adfcebab105ac57638dcac24a724ac4ac1cc2e1498951e9f9ee0adcd",
+        "ad09b0946a60b7ff505a8aa281960497bee4e76e2a76825472b127adf5a2ba1b",
+        "36a7e1c23fbbe3b1fdc0232b25eb31c8ef9c6f6d877b564ab04d74596d0b22c4",
+        "8b1ab1df41ac00d8450a9c25dd5dbcdb0b91a40bb3de26f2671c5e1a109999b2",
+        "94cc08977f17740f09c1909bb34730c90135e718bd7805bb30ec64144b72c389",
+        "851107eacfc8ba0f286d51c34b51c95ad5adbcaf6d8aeaba9c114a9dc36913d2",
+        "c11a83f73b42d75639443284618af1576a5293ebbd1f2119958661a090262494",
+        "ce56aa83d0064ef1be25967db1553bdc8e45096edaa34de2aa87655b81b09ce8",
+        "c696e8b1f34224735a5b522fd51b1d052e2103bd5d040aaee48f4dde058d1cd6",
+        "34692efacd3b982a5758af6c9efc6d456b1cc87fb4d06f241903d801f376c977",
+        "68ead6b6af2b71441cd0f5e7ee92c2f76d1d2603c4161faf27e658aafd17eb6c",
+        "81481aa316e38773fdfe4ad811ac70acba975a0782f6864539cabab4e543f92d",
+        "947e89eaa83a27aef331dc76eb62cb37cf0e8350cdf50a4308472585c036fe7e",
+        "f0e27f432f48fb866973d706dc1defd4932a0fe39de8b10057213a59b007aaf3",
+        "2b0379511ea0511400ff6f8480f093b7e89048fa43741253f88f912d5b472fb1",
+        "d721843382f3485e8d6d91c4d601c9e6cb9967991dd973de27f13e5177b1d991",
+        "63b19b50b4021cb509d5c4a675b6f4583edca7a589c287051e4f84fcde02cdbf",
+        "20b040f8e58f31e96773151263522b95c4817d13d59b4149991c6f6009767408",
+        "74b1125af8681de125d4851c4b06afe2f4e3b196b669d8e009a690a51a3e6855",
+        "71c43cf780d371eea28301d085ca133fc01fe57656a6564f114ce6cf1cf31e8e",
+        "ac6eb9276806c2f8127da583e949efb9c54aa88e5f88837b0aefed9cb8f0d861",
+        "835a331a5b20ce16b68a1eb791ca48703705dd3242ef56f9913975d68293d4c6",
+        "43643a3dd841363b8ac91be3ab8186df86ca9b04b50086071efb2a7dc8d12b6f",
+        "1357a9ae7911e1d557ac7ffa71b9c9e7ae12a960458a027aff8f7f846d93a6f9",
+        "1986eab2e2ed84ba8b77a11bb12c45e167c71bf0877e057d954ab53eecb37c23",
+        "614d79e4a866af7d0adf46312cd71f220e440bbd63a539d08213daef1eddd0a9",
+        "05b5e14c97505dcc55095fc0f1c303f9491b2ecd0165d78d8f9bb2ef397967bc",
+        "42a1992e4b242ffc8c8c09406322964d2510a1c23c0bca59f1b872c69be44078",
+        "a821810ee2b72f1657951f98e0d3d3c7550a9b1a8fbce48196b12e56fa85a9cc",
+        "e38a2bc2474832f28ea96744f936ffe09e3b623c23aa44a3d421e0d042d45258",
+        "b5de177ccc831b459c55321b1521710561108e81cf6c30faa74f946daeba4508",
+        "53ad893ddb18c2e18d2eccad268706ed25e43595571809837a01f7cae22eef52",
+        "13f77bbb5cb944085e2405a5f03839b187b63fab47fbb1f4f210a51013d2f1d1",
+        "f6b3f809726c47bb24c0f087563bf4849a49202aa18bc8302b26c0d6103eac8b",
+        "270bf5aff18a95d12deb9cb75bd5d487163e79e71135998978191c04bd59f177",
+        "172fd12b4fe6c6e04c478dd20e07db1c5185fccb3f4ccc7969d97231e1e1592d",
+        "334cabed9c982aa6b78e4a16038ffdb510a406d72ea97702bc09a0c7fbe39b9f",
+        "45bc33c734d049b3f6ff727e8be31b9ffbe6b4d6637f1c2d628f5d30b6dc0f99",
+        "e424724a1fa2a12d7fb2b1ee6229dfb01887ad4840d474b78c57b110ad1914df",
+        "416f1eec7676dbeb9ae83f45ce4a5939bd7ddff59f32eaae46247ba3ec36169d",
+        "45b0a390bb942370762c9a8c82e7d2aa2b2094f81221d3248feec2d11b634977",
+        "533d0694cd8a54af3062f4f7c64c91a60b2bd7633e7dfec240a5667fd8baf012",
+        "6154bab88f7c340ca0fdafaf6a6addc042c9f98d9f1b7caba811dc610edbf2c8",
+        "3d5aa39d0e80ce2a32a495c638e14a80d704924a79be7d2cbb7a59d801aee882",
+        "03e0e0ace490669fba85b3f8678924bf4ac718377907062ce155c0662fdbf216",
+        "f5a5b06be6d958fc5365cb2f87557e94f3d8eeba931e749c6678c142e9e2bf6d",
+        "31fa40f0efa4b71629cdf99a3929da67e3bbf6af3181ba3d28aef230c453ed35",
+        "3381a474afe6dd0c98d7796295dbfeb6c7dc694a966fc06adcf64084e6993a56",
+        "ca0e62e19a60029074da40aca96cf903d511e68bc23a309d0aa6b212fe0e552f",
+        "dc7439051cc248a6dc4935887b3ccefc1f5bce7efbf5eb53a56ee3b433a0b9d5"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "aviatrix.ai": {
       "route_url": "https://aviatrix.ai/",
@@ -8589,5 +8702,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:33:02.884143Z"
+  "updated_at": "2026-12-30T18:33:55.680424Z"
 }
