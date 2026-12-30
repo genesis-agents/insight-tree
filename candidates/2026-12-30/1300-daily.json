@@ -745,6 +745,41 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "asteralabs.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "anthropic.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "amplitechgroup.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "cloudflare.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

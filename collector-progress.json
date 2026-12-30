@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 27,
+    "requests": 37,
     "cap": 171,
-    "cursor": "aviatrix.ai"
+    "cursor": "aws.amazon.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -416,6 +416,36 @@
         "route": "page"
       },
       "aviatrix.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "asteralabs.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "amplitechgroup.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "aws.amazon.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 2,
@@ -810,5 +840,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:32:10.715010Z"
+  "updated_at": "2026-12-30T18:33:02.884143Z"
 }
