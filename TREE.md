@@ -173,6 +173,7 @@
         - [Agentic Core / AI 原生核心网](nodes/w-core.md) · 待核实
           - [GSMA：加拿大 5G 覆盖逾 94% 人口，但独立组网流量占比不足 9%，美国为 32%](nodes/e-c8d2fc34491dcebd846ab9d4.md) · 已核实
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
+        - [ARISE 在商用射频单元私有 5G 测试床验证 AI-RAN GPU 共享：64 并发推理用户、功耗降 28%–44%](nodes/e-479d73e703b9091a41da3823.md) · 已核实
         - [AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期](nodes/e-a8efab6ffd25211bf6079aee.md) · 已核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
         - [Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通](nodes/e-01b1c0fbc69f68fb5e90d0d5.md) · 已核实
@@ -228,8 +229,10 @@
           - [UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输](nodes/e-d5e8d0f5f53af1dfb8102226.md) · 已核实
           - [llm-d 在 TPU 上引入三层 KV 缓存](nodes/e-n-kv-llmd-tpu-20261222.md) · 已核实
           - [vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储](nodes/e-b873343eed9733be921f40ca.md) · 已核实
+        - [BIFOCAL 直接读取目标模型远端 KV 状态做长上下文投机解码：128K 下草稿 KV 减少超过 99.6%](nodes/e-8fa23614d18ed76e48b6b7e0.md) · 已核实
         - [Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒](nodes/e-9a5685a750a3733ac422f1a5.md) · 已核实
         - [Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货](nodes/e-bb4d7efd13eaab2b6cf6b50d.md) · 已核实
+        - [REDKNOT-MLA 复用多智能体工作流跨前缀深层状态，已部署于 8 张昇腾 950DT 集群](nodes/e-44805219d7be23ed2ea9c046.md) · 已核实
         - [RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO](nodes/e-e18fd34e3b49d769b93a2363.md) · 已核实
         - [Supermicro 联合 IBM 与 NVIDIA 推出共享 KV 缓存存储方案：130,000 token 提示下首 token 时延最多快 56 倍](nodes/e-c44bd06533fb5bacb728c4f1.md) · 已核实
       - [网络 AI4S 与实验验证](nodes/n-discovery.md) · 结构
