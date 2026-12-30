@@ -66,17 +66,25 @@
       ]
     },
     "2026-12-30": {
-      "reserved": 20,
+      "reserved": 40,
       "slots": [
         "2026-12-30T07:00"
+      ],
+      "maintenance_reservations": [
+        {
+          "kind": "operator-deployment",
+          "reserved": 20,
+          "at": "2026-12-30T14:45:42.578515Z",
+          "note": "Explicit operator-authorized maintenance only; deploy owner deploy-balanced-20261230; candidate 358ae48; no research or coverage. Prior operator-activation reservation precedent."
+        }
       ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2026-12-30T12:05:49Z",
+  "halted": true,
+  "halt_reason": "deployment_hold",
+  "updated_at": "2026-12-30T14:45:42.578515Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
