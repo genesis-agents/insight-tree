@@ -65,9 +65,9 @@
       "bell.ca",
       "github.com"
     ],
-    "requests": 68,
+    "requests": 78,
     "cap": 171,
-    "cursor": "nist.gov"
+    "cursor": "darpa.mil"
   },
   "day": {
     "date": "2026-12-30",
@@ -537,6 +537,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "cadence.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "atis.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "nsa.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -927,5 +955,5 @@
       "queue_path": "candidates/2026-12-29/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T18:35:48.400414Z"
+  "updated_at": "2026-12-30T18:36:40.287359Z"
 }
