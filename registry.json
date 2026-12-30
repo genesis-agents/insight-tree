@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 278,
+    "canonical_entity_count": 283,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4262,6 +4262,81 @@
           "node_id": "e-a90d9817edae6eaaad1e1eb3",
           "mention": "MI300X",
           "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "project-877d41bc540c57e0",
+      "name": "ARISE",
+      "type": "project",
+      "aliases": [
+        "ARISE"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-479d73e703b9091a41da3823",
+          "mention": "ARISE",
+          "source_url": "https://arxiv.org/abs/2612.47152"
+        }
+      ]
+    },
+    {
+      "id": "project-f473c8b5d87d636a",
+      "name": "ZeroLattice",
+      "type": "project",
+      "aliases": [
+        "ZeroLattice"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-f78c7784cc5d8bcff6ffb950",
+          "mention": "ZeroLattice",
+          "source_url": "https://arxiv.org/abs/2612.47041"
+        }
+      ]
+    },
+    {
+      "id": "project-0f0e0abe65d7c0b7",
+      "name": "BIFOCAL",
+      "type": "project",
+      "aliases": [
+        "BIFOCAL"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-8fa23614d18ed76e48b6b7e0",
+          "mention": "BIFOCAL",
+          "source_url": "https://arxiv.org/abs/2612.47059"
+        }
+      ]
+    },
+    {
+      "id": "project-a0f3c3ee1cd28c45",
+      "name": "REDKNOT-MLA",
+      "type": "project",
+      "aliases": [
+        "REDKNOT-MLA"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-44805219d7be23ed2ea9c046",
+          "mention": "REDKNOT-MLA",
+          "source_url": "https://arxiv.org/abs/2612.46785"
+        }
+      ]
+    },
+    {
+      "id": "concept-99e57910961f2091",
+      "name": "Trojan Workers",
+      "type": "concept",
+      "aliases": [
+        "Trojan Workers"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e5e4051f4cf8cb7d940ca194",
+          "mention": "Trojan Workers",
+          "source_url": "https://arxiv.org/abs/2612.47153"
         }
       ]
     }
@@ -9460,6 +9535,14 @@
           ]
         },
         {
+          "id": "project-a0f3c3ee1cd28c45",
+          "name": "REDKNOT-MLA",
+          "type": "project",
+          "matched_aliases": [
+            "REDKNOT-MLA"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -9998,6 +10081,14 @@
       },
       "path": "nodes/e-479d73e703b9091a41da3823.md",
       "resolved_entities": [
+        {
+          "id": "project-877d41bc540c57e0",
+          "name": "ARISE",
+          "type": "project",
+          "matched_aliases": [
+            "ARISE"
+          ]
+        },
         {
           "id": "tech-airan",
           "name": "AI-RAN",
@@ -15237,6 +15328,14 @@
       },
       "path": "nodes/e-8fa23614d18ed76e48b6b7e0.md",
       "resolved_entities": [
+        {
+          "id": "project-0f0e0abe65d7c0b7",
+          "name": "BIFOCAL",
+          "type": "project",
+          "matched_aliases": [
+            "BIFOCAL"
+          ]
+        },
         {
           "id": "tech-decode",
           "name": "Decode",
@@ -22131,7 +22230,16 @@
         "base_sha": "f340d4e72eb14f1416595613820dc11fe910bfeb"
       },
       "path": "nodes/e-e5e4051f4cf8cb7d940ca194.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-99e57910961f2091",
+          "name": "Trojan Workers",
+          "type": "concept",
+          "matched_aliases": [
+            "Trojan Workers"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -23313,6 +23421,14 @@
           "matched_aliases": [
             "NVIDIA GeForce RTX 5090",
             "RTX 5090"
+          ]
+        },
+        {
+          "id": "project-f473c8b5d87d636a",
+          "name": "ZeroLattice",
+          "type": "project",
+          "matched_aliases": [
+            "ZeroLattice"
           ]
         },
         {
@@ -32226,9 +32342,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 71,
-        "entity_candidates": 59,
+        "pending": 73,
+        "closed": 72,
+        "entity_candidates": 54,
         "relation_candidates": 62,
         "trend_candidates": 4
       },
@@ -33074,22 +33190,7 @@
         {
           "id": "e-44805219d7be23ed2ea9c046",
           "state": "pending",
-          "entities": [
-            {
-              "key": "redknot",
-              "mention": "REDKNOT-MLA",
-              "verification": "原文称 REDKNOT-MLA 为跨前缀深层状态复用运行时。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "REDKNOT-MLA",
-                "type": "project",
-                "aliases": [
-                  "REDKNOT-MLA"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "redknot",
@@ -33105,8 +33206,8 @@
                 "source_locator": "Abstract 全文",
                 "predicate_reason": "原文是软件在明确硬件集群上实际部署运行，故用 runs_on 而非一般 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-a0f3c3ee1cd28c45",
               "object_id": "product-82f120268711dc99"
             }
           ],
@@ -33155,22 +33256,7 @@
         {
           "id": "e-479d73e703b9091a41da3823",
           "state": "pending",
-          "entities": [
-            {
-              "key": "arise",
-              "mention": "ARISE",
-              "verification": "原文标题与摘要称 ARISE 为 AI-RAN 全栈资源管理框架。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "ARISE",
-                "type": "project",
-                "aliases": [
-                  "ARISE"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "arise",
@@ -33186,8 +33272,8 @@
                 "source_locator": "Abstract 全文",
                 "predicate_reason": "原文是软件框架在明确技术场景中采用共享机制，故用 uses 而非运行平台关系。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-877d41bc540c57e0",
               "object_id": "tech-airan"
             }
           ],
@@ -33948,22 +34034,7 @@
         {
           "id": "e-8fa23614d18ed76e48b6b7e0",
           "state": "pending",
-          "entities": [
-            {
-              "key": "bifocal",
-              "mention": "BIFOCAL",
-              "verification": "原文称 BIFOCAL 为近端私有加远端共享的 KV 草稿设计。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "BIFOCAL",
-                "type": "project",
-                "aliases": [
-                  "BIFOCAL"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "bifocal",
@@ -33979,8 +34050,8 @@
                 "source_locator": "Abstract 全文",
                 "predicate_reason": "原文是软件采用既有 KV 状态作为草稿输入，故用 uses 表达状态采用而非运行平台。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-0f0e0abe65d7c0b7",
               "object_id": "tech-kv-cache"
             }
           ],
@@ -35090,23 +35161,8 @@
         },
         {
           "id": "e-e5e4051f4cf8cb7d940ca194",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "trojan",
-              "mention": "Trojan Workers",
-              "verification": "原文称 Trojan worker 为防御方蜜罐节点，托管一个内层扰动激活。",
-              "candidate": {
-                "name": "Trojan Workers",
-                "type": "concept",
-                "aliases": [
-                  "Trojan Workers"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文只描述单一概念在模拟中的行为，未给出两个可规范化实体之间的方向性关系，强行建边会把共现当关系。"
@@ -35280,22 +35336,7 @@
         {
           "id": "e-f78c7784cc5d8bcff6ffb950",
           "state": "pending",
-          "entities": [
-            {
-              "key": "zerolattice",
-              "mention": "ZeroLattice",
-              "verification": "原文称 ZeroLattice 为独立 C++20 与 CUDA 推理引擎。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "ZeroLattice",
-                "type": "project",
-                "aliases": [
-                  "ZeroLattice"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "zerolattice",
@@ -35311,8 +35352,8 @@
                 "source_locator": "Abstract 全文",
                 "predicate_reason": "原文是软件在明确硬件平台上实际运行实测，故用 runs_on 而非一般 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-f473c8b5d87d636a",
               "object_id": "product-61f052e1a60214dd"
             }
           ],
@@ -35550,8 +35591,7 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-e5e4051f4cf8cb7d940ca194"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -42449,14 +42489,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-aa48edc408add626a7dd96414b3ca6b2",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e5e4051f4cf8cb7d940ca194",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -43447,11 +43479,11 @@
         "active_assertion_anchors": 105,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 95,
-        "tasks": 152,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "89cc6a128cb984508f2ff624e7ac71918925c337e73b3f024b6ca6a932f3695c"
+      "snapshot": "4356b39564403a9c72b9af5efb104b4b94be23bb0a88e7fe65a602cdb6ba44e9"
     }
   },
   "trends": {

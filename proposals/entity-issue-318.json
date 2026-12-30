@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "issue": 318,
+  "base_sha": "ec1e5f358d0cd55745f598853fc2f4c419bc50bf",
+  "agent": "star-digest",
+  "accepted_count": 5,
+  "results": [
+    {
+      "record": 0,
+      "name": "ARISE",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-877d41bc540c57e0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "ZeroLattice",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-f473c8b5d87d636a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "BIFOCAL",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-0f0e0abe65d7c0b7",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "REDKNOT-MLA",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-a0f3c3ee1cd28c45",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Trojan Workers",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-99e57910961f2091",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "ARISE",
+        "type": "project",
+        "aliases": [
+          "ARISE"
+        ],
+        "supports": [
+          {
+            "node_id": "e-479d73e703b9091a41da3823",
+            "mention": "ARISE",
+            "source_url": "https://arxiv.org/abs/2612.47152"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 ARISE 为 AI-RAN 全栈资源管理框架，在私有 5G 测试床验证 GPU 共享。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ZeroLattice",
+        "type": "project",
+        "aliases": [
+          "ZeroLattice"
+        ],
+        "supports": [
+          {
+            "node_id": "e-f78c7784cc5d8bcff6ffb950",
+            "mention": "ZeroLattice",
+            "source_url": "https://arxiv.org/abs/2612.47041"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 ZeroLattice 为独立 C++20/CUDA 推理引擎，在单张 RTX 5090 上运行 95.2B 模型。",
+        "distinct_from": {}
+      },
+      {
+        "name": "BIFOCAL",
+        "type": "project",
+        "aliases": [
+          "BIFOCAL"
+        ],
+        "supports": [
+          {
+            "node_id": "e-8fa23614d18ed76e48b6b7e0",
+            "mention": "BIFOCAL",
+            "source_url": "https://arxiv.org/abs/2612.47059"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 BIFOCAL 为近端私有加远端共享的 KV 草稿设计，用于长上下文投机解码。",
+        "distinct_from": {}
+      },
+      {
+        "name": "REDKNOT-MLA",
+        "type": "project",
+        "aliases": [
+          "REDKNOT-MLA"
+        ],
+        "supports": [
+          {
+            "node_id": "e-44805219d7be23ed2ea9c046",
+            "mention": "REDKNOT-MLA",
+            "source_url": "https://arxiv.org/abs/2612.46785"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 REDKNOT-MLA 为跨前缀深层状态复用运行时，部署于昇腾 950DT 集群。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Trojan Workers",
+        "type": "concept",
+        "aliases": [
+          "Trojan Workers"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e5e4051f4cf8cb7d940ca194",
+            "mention": "Trojan Workers",
+            "source_url": "https://arxiv.org/abs/2612.47153"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 Trojan worker 为防御方蜜罐节点，托管单层隐蔽扰动分层推理激活。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
