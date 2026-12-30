@@ -2,7 +2,47 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2026-12-30T10:00",
+    "owner": "discovery-20261230-1000-balanced",
+    "role": "discovery",
+    "started_at": "2026-12-30T15:04:12.129665Z",
+    "deadline": "2026-12-30T15:14:12.129665Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+    "growth_plan": {
+      "kind": "discovery",
+      "theme": "security",
+      "title": "网络安全",
+      "base_sha": "b221dc10f17fd343fff752435a4da411b17b1a77",
+      "domain": "sec-ai-native",
+      "domain_title": "AI 原生与应用网络安全",
+      "lane": "open",
+      "audit_group": "network",
+      "window_days": 7,
+      "approved_sources": [
+        "airia.com",
+        "akamai.com",
+        "arcticwolf.com",
+        "arxiv.org",
+        "aviatrix.ai",
+        "bt.com",
+        "cloudflare.com",
+        "deepmind.google",
+        "f5.com",
+        "fortinet.com",
+        "nist.gov",
+        "nsa.gov",
+        "paloaltonetworks.com",
+        "proofpoint.com",
+        "sec.gov"
+      ],
+      "excluded_work_ids": [
+        "r-02c7c2ab6763c176c4634f1a"
+      ]
+    }
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -66,9 +106,10 @@
       ]
     },
     "2026-12-30": {
-      "reserved": 60,
+      "reserved": 80,
       "slots": [
-        "2026-12-30T07:00"
+        "2026-12-30T07:00",
+        "2026-12-30T10:00"
       ],
       "maintenance_reservations": [
         {
@@ -90,7 +131,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T14:54:15.654558Z",
+  "updated_at": "2026-12-30T15:04:12.129665Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -567,5 +608,23 @@
     "prior_close_sha": "03694498269e2cbd99390865e9398bfa002a37e4",
     "regular_slot": "2026-12-25T10:00",
     "note": "User explicitly requested one immediate run plus ordinary 10:00 slot verification; verified manual outcome budget, no 429, lease null and exact closure readback. No additional run triggered, daily 60/80 reserved."
+  },
+  "growth": {
+    "version": 1,
+    "themes": {},
+    "deferred": {
+      "r-02c7c2ab6763c176c4634f1a": {
+        "theme": "security",
+        "reason": "Legacy checkpoint: full rebuild/write admission not executable",
+        "unblock_condition": "Exact current-main full rebuild/quality result and feasible protected writer/PR budget",
+        "evidence_id": "e-5de8a6bf156e00477e08eb74",
+        "blocked_base": "f340d4e72eb14f1416595613820dc11fe910bfeb",
+        "status": "blocked",
+        "last_proof": null,
+        "blocked_at": "2026-12-30T14:54:15.654558Z"
+      }
+    },
+    "discovery_attempts": 0,
+    "last_maintenance_attempt": 0
   }
 }
