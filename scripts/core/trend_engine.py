@@ -166,7 +166,7 @@ def expectation_checks(root):
     return last
 
 
-REPORT_FILE = re.compile(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}\.json')
+REPORT_FILE = re.compile(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?\.json')
 REPORT_SECTIONS = ('key_trends', 'major_topics', 'clues')
 
 
@@ -190,7 +190,7 @@ def expectation_queue(root, by, props, asof, checks=None):
     latest = {}
     for rel, r in reports:  # the newest report of each cadence; older ones are superseded
         k = r.get('cadence', rel.split('/')[-1].split('-')[0])
-        if k not in latest or (r.get('review_date', ''), rel) > (latest[k][1].get('review_date', ''), latest[k][0]):
+        if k not in latest or (r.get('period_end',''), r.get('revision',{}).get('number',1), r.get('review_date','')) > (latest[k][1].get('period_end',''), latest[k][1].get('revision',{}).get('number',1), latest[k][1].get('review_date','')):
             latest[k] = (rel, r)
     for rel, r in sorted(latest.values()):
         stem = rel.split('/')[-1][:-5]

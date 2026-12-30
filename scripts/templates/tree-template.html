@@ -896,6 +896,21 @@ function synthesisItem(x){
     if(x.related_ids.length){refs.append(el('h4','关联研究节点'));pagedList(refs,x.related_ids,reference,{size:6})}
   });row.append(refs);return row
 }
+function renderDeepInsights(r){
+ if(r.version!==4)return null;
+ const card=opsCard('深度洞察 · 事实 → 矛盾 → 机制 → 判断 → 布局');
+ if(!r.deep_insights?.length){card.append(el('p',r.depth_gap?.reason||''),el('p',r.depth_gap?.missing_evidence||''),el('p',r.depth_gap?.next_research||''));return card}
+ const refs=(p,ids)=>ids.forEach(id=>p.append(opsLink(by.get(id)?.title||id,'#node/'+id)));
+ for(const x of r.deep_insights){
+  const row=el('article',undefined,'panel ops-block');row.append(el('h3',x.headline));
+  for(const s of x.signals){row.append(el('p',s.observation));refs(row,[s.evidence_id])}
+  row.append(el('h4','核心矛盾'),el('p',x.contradiction.driver));refs(row,x.contradiction.driver_evidence_ids);row.append(el('p',x.contradiction.constraint));refs(row,x.contradiction.constraint_evidence_ids);
+  row.append(el('h4','共性机制'));for(const st of x.mechanism.steps){row.append(el('p',st.claim_type+' · '+st.from+' → '+st.to+'：'+st.explanation));refs(row,st.evidence_ids)}
+  row.append(el('p',x.mechanism.alternative),el('p',x.mechanism.boundary),el('h4','战略判断 · 研究假设'),el('p',x.strategic_judgment.claim),el('p',x.strategic_judgment.why_now),el('p',x.strategic_judgment.decision),el('p',x.strategic_judgment.decision_boundary),el('p',x.strategic_judgment.falsifier),el('h4','研究布局'));
+  for(const y of x.research_layout){row.append(el('p',y.priority+' · '+y.control_point),el('p',y.question),el('p',y.method),el('p',y.baseline),el('p',y.metrics.map(m=>m.name+'（'+m.unit+'，'+m.direction+'）').join(' · ')),el('p',y.success_criterion),el('p',y.stop_criterion));refs(row,y.evidence_ids)}
+  row.append(el('h4','反证与边界'),el('p',x.counter_case));refs(row,x.counter_evidence_ids);card.append(row)
+ }return card
+}
 function synthesisPage(p){
   const reports=pages.syntheses||[],labels={baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报'};
   const toolbar=opsHeading('周期洞察','已发布的周期研究报告，包含研究判断、机会与证据溯源。');p.append(toolbar);
@@ -919,7 +934,7 @@ function synthesisPage(p){
   function render(){
     const r=selectedReport;output.replaceChildren();archiveToggle.textContent='切换报告 · '+reports.length+' 份';
     const intro=el('section',undefined,'insight-hero'),meta=el('div',undefined,'insight-meta');meta.append(el('span',labels[r.cadence]||r.cadence),el('span',r.period_start+' — '+r.period_end),el('span',r.stats.period_events+' 条期内事件'));
-    intro.append(meta,el('h3',r.title),el('p',r.summary,'insight-summary'));output.append(intro);const work=opsWorkspace(output,'synthesis',[['trends','关键趋势'],['opportunities','研究机会与线索'],['evidence','证据与审核']]),sections=work.panels;
+    intro.append(meta,el('h3',r.title),el('p',r.summary,'insight-summary'));if(r.revision)intro.append(el('p','V'+r.revision.number+' · '+r.revision.change_summary));const deep=renderDeepInsights(r);if(deep)intro.append(deep);output.append(intro);const work=opsWorkspace(output,'synthesis',[['trends','关键趋势'],['opportunities','研究机会与线索'],['evidence','证据与审核']]),sections=work.panels;
     // The selected report's research conclusions lead. History and audit never precede them.
     const hasTrends=r.key_trends.length,hasMajor=r.major_topics.length,hasClues=r.clues.length;
     if(!hasTrends)sections.trends.append(el('p','本期没有达到门槛的关键趋势。'+(hasClues?'待验证线索见「研究机会与线索」。':''),'insight-notice'));if(!hasMajor&&!hasClues)sections.opportunities.append(el('p','本期没有达到门槛的研究机会或线索。','insight-notice'));

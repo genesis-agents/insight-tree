@@ -17,6 +17,7 @@ from urllib.error import HTTPError, URLError
 from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
+from growth_policy import collector_lanes, collector_order
 
 TZ=ZoneInfo("America/Toronto")
 HOURS=(7,10,13,16)
@@ -49,17 +50,21 @@ def domains_from_radar(radar):
         raise Hold("invalid radar domain")
     return domains
 
-def admit(state,domains,day,slot,owner,pilot=False):
+def admit(state,domains,day,slot,owner,pilot=False,lane_by_domain=None):
     if state["halted"] or state["lease"] is not None: raise Hold("halted or occupied")
     # "manual" is an operator-triggered run (workflow_dispatch): recorded under its own name,
     # at most once per day, and it uses one of the same four daily slots and budget.
     if not pilot and slot!="manual" and (slot not in [f"{h:02d}:00" for h in HOURS]): raise Hold("not a scheduled slot")
     if not state["day"] or state["day"]["date"]!=day:
-        state["day"]={"date":day,"targets":domains,"attempts":{},"slots":[],"reserved":0}
+        state["day"]={"date":day,"targets":domains,"attempts":{},"slots":[],"reserved":0,
+                      "lane_by_domain":dict(lane_by_domain or {})}
     d=state["day"]
     if d["targets"]!=domains: raise Hold("radar changed mid-day; retain original snapshot pending review")
     if slot in d["slots"] or len(d["slots"])>=4: raise Hold("slot exhausted")
-    selected=[x for x in domains if x not in d["attempts"]][:1 if pilot else BATCH]
+    # Existing same-day ledgers may predate the policy; preserve denominator
+    # and attempts, initializing their lane classification once only.
+    if "lane_by_domain" not in d:d["lane_by_domain"]=dict(lane_by_domain or {})
+    selected=collector_order(domains,d["attempts"],state["sources"],d["lane_by_domain"],1 if pilot else BATCH)
     if not selected: raise Hold("no remaining daily sources")
     cap=len(selected)*DOMAIN_CAP
     if d["reserved"]+cap>DAILY_CAP:raise Hold("daily HTTP budget")
@@ -216,8 +221,8 @@ def scan(domain,previous,budget):
     except (OSError,ValueError,URLError) as e:
         return source,{"status":"partial","reason":type(e).__name__,"requests":budget.count-start},[]
 
-def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=False,seconds=35*60):
-    admit(state,domains,day,slot,owner,pilot=pilot)
+def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=False,seconds=35*60,lane_by_domain=None):
+    admit(state,domains,day,slot,owner,pilot=pilot,lane_by_domain=lane_by_domain)
     rows=[];candidates=[];lease=state["lease"]
     queue_path=f"candidates/{day}/{slot.replace(':','')}-{'pilot' if pilot else 'daily'}.json"
     def save():
@@ -236,14 +241,20 @@ def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=Fals
             state["halted"]=True;state["halt_reason"]="source_429";outcome="429";break
         except Hold:
             outcome="budget";break
+        src["last_attempt_day"]=day
         state["sources"][domain]=src
         state["day"]["attempts"][domain]=result;rows.append({"domain":domain,**result});candidates.extend(new)
         lease["requests"]=budget.count
         if len(rows)%5==0:save()
     state["rounds"].append({"date":day,"slot":slot,"owner":owner,"started_at":lease["started_at"],"ended_at":iso(),"outcome":outcome,"requests":budget.count,"target":len(lease["selected"]),"attempted":len(rows),"candidates":len(candidates),"queue_path":queue_path})
     state["rounds"]=state["rounds"][-120:] # older receipts remain in Git history and per-slot files
+    if outcome=="429":
+        # Never issue another external call, including GitHub persistence.
+        # Last committed lease remains occupied. Operator must verify actual
+        # termination and reconcile; local result is not a remote checkpoint.
+        return state
     state["lease"]=None
-    save() # GitHub is independent; source 429 never causes another source request.
+    save()
     return state
 
 def save_json(path,value):
@@ -265,7 +276,12 @@ def git_persist(root,state,queue_path,queue):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--radar",required=True);p.add_argument("--state-dir",required=True)
     p.add_argument("--pilot");p.add_argument("--manual",action="store_true");args=p.parse_args()
-    radar=domains_from_radar(json.loads(Path(args.radar).read_text()));root=Path(args.state_dir)
+    radar_doc=json.loads(Path(args.radar).read_text())
+    radar=domains_from_radar(radar_doc);root=Path(args.state_dir)
+    # Radar remains unchanged; classify already admitted sources from current
+    # main's registry, no new source admission and no outbound query.
+    registry_path=Path(args.radar).resolve().parent.parent/"registry.json"
+    lanes=collector_lanes(json.loads(registry_path.read_text()),radar_doc)
     now=datetime.now(TZ);day=now.date().isoformat();slot=due_slot(now)
     if args.pilot:
         if args.pilot not in radar:raise Hold("pilot not in formal radar")
@@ -280,7 +296,8 @@ def main():
     state=json.loads((root/"collector-state.json").read_text())
     # Freeze the day's target set; new admitted domains enter the next day.
     if state.get("day") and state["day"]["date"]==day:radar=state["day"]["targets"]
-    try:run_batch(state,radar,day,slot,"gh-"+os.getenv("GITHUB_RUN_ID","unknown")+"-"+os.getenv("GITHUB_RUN_ATTEMPT","1"),lambda st,path,q:git_persist(root,st,path,q))
+    try:run_batch(state,radar,day,slot,"gh-"+os.getenv("GITHUB_RUN_ID","unknown")+"-"+os.getenv("GITHUB_RUN_ATTEMPT","1"),lambda st,path,q:git_persist(root,st,path,q),lane_by_domain=lanes)
     except Hold as e: print("Skipped without source requests: "+str(e));return
     print(json.dumps(state["rounds"][-1],ensure_ascii=False))
+    if state["halted"]:raise SystemExit(1)
 if __name__=="__main__":main()

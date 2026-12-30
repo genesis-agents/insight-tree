@@ -57,7 +57,13 @@ class DailyTest(unittest.TestCase):
         s=run_batch(initial(),["a.example.com","b.example.com"],"2026-12-25","07:00","a",save,fetch,gap=0)
         self.assertEqual(len(calls),2);self.assertTrue(s["halted"])
         self.assertEqual(s["halt_reason"],"source_429");self.assertEqual(s["rounds"][-1]["requests"],2)
-        self.assertTrue(saved[-1]["halted"])
+        # No external checkpoint AFTER 429. The committed admission lease is
+        # intentionally retained, blocking another process until reconciled.
+        self.assertFalse(saved[-1]["halted"])
+        self.assertIsNotNone(saved[-1]["lease"])
+        self.assertEqual(len(saved),1)
+        self.assertIsNotNone(s["lease"])
+        with self.assertRaises(Hold):run_batch(saved[-1],["a.example.com","b.example.com"],"2026-12-26","07:00","b",save,fetch,gap=0)
         with self.assertRaises(Hold):run_batch(s,["a.example.com","b.example.com"],"2026-12-26","07:00","b",save,fetch,gap=0)
         self.assertEqual(len(calls),2)
     def test_robots_block_and_rate(self):

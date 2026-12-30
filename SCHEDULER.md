@@ -1,6 +1,6 @@
 # Cloud-only scheduler: atomic admission and public progress
 
-The sole intended scheduled entrance (currently paused) is 通信洞察树统一调度. It runs in ChatGPT's cloud
+The sole intended scheduled entrance (live activation is determined only by the exact control state) is 通信洞察树统一调度. It runs in ChatGPT's cloud
 at 07:00/10:00/13:00/16:00 America/Toronto. No task reads ChatGPT conversation history or automation run history to determine its state. The other two logical roles retain
 their original duties but are not independently scheduled. No local device or
 credential is required. Only public technical state belongs on GitHub.
@@ -103,3 +103,62 @@ occurs, stop immediately without an external closure write or any retry.
 Explicit review is required before further activation. Manual authorization
 is not a bypass of GitHub authentication, the daily budget, or ChatGPT
 account limits.
+
+
+## Balanced growth admission (required after deployment)
+
+Exactly the existing scheduler CAS transport. The cloud entrance runs the latest
+main `scheduler_state.reserve` with role discovery and
+`growth_context={registry,radar,base_sha}` taken from ONE exact main SHA. It must
+use the returned `lease.growth_plan` theme, domain, lane, audit_group, window_days, approved_sources
+and excluded_work_ids. No separate schedule or quota. Two of four daily turns
+are reserved for discovery (at most two non-discovery turns). If slots are
+missed or there is no actual discovery attempt, the system does not claim SLA
+compliance or new evidence. In each completed discovery rotation every actual
+theme is served once, independent of the number of existing leaves; newly added
+themes enter automatically. Lowest evidence count breaks initial/same-time
+ties, so security is the first unserved theme on today's snapshot. Within the chosen theme, its actual domains rotate independently by the same oldest-attempt rule. The lane
+rotates open, industry, science (first three use a 7-day sample), historical (30/90/365 successively), market
+(≤90d); source list suggestions are existing admitted domains, not restrictions
+on independent open discovery. The audit_group is an existing formal radar group, not a new source admission. Security retains a separate theme/domain and search scope even where the audit group is network/research. Existing full lane/indicator/expectation and
+append-only audit gate rules are maintained across slots; a partial turn must
+not be represented as a completed daily audit. An audit may need several slots.
+
+Close with real `growth_receipt={theme,domain,lane,audit_group,window_days,status,query,opened_urls,
+reason,work_ids,deferred}`. status is attempted (real original source accessed),
+partial, blocked (actual attempted work, bounded scope), or not_attempted (no
+query/URLs/work IDs/deferred; no fairness advancement). Work IDs are stable
+candidate/relation identifiers, not a new count of evidence. For an actionable
+blockage, include `deferred:[{id,reason,unblock_condition,evidence_id}]` with its
+ID also in work_ids. No re-reading the same candidate merely because base/date
+changed: excluded_work_ids is authoritative. Canonical planner migrates the
+existing explicitly blocked-full-rebuild relation checkpoint only; it does not
+infer historical discovery success. A real successful audit/knowledge write
+still uses the separate existing protected writer lease and exact PR checks.
+The gate checks structural integrity, not truthfulness of external query logs.
+
+Deferred items stay durable until the concrete prerequisite changes. The
+ordinary maintenance role (NOT an extra job or slot) is admitted only after
+three actual discovery attempts since the last maintenance attempt and a
+distinct independent prerequisite receipt:
+`growth_context={registry,base_sha,work_id,proof:{artifact,verification,condition,base_sha}}`.
+The condition must match the recorded blocker exactly; artifact identifies
+actual new proof; independently verify it before admission, and preserve enough
+remaining requests to acquire writer lease, complete protected work and close.
+Do not choose maintenance when a due synthesis/structure turn needs the shared
+non-discovery budget; record the backlog. Close via
+`growth_receipt={status:resolved|still_blocked|not_attempted,reason}`.
+A failed or unused maintenance slot consumes its turn and the same proof is
+not retryable. A 429 or unknown outcome never advances growth or auto-releases;
+existing termination confirmation and cooldown protocol remains mandatory.
+
+The current round budget is not expanded: 20/slot, 80/day, one request at a
+time with ≥5s gap, no external call after any 429. Before switching the live
+automation's contract, merge and verify this code, then update the SAME
+entrance's instructions, never create another task. Old calls lacking the
+context refuse admission rather than silently select arbitrary work. The web
+page reads this state without extra external polls.
+
+## 独立周期与修订准入
+
+在剩余非发现槽中优先处理已闭合周期补缺和有证据的修订；不能挤占两个发现配额。读取同一 exact main SHA 的完整报告与基线历史，执行 `scripts/core/synthesis_cycle.py --today <Toronto date> --state <exact scheduler-state.json>`。将选定的第一个 due unit 原样交给 `reserve(... role='synthesis', synthesis_context=unit)`（具体签名以部署代码为准），不得任意改写周期、路径、base、证据 ID 或另开调度。无 due unit 时不占用 synthesis 槽。发布必须按 SYNTHESIS.md 和写锁门禁，核对真实合并 commit；close 使用 synthesis_receipt={status:published,reason,path,merge_commit}。修订审视后无实质变化，使用 status:no_material_change、reason、reviewed_ids（严格等于已审视计划）；未完成用 status:not_attempted、reason，不推进。429/未知结果不记录完成或重试。新报告 v4 强制深度提炼门禁，旧报告保持原样。
