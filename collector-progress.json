@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "credosemi.com"
+    "cursor": "cyrusone.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -659,6 +659,35 @@
         "status": "partial",
         "reason": "TimeoutError",
         "requests": 2
+      },
+      "credosemi.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "crowncastle.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "crusoe.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cummins.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -773,5 +802,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:45:19.719015Z"
+  "updated_at": "2026-12-30T00:46:08.230202Z"
 }

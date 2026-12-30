@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "credosemi.com"
+    "cursor": "cyrusone.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -659,6 +659,35 @@
         "status": "partial",
         "reason": "TimeoutError",
         "requests": 2
+      },
+      "credosemi.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "crowncastle.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "crusoe.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cummins.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -3065,9 +3094,9 @@
       "route_url": "https://www.crusoe.ai/",
       "preferred_url": "https://www.crusoe.ai/",
       "route_kind": "page",
-      "digest": "73cd75eaa48bce08e0be540eee9c8ac5cf85070b653e6b9e20d6e334a5d82545",
+      "digest": "9489c5403355647f1d41c7d1ae9bbee8d84f65aeb9a04de396f52e66b0527d4e",
       "etag": null,
-      "modified": "Tue, 22 Dec 2026 22:53:39 GMT",
+      "modified": "Tue, 29 Dec 2026 21:15:54 GMT",
       "seen": [
         "12aa300c874deeb865256153200158a5e59265dacd0753277955d6d9b655b1cc",
         "78d5eac6148d8ae241d5f2fe279ca415caffbcedf4bd70522d0f110096caf579",
@@ -3130,7 +3159,8 @@
         "c03618e95c670c81ef9ddf984c13d29d436698933f07e744daf7f820f9560e78",
         "9b8cdafb687cb36653a7dceb97be37353c90cdf674d2e69d3df90a083798e987",
         "9eb32a52d74a05cfbe1ea842209590cd38d48ab5a56b6ec031e2942da8f45cd7",
-        "dbf8b2bf1db13f07caf0fce364d173cfd42b2e1ad7fed7e373dbc3cdd2fba1e6"
+        "dbf8b2bf1db13f07caf0fce364d173cfd42b2e1ad7fed7e373dbc3cdd2fba1e6",
+        "de4e6ca07e1bfd538296a43607c85ff6c61cf29d3b529f013ca542420b323375"
       ]
     },
     "cummins.com": {
@@ -8342,5 +8372,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:45:19.719015Z"
+  "updated_at": "2026-12-30T00:46:08.230202Z"
 }

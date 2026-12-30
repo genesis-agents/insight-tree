@@ -3,6 +3,50 @@
   "date": "2026-12-29",
   "slot": "16:00",
   "role": "source-collector",
-  "candidates": [],
-  "attempts": []
+  "candidates": [
+    {
+      "url": "https://www.crusoe.ai/cloud/solutions/financial-services",
+      "title": "Financial services",
+      "published_hint": "",
+      "domain": "crusoe.ai",
+      "key": "de4e6ca07e1bfd538296a43607c85ff6c61cf29d3b529f013ca542420b323375",
+      "disposition": "unreviewed"
+    }
+  ],
+  "attempts": [
+    {
+      "domain": "credosemi.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "crowncastle.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "crusoe.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cummins.com",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "cyrusone.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    }
+  ]
 }
