@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 20,
+    "requests": 30,
     "cap": 171,
-    "cursor": "deepspeed.ai"
+    "cursor": "digitalrealty.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -718,6 +718,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "dell.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "delloro.com": {
+        "status": "blocked",
+        "reason": "content HTTP 404",
+        "requests": 2
+      },
+      "deltaww.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -3635,7 +3664,7 @@
       "preferred_url": "https://www.dell.com/en-us",
       "route_url": "https://www.dell.com/en-us",
       "route_kind": "page",
-      "digest": "650e4404b91a926bb1995d643b49e1dc5fdbda0a3bf482c841c64e6489ef58ce",
+      "digest": "529f6714a9ba49dffcf35171b1adb31eaf2be443b34e90f7a97042a197cae8a4",
       "etag": null,
       "modified": null,
       "seen": [
@@ -3805,7 +3834,7 @@
       "preferred_url": "https://www.deltaww.com/en-US/index",
       "route_url": "https://www.deltaww.com/en-US/index",
       "route_kind": "page",
-      "digest": "58cce673343e2940f16a7e23b64e2d3516f422c65ffdd4bdafda435902b7527b",
+      "digest": "f06d3d815669d3e23b233459f2ba63764b0214cf6815b0e86efb36cac23405e5",
       "etag": null,
       "modified": null,
       "seen": [
@@ -3868,8 +3897,8 @@
       "route_url": "https://www.digitalocean.com/",
       "preferred_url": "https://www.digitalocean.com/",
       "route_kind": "page",
-      "digest": "0147210b52cf8b49430e8e5439fc19a07bfc0e83e97ff71dc97f03d5c144338b",
-      "etag": "W/\"pxupn2b00y7hh5\"",
+      "digest": "412a5cf69d45bc89a63522597a51194a878e04f52d1807e80c81ee0c948e8823",
+      "etag": "W/\"866nnq8qlw7in3\"",
       "modified": null,
       "seen": [
         "33d8c2a2aea67b179bd8f609691abf208041a2c441a893194e40da95e2a2a753",
@@ -3951,7 +3980,9 @@
         "0d6b88cfa5f9871ac9bab8ab90074f143fc1cc7605c982b63466bd054b116b1a",
         "aab3f20d48e5594802f3b81d5545340b269a69266ab5edb5eadcbddb68b42895",
         "bedfabf8eacf4f7af0e75f70b3ed1d07e5a87c28a9c53b2fcd46822e08b20a29",
-        "9756a0744dcd30615dcd2294e0176a8fbc5db28ce444ebefd0410157bc31b130"
+        "9756a0744dcd30615dcd2294e0176a8fbc5db28ce444ebefd0410157bc31b130",
+        "0c5b65b154a88224a01471b2c1766c1cd9edfd88fda57edefe5c143ca5f399da",
+        "fa812f7d85b89e6faf699850f73be21204833b1ef328a53ee682115e0cce8104"
       ]
     },
     "digitalrealty.com": {
@@ -8447,5 +8478,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:47:01.783977Z"
+  "updated_at": "2026-12-30T00:47:57.016302Z"
 }

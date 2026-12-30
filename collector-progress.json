@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 20,
+    "requests": 30,
     "cap": 171,
-    "cursor": "deepspeed.ai"
+    "cursor": "digitalrealty.com"
   },
   "day": {
     "date": "2026-12-29",
@@ -718,6 +718,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "dell.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "delloro.com": {
+        "status": "blocked",
+        "reason": "content HTTP 404",
+        "requests": 2
+      },
+      "deltaww.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -832,5 +861,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:47:01.783977Z"
+  "updated_at": "2026-12-30T00:47:57.016302Z"
 }

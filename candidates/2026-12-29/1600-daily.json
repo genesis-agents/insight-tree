@@ -291,6 +291,22 @@
       "domain": "deepmind.google",
       "key": "827e3428bf011b1205b0c20f37e5927ff15b767950f7c50466f2f23aaa1026f0",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.digitalocean.com/community/tutorials/deploy-fine-tuned-llama-models-gpu",
+      "title": "Get started",
+      "published_hint": "",
+      "domain": "digitalocean.com",
+      "key": "0c5b65b154a88224a01471b2c1766c1cd9edfd88fda57edefe5c143ca5f399da",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.digitalocean.com/community/tutorials/gpu-sizing-kv-cache-hybrid-linear-attention-kimi-k3-qwen3-6",
+      "title": "Get started",
+      "published_hint": "",
+      "domain": "digitalocean.com",
+      "key": "fa812f7d85b89e6faf699850f73be21204833b1ef328a53ee682115e0cce8104",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -362,6 +378,40 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "dell.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "delloro.com",
+      "status": "blocked",
+      "reason": "content HTTP 404",
+      "requests": 2
+    },
+    {
+      "domain": "deltaww.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "digitalocean.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "digitalrealty.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
