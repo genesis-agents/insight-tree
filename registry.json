@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 266,
+    "canonical_entity_count": 277,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4076,6 +4076,178 @@
           "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
         }
       ]
+    },
+    {
+      "id": "project-e8795e623be803af",
+      "name": "PyTorch",
+      "type": "project",
+      "aliases": [
+        "PyTorch"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "PyTorch",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "org-ea3bd73e2b506e00",
+      "name": "Meta",
+      "type": "organization",
+      "aliases": [
+        "Meta",
+        "Meta Platforms"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "Meta",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "product-d2dbd81e604d190c",
+      "name": "AMD Instinct MI350X",
+      "type": "product",
+      "aliases": [
+        "AMD Instinct MI350X",
+        "MI350X"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "MI350X",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "org-fb3be125521e0c8f",
+      "name": "BT Group",
+      "type": "organization",
+      "aliases": [
+        "BT Group"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2dd96597548fa88142766054",
+          "mention": "BT Group",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+        }
+      ]
+    },
+    {
+      "id": "product-ab215a828a3fa53a",
+      "name": "Ciena Waveserver",
+      "type": "product",
+      "aliases": [
+        "Ciena Waveserver",
+        "Waveserver"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2dd96597548fa88142766054",
+          "mention": "Waveserver",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+        }
+      ]
+    },
+    {
+      "id": "org-ae51843234e102dd",
+      "name": "Aviatrix",
+      "type": "organization",
+      "aliases": [
+        "Aviatrix"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "mention": "Aviatrix",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+        }
+      ]
+    },
+    {
+      "id": "product-ea39efc985923886",
+      "name": "Aviatrix Cloud Native Security Fabric",
+      "type": "product",
+      "aliases": [
+        "Aviatrix Cloud Native Security Fabric",
+        "Cloud Native Security Fabric"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "mention": "Cloud Native Security Fabric",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+        }
+      ]
+    },
+    {
+      "id": "org-d48e1093a46fac35",
+      "name": "Proofpoint",
+      "type": "organization",
+      "aliases": [
+        "Proofpoint"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c2da9254bbb6a1798e163c7c",
+          "mention": "Proofpoint",
+          "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+        }
+      ]
+    },
+    {
+      "id": "org-aba20fea803f9de8",
+      "name": "Varonis",
+      "type": "organization",
+      "aliases": [
+        "Varonis",
+        "Varonis Systems"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c2da9254bbb6a1798e163c7c",
+          "mention": "Varonis",
+          "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+        }
+      ]
+    },
+    {
+      "id": "tech-edfc338c665f9871",
+      "name": "TempoRank",
+      "type": "technology",
+      "aliases": [
+        "TempoRank"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2ffd0169fd31880bc931f62a",
+          "mention": "TempoRank",
+          "source_url": "https://arxiv.org/abs/2612.02749"
+        }
+      ]
+    },
+    {
+      "id": "tech-461aa56ea12005ed",
+      "name": "Optical Circuit Switch",
+      "type": "technology",
+      "aliases": [
+        "Optical Circuit Switch",
+        "OCS",
+        "光电路交换"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2ffd0169fd31880bc931f62a",
+          "mention": "光电路交换",
+          "source_url": "https://arxiv.org/abs/2612.02749"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -7934,6 +8106,23 @@
           ]
         },
         {
+          "id": "org-fb3be125521e0c8f",
+          "name": "BT Group",
+          "type": "organization",
+          "matched_aliases": [
+            "BT Group"
+          ]
+        },
+        {
+          "id": "product-ab215a828a3fa53a",
+          "name": "Ciena Waveserver",
+          "type": "product",
+          "matched_aliases": [
+            "Ciena Waveserver",
+            "Waveserver"
+          ]
+        },
+        {
           "id": "tech-16e7fcb5f951c374",
           "name": "ML-KEM",
           "type": "technology",
@@ -8174,7 +8363,25 @@
         "base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4"
       },
       "path": "nodes/e-2ffd0169fd31880bc931f62a.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "tech-461aa56ea12005ed",
+          "name": "Optical Circuit Switch",
+          "type": "technology",
+          "matched_aliases": [
+            "光电路交换",
+            "OCS"
+          ]
+        },
+        {
+          "id": "tech-edfc338c665f9871",
+          "name": "TempoRank",
+          "type": "technology",
+          "matched_aliases": [
+            "TempoRank"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -16200,6 +16407,30 @@
           "matched_aliases": [
             "AMD"
           ]
+        },
+        {
+          "id": "org-ea3bd73e2b506e00",
+          "name": "Meta",
+          "type": "organization",
+          "matched_aliases": [
+            "Meta"
+          ]
+        },
+        {
+          "id": "product-d2dbd81e604d190c",
+          "name": "AMD Instinct MI350X",
+          "type": "product",
+          "matched_aliases": [
+            "MI350X"
+          ]
+        },
+        {
+          "id": "project-e8795e623be803af",
+          "name": "PyTorch",
+          "type": "project",
+          "matched_aliases": [
+            "PyTorch"
+          ]
         }
       ],
       "entity_issues": []
@@ -17746,6 +17977,23 @@
       "path": "nodes/e-bc0c70d58eaaf4d898fe71c9.md",
       "resolved_entities": [
         {
+          "id": "org-ae51843234e102dd",
+          "name": "Aviatrix",
+          "type": "organization",
+          "matched_aliases": [
+            "Aviatrix"
+          ]
+        },
+        {
+          "id": "product-ea39efc985923886",
+          "name": "Aviatrix Cloud Native Security Fabric",
+          "type": "product",
+          "matched_aliases": [
+            "Aviatrix Cloud Native Security Fabric",
+            "Cloud Native Security Fabric"
+          ]
+        },
+        {
           "id": "tech-16e7fcb5f951c374",
           "name": "ML-KEM",
           "type": "technology",
@@ -18123,7 +18371,24 @@
         "base_sha": "074f0ce02ed707c8863c03486367eb046deb9db4"
       },
       "path": "nodes/e-c2da9254bbb6a1798e163c7c.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-aba20fea803f9de8",
+          "name": "Varonis",
+          "type": "organization",
+          "matched_aliases": [
+            "Varonis"
+          ]
+        },
+        {
+          "id": "org-d48e1093a46fac35",
+          "name": "Proofpoint",
+          "type": "organization",
+          "matched_aliases": [
+            "Proofpoint"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -31059,9 +31324,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 66,
-        "entity_candidates": 66,
+        "pending": 73,
+        "closed": 67,
+        "entity_candidates": 55,
         "relation_candidates": 64,
         "trend_candidates": 4
       },
@@ -31652,39 +31917,7 @@
         {
           "id": "e-2dd96597548fa88142766054",
           "state": "pending",
-          "entities": [
-            {
-              "key": "bt",
-              "mention": "BT Group",
-              "verification": "原文发布方为 BT，连接部署在其固定网络上。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "BT Group",
-                "type": "organization",
-                "aliases": [
-                  "BT Group"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "waveserver",
-              "mention": "Waveserver",
-              "verification": "原文称 Ciena Waveserver 结合 Layer 1 加密与 ML-KEM。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "Ciena Waveserver",
-                "type": "product",
-                "aliases": [
-                  "Ciena Waveserver",
-                  "Waveserver"
-                ],
-                "distinct_from": {
-                  "product-e4f2cf70c8466764": "WaveLogic 6 Nano 为相干光模块，Waveserver 为光传输加密平台，不同产品。"
-                }
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "waveserver",
@@ -31700,8 +31933,8 @@
                 "source_locator": "Section: 正文第三段",
                 "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-ab215a828a3fa53a",
               "object_id": "tech-16e7fcb5f951c374"
             }
           ],
@@ -31719,38 +31952,7 @@
         {
           "id": "e-2ffd0169fd31880bc931f62a",
           "state": "pending",
-          "entities": [
-            {
-              "key": "temporank",
-              "mention": "TempoRank",
-              "verification": "摘要称 TempoRank 通过 GPU 放置最小化集合通信完成时间。",
-              "candidate": {
-                "name": "TempoRank",
-                "type": "technology",
-                "aliases": [
-                  "TempoRank"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "ocs",
-              "mention": "光电路交换",
-              "verification": "摘要称光电路交换（OCS）为 GPU 集群提供高带宽服务器间互连，重构引入等待。",
-              "candidate": {
-                "name": "Optical Circuit Switch",
-                "type": "technology",
-                "aliases": [
-                  "Optical Circuit Switch",
-                  "OCS",
-                  "光电路交换"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "temporank",
@@ -31766,9 +31968,9 @@
                 "source_locator": "Abstract",
                 "predicate_reason": "原文是机制在限定场景采用 OCS 拓扑为优化对象，故用 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "tech-edfc338c665f9871",
+              "object_id": "tech-461aa56ea12005ed"
             }
           ],
           "trend_candidates": [],
@@ -33122,37 +33324,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "pytorch",
-              "mention": "PyTorch",
-              "verification": "原文为 PyTorch 官网博客，主题是 PyTorch index_select 反向路径重构。",
-              "candidate": {
-                "name": "PyTorch",
-                "type": "project",
-                "aliases": [
-                  "PyTorch"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "meta",
-              "mention": "Meta",
-              "verification": "原文称 Meta 与 AMD 贡献者重构该路径，Meta 部分生产模型验证步时下降。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "Meta",
-                "type": "organization",
-                "aliases": [
-                  "Meta",
-                  "Meta Platforms"
-                ],
-                "distinct_from": {
-                  "org-665c5d137a19ab1c": "MetaOptics 为新加坡光学公司，与 Meta Platforms 无关。"
-                }
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "mi300x",
               "mention": "MI300X",
               "verification": "原文基准硬件之一，峰值加速 119 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
@@ -33164,23 +33335,6 @@
                   "MI300X"
                 ],
                 "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "mi350x",
-              "mention": "MI350X",
-              "verification": "原文基准硬件之一，峰值加速 100 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "AMD Instinct MI350X",
-                "type": "product",
-                "aliases": [
-                  "AMD Instinct MI350X",
-                  "MI350X"
-                ],
-                "distinct_from": {
-                  "product-b44b0fdeea656059": "MI350 为既有实体，MI350X 是其 X 后缀型号，原文明确区分。"
-                }
               },
               "state": "entity_review"
             }
@@ -33201,7 +33355,7 @@
                 "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
               },
               "state": "entity_pending",
-              "subject_id": null,
+              "subject_id": "project-e8795e623be803af",
               "object_id": null
             },
             {
@@ -33218,9 +33372,9 @@
                 "source_locator": "Section: TL;DR 首句",
                 "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-ea3bd73e2b506e00",
+              "object_id": "project-e8795e623be803af"
             }
           ],
           "trend_candidates": [],
@@ -33423,37 +33577,7 @@
         {
           "id": "e-bc0c70d58eaaf4d898fe71c9",
           "state": "pending",
-          "entities": [
-            {
-              "key": "aviatrix",
-              "mention": "Aviatrix",
-              "verification": "原文发布方为 Aviatrix，宣布其 Cloud Native Security Fabric 10.2。",
-              "candidate": {
-                "name": "Aviatrix",
-                "type": "organization",
-                "aliases": [
-                  "Aviatrix"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "fabric",
-              "mention": "Cloud Native Security Fabric",
-              "verification": "原文称该平台控制工作负载出入连接并加密每条连接，10.2 加密升级为后量子。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
-              "candidate": {
-                "name": "Aviatrix Cloud Native Security Fabric",
-                "type": "product",
-                "aliases": [
-                  "Aviatrix Cloud Native Security Fabric",
-                  "Cloud Native Security Fabric"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "aviatrix",
@@ -33469,9 +33593,9 @@
                 "source_locator": "Section: 标题与首段",
                 "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-ae51843234e102dd",
+              "object_id": "product-ea39efc985923886"
             },
             {
               "subject": "fabric",
@@ -33487,8 +33611,8 @@
                 "source_locator": "Section: ENCRYPT 节",
                 "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-ea39efc985923886",
               "object_id": "tech-16e7fcb5f951c374"
             }
           ],
@@ -33550,38 +33674,8 @@
         },
         {
           "id": "e-c2da9254bbb6a1798e163c7c",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "proofpoint",
-              "mention": "Proofpoint",
-              "verification": "原文发布方为 Proofpoint，宣布完成收购 Varonis。",
-              "candidate": {
-                "name": "Proofpoint",
-                "type": "organization",
-                "aliases": [
-                  "Proofpoint"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "varonis",
-              "mention": "Varonis",
-              "verification": "原文称 Varonis 为数据与 AI 安全厂商，交易后退市转私有。",
-              "candidate": {
-                "name": "Varonis",
-                "type": "organization",
-                "aliases": [
-                  "Varonis",
-                  "Varonis Systems"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文核心关系为企业收购完成，现有关系类型表无 acquisition 谓词；develops/uses 等均不能准确表达股权收购方向，故不提取关系边，待类型表扩展后补。"
@@ -34483,7 +34577,6 @@
         "e-04b5d45af1e6fe6028b6ee13",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
-        "e-2ffd0169fd31880bc931f62a",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
@@ -34492,7 +34585,6 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2da9254bbb6a1798e163c7c",
         "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
@@ -41363,14 +41455,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-f46c91944f4a7f0001b33579da8c85c0",
-          "kind": "semantic_enrichment",
-          "target_id": "e-c2da9254bbb6a1798e163c7c",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-f79fe1197fc5a0f76013aee1b59e56cf",
           "kind": "semantic_enrichment",
           "target_id": "e-8f518bb6e4183958096d6c86",
@@ -42169,11 +42253,11 @@
         "active_assertion_anchors": 97,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 87,
-        "tasks": 152,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "df2118e749de3faa66c36df33ee4cf57b7bd2c73ad10bab89d3af153da025369"
+      "snapshot": "fd458f130185bad344f535c5c02380728b76b8dead58009152c276958f622fbc"
     }
   },
   "trends": {
@@ -42685,6 +42769,7 @@
         "publishers": 4,
         "organizations": [
           "org-240389f4b730bad4",
+          "org-ea3bd73e2b506e00",
           "org-nvidia"
         ],
         "first": "2026-12-07",
@@ -42844,6 +42929,42 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 9,
+        "publishers": 6,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-738e22f0acab814c",
+          "org-ae51843234e102dd",
+          "org-dbbbbf89a0fc7f4f",
+          "org-fb3be125521e0c8f"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          8
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-2dd96597548fa88142766054",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
@@ -42953,40 +43074,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-fcba3834e3508050619769a9",
           "e-b873343eed9733be921f40ca"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 9,
-        "publishers": 6,
-        "organizations": [
-          "org-1db9e4de9eaff213",
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          8
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-2dd96597548fa88142766054",
-          "e-1173d7fe8c68146d7c3ddcad",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-bc0c70d58eaaf4d898fe71c9",
-          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -43222,6 +43309,35 @@
           "e-623b39b71cc769727be98a3b",
           "e-9435a4fd45d1b8afd6a14acf",
           "e-36a73e7707ac3599d2a0e1fc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-16e7fcb5f951c374",
+        "title": "ML-KEM",
+        "signals": 4,
+        "publishers": 3,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-ae51843234e102dd",
+          "org-fb3be125521e0c8f"
+        ],
+        "first": "2026-12-14",
+        "last": "2026-12-24",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",

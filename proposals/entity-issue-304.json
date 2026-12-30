@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "issue": 304,
+  "base_sha": "a5000bdc1542f396159461362fbf48c2df8a4970",
+  "agent": "star-digest",
+  "accepted_count": 11,
+  "results": [
+    {
+      "record": 0,
+      "name": "PyTorch",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-e8795e623be803af",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Meta",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ea3bd73e2b506e00",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "AMD Instinct MI300X",
+      "matched_ids": [],
+      "near_ids": [
+        "product-b44b0fdeea656059"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 3,
+      "name": "AMD Instinct MI350X",
+      "matched_ids": [],
+      "near_ids": [
+        "product-b44b0fdeea656059"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "product-d2dbd81e604d190c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "BT Group",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-fb3be125521e0c8f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Ciena Waveserver",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-ab215a828a3fa53a",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Aviatrix",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ae51843234e102dd",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Aviatrix Cloud Native Security Fabric",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-ea39efc985923886",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Proofpoint",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-d48e1093a46fac35",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "Varonis",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-aba20fea803f9de8",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 10,
+      "name": "TempoRank",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-edfc338c665f9871",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 11,
+      "name": "Optical Circuit Switch",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-461aa56ea12005ed",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "PyTorch",
+        "type": "project",
+        "aliases": [
+          "PyTorch"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a90d9817edae6eaaad1e1eb3",
+            "mention": "PyTorch",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "PyTorch 官网博客以 PyTorch 为主题重构 index_select 反向路径，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Meta",
+        "type": "organization",
+        "aliases": [
+          "Meta",
+          "Meta Platforms"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a90d9817edae6eaaad1e1eb3",
+            "mention": "Meta",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文称 Meta 与 AMD 贡献者重构该路径、Meta 生产模型验证，2026-12-29 打开原文核对。",
+        "distinct_from": {
+          "org-665c5d137a19ab1c": "MetaOptics 为新加坡光学公司，与 Meta Platforms 无关。"
+        }
+      },
+      {
+        "name": "AMD Instinct MI300X",
+        "type": "product",
+        "aliases": [
+          "AMD Instinct MI300X",
+          "MI300X"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a90d9817edae6eaaad1e1eb3",
+            "mention": "MI300X",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文基准硬件之一，峰值加速 119 倍，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "AMD Instinct MI350X",
+        "type": "product",
+        "aliases": [
+          "AMD Instinct MI350X",
+          "MI350X"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a90d9817edae6eaaad1e1eb3",
+            "mention": "MI350X",
+            "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文基准硬件之一，峰值加速 100 倍，2026-12-29 打开原文核对。",
+        "distinct_from": {
+          "product-b44b0fdeea656059": "MI350 为既有实体，MI350X 是 X 后缀型号，原文明确区分。"
+        }
+      },
+      {
+        "name": "BT Group",
+        "type": "organization",
+        "aliases": [
+          "BT Group"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2dd96597548fa88142766054",
+            "mention": "BT Group",
+            "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "BT Newsroom 原文发布方，连接部署在其固定网络，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Ciena Waveserver",
+        "type": "product",
+        "aliases": [
+          "Ciena Waveserver",
+          "Waveserver"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2dd96597548fa88142766054",
+            "mention": "Waveserver",
+            "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文称 Ciena Waveserver 结合 Layer 1 加密与 ML-KEM，2026-12-29 打开原文核对。",
+        "distinct_from": {
+          "product-e4f2cf70c8466764": "WaveLogic 6 Nano 为相干光模块，Waveserver 为光传输加密平台。"
+        }
+      },
+      {
+        "name": "Aviatrix",
+        "type": "organization",
+        "aliases": [
+          "Aviatrix"
+        ],
+        "supports": [
+          {
+            "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+            "mention": "Aviatrix",
+            "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Aviatrix 官网新闻稿发布方，宣布 Cloud Native Security Fabric 10.2，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Aviatrix Cloud Native Security Fabric",
+        "type": "product",
+        "aliases": [
+          "Aviatrix Cloud Native Security Fabric",
+          "Cloud Native Security Fabric"
+        ],
+        "supports": [
+          {
+            "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+            "mention": "Cloud Native Security Fabric",
+            "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文称该平台加密每条云连接，10.2 默认开启混合 ML-KEM-1024，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Proofpoint",
+        "type": "organization",
+        "aliases": [
+          "Proofpoint"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c2da9254bbb6a1798e163c7c",
+            "mention": "Proofpoint",
+            "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "Proofpoint 官网新闻稿宣布完成收购 Varonis，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Varonis",
+        "type": "organization",
+        "aliases": [
+          "Varonis",
+          "Varonis Systems"
+        ],
+        "supports": [
+          {
+            "node_id": "e-c2da9254bbb6a1798e163c7c",
+            "mention": "Varonis",
+            "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "原文称 Varonis 为数据与 AI 安全厂商，交易后退市转私有，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "TempoRank",
+        "type": "technology",
+        "aliases": [
+          "TempoRank"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2ffd0169fd31880bc931f62a",
+            "mention": "TempoRank",
+            "source_url": "https://arxiv.org/abs/2612.02749"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "arXiv 摘要称 TempoRank 通过 GPU 放置最小化集合通信完成时间，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Optical Circuit Switch",
+        "type": "technology",
+        "aliases": [
+          "Optical Circuit Switch",
+          "OCS",
+          "光电路交换"
+        ],
+        "supports": [
+          {
+            "node_id": "e-2ffd0169fd31880bc931f62a",
+            "mention": "光电路交换",
+            "source_url": "https://arxiv.org/abs/2612.02749"
+          }
+        ],
+        "checked_date": "2026-12-29",
+        "verification": "arXiv 摘要称光电路交换（OCS）为 GPU 集群提供高带宽互连，2026-12-29 打开原文核对。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

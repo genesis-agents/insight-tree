@@ -4071,6 +4071,178 @@
           "source_url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
         }
       ]
+    },
+    {
+      "id": "project-e8795e623be803af",
+      "name": "PyTorch",
+      "type": "project",
+      "aliases": [
+        "PyTorch"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "PyTorch",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "org-ea3bd73e2b506e00",
+      "name": "Meta",
+      "type": "organization",
+      "aliases": [
+        "Meta",
+        "Meta Platforms"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "Meta",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "product-d2dbd81e604d190c",
+      "name": "AMD Instinct MI350X",
+      "type": "product",
+      "aliases": [
+        "AMD Instinct MI350X",
+        "MI350X"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a90d9817edae6eaaad1e1eb3",
+          "mention": "MI350X",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+        }
+      ]
+    },
+    {
+      "id": "org-fb3be125521e0c8f",
+      "name": "BT Group",
+      "type": "organization",
+      "aliases": [
+        "BT Group"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2dd96597548fa88142766054",
+          "mention": "BT Group",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+        }
+      ]
+    },
+    {
+      "id": "product-ab215a828a3fa53a",
+      "name": "Ciena Waveserver",
+      "type": "product",
+      "aliases": [
+        "Ciena Waveserver",
+        "Waveserver"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2dd96597548fa88142766054",
+          "mention": "Waveserver",
+          "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena"
+        }
+      ]
+    },
+    {
+      "id": "org-ae51843234e102dd",
+      "name": "Aviatrix",
+      "type": "organization",
+      "aliases": [
+        "Aviatrix"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "mention": "Aviatrix",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+        }
+      ]
+    },
+    {
+      "id": "product-ea39efc985923886",
+      "name": "Aviatrix Cloud Native Security Fabric",
+      "type": "product",
+      "aliases": [
+        "Aviatrix Cloud Native Security Fabric",
+        "Cloud Native Security Fabric"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "mention": "Cloud Native Security Fabric",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/"
+        }
+      ]
+    },
+    {
+      "id": "org-d48e1093a46fac35",
+      "name": "Proofpoint",
+      "type": "organization",
+      "aliases": [
+        "Proofpoint"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c2da9254bbb6a1798e163c7c",
+          "mention": "Proofpoint",
+          "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+        }
+      ]
+    },
+    {
+      "id": "org-aba20fea803f9de8",
+      "name": "Varonis",
+      "type": "organization",
+      "aliases": [
+        "Varonis",
+        "Varonis Systems"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-c2da9254bbb6a1798e163c7c",
+          "mention": "Varonis",
+          "source_url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+        }
+      ]
+    },
+    {
+      "id": "tech-edfc338c665f9871",
+      "name": "TempoRank",
+      "type": "technology",
+      "aliases": [
+        "TempoRank"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2ffd0169fd31880bc931f62a",
+          "mention": "TempoRank",
+          "source_url": "https://arxiv.org/abs/2612.02749"
+        }
+      ]
+    },
+    {
+      "id": "tech-461aa56ea12005ed",
+      "name": "Optical Circuit Switch",
+      "type": "technology",
+      "aliases": [
+        "Optical Circuit Switch",
+        "OCS",
+        "光电路交换"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-2ffd0169fd31880bc931f62a",
+          "mention": "光电路交换",
+          "source_url": "https://arxiv.org/abs/2612.02749"
+        }
+      ]
     }
   ]
 }
