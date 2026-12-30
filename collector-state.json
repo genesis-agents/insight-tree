@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 30,
+    "requests": 40,
     "cap": 171,
-    "cursor": "digitalrealty.com"
+    "cursor": "eia.gov"
   },
   "day": {
     "date": "2026-12-29",
@@ -745,6 +745,35 @@
       "digitalrealty.com": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "dish.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "eaton.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "echostar.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "eia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -4074,7 +4103,7 @@
       "preferred_url": "https://www.dish.com/",
       "route_kind": "page",
       "digest": "6f2e70b070795f11c806037a06096fabc5a017788ed1c97afc77b096ec91ec81",
-      "etag": "\"21a0c-6634e97cf5a36\"",
+      "etag": "\"21a0c-6634e97cfa238\"",
       "modified": "Wed, 23 Dec 2026 15:17:45 GMT",
       "seen": [
         "384c98b699ba231320a48f5589711f955b8f513b460e65684bfb42ef748de5ed",
@@ -4165,8 +4194,8 @@
       "preferred_url": "https://echostar.com/",
       "route_kind": "page",
       "digest": "3ecd77785e01087f1b713c994bd05981b3679f3cb7b38e029c149c05fa320120",
-      "etag": "\"1210e-663529c4d0b6e\"",
-      "modified": "Wed, 23 Dec 2026 20:05:21 GMT",
+      "etag": "\"1210e-663529d8d7f7d\"",
+      "modified": "Wed, 23 Dec 2026 20:05:42 GMT",
       "seen": [
         "46dda665949ec0f889572efc14cbb149d8e116050569bde04f6e57529ba7b76d",
         "5c219da4aa6b4f1178cd21c8a84206ee0fc46bb1241cb1b736a3814c8b9b5aeb",
@@ -4240,7 +4269,7 @@
       "route_url": "https://www.eia.gov/",
       "preferred_url": "https://www.eia.gov/",
       "route_kind": "page",
-      "digest": "955dfe5712fcf3706a9201290a19ce2fc65d0a525320e1c78d9db63cf0d3ac88",
+      "digest": "46f062573d4def69c3fdfdcdadb70eda2d4d83d254ff7a51319265551ce114de",
       "etag": null,
       "modified": null,
       "seen": [
@@ -4323,7 +4352,8 @@
         "3bca0b5905062446a81bc5e28029a7edd6e1dc61d4b4b5481929c6a94bdd9d99",
         "d3b92205d6d6a6602b2ca96cbb4ecb7837d6fa5d9c9de36dadca6c319209da2f",
         "1479c75b46ea8cb6c52b13768014502cda3a9c48ef11a7bf58141af879e794c7",
-        "50a4a7655c45662062077f53d8d242bb571b938b2a024a261189d8f419bfd38f"
+        "50a4a7655c45662062077f53d8d242bb571b938b2a024a261189d8f419bfd38f",
+        "81e72914ba20f78d31714ddf9bb35d7cfe5e5509917565b658b187f1d26fd061"
       ]
     },
     "energy.gov": {},
@@ -8478,5 +8508,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:47:57.016302Z"
+  "updated_at": "2026-12-30T00:48:52.366045Z"
 }

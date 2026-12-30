@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 30,
+    "requests": 40,
     "cap": 171,
-    "cursor": "digitalrealty.com"
+    "cursor": "eia.gov"
   },
   "day": {
     "date": "2026-12-29",
@@ -747,6 +747,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "dish.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "eaton.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "echostar.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "eia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -861,5 +890,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:47:57.016302Z"
+  "updated_at": "2026-12-30T00:48:52.366045Z"
 }

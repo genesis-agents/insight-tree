@@ -307,6 +307,14 @@
       "domain": "digitalocean.com",
       "key": "fa812f7d85b89e6faf699850f73be21204833b1ef328a53ee682115e0cce8104",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.eia.gov/dnav/ng/ng_move_poe2_dcu_nus-nmx_m.htm",
+      "title": "U.S. Natural Gas Exports to Mexico",
+      "published_hint": "",
+      "domain": "eia.gov",
+      "key": "81e72914ba20f78d31714ddf9bb35d7cfe5e5509917565b658b187f1d26fd061",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -410,6 +418,40 @@
       "domain": "digitalrealty.com",
       "status": "unchanged",
       "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "dish.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "eaton.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "echostar.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ecoc2026.org",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "eia.gov",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
     }
