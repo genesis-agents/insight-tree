@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "issue": 311,
+  "base_sha": "f340d4e72eb14f1416595613820dc11fe910bfeb",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-479d73e703b9091a41da3823",
+      "event_key": "arise-ai-ran-gpu-sharing-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-w-air-alliance",
+          "title": "AI-RAN Alliance：三类发展方向",
+          "score": 0.421,
+          "title_similarity": 0.26,
+          "shared_entities": [
+            "tech-airan",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ai-ran-alliance-three-development-directions-2024-12"
+        },
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.351,
+          "title_similarity": 0.169,
+          "shared_entities": [
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "tech-airan",
+        "tech-kv-cache",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-f78c7784cc5d8bcff6ffb950",
+      "event_key": "zerolattice-95b-rtx5090-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [
+        {
+          "id": "product-61f052e1a60214dd",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-8fa23614d18ed76e48b6b7e0",
+      "event_key": "bifocal-kv-drafting-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-e18fd34e3b49d769b93a2363",
+          "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
+          "score": 0.367,
+          "title_similarity": 0.101,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache",
+            "tech-kvdn"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "rampmeter-kv-metastability-agentic-serving-20261223"
+        },
+        {
+          "id": "e-2d74ef904bedc3214d6a55be",
+          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+          "score": 0.36,
+          "title_similarity": 0.165,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lend-speculative-decoding-1m-20261228"
+        }
+      ],
+      "resolved_entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-44805219d7be23ed2ea9c046",
+      "event_key": "redknot-mla-cross-prefix-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "product-82f120268711dc99",
+        "tech-kv-cache",
+        "tech-kvdn",
+        "tech-prefix"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: tech-kvdn,tech-prefix"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-e5e4051f4cf8cb7d940ca194",
+      "event_key": "trojan-workers-decentralized-inference-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 1,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
