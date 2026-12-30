@@ -65,9 +65,9 @@
       "huggingface.co",
       "ibm.com"
     ],
-    "requests": 55,
+    "requests": 64,
     "cap": 171,
-    "cursor": "exfo.com"
+    "cursor": "firstnet.gov"
   },
   "day": {
     "date": "2026-12-29",
@@ -829,6 +829,35 @@
       "exfo.com": {
         "status": "accessed",
         "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fcc.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "fiberlight.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fireworks.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "firstnet.gov": {
+        "status": "unchanged",
+        "reason": "conditional response",
         "requests": 2,
         "route": "page"
       }
@@ -4798,8 +4827,8 @@
       "route_url": "https://www.f5.com/",
       "preferred_url": "https://www.f5.com/",
       "route_kind": "page",
-      "digest": "5dd78b9d90ca623a285f4b75160bc12cd8374b094aa22a34bfd4785a4d334034",
-      "etag": "\"rfuf24qufzfl5t\"",
+      "digest": "20e6f171a0bcda462bb1d5ea2f34374150989a52f53ff070e22e87aa91339887",
+      "etag": "\"977fa858f5a6cb83be05ccd0242ed5ac\"",
       "modified": null,
       "seen": [
         "5c0e3416616fc48a21688dbf2e931907285357956ddf3cc0c7b1cfa56414a425",
@@ -4888,9 +4917,9 @@
       "route_url": "https://www.fcc.gov/",
       "preferred_url": "https://www.fcc.gov/",
       "route_kind": "page",
-      "digest": "414cb03d5be17c7608dc225d9bcf67fbc5b894bbda26c2ae50a62ff6e780e1a6",
-      "etag": "\"1798405946:dtagent10349261110171039GZlG\"",
-      "modified": "Sun, 27 Dec 2026 21:12:25 GMT",
+      "digest": "aa959654cfffbf58af969d8846653c1b6efe672380a4529406160567eec47e3b",
+      "etag": "\"1798585736:dtagent10349261110171039GZlG\"",
+      "modified": "Tue, 29 Dec 2026 23:08:55 GMT",
       "seen": [
         "40710ec1369f0be8fd76fda68ed9941d88cf79f8a96da50f5500e5646d8e799d",
         "5671e17497d776f8533eb205c9fc12172724f27ff8d214911a58327234a20d4a",
@@ -4971,7 +5000,8 @@
         "b2832cb8e61009e50bdd1ffff7fc87cfa3e65c87012c165ac8f728628396bee3",
         "1bda02c63b456bf1eae990c789c83ccc6ca6be3677298430f6a0d3d07bb4e560",
         "463b4ee14d5144f293b65299b7affb2dbb8160dcdbad6e1260ab353e56d2101f",
-        "6ffdce7a79bb1dc27d1d259cc935d23fac5d046d69ccc5528f31be691269b71b"
+        "6ffdce7a79bb1dc27d1d259cc935d23fac5d046d69ccc5528f31be691269b71b",
+        "f6ffb5fe0b9bbef80cae219e6feb7a2c87b1ac3a84c9d338f3bbf666db58088e"
       ]
     },
     "fiberlight.com": {},
@@ -4979,7 +5009,7 @@
       "route_url": "https://fireworks.ai/",
       "preferred_url": "https://fireworks.ai/",
       "route_kind": "page",
-      "digest": "e14e7b81f5fe39450a82652c96087d1c0f2869fa5f7c334852a4abdcd082c4b6",
+      "digest": "b5cbdc646be62a4169afece73be8daee303f20c5319ce8ccb348ef5f071864cf",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8563,5 +8593,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-30T00:50:11.277411Z"
+  "updated_at": "2026-12-30T00:50:59.013028Z"
 }

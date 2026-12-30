@@ -315,6 +315,14 @@
       "domain": "eia.gov",
       "key": "81e72914ba20f78d31714ddf9bb35d7cfe5e5509917565b658b187f1d26fd061",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.fcc.gov/document/fcc-denies-puerto-rico-telephone-companys-confidentiality-request",
+      "title": "FCC Denies Puerto Rico Telephone Company's Confidentiality Request",
+      "published_hint": "",
+      "domain": "fcc.gov",
+      "key": "f6ffb5fe0b9bbef80cae219e6feb7a2c87b1ac3a84c9d338f3bbf666db58088e",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -517,6 +525,40 @@
       "domain": "exfo.com",
       "status": "accessed",
       "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "f5.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "fcc.gov",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "fiberlight.com",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "fireworks.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "firstnet.gov",
+      "status": "unchanged",
+      "reason": "conditional response",
       "requests": 2,
       "route": "page"
     }
