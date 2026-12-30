@@ -164,10 +164,17 @@ def plan(today,base,reports,reg,read_registry,state=None):
     """
     latest=published_periods(reports)
     events=verified_events(reg);units=[]
+    # Freeze the first eligible closed period at the campaign anchor (or earliest
+    # published review date when a ledger is unavailable). No first-report backlog
+    # may vanish merely because the calendar rolls to a new month/quarter.
+    anchor_raw=(state or {}).get('as_of')
+    anchors=[date.fromisoformat(r['review_date']) for r in reports.values() if r.get('review_date')]
+    anchor=date.fromisoformat(anchor_raw) if anchor_raw else (min(anchors) if anchors else today)
+    if anchor>today:raise ValueError("campaign anchor is in the future")
     for c in CADENCES:
         last=last_closed(today,c)
         observed=sorted(e for k,e in latest if k==c and e<today)
-        start=containing(observed[0],c).start if observed else last.start
+        start=min(last_closed(anchor,c).start, containing(observed[0],c).start) if observed else last_closed(anchor,c).start
         while start<=last.start:
             p=containing(start,c)
             if (c,p.end) not in latest:

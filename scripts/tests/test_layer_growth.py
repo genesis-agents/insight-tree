@@ -1,0 +1,92 @@
+import sys,pathlib,unittest,copy,json
+sys.path[:0]=[str(pathlib.Path(__file__).resolve().parents[1]/d) for d in ('core','pipeline','guards','tests')]
+from datetime import date
+from layer_growth import tasks,choose,close_layer
+from scheduler_state import initial,dispatch,close,Hold
+from synthesis_cycle import plan
+from synthesis_depth_guard import validate_theme_coverage
+from trend_work_guard import validate_review,validate_adoption
+from source_daily import run_batch,initial as collector_initial,SLOT_CAP,DAILY_CAP
+D='2026-12-31';BASE='a'*40
+R={'root':'root','nodes':[{'id':t,'kind':'theme','parent':'root','title':t} for t in ('security','ai','communication')]}
+for t,c in [('security',3),('ai',4),('communication',5)]:
+ for i in range(c):
+  R['nodes'].append({'id':f'e-{t}-{i}','kind':'evidence','parent':t,'status':'已核实','event_key':f'{t}-{i}','source_url':f'https://{t}{i}.example.com/news','event_date':'2026-12-20'})
+R['trends']={'clusters':[{'id':t,'kind':'node','state':'待命题化','evidence_ids':[x['id'] for x in R['nodes'] if x.get('parent')==t]} for t in ('security','ai','communication')],'candidates':[],'propositions':[]}
+RAD={'groups':[{'id':'network','seeds':['security0.example.com','communication0.example.com']},{'id':'compute','seeds':['ai0.example.com']}]}
+Q={'action':'initial','cadence':'quarterly','period_start':'2026-07-01','period_end':'2026-09-30','path':'synthesis/quarterly-2026-09-30.json','base_sha':BASE}
+class FourLayer(unittest.TestCase):
+ def test_independent_rotation_quota(self):
+  s=initial('2026-12-24');roles=[]
+  for day in ('2026-12-31','2027-01-01','2027-01-02'):
+   for h in (7,10,13,16):
+    now=f'{day}T{h+5:02d}:00:00Z';slot=f'{day}T{h:02d}:00'
+    s=dispatch(s,slot=slot,owner='test-'+slot.replace(':','-'),now=now,registry=R,radar=RAD,base_sha=BASE,synthesis_units=[Q])
+    l=s['lease'];roles.append(l['role']);kw={}
+    if l.get('layer_plan'):kw['layer_receipt']={'status':'not_attempted','reason':'fixture no source access'}
+    if l.get('synthesis_plan'):kw['synthesis_receipt']={'status':'not_attempted','reason':'fixture no source access'}
+    if l.get('growth_plan'):
+     p=l['growth_plan'];kw['growth_receipt']={**{k:p[k] for k in ('theme','domain','lane','audit_group','window_days')},'status':'not_attempted','query':'','opened_urls':[],'reason':'fixture','work_ids':[],'deferred':[]}
+    s=close(s,owner=l['owner'],now=now,requests=3,outcome='paused',note='isolated fixture',**kw)
+   self.assertEqual(s['days'][day]['reserved'],80)
+  self.assertEqual(set(roles),{'discovery','structure','trend','synthesis'})
+  self.assertEqual(roles.count('discovery'),6)
+ def test_no_repeated_review_on_daily_main_change(self):
+  s=initial('2026-12-24');u=tasks(R,BASE,s,'trend')[0]
+  self.assertEqual(u['theme'],'security')
+  close_layer(s,u,{'status':'gap','reviewed_ids':u['evidence_ids'],'reason':'Independent validation still missing','unblock_condition':'Field data'},'2026-12-31T12:00:00Z')
+  self.assertNotIn(u['key'],[x['key'] for x in tasks(R,'b'*40,s,'trend')])
+  r=copy.deepcopy(R);n=copy.deepcopy(r['nodes'][3]);n.update(id='e-new',event_key='new',source_url='https://new.example.org/')
+  r['nodes'].append(n);r['trends']['clusters'][0]['evidence_ids'].append(n['id'])
+  self.assertIn(u['key'],[x['key'] for x in tasks(r,'b'*40,s,'trend')])
+ def test_wrong_receipt_rejected(self):
+  s=initial('2026-12-24');u=tasks(R,BASE,s,'structure')[0]
+  with self.assertRaises(ValueError):close_layer(s,u,{'status':'published','reviewed_ids':[],'reason':'fake','path':'proposals/structure-x.json','merge_commit':BASE},'now')
+ def test_first_quarter_not_lost_at_year_rollover(self):
+  r=copy.deepcopy(R);units=plan(date(2027,1,1),BASE,{},r,lambda _:r,initial('2026-12-24'))
+  self.assertIn('synthesis/quarterly-2026-09-30.json',[u['path'] for u in units])
+  self.assertIn('synthesis/quarterly-2026-12-31.json',[u['path'] for u in units])
+ def test_all_themes_required(self):
+  r={'deep_insights':[],'theme_review':[{'theme':i,'status':'证据缺口','insights':[],'reason':'Insufficient independent evidence','next_research':'Compare source evidence'} for i in ('security','ai','communication')]}
+  validate_theme_coverage(R,r)
+  with self.assertRaises(ValueError):validate_theme_coverage(R,{**r,'theme_review':r['theme_review'][:-1]})
+ def test_review_not_human_approval(self):
+  c={'agent':'trend-proposal-agent','created':'2026-12-25','path':'trends/candidates/2026-12-25-test.json','evidence_ids':['e-security-0','e-security-1','e-security-2']}
+  by={x['id']:x for x in R['nodes']}
+  r=dict(version=1,reviewer='trend-review-agent',review_date=D,base_sha=BASE,candidate=c['path'],decision='Agent研究追踪',
+  evidence_checks=[{'evidence_id':i,'source_url':by[i]['source_url'],'finding':'Observed documented mechanism','boundary':'Limited to original configuration'} for i in c['evidence_ids']],
+  counter_evidence_ids=[],counter_search={'query':'Independent counter evidence','opened_urls':['https://example.org/study'],'result':'No confirmed counter signals in limited sample'},
+  alternative='Different workload explains the signal',boundary='Restricted deployment contexts',confirm_check='Observable production adoption',refute_check='No deployment by deadline',reason='Independent testable hypothesis')
+  self.assertEqual(len(validate_review('trends/reviews/2026-12-31-test.json',r,c,by)),3)
+  r['evidence_checks'].pop()
+  with self.assertRaises(ValueError):validate_review('trends/reviews/2026-12-31-test.json',r,c,by)
+ def test_autonomous_adoption_preserves_review_and_evidence(self):
+  c={'path':'trends/candidates/2026-12-25-test.json','parent':'security','headline':'Identity delegation runtime','evidence_ids':['e-security-0','e-security-1','e-security-2'],'proposition':{'claim':'A testable claim about deployment','actors':['A'],'mechanism':'Mechanism is independently tested','confirm':'Confirm after production tests','refute':'Refute if deployments absent','horizon':'2027-12-31','indicators':[]}}
+  review={'path':'trends/reviews/2026-12-31-test.json','candidate':c['path'],'review_date':D,'decision':'Agent研究追踪','reviewed_ids':c['evidence_ids']}
+  by={x['id']:x for x in R['nodes']}
+  node={'id':'security-trend','kind':'trend','status':'待核实','parent':'security','title':c['headline'],'related':c['evidence_ids'],'proposition':{**c['proposition'],'approval':{'date':D,'basis':'Independent source-backed review','mode':'agent','review':review['path']}}}
+  self.assertTrue(validate_adoption(node,c,review,by))
+  bad=copy.deepcopy(node);bad['proposition']['claim']='Different claim'
+  with self.assertRaises(ValueError):validate_adoption(bad,c,review,by)
+  with self.assertRaises(ValueError):validate_adoption(node,c,{**review,'decision':'继续补证'},by)
+  bad=copy.deepcopy(node);bad['related'].pop()
+  with self.assertRaises(ValueError):validate_adoption(bad,c,review,by)
+  r=copy.deepcopy(R);r['trends']['candidates']=[{**c,'cluster':{'kind':'node','id':'security'},'review_state':'Agent研究追踪','latest_review':review}]
+  units=tasks(r,BASE,initial('2026-12-24'),'trend')
+  self.assertIn('adopt|'+c['path'],[u['subject'] for u in units])
+ def test_262_sources_with_redirects_same_quota(self):
+  domains=[f's{i:03}.example.com' for i in range(262)];s=collector_initial()
+  calls=[];saves=[]
+  def fetch(url,h):
+   calls.append(url)
+   if url.endswith('robots.txt'):return 200,{},b'User-agent: *\nAllow: /\n',False
+   if url.endswith('/'):return 302,{'Location':'/news'},b'',False
+   return 200,{'Content-Type':'text/html'},b'<a href="/news/item">Sample</a>',False
+  def save(st,path,q):saves.append(copy.deepcopy(st))
+  for h in ('07:00','10:00','13:00','16:00'):
+   s=run_batch(s,domains,D,h,h,save,fetch,gap=0)
+   self.assertLessEqual(s['rounds'][-1]['requests'],SLOT_CAP)
+  self.assertEqual(len(s['day']['attempts']),262)
+  self.assertLessEqual(len(calls),DAILY_CAP);self.assertEqual(s['day']['reserved'],DAILY_CAP)
+  self.assertTrue(any(x['status']=='partial' for x in s['day']['attempts'].values()))
+if __name__=='__main__':unittest.main()

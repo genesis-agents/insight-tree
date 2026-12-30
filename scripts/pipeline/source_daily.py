@@ -64,9 +64,16 @@ def admit(state,domains,day,slot,owner,pilot=False,lane_by_domain=None):
     # Existing same-day ledgers may predate the policy; preserve denominator
     # and attempts, initializing their lane classification once only.
     if "lane_by_domain" not in d:d["lane_by_domain"]=dict(lane_by_domain or {})
-    selected=collector_order(domains,d["attempts"],state["sources"],d["lane_by_domain"],1 if pilot else BATCH)
+    # Keep existing 171/slot, 684/day ceilings. Above 228, reserve a
+    # minimum two-request sample (robots + route) per source and allocate
+    # optional redirects only from the leftover pool. No hidden fan-out.
+    remaining=len(set(domains)-set(d["attempts"]))
+    flexible=len(domains)>4*BATCH and not pilot
+    available_slots=4-len(d["slots"])
+    n=1 if pilot else min(SLOT_CAP//2,(remaining+available_slots-1)//available_slots) if flexible else BATCH
+    selected=collector_order(domains,d["attempts"],state["sources"],d["lane_by_domain"],n)
     if not selected: raise Hold("no remaining daily sources")
-    cap=len(selected)*DOMAIN_CAP
+    cap=min(SLOT_CAP, len(selected)*DOMAIN_CAP)
     if d["reserved"]+cap>DAILY_CAP:raise Hold("daily HTTP budget")
     d["reserved"]+=cap;d["slots"].append(slot)
     state["lease"]={"owner":owner,"slot":slot,"started_at":iso(),"selected":selected,
@@ -159,11 +166,11 @@ def extract(body,content_type,url,domain):
         out.append({"url":x,"title":title,"published_hint":published})
     return kind,feed,out,limited
 
-def scan(domain,previous,budget):
+def scan(domain,previous,budget,domain_cap=DOMAIN_CAP):
     start=budget.count;source=dict(previous or {});candidates=[]
     route=safe_url(source.get("preferred_url") or source.get("route_url") or "https://"+domain+"/",domain)
     if not route: return source,{"status":"blocked","reason":"invalid route","requests":0},[]
-    def remaining():return budget.count-start<DOMAIN_CAP
+    def remaining():return budget.count-start<domain_cap
     try:
         host=urlsplit(route).hostname
         robots="https://"+host+"/robots.txt"
@@ -231,10 +238,15 @@ def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=Fals
     save() # true lease commit must succeed before ANY source HTTP.
     budget=Budget(lease["cap"],fetch,gap,time.monotonic()+seconds)
     outcome="completed"
-    for domain in lease["selected"]:
+    for idx,domain in enumerate(lease["selected"]):
         lease["cursor"]=domain
         try:
-            src,result,new=scan(domain,state["sources"].get(domain),budget)
+            remain=len(lease["selected"])-idx
+            # Protect a two-request attempt for every still-selected domain.
+            # A third request is permitted only from unused slack.
+            domain_cap=min(DOMAIN_CAP,budget.cap-budget.count-2*(remain-1))
+            if domain_cap<2:raise Hold("minimum source sample budget")
+            src,result,new=scan(domain,state["sources"].get(domain),budget,domain_cap)
         except Limit as e:
             result={"status":"blocked","reason":"HTTP 429","retry_after":e.retry,"requests":budget.count-lease["requests"]}
             state["day"]["attempts"][domain]=result;rows.append({"domain":domain,**result})

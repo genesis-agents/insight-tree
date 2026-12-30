@@ -79,6 +79,23 @@ class Engine(unittest.TestCase):
         self.write('trends/candidates/2026-12-25-mofn.json', cand)
         with self.assertRaises(ValueError): build(self.root, tree())
 
+    def test_independent_review_then_adopt_and_link_without_moving_evidence(self):
+        rows=tree(); by={n['id']:n for n in rows}
+        ids=['e-1','e-2','e-3']; cp='trends/candidates/2026-12-25-mofn.json';rp='trends/reviews/2026-12-31-mofn.json'
+        cand={'version':1,'agent':'proposal-agent','created':'2026-12-25','parent':'o-dci','cluster':{'kind':'entity','id':'mofn'},'proposition':PROP,'evidence_ids':ids,'rationale':'Three independent source events describe this mechanism'}
+        self.write(cp,cand);(self.root/'trends'/'reviews').mkdir()
+        review={'version':1,'reviewer':'trend-review-agent','review_date':'2026-12-31','base_sha':'a'*40,'candidate':cp,'decision':'Agent研究追踪','evidence_checks':[{'evidence_id':i,'source_url':by[i]['source_url'],'finding':'Real mechanism under study','boundary':'Only the reported source context'} for i in ids],
+          'counter_evidence_ids':[],'counter_search':{'query':'Independent counter evidence','opened_urls':['https://example.org/counter'],'result':'No verified refutation in sample'},'alternative':'Market demand rather than technical advantage','boundary':'Reported use cases only','confirm_check':'Additional production use','refute_check':'No new deployment by horizon','reason':'Independent review qualifies testable claim'}
+        self.write(rp,review)
+        self.assertEqual(build(self.root,rows)['candidates'][0]['review_state'],'Agent研究追踪')
+        rows.append({'id':'adopted-t','kind':'trend','parent':'o-dci','title':'New independent proposition','status':'待核实','related':ids,'proposition':{**PROP,'approval':{'date':'2026-12-31','basis':'Independent Agent approval','mode':'agent','review':rp}}})
+        result=build(self.root,rows)
+        self.assertEqual(result['candidates'][0]['review_state'],'已批准')
+        self.assertEqual(set(result['propositions'][0]['evidence_ids']),set(ids))
+        self.assertEqual(by['e-1']['parent'],'o-dci')
+        bad=deepcopy(rows);bad[-1]['proposition']['approval']['review']='trends/reviews/absent.json'
+        with self.assertRaises(ValueError):build(self.root,bad)
+
     def test_observation_value_must_be_stated_by_source_metric(self):
         obs = {'indicator': 'link-cap', 'evidence_id': 'e-2', 'metric_label': 'Cap', 'value': 7, 'subject': 'Op', 'basis': '厂商自报'}
         self.write('metrics/observations/2026-12-25-a.json', {'version': 1, 'agent': 'a', 'review_date': '2026-12-25', 'items': [obs]})

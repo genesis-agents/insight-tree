@@ -19,9 +19,9 @@
 4. 按 DEDUP.md 执行强制去重门禁：生成候选 JSON，运行 scripts/core/dedup.py，比较规范化来源、event_key、已归一的实体及语义候选；逐一判定同一事件、独立新证据或暂缓。同一事件只维护一个节点；跨分支通过 related 连接。必须记录去重决策；不能运行门禁时不提交。
 5. 对每条证据：匹配最相关的既有父节点；检查节点名称、定义及跨域关联；无合适父节点时，挂载到最接近的 branch/domain，同时提出新趋势候选，不擅自重构主树。
 6. 可通过可信服务端普通证据 PR 合入：新增已核实证据节点、对应回执和派生索引；同一事件独立佐证、既有证据修改及每日 Markdown 日志分别使用独立 PR，不混入普通证据。只在有直接原始信源时将 evidence 标为已核实；其余记录明确待核实。不要将趋势状态自动改为已核实。
-7. 重大变化：新趋势、趋势方向改变、已有判断降级/升级、跨领域既有结构调整，必须在单独候选分支中形成提案并开 Pull Request 供人工审核；不要自动合并。每周结构演进 Agent 的纯新增主题、领域及分支例外，按 [STRUCTURE.md](STRUCTURE.md) 的独立增量门禁自动合入。候选列出旧判断、新判断、独立证据、机制、反证、边界、对研究机会的影响。
+7. 重大变化：新趋势、趋势方向改变、已有判断降级/升级、跨领域既有结构调整，必须在单独候选分支中形成提案并开 Pull Request 供独立 Agent 审核；不要自动合并。每周结构演进 Agent 的纯新增主题、领域及分支例外，按 [STRUCTURE.md](STRUCTURE.md) 的独立增量门禁自动合入。候选列出旧判断、新判断、独立证据、机制、反证、边界、对研究机会的影响。
 8. 检查 ID 唯一性、父节点存在、无循环、关联 ID 存在、来源去重。执行 python3 scripts/tests/test_dedup.py 与 python3 scripts/core/rebuild.py；失败或不可运行时禁止发布，保留候选及原因。自动生成 TREE.md、registry.json 与 tree.html。已核实的证据必须具有 event_key 和 dedup_review；技术机制图（visual）及指标（metrics）仅在原始来源支持时填写，并附适用条件。
-9. 统一上传：按 AGENT_API.md 创建带 agent-upload 标签的 [Agent Upload] Issue，服务端根据最新 main 自动处理并生成受保护的候选 PR。普通证据只能在质量检查通过、PR 回执与本次必要变更一致且基线未变时由每日 Agent 通过 GitHub PR 合入；不直接推送 main，不绕过强制分支保护。基线陈旧时关闭旧 intake PR（保留历史），从原 Issue 重新触发，重新去重及生成；重大趋势候选只经人工审核；每周纯新增结构执行 STRUCTURE.md。记录最终 PR/commit 与每日日志；无新证据不制造增长。
+9. 统一上传：按 AGENT_API.md 创建带 agent-upload 标签的 [Agent Upload] Issue，服务端根据最新 main 自动处理并生成受保护的候选 PR。普通证据只能在质量检查通过、PR 回执与本次必要变更一致且基线未变时由每日 Agent 通过 GitHub PR 合入；不直接推送 main，不绕过强制分支保护。基线陈旧时关闭旧 intake PR（保留历史），从原 Issue 重新触发，重新去重及生成；重大趋势候选只经独立 Agent 审核；每周纯新增结构执行 STRUCTURE.md。记录最终 PR/commit 与每日日志；无新证据不制造增长。
 10. 输出新增证据数、重复跳过数、合并独立佐证数、语义待定数、实体消歧记录、涉及节点、关键事实、候选趋势数、提交 SHA/URL，明确查询范围、缺失及未核实问题。失败或受限时报告，不声称已成功写入。
 
 ## 3. 结构演进与重大判断的门槛
@@ -35,8 +35,8 @@
 
 - 研究议题是长期关注范围，例如“短距 microLED 光互联”“集群内共享与迁移”。历史 `kind=trend` 节点保持原 ID、父子关系和状态，未通过审核均作为研究议题呈现，不计作已核实趋势。导航证据数量用于安排核查顺序，不是趋势置信度。
 - 周期报告的关键趋势必须写成有方向、有比较对象的可证伪判断，而非技术名词、参数堆砌或热度。至少两个不同事件、不同原始来源，并注明边界、反证与下一步验证；不足门槛只列线索。
-- 正式趋势状态从待核实到已核实，必须另立人工审核 PR。新/修订命题标题本身表达具体技术变化；frontmatter 的 `trend_assessment` 必填 `direction`（新兴/增强/减弱/延续）、`period_start`、`period_end`、`reviewed_date`、`baseline`、`mechanism`、`boundary`、`falsifier`、`evidence_ids`、`counter_evidence_ids`。日期精确到日，支撑至少两个不同事件、不同原始 HTTPS 来源、至少一个期内事件；历史证据可用于比较，但不得使用观察期之后的事件。每个支撑/反证 ID 必须有指向本命题的已发布、结构化 research_judgment 类型 supports/validates 或 contradicts 关系。反证为空时在边界说明缺口，不能当作无反证。确保独立来源、事实方向和机制的真实适用性仍由人工审核；结构校验不能证明趋势成立。
-- `scripts/guards/trend_guard.py` 在 rebuild/quality 中拒绝不符合上述契约的任何已核实趋势。该门禁不主动提升历史状态，也不改变原有人工审核或分支保护。Agent 提交候选时继续使用既有趋势提案通道。
+- 正式趋势状态从待核实到已核实，必须另立独立 Agent 审核 PR。新/修订命题标题本身表达具体技术变化；frontmatter 的 `trend_assessment` 必填 `direction`（新兴/增强/减弱/延续）、`period_start`、`period_end`、`reviewed_date`、`baseline`、`mechanism`、`boundary`、`falsifier`、`evidence_ids`、`counter_evidence_ids`。日期精确到日，支撑至少两个不同事件、不同原始 HTTPS 来源、至少一个期内事件；历史证据可用于比较，但不得使用观察期之后的事件。每个支撑/反证 ID 必须有指向本命题的已发布、结构化 research_judgment 类型 supports/validates 或 contradicts 关系。反证为空时在边界说明缺口，不能当作无反证。确保独立来源、事实方向和机制的真实适用性仍由独立 Agent 审核；结构校验不能证明趋势成立。
+- `scripts/guards/trend_guard.py` 在 rebuild/quality 中拒绝不符合上述契约的任何已核实趋势。该门禁不主动提升历史状态，也不改变原有独立 Agent 审核或分支保护。Agent 提交候选时继续使用既有趋势提案通道。
 
 ## 4. 安全边界
 
@@ -51,17 +51,17 @@
 
 ## 每日增长的两条闭环
 
-每日先完成 DISCOVERY.md 四路发现及历史补全（已合格入库 PR 不延误），再处理 registry.ontology.enrichment 的未结案任务：历史补全、实体消歧与纯新增、明确事实关系；清单的来源、候选数量、阻塞原因、跨日积龄和实际合入结果分别汇报。新语料全部执行 AGENT_API 的强制语义清单；缺失 held_ontology，不得只上传正文。证据、实体、关系依赖顺序分开受保护 PR，每次合入后重新取 main；趋势、类型变更、同事件佐证或既有关系变化保留候选人工审核。反复等待或原文不可取得时报告真实缺口，不制造增长。
+每日先完成 DISCOVERY.md 四路发现及历史补全（已合格入库 PR 不延误），再处理 registry.ontology.enrichment 的未结案任务：历史补全、实体消歧与纯新增、明确事实关系；清单的来源、候选数量、阻塞原因、跨日积龄和实际合入结果分别汇报。新语料全部执行 AGENT_API 的强制语义清单；缺失 held_ontology，不得只上传正文。证据、实体、关系依赖顺序分开受保护 PR，每次合入后重新取 main；趋势、类型变更、同事件佐证或既有关系变化保留候选独立 Agent 审核。反复等待或原文不可取得时报告真实缺口，不制造增长。
 
 ## 规模与查询
 增长必须同步可检索性，不以全量 UI 列表展示知识库。遵循 SCALING.md 的分页、按需详情/关系和数据面迁移设计；每日报告真实规模、语义待办及实际覆盖，达到静态快照迁移检查点时明确报告并启动索引服务设计评审。
 
 语义精度不是关系覆盖率：每日复核中，先区分运行平台、研发参与、实际采用、发布、实验、计划和标准研究。精确谓词缺失则保留类型候选，而不是滥用 uses。已发布关系错误通过 ONTOLOGY.md 的独立谓词修订候选审核，保留原关系及来源；修正不计为净新增。Agent 不自动合入类型或既有关系修订。
 
-每日队列先扫描 registry.ontology.precision_queue：对准确的既有 source_documented 关系提交纯新增 confirmation 清单（不增关系数），核对真实来源角色、事实状态、原文具体位置、谓词；如果关系或类型不准确，进入独立 precision 人工审核，不能伪造确认。新证据 relation 候选及独立新关系必须通过强制语义契约；原文不可取保持待审。
+每日队列先扫描 registry.ontology.precision_queue：对准确的既有 source_documented 关系提交纯新增 confirmation 清单（不增关系数），核对真实来源角色、事实状态、原文具体位置、谓词；如果关系或类型不准确，进入独立 precision 独立 Agent 审核，不能伪造确认。新证据 relation 候选及独立新关系必须通过强制语义契约；原文不可取保持待审。
 
 ## Research Ontology 自主进化
-执行 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md)：每轮使用统一事件、证据断言锚点、任务与反馈查询，按优先级先处理实际源核验和反馈。统计事件、关系、断言锚点、规范实体与待核实任务分别列出；不把证据日期当关系有效期，不把任务/反馈数当知识增长。原有 PR、人工审核、回执及质量门禁不变，派生数据由 rebuild 更新。
+执行 [RESEARCH_ONTOLOGY.md](RESEARCH_ONTOLOGY.md)：每轮使用统一事件、证据断言锚点、任务与反馈查询，按优先级先处理实际源核验和反馈。统计事件、关系、断言锚点、规范实体与待核实任务分别列出；不把证据日期当关系有效期，不把任务/反馈数当知识增长。原有 PR、独立 Agent 审核、回执及质量门禁不变，派生数据由 rebuild 更新。
 
 ## 6. 开放发现与未知缺口
 实际查询、开放概念、源域覆盖、候选处置、历史事件与核实日期分别保存在 discovery/runs；每轮用独立只增 PR 发布，未合入证据不得标 published。新结构证据不足先记缺口；验证门禁保持原样。周期 Agent 的独立外部抽样反哺发现，不得只根据已入库证据声称没有遗漏。

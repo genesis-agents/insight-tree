@@ -95,3 +95,29 @@ def validate_depth(reg,report):
             anchored|=bool(support&set(report[s][i]['evidence_ids']))
         require(anchored,'Depth gate: evidence overlap with linked report item required')
     return len(rows)
+
+def validate_theme_coverage(reg,report):
+    """Every live root theme gets an explicit evidence-aware strategic disposition.
+    Cross-theme insights may be shared, but one theme cannot silently disappear.
+    """
+    by={n['id']:n for n in reg['nodes']}
+    themes={i for i,n in by.items() if n['kind']=='theme'}
+    def theme(i):
+        seen=set()
+        while i in by and i not in seen:
+            seen.add(i);n=by[i]
+            if n['kind']=='theme':return i
+            i=n.get('parent')
+    rows=report.get('theme_review')
+    require(isinstance(rows,list) and len(rows)==len(themes),'Every active theme requires one strategic review')
+    seen=set()
+    for r in rows:
+        obj(r,'theme status insights reason next_research','Theme review fields')
+        t=r['theme'];require(t in themes and t not in seen,'Unknown or duplicate strategic theme');seen.add(t)
+        texts(r,'reason next_research')
+        indexes=r['insights']
+        require(isinstance(indexes,list) and all(type(i) is int and 0<=i<len(report['deep_insights']) for i in indexes) and len(set(indexes))==len(indexes),'Exact deep insight indexes required')
+        require(r['status'] in ('研究判断','证据缺口'),'Theme review disposition')
+        if r['status']=='研究判断':
+            require(indexes and all(any(theme(s['evidence_id'])==t for s in report['deep_insights'][i]['signals']) for i in indexes),'Each linked judgment must include evidence from this theme')
+        else:require(not indexes,'A gap is not a deep judgment')

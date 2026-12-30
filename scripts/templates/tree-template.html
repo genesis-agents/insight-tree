@@ -753,7 +753,7 @@ function reviewsPage(p){
   const audit=el('details',undefined,'panel ops-block insight-audit'),auditSummary=el('summary','结构演进、实时审核队列与规则');audit.append(auditSummary);
   audit.addEventListener('toggle',()=>{if(!audit.open||audit.childElementCount>1)return;
     const [grid,left,right]=opsGrid(),pending=opsCard('实时审核队列'),rules=opsCard('趋势与结构变更规则');
-    renderReviewQueue(pending);rules.append(el('p','技术名称、研究范围和单个事件不是趋势。趋势必须明确变化方向、比较基线、独立证据、适用边界及可证伪判据；新增或修订正式命题另立人工审核 PR。'),opsLink('提案模板 ↗',repoUrl+'/blob/main/templates/proposal.md'),opsLink('生长规范 ↗',repoUrl+'/blob/main/GROWTH.md'),opsLink('科研本体与证据审核','#ontology'));left.append(structureHistory(),rules);right.append(pending);audit.append(grid)
+    renderReviewQueue(pending);rules.append(el('p','技术名称、研究范围和单个事件不是趋势。趋势必须明确变化方向、比较基线、独立证据、适用边界及可证伪判据；新增或修订正式命题另立独立 Agent 审核 PR。'),opsLink('提案模板 ↗',repoUrl+'/blob/main/templates/proposal.md'),opsLink('生长规范 ↗',repoUrl+'/blob/main/GROWTH.md'),opsLink('科研本体与证据审核','#ontology'));left.append(structureHistory(),rules);right.append(pending);audit.append(grid)
   });sections.queue.append(audit)
 }
 function copyBlock(parent,title,text){const h=el('div',undefined,'graph-head'),copy=el('button','复制','ops-action'),feedback=el('span','','tiny');feedback.setAttribute('aria-live','polite');h.append(el('h4',title),copy,feedback);const pre=el('pre',text,'ops-code');copy.onclick=async()=>{try{await navigator.clipboard.writeText(text);feedback.textContent='已复制'}catch(e){feedback.textContent='复制不可用，请手动选中代码'}};parent.append(h,pre)}
@@ -897,7 +897,7 @@ function synthesisItem(x){
   });row.append(refs);return row
 }
 function renderDeepInsights(r){
- if(r.version!==4)return null;
+ if(r.version<4)return null;
  const card=opsCard('深度洞察 · 事实 → 矛盾 → 机制 → 判断 → 布局');
  if(!r.deep_insights?.length){card.append(el('p',r.depth_gap?.reason||''),el('p',r.depth_gap?.missing_evidence||''),el('p',r.depth_gap?.next_research||''));return card}
  const refs=(p,ids)=>ids.forEach(id=>p.append(opsLink(by.get(id)?.title||id,'#node/'+id)));
@@ -1068,7 +1068,7 @@ function collectorPanel(p,v){
   c.append(el('p','当日剩余 '+Math.max(0,target-n)+' · 最近台账日期 '+(d?.date||'尚无正式运行')+' · 台账更新 '+schedulerTime(s.updated_at)+' · 每5个域名写入，手动刷新查看。','tiny'));
   if(s.lease)c.append(el('p','当前槽 '+s.lease.slot+' · 游标 '+s.lease.cursor+' · 已报告请求 '+s.lease.requests+' / '+s.lease.cap,'tiny'));
   const slots=['07:00','10:00','13:00','16:00'];
-  c.append(el('p','多伦多每日四批：'+slots.join(' / ')+'；最多57域/批、3请求/域、串行间隔≥5秒。只采集候选元数据，不启动研究 Agent，不计为正式证据或历史完整覆盖。','tiny'));
+  c.append(el('p','多伦多每日四批：'+slots.join(' / ')+'；每批最多171请求、每日684；高容量日优先每域2请求样本，余量处理第三次请求，串行间隔≥5秒。只采集候选元数据，不启动研究 Agent，不计为正式证据或历史完整覆盖。','tiny'));
   const rounds=[...(s.rounds||[])].reverse();
   pagedList(c,rounds,r=>{
     const row=el('div',undefined,'ops-row');
