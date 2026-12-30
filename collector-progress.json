@@ -2,7 +2,73 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
+  "lease": {
+    "owner": "gh-52648505055-1",
+    "slot": "16:00",
+    "started_at": "2026-12-30T00:45:19.718989Z",
+    "selected": [
+      "credosemi.com",
+      "crowncastle.com",
+      "crusoe.ai",
+      "cummins.com",
+      "cyrusone.com",
+      "d-matrix.ai",
+      "darpa.mil",
+      "databricks.com",
+      "deepmind.google",
+      "deepspeed.ai",
+      "dell.com",
+      "delloro.com",
+      "deltaww.com",
+      "digitalocean.com",
+      "digitalrealty.com",
+      "dish.com",
+      "eaton.com",
+      "echostar.com",
+      "ecoc2026.org",
+      "eia.gov",
+      "energy.gov",
+      "epoch.ai",
+      "epri.com",
+      "equinix.com",
+      "ercot.com",
+      "ericsson.com",
+      "etched.com",
+      "ethernetalliance.org",
+      "everstream.net",
+      "exfo.com",
+      "f5.com",
+      "fcc.gov",
+      "fiberlight.com",
+      "fireworks.ai",
+      "firstnet.gov",
+      "flexential.com",
+      "fortinet.com",
+      "fujikura.co.jp",
+      "furukawa.co.jp",
+      "gatech.edu",
+      "gcore.com",
+      "gevernova.com",
+      "github.com",
+      "google.com",
+      "groq.com",
+      "gsma.com",
+      "gtt.net",
+      "hai.stanford.edu",
+      "hamamatsu.com",
+      "hitachienergy.com",
+      "hotchips.org",
+      "hotwirecommunications.com",
+      "hpca-conf.org",
+      "hpe.com",
+      "huawei.com",
+      "huggingface.co",
+      "ibm.com"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "credosemi.com"
+  },
   "day": {
     "date": "2026-12-29",
     "targets": [
@@ -596,9 +662,10 @@
       }
     },
     "slots": [
-      "13:00"
+      "13:00",
+      "16:00"
     ],
-    "reserved": 171
+    "reserved": 342
   },
   "rounds": [
     {
@@ -706,5 +773,5 @@
       "queue_path": "candidates/2026-12-29/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-29T19:03:19.014684Z"
+  "updated_at": "2026-12-30T00:45:19.719015Z"
 }
