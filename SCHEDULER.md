@@ -174,3 +174,8 @@ page reads this state without extra external polls.
 
 ## 一次性维护额度转研究验收（仅经用户明确授权）
 普通 dispatch 的 20/80、四槽和单次手工 trial 原限制不变。仅当用户明确将当天尚未使用的既有 operator-cleanup 维护预留中的20次转为一次性网络安全真实验收，才允许执行 `reserve_converted_trial`。必须使用真实当前日期及精确分钟、唯一授权 ID、真实来源维护预留 at、已消费数和 exact main registry；只能领取当前第一项网络安全 trend 工作。原维护预留与当日 reserved 总数不变，追加 trial_transfers 追溯转入20次，既不退款也不叠加，单笔预留最多转一次。原子 CAS 生成实时 trial+lease，预留完整查源/准入/收尾请求，任何429立即停止并保存租约。正常完成经确定性 close 记录历史、清除一次性 trial，恢复普通准入；429/不确定不自动恢复。只验证本轮实际工作，不凭试跑证明三层均发布；未合入不得声称生长。不可使用此通道自动增额或挤占未来普通槽。
+
+### L3 联合复核断点
+最新 main 的 registry.trends.review_groups 是待命题化的精确分组；全部 raw member/evidence 保留。layer_plan 含 group、source_urls、source_checks 和 remaining_evidence_ids。以控制分支 CAS 原子保存 partial 回执，每个检查提供实际原始 URL、发现和边界；提案和候选独立复核用不同 key/指纹，不能互相抄用。预留关闭请求；额度不足或源不可达不结案。输入变化重开。已完成联合组必须提交并验证真实候选 version:2 或 trends/dispositions 纯追加 PR 后才标 published；正式命题仍经独立复核与独立采纳。保持现有日期/槽/20次及80次上限、半数发现和周期公平轮转，不创建平行调度入口。
+
+L3 每个工作单元的最近尝试时间优先于主干轮转，平手再按主干与密度，保证未尝试任务不被反复阻塞项挤占。完成全部 source_checks 后优先一次发布机会；发布仍阻塞即返回公平队列，不反复占槽。

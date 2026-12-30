@@ -5,6 +5,7 @@ from datetime import date
 from hashlib import sha256
 import json,re
 from collections import Counter
+from signal_review import groups as review_groups
 
 ROLES=('discovery','structure','trend','synthesis')
 SHA=re.compile(r'[a-f0-9]{40}')
@@ -38,15 +39,24 @@ def tasks(reg,base,state,role):
     history=state.get('layer_growth',{}).get('reviews',{})
     turns=state.get('layer_growth',{}).get('turns',{})
     out=[]
-    def add(subject,theme,ids,extra):
+    def add(subject,theme,ids,extra,group=None):
         if not theme or not ids:return
         ids=sorted(set(ids)&ev.keys())
         if not ids:return
-        fp=digest([role,subject,ids,extra])
+        fp=digest([role,subject,ids,extra,{i:ev[i]['source_url'] for i in ids}] if role=='trend' else [role,subject,ids,extra])
         key=f'{role}:{subject}'
         prior=history.get(key,{})
-        if prior.get('fingerprint')==fp:return
-        out.append({'role':role,'subject':subject,'theme':theme,'base_sha':base,'evidence_ids':ids,'fingerprint':fp,'key':key})
+        if prior.get('fingerprint')==fp and group is None:return
+        unit={'role':role,'subject':subject,'theme':theme,'base_sha':base,'evidence_ids':ids,'fingerprint':fp,'key':key}
+        if group is not None:unit['group']=group
+        if role=='trend' and not subject.startswith('adopt|'):
+            unit['source_urls']={i:ev[i]['source_url'] for i in ids}
+            prior=state.get('layer_growth',{}).get('checkpoints',{}).get(key,{})
+            checks=prior.get('checks',[]) if prior.get('fingerprint')==fp else []
+            unit['source_checks']=checks
+            unit['checkpoint_at']=prior.get('checked_at') if checks else None
+            unit['remaining_evidence_ids']=sorted(set(ids)-{x['evidence_id'] for x in checks})
+        out.append(unit)
     def cluster_theme(c):
         counts=Counter(root(i) for i in c['evidence_ids'] if root(i))
         t=root(c['id']) if c['kind']=='node' else None
@@ -64,14 +74,13 @@ def tasks(reg,base,state,role):
                     add(c['kind']+'|'+c['id'],theme,same_theme,shape)
             else:add(theme,theme,ids,shape)
     else:
-        for c in reg.get('trends',{}).get('clusters',[]):
-            if c['state']!='待命题化':continue
-            ids=c['evidence_ids'];theme=cluster_theme(c)
-            add(c['kind']+'|'+c['id'],theme,ids,c['state'])
+        for g in review_groups(reg.get('trends',{}).get('clusters',[]),by):
+            add(g['key'],g['theme'],g['evidence_ids'],g['fingerprint'],g)
         for c in reg.get('trends',{}).get('candidates',[]):
             if c.get('review_state')=='已批准':continue
             cl=next((x for x in reg['trends'].get('clusters',[]) if x['kind']==c['cluster']['kind'] and x['id']==c['cluster']['id']),None)
             all_ids=set(c['evidence_ids'])|set(cl['evidence_ids'] if cl else [])
+            if c.get('group_review'):all_ids|={i for m in c['group_review']['members'] for i in m['evidence_ids']}
             latest=c.get('latest_review')
             if latest and all_ids<=set(latest.get('reviewed_ids',[])):
                 if c['review_state']=='Agent研究追踪':
@@ -82,8 +91,14 @@ def tasks(reg,base,state,role):
     # and never-served work rather than perpetually favoring high-volume areas.
     density=Counter(root(i) for i in ev)
     def sort(x):
-        return (turns.get(role+':'+x['theme'],''),turns.get(x['key'],''),density[x['theme']],
-                0 if x['subject'].startswith(('trends/candidates/','adopt|')) else 1 if x['subject'].startswith('node|') else 2,-len(x['evidence_ids']),x['subject'])
+        turn=turns.get(x['key'],'');theme_turn=turns.get(role+':'+x['theme'],'')
+        kind=0 if x['subject'].startswith(('trends/candidates/','adopt|')) else 1 if x['subject'].startswith('node|') else 2
+        if role=='trend':
+            # Give a fully checkpointed unit ONE timely publication opportunity;
+            # if publishing blocks, subsequent attempts return to the fair queue.
+            ready=(bool(x.get('source_checks')) and not x.get('remaining_evidence_ids') and x.get('checkpoint_at')==turn) or (x['subject'].startswith('adopt|') and not turn)
+            return (not ready,turn,theme_turn,density[x['theme']],kind,-len(x['evidence_ids']),x['subject'])
+        return (theme_turn,turn,density[x['theme']],kind,-len(x['evidence_ids']),x['subject'])
     return sorted(out,key=sort)
 def choose(state,reg,base,units,day):
     """Route an existing slot, without inventing another slot or quota."""
@@ -120,17 +135,30 @@ def close_layer(state,unit,receipt,now):
     g=state.setdefault('layer_growth',{'reviews':{},'turns':{}})
     g['turns'][unit['role']+':'+unit['theme']]=now
     g['turns'][unit['key']]=now
+    if status=='partial':
+        check('remaining_evidence_ids' in unit and set(receipt)==common|{'source_checks'},'partial only for exact source-review task')
+        prior=unit.get('source_checks',[]);new=receipt['source_checks']
+        check(isinstance(new,list) and new,'nonempty source proof required')
+        seen={x['evidence_id'] for x in prior}
+        for x in new:
+            check(set(x)=={'evidence_id','source_url','finding','boundary'} and x['evidence_id'] in unit['remaining_evidence_ids'] and x['evidence_id'] not in seen,'unique exact remaining source check required')
+            check(isinstance(x['source_url'],str) and x['source_url']==unit['source_urls'][x['evidence_id']] and all(isinstance(x[k],str) and len(x[k].strip())>=8 for k in ('finding','boundary')),'source check requires URL, finding and boundary')
+            seen.add(x['evidence_id'])
+        g.setdefault('checkpoints',{})[unit['key']]={'fingerprint':unit['fingerprint'],'checks':prior+new,'checked_at':now}
+        return
     if status=='not_attempted':
         check(set(receipt)==common,'unused work cannot claim evidence')
         return
     check(sorted(receipt.get('reviewed_ids',[]))==unit['evidence_ids'],'must review exact planned inputs')
+    if 'group' in unit:check(status=='published','joint group terminal outcome requires durable candidate or disposition artifact; use partial for checkpoint')
     if status=='published':
         check(set(receipt)==common|{'reviewed_ids','path','merge_commit'} and SHA.fullmatch(receipt['merge_commit']),'verified merge receipt required')
         prefix='proposals/structure-' if unit['role']=='structure' else ('nodes/' if unit['subject'].startswith('adopt|') else 'trends/reviews/' if unit['subject'].startswith('trends/candidates/') else 'trends/candidates/')
-        check(receipt['path'].startswith(prefix) and receipt['path'].endswith('.md' if prefix=='nodes/' else '.json'),'wrong protected publication artifact')
+        check((receipt['path'].startswith(prefix) or ('group' in unit and receipt['path'].startswith('trends/dispositions/'))) and receipt['path'].endswith('.md' if prefix=='nodes/' else '.json'),'wrong protected publication artifact')
     elif status=='gap':
         check(set(receipt)==common|{'reviewed_ids','unblock_condition'} and isinstance(receipt['unblock_condition'],str) and receipt['unblock_condition'].strip(),'actionable missing prerequisite required')
     elif status=='covered':
         check(set(receipt)==common|{'reviewed_ids','existing_ids'} and isinstance(receipt['existing_ids'],list) and receipt['existing_ids'],'existing coverage references required')
     else:raise ValueError('invalid layer disposition')
+    g.get('checkpoints',{}).pop(unit['key'],None)
     g['reviews'][unit['key']]={'fingerprint':unit['fingerprint'],'theme':unit['theme'],'checked_at':now,**receipt}

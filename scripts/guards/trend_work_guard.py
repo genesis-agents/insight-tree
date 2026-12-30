@@ -9,7 +9,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from dedup import normalize,normurl
 from structure_guard import require
+from signal_review import validate_analysis,exact_group
 SHA=re.compile(r'[0-9a-f]{40}')
+DISPOSITION=re.compile(r'trends/dispositions/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json')
 REVIEW=re.compile(r'trends/reviews/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json')
 FIELDS={'version','reviewer','review_date','base_sha','candidate','decision','evidence_checks','counter_evidence_ids','counter_search','alternative','boundary','confirm_check','refute_check','reason'}
 def words(obj,key):
@@ -32,6 +34,8 @@ def validate_review(path,r,c,by):
         require(verified(n) and x['source_url']==n['source_url'],'exact verified source required')
         words(x,'finding');words(x,'boundary');ids.append(x['evidence_id'])
     require(len(ids)==len(set(ids)) and set(c['evidence_ids'])<=set(ids),'all original candidate evidence must be independently reviewed')
+    if c.get('group_review'):
+        require(set(validate_analysis(c['group_review'],by))<=set(ids),'independent Agent must review the entire jointly reviewed group')
     counters=r['counter_evidence_ids']
     require(isinstance(counters,list) and len(counters)==len(set(counters)) and not set(counters)&set(ids) and all(verified(by.get(i,{})) for i in counters),'invalid counter anchors')
     q=r['counter_search'];require(isinstance(q,dict) and set(q)=={'query','opened_urls','result'},'counter search fields')
@@ -40,6 +44,21 @@ def validate_review(path,r,c,by):
     if r['decision']=='Agent研究追踪':
         require(len({normalize(by[i]['event_key']) for i in ids})>=3 and len({normurl(by[i]['source_url']) for i in ids})>=3 and len({urlsplit(by[i]['source_url']).hostname for i in ids})>=2,'reviewed hypothesis requires >=3 distinct events and URLs, >=2 hosts')
     return ids
+def validate_disposition(path,d,by,props):
+    fields={'version','agent','review_date','base_sha','decision','group_review','existing_ids','reopen_condition'}
+    require(DISPOSITION.fullmatch(path) and set(d)==fields and d['version']==1,'invalid signal disposition artifact')
+    require(d['agent']=='trend-proposal-agent' and SHA.fullmatch(d['base_sha']),'invalid disposition agent/base')
+    date.fromisoformat(d['review_date'])
+    ids=set(validate_analysis(d['group_review'],by))
+    words(d,'reopen_condition')
+    require(d['decision'] in ('已有命题覆盖','暂不命题'),'invalid disposition decision')
+    existing=d['existing_ids'];require(isinstance(existing,list) and len(existing)==len(set(existing)),'invalid existing propositions')
+    if d['decision']=='已有命题覆盖':
+        ps={p['id']:p for p in props}
+        require(existing and all(i in ps for i in existing) and ids<={e for i in existing for e in ps[i]['evidence_ids']},'coverage must reference formal propositions covering all signals')
+    else:require(not existing,'deferred signal cannot claim formal coverage')
+    return ids
+
 def validate_adoption(n,c,r,by):
     require(n.get('kind')=='trend' and n.get('status') in ('待核实','已核实'),'formal tracking is not a verified fact')
     p=n['proposition'];a=p['approval']
@@ -55,7 +74,7 @@ def main():
     g=lambda *a:subprocess.check_output(['git','-C',str(root),*a],text=True).strip()
     base=g('rev-parse','refs/remotes/origin/main')
     changes=[l.split('\t') for l in g('diff','--no-renames','--name-status',base+'...HEAD').splitlines()]
-    added=[p for st,p in changes if p.startswith(('trends/candidates/','trends/reviews/'))]
+    added=[p for st,p in changes if p.startswith(('trends/candidates/','trends/reviews/','trends/dispositions/'))]
     from rebuild import read_node
     new_trends=[]
     for st,p in changes:
@@ -79,7 +98,7 @@ def main():
         return
     if not added:return
     require(len(added)<=3 and all(st=='A' and p in added or st=='M' and p in ('registry.json','TREE.md','tree.html') for st,p in changes),'trend work must be pure additive, at most three review/candidate files')
-    require(all(p.startswith('trends/candidates/') for p in added) or all(p.startswith('trends/reviews/') for p in added),'separate candidate and review PR')
+    require(len({p.split('/')[1] for p in added})==1,'separate candidate, review and disposition PR')
     reg=json.loads(g('show',base+':registry.json'));by={n['id']:n for n in reg['nodes']}
     existing={c['path']:c for c in reg['trends']['candidates']}
     claims={normalize(c['proposition']['claim']) for c in existing.values()}|{normalize(p['claim']) for p in reg['trends']['propositions']}
@@ -90,7 +109,13 @@ def main():
             c=existing[x['candidate']]
             require(c.get('review_state')!='已批准','approved candidate must not re-enter agent approval')
             validate_review(path,x,c,by)
+        elif path.startswith('trends/dispositions/'):
+            require(x['base_sha']==base,'disposition must use latest main')
+            validate_disposition(path,x,by,reg['trends']['propositions'])
+            require(exact_group(x['group_review'],reg['trends']['review_groups']) is not None,'exact pending joint group required')
         else:
+            require(x['version']==2 and exact_group(x.get('group_review',{}),reg['trends']['review_groups']) is not None,'new candidate requires exact deep joint review')
+            validate_analysis(x['group_review'],by)
             cl=next((c for c in reg['trends']['clusters'] if c['kind']==x['cluster']['kind'] and c['id']==x['cluster']['id'] and c['state']=='待命题化'),None)
             require(cl is not None and len(set(cl['evidence_ids'])&set(x['evidence_ids']))>=2,'new candidate must address real open cluster and anchored signals')
             claim=normalize(x['proposition']['claim']);require(claim not in claims,'duplicate candidate or existing proposition');claims.add(claim)
