@@ -15928,6 +15928,160 @@
       "entity_issues": []
     },
     {
+      "event_key": "pytorch-index-select-backward-amd-20261229",
+      "checked_date": "2026-12-29",
+      "parent": "ai-operator-compiler",
+      "event_date": "2026-12-29",
+      "summary": "Meta 与 AMD 贡献者重构 PyTorch 在 AMD Instinct MI300X/MI350X 上的 index_select 反向路径，用排序分块归约替代重复索引的原子 scatter-add，新路径挂在 index_add_ 之下，不改模型与 API。",
+      "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "source_type": "厂商官方技术博客（PyTorch）",
+      "title": "PyTorch 重构 AMD GPU 上 index_select 反向路径：排序分块归约替代原子 scatter-add",
+      "source_key": "url:https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+      "id": "e-a90d9817edae6eaaad1e1eb3",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PyTorch",
+        "index_select",
+        "AMD",
+        "MI300X",
+        "MI350X",
+        "Meta"
+      ],
+      "related": [],
+      "entities": [
+        "org-240389f4b730bad4"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "pytorch",
+            "mention": "PyTorch",
+            "verification": "原文为 PyTorch 官网博客，主题是 PyTorch index_select 反向路径重构。",
+            "candidate": {
+              "name": "PyTorch",
+              "type": "project",
+              "aliases": [
+                "PyTorch"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "amd",
+            "mention": "AMD",
+            "verification": "原文称 Meta 与 AMD 贡献者共同重构，目标硬件为 AMD Instinct GPU。",
+            "canonical_id": "org-240389f4b730bad4"
+          },
+          {
+            "key": "meta",
+            "mention": "Meta",
+            "verification": "原文称 Meta 与 AMD 贡献者重构该路径，Meta 部分生产模型验证步时下降。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "Meta",
+              "type": "organization",
+              "aliases": [
+                "Meta",
+                "Meta Platforms"
+              ],
+              "distinct_from": {
+                "org-665c5d137a19ab1c": "MetaOptics 为新加坡光学公司，与 Meta Platforms 无关。"
+              }
+            }
+          },
+          {
+            "key": "mi300x",
+            "mention": "MI300X",
+            "verification": "原文基准硬件之一，峰值加速 119 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "AMD Instinct MI300X",
+              "type": "product",
+              "aliases": [
+                "AMD Instinct MI300X",
+                "MI300X"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mi350x",
+            "mention": "MI350X",
+            "verification": "原文基准硬件之一，峰值加速 100 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "AMD Instinct MI350X",
+              "type": "product",
+              "aliases": [
+                "AMD Instinct MI350X",
+                "MI350X"
+              ],
+              "distinct_from": {
+                "product-b44b0fdeea656059": "MI350 为既有实体，MI350X 是其 X 后缀型号，原文明确区分。"
+              }
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "pytorch",
+            "predicate": "runs_on",
+            "object": "mi300x",
+            "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI300X 上运行并实测。",
+            "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+            "verification": "原文 TL;DR 与基准节明确新路径面向 MI300X/MI350X 并给出实测加速。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "compute_platform",
+              "mode": "production",
+              "source_locator": "Section: TL;DR 与 Performance benchmarks 节",
+              "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+            }
+          },
+          {
+            "subject": "meta",
+            "predicate": "participates_in_development",
+            "object": "pytorch",
+            "statement": "Meta 贡献者参与重构 PyTorch index_select 反向路径。",
+            "boundary": "限原文所述该内核路径，非 PyTorch 整体开发归属。",
+            "verification": "原文首句称 Meta and AMD contributors redesigned 该路径。",
+            "semantics": {
+              "subject_role": "research_contributor",
+              "object_role": "software",
+              "mode": "development",
+              "source_locator": "Section: TL;DR 首句",
+              "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 299,
+        "base_sha": "a735dbcd4f789e7990a6a846337232f78a7a63b3"
+      },
+      "path": "nodes/e-a90d9817edae6eaaad1e1eb3.md",
+      "resolved_entities": [
+        {
+          "id": "org-240389f4b730bad4",
+          "name": "AMD",
+          "type": "organization",
+          "matched_aliases": [
+            "AMD"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "title": "Lumen 披露暗纤上的 MOFN：专用光网络与托管运维分离",
       "parent": "o-dci-mofn",
       "event_key": "lumen-mofn-managed-backbone-document-20251017",
@@ -17355,6 +17509,125 @@
           "type": "concept",
           "matched_aliases": [
             "UALink"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "event_key": "aviatrix-fabric-10-2-mlkem1024-20261222",
+      "checked_date": "2026-12-29",
+      "parent": "sec-pqc",
+      "event_date": "2026-12-22",
+      "summary": "Aviatrix Cloud Native Security Fabric 10.2 于 2026-12-22 可用（12-15 宣布），在云内、云间与云到边缘连接上默认开启混合后量子密钥交换：ML-KEM-1024 与经典密钥交换并行，应用无需改动。",
+      "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+      "source_type": "厂商官方新闻稿（Aviatrix）",
+      "title": "Aviatrix Cloud Native Security Fabric 10.2 默认开启混合 ML-KEM-1024 后量子密钥交换",
+      "source_key": "url:https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2",
+      "id": "e-bc0c70d58eaaf4d898fe71c9",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Aviatrix",
+        "ML-KEM-1024",
+        "Cloud Native Security Fabric"
+      ],
+      "related": [],
+      "entities": [
+        "tech-16e7fcb5f951c374"
+      ],
+      "updated_at": "2026-12-29",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "aviatrix",
+            "mention": "Aviatrix",
+            "verification": "原文发布方为 Aviatrix，宣布其 Cloud Native Security Fabric 10.2。",
+            "candidate": {
+              "name": "Aviatrix",
+              "type": "organization",
+              "aliases": [
+                "Aviatrix"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "fabric",
+            "mention": "Cloud Native Security Fabric",
+            "verification": "原文称该平台控制工作负载出入连接并加密每条连接，10.2 加密升级为后量子。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "candidate": {
+              "name": "Aviatrix Cloud Native Security Fabric",
+              "type": "product",
+              "aliases": [
+                "Aviatrix Cloud Native Security Fabric",
+                "Cloud Native Security Fabric"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ml-kem",
+            "mention": "ML-KEM",
+            "verification": "原文称 10.2 采用 ML-KEM-1024 与经典密钥交换的混合方式，默认开启。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+            "canonical_id": "tech-16e7fcb5f951c374"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "aviatrix",
+            "predicate": "develops",
+            "object": "fabric",
+            "statement": "Aviatrix 研发 Cloud Native Security Fabric 并发布 10.2 版。",
+            "boundary": "限原文产品与版本。",
+            "verification": "原文为 Aviatrix 官方发布其平台 10.2 版的新闻稿。",
+            "semantics": {
+              "subject_role": "developer",
+              "object_role": "product",
+              "mode": "development",
+              "source_locator": "Section: 标题与首段",
+              "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
+            }
+          },
+          {
+            "subject": "fabric",
+            "predicate": "implements",
+            "object": "ml-kem",
+            "statement": "Cloud Native Security Fabric 10.2 实现 ML-KEM-1024 混合后量子密钥交换并默认开启。",
+            "boundary": "限密钥交换环节，认证仍用现有方法；合作伙伴连接为计划项。",
+            "verification": "原文 ENCRYPT 节明确 hybrid key exchange、ML-KEM-1024、on by default。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "Section: ENCRYPT 节",
+              "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 299,
+        "base_sha": "a735dbcd4f789e7990a6a846337232f78a7a63b3"
+      },
+      "path": "nodes/e-bc0c70d58eaaf4d898fe71c9.md",
+      "resolved_entities": [
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "name": "ML-KEM",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-KEM"
           ]
         }
       ],
@@ -30663,10 +30936,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
+        "pending": 73,
         "closed": 66,
-        "entity_candidates": 58,
-        "relation_candidates": 59,
+        "entity_candidates": 64,
+        "relation_candidates": 63,
         "trend_candidates": 4
       },
       "items": [
@@ -32663,6 +32936,115 @@
           "no_relation_reason": "原文仅说明卫星等待 SpaceX 确认发射日期和服务目标，没有明确的研发、实现或采用关系；把“等待发射”写成依赖关系会超出原文，因此不建立方向性关系。"
         },
         {
+          "id": "e-a90d9817edae6eaaad1e1eb3",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "pytorch",
+              "mention": "PyTorch",
+              "verification": "原文为 PyTorch 官网博客，主题是 PyTorch index_select 反向路径重构。",
+              "candidate": {
+                "name": "PyTorch",
+                "type": "project",
+                "aliases": [
+                  "PyTorch"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "meta",
+              "mention": "Meta",
+              "verification": "原文称 Meta 与 AMD 贡献者重构该路径，Meta 部分生产模型验证步时下降。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "Meta",
+                "type": "organization",
+                "aliases": [
+                  "Meta",
+                  "Meta Platforms"
+                ],
+                "distinct_from": {
+                  "org-665c5d137a19ab1c": "MetaOptics 为新加坡光学公司，与 Meta Platforms 无关。"
+                }
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mi300x",
+              "mention": "MI300X",
+              "verification": "原文基准硬件之一，峰值加速 119 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "AMD Instinct MI300X",
+                "type": "product",
+                "aliases": [
+                  "AMD Instinct MI300X",
+                  "MI300X"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mi350x",
+              "mention": "MI350X",
+              "verification": "原文基准硬件之一，峰值加速 100 倍。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "AMD Instinct MI350X",
+                "type": "product",
+                "aliases": [
+                  "AMD Instinct MI350X",
+                  "MI350X"
+                ],
+                "distinct_from": {
+                  "product-b44b0fdeea656059": "MI350 为既有实体，MI350X 是其 X 后缀型号，原文明确区分。"
+                }
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "pytorch",
+              "predicate": "runs_on",
+              "object": "mi300x",
+              "statement": "PyTorch index_select 反向新路径在 AMD Instinct MI300X 上运行并实测。",
+              "boundary": "限原文基准配置（ROCm 7.0.2、D=128/256、M≥1,000,000）。",
+              "verification": "原文 TL;DR 与基准节明确新路径面向 MI300X/MI350X 并给出实测加速。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "compute_platform",
+                "mode": "production",
+                "source_locator": "Section: TL;DR 与 Performance benchmarks 节",
+                "predicate_reason": "原文是软件在明确硬件平台上运行实测，故用 runs_on 而非一般 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "meta",
+              "predicate": "participates_in_development",
+              "object": "pytorch",
+              "statement": "Meta 贡献者参与重构 PyTorch index_select 反向路径。",
+              "boundary": "限原文所述该内核路径，非 PyTorch 整体开发归属。",
+              "verification": "原文首句称 Meta and AMD contributors redesigned 该路径。",
+              "semantics": {
+                "subject_role": "research_contributor",
+                "object_role": "software",
+                "mode": "development",
+                "source_locator": "Section: TL;DR 首句",
+                "predicate_reason": "原文证明组织团队参与开发而非独占研发，故用 participates_in_development。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-a98e5b510cb88f397b3170cb",
           "state": "pending",
           "entities": [],
@@ -32851,6 +33233,81 @@
               "state": "existing_relation_review",
               "subject_id": "org-dfea28ea0ac3566c",
               "object_id": "tech-ualink"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-bc0c70d58eaaf4d898fe71c9",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "aviatrix",
+              "mention": "Aviatrix",
+              "verification": "原文发布方为 Aviatrix，宣布其 Cloud Native Security Fabric 10.2。",
+              "candidate": {
+                "name": "Aviatrix",
+                "type": "organization",
+                "aliases": [
+                  "Aviatrix"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "fabric",
+              "mention": "Cloud Native Security Fabric",
+              "verification": "原文称该平台控制工作负载出入连接并加密每条连接，10.2 加密升级为后量子。该身份与角色均由本条一手来源原文直接支持，非仅凭名称推断。",
+              "candidate": {
+                "name": "Aviatrix Cloud Native Security Fabric",
+                "type": "product",
+                "aliases": [
+                  "Aviatrix Cloud Native Security Fabric",
+                  "Cloud Native Security Fabric"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "aviatrix",
+              "predicate": "develops",
+              "object": "fabric",
+              "statement": "Aviatrix 研发 Cloud Native Security Fabric 并发布 10.2 版。",
+              "boundary": "限原文产品与版本。",
+              "verification": "原文为 Aviatrix 官方发布其平台 10.2 版的新闻稿。",
+              "semantics": {
+                "subject_role": "developer",
+                "object_role": "product",
+                "mode": "development",
+                "source_locator": "Section: 标题与首段",
+                "predicate_reason": "原文明确组织研发并发布自有产品，故用 develops。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            },
+            {
+              "subject": "fabric",
+              "predicate": "implements",
+              "object": "ml-kem",
+              "statement": "Cloud Native Security Fabric 10.2 实现 ML-KEM-1024 混合后量子密钥交换并默认开启。",
+              "boundary": "限密钥交换环节，认证仍用现有方法；合作伙伴连接为计划项。",
+              "verification": "原文 ENCRYPT 节明确 hybrid key exchange、ML-KEM-1024、on by default。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "Section: ENCRYPT 节",
+                "predicate_reason": "原文是产品实现具体密码机制，故用 implements。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-16e7fcb5f951c374"
             }
           ],
           "trend_candidates": [],
@@ -33907,7 +34364,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 160,
+      "verified_evidence": 162,
       "evidence_with_relations": 64,
       "entities_with_relations": 124,
       "trends_with_related_evidence_pending_review": 35,
@@ -36816,6 +37273,18 @@
           "parent": "ai-operator-compiler"
         },
         {
+          "id": "evt-81be6fd209e865dd6ffc2e3c3e2c6d8d",
+          "event_key": "pytorch-index-select-backward-amd-20261229",
+          "evidence_id": "e-a90d9817edae6eaaad1e1eb3",
+          "title": "PyTorch 重构 AMD GPU 上 index_select 反向路径：排序分块归约替代原子 scatter-add",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+          "source_type": "厂商官方技术博客（PyTorch）",
+          "checked_date": "2026-12-29",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
           "event_key": "nokia-airtel-zambia-dual-band-fdd-massive-mimo-20261221",
           "evidence_id": "e-d779c48c530416b328988429",
@@ -37233,6 +37702,18 @@
           "source_url": "https://arxiv.org/abs/2612.33376",
           "source_type": "预印本论文（arXiv，ICCE 2027 录用）",
           "checked_date": "2026-12-28",
+          "parent": "sec-pqc"
+        },
+        {
+          "id": "evt-bafebad2ca3eca0e348a13a1e5bc4ec8",
+          "event_key": "aviatrix-fabric-10-2-mlkem1024-20261222",
+          "evidence_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "title": "Aviatrix Cloud Native Security Fabric 10.2 默认开启混合 ML-KEM-1024 后量子密钥交换",
+          "event_date": "2026-12-22",
+          "date_precision": "day",
+          "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
+          "source_type": "厂商官方新闻稿（Aviatrix）",
+          "checked_date": "2026-12-29",
           "parent": "sec-pqc"
         },
         {
@@ -40488,6 +40969,22 @@
           "referenced_ids": []
         },
         {
+          "id": "task-b6441a3dc973a6643a5317510a905ee5",
+          "kind": "semantic_enrichment",
+          "target_id": "e-bc0c70d58eaaf4d898fe71c9",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-b6c96c7cbe7c3389137f344ac51fa50c",
+          "kind": "semantic_enrichment",
+          "target_id": "e-a90d9817edae6eaaad1e1eb3",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
@@ -41466,19 +41963,19 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 160,
+        "events": 162,
         "active_assertion_anchors": 97,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 87,
-        "tasks": 149,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "79b33a97dead553dabb41c9fdd5f719f6ce12536b3430460824b200fc252ed58"
+      "snapshot": "d842fe925b02d602d9a65885a9d83c8e9ddb75fed5b1afaded6783f4b40168c5"
     }
   },
   "trends": {
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "propositions": [
       {
         "id": "n-scaleup-eth",
@@ -41513,7 +42010,7 @@
           0,
           3
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41550,7 +42047,7 @@
           0,
           3
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41588,7 +42085,7 @@
           0,
           1
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41625,7 +42122,7 @@
           0,
           1
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41662,7 +42159,7 @@
           0,
           1
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41702,7 +42199,7 @@
           0,
           4
         ],
-        "days_to_horizon": 368,
+        "days_to_horizon": 367,
         "verdict": null,
         "state": "追踪中"
       },
@@ -41741,7 +42238,7 @@
           0,
           1
         ],
-        "days_to_horizon": 734,
+        "days_to_horizon": 733,
         "verdict": null,
         "state": "追踪中"
       }
@@ -41980,6 +42477,44 @@
     "clusters": [
       {
         "kind": "node",
+        "id": "ai-operator-compiler",
+        "title": "AI 推理算子与编译优化",
+        "signals": 14,
+        "publishers": 4,
+        "organizations": [
+          "org-240389f4b730bad4",
+          "org-nvidia"
+        ],
+        "first": "2026-12-07",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          0,
+          0,
+          14
+        ],
+        "evidence_ids": [
+          "e-21547162b31307a3991e1f4c",
+          "e-e69b0cf5471056e2980f6b7c",
+          "e-295b63f4e4db8e3dbd464b19",
+          "e-4f483ac1f20633d8ac54019e",
+          "e-d90644965dde0f44e3f77d25",
+          "e-fc8b2fc28c1b22ed593247f1",
+          "e-0a52ba949465d704a45a60b0",
+          "e-23e371bbda7ab66114b3cd42",
+          "e-053c0d469e99d571747ac2fc",
+          "e-279ee1d8ae8417a8466bf4b9",
+          "e-343aa5d0d7e98e8c64c0837a",
+          "e-783ae33a25c4813369710336",
+          "e-c4b638a9f3dc90e28b7e6281",
+          "e-a90d9817edae6eaaad1e1eb3"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "w-arch",
         "title": "无线网络架构",
         "signals": 10,
@@ -42017,42 +42552,6 @@
           "e-5abba90b18557cab50ea147f",
           "e-5a6e57f50f0a04b7f813da1d",
           "e-6900552ab1e1bb3e5d9df263"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "ai-operator-compiler",
-        "title": "AI 推理算子与编译优化",
-        "signals": 13,
-        "publishers": 3,
-        "organizations": [
-          "org-nvidia"
-        ],
-        "first": "2026-12-07",
-        "last": "2026-12-28",
-        "quarters": [
-          0,
-          0,
-          0,
-          13
-        ],
-        "evidence_ids": [
-          "e-21547162b31307a3991e1f4c",
-          "e-e69b0cf5471056e2980f6b7c",
-          "e-295b63f4e4db8e3dbd464b19",
-          "e-4f483ac1f20633d8ac54019e",
-          "e-d90644965dde0f44e3f77d25",
-          "e-fc8b2fc28c1b22ed593247f1",
-          "e-0a52ba949465d704a45a60b0",
-          "e-23e371bbda7ab66114b3cd42",
-          "e-053c0d469e99d571747ac2fc",
-          "e-279ee1d8ae8417a8466bf4b9",
-          "e-343aa5d0d7e98e8c64c0837a",
-          "e-783ae33a25c4813369710336",
-          "e-c4b638a9f3dc90e28b7e6281"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -42292,6 +42791,38 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 8,
+        "publishers": 5,
+        "organizations": [
+          "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-24",
+        "quarters": [
+          1,
+          0,
+          0,
+          7
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-6ae6315ef818c054",
         "title": "Massive MIMO",
@@ -42359,37 +42890,6 @@
           "e-157741701ab0bf5f9200b144",
           "e-e854e30e4ae76d51d9ef653b",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 7,
-        "publishers": 4,
-        "organizations": [
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          6
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-1173d7fe8c68146d7c3ddcad",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -44301,7 +44801,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-12-21",
-        "age_days": 7,
+        "age_days": 8,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "watch": [
@@ -44323,7 +44823,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-21",
-        "age_days": 7,
+        "age_days": 8,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "watch": [
@@ -44345,7 +44845,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 41,
+        "age_days": 42,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表中的 memory bandwidth TB/s。",
         "watch": [
@@ -44371,7 +44871,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 41,
+        "age_days": 42,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
         "watch": [
@@ -44397,7 +44897,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 41,
+        "age_days": 42,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
         "watch": [
@@ -44423,7 +44923,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 21,
+        "age_days": 22,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
         "watch": [
@@ -44445,7 +44945,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 21,
+        "age_days": 22,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
         "watch": [
@@ -44467,7 +44967,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 21,
+        "age_days": 22,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
         "watch": [
@@ -44489,7 +44989,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-12",
-        "age_days": 16,
+        "age_days": 17,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
         "watch": [
@@ -44511,7 +45011,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2025-04-08",
-        "age_days": 629,
+        "age_days": 630,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "watch": [
@@ -44533,7 +45033,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-03-19",
-        "age_days": 284,
+        "age_days": 285,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "watch": [
@@ -44555,7 +45055,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-07-22",
-        "age_days": 159,
+        "age_days": 160,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "watch": [
@@ -44577,7 +45077,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-03",
-        "age_days": 25,
+        "age_days": 26,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "watch": [
@@ -44599,7 +45099,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-17",
-        "age_days": 11,
+        "age_days": 12,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "watch": [

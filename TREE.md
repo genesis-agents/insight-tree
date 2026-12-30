@@ -10,6 +10,7 @@
         - [FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径](nodes/e-279ee1d8ae8417a8466bf4b9.md) · 已核实
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
+        - [PyTorch 重构 AMD GPU 上 index_select 反向路径：排序分块归约替代原子 scatter-add](nodes/e-a90d9817edae6eaaad1e1eb3.md) · 已核实
         - [Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token](nodes/e-343aa5d0d7e98e8c64c0837a.md) · 已核实
         - [Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token](nodes/e-21547162b31307a3991e1f4c.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
@@ -60,6 +61,7 @@
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实
+        - [Aviatrix Cloud Native Security Fabric 10.2 默认开启混合 ML-KEM-1024 后量子密钥交换](nodes/e-bc0c70d58eaaf4d898fe71c9.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
