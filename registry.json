@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 292,
+    "canonical_entity_count": 304,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4482,6 +4482,194 @@
           "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
         }
       ]
+    },
+    {
+      "id": "project-1ad83d97fe6b1142",
+      "name": "GenNova",
+      "type": "project",
+      "aliases": [
+        "GenNova"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-3e7143729d056ff82d59ec47",
+          "mention": "GenNova",
+          "source_url": "https://arxiv.org/abs/2612.47964"
+        }
+      ]
+    },
+    {
+      "id": "concept-2218d836809755a7",
+      "name": "Compute-State Disaggregation",
+      "type": "concept",
+      "aliases": [
+        "Compute-State Disaggregation",
+        "计算状态解耦",
+        "compute-state"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-3e7143729d056ff82d59ec47",
+          "mention": "compute-state",
+          "source_url": "https://arxiv.org/abs/2612.47964"
+        }
+      ]
+    },
+    {
+      "id": "project-959343b2f5870cb0",
+      "name": "ProtoGuard",
+      "type": "project",
+      "aliases": [
+        "ProtoGuard"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e87fe329bb27286222f26868",
+          "mention": "ProtoGuard",
+          "source_url": "https://arxiv.org/abs/2612.48936"
+        }
+      ]
+    },
+    {
+      "id": "concept-3414f9adfba67ed5",
+      "name": "Multiparty Session Types",
+      "type": "concept",
+      "aliases": [
+        "Multiparty Session Types",
+        "MPST",
+        "多方会话类型"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e87fe329bb27286222f26868",
+          "mention": "MPST",
+          "source_url": "https://arxiv.org/abs/2612.48936"
+        }
+      ]
+    },
+    {
+      "id": "product-873e891e6a1c1658",
+      "name": "Beam 1.0",
+      "type": "product",
+      "aliases": [
+        "Beam 1.0"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e98bbc6bcaca0a4fa4a8595b",
+          "mention": "Beam 1.0",
+          "source_url": "https://reflection.ai/blog/beam-inference-efficiency"
+        }
+      ]
+    },
+    {
+      "id": "project-c80bd9c790fd1e2b",
+      "name": "FaP",
+      "type": "project",
+      "aliases": [
+        "FaP"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-43bdf34ff0831eb9939a2fe1",
+          "mention": "FaP",
+          "source_url": "https://arxiv.org/abs/2612.49014"
+        }
+      ]
+    },
+    {
+      "id": "project-3fde5c96bc410f62",
+      "name": "InvariKV",
+      "type": "project",
+      "aliases": [
+        "InvariKV"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-b222d3526ec64ed779892850",
+          "mention": "InvariKV",
+          "source_url": "https://arxiv.org/abs/2612.48839"
+        }
+      ]
+    },
+    {
+      "id": "concept-0f3727c085f38150",
+      "name": "Schedule Invariance",
+      "type": "concept",
+      "aliases": [
+        "Schedule Invariance",
+        "调度不变性"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-b222d3526ec64ed779892850",
+          "mention": "调度不变性",
+          "source_url": "https://arxiv.org/abs/2612.48839"
+        }
+      ]
+    },
+    {
+      "id": "tech-28c987a385ad85c3",
+      "name": "Neural I/o",
+      "type": "technology",
+      "aliases": [
+        "Neural I/o"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6792573a9675bbcabbb97805",
+          "mention": "Neural I/o",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "concept-e0370f20ec5cf0cc",
+      "name": "Bring Your Own Power",
+      "type": "concept",
+      "aliases": [
+        "Bring Your Own Power",
+        "BYOP"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-235db6fabbc7e4b729e00de7",
+          "mention": "Bring Your Own Power",
+          "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+        }
+      ]
+    },
+    {
+      "id": "org-0a2adacf4ed16b69",
+      "name": "Federal Communications Commission",
+      "type": "organization",
+      "aliases": [
+        "Federal Communications Commission",
+        "FCC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-682e0dff5289361110fcb557",
+          "mention": "FCC",
+          "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+        }
+      ]
+    },
+    {
+      "id": "concept-4dab7cc0ba203c4e",
+      "name": "Supplemental Coverage From Space",
+      "type": "concept",
+      "aliases": [
+        "Supplemental Coverage From Space",
+        "SCS"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-682e0dff5289361110fcb557",
+          "mention": "SCS",
+          "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -7662,7 +7850,16 @@
         "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb"
       },
       "path": "nodes/e-235db6fabbc7e4b729e00de7.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-e0370f20ec5cf0cc",
+          "name": "Bring Your Own Power",
+          "type": "concept",
+          "matched_aliases": [
+            "Bring Your Own Power"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -9694,6 +9891,22 @@
       "path": "nodes/e-3e7143729d056ff82d59ec47.md",
       "resolved_entities": [
         {
+          "id": "concept-2218d836809755a7",
+          "name": "Compute-State Disaggregation",
+          "type": "concept",
+          "matched_aliases": [
+            "compute-state"
+          ]
+        },
+        {
+          "id": "project-1ad83d97fe6b1142",
+          "name": "GenNova",
+          "type": "project",
+          "matched_aliases": [
+            "GenNova"
+          ]
+        },
+        {
           "id": "tech-kvdn",
           "name": "KV Distribution Network",
           "type": "concept",
@@ -10016,6 +10229,14 @@
       },
       "path": "nodes/e-43bdf34ff0831eb9939a2fe1.md",
       "resolved_entities": [
+        {
+          "id": "project-c80bd9c790fd1e2b",
+          "name": "FaP",
+          "type": "project",
+          "matched_aliases": [
+            "FaP"
+          ]
+        },
         {
           "id": "tech-kv-cache",
           "name": "KV Cache",
@@ -12857,6 +13078,14 @@
       "path": "nodes/e-6792573a9675bbcabbb97805.md",
       "resolved_entities": [
         {
+          "id": "tech-28c987a385ad85c3",
+          "name": "Neural I/o",
+          "type": "technology",
+          "matched_aliases": [
+            "Neural I/o"
+          ]
+        },
+        {
           "id": "tech-microled",
           "name": "microLED",
           "type": "technology",
@@ -12953,7 +13182,24 @@
         "base_sha": "420beb06e33a51b9a52df40c6cc935bc578d5bbb"
       },
       "path": "nodes/e-682e0dff5289361110fcb557.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-4dab7cc0ba203c4e",
+          "name": "Supplemental Coverage From Space",
+          "type": "concept",
+          "matched_aliases": [
+            "SCS"
+          ]
+        },
+        {
+          "id": "org-0a2adacf4ed16b69",
+          "name": "Federal Communications Commission",
+          "type": "organization",
+          "matched_aliases": [
+            "FCC"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -16308,7 +16554,16 @@
         "base_sha": "e16a53c231bffe0fb28ed857b0d680b28c64455d"
       },
       "path": "nodes/e-8ef1c5df8e7e20313cb874c4.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "org-0a2adacf4ed16b69",
+          "name": "Federal Communications Commission",
+          "type": "organization",
+          "matched_aliases": [
+            "FCC"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -19323,6 +19578,22 @@
       "path": "nodes/e-b222d3526ec64ed779892850.md",
       "resolved_entities": [
         {
+          "id": "concept-0f3727c085f38150",
+          "name": "Schedule Invariance",
+          "type": "concept",
+          "matched_aliases": [
+            "调度不变性"
+          ]
+        },
+        {
+          "id": "project-3fde5c96bc410f62",
+          "name": "InvariKV",
+          "type": "project",
+          "matched_aliases": [
+            "InvariKV"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -21242,6 +21513,14 @@
       },
       "path": "nodes/e-cce08ead73a5c8ed2839002b.md",
       "resolved_entities": [
+        {
+          "id": "org-0a2adacf4ed16b69",
+          "name": "Federal Communications Commission",
+          "type": "organization",
+          "matched_aliases": [
+            "FCC"
+          ]
+        },
         {
           "id": "tech-523964194daadaf3",
           "name": "Direct-to-device satellite connectivity",
@@ -24103,7 +24382,25 @@
         "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb"
       },
       "path": "nodes/e-e87fe329bb27286222f26868.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-3414f9adfba67ed5",
+          "name": "Multiparty Session Types",
+          "type": "concept",
+          "matched_aliases": [
+            "多方会话类型",
+            "MPST"
+          ]
+        },
+        {
+          "id": "project-959343b2f5870cb0",
+          "name": "ProtoGuard",
+          "type": "project",
+          "matched_aliases": [
+            "ProtoGuard"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -24318,6 +24615,14 @@
       "path": "nodes/e-e9236de18ed25c5e5b7946b1.md",
       "resolved_entities": [
         {
+          "id": "org-0a2adacf4ed16b69",
+          "name": "Federal Communications Commission",
+          "type": "organization",
+          "matched_aliases": [
+            "FCC"
+          ]
+        },
+        {
           "id": "tech-523964194daadaf3",
           "name": "Direct-to-device satellite connectivity",
           "type": "technology",
@@ -24424,6 +24729,14 @@
       },
       "path": "nodes/e-e98bbc6bcaca0a4fa4a8595b.md",
       "resolved_entities": [
+        {
+          "id": "product-873e891e6a1c1658",
+          "name": "Beam 1.0",
+          "type": "product",
+          "matched_aliases": [
+            "Beam 1.0"
+          ]
+        },
         {
           "id": "project-9c37b3650271bbb4",
           "name": "TensorRT-LLM",
@@ -34256,7 +34569,7 @@
         "legacy_unreviewed": 23,
         "pending": 77,
         "closed": 81,
-        "entity_candidates": 67,
+        "entity_candidates": 52,
         "relation_candidates": 66,
         "trend_candidates": 4
       },
@@ -34696,21 +35009,6 @@
                 "distinct_from": {}
               },
               "state": "entity_review"
-            },
-            {
-              "key": "byop",
-              "mention": "Bring Your Own Power",
-              "verification": "Bring Your Own Power：原文称 BYOP 策略将新建大负荷与新建可调度发电配对。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Bring Your Own Power",
-                "type": "concept",
-                "aliases": [
-                  "Bring Your Own Power",
-                  "BYOP"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
             }
           ],
           "relations": [
@@ -34730,7 +35028,7 @@
               },
               "state": "entity_pending",
               "subject_id": null,
-              "object_id": null
+              "object_id": "concept-e0370f20ec5cf0cc"
             }
           ],
           "trend_candidates": [],
@@ -35100,38 +35398,7 @@
         {
           "id": "e-3e7143729d056ff82d59ec47",
           "state": "pending",
-          "entities": [
-            {
-              "key": "gennova",
-              "mention": "GenNova",
-              "verification": "原文标题与摘要称 GenNova 实现 compute-state 解耦设计。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "GenNova",
-                "type": "project",
-                "aliases": [
-                  "GenNova"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "csd",
-              "mention": "compute-state",
-              "verification": "Compute-State Disaggregation：原文称 CS disaggregation 独立调度计算与状态维护。 原文提及 compute-state。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Compute-State Disaggregation",
-                "type": "concept",
-                "aliases": [
-                  "Compute-State Disaggregation",
-                  "计算状态解耦",
-                  "compute-state"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "gennova",
@@ -35147,9 +35414,9 @@
                 "source_locator": "Section: Abstract",
                 "predicate_reason": "GenNova 是具体实现该机制的软件系统，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-1ad83d97fe6b1142",
+              "object_id": "concept-2218d836809755a7"
             }
           ],
           "trend_candidates": [],
@@ -35212,22 +35479,7 @@
         {
           "id": "e-43bdf34ff0831eb9939a2fe1",
           "state": "pending",
-          "entities": [
-            {
-              "key": "fap",
-              "mention": "FaP",
-              "verification": "原文称 FaP 为免训练 KV Cache 变换编码器。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "FaP",
-                "type": "project",
-                "aliases": [
-                  "FaP"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "fap",
@@ -35243,8 +35495,8 @@
                 "source_locator": "Section: Abstract",
                 "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-c80bd9c790fd1e2b",
               "object_id": "tech-kv-cache"
             }
           ],
@@ -35573,20 +35825,6 @@
           "state": "pending",
           "entities": [
             {
-              "key": "neuralio",
-              "mention": "Neural I/o",
-              "verification": "原文称 Neural I/o 为两家新的 MicroLED 光互联技术。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Neural I/o",
-                "type": "technology",
-                "aliases": [
-                  "Neural I/o"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
               "key": "kopin",
               "mention": "Kopin",
               "verification": "原文称 Kopin 提供 MicroLED 显示与光学技术并与 Fabric.AI 合作。该实体身份与角色已按原文上下文逐项核对无误。",
@@ -35619,7 +35857,7 @@
               },
               "state": "entity_pending",
               "subject_id": null,
-              "object_id": null
+              "object_id": "tech-28c987a385ad85c3"
             }
           ],
           "trend_candidates": [],
@@ -35628,38 +35866,7 @@
         {
           "id": "e-682e0dff5289361110fcb557",
           "state": "pending",
-          "entities": [
-            {
-              "key": "fcc",
-              "mention": "FCC",
-              "verification": "Federal Communications Commission：原文为 FCC 发布的拟议规则文件。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Federal Communications Commission",
-                "type": "organization",
-                "aliases": [
-                  "Federal Communications Commission",
-                  "FCC"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "scs",
-              "mention": "SCS",
-              "verification": "Supplemental Coverage From Space：原文称提案更新 SCS 框架并扩大可用频谱。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Supplemental Coverage From Space",
-                "type": "concept",
-                "aliases": [
-                  "Supplemental Coverage From Space",
-                  "SCS"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "fcc",
@@ -35675,9 +35882,9 @@
                 "source_locator": "Section: SUMMARY",
                 "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-0a2adacf4ed16b69",
+              "object_id": "concept-4dab7cc0ba203c4e"
             }
           ],
           "trend_candidates": [],
@@ -36127,21 +36334,6 @@
           "id": "e-8ef1c5df8e7e20313cb874c4",
           "state": "pending",
           "entities": [
-            {
-              "key": "fcc",
-              "mention": "FCC",
-              "verification": "命令文本首页为 Federal Communications Commission 正式命令 FCC 26-46，FCC 为美国频谱监管机构。",
-              "candidate": {
-                "name": "Federal Communications Commission",
-                "type": "organization",
-                "aliases": [
-                  "FCC",
-                  "美国联邦通信委员会"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
             {
               "key": "ucband",
               "mention": "Upper C-band",
@@ -36668,37 +36860,7 @@
         {
           "id": "e-b222d3526ec64ed779892850",
           "state": "pending",
-          "entities": [
-            {
-              "key": "invarikv",
-              "mention": "InvariKV",
-              "verification": "原文称 InvariKV 协同设计 4-bit 淘汰缓存、多位置内核与调度不变性。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "InvariKV",
-                "type": "project",
-                "aliases": [
-                  "InvariKV"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "schedinv",
-              "mention": "调度不变性",
-              "verification": "Schedule Invariance：原文称调度不变性使缓存状态仅取决于已提交 token。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Schedule Invariance",
-                "type": "concept",
-                "aliases": [
-                  "Schedule Invariance",
-                  "调度不变性"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "invarikv",
@@ -36714,9 +36876,9 @@
                 "source_locator": "Section: Abstract",
                 "predicate_reason": "InvariKV 是实现该机制的软件系统，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-3fde5c96bc410f62",
+              "object_id": "concept-0f3727c085f38150"
             }
           ],
           "trend_candidates": [],
@@ -37021,20 +37183,6 @@
           "id": "e-cce08ead73a5c8ed2839002b",
           "state": "pending",
           "entities": [
-            {
-              "key": "fcc",
-              "mention": "FCC",
-              "verification": "命令由美国联邦通信委员会空间局与无线电信局发布，为监管机构。",
-              "candidate": {
-                "name": "Federal Communications Commission",
-                "type": "organization",
-                "aliases": [
-                  "FCC"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
             {
               "key": "spx",
               "mention": "SpaceX",
@@ -37435,38 +37583,7 @@
         {
           "id": "e-e87fe329bb27286222f26868",
           "state": "pending",
-          "entities": [
-            {
-              "key": "protoguard",
-              "mention": "ProtoGuard",
-              "verification": "原文称 ProtoGuard 将多智能体交互指定为形式化协议并连接静态验证与运行时治理。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "ProtoGuard",
-                "type": "project",
-                "aliases": [
-                  "ProtoGuard"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "mpst",
-              "mention": "MPST",
-              "verification": "Multiparty Session Types：原文称 ProtoGuard 建立在 MPST 之上，后者提供通信安全与进展保证。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Multiparty Session Types",
-                "type": "concept",
-                "aliases": [
-                  "Multiparty Session Types",
-                  "MPST",
-                  "多方会话类型"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "protoguard",
@@ -37482,9 +37599,9 @@
                 "source_locator": "Section: Abstract",
                 "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-959343b2f5870cb0",
+              "object_id": "concept-3414f9adfba67ed5"
             }
           ],
           "trend_candidates": [],
@@ -37502,20 +37619,6 @@
           "id": "e-e9236de18ed25c5e5b7946b1",
           "state": "pending",
           "entities": [
-            {
-              "key": "fcc",
-              "mention": "FCC",
-              "verification": "命令由美国联邦通信委员会空间局等发布，为监管机构。",
-              "candidate": {
-                "name": "Federal Communications Commission",
-                "type": "organization",
-                "aliases": [
-                  "FCC"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
             {
               "key": "amzn",
               "mention": "Amazon",
@@ -37550,22 +37653,7 @@
         {
           "id": "e-e98bbc6bcaca0a4fa4a8595b",
           "state": "pending",
-          "entities": [
-            {
-              "key": "beam",
-              "mention": "Beam 1.0",
-              "verification": "原文称 Beam 1.0 以 BF16 与 FP8/NVFP4 检查点发布并在四引擎运行。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Beam 1.0",
-                "type": "product",
-                "aliases": [
-                  "Beam 1.0"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "beam",
@@ -37581,8 +37669,8 @@
                 "source_locator": "Section: 首段",
                 "predicate_reason": "Beam 1.0 以 DFlash2 为加速手段，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "product-873e891e6a1c1658",
               "object_id": "tech-98c013307c4a5345"
             }
           ],
@@ -37873,20 +37961,16 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
-        "e-235db6fabbc7e4b729e00de7",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
-        "e-682e0dff5289361110fcb557",
         "e-753f1ee74534d379bb6bdd31",
-        "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44",
-        "e-e87fe329bb27286222f26868"
+        "e-c2eabddef42b1a401de8bc44"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -47231,6 +47315,7 @@
         "signals": 5,
         "publishers": 3,
         "organizations": [
+          "org-0a2adacf4ed16b69",
           "org-1a99ed672ed4cbae",
           "org-aacca8bcb37aefa0",
           "org-d78c885f62110165",
@@ -47385,6 +47470,36 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "signals": 5,
+        "publishers": 3,
+        "organizations": [
+          "org-0a2adacf4ed16b69",
+          "org-59564408be4194dd",
+          "org-bb34f29d3f439433"
+        ],
+        "first": "2026-07-22",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          1,
+          4
+        ],
+        "evidence_ids": [
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-682e0dff5289361110fcb557",
+          "e-f99137abcc898b894d4d0e46"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-16e7fcb5f951c374",
         "title": "ML-KEM",
@@ -47439,35 +47554,6 @@
           "e-6da6d9419225b73afb83dc1f",
           "e-w-6g-ran-ericsson-20261221",
           "e-3b766ca0beec4ed8ae84bbac"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "signals": 5,
-        "publishers": 3,
-        "organizations": [
-          "org-59564408be4194dd",
-          "org-bb34f29d3f439433"
-        ],
-        "first": "2026-07-22",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          1,
-          4
-        ],
-        "evidence_ids": [
-          "e-8ef1c5df8e7e20313cb874c4",
-          "e-cce08ead73a5c8ed2839002b",
-          "e-e9236de18ed25c5e5b7946b1",
-          "e-682e0dff5289361110fcb557",
-          "e-f99137abcc898b894d4d0e46"
         ],
         "covered_by": [],
         "state": "待命题化",

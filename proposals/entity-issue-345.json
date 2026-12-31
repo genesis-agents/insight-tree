@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "issue": 345,
+  "base_sha": "c2537fde3d95b67a51ed503075064d431fa7ce24",
+  "agent": "star-digest",
+  "accepted_count": 12,
+  "results": [
+    {
+      "record": 0,
+      "name": "GenNova",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-1ad83d97fe6b1142",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Compute-State Disaggregation",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-2218d836809755a7",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "ProtoGuard",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-959343b2f5870cb0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Multiparty Session Types",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-3414f9adfba67ed5",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Beam 1.0",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-873e891e6a1c1658",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "FaP",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-c80bd9c790fd1e2b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "InvariKV",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-3fde5c96bc410f62",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "Schedule Invariance",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-0f3727c085f38150",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "Neural I/o",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-28c987a385ad85c3",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 9,
+      "name": "Kopin",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7f1372afe1651394",
+        "org-96eebba49dbbf422"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 10,
+      "name": "NRG Energy",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7e26d134fd1ac467"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 11,
+      "name": "Bring Your Own Power",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-e0370f20ec5cf0cc",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 12,
+      "name": "Federal Communications Commission",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-0a2adacf4ed16b69",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 13,
+      "name": "Supplemental Coverage From Space",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-4dab7cc0ba203c4e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "GenNova",
+        "type": "project",
+        "aliases": [
+          "GenNova"
+        ],
+        "supports": [
+          {
+            "node_id": "e-3e7143729d056ff82d59ec47",
+            "mention": "GenNova",
+            "source_url": "https://arxiv.org/abs/2612.47964"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 GenNova 实现 compute-state 解耦，在昇腾上独立调度计算与会话状态维护。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Compute-State Disaggregation",
+        "type": "concept",
+        "aliases": [
+          "Compute-State Disaggregation",
+          "计算状态解耦",
+          "compute-state"
+        ],
+        "supports": [
+          {
+            "node_id": "e-3e7143729d056ff82d59ec47",
+            "mention": "compute-state",
+            "source_url": "https://arxiv.org/abs/2612.47964"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 compute-state 解耦独立调度计算与状态维护，每批次等待自身状态。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ProtoGuard",
+        "type": "project",
+        "aliases": [
+          "ProtoGuard"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e87fe329bb27286222f26868",
+            "mention": "ProtoGuard",
+            "source_url": "https://arxiv.org/abs/2612.48936"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 ProtoGuard 将多智能体交互指定为形式化协议并连接静态验证与运行时治理。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Multiparty Session Types",
+        "type": "concept",
+        "aliases": [
+          "Multiparty Session Types",
+          "MPST",
+          "多方会话类型"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e87fe329bb27286222f26868",
+            "mention": "MPST",
+            "source_url": "https://arxiv.org/abs/2612.48936"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 ProtoGuard 建立在 MPST（Multiparty Session Types）之上，后者提供通信安全与进展保证。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Beam 1.0",
+        "type": "product",
+        "aliases": [
+          "Beam 1.0"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e98bbc6bcaca0a4fa4a8595b",
+            "mention": "Beam 1.0",
+            "source_url": "https://reflection.ai/blog/beam-inference-efficiency"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "Reflection 官方博客称 Beam 1.0 以 BF16 与 FP8/NVFP4 检查点发布并在四引擎运行。",
+        "distinct_from": {
+          "product-dccc0118304b5ff0": "Eaton Beam Rubin DSX 是数据中心供电冷却参考方案，Beam 1.0 是 Reflection 的语言模型，二者无关。"
+        }
+      },
+      {
+        "name": "FaP",
+        "type": "project",
+        "aliases": [
+          "FaP"
+        ],
+        "supports": [
+          {
+            "node_id": "e-43bdf34ff0831eb9939a2fe1",
+            "mention": "FaP",
+            "source_url": "https://arxiv.org/abs/2612.49014"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 FaP 为免训练 KV Cache 变换编码器，3 bit 驻留缓存为 FP16 的 0.19 倍。",
+        "distinct_from": {}
+      },
+      {
+        "name": "InvariKV",
+        "type": "project",
+        "aliases": [
+          "InvariKV"
+        ],
+        "supports": [
+          {
+            "node_id": "e-b222d3526ec64ed779892850",
+            "mention": "InvariKV",
+            "source_url": "https://arxiv.org/abs/2612.48839"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称 InvariKV 协同设计 4-bit 淘汰缓存、多位置内核与调度不变性。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Schedule Invariance",
+        "type": "concept",
+        "aliases": [
+          "Schedule Invariance",
+          "调度不变性"
+        ],
+        "supports": [
+          {
+            "node_id": "e-b222d3526ec64ed779892850",
+            "mention": "调度不变性",
+            "source_url": "https://arxiv.org/abs/2612.48839"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 原文称调度不变性（Schedule Invariance）使缓存状态仅取决于已提交 token。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Neural I/o",
+        "type": "technology",
+        "aliases": [
+          "Neural I/o"
+        ],
+        "supports": [
+          {
+            "node_id": "e-6792573a9675bbcabbb97805",
+            "mention": "Neural I/o",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "新闻稿称 Neural I/o 为 Kopin 与 Fabric.AI 新的 MicroLED 光互联技术，将在 CES 2027 首展。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Kopin",
+        "type": "organization",
+        "aliases": [
+          "Kopin",
+          "Kopin Corporation"
+        ],
+        "supports": [
+          {
+            "node_id": "e-6792573a9675bbcabbb97805",
+            "mention": "Kopin",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "新闻稿称 Kopin 提供 MicroLED 显示与光学技术并与 Fabric.AI 合作开发 Neural I/o。",
+        "distinct_from": {}
+      },
+      {
+        "name": "NRG Energy",
+        "type": "organization",
+        "aliases": [
+          "NRG Energy",
+          "NRG"
+        ],
+        "supports": [
+          {
+            "node_id": "e-235db6fabbc7e4b729e00de7",
+            "mention": "NRG",
+            "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "NRG 官方新闻稿称 NRG Energy 签署约 1 GW 数据中心负荷 PPA 并将开发运营共址燃气电厂。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Bring Your Own Power",
+        "type": "concept",
+        "aliases": [
+          "Bring Your Own Power",
+          "BYOP"
+        ],
+        "supports": [
+          {
+            "node_id": "e-235db6fabbc7e4b729e00de7",
+            "mention": "Bring Your Own Power",
+            "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "NRG 官方新闻稿称 Bring Your Own Power 策略将新建大负荷与新建可调度发电配对。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Federal Communications Commission",
+        "type": "organization",
+        "aliases": [
+          "Federal Communications Commission",
+          "FCC"
+        ],
+        "supports": [
+          {
+            "node_id": "e-682e0dff5289361110fcb557",
+            "mention": "FCC",
+            "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "联邦公报原文为 FCC（Federal Communications Commission）发布的卫星直连拟议规则。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Supplemental Coverage From Space",
+        "type": "concept",
+        "aliases": [
+          "Supplemental Coverage From Space",
+          "SCS"
+        ],
+        "supports": [
+          {
+            "node_id": "e-682e0dff5289361110fcb557",
+            "mention": "SCS",
+            "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "联邦公报原文称提案更新 SCS（Supplemental Coverage From Space）框架并扩大可用频谱。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
