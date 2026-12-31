@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-md",
+    "branch": "maint/discovery-market-depth",
+    "base_sha": "c78eba5884e47a3b62833075d00ff8209368ad69",
+    "acquired_at": "2026-12-31T14:57:02.313253+00:00"
+  },
   "last_release": {
     "owner": "claude-trend-bind-a",
     "branch": "trends/bindings-2026-12-31-a",
