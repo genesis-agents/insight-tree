@@ -2,85 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52870766920-1",
-    "slot": "16:00",
-    "started_at": "2026-12-31T00:29:38.247078Z",
-    "selected": [
-      "chipsandcheese.com",
-      "cablelabs.com",
-      "hai.stanford.edu",
-      "cloud.google.com",
-      "celestica.com",
-      "hotchips.org",
-      "cohere.com",
-      "ciena.com",
-      "hpca-conf.org",
-      "computeexpresslink.org",
-      "cisco.com",
-      "illinois.edu",
-      "coreweave.com",
-      "cogentco.com",
-      "inrs.ca",
-      "crusoe.ai",
-      "coherent.com",
-      "intel.com",
-      "cummins.com",
-      "colt.net",
-      "isscc.org",
-      "d-matrix.ai",
-      "connect.geant.org",
-      "llm-d.ai",
-      "databricks.com",
-      "consoleconnect.com",
-      "mcgill.ca",
-      "deepspeed.ai",
-      "corning.com",
-      "microarch.org",
-      "delloro.com",
-      "credosemi.com",
-      "microsoft.com",
-      "deltaww.com",
-      "crowncastle.com",
-      "mit.edu",
-      "digitalocean.com",
-      "cyrusone.com",
-      "northeastern.edu",
-      "eaton.com",
-      "dell.com",
-      "nrc.canada.ca",
-      "eia.gov",
-      "dish.com",
-      "nsf.gov",
-      "energy.gov",
-      "echostar.com",
-      "nvidia.com",
-      "epoch.ai",
-      "ericsson.com",
-      "opencompute.org",
-      "epri.com",
-      "ethernetalliance.org",
-      "optica.org",
-      "ercot.com",
-      "everstream.net",
-      "princeton.edu",
-      "etched.com",
-      "exfo.com",
-      "sec.gov",
-      "fireworks.ai",
-      "fcc.gov",
-      "sigcomm.org",
-      "flexential.com",
-      "fiberlight.com",
-      "sigops.org",
-      "gcore.com",
-      "firstnet.gov",
-      "stanford.edu"
-    ],
-    "requests": 119,
-    "cap": 171,
-    "cursor": "fiberlight.com"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-30",
     "targets": [
@@ -1046,6 +968,29 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "sigops.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "gcore.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "firstnet.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1448,7 +1393,20 @@
       "attempted": 57,
       "candidates": 346,
       "queue_path": "candidates/2026-12-30/1300-daily.json"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "16:00",
+      "owner": "gh-52870766920-1",
+      "started_at": "2026-12-31T00:29:38.247078Z",
+      "ended_at": "2026-12-31T00:40:48.041374Z",
+      "outcome": "completed",
+      "requests": 127,
+      "target": 69,
+      "attempted": 69,
+      "candidates": 494,
+      "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:40:06.316475Z"
+  "updated_at": "2026-12-31T00:40:48.041402Z"
 }

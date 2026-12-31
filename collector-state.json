@@ -2,85 +2,7 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": {
-    "owner": "gh-52870766920-1",
-    "slot": "16:00",
-    "started_at": "2026-12-31T00:29:38.247078Z",
-    "selected": [
-      "chipsandcheese.com",
-      "cablelabs.com",
-      "hai.stanford.edu",
-      "cloud.google.com",
-      "celestica.com",
-      "hotchips.org",
-      "cohere.com",
-      "ciena.com",
-      "hpca-conf.org",
-      "computeexpresslink.org",
-      "cisco.com",
-      "illinois.edu",
-      "coreweave.com",
-      "cogentco.com",
-      "inrs.ca",
-      "crusoe.ai",
-      "coherent.com",
-      "intel.com",
-      "cummins.com",
-      "colt.net",
-      "isscc.org",
-      "d-matrix.ai",
-      "connect.geant.org",
-      "llm-d.ai",
-      "databricks.com",
-      "consoleconnect.com",
-      "mcgill.ca",
-      "deepspeed.ai",
-      "corning.com",
-      "microarch.org",
-      "delloro.com",
-      "credosemi.com",
-      "microsoft.com",
-      "deltaww.com",
-      "crowncastle.com",
-      "mit.edu",
-      "digitalocean.com",
-      "cyrusone.com",
-      "northeastern.edu",
-      "eaton.com",
-      "dell.com",
-      "nrc.canada.ca",
-      "eia.gov",
-      "dish.com",
-      "nsf.gov",
-      "energy.gov",
-      "echostar.com",
-      "nvidia.com",
-      "epoch.ai",
-      "ericsson.com",
-      "opencompute.org",
-      "epri.com",
-      "ethernetalliance.org",
-      "optica.org",
-      "ercot.com",
-      "everstream.net",
-      "princeton.edu",
-      "etched.com",
-      "exfo.com",
-      "sec.gov",
-      "fireworks.ai",
-      "fcc.gov",
-      "sigcomm.org",
-      "flexential.com",
-      "fiberlight.com",
-      "sigops.org",
-      "gcore.com",
-      "firstnet.gov",
-      "stanford.edu"
-    ],
-    "requests": 119,
-    "cap": 171,
-    "cursor": "fiberlight.com"
-  },
+  "lease": null,
   "day": {
     "date": "2026-12-30",
     "targets": [
@@ -1046,6 +968,29 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "sigops.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "gcore.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "firstnet.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -5661,9 +5606,9 @@
       "route_url": "https://firstnet.gov/",
       "preferred_url": "https://firstnet.gov/",
       "route_kind": "page",
-      "digest": "eac81a12efebcb699de338d8b769fa87e058bf297f11ba0a25742a00158e6465",
-      "etag": "\"1797948079\"",
-      "modified": "Tue, 22 Dec 2026 14:01:19 GMT",
+      "digest": "bd63c79e6c104a30740d189d7ba0c07e62205e7cf7291966f6768b92dd45df82",
+      "etag": "\"1798608080\"",
+      "modified": "Wed, 30 Dec 2026 05:21:20 GMT",
       "seen": [
         "32f0132c9a13de5042f1cc437c6261befcb93d3e52a6387dba5a36343248a839",
         "adc5fd4b009cd5b5b7c7c6f0cfcd3b41555c9dfeaa0018bd1f15cea432fd9520",
@@ -5745,7 +5690,8 @@
         "0aaf5a1e35ecbe4a9db8588e9a88b9dfad99cf46742d1679dc3ea096adc41f3a",
         "6f7a5a3d952a50f4a2226a52439abd49d2851cdf7681231b5a43d7a3db182861",
         "7b09b3e83fea8e0cc32e532578772a79c6101821134f833d67c75bc83ab06182"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "flexential.com": {
       "last_attempt_day": "2026-12-30"
@@ -5794,8 +5740,8 @@
       "route_url": "https://gcore.com/",
       "preferred_url": "https://gcore.com/",
       "route_kind": "page",
-      "digest": "bb39b1b63ebb355527ae111b1a5b3bbe2af700da9ebd610315f3a2aa144317d8",
-      "etag": "\"gZPSvtC5lg2jiEPv0Y_DOeuOivPhGJnUgtod3cBJtGg\"",
+      "digest": "d50c0242f321a1afd4a695a1b1a367d8e313ee5b3d62022cdc4fa927fab09b97",
+      "etag": "\"0p_Vn-yOFxHpLPd4cAoU2fOaNn0VPebj8_YbPVTcHjI\"",
       "modified": null,
       "seen": [
         "de1cb9180e3119005633714a153ffcb8a700b4e2dd375866e459834989fc9f73",
@@ -5869,7 +5815,8 @@
         "0d6beeea0de8e3b64e28529fd988d665721458150e1fc6bf8167d21fb12d1b7b",
         "f2050e87aa4c68822f7b1c22602595bd3c2d6d4aa30181b8df5a2a6950ffab04",
         "a15ac6e2540aa740e8c8f7e3390bf9823a53da0da11a7ef92072cabbf4e4dd5f"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "gevernova.com": {
       "route_url": "https://www.gevernova.com/",
@@ -10025,6 +9972,44 @@
     },
     "sigcomm.org": {
       "last_attempt_day": "2026-12-30"
+    },
+    "sigops.org": {
+      "last_attempt_day": "2026-12-30"
+    },
+    "stanford.edu": {
+      "route_url": "https://www.stanford.edu/",
+      "preferred_url": "https://www.stanford.edu/",
+      "route_kind": "page",
+      "digest": "936ba1770b143ac078cf60db26067ceaaca10158b39f557a80ab862fffb5141f",
+      "etag": "\"13genyjfx6tgseb\"",
+      "modified": null,
+      "seen": [
+        "79f7594b221980c868fabe2743d68c55b93b23e1812e7f1a6e8d38a0d08587d1",
+        "4da9b7789ae9e6ad52c42755fba40a6668b1175ac6dce6a4f61a006df605d18f",
+        "ab990eb49889235129468cf0c55b04a1459d505b0e8d7972928266d0e47d9d1c",
+        "4008dcdccd9aeae0c482cc9959fea123746bd4328cf0f12655402e8714dade77",
+        "43648d03cb2f545543c2ac52499b36e1a581abaafdefb99121558db5c6f78c9c",
+        "530f7b9998fadb2b52977d8feee092d63d15ab581d44029c8909a702d895d97f",
+        "d657ef3ffdb01ae979efcc5740d08fed210f6f73c5982c79277b4e831501cb7d",
+        "3a7fc489936ffebbd8950984352e875048ec7fb1c6156a68adeffa5312cbebc6",
+        "53f26ff8468c7562fe2176df7b1b6a41cc3c90345b88db9628a4c53715e5b8eb",
+        "632623353c7ba77741d33b28653cfbb176b31d54dff774f0fe1e773c8ff3efb2",
+        "687dd4e932368af8d25d6ff3d0d3f09d4a0101ea55ecba5ec622661991c1dcf9",
+        "b6268b913ad2e1488c00c0cdf363fc07342db3baea44707b751ffc28a4ab7b6a",
+        "13bae2b49d425160214edd2072407ef3f8afc44d9ac5110ea0e623fbda524277",
+        "2cb709b0e37919962efe11fd73affcdea2972dc77f1075a3fad02949e4425b0d",
+        "bb176e60c3510d1611bee774640ea61fb52f44a62af0bddf32ed8227a9e9673f",
+        "da0ccc954384457f21309b9db030bca04750a90f18081d5af8cd5238ff059bad",
+        "9160f5219d13010a8ab040aaeb8aeb7662c9bc4bbe9e514d3adce97d2624f966",
+        "812c730882dae43dc8ec3f515cde567b37ce46e9ae0d2244b10dbc189e778e6f",
+        "c7a89e43389312048564cd241acb4111185d23fccdd4eb9b8d57a214fa008388",
+        "c3f98113bdde4d9cfa96b475db9a339a21b967d5eb859b5a9c14114ef0cbc7b4",
+        "2041630c9f760ca38a2fc98a2b5567f866d5fb4e3b50aefb427bf49520cbcdd5",
+        "5843ce1794484df42a1ce84eb05936859532483df1f3220f1c18ceb04b8fd565",
+        "1d27ec1223145f53104a4187f7f1f75b89be82451a6953681276dceeee54a3b2",
+        "ce6e72749faa5fecc97485aac2a4014c11a5cbf4dea168fd13e67cb466e760d9"
+      ],
+      "last_attempt_day": "2026-12-30"
     }
   },
   "rounds": [
@@ -10157,7 +10142,20 @@
       "attempted": 57,
       "candidates": 346,
       "queue_path": "candidates/2026-12-30/1300-daily.json"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "16:00",
+      "owner": "gh-52870766920-1",
+      "started_at": "2026-12-31T00:29:38.247078Z",
+      "ended_at": "2026-12-31T00:40:48.041374Z",
+      "outcome": "completed",
+      "requests": 127,
+      "target": 69,
+      "attempted": 69,
+      "candidates": 494,
+      "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:40:06.316475Z"
+  "updated_at": "2026-12-31T00:40:48.041402Z"
 }
