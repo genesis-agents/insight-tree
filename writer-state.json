@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-sf",
+    "branch": "maint/synthesis-freshest-first",
+    "base_sha": "9102abb392c1280f7a63f2e41eeff286a8a56919",
+    "acquired_at": "2026-12-31T15:09:45.594011+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-md",
     "branch": "maint/discovery-market-depth",
