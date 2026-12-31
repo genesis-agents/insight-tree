@@ -48448,76 +48448,6 @@
         "last_outcome": "无新数值"
       },
       {
-        "id": "accelerator-scaleout-bandwidth",
-        "name": "每加速器 scale-out 网络带宽",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-12-21",
-        "age_days": 9,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
-        "watch": [
-          {
-            "name": "AWS EFA",
-            "url": "https://aws.amazon.com/hpc/efa/"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog/"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "optical-link-capacity",
-        "name": "单条长途/DCI 光链路容量",
-        "state": "单时点",
-        "cadence": "事件",
-        "last": "2026-12-21",
-        "age_days": 9,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
-        "watch": [
-          {
-            "name": "Nokia 新闻",
-            "url": "https://www.nokia.com/newsroom/"
-          },
-          {
-            "name": "Ciena 新闻",
-            "url": "https://www.ciena.com/about/newsroom"
-          }
-        ],
-        "last_checked": null,
-        "last_outcome": null
-      },
-      {
-        "id": "accelerator-hbm-bandwidth",
-        "name": "单加速器 HBM 带宽",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 43,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格表中的 memory bandwidth TB/s。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": "2026-12-26",
-        "last_outcome": "找到数值"
-      },
-      {
         "id": "accelerator-hbm-capacity",
         "name": "单加速器 HBM 容量",
         "state": "单时点",
@@ -48766,39 +48696,79 @@
         ],
         "last_checked": "2026-12-29",
         "last_outcome": "无新数值"
+      },
+      {
+        "id": "accelerator-hbm-bandwidth",
+        "name": "单加速器 HBM 带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 43,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表中的 memory bandwidth TB/s。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-30",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "accelerator-scaleout-bandwidth",
+        "name": "每加速器 scale-out 网络带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-12-21",
+        "age_days": 9,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
+        "watch": [
+          {
+            "name": "AWS EFA",
+            "url": "https://aws.amazon.com/hpc/efa/"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog/"
+          }
+        ],
+        "last_checked": "2026-12-30",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "optical-link-capacity",
+        "name": "单条长途/DCI 光链路容量",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-21",
+        "age_days": 9,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
+        "watch": [
+          {
+            "name": "Nokia 新闻",
+            "url": "https://www.nokia.com/newsroom/"
+          },
+          {
+            "name": "Ciena 新闻",
+            "url": "https://www.ciena.com/about/newsroom"
+          }
+        ],
+        "last_checked": "2026-12-30",
+        "last_outcome": "无新数值"
       }
     ],
     "expectation_queue": [
-      {
-        "id": "gap:baseline-2026-12-23:clues:0",
-        "kind": "期望定位缺口",
-        "title": "5G SRS 通感实验的瓶颈之一可能是 RF 链相位校准",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-28",
-        "last_outcome": "找到事实"
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:1",
-        "kind": "期望定位缺口",
-        "title": "通信 AI Scientist：自主搜索与真实实验闭环",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-28",
-        "last_outcome": "找到事实"
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:2",
-        "kind": "期望定位缺口",
-        "title": "AI 基础设施光电算网协同：从接口规格到系统生命周期",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-28",
-        "last_outcome": "找到事实"
-      },
       {
         "id": "gap:monthly-2026-11-30:clues:0",
         "kind": "期望定位缺口",
@@ -48887,6 +48857,36 @@
         "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
         "look_for": "成立：期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。 推翻：期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
         "last_checked": "2026-12-29",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:clues:0",
+        "kind": "期望定位缺口",
+        "title": "5G SRS 通感实验的瓶颈之一可能是 RF 链相位校准",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-30",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:1",
+        "kind": "期望定位缺口",
+        "title": "通信 AI Scientist：自主搜索与真实实验闭环",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-30",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:2",
+        "kind": "期望定位缺口",
+        "title": "AI 基础设施光电算网协同：从接口规格到系统生命周期",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-30",
         "last_outcome": "无新事实"
       },
       {
