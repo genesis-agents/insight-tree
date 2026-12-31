@@ -406,6 +406,8 @@ def build(root, rows):
         reviews.setdefault(r['candidate'],[]).append({'path':path,'reviewed_ids':reviewed,**r})
     dated = [date.fromisoformat(n['event_date']) for n in rows if verified(n)]
     asof = max(dated) if dated else date(1970, 1, 1)
+    from proposition_binding import collect as collect_bindings
+    stances, binding_queue = collect_bindings(root, rows, ents, asof)
     props = []
     for n in rows:
         if not n.get('proposition'):
@@ -419,10 +421,17 @@ def build(root, rows):
             candidate=candidates_by_path[review['candidate']]
             validate_adoption(n,candidate,review,by)
             evs=sorted({x['id']:x for x in evs+[by[i] for i in review['reviewed_ids']]}.values(),key=lambda x:x['event_date'])
+        st = stances.get(n['id'], {'支持': [], '反证': [], '无关': []})
+        # Support reviewed against the proposition counts like a child leaf; counter-evidence is kept apart.
+        counter_ids = {x['evidence_id'] for x in st['反证']}
+        evs = sorted({x['id']: x for x in evs + [by[x['evidence_id']] for x in st['支持']] if x['id'] not in counter_ids}.values(), key=lambda x: x['event_date'])
+        counter = sorted(st['反证'], key=lambda x: x['event_date'])
         left = (date.fromisoformat(p['horizon']) - asof).days
         props.append({'id': n['id'], 'title': n['title'], 'parent': n['parent'], **p,
                       'evidence_ids': [x['id'] for x in evs], 'publishers': len({host(x['source_url']) for x in evs}),
-                      'last_signal': evs[-1]['event_date'] if evs else None, 'quarters': quarters(evs, asof),
+                      'last_signal': max([x['event_date'] for x in evs] + [x['event_date'] for x in counter], default=None), 'quarters': quarters(evs, asof),
+                      'counter_evidence': counter, 'support_reviews': sorted(st['支持'], key=lambda x: x['event_date']),
+                      'not_relevant': len(st['无关']), 'pending_bindings': sum(q['id'] == n['id'] for q in binding_queue),
                       'days_to_horizon': left, 'verdict': n.get('verdict'),
                       'state': '已结案' if n.get('verdict') else ('已到期待结案' if left < 0 else ('临近期限' if left <= 90 else '追踪中'))})
     # Existing candidate files are historical, not a pending approval queue.
@@ -466,6 +475,7 @@ def build(root, rows):
             'indicators': (view := indicator_view(indicators, obs)),
             'indicator_queue': indicator_queue(view, asof, indicator_checks(root)),
             'expectation_queue': expectation_queue(root, by, props, asof, expectation_checks(root)),
+            'binding_queue': binding_queue,
             'rules': {'cluster_days': CLUSTER_DAYS, 'recent_days': RECENT_DAYS, 'min_signals': MIN_SIGNALS}}
 
 
@@ -482,7 +492,7 @@ def append_guard(root):
             old = json.loads(git('show', base + ':' + path)); new = json.loads((root / path).read_text(encoding='utf-8'))
             require('headline' not in old and {k: v for k, v in new.items() if k != 'headline'} == old, 'candidate files are append-only (only adding a headline is allowed): ' + path)
             continue
-        if path.startswith(('trends/candidates/', 'trends/reviews/', 'trends/dispositions/', 'metrics/observations/')):
+        if path.startswith(('trends/candidates/', 'trends/reviews/', 'trends/dispositions/', 'trends/bindings/', 'metrics/observations/')):
             require(st == 'A', 'append-only file changed: ' + path)
         if path == 'metrics/indicators.json' and st == 'M':
             old = {i['id']: i for i in json.loads(git('show', base + ':' + path))['indicators']}

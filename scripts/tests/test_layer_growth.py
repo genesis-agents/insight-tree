@@ -58,7 +58,26 @@ class FourLayer(unittest.TestCase):
   with self.assertRaises(ValueError):close_layer(s,again,{'status':'partial','source_checks':[check],'reason':'Duplicate source'},'2026-12-31T12:00:00Z')
   r=copy.deepcopy(R);n=copy.deepcopy(r['nodes'][3]);n.update(id='e-new',event_key='new',source_url='https://new.example.org/')
   r['nodes'].append(n);r['trends']['clusters'][0]['evidence_ids'].append(n['id'])
-  self.assertFalse(next(x for x in tasks(r,'b'*40,s,'trend') if x['key']==u['key'])['source_checks'])
+  # A new leaf joining the group keeps the per-leaf source checks; only the newcomer is pending.
+  grown=next(x for x in tasks(r,'b'*40,s,'trend') if x['key']==u['key'])
+  self.assertEqual(grown['source_checks'],[check]);self.assertIn('e-new',grown['remaining_evidence_ids']);self.assertNotIn(i,grown['remaining_evidence_ids'])
+ def test_recently_verified_leaves_need_no_second_read(self):
+  r=copy.deepcopy(R);s=initial('2026-12-24');u=tasks(r,BASE,s,'trend')[0]
+  for n in r['nodes']:
+   if n['id'] in u['evidence_ids']:n['checked_date']='2026-12-20'
+  r['trends']['as_of']='2026-12-31'
+  x=next(t for t in tasks(r,BASE,s,'trend') if t['key']==u['key'])
+  self.assertEqual(x['remaining_evidence_ids'],[]);self.assertEqual(x['fresh_evidence_ids'],u['evidence_ids'])
+  r['trends']['as_of']='2027-12-31'
+  self.assertEqual(next(t for t in tasks(r,BASE,s,'trend') if t['key']==u['key'])['remaining_evidence_ids'],u['evidence_ids'])
+ def test_binding_queue_is_first_trend_work_and_publishes_bindings(self):
+  r=copy.deepcopy(R);s=initial('2026-12-24');i=tasks(R,BASE,s,'trend')[0]['evidence_ids'][0]
+  pid=r['trends']['clusters'][0]['id'];theme_node=next(n for n in r['nodes'] if n['id']==i)['parent']
+  r['trends']['binding_queue']=[{'evidence_id':i,'id':theme_node,'event_date':'2026-12-01','title':'t'}]
+  u=tasks(r,BASE,s,'trend')[0]
+  self.assertEqual(u['subject'],'bind|'+theme_node);self.assertNotIn('source_urls',u)
+  with self.assertRaises(ValueError):close_layer(copy.deepcopy(s),u,{'status':'published','reviewed_ids':u['evidence_ids'],'reason':'Bound to proposition','path':'trends/candidates/x.json','merge_commit':'c'*40},'2026-12-31T12:00:00Z')
+  close_layer(s,u,{'status':'published','reviewed_ids':u['evidence_ids'],'reason':'Bound to proposition','path':'trends/bindings/2026-12-31-x.json','merge_commit':'c'*40},'2026-12-31T12:00:00Z')
  def test_joint_group_no_signal_loss_and_scope_split(self):
   from signal_review import groups,validate_analysis,member_current,exact_group
   r=copy.deepcopy(R);cs=r['trends']['clusters'];cs.append({'id':'pqc','kind':'entity','state':'待命题化','evidence_ids':cs[0]['evidence_ids'][:]})

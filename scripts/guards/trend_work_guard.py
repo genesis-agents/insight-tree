@@ -74,7 +74,7 @@ def main():
     g=lambda *a:subprocess.check_output(['git','-C',str(root),*a],text=True).strip()
     base=g('rev-parse','refs/remotes/origin/main')
     changes=[l.split('\t') for l in g('diff','--no-renames','--name-status',base+'...HEAD').splitlines()]
-    added=[p for st,p in changes if p.startswith(('trends/candidates/','trends/reviews/','trends/dispositions/'))]
+    added=[p for st,p in changes if p.startswith(('trends/candidates/','trends/reviews/','trends/dispositions/','trends/bindings/'))]
     from rebuild import read_node
     new_trends=[]
     for st,p in changes:
@@ -100,6 +100,16 @@ def main():
     require(len(added)<=3 and all(st=='A' and p in added or st=='M' and p in ('registry.json','TREE.md','tree.html') for st,p in changes),'trend work must be pure additive, at most three review/candidate files')
     require(len({p.split('/')[1] for p in added})==1,'separate candidate, review and disposition PR')
     reg=json.loads(g('show',base+':registry.json'));by={n['id']:n for n in reg['nodes']}
+    if added[0].startswith('trends/bindings/'):
+        # Proposition bindings answer the exact pending queue of the latest main, nothing else.
+        require(len(added)==1,'one binding file per PR')
+        x=json.loads((root/added[0]).read_text(encoding='utf-8'))
+        require(x.get('base_sha')==base,'binding must use latest main')
+        pending={(q['evidence_id'],q['id']) for q in reg['trends'].get('binding_queue',[])}
+        items=[(i.get('evidence_id'),i.get('id')) for i in x.get('items',[])]
+        require(items and len(set(items))==len(items) and set(items)<=pending,'binding items must be pending (evidence, proposition) pairs of latest main')
+        print('Proposition binding guard:',len(items),'pending pairs answered, exact base',base)
+        return
     existing={c['path']:c for c in reg['trends']['candidates']}
     claims={normalize(c['proposition']['claim']) for c in existing.values()}|{normalize(p['claim']) for p in reg['trends']['propositions']}
     for path in added:

@@ -10,7 +10,7 @@ from dedup import audit, canonical_source, compare, normalize, normurl, resolve,
 
 ROOT = Path(__file__).resolve().parents[2]
 REQUIRED = {'title','parent','event_key','source_url','source_type','event_date','checked_date','summary','facts','boundaries','verification'}
-OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review','insight','research','ontology_review'}
+OPTIONAL = {'source_key','tags','related','entities','visual','metrics','semantic_review','insight','research','ontology_review','proposition_review'}
 ID = re.compile(r'[a-z0-9][a-z0-9_-]{0,127}\Z')
 
 def string(value, name, maxlen=4000, allow_empty=False):
@@ -88,8 +88,20 @@ def candidate(record, nodes):
     review=record.get('semantic_review',{})
     if not isinstance(review,dict) or set(review)-{'matched_ids','rationale'}:raise ValueError('invalid semantic_review')
     if 'ontology_review' in record:n['ontology_review']=record['ontology_review']
+    if 'proposition_review' in record:n['proposition_review']=record['proposition_review']
     n['semantic_review']={'matched_ids':ids(review.get('matched_ids',[]),'semantic_review.matched_ids'),'rationale':string(review.get('rationale',''),'semantic_review.rationale',2000,True)}
     return n
+
+def proposition_issue(n,by,scopes,entity_ids,relevant,check):
+    """Every approved proposition this leaf bears on needs an explicit stance (支持/反证/无关)."""
+    need=relevant(n,by,scopes,entity_ids)
+    try:got=check(n.get('proposition_review',[]),set(scopes),'proposition_review')
+    except ValueError as e:return str(e)
+    missing=[p for p in need if p not in got]
+    if missing:return 'compare with approved propositions (stance 支持/反证/无关 + rationale): '+','.join(missing)
+    n['proposition_review']=sorted(got.values(),key=lambda x:x['id'])
+    if not n['proposition_review']:n.pop('proposition_review',None)
+    return None
 
 def process(payload,rows,entities):
     if not isinstance(payload,dict) or set(payload)!={'version','agent','records'} or payload['version']!=1:raise ValueError('expected version=1, agent, records')
@@ -99,6 +111,8 @@ def process(payload,rows,entities):
     if audit(rows,entities):raise ValueError('current registry has hard duplicates')
     by={n['id']:n for n in rows}
     seen=list(rows);accepted=[];results=[]
+    from proposition_binding import scope as prop_scope, relevant as prop_relevant, check_review as prop_check
+    scopes=prop_scope(rows,entities)
     for i,record in enumerate(records):
         try:n=candidate(record,by)
         except (ValueError,TypeError,KeyError) as e:
@@ -135,6 +149,8 @@ def process(payload,rows,entities):
                 entry.update(decision='held_semantic',reason='semantic neighbors need Agent review, matched IDs and distinct-event rationale')
             elif error or inferred-declared or not n['insight'] or not n['research']:
                 entry.update(decision='held_ontology',reason=error or ('declare all resolved canonical IDs: '+','.join(sorted(inferred-declared)) if inferred-declared else 'insight and research are required'))
+            elif (prop_issue:=proposition_issue(n,by,scopes,inferred,prop_relevant,prop_check)):
+                entry.update(decision='held_proposition',reason=prop_issue,propositions=prop_relevant(n,by,scopes,inferred))
             else:
                 entry['ontology_review']={'entities':len(manifest['entities']),'new_entity_candidates':sum('candidate' in e for e in manifest['entities']),'relations':len(manifest['relations']),'trend_candidates':len(manifest['trend_candidates'])}
                 n['entities']=sorted(set(entry['resolved_entities']))

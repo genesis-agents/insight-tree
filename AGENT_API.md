@@ -25,7 +25,7 @@ gh issue create --repo genesis-agents/insight-tree \
 
 version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 title、parent、event_key、source_url、source_type、event_date、checked_date、summary、facts、boundaries、verification。来源需公开原始 HTTPS URL，实际发布日期与核实日期均使用 YYYY-MM-DD，不知道日期的候选先人工核实。event_key 用实际主体/事件/版本/日期的稳定 ASCII 标识，而不是报道标题。parent 从当前 registry.json 选择已有趋势/分支/领域/问题。可选 tags、related、entities、source_key、visual、metrics、semantic_review。核实记录必须说明查证方式，指标声明与独立复现的区别、基线与适用条件。严禁虚构证据。
 
-服务端验证字段、规范化来源、归一实体并查重。ID 由 event_key 的 SHA-256 派生，不允许调用方指定文件路径、节点 ID、kind、status 或执行代码。entities 为已知实体 ID 提示，服务端根据实际上下文独立消歧；不受支持或有歧义则待审。对于语义近邻，必须根据回执的 matched IDs 重新对比实际主体、机制、版本、事件时间和证据；确认独立事件时提交 semantic_review: {matched_ids, rationale}。只有同一事件的新独立佐证，需对既有叶的补充单独审阅，不新建叶。
+服务端验证字段、规范化来源、归一实体并查重。ID 由 event_key 的 SHA-256 派生，不允许调用方指定文件路径、节点 ID、kind、status 或执行代码。entities 为已知实体 ID 提示，服务端根据实际上下文独立消歧；不受支持或有歧义则待审。对于语义近邻，必须根据回执的 matched IDs 重新对比实际主体、机制、版本、事件时间和证据；确认独立事件时提交 semantic_review: {matched_ids, rationale}。若证据与已批准命题相关（同分支或共享具体实体，见 TRENDS.md 3.1），须提交 proposition_review: [{id, stance(支持/反证/无关), rationale(≥20 字，写出决定性事实)}]，否则回执 held_proposition 并列出命题 ID。只有同一事件的新独立佐证，需对既有叶的补充单独审阅，不新建叶。
 
 ## 异步回执与并发
 
