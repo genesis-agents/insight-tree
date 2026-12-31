@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "kind": "incremental",
+  "agent": "operator-source-review-security",
+  "date": "2026-12-31",
+  "base_sha": "0f96af11040bc1accfee589ed65892d974bc1605",
+  "limitations": "原始同域页面身份与发布范围核验，不计日常访问或历史回溯完成，不声称全面覆盖。CISA主页不可达但同域官方PDF可核验；ENISA原始页面受robots限制；SANS已打开官方目录，因20个域名的批次上限排入下批。厂商声明须另经事件级原始证据与交叉审核。未触发研究任务。",
+  "candidates": [
+    {
+      "domain": "cisa.gov",
+      "group": "security",
+      "query": "site:cisa.gov cybersecurity infrastructure security agency cybersecurity resources official；打开官方PDF检索结果",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方PDF原文明确联邦网络、关键基础设施安全及公共安全通信职责；主页不可读但同域PDF可读。",
+      "role": "government",
+      "title": "CISA",
+      "source_url": "https://www.cisa.gov/sites/default/files/2025-07/CISA-Factsheet_Cybersecurity_23_Jul_2025_508_vs2.pdf#page=1"
+    },
+    {
+      "domain": "cyber.gc.ca",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.cyber.gc.ca/en",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "加拿大政府主页确认CSE组成部门，发布指导、警报和基础设施安全支持。",
+      "role": "government",
+      "title": "Canadian Centre for Cyber Security",
+      "source_url": "https://www.cyber.gc.ca/en"
+    },
+    {
+      "domain": "mitre.org",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://attack.mitre.org/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "MITRE原始开放知识库提供防护、检测与威胁建模参考。",
+      "role": "research",
+      "title": "MITRE ATT&CK",
+      "source_url": "https://attack.mitre.org/"
+    },
+    {
+      "domain": "owasp.org",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://owasp.org/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "基金会官方站展示开放应用安全项目、软件供应链工具及科研社区。",
+      "role": "open_source",
+      "title": "OWASP Foundation",
+      "source_url": "https://owasp.org/"
+    },
+    {
+      "domain": "cisecurity.org",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.cisecurity.org/controls",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始CIS控制规范发布页确认安全治理与防护基线独立规范渠道。",
+      "role": "standards",
+      "title": "CIS Critical Security Controls",
+      "source_url": "https://www.cisecurity.org/controls"
+    },
+    {
+      "domain": "ncsc.gov.uk",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.ncsc.gov.uk/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方主页覆盖网络韧性、安全框架、AI与后量子迁移指导，为全球对照来源。",
+      "role": "government",
+      "title": "UK National Cyber Security Centre",
+      "source_url": "https://www.ncsc.gov.uk/"
+    },
+    {
+      "domain": "ndss-symposium.org",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.ndss-symposium.org/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "会议官方站聚焦网络与分布式系统安全，提供论文及历史会议入口。",
+      "role": "research",
+      "title": "NDSS Symposium",
+      "source_url": "https://www.ndss-symposium.org/"
+    },
+    {
+      "domain": "openssf.org",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://openssf.org/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "Linux Foundation项目官方渠道覆盖AI/ML安全、供应链及项目报告。",
+      "role": "open_source",
+      "title": "Open Source Security Foundation",
+      "source_url": "https://openssf.org/"
+    },
+    {
+      "domain": "sei.cmu.edu",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.sei.cmu.edu/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "CMU SEI专门研究发布渠道展示软件、网络安全、AI与原型验证；不同于大学根域。",
+      "role": "research",
+      "title": "CMU Software Engineering Institute",
+      "source_url": "https://www.sei.cmu.edu/"
+    },
+    {
+      "domain": "crowdstrike.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.crowdstrike.com/en-us/blog/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方博客展示AI安全、检测响应及云应用安全原创产品与研究发布。",
+      "role": "security_vendor",
+      "title": "CrowdStrike Cybersecurity Blog",
+      "source_url": "https://www.crowdstrike.com/en-us/blog/"
+    },
+    {
+      "domain": "zscaler.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.zscaler.com/blogs",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始官方博客及技术栏目涵盖零信任SASE、AI安全与云网络防护。",
+      "role": "security_vendor",
+      "title": "Zscaler Blog",
+      "source_url": "https://www.zscaler.com/blogs"
+    },
+    {
+      "domain": "checkpoint.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.checkpoint.com/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方主页技术入口涵盖混合网络安全、后量子密码与AI安全。",
+      "role": "security_vendor",
+      "title": "Check Point Software",
+      "source_url": "https://www.checkpoint.com/"
+    },
+    {
+      "domain": "sentinelone.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.sentinelone.com/labs/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方研究实验室发布原创威胁研究、AI安全与技术验证内容。",
+      "role": "security_vendor",
+      "title": "SentinelLABS",
+      "source_url": "https://www.sentinelone.com/labs/"
+    },
+    {
+      "domain": "rapid7.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.rapid7.com/blog/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始博客及官方技术分类覆盖漏洞管理、云应用防护和检测响应。",
+      "role": "security_vendor",
+      "title": "Rapid7 Cybersecurity Blog",
+      "source_url": "https://www.rapid7.com/blog/"
+    },
+    {
+      "domain": "tenable.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.tenable.com/blog",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始技术博客及方案入口覆盖AI、云、OT、身份与风险暴露管理。",
+      "role": "security_vendor",
+      "title": "Tenable Exposure Management Blog",
+      "source_url": "https://www.tenable.com/blog"
+    },
+    {
+      "domain": "snyk.io",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://snyk.io/blog/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "官方博客覆盖开源依赖、云原生应用、AI Agent与供应链安全。",
+      "role": "security_vendor",
+      "title": "Snyk Security Blog",
+      "source_url": "https://snyk.io/blog/"
+    },
+    {
+      "domain": "wiz.io",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.wiz.io/blog",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始博客有原创云安全、AI安全与产品发布，具独立信息渠道。",
+      "role": "security_vendor",
+      "title": "Wiz Cloud Security Blog",
+      "source_url": "https://www.wiz.io/blog"
+    },
+    {
+      "domain": "varonis.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.varonis.com/blog",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "原始数据安全博客关联威胁实验室、数据治理、Agent安全及产品发布。",
+      "role": "security_vendor",
+      "title": "Varonis Data Security Blog",
+      "source_url": "https://www.varonis.com/blog"
+    },
+    {
+      "domain": "trailofbits.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://blog.trailofbits.com/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "独立研究机构原创博客提供密码学、软件安全、开源工具和AI安全研究。",
+      "role": "research",
+      "title": "Trail of Bits Blog",
+      "source_url": "https://blog.trailofbits.com/"
+    },
+    {
+      "domain": "hiddenlayer.com",
+      "group": "security",
+      "query": "打开原始官方发布入口 https://www.hiddenlayer.com/",
+      "checked_date": "2026-12-31",
+      "status": "admitted",
+      "verification": "已打开同域跳转后的官方主页，确认AI供应链、模型风险与运行时安全范围。",
+      "role": "security_vendor",
+      "title": "HiddenLayer AI Security",
+      "source_url": "https://www.hiddenlayer.com/"
+    },
+    {
+      "domain": "enisa.europa.eu",
+      "group": "security",
+      "query": "打开 https://www.enisa.europa.eu/；官方域名检索 site:enisa.europa.eu ENISA European Union Agency Cybersecurity official cybersecurity topics",
+      "checked_date": "2026-12-31",
+      "status": "held",
+      "verification": "官网直接打开失败；检索明确robots限制，不能凭搜索摘要准入。",
+      "next_check": "下一合法核验窗口检查官方可访问发布渠道；不绕过robots限制。"
+    },
+    {
+      "domain": "sans.org",
+      "group": "security",
+      "query": "打开 https://www.sans.org/white-papers/",
+      "checked_date": "2026-12-31",
+      "status": "held",
+      "verification": "已打开同域官方白皮书发布目录并确认安全知识发布范围，本批20个新增域名上限已满。",
+      "next_check": "下一独立source-admission批次重新核对基线与官方发布入口。"
+    }
+  ]
+}
