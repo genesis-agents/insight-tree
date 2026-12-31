@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 61,
+    "requests": 70,
     "cap": 171,
-    "cursor": "hotwirecommunications.com"
+    "cursor": "nist.gov"
   },
   "day": {
     "date": "2026-12-31",
@@ -520,6 +520,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "uwaterloo.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "linaro.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "nist.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -939,5 +967,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:56:11.390512Z"
+  "updated_at": "2026-12-31T18:56:58.482422Z"
 }

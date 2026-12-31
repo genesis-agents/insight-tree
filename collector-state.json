@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 61,
+    "requests": 70,
     "cap": 171,
-    "cursor": "hotwirecommunications.com"
+    "cursor": "nist.gov"
   },
   "day": {
     "date": "2026-12-31",
@@ -518,6 +518,34 @@
       "hotwirecommunications.com": {
         "status": "unchanged",
         "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "fortinet.com": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
+      },
+      "uwaterloo.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "linaro.org": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "hpe.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "nist.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -5228,7 +5256,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "fortinet.com": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "fujikura.co.jp": {
       "last_attempt_day": "2026-12-31"
@@ -6001,7 +6029,9 @@
     "hpca-conf.org": {
       "last_attempt_day": "2026-12-30"
     },
-    "hpe.com": {},
+    "hpe.com": {
+      "last_attempt_day": "2026-12-31"
+    },
     "huawei.com": {
       "preferred_url": "https://www.huawei.com/en/",
       "route_url": "https://www.huawei.com/en/",
@@ -6858,12 +6888,12 @@
       ]
     },
     "linaro.org": {
-      "route_url": "https://www.linaro.org/",
+      "route_url": "https://www.linaro.org/feed.xml",
       "preferred_url": "https://www.linaro.org/feed.xml",
-      "route_kind": "page",
-      "digest": "970395cc4ce2fda46164084462c0746397264dcc112cefd5e8a7bfaf6a16cff6",
-      "etag": "\"48bf2151b34c2204888e82acac2384ff\"",
-      "modified": "Mon, 21 Dec 2026 13:55:43 GMT",
+      "route_kind": "feed",
+      "digest": "7271e4b95f2748c9fb3f6a89b645f214e4c0ee33cf7e03f85fbe3ff9bc659604",
+      "etag": "\"8e22f94c924e709fb6801ae6c0b1a1b7\"",
+      "modified": "Mon, 21 Dec 2026 13:55:42 GMT",
       "seen": [
         "dacdbbff4a75cec643f1a06375923383a1aa761134f0634f4713aeb726e4a320",
         "3eef807fbb7d8556936ad16e30216f694f13da8cb39e44910883d1881c6d8001",
@@ -6894,8 +6924,89 @@
         "450638eed42b38221b9d93a3d75952eec7fcb9fcc0fdf80bd06a8a389cecf493",
         "9b454d0d12e6763c5ed33f23dd2ffcb4455dab105db0d820edee968581ad5f3d",
         "607005e239a65b85c0b44adc7b9b1b639325293b2ce454fb5b637902c76cab67",
-        "04351c89d35fb6d588b04ca8a9f9ece5363e4ecbd00e57a9c0d5f54f2be255c3"
-      ]
+        "04351c89d35fb6d588b04ca8a9f9ece5363e4ecbd00e57a9c0d5f54f2be255c3",
+        "94bb0706a4bc9245beee33e2c910c5fe425c11c2116614b10f233f9627f203b4",
+        "55b3dff04df2b06a3536119b57a5d222e6889f5c61b655f969e6dde2c4c1fb9c",
+        "939efd15d9ab0419584e62feff26b9144e3d36713fab422d1dc38789e6612123",
+        "775f17cc1ca7388a1b9c95422b2c6df222d04a584d0443d868637cec60e50a66",
+        "6da05e9e7351b6c1f02ace92b26d13579cb1d6da73fffa49c00437dade82589c",
+        "88db7ca942009f4ac1b8765249e0f47ea24e2e81690a1317cf3d14feb8646f6f",
+        "f00d92abe513147f99b0c268e099eb2bfd6e64c674a6ca2cc8e1dbe7ab5ef020",
+        "296605df2b9c8549a7fcde72776bd0330e674e30c5c606b8a67d6c4f0a1f7c6c",
+        "4a1d12f266d28191913a0ebd1d6252fc0233c27b0fbf648931bf3a3ae125dfdd",
+        "30de1048160bbae0a5945f34fb6aeb860112e16616b9ed464b9225bdb55ae4e8",
+        "f1ec8af6865132786e0375fffa1e92da4b9e3a436b5693318808f96908092c65",
+        "460d0c1f6e04806bfc3a659d1279b873b736770cf63e611a40547d9b463ffc2f",
+        "29fd81e9674734d1a4ac9888768b5112674a5d6fec12714b1709a547a67ec043",
+        "7c61d77399bc44e63a5d360e0cdba605a58d8e8b3d40022cfabf7620367532f8",
+        "9d8411c01eab3a077a339ed661b60cb141c7bd253951cf32349bdb077b4598ab",
+        "8310f3c6aaabb34ce8c2f9c681b217ce990f2e67f3f7e391052dd655a467d90e",
+        "ff9f1e1ad75cb0e0bda4e768996941fbae7e1c38f59c8638dd051f2ee3aa6784",
+        "4015a9cdb69e606240abc72e3cea5e6ac0b33ac93de8add312c586a3e22bbb62",
+        "dcad39a12499eb189593b6f3ebe1bf0031ce601ed19211531dbad8d3b0a05c19",
+        "f1db98fc19dcc728f04825a06bb89e9c803c7be33d52944efc599ab53b1e6ff3",
+        "1f957d7ee1a9c7217d33e5c46cf983da7dc51bfb77f009da5d8f7a681efe8baa",
+        "f4bf5ecaf0e0ad8fc157e432f5317ec3ffd462ff78880e0d979ff2dc67376dd8",
+        "d2ccf82d9498b6e3e74f166e2da414dfa8204e5d49d0b0e101967a0e45061636",
+        "46c6eb6a3e13f38960dc5c1410ea171dc63806f1e9490cc18ff4eb4b8c796d69",
+        "c43bab2e3b1d8fe9a3f3fd2d6dfdc463087358c0b6fae3fb2f1af45a9428a0bc",
+        "6b631da6e8ba31145a1c6a6c648416c6739910462fc0bcc446146de83d09f922",
+        "78e331b5659bf01d84eca7182878b9e49d675de038881f460d97a660d5ff6176",
+        "3244598bda8ae185430f20e76fdd686ef938b0dee052077a7b24b06cc5a06a57",
+        "3c4cb19a3135d1cbec2422a0aef8d28f580130755b553beb5450908ff0d4ad96",
+        "8f00bd10178b9dd3f9e2aa6881ea3182b34bda42cd0dbec30c041151add63fdb",
+        "6d2ac279fd5c469e71b6dbbf568a7af56e89d935766ecdf94d8755d517f81cd0",
+        "24bb02532ebc1c106b69511fe5aac54c38db518a77b2db9743ee54f4c33ae834",
+        "c94f30bb332b2a441d0f4b5d857a17af26236ec4d5311044fa94abbffbd1b6fd",
+        "487c2d6432fd4c1aeb2c506eecf382b8e9ea14211b2758dc2157ac51754002ba",
+        "fa8c3adc6a2a7bda4779f7eaf6eba5a3765f694bdf2c6e9785033edbe1f80481",
+        "8a0b823260b082f95af50501141d440681f49ccac76568d463174ef215020fe3",
+        "88df7140b3ee0baed90477452e5c98affdecb9abac5288e16b69e66039baed03",
+        "566b4a40c81395438aebfea8b303ea03beef1cf4e3a6199ef647ca23962f8c49",
+        "18e7914885b33c52ba10c7a8752e7a99198433c059dcba06202729c5098e53ed",
+        "4594940b4055eadbd88fd745943c36e5a495b2a0c30f3ba549df7baf40c01bfb",
+        "8a3a5a380bdbac28807fda41f0700ad3a3a09afdfcce651520c7d5d3aded32a9",
+        "9bb7213013ec5aeb55e799c2de47165f8a8d00d956bd286eb997e4b1f4d6b139",
+        "60729ef7daa1b81e86aa854ee794da7a65debe32f68841fd3a48d0efd5c89683",
+        "ab442dcb5a3f3706400db3d2b458d14b8fafec04becfb6dc4a876e3c0bb4c13b",
+        "2887488814de5d0707d0c1cc4b5cfe83c86e10b7eaec4a33361ab618df660e9c",
+        "f2153a7e8d425bb79cd559ef925d8cb58373fa3af52cc7cb1beb36695d6ae0be",
+        "a782f6d73fd46cce5dc9b39b0418461fa55447e85a188288e4087222300479d4",
+        "606fccd7c73b9fd6618b1bf84b4dc852a23040dc021d29d06bda36354687abe0",
+        "979354ed1a5f9b27a3906403090b1ef1e72c5d9aae459a744820d26aa10e2f7f",
+        "4b62962219b6f427f46098d7cc9b80e7e10fe7f3265f1741f956c5e369748924",
+        "4eab90f6eb773d68927f7083321afe64016dd447df0fee51e1d4ec7d1359c524",
+        "3e9cef64dbec93050aef1f651f8aed23b625fc6a85b3f0e1941948553384e06b",
+        "347eaf039f378294834eec56b8b3688b194464aa17b0d250815789c660ba13a1",
+        "9e7a4d5ff2fca2568ad6539171a6d322f8ba2970777cd138f03d271efd939911",
+        "1158beaca8285b5dfe9cdb7cd96e76feb24bdb16d278f63aeab3141b13a6580e",
+        "3877bb28946c5d2afefce02fed8257f1f2dfd41ac10fae1e81d2e0ddc1baef7d",
+        "32bbd13ed0b852d349ea06b41c4e3ca71367088d02592a434a156f5bff1ff8db",
+        "51034d297a429a864e0436042ce7976be519808124cd3d69145e195524c0acbb",
+        "7c55ff646f0999927213f1aa14cb06b4fad30eeaf0ae528ecb75da83b764850d",
+        "83f2ba126bfe0d1000aadda32c6b3f23010634508fa878bba27f5f8ebb25f2e6",
+        "2a01dada6de53eafc85241f3cc32e755ede0643d48a0399ecb09477d5e169881",
+        "37e907c6a6d19b5e06967e68a46d1b0a9cc453edb2c116f6eda276c42282670e",
+        "e192e9878f6ef5a7df7aed2ae9b05a73d3c3e049fc165d26c22e7d108eb15506",
+        "95946e32b4c82346b9859ccc92f4327f196e2913afff2650d6485e1547b8438a",
+        "0e01e84da7ed3b6954199983903ea0c82fe7c3cce1502c90dfd04bae11c0c078",
+        "8c2bdeaa18893f120c53c1c121d227b3e3ef38eb1000b2ac95895f92dc400826",
+        "77a1b2a66de89a1dd07f105f673c09f275df52fc8806e01c0aa26822251e4f00",
+        "ad66dbfcb5857e9d47427794fefe99b055c1457e01401cc42dd484886a36d87d",
+        "79f3d37ad5a859bef17628f640e60a6386d300ecfc99af95b1057af9216bd493",
+        "9fcc8472cf856c12d050d2217d57b87f0eeef6bb9566e47ed4fbb3d43229e3fb",
+        "c0308dbffce7a9e0bc8b4467482b1a9cd1c2f643b2ec71b108997972de225648",
+        "8c15ccd301b001bab7e48fb0dbbc9507f481c7448b83199d0b165d16a40962b9",
+        "e008717781f100c755a65ae357c1ee8d1f99706178ce8ff42c15e796cdb631c6",
+        "95d2137609702c70ce27ff2dba73471bc2fd90ecfc326f38310a7d4273ab2896",
+        "26a8dbd36aae1e09ca2cfc60256ea4cb63e1dca439f5107b5367164ca9b2e20a",
+        "68f18037989504745f8d0b6bad472336265a539d0f2a715225957eb284fa36ae",
+        "d03ca746484fca276cd68885bf29f7e9f142039c6e18c37059af022cc0157d66",
+        "0ac21bc4e5e4cf92692917ff6ef50daebc57348736cbecd29de6f6ae26d29153",
+        "91aec7f767da97ddaad500d14c17433a9ebcd69459ddaa26f4609df2ac4707d1",
+        "6639c91100b6a7fed1117d59cb94f629ae0132f0a0f9f999d852b12aee4b48ee"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "linuxfoundation.org": {
       "route_url": "https://www.linuxfoundation.org/",
@@ -7939,9 +8050,9 @@
       "route_url": "https://www.nist.gov/",
       "preferred_url": "https://www.nist.gov/",
       "route_kind": "page",
-      "digest": "f39e26605988178a0d84fbfd7a06d2c26a15a95e52d67dd8924ab343bfd3c061",
+      "digest": "53b9e21ee1fd1d2f6df9b7d75eed557171755e33ac39f9022b75b9ef6d4e27b7",
       "etag": null,
-      "modified": "Wed, 30 Dec 2026 10:01:31 GMT",
+      "modified": "Thu, 31 Dec 2026 12:26:22 GMT",
       "seen": [
         "cdae5a7c96a4835befb5947850992eca951089681b00e187d87cdb27bb9b97d7",
         "3b963706b39fdbcc1a594051b862feae2692a22ad7d2711970cbec2d68f6ecd6",
@@ -8024,7 +8135,7 @@
         "b6633a49c5f2bf9c50b74b8b0eeb83fc114cb3775756ae9222606b81de70e1b7",
         "48af4181ac1ee7d02789f4c797d1476a2ba6a3d0231304addfe32be5058d3d45"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "nokia.com": {
       "route_url": "https://www.nokia.com/",
@@ -9910,6 +10021,47 @@
         "a039284939a0f85d5dbd5fc00a76a1e5805679bacc9a2cbd6e8dfecfc2aa78fb"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "uwaterloo.ca": {
+      "route_url": "https://uwaterloo.ca/",
+      "preferred_url": "https://uwaterloo.ca/",
+      "route_kind": "page",
+      "digest": "502910cb62ccf8f04fe26949aa88a09a636064ece8c25a4d35f4e9a12d1dde4e",
+      "etag": "W/\"1798637926\"",
+      "modified": "Wed, 30 Dec 2026 13:38:46 GMT",
+      "seen": [
+        "2cac26d2a07eb1429eeb5d20dc95654a72e4ba965852033c107aaafc29b41740",
+        "efffd5ab6599bf13b785671abdca94eac1358ee20ea20d3e4d4715ddc9e50433",
+        "d26ca3fbe52e6db40359d6fc2c8a4d5ee4dfa00fcd7e7e3313eefef4bf49a488",
+        "03cb3785431f6969944194ffc56d21791ff755377a3c6ecc2e632965dbb2c2bc",
+        "229b733686fee183b6fc5a071755f10c2ef7e9feb7cc4faa33a4a79ed83b5976",
+        "e5080ec2123108212162e137c0f927c08c21878758e02947d873dba1900b998b",
+        "50ea074f784a39b4945498733837d1c6b9b91b80f563f2534cbd178bf958309f",
+        "9dc52f40a7982ec57b433727bed790641a0466a4348d19eb6c5482caa8b60cb1",
+        "a7f5485acbc185606bbbbb9713ac81d367004104941d0b1dc57d324cebc3bda1",
+        "41fdb8e6ad1890018a2a35996522668ef4968504dad930209f3f3d7592a50f34",
+        "e5b3522c4a6bd9841c4e7af13cef0a9d397bbcf4af769fc6da9ad14dcf14bb4c",
+        "b0a74001bb2d1bcba6b87b517043c55da08983c5c0e7bdb7c21133c512b786f7",
+        "45f0388c01cf7a6e6b4a7a0aa00e9fe5c9d7120d427d01ee49100a2199933cbf",
+        "27fa52b778e05ab69e0555205d57aedfcbe34980dc76b4bfea71160523108c3d",
+        "830906d8db9084ed2ddf4cfc4dff8934280999556e036d936731f1c8a4da9232",
+        "718671f037a22074eda727127029df23f47c92085e8ce5cb838b3d8cd9012a94",
+        "12abb7c64f3aab5a3b8ae83852b58636401ef29970fe496a7c0be38a1676b65b",
+        "3e1c7dada92602a0524f71effc190961cd2d7c40ed82cf649188afc4e7fc30ae",
+        "82f5de1ba2e23d7af89c7e5f9af90495fef13556af6070befc9735f3b60954f6",
+        "4da4f1cdc48f1c07f22e70333af2d08955f1aa6cc1885d34637c445ca4449742",
+        "4340bb67e625e286a06e1177d23d6ea1d2862abd23dfb03b4b48be4616f361fd",
+        "f30c1a30f0f87d8c0abcd799bf239910deae606692f4eec7be6723b8e9807510",
+        "f90180e449004d32a85d7124b69dad9c0da9f10702c7ef1f064ade8f6a59ca43",
+        "7f56f64ffecf82cbfb26ada376ec0a351fceefbd5bff6be21f7ae7ba42cb7af1",
+        "887df8d42638786d8a9820c6dfb6cf83a4bbb0a6e8de407dfca7a46e441ecc99",
+        "207bb20dbdbfc804e16880ccfc2d61c2df540739deae6a1ccd840d9d04fa798d",
+        "85328347353b0adad1d55d2a6ae1d69712a522e433ff50a5f8c263ae83c9987a",
+        "c4887f01a5be0fc65ac74e68222e1f9cb3ac12d9259ac8bb6c35b3fdf97faa2f",
+        "a027cd59d7054b63ad6965b310958678be9698eafc71f0c3ffe50e462e032adb",
+        "ea4e9e5089acfb5208620cf819e39a1dd6faa2e53ec6796f5b34e531b96b8d8e"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -10057,5 +10209,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:56:11.390512Z"
+  "updated_at": "2026-12-31T18:56:58.482422Z"
 }
