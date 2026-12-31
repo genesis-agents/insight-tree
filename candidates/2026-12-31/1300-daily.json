@@ -1276,6 +1276,38 @@
       "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "uottawa.ca",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
+    },
+    {
+      "domain": "ibm.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "gsma.com",
+      "status": "blocked",
+      "reason": "robots HTTP 403",
+      "requests": 1
+    },
+    {
+      "domain": "cloudflare.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "usenix.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
     }
   ]
 }

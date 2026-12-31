@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 31,
+    "requests": 41,
     "cap": 171,
-    "cursor": "aviatrix.ai"
+    "cursor": "usenix.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -436,6 +436,33 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "uottawa.ca": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "ibm.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "gsma.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "usenix.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -855,5 +882,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:53:35.984194Z"
+  "updated_at": "2026-12-31T18:54:27.472401Z"
 }

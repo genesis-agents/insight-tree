@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 31,
+    "requests": 41,
     "cap": 171,
-    "cursor": "aviatrix.ai"
+    "cursor": "usenix.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -436,6 +436,33 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "uottawa.ca": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "ibm.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "gsma.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "cloudflare.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "usenix.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -2544,7 +2571,7 @@
       "route_url": "https://www.cloudflare.com/",
       "preferred_url": "https://www.cloudflare.com/",
       "route_kind": "page",
-      "digest": "996aec2d7506ff0d3d84507343098944176802ccbd160295d09a730175ab2965",
+      "digest": "51e3bc546a96135f0870ecd3ea47297c24a2e44d6fefb0e2cae18a3af8af7365",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2573,7 +2600,7 @@
         "6e7be611bbed1302601beeae32ed270c2d278ded0ee7f49dfbadd8f81c676f65",
         "ec20075da54ac29ede3754bf45f5dcd97eb7385aec1cac43796c2ee0a1c7ce7a"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "cogentco.com": {
       "preferred_url": "https://cogentco.com/en/",
@@ -5505,7 +5532,9 @@
       ],
       "last_attempt_day": "2026-12-31"
     },
-    "gsma.com": {},
+    "gsma.com": {
+      "last_attempt_day": "2026-12-31"
+    },
     "gtt.net": {
       "route_url": "https://www.gtt.net/comments/feed/",
       "preferred_url": "https://www.gtt.net/comments/feed/",
@@ -6144,9 +6173,9 @@
       "preferred_url": "https://www.ibm.com/us-en",
       "route_url": "https://www.ibm.com/us-en",
       "route_kind": "page",
-      "digest": "6654637e48b1b471666927b8440a863f4c161ae2647d87c4e2fd610139a883b6",
-      "etag": "\"587e4-663cde801e456-gzip\"",
-      "modified": "Tue, 29 Dec 2026 23:11:12 GMT",
+      "digest": "971705fde708df3a668afa3408cef71a99aed53cae44f983d778c9e0cdcec17a",
+      "etag": "\"587ae-663f1ceef46a1-gzip\"",
+      "modified": "Thu, 31 Dec 2026 18:01:10 GMT",
       "seen": [
         "4de11d7c05410ee2c50a50f8d8d1389553fba9591594829706d6660c43df52d1",
         "1869b49268b75f044a51c2bcc1baeb66efe535d64f03942ad712071d24e6d3a6",
@@ -6156,7 +6185,8 @@
         "27dcaa0f5448876bb9c0dc4e34ac68d4d1b6de66b2a18930049c0d25141d811e",
         "5aaa522d4a0c41da313b6b789178beecc1fb1a52e7550a50869d441df7a411ad",
         "1f3fea553c7cc5115d56bcda88870f8412c2c0864083a15ce28f644ba1fa5b87"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "iea.org": {},
     "ieee.org": {},
@@ -9656,6 +9686,13 @@
         "49c9109d01304be469973988288c38b05c126b3b45c49c69cdee6f436329a77e"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "uottawa.ca": {
+      "preferred_url": "https://www.uottawa.ca/en",
+      "last_attempt_day": "2026-12-31"
+    },
+    "usenix.org": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -9803,5 +9840,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:53:35.984194Z"
+  "updated_at": "2026-12-31T18:54:27.472401Z"
 }
