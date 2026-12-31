@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 36,
+    "requests": 45,
     "cap": 171,
-    "cursor": "colt.net"
+    "cursor": "databricks.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -792,6 +792,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "isscc.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "d-matrix.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "llm-d.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "databricks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1196,5 +1225,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:32:48.398917Z"
+  "updated_at": "2026-12-31T00:33:35.727705Z"
 }

@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 36,
+    "requests": 45,
     "cap": 171,
-    "cursor": "colt.net"
+    "cursor": "databricks.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -790,6 +790,35 @@
       "colt.net": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "isscc.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "d-matrix.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "connect.geant.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "llm-d.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "databricks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -3733,7 +3762,8 @@
         "9eaa8db3f2854c1bbc6bf05bd6acdc779830e2e40218a7dfbdc0801373e2f309",
         "79925e8c2853bc6b67c0fbe2f62337aa8744e9a7618f42d45ed66813b390aabd",
         "830b3dab470696d27bfe8fcf16fd974e96829fb4e154d7bbdf488b304e0e8a2a"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "artificialanalysis.ai": {
       "route_url": "https://artificialanalysis.ai/",
@@ -3901,9 +3931,9 @@
       "route_url": "https://www.databricks.com/",
       "preferred_url": "https://www.databricks.com/",
       "route_kind": "page",
-      "digest": "7d7f82a67bceac6673ff95ac2c2ad83b3f513b68e3d5bfebee962b5e8eb99ddc",
+      "digest": "82aa35c042440c0112e3aed780449b0ce3f75b2f68462c6c22c79bbc7a65023a",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 23:12:35 GMT",
+      "modified": "Wed, 30 Dec 2026 16:48:54 GMT",
       "seen": [
         "ea77fa8ee502d2c05571d8a911b50134e37580d41233af723e23fb1d5a93d7d4",
         "3158c10e81be2468d233462f16597fece461856eb9d71c3ccb2da8c34dadad66",
@@ -3973,7 +4003,8 @@
         "2eb04ab9b4e3a5ca3d7f54efa452ed1a99a5fc3736bb7ea6ee7826315c9dbe13",
         "75c2289e9ccb5000a8ed58a9c3cc3ec211478ac8018eadb5188336f5bf875b46",
         "3d6deecf8649efe80cc9cdddc25a13d3f10b2b4480f5ed2bbf53bcea30dc48ac"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "deepspeed.ai": {
       "route_url": "https://www.deepspeed.ai/feed.xml",
@@ -6778,7 +6809,63 @@
       ]
     },
     "isscc.org": {
-      "preferred_url": "https://www.isscc.org/"
+      "preferred_url": "https://www.isscc.org/",
+      "route_url": "https://www.isscc.org/",
+      "route_kind": "page",
+      "digest": "1648a7bcc87ce1ce70e6669e0ff8ee512740f94acb8973cfab00dee8a2b1e33b",
+      "etag": "W/\"81c664fd55bf119dca31554dfb853749--gzip\"",
+      "modified": null,
+      "seen": [
+        "1a1b5677ce7ad9214ef760ba0020ded831a01f6762df2e883d3eed9c28ae7342",
+        "c5d7dccfb232ab20efb1e9302ca11dbbcd0bae80d0aeccefc935b4c1bee26fda",
+        "600847cf5b21ef89f2830305ffdced388a3aa46de51ba9cb29caa22b6da9cee4",
+        "cfd787df3e318c7ea5ce6adc3c4b00c5953bd99c79e3a605e4c3804c3b9d55e6",
+        "e041958b88814851d7f6d8cd2136f1399f9fd885c62d5a231ab3e878e72987ea",
+        "61b62015791efe7c9971d150614d380cb40e2d11a432cb13a40cab37a4454a0e",
+        "7c0e3a04b935c6081665e35a4113c041bd1c880b0871e6e0827e90dac37dc5af",
+        "759736b017ec305f0c2c698925fcdcfdfc441f0ad9b10a100f83762573b4c87b",
+        "2a0939f0ef42c151fa5cf043a9b65cfac84843e37d1034cbf7abfb1ebaf4f75d",
+        "81cf830f9e9680c81f5ede0b338ac2245d949c943f104803771e5ad782aea792",
+        "f8679a0d1a54c04f32c6640dc633189325fc7acc972377094da6bc67f76de858",
+        "af7f446757c7e75627a4f87b93bc52890ba59701098fd4bc504d5629d2fdd5cc",
+        "1cef443ed5ebdd602497f052c7425cd3d4333c16d1b508eb197baa8876b490e0",
+        "0ce4d244d5798f72bd5a688972c55c7fc127bee2c201351c3568392255c0dd05",
+        "64393931e0cc95c011f6e66ca70a68666c0fbea58a81132fb8873ec5944b6357",
+        "14651cdd8a6c3e35adbaba08b72c1f75620a1c79cff6085a8911a94ab5771c1f",
+        "619935283345c5a294d4bbfeeb368b17e011d17d7dea57bfad4f85a21538fac4",
+        "4f1660d074ed8da5f9a5143b0c24f44f18dc82a7fdf01357b191c5817cefc49c",
+        "2904a04c40d256cf18714e3977ba36acebc3c615a4eeeade986b5daadcab2445",
+        "7658949e2eda936e14d7f44dd643a51d2ef723077d55b394af36c1807d0277ef",
+        "9c88ece4c475fdb4e7e9633b95803a2507359e2e7fe4735e3afacd9fd8640b15",
+        "ecb90cbc1b233a5fae6130c17d8bebe9be5183e20f393d4a629fb35bf0ccf082",
+        "26a908ca22fb9f995b6022875fb2214257b032f996a5149e3c8749f08fa9918c",
+        "2ca798a5f74c771a7b38e0d4e78f8414e49ed245534d591cba1c87907bbd9ce0",
+        "f8dbc4611ff396a19211d3820e74fc489e166db5012ac18b5b98e215470b848f",
+        "713906d5d66cd717633519f59133cb2d78dbe30fabdfd431c288769d3a02ca61",
+        "d89820d8ca8da3e256433f9e494bcd7f2f483bf1c53244469903c6b92eec9975",
+        "2eff46015d3e726b64186a9cad885cc62843129c724fe0e8cb0edcdbff4b3b29",
+        "98569e55b07a047ad12af29bb7d2c65f8f0942ce6c9b54d621c7fdf8a15fcf02",
+        "b98d047c936164eb45b2663ca32ab2a8b3e5f4287b6ca73cd4810d6c7106540d",
+        "3794297751b2e1ce3e6166b675a62cfd380913aa387573eea156f1abff36f5f5",
+        "704c109ebdc62fa175c17d21f3170ad53ab11e58390d73db2783ea8b22411e14",
+        "b55dfde62f6528544744c9dd114b382214471ec1750d185d86839a641ad594a8",
+        "484c0e7fdbf39dcedb5fa5526f4a03eb843aa7c914d8f873bb3a5d0c906d1dca",
+        "1260bfde4ebbc55975d4cbba612f58f95e86db4e54b52d5f870559f38a8d1410",
+        "2df2249132e643fceeb6d7cb759751c573565b8967b65971e7812250ab18c2bf",
+        "289d1f9a958a23eccdfee92d10cf762a7fd6517e84e9bedc0851c982ccf9f60e",
+        "339a4ee328620f0031fb8f452f476e2fff098aefff929ff88e91d79ed10e13f6",
+        "11f135b4a7bffa5a4ca22f53a5bc997687cc6aac403a1ce1aef5ec4709f77594",
+        "abfc7914ebab213a8efe4e3026e74914db66d082666a994309205c8560feb189",
+        "061817d24e640ea535fdba0c13ba23f9600a2ba51d91e52fd07dfefde571c054",
+        "2c12e1566506c6ea47ebf1cefb5bb6f8647e4213c7b6e0a701a2e91677f0c94d",
+        "a0e413ce50b5096f6bf814079e9c7b792e1f12825ff34f7cd85aba66ce8c26a4",
+        "c0dfb7180afc2ab7f7e71f30f77c62de748dc7e36679369b994d152650a41fac",
+        "824c91cc32884483a7e8c0e8368db4bc1e67d1c2dfa7d9d4e2f1616edd247bbd",
+        "986ed82f1951546450b11f2e791c11f5f602450f973e2870d269bde2f1f8d950",
+        "81cc30ab3231e18f422526c58b6e203dfd5209a3c5fc8830e370fc906b3f6b6b",
+        "a0c7cdc13fb0394fd2b83d9ffb73f38f75d0b0c25b68c91ca70f888aa3e92fc1"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "juniper.net": {},
     "keysight.com": {
@@ -7060,12 +7147,12 @@
       ]
     },
     "llm-d.ai": {
-      "route_url": "https://llm-d.ai/",
+      "route_url": "https://llm-d.ai/blog/atom.xml",
       "preferred_url": "https://llm-d.ai/blog/atom.xml",
       "route_kind": "page",
-      "digest": "66d2dab37084989e3f0df4fbd1b3153d15ea7aa8af1a550dbdcfcc7ad3297ea7",
-      "etag": "\"6b2f818d-17e38\"",
-      "modified": "Sat, 26 Dec 2026 08:57:49 GMT",
+      "digest": "0cd35016795d33f3e3709b441f7d94b391dfd024ba156eafcb17ea9a20003112",
+      "etag": "\"6b347fbd-d8393\"",
+      "modified": "Wed, 30 Dec 2026 03:51:25 GMT",
       "seen": [
         "1b6ae90b1fee10b35c74a6d5cdb7313b1324c2505fc528c927f31f618e4d5eaf",
         "7102d63514a615531024d8454952cd092a0c31d925b2f3d073be98a9263fd243",
@@ -7093,7 +7180,8 @@
         "cb610a03347de0121b57be36904821f30e4d21a176313e0b029e9893c3aa0f5c",
         "38dad33d5f598c3b7fa0946305bdb32738ca37f4ea09df7b6d8a3e3b6c0e83e1",
         "b7c161913deb3ff79ed10b23eac1a7e6df7657e192acb9b85fdaaf338663b527"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "lmcache.ai": {
       "preferred_url": "https://lmcache.ai/en/comments/feed/",
@@ -8717,7 +8805,9 @@
         "080394747e2a0600d85dec3ab64257bcd42cce8a8adcdc1bd8f63e33a6a6d34b"
       ]
     },
-    "connect.geant.org": {},
+    "connect.geant.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "airia.com": {
       "route_url": "https://airia.com/",
       "preferred_url": "https://airia.com/",
@@ -9406,5 +9496,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:32:48.398917Z"
+  "updated_at": "2026-12-31T00:33:35.727705Z"
 }
