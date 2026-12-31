@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "issue": 328,
+  "base_sha": "9003429fd054e0fb848f0416ae5d42b2406e8252",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-76e1f084b8cf28f2552b5e68",
+      "event_key": "bfps-context-parallelism-ascend950dt-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "product-82f120268711dc99",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e34a024b62da502854260ed6",
+      "event_key": "fasteromni-codec-aware-inference-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-decode"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-55934ff14da77a54ed60e8c2",
+      "event_key": "lossslice-shared-kv-training-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "invalid ontology verification"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-1516d443c91f71bd523216dc",
+      "event_key": "usg-pqc-followup-joint-statement-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "reason": "submitted entity hint not independently resolved from context"
+        }
+      ],
+      "decision": "held_entity",
+      "reason": "unresolved entity alias or unknown canonical ID"
+    }
+  ]
+}
