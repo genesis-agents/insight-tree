@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 110,
+    "requests": 119,
     "cap": 171,
-    "cursor": "mlcommons.org"
+    "cursor": "bt.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -662,6 +662,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "innolight.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nebius.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "investors.ao-inc.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -2293,11 +2321,11 @@
       "route_url": "https://www.broadcom.com/",
       "preferred_url": "https://www.broadcom.com/",
       "route_kind": "page",
-      "digest": "6088e4b5a0944164f82036a717ff8dd8743e564f80558e7da120299a45374107",
+      "digest": "e79b5ece81f77096fbbdc0fc1e1bd1b6b405f2c0ce150f71a2674694ca148525",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 08:58:38 GMT",
+      "modified": "Wed, 30 Dec 2026 17:26:39 GMT",
       "seen": [],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "cablelabs.com": {
       "last_attempt_day": "2026-12-30"
@@ -6629,7 +6657,8 @@
         "d2092e455aaae4957ec7d7525a0405e0463c89d0458eda557efaa2c7f9212792",
         "3c74488a04d0a2b2425604ba88c7af34b33be9d0364fbd25c83a829fc2a792d1",
         "95eff7042ff640117ad05cfb007c38f8b3e4d8254baf62125f9ed5a29d0d2240"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "inrs.ca": {
       "route_url": "https://inrs.ca/comments/feed/",
@@ -8260,8 +8289,8 @@
       "route_url": "https://nebius.com/",
       "preferred_url": "https://nebius.com/",
       "route_kind": "page",
-      "digest": "2c7f3611e5f8ce2f8c6308a5c6852ff0539500333ec86c4b781cde9854d74021",
-      "etag": "\"13jw22y447u8d5n\"",
+      "digest": "70a78fd7346942c8f4c3423ca5c356cbe9126cf03cafca6c3a622bd0202580f4",
+      "etag": "\"149qpnolmkv8cxv\"",
       "modified": null,
       "seen": [
         "6c3eade71338f27ad456129d749e9a24457dd9f82ef46a100e868711306af81e",
@@ -8330,7 +8359,8 @@
         "b6c4b6385bf14c062c86c3c6ebfde1a9a5bf32fe0f90bd2061652195e4c55554",
         "5be4ede6ba4ade18d1a19c7af11c30e7c562c712abd34bdd80b92daed962aecc",
         "1d7eb330895d27856f086220b03874afc943cdc40b1b296fdcb7d0c3df90ded4"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "nec.com": {},
     "nist.gov": {
@@ -9641,8 +9671,8 @@
       "route_url": "https://www.bt.com/",
       "preferred_url": "https://www.bt.com/",
       "route_kind": "page",
-      "digest": "49b2b6916627b78a3e40203be1bf0fe17dd06eb3ebaa46b641d9c0311bfc99c7",
-      "etag": "\"umy38yarmf4t8e:dtagent10351261123132658Y+DK\"",
+      "digest": "6b89cab7325794601e2a35d1f1e2dd6e6cd1b95c2a8158f6b372af99ccfc2906",
+      "etag": "\"3rznqzt4e54t8e:dtagent10351261123132658Y+DK\"",
       "modified": null,
       "seen": [
         "175c01a4766fbbf70b76410e765a1282a9c19fab506acf75eae674e075758553",
@@ -9652,7 +9682,7 @@
         "325daf878f7ceb19e05cd5c8643504b6fbaaaedd91198bbb29c29bafbe8f42fc",
         "a084917edeb77b3241e7baa0e38f30bfc486310173c26ce897a2a84cff80b09b"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "nsa.gov": {
       "route_url": "https://www.nsa.gov/",
@@ -10350,6 +10380,9 @@
         "ea4e9e5089acfb5208620cf819e39a1dd6faa2e53ec6796f5b34e531b96b8d8e"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "investors.ao-inc.com": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -10497,5 +10530,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T19:00:30.809827Z"
+  "updated_at": "2026-12-31T19:01:18.921327Z"
 }

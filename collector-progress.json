@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 110,
+    "requests": 119,
     "cap": 171,
-    "cursor": "mlcommons.org"
+    "cursor": "bt.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -662,6 +662,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "innolight.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nebius.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "investors.ao-inc.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1081,5 +1109,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T19:00:30.809827Z"
+  "updated_at": "2026-12-31T19:01:18.921327Z"
 }
