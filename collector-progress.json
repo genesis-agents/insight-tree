@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 10,
+    "requests": 19,
     "cap": 171,
-    "cursor": "groq.com"
+    "cursor": "google.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -373,6 +373,35 @@
         "route": "page"
       },
       "groq.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ucsd.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hitachienergy.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -796,5 +825,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:51:37.807411Z"
+  "updated_at": "2026-12-31T18:52:33.615224Z"
 }

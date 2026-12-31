@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 10,
+    "requests": 19,
     "cap": 171,
-    "cursor": "groq.com"
+    "cursor": "google.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -373,6 +373,35 @@
         "route": "page"
       },
       "groq.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "furukawa.co.jp": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "akamai.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "ucsd.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hitachienergy.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "google.com": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -819,7 +848,7 @@
       "route_url": "https://www.akamai.com/",
       "preferred_url": "https://www.akamai.com/",
       "route_kind": "page",
-      "digest": "d6f58eed3425c3a161ae8082314713915d5d5c97017289bb1b343e41eefb465c",
+      "digest": "edc420e589e76de50d9a8e8536dcab2e99ef07ff2f9c1c42957a03cc8237b858",
       "etag": null,
       "modified": null,
       "seen": [
@@ -904,7 +933,7 @@
         "42f8810a965807f2f0b327accad397b3c3cf64cace4b28d7c49d140ce5779a20",
         "42071501460939b9670044c0cf087c65fd63e19afcf61eea3ce1294690e7a556"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "aligneddc.com": {
       "route_url": "https://aligneddc.com/",
@@ -5090,7 +5119,9 @@
     "fujikura.co.jp": {
       "last_attempt_day": "2026-12-31"
     },
-    "furukawa.co.jp": {},
+    "furukawa.co.jp": {
+      "last_attempt_day": "2026-12-31"
+    },
     "gatech.edu": {
       "route_url": "https://www.gatech.edu/",
       "preferred_url": "https://www.gatech.edu/",
@@ -5414,7 +5445,7 @@
       "route_url": "https://www.google.com/",
       "preferred_url": "https://www.google.com/",
       "route_kind": "page",
-      "digest": "428601d4e6e151a6f2456a0fcc26cd40c4740fdc80eb1e06db1c93283a8c07a9",
+      "digest": "ffbd715f1fab4bb422f8745493a5174bb7f3b3e580e3453e49dadd016238cdc9",
       "etag": null,
       "modified": null,
       "seen": [
@@ -5425,7 +5456,8 @@
         "2b442ce1cefa8d133a042737e5487e0df1dd775814ee21bf6e88e33c1043ff04",
         "cdec0e4f99f76d06e6afe617e5dd23445e139371317c5e5317b6dc5553537df3",
         "b8492c624beb6d1446b44be9fdd32b9158f138ac448cb5ea93f9d5085b9f22d8"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "groq.com": {
       "route_url": "https://groq.com/",
@@ -5702,7 +5734,7 @@
       "route_kind": "page",
       "digest": "5b95eb415c7f1af40e1bb76f6d1acb16f38c3b9c241500ba61f5113221f87c46",
       "etag": null,
-      "modified": "Wed, 30 Dec 2026 00:29:20 GMT",
+      "modified": "Thu, 31 Dec 2026 18:25:00 GMT",
       "seen": [
         "70edceac75e3345019e39f3383edce36afa31bf0b5fedf116417114f646a00cd",
         "1b35d1b04cb83698ef87d729f38314e5c30a9c21409f795ee6acd61a4cc97ccc",
@@ -5784,7 +5816,8 @@
         "25ccb4d80dcc5b98472b479a504b61825fa20a888378e4544d2e77c51903ace6",
         "04fa334355ff2edd19965ed8a7f04cd996706693d097ea0ebc9d980c75a1bedc",
         "dbba95a0f639d3ea714a9de7e6b94d828e007fb30f54362223f8d06a4eed627c"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "hotchips.org": {
       "route_url": "https://hotchips.org/",
@@ -9428,6 +9461,51 @@
         "4e40301f06f0d6ec885da8a336cb5582261e7beea94d69b5f21f7adbf0075c1f"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "ucsd.edu": {
+      "route_url": "https://ucsd.edu/",
+      "preferred_url": "https://ucsd.edu/",
+      "route_kind": "page",
+      "digest": "5b56482c0c9838edc361e53c85ac1558131335ba1f38781c2171438e26d6ee8d",
+      "etag": null,
+      "modified": "Tue, 15 Dec 2026 00:22:45 GMT",
+      "seen": [
+        "c1e0ef1d42f6caa57eb5419c83f1db69d23081d5348bbc6199ef8d4500ebb010",
+        "092e06734a467e7295ced4bfff058411a86ff4e1cfb633210f4ac50d81616c4e",
+        "db9852d3ba9f7abd88c4139840ab0d31f0fd8efd3014c0510934aa9c44d1c380",
+        "68f7d95cbc7f7f639e8296f9634430110c513eab4c90fc9d0092985e707003c4",
+        "004104393d804533c8051088a3400be5167adc4f95f13850424f2e371ce949c7",
+        "f3e48a79c65860793a0d8dcfeb8d4effc3422b6393194471c436cbc16727ea48",
+        "b3eae2b54bc8d31b62a466bf3d677000c57506fba2dfead71f874029f1b80515",
+        "5d6e082013e4c4aecb92fe28cadba394ee822baaa96c8dc58eed90727629a923",
+        "392b7b87d53a1d16629571cdcb22aea240d16f82b74b3fe40dd9c601acc721b4",
+        "56e38e4662fcb4b5a7d35f93ef7adb46f6826ffdab1fe27ff2a8d6e094e2092d",
+        "fdde5ada2f7e6b2359e4b9f08d3368827c581695772d12c6518603cb02c4670a",
+        "b19914493e44b8fada7d4630900ee26d0a24e12ef67e06a8030de8d2105f8488",
+        "dd9842f9df46416b1697cabe5a4b8bd569193cc418cddf3507936f76572b7044",
+        "d2b1b67ac8f074402822d569d7bb226352ddc7cea6a26bddbb62a0e76afd16cc",
+        "e82dafb912e3bfebbca53bfebdc7545c6f2185a07904ac16c7c95b31a8d53136",
+        "1335fa1f6126226f901fa1a89a9be16f6b20bf92feb20fca2b6a68a718e0ee11",
+        "3b468862cf09e9a019486efc3e6a2b584694a7208ab687a402b814e632ad71e6",
+        "119ae94144752fcef0aae7b5e7b6226f98cb582e375db275c3330b4eba0d0923",
+        "65da259479f889d6dce5dbb328d6d6017ac3593315ade128e736632b3a78f0cf",
+        "a6a8b43f668648645ec26deb5bdecc835c6e6389c46ab9d0cd24e2feb159f0ed",
+        "477f8c6785742aec64328b35329259ca8e47b2be25b3d8bd3d50d29255fd8511",
+        "c08d597aa698360c0b8c817c40e852db48a88fcf37ca6ee178e51549d8014f65",
+        "0cc9e270ae3b52c00305a62c50e2e8cba6700cd8e8c0ca1c86c6656efde6fe6c",
+        "218fc3969e0bf5f06d316be80273165f629aa6ff3c7249bbda01b47db802ea3b",
+        "405c55e249752fdb4e2ccdc7d3ae35b218c820552e8b95e2a3742932293d4fde",
+        "43745cb3e208156107c899b2aadee41e09a1d5ad3d0ad5047ab0fc08f4d0c414",
+        "722e70f90f735a18857793b0e2225aed1e0d0757c211cb7a4d5f4c0e1c4ec910",
+        "b9976f75cc44cc29b5f2871ee34058e7a77704393059b966c884ef2910d293b5",
+        "2667e2eb8735760545db13870d1b698ab13bb25716f83e4579463f9d1a87548f",
+        "16403e54ad6c9b0971affb76a9964a38a60bfa2a40073158e3a89e02bde7bb34",
+        "9c417a1299b3f183e2eaf221add7cf125d9c788b7789dc4296733c85da8817e3",
+        "99c471936d965dfdf51b888db2873ec525a806ea9931f0752e17d58406dc2644",
+        "bad45c75cdd77d3f0f8c61516ba514e4fc1e54c8629eff61995b9b668f496e75",
+        "af9ffbe52e46382c7d5d621e1ee7b60a4112cad767a801542efd124e7aceb84d"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -9575,5 +9653,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:51:37.807411Z"
+  "updated_at": "2026-12-31T18:52:33.615224Z"
 }
