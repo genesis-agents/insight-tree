@@ -118,7 +118,7 @@
       ]
     },
     "2026-12-31": {
-      "reserved": 60,
+      "reserved": 200,
       "slots": [
         "2026-12-31T10:00"
       ],
@@ -128,6 +128,12 @@
           "reserved": 40,
           "at": "2026-12-31T14:27:30.378265+00:00",
           "note": "Within existing 80/day only; includes 07:00 failed preflight (6), subsequent diagnostic reads and cold full-history clone, current deployment and verification. Explicit operator requested runtime recovery and completion of protected publishing under existing quota; preserve 10:00 plus one further 20-request ordinary slot. No additional capacity, no research claims or slot completion."
+        },
+        {
+          "kind": "operator-deployment",
+          "reserved": 140,
+          "at": "2026-12-31T20:25:52.738Z",
+          "note": "One-time explicitly authorized operator maintenance ceiling 200 total for this date (60 already reserved + 140 maintenance), including preflight, protected security source-group deployment and validation. Canonical routine 20/80 and four-slot rules unchanged; remaining ordinary admissions today do not pass the existing cap. No new research trigger or coverage claim."
         }
       ]
     }
@@ -136,7 +142,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-31T15:05:16.639642Z",
+  "updated_at": "2026-12-31T20:25:52.738Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
