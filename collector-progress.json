@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 65,
+    "requests": 74,
     "cap": 171,
-    "cursor": "crowncastle.com"
+    "cursor": "eaton.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -880,6 +880,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "mit.edu": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "northeastern.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "eaton.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -1284,5 +1311,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:35:23.300998Z"
+  "updated_at": "2026-12-31T00:36:09.324959Z"
 }

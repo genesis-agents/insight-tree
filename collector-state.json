@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 65,
+    "requests": 74,
     "cap": 171,
-    "cursor": "crowncastle.com"
+    "cursor": "eaton.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -880,6 +880,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "mit.edu": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "digitalocean.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cyrusone.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "northeastern.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "eaton.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
       }
     },
     "slots": [
@@ -3819,7 +3846,8 @@
         "549de931bad843bd6099e5d93f9a889434e9d1b9096f3d142423b155e14410a0",
         "19f660ca31ee658429a9c12277accc1352a6b4c180ab45783e0222533479e099",
         "d4036dc6704c52875baf61109eae171163434f14638de671c6c9f49aafcddb6b"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "d-matrix.ai": {
       "preferred_url": "https://www.d-matrix.ai/",
@@ -4412,8 +4440,8 @@
       "route_url": "https://www.digitalocean.com/",
       "preferred_url": "https://www.digitalocean.com/",
       "route_kind": "page",
-      "digest": "412a5cf69d45bc89a63522597a51194a878e04f52d1807e80c81ee0c948e8823",
-      "etag": "W/\"866nnq8qlw7in3\"",
+      "digest": "4359d112c73ec697b05256a84e22ff70361676876cad13c2f68a17db8e9516d9",
+      "etag": "W/\"7smspdmvj67ijc\"",
       "modified": null,
       "seen": [
         "33d8c2a2aea67b179bd8f609691abf208041a2c441a893194e40da95e2a2a753",
@@ -4498,7 +4526,8 @@
         "9756a0744dcd30615dcd2294e0176a8fbc5db28ce444ebefd0410157bc31b130",
         "0c5b65b154a88224a01471b2c1766c1cd9edfd88fda57edefe5c143ca5f399da",
         "fa812f7d85b89e6faf699850f73be21204833b1ef328a53ee682115e0cce8104"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "digitalrealty.com": {
       "route_url": "https://www.digitalrealty.com/",
@@ -4675,7 +4704,9 @@
         "7412721d0d859503117fda46b951c583be81f35cc376a5766d2faf650c3dc9ca"
       ]
     },
-    "eaton.com": {},
+    "eaton.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "echostar.com": {
       "route_url": "https://echostar.com/",
       "preferred_url": "https://echostar.com/",
@@ -7984,7 +8015,9 @@
         "51a4bfef018f176b8426c18dde434ddadc25e47c30be3cd7dcbd35eea6c4ba83"
       ]
     },
-    "mit.edu": {},
+    "mit.edu": {
+      "last_attempt_day": "2026-12-30"
+    },
     "mitsubishielectric.com": {},
     "mks.com": {
       "route_url": "https://www.mks.com/",
@@ -8419,7 +8452,9 @@
         "0377497e3ac219430b5c20e328e789e02ee12063afcd6167a201192675354de0"
       ]
     },
-    "northeastern.edu": {},
+    "northeastern.edu": {
+      "last_attempt_day": "2026-12-30"
+    },
     "nrc.canada.ca": {},
     "nrel.gov": {},
     "nsf.gov": {
@@ -9767,5 +9802,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:35:23.300998Z"
+  "updated_at": "2026-12-31T00:36:09.324959Z"
 }

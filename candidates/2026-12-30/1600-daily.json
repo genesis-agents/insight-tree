@@ -2699,6 +2699,38 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "mit.edu",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "digitalocean.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cyrusone.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "northeastern.edu",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "eaton.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
     }
   ]
 }
