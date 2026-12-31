@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 92,
+    "requests": 101,
     "cap": 171,
-    "cursor": "ericsson.com"
+    "cursor": "ercot.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -964,6 +964,33 @@
         "status": "blocked",
         "reason": "robots HTTP 403",
         "requests": 1
+      },
+      "opencompute.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "epri.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "ethernetalliance.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "optica.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "ercot.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1368,5 +1395,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:37:46.391670Z"
+  "updated_at": "2026-12-31T00:38:33.612982Z"
 }

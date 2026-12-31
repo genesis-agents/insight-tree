@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 92,
+    "requests": 101,
     "cap": 171,
-    "cursor": "ericsson.com"
+    "cursor": "ercot.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -964,6 +964,33 @@
         "status": "blocked",
         "reason": "robots HTTP 403",
         "requests": 1
+      },
+      "opencompute.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "epri.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "ethernetalliance.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "optica.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "ercot.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -5047,7 +5074,9 @@
       ],
       "last_attempt_day": "2026-12-30"
     },
-    "epri.com": {},
+    "epri.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "equinix.com": {
       "route_url": "https://www.equinix.com/",
       "preferred_url": "https://www.equinix.com/",
@@ -5127,7 +5156,7 @@
       "route_url": "https://www.ercot.com/",
       "preferred_url": "https://www.ercot.com/",
       "route_kind": "page",
-      "digest": "7fe9153fe96a6085a4880495b3f3b60397773a4d3bfe46e699f200e2a01028fa",
+      "digest": "046de27f380ccd130e6cd7021055815ae582e10439576425257e26fdb7163125",
       "etag": null,
       "modified": null,
       "seen": [
@@ -5211,7 +5240,8 @@
         "c73a07ec2a1a722a22610cb5c2e162d06c7335fa688a33d05e671a41e22f4d3e",
         "7fbea51ac0e857f6021f6107a49ffb57aa47a5076ac52461e4430a8adc03334c",
         "257df2608e0114b39c22eaf0900a7cc815b3a9b3859d21097488c4ce8514841b"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "ericsson.com": {
       "preferred_url": "https://www.ericsson.com/",
@@ -5232,7 +5262,9 @@
         "f12c6d00673269a1fdac46a3c7d8732ee19588c282262435de9df0f5ca447fcc"
       ]
     },
-    "ethernetalliance.org": {},
+    "ethernetalliance.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "everstream.net": {},
     "exfo.com": {
       "route_url": "https://www.exfo.com/",
@@ -9021,7 +9053,7 @@
       "route_kind": "page",
       "digest": "f03b206d03ada06182922f11d182abe2be7a206a5faad4164f964a8fc28ba58d",
       "etag": null,
-      "modified": "Sun, 27 Dec 2026 00:57:05 GMT",
+      "modified": "Thu, 31 Dec 2026 00:31:53 GMT",
       "seen": [
         "e279a5b3f95f787bce0450a24ad71f6247212e8af6d31698541dd6d582df735b",
         "afdecf212b1ebc52d2969644c38147a11f79b5cec867f8eef2575566b558834e",
@@ -9090,7 +9122,8 @@
         "cfef6791c9ddb54c4e764df797afe5c6467e18c6f51330b37cf357c8a647150d",
         "7eb49227427c80f18ea886af5bcad34cab81ebc8b1b7bc75c2c85bf8e6456317",
         "35f56f2a9253aca8575e14bba28ce18f48222452ec0a4e2bdc05d78d5b90ab6b"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "openlightphotonics.com": {
       "route_url": "https://openlightphotonics.com/",
@@ -9824,6 +9857,9 @@
     },
     "proofpoint.com": {
       "last_attempt_day": "2026-12-30"
+    },
+    "optica.org": {
+      "last_attempt_day": "2026-12-30"
     }
   },
   "rounds": [
@@ -9958,5 +9994,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:37:46.391670Z"
+  "updated_at": "2026-12-31T00:38:33.612982Z"
 }

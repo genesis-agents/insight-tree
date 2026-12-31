@@ -3438,6 +3438,38 @@
       "status": "blocked",
       "reason": "robots HTTP 403",
       "requests": 1
+    },
+    {
+      "domain": "opencompute.org",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "epri.com",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "ethernetalliance.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "optica.org",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
+    },
+    {
+      "domain": "ercot.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
