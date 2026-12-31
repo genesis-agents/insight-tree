@@ -114,5 +114,29 @@ class MarketLaneAndExpectations(unittest.TestCase):
     def test_runs_before_start_unaffected(self):
         self.assertTrue(validate(fixture(),RADAR,self.QREG))
 
+class StrictMarketAndFoundFacts(unittest.TestCase):
+    """From 2027-01-01 the market lane and the expectation queue cannot be met with a token."""
+    RADAR2={"version":1,"groups":[{"id":"optical","title":"Optical","seeds":["example.org"]},{"id":"wireless","title":"Wireless","seeds":["example.org"]}]}
+    QREG=MarketLaneAndExpectations.QREG
+    def make(self,groups=("optical","wireless"),opened=True):
+        r=fixture(); r["cadence"]="daily"; r["date"]="2027-01-02"; r["indicator_checks"]=[]
+        for q in r["queries"]: q["to"]="2027-01-02"; q["from"]="2026-01-02" if q["lane"]=="historical" else "2026-12-03"
+        for i,g in enumerate(groups):
+            r["queries"].append({"id":"market-"+g,"lane":"market","group":g,"window_days":30,"from":"2026-12-03","to":"2027-01-02",
+                "query":g+" vendor delay OR exit OR acquisition","status":"completed","opened_urls":["https://example.org/ir"] if opened else [],
+                "candidate_ids":[],"notes":"opened the investor page"})
+        r["expectation_checks"]=[MarketLaneAndExpectations.check(self,"prop:a"),MarketLaneAndExpectations.check(self,"gap:b"),MarketLaneAndExpectations.check(self,"stale:c","找到事实",["c1"])]
+        return r
+    def test_two_market_queries_over_two_groups_with_pages(self):
+        self.assertTrue(validate(self.make(),self.RADAR2,self.QREG))
+        for bad in (self.make(groups=("optical",)),self.make(groups=("optical","optical")),self.make(opened=False)):
+            with self.assertRaises(ValueError): validate(bad,self.RADAR2,self.QREG)
+    def test_found_fact_must_be_new_in_this_run(self):
+        r=self.make(); r["candidates"][0]["disposition"]="duplicate"
+        with self.assertRaises(ValueError): validate(r,self.RADAR2,self.QREG)
+        r=self.make(); r["candidates"][0]["disposition"]="held"; r["candidates"][0]["next_check"]="re-open filing next week"
+        for k in ("node_id","upload_issue","merge_pr"): r["candidates"][0][k]=None
+        self.assertTrue(validate(r,self.RADAR2,self.QREG))
+
 if __name__=="__main__":
     unittest.main()
