@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 74,
+    "requests": 84,
     "cap": 171,
-    "cursor": "eaton.com"
+    "cursor": "nsf.gov"
   },
   "day": {
     "date": "2026-12-30",
@@ -907,6 +907,35 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "dell.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "nrc.canada.ca": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "eia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "dish.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "nsf.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -4205,7 +4234,7 @@
       "preferred_url": "https://www.dell.com/en-us",
       "route_url": "https://www.dell.com/en-us",
       "route_kind": "page",
-      "digest": "529f6714a9ba49dffcf35171b1adb31eaf2be443b34e90f7a97042a197cae8a4",
+      "digest": "cf510d2024dc40f15ce618db3f32887bca916f49eaf239ed7a25cd10b2154582",
       "etag": null,
       "modified": null,
       "seen": [
@@ -4289,7 +4318,8 @@
         "571311ad05050adb912c17cce6b0a285a3e8331ba297994af49ddfbf58fea0e5",
         "85562f20db3925ce8bc76ef251f4ef2b03a47f06af18637df71773b721e9c122",
         "cb32209e3509bf83e4a195e2a1026fca6d560e4220909d3edb3b35b50f885efe"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "delloro.com": {
       "route_url": "https://www.delloro.com/",
@@ -4619,7 +4649,7 @@
       "preferred_url": "https://www.dish.com/",
       "route_kind": "page",
       "digest": "6f2e70b070795f11c806037a06096fabc5a017788ed1c97afc77b096ec91ec81",
-      "etag": "\"21a0c-6634e97cfa238\"",
+      "etag": "\"21a0c-6634e97cf5a36\"",
       "modified": "Wed, 23 Dec 2026 15:17:45 GMT",
       "seen": [
         "384c98b699ba231320a48f5589711f955b8f513b460e65684bfb42ef748de5ed",
@@ -4702,7 +4732,8 @@
         "6bce0e9873f41c4e4b40c3c001c0a30139ec0e505536d4c794f65a6949e6a6e7",
         "6c909df1f5e4e7c1a6a5bd1999fc4d6b9ba20c5104e729625c5c9b0ec591f247",
         "7412721d0d859503117fda46b951c583be81f35cc376a5766d2faf650c3dc9ca"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "eaton.com": {
       "last_attempt_day": "2026-12-30"
@@ -4788,7 +4819,7 @@
       "route_url": "https://www.eia.gov/",
       "preferred_url": "https://www.eia.gov/",
       "route_kind": "page",
-      "digest": "46f062573d4def69c3fdfdcdadb70eda2d4d83d254ff7a51319265551ce114de",
+      "digest": "14199e44ad3b13e7fa01f72b81da0819c6b82e8b15de567073ba4e323472f8b3",
       "etag": null,
       "modified": null,
       "seen": [
@@ -4873,7 +4904,8 @@
         "1479c75b46ea8cb6c52b13768014502cda3a9c48ef11a7bf58141af879e794c7",
         "50a4a7655c45662062077f53d8d242bb571b938b2a024a261189d8f419bfd38f",
         "81e72914ba20f78d31714ddf9bb35d7cfe5e5509917565b658b187f1d26fd061"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "energy.gov": {},
     "epoch.ai": {
@@ -8455,15 +8487,17 @@
     "northeastern.edu": {
       "last_attempt_day": "2026-12-30"
     },
-    "nrc.canada.ca": {},
+    "nrc.canada.ca": {
+      "last_attempt_day": "2026-12-30"
+    },
     "nrel.gov": {},
     "nsf.gov": {
       "route_url": "https://www.nsf.gov/",
       "preferred_url": "https://www.nsf.gov/",
       "route_kind": "page",
-      "digest": "9bc7b5cbec308100963b18c24a8e30a1f64eee75b183ada73173e318f6463eed",
-      "etag": "\"1798313764\"",
-      "modified": "Sat, 26 Dec 2026 19:36:04 GMT",
+      "digest": "8439547105a17f4fabd7bda0deb3a74692b1ce28511c46203aedc531c0d3fa8c",
+      "etag": "\"1798667405\"",
+      "modified": "Wed, 30 Dec 2026 21:50:05 GMT",
       "seen": [
         "da45cb08ed4b2f14125a0b843ec250ec90b1c4f52e8ba6a13e18b84ba4250b25",
         "1e80c4a23bad6327d612858c9d572bb5471eaae4c04fac176fdb249471e24c39",
@@ -8545,7 +8579,8 @@
         "1e9ec86238d36b4af5443822faa11c3a0f60a44c3c288065dd634b91c86ba46e",
         "66d1d5f3b371913b4dd017f5893581c5aab8e1d98030f320cf2553bc37278b12",
         "c4b2b16ef34eabd66cd2d2f490198058d5f9ffb17a38df2dae335cc7fa159021"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "ntia.gov": {
       "route_url": "https://www.ntia.gov/",
@@ -9802,5 +9837,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:36:09.324959Z"
+  "updated_at": "2026-12-31T00:37:03.142749Z"
 }
