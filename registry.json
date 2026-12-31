@@ -13304,6 +13304,102 @@
       "entity_issues": []
     },
     {
+      "source_type": "开源仓库初始发布提交（GitHub）",
+      "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
+      "summary": "MoonEP for PPU 初始发布：复制高负载专家跨 PPU 平衡专家并行计算，默认每 rank 填充前恰处理 S×K 行，附 M890P 基准与完整 dispatch/combine 实现。",
+      "event_date": "2026-12-30",
+      "event_key": "moonshot-moonep-ppu-initial-release-20261230",
+      "checked_date": "2026-12-30",
+      "title": "Moonshot AI 开源 MoonEP-PPU：将 MoE 专家并行扩展到国产 PPU，每 rank 恰处理 S×K 行",
+      "parent": "n-fabric",
+      "source_key": "url:https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
+      "id": "e-7f2eaa2d09fdca1ee19d15fe",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "MoonEP",
+        "MoE",
+        "专家并行",
+        "PPU"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "每 rank 处理行数",
+          "value": "S×K 行",
+          "context": "填充前默认口径，S 为每 rank token 数、K 为每 token 专家数，README 自述"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "moonep",
+            "mention": "MoonEP",
+            "verification": "仓库 README 称 MoonEP 通过复制忙专家跨 PPU 平衡 MoE 专家并行计算。",
+            "candidate": {
+              "name": "MoonEP",
+              "type": "project",
+              "aliases": [
+                "MoonEP",
+                "MoonEP-PPU",
+                "MoonEP for PPU"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ep",
+            "mention": "专家并行",
+            "verification": "README 称其平衡 mixture-of-experts 的 expert-parallel computation。",
+            "candidate": {
+              "name": "Expert Parallelism",
+              "type": "concept",
+              "aliases": [
+                "Expert Parallelism",
+                "专家并行"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "moonep",
+            "predicate": "implements",
+            "object": "ep",
+            "statement": "MoonEP 在 PPU 上实现复制高负载专家的专家并行负载均衡。",
+            "boundary": "限初始发布实现与 M890P 基准。",
+            "verification": "README 明确机制与每 rank S×K 行口径。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "development",
+              "source_locator": "README 首段",
+              "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 326,
+        "base_sha": "dace0787f806c9a5f75f89c035ab24d5ffc14e7a"
+      },
+      "path": "nodes/e-7f2eaa2d09fdca1ee19d15fe.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-11-30",
       "source_type": "运营商原始正式商用发布",
       "parent": "n-fabric",
@@ -32477,10 +32573,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 76,
-        "entity_candidates": 54,
-        "relation_candidates": 58,
+        "entity_candidates": 56,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -33860,6 +33956,65 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为收购公告与产品描述；收购无对应谓词，Dreadnode 测试 MCP 服务器属于测试对象关系，已登记谓词中没有“测试/评估”类型，不能写成 uses，因此不建立方向性关系。"
+        },
+        {
+          "id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "moonep",
+              "mention": "MoonEP",
+              "verification": "仓库 README 称 MoonEP 通过复制忙专家跨 PPU 平衡 MoE 专家并行计算。",
+              "candidate": {
+                "name": "MoonEP",
+                "type": "project",
+                "aliases": [
+                  "MoonEP",
+                  "MoonEP-PPU",
+                  "MoonEP for PPU"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ep",
+              "mention": "专家并行",
+              "verification": "README 称其平衡 mixture-of-experts 的 expert-parallel computation。",
+              "candidate": {
+                "name": "Expert Parallelism",
+                "type": "concept",
+                "aliases": [
+                  "Expert Parallelism",
+                  "专家并行"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "moonep",
+              "predicate": "implements",
+              "object": "ep",
+              "statement": "MoonEP 在 PPU 上实现复制高负载专家的专家并行负载均衡。",
+              "boundary": "限初始发布实现与 M890P 基准。",
+              "verification": "README 明确机制与每 rank S×K 行口径。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "development",
+                "source_locator": "README 首段",
+                "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-82c1c76b43e420446caa5a47",
@@ -35645,6 +35800,7 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
+        "e-7f2eaa2d09fdca1ee19d15fe",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
@@ -35703,7 +35859,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 168,
+      "verified_evidence": 169,
       "evidence_with_relations": 72,
       "entities_with_relations": 140,
       "trends_with_related_evidence_pending_review": 35,
@@ -39162,6 +39318,18 @@
           "source_type": "运营商官方试验公告",
           "checked_date": "2026-12-22",
           "parent": "w-ai-ran"
+        },
+        {
+          "id": "evt-c33a13b3cf416bdba3c26c8ee5b424a3",
+          "event_key": "moonshot-moonep-ppu-initial-release-20261230",
+          "evidence_id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "title": "Moonshot AI 开源 MoonEP-PPU：将 MoE 专家并行扩展到国产 PPU，每 rank 恰处理 S×K 行",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
+          "source_type": "开源仓库初始发布提交（GitHub）",
+          "checked_date": "2026-12-30",
+          "parent": "n-fabric"
         },
         {
           "id": "evt-c39012b037fda084e3ff8e4f61bf3469",
@@ -42788,6 +42956,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-f65dde6f2836f605b1225d0f8bb663bb",
+          "kind": "semantic_enrichment",
+          "target_id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-f79fe1197fc5a0f76013aee1b59e56cf",
           "kind": "semantic_enrichment",
           "target_id": "e-8f518bb6e4183958096d6c86",
@@ -43582,19 +43758,19 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 168,
+        "events": 169,
         "active_assertion_anchors": 109,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 99,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "c9f859ce27d15b1ab4c913e8ad60f4c1641100ae5fe043b5aaef26906eb32c03"
+      "snapshot": "86b213c45ed02b0210ea5c6684fc07b0ae89c208bfdabd4dd37f43c977cb9317"
     }
   },
   "trends": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "propositions": [
       {
         "id": "n-scaleup-eth",
@@ -43629,7 +43805,7 @@
           0,
           3
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43666,7 +43842,7 @@
           0,
           3
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43704,7 +43880,7 @@
           0,
           1
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43741,7 +43917,7 @@
           0,
           1
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43778,7 +43954,7 @@
           0,
           1
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43818,7 +43994,7 @@
           0,
           4
         ],
-        "days_to_horizon": 367,
+        "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
       },
@@ -43857,7 +44033,7 @@
           0,
           1
         ],
-        "days_to_horizon": 733,
+        "days_to_horizon": 732,
         "verdict": null,
         "state": "追踪中"
       }
@@ -44931,6 +45107,33 @@
       },
       {
         "kind": "node",
+        "id": "n-fabric",
+        "title": "AI 集群网络与互联",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-88a1a75812a05316",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-11-12",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-c2eabddef42b1a401de8bc44",
+          "e-82c1c76b43e420446caa5a47",
+          "e-7f2eaa2d09fdca1ee19d15fe"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "o-microled",
         "title": "短距 microLED 光互联",
         "signals": 3,
@@ -45588,6 +45791,27 @@
           "e-ac93d383b606cb804ac35eae"
         ],
         "fingerprint": "7e737f73aa97c1f377f3d2d966c80d6ea806f45b6b34bd58838be13cbb6d75b9"
+      },
+      {
+        "key": "node|n-fabric",
+        "title": "AI 集群网络与互联",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|n-fabric",
+            "evidence_ids": [
+              "e-7f2eaa2d09fdca1ee19d15fe",
+              "e-82c1c76b43e420446caa5a47",
+              "e-c2eabddef42b1a401de8bc44"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-7f2eaa2d09fdca1ee19d15fe",
+          "e-82c1c76b43e420446caa5a47",
+          "e-c2eabddef42b1a401de8bc44"
+        ],
+        "fingerprint": "b55928724c5035387fda145c08631e90db60b44acb3592aaf2a866bb0f4602be"
       },
       {
         "key": "node|o-cpo",
@@ -47184,7 +47408,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-12-21",
-        "age_days": 8,
+        "age_days": 9,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "云厂商实例页、NVIDIA/AMD 网卡规格中每加速器 scale-out 带宽。",
         "watch": [
@@ -47206,7 +47430,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-21",
-        "age_days": 8,
+        "age_days": 9,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商新闻稿中已开通长途或 DCI 链路的容量（Tb/s）。",
         "watch": [
@@ -47228,7 +47452,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 42,
+        "age_days": 43,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表中的 memory bandwidth TB/s。",
         "watch": [
@@ -47254,7 +47478,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 42,
+        "age_days": 43,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
         "watch": [
@@ -47280,7 +47504,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2026-11-17",
-        "age_days": 42,
+        "age_days": 43,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
         "watch": [
@@ -47306,7 +47530,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 22,
+        "age_days": 23,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡/技术报告中的 activated / active parameters 原句。",
         "watch": [
@@ -47328,7 +47552,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 22,
+        "age_days": 23,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "官方模型卡 context length 原句，注明是否为扩展后长度。",
         "watch": [
@@ -47350,7 +47574,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-07",
-        "age_days": 22,
+        "age_days": 23,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "开放权重模型官方模型卡/技术报告中的总参数量；Epoch AI 等数据库只作线索，数值以官方页面为准。",
         "watch": [
@@ -47372,7 +47596,7 @@
         "state": "单时点",
         "cadence": "发布",
         "last": "2026-12-12",
-        "age_days": 17,
+        "age_days": 18,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "技术报告中 pre-trained on N trillion tokens 原句。",
         "watch": [
@@ -47394,7 +47618,7 @@
         "state": "单时点",
         "cadence": "代际",
         "last": "2025-04-08",
-        "age_days": 630,
+        "age_days": 631,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "NVLink/UALink/TPU pod 官方规格中单个 scale-up 域的加速器数量。",
         "watch": [
@@ -47416,7 +47640,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-03-19",
-        "age_days": 285,
+        "age_days": 286,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "电网运营商、公用事业或数据中心运营商公告中的可调负载签约 MW/GW。",
         "watch": [
@@ -47438,7 +47662,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-07-22",
-        "age_days": 160,
+        "age_days": 161,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "FCC 公告、拍卖结果与法规文件中的新释放中频段 MHz。",
         "watch": [
@@ -47460,7 +47684,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-03",
-        "age_days": 26,
+        "age_days": 27,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "运营商/设备商 AI-RAN 试验或商用公告中的频谱效率增益百分比。",
         "watch": [
@@ -47482,7 +47706,7 @@
         "state": "单时点",
         "cadence": "事件",
         "last": "2026-12-17",
-        "age_days": 12,
+        "age_days": 13,
         "reason": "只有一个时点，需要补上一代/上一期或等下一期",
         "collect": "Zayo/Lumen/Corning 等官方新闻稿或财报中面向 AI 的新建路由英里数。",
         "watch": [

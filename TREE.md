@@ -211,6 +211,7 @@
           - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
         - [AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通](nodes/e-82c1c76b43e420446caa5a47.md) · 已核实
         - [Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元](nodes/e-c2eabddef42b1a401de8bc44.md) · 已核实
+        - [Moonshot AI 开源 MoonEP-PPU：将 MoE 专家并行扩展到国产 PPU，每 rank 恰处理 S×K 行](nodes/e-7f2eaa2d09fdca1ee19d15fe.md) · 已核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
