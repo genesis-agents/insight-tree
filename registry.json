@@ -29557,6 +29557,37 @@
         }
       },
       {
+        "id": "r-23fc68f31588888e3638550d",
+        "subject": "org-4bbefbbb5e93e5ee",
+        "predicate": "publishes",
+        "object": "concept-bf33583913c677da",
+        "evidence_ids": [
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "NIST 与 ODNI、ONCD、NSA、CISA 联合发布 PQC 迁移跟进声明并点名算法清单。",
+        "boundary": "限 2026-12-30 跟进声明内容。",
+        "verification": "NIST 页面载明发布日期、算法清单与五机构署名，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "research_artifact",
+          "mode": "publication",
+          "source_locator": {
+            "e-1516d443c91f71bd523216dc": "页面标题与签署机构段"
+          },
+          "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes 精确表达发布方向。"
+        },
+        "sources": [
+          {
+            "id": "e-1516d443c91f71bd523216dc",
+            "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-24fffb267dc2d4550d9c9553",
         "subject": "org-c47db7d91e32416a",
         "predicate": "participates_in_development",
@@ -29804,6 +29835,37 @@
           {
             "id": "e-a90d9817edae6eaaad1e1eb3",
             "source_url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-3515f65772fe550979874936",
+        "subject": "project-98840f6a82256c9e",
+        "predicate": "implements",
+        "object": "concept-f5438a04ef7e0677",
+        "evidence_ids": [
+          "e-76e1f084b8cf28f2552b5e68"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "BFPS 实现支持 zigzag 分区与非对角转移的上下文并行三阶段策略。",
+        "boundary": "限论文实验配置与 Ascend 950DT 平台。",
+        "verification": "arXiv 原文摘要明确三阶段设计与对数级通信，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-76e1f084b8cf28f2552b5e68": "Abstract"
+          },
+          "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements 精确表达实现方向。"
+        },
+        "sources": [
+          {
+            "id": "e-76e1f084b8cf28f2552b5e68",
+            "source_url": "https://arxiv.org/abs/2612.46190",
             "event_date": "2026-12-29"
           }
         ],
@@ -30183,6 +30245,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-46fbd00c86dd552950fe31fa",
+        "subject": "project-fba6333000084488",
+        "predicate": "implements",
+        "object": "concept-988bc6a6d668beb0",
+        "evidence_ids": [
+          "e-e34a024b62da502854260ed6"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "FasterOmni 实现压缩域取帧与跨查询缓存的编解码感知推理流水线。",
+        "boundary": "限论文模型与基准设置。",
+        "verification": "arXiv 原文摘要明确双阈值 I 帧门、异步预取与 EncoderCache，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e34a024b62da502854260ed6": "Abstract"
+          },
+          "predicate_reason": "FasterOmni 是实现该机制的软件系统，故用 implements 精确表达实现方向。"
+        },
+        "sources": [
+          {
+            "id": "e-e34a024b62da502854260ed6",
+            "source_url": "https://arxiv.org/abs/2612.46762",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-4739c3c556fd3230245acfe4",
@@ -32161,6 +32254,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-ed41b7d700634fc481a6f6bb",
+        "subject": "project-d7b66951e1205a8e",
+        "predicate": "uses",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-55934ff14da77a54ed60e8c2"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "LossSlice 利用共享 KV Cache 使上层只更新受监督位置而保留上下文访问。",
+        "boundary": "限 Shared-KV Transformer 与论文实验。",
+        "verification": "arXiv 原文摘要明确共享 KV 读取与梯度保留条件，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-55934ff14da77a54ed60e8c2": "Abstract"
+          },
+          "predicate_reason": "LossSlice 以共享 KV Cache 状态为手段实现稀疏更新，故用 uses 表达状态采用。"
+        },
+        "sources": [
+          {
+            "id": "e-55934ff14da77a54ed60e8c2",
+            "source_url": "https://arxiv.org/abs/2612.46746",
+            "event_date": "2026-12-29"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-f0599e98abc8e8a9dd3e0eaa",
         "subject": "org-5926e79c686d177c",
         "predicate": "develops",
@@ -32264,6 +32388,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-fd542ceb86aa5e58911ca4d8",
+        "subject": "project-4f5723d2027b31ed",
+        "predicate": "implements",
+        "object": "concept-3c94813a9122363b",
+        "evidence_ids": [
+          "e-7f2eaa2d09fdca1ee19d15fe"
+        ],
+        "checked_date": "2026-12-30",
+        "statement": "MoonEP 在 PPU 上实现复制高负载专家的专家并行负载均衡。",
+        "boundary": "限初始发布实现与 M890P 基准。",
+        "verification": "GitHub README 明确机制与每 rank S×K 行口径，2026-12-30 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-7f2eaa2d09fdca1ee19d15fe": "README 首段"
+          },
+          "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements 精确表达实现方向。"
+        },
+        "sources": [
+          {
+            "id": "e-7f2eaa2d09fdca1ee19d15fe",
+            "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-fec623575f9d3ca793a32807",
@@ -32556,6 +32711,18 @@
           "r-0d9550ece656c8ea4c1ef7a6",
           "r-7e59db5b56a4a041adca7d01",
           "r-4152637094f8161a3eba8d11"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-30-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-30",
+        "relation_ids": [
+          "r-3515f65772fe550979874936",
+          "r-fd542ceb86aa5e58911ca4d8",
+          "r-46fbd00c86dd552950fe31fa",
+          "r-ed41b7d700634fc481a6f6bb",
+          "r-23fc68f31588888e3638550d"
         ]
       },
       {
@@ -33256,10 +33423,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 76,
+        "pending": 69,
+        "closed": 81,
         "entity_candidates": 53,
-        "relation_candidates": 63,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -33525,28 +33692,9 @@
         },
         {
           "id": "e-1516d443c91f71bd523216dc",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "nist",
-              "predicate": "publishes",
-              "object": "guidance",
-              "statement": "NIST 与 ODNI、ONCD、NSA、CISA 联合发布 PQC 迁移跟进声明并点名算法清单。",
-              "boundary": "限 2026-12-30 跟进声明内容。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
-              "verification": "NIST 页面载明发布日期、算法清单与五机构署名。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "research_artifact",
-                "mode": "publication",
-                "source_locator": "页面标题与签署机构段",
-                "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
-              },
-              "state": "ready",
-              "subject_id": "org-4bbefbbb5e93e5ee",
-              "object_id": "concept-bf33583913c677da"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34240,28 +34388,9 @@
         },
         {
           "id": "e-55934ff14da77a54ed60e8c2",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "lossslice",
-              "predicate": "uses",
-              "object": "kvcache",
-              "statement": "LossSlice 利用共享 KV 使上层只更新受监督位置而保留上下文访问。",
-              "boundary": "限 Shared-KV Transformer 与论文实验。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
-              "verification": "原文摘要明确共享 KV 读取与梯度保留条件。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "information_state",
-                "mode": "experiment",
-                "source_locator": "Abstract",
-                "predicate_reason": "LossSlice 以共享 KV 状态为手段实现稀疏更新，故用 uses。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
-              },
-              "state": "ready",
-              "subject_id": "project-d7b66951e1205a8e",
-              "object_id": "tech-kv-cache"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34631,28 +34760,9 @@
         },
         {
           "id": "e-76e1f084b8cf28f2552b5e68",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "bfps",
-              "predicate": "implements",
-              "object": "cp",
-              "statement": "BFPS 实现支持 zigzag 分区与非对角转移的上下文并行三阶段策略。",
-              "boundary": "限论文实验配置与 Ascend 950DT 平台。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
-              "verification": "原文摘要明确三阶段设计与对数级通信。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Abstract",
-                "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
-              },
-              "state": "ready",
-              "subject_id": "project-98840f6a82256c9e",
-              "object_id": "concept-f5438a04ef7e0677"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -34709,28 +34819,9 @@
         },
         {
           "id": "e-7f2eaa2d09fdca1ee19d15fe",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "moonep",
-              "predicate": "implements",
-              "object": "ep",
-              "statement": "MoonEP 在 PPU 上实现复制高负载专家的专家并行负载均衡。",
-              "boundary": "限初始发布实现与 M890P 基准。",
-              "verification": "README 明确机制与每 rank S×K 行口径。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "README 首段",
-                "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements。"
-              },
-              "state": "ready",
-              "subject_id": "project-4f5723d2027b31ed",
-              "object_id": "concept-3c94813a9122363b"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -36050,28 +36141,9 @@
         },
         {
           "id": "e-e34a024b62da502854260ed6",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "fasteromni",
-              "predicate": "implements",
-              "object": "codec",
-              "statement": "FasterOmni 实现压缩域取帧与跨查询缓存的编解码感知推理流水线。",
-              "boundary": "限论文模型与基准设置。",
-              "verification": "原文摘要明确双阈值 I 帧门、异步预取与 EncoderCache。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Abstract",
-                "predicate_reason": "FasterOmni 是实现该机制的软件系统，故用 implements。"
-              },
-              "state": "ready",
-              "subject_id": "project-fba6333000084488",
-              "object_id": "concept-988bc6a6d668beb0"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -36604,8 +36676,8 @@
     },
     "health": {
       "verified_evidence": 173,
-      "evidence_with_relations": 72,
-      "entities_with_relations": 140,
+      "evidence_with_relations": 77,
+      "entities_with_relations": 149,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -40844,6 +40916,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-0c844bd6ad6749b629fd03af899a85b3",
+          "relation_id": "r-ed41b7d700634fc481a6f6bb",
+          "event_id": "evt-e005c1be875a02e025cc05bbe0e897a5",
+          "evidence_id": "e-55934ff14da77a54ed60e8c2",
+          "subject": "project-d7b66951e1205a8e",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.46746",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-0f745599e4bf5cc2b3b8699f7af6634c",
           "relation_id": "r-0d0f62ac2f621838d6bc95e5",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -40899,6 +40991,26 @@
           "source_url": "https://newsroom.bt.com/bt-strengthens-cyber-resilience-by-delivering-the-uks-first-intercity-quantum-safe-connectivity-with-ciena",
           "source_event_date": "2026-12-14",
           "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-14d57600c33bd5ea26cf1cfa610ad745",
+          "relation_id": "r-3515f65772fe550979874936",
+          "event_id": "evt-78c850ade7fbca71a2fe28700adf20c0",
+          "evidence_id": "e-76e1f084b8cf28f2552b5e68",
+          "subject": "project-98840f6a82256c9e",
+          "predicate": "implements",
+          "object": "concept-f5438a04ef7e0677",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.46190",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -41439,6 +41551,46 @@
           "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
           "source_event_date": "2026-12-23",
           "checked_date": "2026-12-24",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-522739f8db443021631cb07bb37c7497",
+          "relation_id": "r-fd542ceb86aa5e58911ca4d8",
+          "event_id": "evt-c33a13b3cf416bdba3c26c8ee5b424a3",
+          "evidence_id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "subject": "project-4f5723d2027b31ed",
+          "predicate": "implements",
+          "object": "concept-3c94813a9122363b",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "README 首段",
+          "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-576a260fb1011ca3ea0ad7666c573055",
+          "relation_id": "r-23fc68f31588888e3638550d",
+          "event_id": "evt-891e8b27ff78889244459e7f45c1cba8",
+          "evidence_id": "e-1516d443c91f71bd523216dc",
+          "subject": "org-4bbefbbb5e93e5ee",
+          "predicate": "publishes",
+          "object": "concept-bf33583913c677da",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "页面标题与签署机构段",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-30",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -42884,6 +43036,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-e42117200fe7a57fce00a7e7284a0953",
+          "relation_id": "r-46fbd00c86dd552950fe31fa",
+          "event_id": "evt-b948419dfa5b80fda60a534a56ad7c27",
+          "evidence_id": "e-e34a024b62da502854260ed6",
+          "subject": "project-fba6333000084488",
+          "predicate": "implements",
+          "object": "concept-988bc6a6d668beb0",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.46762",
+          "source_event_date": "2026-12-29",
+          "checked_date": "2026-12-30",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-e4abc65315d63c507492c3d4aef3e9b2",
           "relation_id": "r-fec623575f9d3ca793a32807",
           "event_id": "evt-849a7abb486a4cfc2fdb250d9599fb9a",
@@ -43382,14 +43554,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3f3291129503c8750ec810e299e44655",
-          "kind": "semantic_enrichment",
-          "target_id": "e-76e1f084b8cf28f2552b5e68",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
@@ -43614,25 +43778,9 @@
           "referenced_ids": []
         },
         {
-          "id": "task-c0c43641a6fdc83c0c0554dc6751982d",
-          "kind": "semantic_enrichment",
-          "target_id": "e-55934ff14da77a54ed60e8c2",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-c36213422af6267aabfccc0f5d0c5bf7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e34a024b62da502854260ed6",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -43697,14 +43845,6 @@
           "id": "task-d9f1fb9074767ce5cdec42366f788a39",
           "kind": "semantic_enrichment",
           "target_id": "e-753f1ee74534d379bb6bdd31",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-df5e07c39202e59488a3fccd22ad6229",
-          "kind": "semantic_enrichment",
-          "target_id": "e-1516d443c91f71bd523216dc",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -43785,14 +43925,6 @@
           "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
           "kind": "semantic_enrichment",
           "target_id": "e-9435a4fd45d1b8afd6a14acf",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-f65dde6f2836f605b1225d0f8bb663bb",
-          "kind": "semantic_enrichment",
-          "target_id": "e-7f2eaa2d09fdca1ee19d15fe",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -44594,14 +44726,14 @@
       "feedback": [],
       "metrics": {
         "events": 173,
-        "active_assertion_anchors": 109,
+        "active_assertion_anchors": 114,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 99,
-        "tasks": 152,
+        "structured_active_anchors": 104,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "74ffe94171cd9920e894dc0adea7282946a009e2c1336ec52c77bd8dfb029a55"
+      "snapshot": "de33a1cefe9b5214c7da637bcbf922fd90ea74fc02308828698da46628efd179"
     }
   },
   "trends": {
