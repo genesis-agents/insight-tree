@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 84,
+    "requests": 92,
     "cap": 171,
-    "cursor": "nsf.gov"
+    "cursor": "ericsson.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -936,6 +936,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "energy.gov": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "echostar.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nvidia.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "epoch.ai": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "ericsson.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
       }
     },
     "slots": [
@@ -1340,5 +1368,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:37:03.142749Z"
+  "updated_at": "2026-12-31T00:37:46.391670Z"
 }
