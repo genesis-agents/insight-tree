@@ -43,6 +43,7 @@
         - [Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年](nodes/e-ac93d383b606cb804ac35eae.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
+        - [NRG 与未具名超大规模云厂商签约约 1 GW 数据中心负荷，Donie 共址新建 1.2 GW 燃气机组](nodes/e-235db6fabbc7e4b729e00de7.md) · 已核实
         - [PJM 2029/2030 容量拍卖缺口扩至 16,313 MW：数据中心负荷增速为首要驱动，拟对未带自有电源的大负荷实行非 firm 供电](nodes/e-cb4d733a437856bacd360b5f.md) · 已核实
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
       - [GPU 功率感知时间超分辨率：由 1 Hz 级 NVML 遥测重建 20 Hz 功率轨迹，单请求能耗归因误差从 14.3% 降至 1.55%](nodes/e-834785e0db04aa299dc339f8.md) · 已核实
@@ -61,6 +62,7 @@
         - [Palo Alto Networks 拟收购 Terra Security，将智能体进攻性安全并入 Cortex 与 Unit 42](nodes/e-158405ae5c7b65e1a5a7f1ca.md) · 已核实
         - [Trojan Workers 实证分布式推理单层节点可隐蔽扰动激活：检测 AUROC 从近完美降至近随机](nodes/e-e5e4051f4cf8cb7d940ca194.md) · 已核实
       - [Proofpoint 完成约 63 亿美元全现金收购 Varonis，合并数据与 AI 安全平台](nodes/e-c2da9254bbb6a1798e163c7c.md) · 已核实
+      - [ProtoGuard 以形式化协议治理多智能体协作：宏平均任务完成率从 4.1% 升至 98.9%](nodes/e-e87fe329bb27286222f26868.md) · 已核实
     - [通信与连接安全](nodes/sec-connectivity.md) · 结构
       - [后量子密码与安全协议演进](nodes/sec-pqc.md) · 结构
         - [5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256](nodes/e-1173d7fe8c68146d7c3ddcad.md) · 已核实
@@ -220,6 +222,7 @@
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
+          - [FaP 将长上下文 KV Cache 压缩至 3 bit：LongBench 保留 73%–83% 原答案，驻留缓存仅为 FP16 的 0.19 倍](nodes/e-43bdf34ff0831eb9939a2fe1.md) · 已核实
           - [LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token](nodes/e-2d74ef904bedc3214d6a55be.md) · 已核实
           - [LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差](nodes/e-55934ff14da77a54ed60e8c2.md) · 已核实
           - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实

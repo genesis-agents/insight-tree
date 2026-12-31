@@ -7566,6 +7566,106 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+      "checked_date": "2026-12-31",
+      "summary": "NRG 宣布签署长期 PPA 服务约 1 GW 新数据中心负荷，为其 Bring Your Own Power 策略首个项目：新建负荷与新建可调度发电配对。",
+      "event_key": "nrg-byop-donie-1gw-ppa-20261230",
+      "parent": "ai-grid-workload-orchestration",
+      "title": "NRG 与未具名超大规模云厂商签约约 1 GW 数据中心负荷，Donie 共址新建 1.2 GW 燃气机组",
+      "event_date": "2026-12-30",
+      "source_type": "厂商官方新闻稿",
+      "source_key": "url:https://nrg.com/en/about/newsroom/2026/46251",
+      "id": "e-235db6fabbc7e4b729e00de7",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NRG",
+        "Bring Your Own Power",
+        "数据中心电力",
+        "ERCOT"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-31",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "AI 算力电力规模承诺",
+          "value": "约 1 GW",
+          "context": "NRG 与未具名投资级超大规模云厂商 PPA 服务的新数据中心负荷，官方新闻稿",
+          "as_of": "2026-12-30",
+          "basis": "厂商宣布计划",
+          "indicator": "ai-compute-commitment-gw",
+          "number": 1,
+          "subject": "NRG Donie 共址数据中心负荷"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nrg",
+            "mention": "NRG",
+            "verification": "NRG Energy：原文称 NRG 签署 PPA 并将开发运营共址燃气电厂。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "NRG Energy",
+              "type": "organization",
+              "aliases": [
+                "NRG Energy",
+                "NRG"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "byop",
+            "mention": "Bring Your Own Power",
+            "verification": "Bring Your Own Power：原文称 BYOP 策略将新建大负荷与新建可调度发电配对。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "Bring Your Own Power",
+              "type": "concept",
+              "aliases": [
+                "Bring Your Own Power",
+                "BYOP"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "nrg",
+            "predicate": "uses",
+            "object": "byop",
+            "statement": "NRG 采用 Bring Your Own Power 策略将约 1 GW 新负荷与 1.2 GW 新建发电配对。",
+            "boundary": "限 Donie 首个项目与宣布口径。",
+            "verification": "原文明确 NRG 与 Bring Your Own Power 的关系：原文明确首个 BYOP 项目与配对结构。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "documented_operation",
+              "source_locator": "Section: 首段",
+              "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 341,
+        "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb"
+      },
+      "path": "nodes/e-235db6fabbc7e4b729e00de7.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "source_type": "开源项目提交记录（lmdeploy GitHub）",
       "title": "lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持",
       "source_url": "https://github.com/InternLM/lmdeploy/commit/bf902cd250926d7946076d93bc9e3d9c4c2d4602",
@@ -9710,6 +9810,106 @@
           "type": "technology",
           "matched_aliases": [
             "多轨光放大器"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "source_url": "https://arxiv.org/abs/2612.49014",
+      "checked_date": "2026-12-31",
+      "summary": "FaP 为免训练 KV Cache 变换编码器：每层学习多个主成分基按 token 类型选基，RoPE 兼容坐标编码 Key，系数 0–8 bit 自适应分配且元数据计入预算。",
+      "event_key": "fap-kv-cache-3bit-transform-coding-20261230",
+      "parent": "n-kv1",
+      "title": "FaP 将长上下文 KV Cache 压缩至 3 bit：LongBench 保留 73%–83% 原答案，驻留缓存仅为 FP16 的 0.19 倍",
+      "event_date": "2026-12-30",
+      "source_type": "预印本论文（arXiv）",
+      "source_key": "url:https://arxiv.org/abs/2612.49014",
+      "id": "e-43bdf34ff0831eb9939a2fe1",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FaP",
+        "KV Cache",
+        "3 bit",
+        "长上下文"
+      ],
+      "related": [],
+      "entities": [
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-31",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "驻留缓存相对 FP16",
+          "value": "0.19 倍",
+          "context": "3.0 bit/元素真实字节缓冲，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "fap",
+            "mention": "FaP",
+            "verification": "原文称 FaP 为免训练 KV Cache 变换编码器。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "FaP",
+              "type": "project",
+              "aliases": [
+                "FaP"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文称 KV Cache 主导长上下文推理内存并跨内存层存储共享。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "fap",
+            "predicate": "implements",
+            "object": "kvcache",
+            "statement": "FaP 实现面向 KV Cache 的多基变换编码与自适应 bit 分配。",
+            "boundary": "限论文模型与记账口径。",
+            "verification": "原文明确 FaP 与 KV Cache 的关系：原文摘要明确编码机制。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "Section: Abstract",
+              "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-2d74ef904bedc3214d6a55be"
+        ],
+        "rationale": "近邻 LEND 为草稿模型读远端 KV Cache 的投机解码方法；本条 FaP 为 KV Cache 3 bit 变换编码压缩，机制与事件不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 341,
+        "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb"
+      },
+      "path": "nodes/e-43bdf34ff0831eb9939a2fe1.md",
+      "resolved_entities": [
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
           ]
         }
       ],
@@ -23480,6 +23680,101 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://arxiv.org/abs/2612.48936",
+      "checked_date": "2026-12-31",
+      "summary": "ProtoGuard 基于多方会话类型（MPST）生成并验证全局交互协议，派生角色契约，经提示、确定性监控、交付前门控与协议感知调度治理运行时执行。",
+      "event_key": "protoguard-formal-protocol-multi-agent-20261230",
+      "parent": "sec-ai-native",
+      "title": "ProtoGuard 以形式化协议治理多智能体协作：宏平均任务完成率从 4.1% 升至 98.9%",
+      "event_date": "2026-12-30",
+      "source_type": "预印本论文（arXiv）",
+      "source_key": "url:https://arxiv.org/abs/2612.48936",
+      "id": "e-e87fe329bb27286222f26868",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "ProtoGuard",
+        "多智能体",
+        "形式化协议",
+        "MPST"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-31",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "宏平均目标完成率",
+          "value": "98.9%",
+          "context": "跨基准与模型设置，完整配置，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "protoguard",
+            "mention": "ProtoGuard",
+            "verification": "原文称 ProtoGuard 将多智能体交互指定为形式化协议并连接静态验证与运行时治理。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "ProtoGuard",
+              "type": "project",
+              "aliases": [
+                "ProtoGuard"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "mpst",
+            "mention": "MPST",
+            "verification": "Multiparty Session Types：原文称 ProtoGuard 建立在 MPST 之上，后者提供通信安全与进展保证。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "Multiparty Session Types",
+              "type": "concept",
+              "aliases": [
+                "Multiparty Session Types",
+                "MPST",
+                "多方会话类型"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "protoguard",
+            "predicate": "uses",
+            "object": "mpst",
+            "statement": "ProtoGuard 采用多方会话类型作为协议验证与角色契约派生的形式基础。",
+            "boundary": "限论文框架与基准设置。",
+            "verification": "原文明确 ProtoGuard 与 MPST 的关系：原文摘要明确 Building on MPST。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Section: Abstract",
+              "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 341,
+        "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb"
+      },
+      "path": "nodes/e-e87fe329bb27286222f26868.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "summary": "研究提出两种基于 Kolmogorov-Arnold 网络的无乘法非线性均衡算法，并在 112 Gb/s PAM4 C 波段无源光网络实验中演示可靠的低复杂度均衡。",
       "title": "112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路",
       "event_date": "2026-12-24",
@@ -33512,10 +33807,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
+        "pending": 73,
         "closed": 81,
-        "entity_candidates": 55,
-        "relation_candidates": 59,
+        "entity_candidates": 60,
+        "relation_candidates": 62,
         "trend_candidates": 4
       },
       "items": [
@@ -33937,6 +34232,64 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-235db6fabbc7e4b729e00de7",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "nrg",
+              "mention": "NRG",
+              "verification": "NRG Energy：原文称 NRG 签署 PPA 并将开发运营共址燃气电厂。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "NRG Energy",
+                "type": "organization",
+                "aliases": [
+                  "NRG Energy",
+                  "NRG"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "byop",
+              "mention": "Bring Your Own Power",
+              "verification": "Bring Your Own Power：原文称 BYOP 策略将新建大负荷与新建可调度发电配对。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "Bring Your Own Power",
+                "type": "concept",
+                "aliases": [
+                  "Bring Your Own Power",
+                  "BYOP"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "nrg",
+              "predicate": "uses",
+              "object": "byop",
+              "statement": "NRG 采用 Bring Your Own Power 策略将约 1 GW 新负荷与 1.2 GW 新建发电配对。",
+              "boundary": "限 Donie 首个项目与宣布口径。",
+              "verification": "原文明确 NRG 与 Bring Your Own Power 的关系：原文明确首个 BYOP 项目与配对结构。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "documented_operation",
+                "source_locator": "Section: 首段",
+                "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-23e371bbda7ab66114b3cd42",
           "state": "closed",
           "entities": [],
@@ -34346,6 +34699,48 @@
               "state": "ready",
               "subject_id": "org-2ab6d53e717a0e0d",
               "object_id": "tech-2d23e708c795dcaa"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-43bdf34ff0831eb9939a2fe1",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fap",
+              "mention": "FaP",
+              "verification": "原文称 FaP 为免训练 KV Cache 变换编码器。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "FaP",
+                "type": "project",
+                "aliases": [
+                  "FaP"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "fap",
+              "predicate": "implements",
+              "object": "kvcache",
+              "statement": "FaP 实现面向 KV Cache 的多基变换编码与自适应 bit 分配。",
+              "boundary": "限论文模型与记账口径。",
+              "verification": "原文明确 FaP 与 KV Cache 的关系：原文摘要明确编码机制。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "Section: Abstract",
+                "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
             }
           ],
           "trend_candidates": [],
@@ -36419,6 +36814,64 @@
           "no_relation_reason": "NPO/CPO 共用技术构件不是因果、通用必要条件或同义关系；2D VCSEL NPO 模块图片并未提供独立测试条件，暂不将其泛化为正式采用关系。"
         },
         {
+          "id": "e-e87fe329bb27286222f26868",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "protoguard",
+              "mention": "ProtoGuard",
+              "verification": "原文称 ProtoGuard 将多智能体交互指定为形式化协议并连接静态验证与运行时治理。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "ProtoGuard",
+                "type": "project",
+                "aliases": [
+                  "ProtoGuard"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "mpst",
+              "mention": "MPST",
+              "verification": "Multiparty Session Types：原文称 ProtoGuard 建立在 MPST 之上，后者提供通信安全与进展保证。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "Multiparty Session Types",
+                "type": "concept",
+                "aliases": [
+                  "Multiparty Session Types",
+                  "MPST",
+                  "多方会话类型"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "protoguard",
+              "predicate": "uses",
+              "object": "mpst",
+              "statement": "ProtoGuard 采用多方会话类型作为协议验证与角色契约派生的形式基础。",
+              "boundary": "限论文框架与基准设置。",
+              "verification": "原文明确 ProtoGuard 与 MPST 的关系：原文摘要明确 Building on MPST。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Section: Abstract",
+                "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-e9064eba74468bcc57e123d3",
           "state": "closed",
           "entities": [],
@@ -36759,6 +37212,7 @@
     "gaps": {
       "evidence_without_entities": [
         "e-04b5d45af1e6fe6028b6ee13",
+        "e-235db6fabbc7e4b729e00de7",
         "e-2a83a69dd980f1033c0dc40d",
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
@@ -36770,7 +37224,8 @@
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
         "e-b91cdd64878bf7f0f5f8a5fe",
-        "e-c2eabddef42b1a401de8bc44"
+        "e-c2eabddef42b1a401de8bc44",
+        "e-e87fe329bb27286222f26868"
       ],
       "trends_without_explicit_support": [
         "n-autonomy",
@@ -36823,7 +37278,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 174,
+      "verified_evidence": 177,
       "evidence_with_relations": 77,
       "entities_with_relations": 149,
       "trends_with_related_evidence_pending_review": 35,
@@ -37343,6 +37798,104 @@
         "state": "review_existing"
       },
       {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 9,
+        "candidate_evidence": [
+          {
+            "id": "e-43bdf34ff0831eb9939a2fe1",
+            "title": "FaP 将长上下文 KV Cache 压缩至 3 bit：LongBench 保留 73%–83% 原答案，驻留缓存仅为 FP16 的 0.19 倍",
+            "source_url": "https://arxiv.org/abs/2612.49014",
+            "source_type": "预印本论文（arXiv）",
+            "event_date": "2026-12-30",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-55934ff14da77a54ed60e8c2",
+            "title": "LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差",
+            "source_url": "https://arxiv.org/abs/2612.46746",
+            "source_type": "预印本论文（arXiv）",
+            "event_date": "2026-12-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-2d74ef904bedc3214d6a55be",
+            "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+            "source_url": "https://arxiv.org/abs/2612.45079",
+            "source_type": "原始论文（arXiv）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e18fd34e3b49d769b93a2363",
+            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
+            "source_url": "https://arxiv.org/abs/2612.38927v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv3",
         "title": "KV 感知路由",
         "related_verified_events": 9,
@@ -37531,94 +38084,6 @@
             "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-16",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv1",
-        "title": "实例内 Prefix 与 KV 复用",
-        "related_verified_events": 8,
-        "candidate_evidence": [
-          {
-            "id": "e-55934ff14da77a54ed60e8c2",
-            "title": "LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差",
-            "source_url": "https://arxiv.org/abs/2612.46746",
-            "source_type": "预印本论文（arXiv）",
-            "event_date": "2026-12-29",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-2d74ef904bedc3214d6a55be",
-            "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
-            "source_url": "https://arxiv.org/abs/2612.45079",
-            "source_type": "原始论文（arXiv）",
-            "event_date": "2026-12-28",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e40d5f24784852c4c2cc85d4",
-            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
-            "source_url": "https://arxiv.org/abs/2612.39579",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e18fd34e3b49d769b93a2363",
-            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
-            "source_url": "https://arxiv.org/abs/2612.38927v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962bd363a12fcfc2238487d9",
-            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
-            "source_url": "https://arxiv.org/abs/2612.38356v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-layer",
-            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
-            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-07-30",
             "reasons": [
               "related"
             ]
@@ -40352,6 +40817,18 @@
           "parent": "w-ai-ran"
         },
         {
+          "id": "evt-c1f7f39c4d7a30592f02c50f3cffa2b7",
+          "event_key": "nrg-byop-donie-1gw-ppa-20261230",
+          "evidence_id": "e-235db6fabbc7e4b729e00de7",
+          "title": "NRG 与未具名超大规模云厂商签约约 1 GW 数据中心负荷，Donie 共址新建 1.2 GW 燃气机组",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+          "source_type": "厂商官方新闻稿",
+          "checked_date": "2026-12-31",
+          "parent": "ai-grid-workload-orchestration"
+        },
+        {
           "id": "evt-c33a13b3cf416bdba3c26c8ee5b424a3",
           "event_key": "moonshot-moonep-ppu-initial-release-20261230",
           "evidence_id": "e-7f2eaa2d09fdca1ee19d15fe",
@@ -40484,6 +40961,18 @@
           "parent": "w-arch"
         },
         {
+          "id": "evt-d2d134c49f127dcd0f09febf32857bf2",
+          "event_key": "protoguard-formal-protocol-multi-agent-20261230",
+          "evidence_id": "e-e87fe329bb27286222f26868",
+          "title": "ProtoGuard 以形式化协议治理多智能体协作：宏平均任务完成率从 4.1% 升至 98.9%",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.48936",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-31",
+          "parent": "sec-ai-native"
+        },
+        {
           "id": "evt-d321fea78acefd956f266991ed5db4ba",
           "event_key": "kan-multiplier-free-equalization-112g-pon-20261224",
           "evidence_id": "e-e9064eba74468bcc57e123d3",
@@ -40494,6 +40983,18 @@
           "source_type": "原始论文预印本（arXiv eess.SP）",
           "checked_date": "2026-12-27",
           "parent": "o-transport"
+        },
+        {
+          "id": "evt-d468252df386800c367cf63c4df61f58",
+          "event_key": "fap-kv-cache-3bit-transform-coding-20261230",
+          "evidence_id": "e-43bdf34ff0831eb9939a2fe1",
+          "title": "FaP 将长上下文 KV Cache 压缩至 3 bit：LongBench 保留 73%–83% 原答案，驻留缓存仅为 FP16 的 0.19 倍",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.49014",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-31",
+          "parent": "n-kv1"
         },
         {
           "id": "evt-d536b02d41854a88f5cef9caadd66034",
@@ -43612,6 +44113,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-055baadb9afc161b40ef553bb42b4477",
+          "kind": "semantic_enrichment",
+          "target_id": "e-235db6fabbc7e4b729e00de7",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-0636efaae8e41a602920be9789780a4f",
           "kind": "semantic_enrichment",
           "target_id": "e-dc29a268c7324ee8939eabde",
@@ -43655,6 +44164,14 @@
           "id": "task-1762ffd5656d47002ac1dab4db189505",
           "kind": "semantic_enrichment",
           "target_id": "e-bb82a00a82ccf8aaf475c05a",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-1b066782ce6028863d829d2ed9946014",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e87fe329bb27286222f26868",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -43927,6 +44444,14 @@
           "id": "task-b55121a430dc168e046f63f01100cd9e",
           "kind": "semantic_enrichment",
           "target_id": "e-4f483ac1f20633d8ac54019e",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-b55f9a8466dfc7c0476c03fef3314d3f",
+          "kind": "semantic_enrichment",
+          "target_id": "e-43bdf34ff0831eb9939a2fe1",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -44658,6 +45183,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-43bdf34ff0831eb9939a2fe1",
             "e-55934ff14da77a54ed60e8c2",
             "e-2d74ef904bedc3214d6a55be",
             "e-e40d5f24784852c4c2cc85d4",
@@ -44904,15 +45430,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 174,
+        "events": 177,
         "active_assertion_anchors": 114,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 104,
-        "tasks": 148,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "773ec75535a97087881e69e698b1968bd9b12c2baa58b44416abbfe09ba0a239"
+      "snapshot": "5789d4f45964671446deb790f840558c8a2ef709a77615bf632f977f61c89b7e"
     }
   },
   "trends": {
@@ -46302,6 +46828,33 @@
       },
       {
         "kind": "node",
+        "id": "ai-grid-workload-orchestration",
+        "title": "电网感知 AI 负载编排与算电协同",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-056e4910c0bd0594",
+          "org-ce1aa6a4d6926b4a"
+        ],
+        "first": "2026-12-15",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-34317325746f602708d10d78",
+          "e-cb4d733a437856bacd360b5f",
+          "e-235db6fabbc7e4b729e00de7"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "ai-modular-power-cooling",
         "title": "模块化供电与液冷",
         "signals": 3,
@@ -47020,6 +47573,27 @@
         "fingerprint": "5211b905a62f22098c9c6a2dd2b43d33eb873cf054b40cf0330efd4526dde4e8"
       },
       {
+        "key": "node|ai-grid-workload-orchestration",
+        "title": "电网感知 AI 负载编排与算电协同",
+        "theme": "ai-infrastructure",
+        "members": [
+          {
+            "key": "node|ai-grid-workload-orchestration",
+            "evidence_ids": [
+              "e-235db6fabbc7e4b729e00de7",
+              "e-34317325746f602708d10d78",
+              "e-cb4d733a437856bacd360b5f"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-235db6fabbc7e4b729e00de7",
+          "e-34317325746f602708d10d78",
+          "e-cb4d733a437856bacd360b5f"
+        ],
+        "fingerprint": "84b91ad2c74fa6e863c4bfca8c82c39fa07330318ca798d9b0218ab74fc5379c"
+      },
+      {
         "key": "node|ai-modular-power-cooling",
         "title": "模块化供电与液冷",
         "theme": "ai-infrastructure",
@@ -47353,7 +47927,7 @@
       {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
-        "signals": 3
+        "signals": 4
       },
       {
         "id": "n-kv2",
@@ -48543,14 +49117,26 @@
         ],
         "cadence": "事件",
         "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
-        "observations": [],
+        "observations": [
+          {
+            "indicator": "ai-compute-commitment-gw",
+            "evidence_id": "e-235db6fabbc7e4b729e00de7",
+            "metric_label": "AI 算力电力规模承诺",
+            "value": 1,
+            "subject": "NRG Donie 共址数据中心负荷",
+            "basis": "厂商宣布计划",
+            "date": "2026-12-30",
+            "file": "leaf",
+            "context": "NRG 与未具名投资级超大规模云厂商 PPA 服务的新数据中心负荷，官方新闻稿"
+          }
+        ],
         "coverage": {
-          "points": 0,
-          "subjects": 0,
-          "dates": 0,
-          "first": null,
-          "last": null,
-          "state": "未覆盖"
+          "points": 1,
+          "subjects": 1,
+          "dates": 1,
+          "first": "2026-12-30",
+          "last": "2026-12-30",
+          "state": "单时点"
         }
       }
     ],
@@ -48598,32 +49184,6 @@
           {
             "name": "About Amazon",
             "url": "https://www.aboutamazon.com/news"
-          }
-        ],
-        "last_checked": "2026-12-30",
-        "last_outcome": "无新数值"
-      },
-      {
-        "id": "ai-compute-commitment-gw",
-        "name": "AI 算力电力规模承诺",
-        "state": "未覆盖",
-        "cadence": "事件",
-        "last": null,
-        "age_days": null,
-        "reason": "还没有任何数值",
-        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
-        "watch": [
-          {
-            "name": "OpenAI 新闻",
-            "url": "https://openai.com/news/"
-          },
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
           }
         ],
         "last_checked": "2026-12-30",
@@ -48944,6 +49504,32 @@
           {
             "name": "Ciena 新闻",
             "url": "https://www.ciena.com/about/newsroom"
+          }
+        ],
+        "last_checked": "2026-12-30",
+        "last_outcome": "无新数值"
+      },
+      {
+        "id": "ai-compute-commitment-gw",
+        "name": "AI 算力电力规模承诺",
+        "state": "单时点",
+        "cadence": "事件",
+        "last": "2026-12-30",
+        "age_days": 0,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "双方官方新闻稿中的 GW 数与部署时间表原句。",
+        "watch": [
+          {
+            "name": "OpenAI 新闻",
+            "url": "https://openai.com/news/"
+          },
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
           }
         ],
         "last_checked": "2026-12-30",

@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "issue": 341,
+  "base_sha": "f8a9dfa481b8722e1d6ad61202db4ee32b0e22fb",
+  "agent": "star-digest",
+  "accepted_count": 3,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-3e7143729d056ff82d59ec47",
+      "event_key": "gennova-compute-state-disaggregation-ascend-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kvdn"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: tech-kvdn"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-e87fe329bb27286222f26868",
+      "event_key": "protoguard-formal-protocol-multi-agent-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-e98bbc6bcaca0a4fa4a8595b",
+      "event_key": "reflection-beam10-fp8-nvfp4-inference-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-279ee1d8ae8417a8466bf4b9",
+          "title": "FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径",
+          "score": 0.368,
+          "title_similarity": 0.232,
+          "shared_entities": [],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "flashinfer-d512-mla-moe-low-precision-20261228"
+        }
+      ],
+      "resolved_entities": [
+        "project-9c37b3650271bbb4",
+        "tech-98c013307c4a5345"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: project-9c37b3650271bbb4"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-43bdf34ff0831eb9939a2fe1",
+      "event_key": "fap-kv-cache-3bit-transform-coding-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-2d74ef904bedc3214d6a55be",
+          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+          "score": 0.434,
+          "title_similarity": 0.272,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "lend-speculative-decoding-1m-20261228"
+        }
+      ],
+      "resolved_entities": [
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-b222d3526ec64ed779892850",
+      "event_key": "invarikv-bit-reproducible-inference-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: tech-kv-cache"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-6792573a9675bbcabbb97805",
+      "event_key": "kopin-fabricai-neural-io-microled-ces2027-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-o-micro",
+          "title": "Hyperlume / Credo：宽并行 microLED 光互联",
+          "score": 0.423,
+          "title_similarity": 0.309,
+          "shared_entities": [
+            "tech-microled"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "credo-hyperlume-acquisition-20250929"
+        }
+      ],
+      "resolved_entities": [
+        "tech-microled"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_ontology",
+      "reason": "declare all resolved canonical IDs: tech-microled"
+    },
+    {
+      "record": 6,
+      "candidate_id": "e-235db6fabbc7e4b729e00de7",
+      "event_key": "nrg-byop-donie-1gw-ppa-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
