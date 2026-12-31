@@ -27,6 +27,7 @@ jobs:
           python3 scripts/tests/test_proposition_binding.py
           python3 scripts/tests/test_discovery_guard.py
           python3 scripts/tests/test_source_guard.py
+          python3 scripts/tests/test_security_group.py
           python3 scripts/tests/test_write_lease.py
           python3 scripts/tests/test_growth_policy.py
           python3 scripts/tests/test_layer_growth.py
@@ -75,7 +76,9 @@ jobs:
             fi
             python3 scripts/guards/discovery_guard.py --append-guard
           fi
-          if [[ "$GITHUB_REF_NAME" == source-admission/* ]] || grep -Eq '^discovery/(sources/|radar\.json$)' <<< "$changed"; then
+          if [[ "$GITHUB_REF_NAME" == source-group/security-* ]]; then
+            python3 scripts/guards/source_group_guard.py
+          elif [[ "$GITHUB_REF_NAME" == source-admission/* ]] || grep -Eq '^discovery/(sources/|radar\.json$)' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != source-admission/* ]]; then
               echo "Source records and radar edits require a source-admission branch and guard." >&2
               exit 1
