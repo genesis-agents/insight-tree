@@ -61,5 +61,14 @@ class RevisionTests(unittest.TestCase):
             self.assertEqual(review_delta(containing(day,cadence),{"late":day},set()),{"late"})
 
 
+class FreshestFirst(unittest.TestCase):
+    def test_newest_missing_report_is_planned_first_and_old_backlog_stays(self):
+        from synthesis_cycle import plan
+        units=plan(date(2027,1,4),"a"*40,{},{"nodes":[]},lambda sha:{"nodes":[]},{"as_of":"2026-09-01"})
+        firsts=[(u["cadence"],u["period_end"]) for u in units]
+        self.assertEqual(firsts[0],("weekly","2027-01-03"))
+        self.assertIn(("quarterly","2026-09-30"),firsts)
+        self.assertLess(firsts.index(("monthly","2026-12-31")),firsts.index(("quarterly","2026-09-30")))
+
 if __name__=="__main__":
     unittest.main(verbosity=2)
