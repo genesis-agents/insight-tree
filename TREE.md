@@ -211,6 +211,7 @@
         - [跨集群与跨地域 AI 网络](nodes/n-wa.md) · 待核实
           - [Akamai 宣布 AI Grid 推理智能编排：边缘—区域—核心的工作负载感知控制面](nodes/e-5a5396b544689ba3370a0018.md) · 已核实
         - [AT&T 与 AWS Last Mile 云原生专用接入在北弗吉尼亚正式可用：四条 active 路径与按需开通](nodes/e-82c1c76b43e420446caa5a47.md) · 已核实
+        - [BFPS 在 256 张昇腾 950DT 上将 Kimi Delta Attention 加速 2.36 倍，1B 混合模型训练吞吐提升 49.7%](nodes/e-76e1f084b8cf28f2552b5e68.md) · 已核实
         - [Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元](nodes/e-c2eabddef42b1a401de8bc44.md) · 已核实
         - [Moonshot AI 开源 MoonEP-PPU：将 MoE 专家并行扩展到国产 PPU，每 rank 恰处理 S×K 行](nodes/e-7f2eaa2d09fdca1ee19d15fe.md) · 已核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
@@ -218,6 +219,7 @@
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
           - [LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token](nodes/e-2d74ef904bedc3214d6a55be.md) · 已核实
+          - [LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差](nodes/e-55934ff14da77a54ed60e8c2.md) · 已核实
           - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实
         - [跨地域 / 跨云 KV 分发](nodes/n-kv5.md) · 待核实
           - [跨域状态分发成立的必要条件](nodes/q-n-kv.md) · 待研究

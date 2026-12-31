@@ -10384,6 +10384,105 @@
       "entity_issues": []
     },
     {
+      "parent": "n-kv1",
+      "event_date": "2026-12-29",
+      "title": "LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差",
+      "checked_date": "2026-12-30",
+      "source_type": "预印本论文（arXiv）",
+      "summary": "LossSlice 从受监督位置追踪依赖，在 Shared-KV Transformer 上层只更新受监督位置、其余上下文经共享 KV 读取，保留全部参数梯度。",
+      "event_key": "lossslice-shared-kv-training-20261229",
+      "source_url": "https://arxiv.org/abs/2612.46746",
+      "source_key": "url:https://arxiv.org/abs/2612.46746",
+      "id": "e-55934ff14da77a54ed60e8c2",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "LossSlice",
+        "Shared-KV",
+        "LoRA",
+        "训练优化",
+        "KV Cache"
+      ],
+      "related": [],
+      "entities": [
+        "tech-kv-cache"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "32K LoRA 更新提速",
+          "value": "1.54 倍",
+          "context": "DeepSeek-V4.1-Flash、较全量训练，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lossslice",
+            "mention": "LossSlice",
+            "verification": "原文称 LossSlice 追踪受监督位置依赖并跨 GPU 分发剩余工作。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "LossSlice",
+              "type": "project",
+              "aliases": [
+                "LossSlice"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "原文称上层读取下层计算的 KV Cache（keys and values），KV Cache 为共享键值状态。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-kv-cache"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "lossslice",
+            "predicate": "uses",
+            "object": "kvcache",
+            "statement": "LossSlice 利用共享 KV 使上层只更新受监督位置而保留上下文访问。",
+            "boundary": "限 Shared-KV Transformer 与论文实验。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+            "verification": "原文摘要明确共享 KV 读取与梯度保留条件。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "information_state",
+              "mode": "experiment",
+              "source_locator": "Abstract",
+              "predicate_reason": "LossSlice 以共享 KV 状态为手段实现稀疏更新，故用 uses。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 330,
+        "base_sha": "639273d71ccefda545b50d150a9362fdbbd0e4d2"
+      },
+      "path": "nodes/e-55934ff14da77a54ed60e8c2.md",
+      "resolved_entities": [
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "eaton-beam-rubin-dsx-platform-20260316",
       "title": "Eaton 发布 Beam Rubin DSX：从电网到芯片的模块化供电与冷却参考方案",
       "parent": "ai-modular-power-cooling",
@@ -12934,6 +13033,119 @@
           "type": "product",
           "matched_aliases": [
             "Bienenelfe-Mini"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "parent": "n-fabric",
+      "event_date": "2026-12-29",
+      "title": "BFPS 在 256 张昇腾 950DT 上将 Kimi Delta Attention 加速 2.36 倍，1B 混合模型训练吞吐提升 49.7%",
+      "checked_date": "2026-12-30",
+      "source_type": "预印本论文（arXiv）",
+      "summary": "BFPS 双向折叠前缀扫描支持 zigzag 分区与非对角状态转移，三阶段恢复跨设备边界状态，通信深度与单卡传输量为对数级、临时存储恒定。",
+      "event_key": "bfps-context-parallelism-ascend950dt-20261229",
+      "source_url": "https://arxiv.org/abs/2612.46190",
+      "source_key": "url:https://arxiv.org/abs/2612.46190",
+      "id": "e-76e1f084b8cf28f2552b5e68",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "BFPS",
+        "上下文并行",
+        "线性注意力",
+        "昇腾950DT",
+        "Context Parallelism"
+      ],
+      "related": [],
+      "entities": [
+        "product-82f120268711dc99"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "KDA 加速",
+          "value": "2.36 倍",
+          "context": "256 张 Ascend 950DT、每卡 16K 序列、较 KCP，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "bfps",
+            "mention": "BFPS",
+            "verification": "原文标题与摘要称 BFPS 为双向折叠前缀扫描上下文并行策略。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "BFPS",
+              "type": "project",
+              "aliases": [
+                "BFPS",
+                "Bidirectional Folded Prefix Scan"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ascend950dt",
+            "mention": "昇腾 950DT",
+            "verification": "原文称实验在 256 张昇腾 950DT（Ascend 950DT）NPU 上进行，昇腾 950DT 为该加速器产品规范名称。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "product-82f120268711dc99"
+          },
+          {
+            "key": "cp",
+            "mention": "Context parallelism",
+            "verification": "原文称 context parallelism 将线性注意力扩展到长上下文。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "Context Parallelism",
+              "type": "concept",
+              "aliases": [
+                "Context Parallelism",
+                "上下文并行"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "bfps",
+            "predicate": "implements",
+            "object": "cp",
+            "statement": "BFPS 实现支持 zigzag 分区与非对角转移的上下文并行三阶段策略。",
+            "boundary": "限论文实验配置与 Ascend 950DT 平台。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+            "verification": "原文摘要明确三阶段设计与对数级通信。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+            "semantics": {
+              "subject_role": "software",
+              "object_role": "technical_mechanism",
+              "mode": "experiment",
+              "source_locator": "Abstract",
+              "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 330,
+        "base_sha": "639273d71ccefda545b50d150a9362fdbbd0e4d2"
+      },
+      "path": "nodes/e-76e1f084b8cf28f2552b5e68.md",
+      "resolved_entities": [
+        {
+          "id": "product-82f120268711dc99",
+          "name": "Ascend 950DT",
+          "type": "product",
+          "matched_aliases": [
+            "昇腾 950DT"
           ]
         }
       ],
@@ -32686,10 +32898,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
+        "pending": 73,
         "closed": 76,
-        "entity_candidates": 58,
-        "relation_candidates": 60,
+        "entity_candidates": 61,
+        "relation_candidates": 62,
         "trend_candidates": 4
       },
       "items": [
@@ -33656,6 +33868,48 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-55934ff14da77a54ed60e8c2",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "lossslice",
+              "mention": "LossSlice",
+              "verification": "原文称 LossSlice 追踪受监督位置依赖并跨 GPU 分发剩余工作。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "LossSlice",
+                "type": "project",
+                "aliases": [
+                  "LossSlice"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "lossslice",
+              "predicate": "uses",
+              "object": "kvcache",
+              "statement": "LossSlice 利用共享 KV 使上层只更新受监督位置而保留上下文访问。",
+              "boundary": "限 Shared-KV Transformer 与论文实验。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+              "verification": "原文摘要明确共享 KV 读取与梯度保留条件。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "information_state",
+                "mode": "experiment",
+                "source_locator": "Abstract",
+                "predicate_reason": "LossSlice 以共享 KV 状态为手段实现稀疏更新，故用 uses。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "tech-kv-cache"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-57e1be1d2632667eb37ac04b",
           "state": "pending",
           "entities": [],
@@ -34016,6 +34270,64 @@
           "state": "closed",
           "entities": [],
           "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
+          "id": "e-76e1f084b8cf28f2552b5e68",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "bfps",
+              "mention": "BFPS",
+              "verification": "原文标题与摘要称 BFPS 为双向折叠前缀扫描上下文并行策略。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "BFPS",
+                "type": "project",
+                "aliases": [
+                  "BFPS",
+                  "Bidirectional Folded Prefix Scan"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "cp",
+              "mention": "Context parallelism",
+              "verification": "原文称 context parallelism 将线性注意力扩展到长上下文。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "Context Parallelism",
+                "type": "concept",
+                "aliases": [
+                  "Context Parallelism",
+                  "上下文并行"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "bfps",
+              "predicate": "implements",
+              "object": "cp",
+              "statement": "BFPS 实现支持 zigzag 分区与非对角转移的上下文并行三阶段策略。",
+              "boundary": "限论文实验配置与 Ascend 950DT 平台。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+              "verification": "原文摘要明确三阶段设计与对数级通信。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+              "semantics": {
+                "subject_role": "software",
+                "object_role": "technical_mechanism",
+                "mode": "experiment",
+                "source_locator": "Abstract",
+                "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -36029,7 +36341,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 170,
+      "verified_evidence": 172,
       "evidence_with_relations": 72,
       "entities_with_relations": 140,
       "trends_with_related_evidence_pending_review": 35,
@@ -36745,6 +37057,94 @@
         "state": "review_existing"
       },
       {
+        "id": "n-kv1",
+        "title": "实例内 Prefix 与 KV 复用",
+        "related_verified_events": 8,
+        "candidate_evidence": [
+          {
+            "id": "e-55934ff14da77a54ed60e8c2",
+            "title": "LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差",
+            "source_url": "https://arxiv.org/abs/2612.46746",
+            "source_type": "预印本论文（arXiv）",
+            "event_date": "2026-12-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-2d74ef904bedc3214d6a55be",
+            "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+            "source_url": "https://arxiv.org/abs/2612.45079",
+            "source_type": "原始论文（arXiv）",
+            "event_date": "2026-12-28",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e40d5f24784852c4c2cc85d4",
+            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+            "source_url": "https://arxiv.org/abs/2612.39579",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-e18fd34e3b49d769b93a2363",
+            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
+            "source_url": "https://arxiv.org/abs/2612.38927v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-962bd363a12fcfc2238487d9",
+            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+            "source_url": "https://arxiv.org/abs/2612.38356v1",
+            "source_type": "arXiv 预印本论文",
+            "event_date": "2026-12-23",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-kv-llmd-tpu-20261222",
+            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
+            "source_type": "项目官方技术博客",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d5e8d0f5f53af1dfb8102226",
+            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
+            "source_url": "https://arxiv.org/abs/2612.35240",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-n-layer",
+            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
+            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
+            "source_type": "公开专利申请文本",
+            "event_date": "2026-07-30",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-scaleup",
         "title": "Scale-up / 超节点互联",
         "related_verified_events": 8,
@@ -36825,84 +37225,6 @@
             "source_url": "https://lightmatter.co/press-release/lightmatter-achieves-record-1-6-tbps-per-fiber-to-accelerate-ai-optical-interconnect/",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-11",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-kv1",
-        "title": "实例内 Prefix 与 KV 复用",
-        "related_verified_events": 7,
-        "candidate_evidence": [
-          {
-            "id": "e-2d74ef904bedc3214d6a55be",
-            "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
-            "source_url": "https://arxiv.org/abs/2612.45079",
-            "source_type": "原始论文（arXiv）",
-            "event_date": "2026-12-28",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e40d5f24784852c4c2cc85d4",
-            "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
-            "source_url": "https://arxiv.org/abs/2612.39579",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-e18fd34e3b49d769b93a2363",
-            "title": "RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO",
-            "source_url": "https://arxiv.org/abs/2612.38927v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-962bd363a12fcfc2238487d9",
-            "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
-            "source_url": "https://arxiv.org/abs/2612.38356v1",
-            "source_type": "arXiv 预印本论文",
-            "event_date": "2026-12-23",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-kv-llmd-tpu-20261222",
-            "title": "llm-d 在 TPU 上引入三层 KV 缓存",
-            "source_url": "https://llm-d.ai/blog/scaling-256k-tpu-tiered-kv-cache-on-llm-d",
-            "source_type": "项目官方技术博客",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d5e8d0f5f53af1dfb8102226",
-            "title": "UC Berkeley 等提出 StarInfer：机架内跨副本 KV 与模型权重共享，按截止时间分块调度传输",
-            "source_url": "https://arxiv.org/abs/2612.35240",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-n-layer",
-            "title": "NVIDIA US20260220434A1：跨模型中间状态转换",
-            "source_url": "https://patents.google.com/patent/US20260220434A1/en",
-            "source_type": "公开专利申请文本",
-            "event_date": "2026-07-30",
             "reasons": [
               "related"
             ]
@@ -38950,6 +39272,18 @@
           "parent": "n-kvdn"
         },
         {
+          "id": "evt-78c850ade7fbca71a2fe28700adf20c0",
+          "event_key": "bfps-context-parallelism-ascend950dt-20261229",
+          "evidence_id": "e-76e1f084b8cf28f2552b5e68",
+          "title": "BFPS 在 256 张昇腾 950DT 上将 Kimi Delta Attention 加速 2.36 倍，1B 混合模型训练吞吐提升 49.7%",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.46190",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
+          "parent": "n-fabric"
+        },
+        {
           "id": "evt-792d812c1080b89a227f1c664b3e617b",
           "event_key": "prysmian-acquire-tkh-optical-fiber-20261228",
           "evidence_id": "e-ed61fdcef326ebb848f4f3a0",
@@ -39763,6 +40097,18 @@
           "source_url": "https://arxiv.org/abs/2612.39579",
           "source_type": "arXiv 预印本论文",
           "checked_date": "2026-12-24",
+          "parent": "n-kv1"
+        },
+        {
+          "id": "evt-e005c1be875a02e025cc05bbe0e897a5",
+          "event_key": "lossslice-shared-kv-training-20261229",
+          "evidence_id": "e-55934ff14da77a54ed60e8c2",
+          "title": "LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.46746",
+          "source_type": "预印本论文（arXiv）",
+          "checked_date": "2026-12-30",
           "parent": "n-kv1"
         },
         {
@@ -42762,6 +43108,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3f3291129503c8750ec810e299e44655",
+          "kind": "semantic_enrichment",
+          "target_id": "e-76e1f084b8cf28f2552b5e68",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-3f96bb2509447111afd39fd3c91c3859",
           "kind": "semantic_enrichment",
           "target_id": "e-1dfa569964c0647af3779200",
@@ -42981,6 +43335,14 @@
           "id": "task-bf76b5d308dea326525ec3d839ce77a2",
           "kind": "semantic_enrichment",
           "target_id": "e-c44bd06533fb5bacb728c4f1",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c0c43641a6fdc83c0c0554dc6751982d",
+          "kind": "semantic_enrichment",
+          "target_id": "e-55934ff14da77a54ed60e8c2",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -43703,6 +44065,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-55934ff14da77a54ed60e8c2",
             "e-2d74ef904bedc3214d6a55be",
             "e-e40d5f24784852c4c2cc85d4",
             "e-e18fd34e3b49d769b93a2363",
@@ -43948,15 +44311,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 170,
+        "events": 172,
         "active_assertion_anchors": 109,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 99,
-        "tasks": 149,
+        "tasks": 151,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "026c7b63350ea0244ca5e793b4bcfec049dc421fb1d4736913a305e8e3c6cb17"
+      "snapshot": "03f35b525ffe8f8db222c2524251e9ee1f3e63b7e16bf794f7a74682a0d75e5c"
     }
   },
   "trends": {
@@ -45193,6 +45556,34 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "n-fabric",
+        "title": "AI 集群网络与互联",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-88a1a75812a05316",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-11-12",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-c2eabddef42b1a401de8bc44",
+          "e-82c1c76b43e420446caa5a47",
+          "e-76e1f084b8cf28f2552b5e68",
+          "e-7f2eaa2d09fdca1ee19d15fe"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-96dffd307f7b4bcc",
         "title": "Transport Layer Security",
@@ -45335,33 +45726,6 @@
           "e-57e1be1d2632667eb37ac04b",
           "e-ac93d383b606cb804ac35eae",
           "e-175f8ca8a40ec601746d2909"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "n-fabric",
-        "title": "AI 集群网络与互联",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-88a1a75812a05316",
-          "org-f745a15153c4dacf"
-        ],
-        "first": "2026-11-12",
-        "last": "2026-12-30",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-c2eabddef42b1a401de8bc44",
-          "e-82c1c76b43e420446caa5a47",
-          "e-7f2eaa2d09fdca1ee19d15fe"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -45879,6 +46243,29 @@
         "fingerprint": "cd501515da0e302e91cfa67242383622ca596ad83778261e99c2d2a1afa47657"
       },
       {
+        "key": "node|n-fabric",
+        "title": "AI 集群网络与互联",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|n-fabric",
+            "evidence_ids": [
+              "e-76e1f084b8cf28f2552b5e68",
+              "e-7f2eaa2d09fdca1ee19d15fe",
+              "e-82c1c76b43e420446caa5a47",
+              "e-c2eabddef42b1a401de8bc44"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-76e1f084b8cf28f2552b5e68",
+          "e-7f2eaa2d09fdca1ee19d15fe",
+          "e-82c1c76b43e420446caa5a47",
+          "e-c2eabddef42b1a401de8bc44"
+        ],
+        "fingerprint": "43a06cc0d75bc389ee39fc012234f1b89c0390aa1896494bb460dd0ae29b0a4a"
+      },
+      {
         "key": "node|o-device",
         "title": "光器件与集成光子",
         "theme": "communication",
@@ -46049,27 +46436,6 @@
           "e-ac93d383b606cb804ac35eae"
         ],
         "fingerprint": "7e737f73aa97c1f377f3d2d966c80d6ea806f45b6b34bd58838be13cbb6d75b9"
-      },
-      {
-        "key": "node|n-fabric",
-        "title": "AI 集群网络与互联",
-        "theme": "communication",
-        "members": [
-          {
-            "key": "node|n-fabric",
-            "evidence_ids": [
-              "e-7f2eaa2d09fdca1ee19d15fe",
-              "e-82c1c76b43e420446caa5a47",
-              "e-c2eabddef42b1a401de8bc44"
-            ]
-          }
-        ],
-        "evidence_ids": [
-          "e-7f2eaa2d09fdca1ee19d15fe",
-          "e-82c1c76b43e420446caa5a47",
-          "e-c2eabddef42b1a401de8bc44"
-        ],
-        "fingerprint": "b55928724c5035387fda145c08631e90db60b44acb3592aaf2a866bb0f4602be"
       },
       {
         "key": "node|o-cpo",
@@ -46384,7 +46750,7 @@
       {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "n-kv2",
