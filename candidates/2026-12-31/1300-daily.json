@@ -3107,6 +3107,86 @@
       "domain": "nsa.gov",
       "key": "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/what-to-play-on-meta-quest-december-2026-recap/",
+      "title": "What to Play on Meta Quest: December 2026 Recap",
+      "published_hint": "Thu, 31 Dec 2026 10:26:46 -0800",
+      "domain": "meta.com",
+      "key": "2151c6d5ed7dd5a786d455347a509339501d3cdf00cd950f43398e977ea72f36",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/meta-quest-3-3s-starter-kit-holiday-2026/",
+      "title": "Meta Quest Starter Kit: 15 Games to Install on Your New Meta Quest 3 or 3S Headset",
+      "published_hint": "Tue, 29 Dec 2026 14:17:17 -0800",
+      "domain": "meta.com",
+      "key": "da7cf762bf13580739c874197b6478279f45cb89184abaf24b25183510112577",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/diplo-ray-ban-meta-snow-lodge-aspen-apres-ski-music-series/",
+      "title": "Diplo and Ray-Ban Meta Kick Off The Snow Lodge’s Après-Ski Music Series This Weekend in Aspen",
+      "published_hint": "Fri, 18 Dec 2026 10:00:27 -0800",
+      "domain": "meta.com",
+      "key": "904eaacee3aac6cca14770a56209a1944f5639cb99ed5627ba2a1a0b3722fc4c",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/introducing-hologram-most-powerful-way-connect-using-meta-ray-ban-display/",
+      "title": "How We Built Hologram: Our Most Powerful Way to Connect",
+      "published_hint": "Fri, 18 Dec 2026 09:00:01 -0800",
+      "domain": "meta.com",
+      "key": "4c4d7b25cc4359b266b479162fe0ddbe6734d3ac25aa60c31f2ec821766a1b37",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/ghosts-of-tabor-fury-launch/",
+      "title": "Fight Fast and Furious Battles in ‘Ghosts of Tabor: FURY,’ Out Today on Meta Quest",
+      "published_hint": "Thu, 17 Dec 2026 10:00:47 -0800",
+      "domain": "meta.com",
+      "key": "70e2aa42557b5cadef2f31717de640aec526f04d63a845426155bc56981faf4d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/peacock-3d-movies-hbo-max-paramount-plus-amc-plus-crunchyroll-kanopy-letterboxd-streaming/",
+      "title": "Peacock Brings Select 3D Movies to Meta Quest, Plus Six New Entertainment Apps for the Holidays",
+      "published_hint": "Thu, 17 Dec 2026 08:00:02 -0800",
+      "domain": "meta.com",
+      "key": "dc72032fa4641db367df9dc657477a4e07db0b23b208673b20fd27492dd2b467",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/college-football-playoff-espn-meta-quest/",
+      "title": "Watch the College Football Playoff From ESPN on Meta Quest",
+      "published_hint": "Wed, 16 Dec 2026 13:03:00 -0800",
+      "domain": "meta.com",
+      "key": "dd07d6a491efd1901b0f78e49f523c34ee06cd19029581463201e553c44a193e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/star-wars-holiday-sale-beyond-victory-vader-immortal-tales-from-galaxys-edge/",
+      "title": "Experience Incredible Adventures With ‘Star Wars’ Games on Meta Quest With Our Star Wars Holiday Sale!",
+      "published_hint": "Mon, 14 Dec 2026 14:42:57 -0800",
+      "domain": "meta.com",
+      "key": "d7953b4e7d0ba51bb806ac64aab5fb94639271b509926eea240b3f2e4326c6d4",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/save-big-with-black-friday-and-cyber-monday-deals-on-our-ai-glasses-and-meta-quest-3s/",
+      "title": "Grab the Perfect Holiday Gift With Our Last Minute Savings on AI Glasses and VR Headsets",
+      "published_hint": "Thu, 10 Dec 2026 10:03:10 -0800",
+      "domain": "meta.com",
+      "key": "b3609783b7c2f09d38a9a9116bc57f742df2123533ceac5f6f7c20201587801d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.meta.com/blog/vr-showcase-december-2026-recap/",
+      "title": "‘VR Games Showcase’ December 2026 Recap: Every Meta Quest VR Game Announcement",
+      "published_hint": "Wed, 09 Dec 2026 11:00:44 -0800",
+      "domain": "meta.com",
+      "key": "f47f70f88a331b4541760d95ec3e73bd837c1962d940a7c8ee6d0b62ad11f855",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -3377,6 +3457,39 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 1
+    },
+    {
+      "domain": "meta.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "ieee.org",
+      "status": "blocked",
+      "reason": "robots HTTP 202",
+      "requests": 2
+    },
+    {
+      "domain": "paloaltonetworks.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "asplos-conference.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "micron.com",
+      "status": "unchanged",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

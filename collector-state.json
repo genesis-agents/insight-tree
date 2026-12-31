@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 80,
+    "requests": 89,
     "cap": 171,
-    "cursor": "arxiv.org"
+    "cursor": "micron.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -576,6 +576,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "meta.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "ieee.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 202",
+        "requests": 2
+      },
+      "paloaltonetworks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "micron.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1607,7 +1635,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "asplos-conference.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ast-science.com": {
       "route_url": "https://ast-science.com/comments/feed/",
@@ -6312,7 +6340,9 @@
     "iea.org": {
       "last_attempt_day": "2026-12-31"
     },
-    "ieee.org": {},
+    "ieee.org": {
+      "last_attempt_day": "2026-12-31"
+    },
     "ietf.org": {
       "route_url": "https://www.ietf.org/",
       "preferred_url": "https://www.ietf.org/",
@@ -7575,13 +7605,25 @@
       ]
     },
     "meta.com": {
-      "route_url": "https://www.meta.com/",
+      "route_url": "https://www.meta.com/blog/rss/",
       "preferred_url": "https://www.meta.com/blog/rss/",
-      "route_kind": "page",
-      "digest": "c89aca93c767c3e47f1838d52cf034bb22c9d7f22cf794a60aaad1598489ba79",
+      "route_kind": "feed",
+      "digest": "94c43b155f1670c55189e7010547a1d04fc3828b925a64ab841ffc1493ab1752",
       "etag": null,
       "modified": null,
-      "seen": []
+      "seen": [
+        "2151c6d5ed7dd5a786d455347a509339501d3cdf00cd950f43398e977ea72f36",
+        "da7cf762bf13580739c874197b6478279f45cb89184abaf24b25183510112577",
+        "904eaacee3aac6cca14770a56209a1944f5639cb99ed5627ba2a1a0b3722fc4c",
+        "4c4d7b25cc4359b266b479162fe0ddbe6734d3ac25aa60c31f2ec821766a1b37",
+        "70e2aa42557b5cadef2f31717de640aec526f04d63a845426155bc56981faf4d",
+        "dc72032fa4641db367df9dc657477a4e07db0b23b208673b20fd27492dd2b467",
+        "dd07d6a491efd1901b0f78e49f523c34ee06cd19029581463201e553c44a193e",
+        "d7953b4e7d0ba51bb806ac64aab5fb94639271b509926eea240b3f2e4326c6d4",
+        "b3609783b7c2f09d38a9a9116bc57f742df2123533ceac5f6f7c20201587801d",
+        "f47f70f88a331b4541760d95ec3e73bd837c1962d940a7c8ee6d0b62ad11f855"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "microarch.org": {
       "route_url": "https://microarch.org/",
@@ -7699,7 +7741,8 @@
         "316a9d404a861dce2a0191c3fdc8d992fbceb54dff410660b331bd1125d36378",
         "af13f8c48f4b53061843311a722fa3292e739a0fad2552c1bd3a29e3ffb5e38d",
         "f9b5267e4306a366b41f3f4fdb8a9fe0203dcbc6c907b68c3c62533045d6d93c"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "microsoft.com": {
       "preferred_url": "https://www.microsoft.com/en-us",
@@ -9479,9 +9522,9 @@
       "route_url": "https://www.paloaltonetworks.com/",
       "preferred_url": "https://www.paloaltonetworks.com/",
       "route_kind": "page",
-      "digest": "50681d91d66478380f411c84500fb6903f98ea5a2a5a4140474c38723a1fd1dd",
+      "digest": "f7f775de7358ecf53fb26dc73c28effcf7ecef8bcaf350c79b3265082c4ce39c",
       "etag": null,
-      "modified": "Wed, 30 Dec 2026 18:32:08 GMT",
+      "modified": "Thu, 31 Dec 2026 18:00:03 GMT",
       "seen": [
         "d4dcbd9b5b907e585bda114ac6c09bea653ac97ac9620f9e26a46c2a1219a871",
         "e48b5e60f6603ead15a61d127fb72fb44e9999777b1d5296fe6a2f272b1de6c5",
@@ -9564,7 +9607,7 @@
         "446dcbb417231226f9188db5641706d7b52db367446e352a0512b1e04b6d305f",
         "0f94aec7a98d0d29dc57b0bea2efbef7d1babd29b30b283975dd838f1c20fad4"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "proofpoint.com": {
       "last_attempt_day": "2026-12-30"
@@ -10242,5 +10285,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:57:50.298409Z"
+  "updated_at": "2026-12-31T18:58:38.461367Z"
 }
