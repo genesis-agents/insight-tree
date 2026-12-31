@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "gevernova.com"
+    "cursor": "groq.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -348,7 +348,37 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "airia.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ubc.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "groq.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      }
+    },
     "slots": [
       "13:00"
     ],
@@ -5057,7 +5087,9 @@
     "fortinet.com": {
       "last_attempt_day": "2026-12-30"
     },
-    "fujikura.co.jp": {},
+    "fujikura.co.jp": {
+      "last_attempt_day": "2026-12-31"
+    },
     "furukawa.co.jp": {},
     "gatech.edu": {
       "route_url": "https://www.gatech.edu/",
@@ -5180,9 +5212,9 @@
       "route_url": "https://www.gevernova.com/",
       "preferred_url": "https://www.gevernova.com/",
       "route_kind": "page",
-      "digest": "70aca9d4cfa4e2ed77c1e3f5b5a8a70c16ab84bc35696ea54910bc59f79f35d2",
-      "etag": "\"1798557252-gzip\"",
-      "modified": "Tue, 29 Dec 2026 15:14:12 GMT",
+      "digest": "7161c12222c9bf7d5bce173e19da6edf3f5bf73b5985acfc345ce225049e540e",
+      "etag": "\"1798681299-gzip\"",
+      "modified": "Thu, 31 Dec 2026 01:41:39 GMT",
       "seen": [
         "e1216850d04aa19663f1e24830b04627adc3a0b1ef562bf059bafbde79c1fd83",
         "cf9f57fc1ff6ac5b4024e810c99982637c203aab52ecc4e8f2c652efeda4d630",
@@ -5238,7 +5270,8 @@
         "bb5e942659d9b1e38cb1f28e1df15c7b36dda3cc8aa05033d0ce15f5b7336e02",
         "0b22602cd5afbade70cb4fb522e5f9f695d579e04619d11790677f54c582ac2e",
         "4d0488c4c1a15bd2089112924a482eb6708138178a67bcf3d80a86b65b067518"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "github.com": {
       "route_url": "https://github.com/",
@@ -5398,8 +5431,8 @@
       "route_url": "https://groq.com/",
       "preferred_url": "https://groq.com/",
       "route_kind": "page",
-      "digest": "182ccfbb32f663c0857cfe986f1fafb23cfe440aed48fb7018b55bbac371018e",
-      "etag": "\"gkzw6pc901f7h\"",
+      "digest": "c570b9494146f92ef756722a91f9a5233a6923e2a980c40a60e990937d3cb38e",
+      "etag": "\"mhhqjaofpl1f7h\"",
       "modified": null,
       "seen": [
         "ccc31d9ee7b1ad8e6bad8ac277c51d9a6daebe272fbdd76f65b681780dd56e41",
@@ -5407,7 +5440,8 @@
         "b73439b9bbc95a18deac6bd8ef7927e26eb950d29ca7a8d3feaa75edddd1255c",
         "a4e5946c367f40d576a2ff18d2bc9ee06c3a1a18da6727de09c69d41b728f195",
         "b4240ef1cc51e8329a476f53fe414a538cfdfb248ba888bb14b037093f754991"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "gsma.com": {},
     "gtt.net": {
@@ -8710,7 +8744,7 @@
         "e2016382f91779b616399ba1303131cbfd413f9be33fe931a1b34d9914f63951",
         "4d57fe8493eb2495e553ff7fd681f30c9d646cbcd2d541ae4b2adadf40f71120"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "arcticwolf.com": {
       "route_url": "https://arcticwolf.com/comments/feed/",
@@ -9368,6 +9402,32 @@
         "ce6e72749faa5fecc97485aac2a4014c11a5cbf4dea168fd13e67cb466e760d9"
       ],
       "last_attempt_day": "2026-12-30"
+    },
+    "ubc.ca": {
+      "route_url": "https://www.ubc.ca/",
+      "preferred_url": "https://www.ubc.ca/",
+      "route_kind": "page",
+      "digest": "6e669a7b8b94c3ffd2763c035ec9b15531ff6b9915d1df992cd7b5ff09258ef7",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "4f6ddde270b8d4de7ac0d99dcee1a51cf9209604a67f4f29c46c546672ce198e",
+        "d6a92a9ba6c1a2032c1a0e79189859f44caa90d64c9fb63d377de598ae937858",
+        "cfd575929710582d095397aa55c0bfd948d5513be750b395a6b2fe1508e2b448",
+        "e3b9f8a86647a15da72fc464b4b09b00d86e6cab2ba06558e17c79c3f35a930d",
+        "39cd17bef0f6a642e6a7d7c21f8e00cf5d729345f7362a4102456da97839da2b",
+        "cf674b8e522bd9af34fb1a85f1efb81e9647c0e558a11e86c5df996cb85186e4",
+        "d6915961762cdd04e07012225ab6b2ef20fbbb01e751043bd97c3f24376da0f2",
+        "263cb75d224c54b2a8ee5c9931591c8dd8681e5c2d1bb19819bf08cf646b2c42",
+        "a31826c9f2e710b75fea3573b94d4b456dcdac3950edf34d4f2f265a072e3604",
+        "044b038c333dd016647c88557885cefeb36ef26c85c1e93dad55e87b4fdbf8a4",
+        "f1349e6e9ab7aee5b328bae9d1889d0c6d7a79809b8b50c2478a0ac82234476c",
+        "2e55ce4fc212b5c0d8dffcdcfb6693c5ed3ed7372ab73c0572b2d35d94dcd3a8",
+        "d4033edfabed36d52d8c2bed21bebbb28a42d9049cbc7443fb80732d904810b5",
+        "73c723f3506d4798a5dff7f145573154794f4f425629457c3e1642eea238cb62",
+        "4e40301f06f0d6ec885da8a336cb5582261e7beea94d69b5f21f7adbf0075c1f"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -9515,5 +9575,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:50:49.387624Z"
+  "updated_at": "2026-12-31T18:51:37.807411Z"
 }

@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "gevernova.com"
+    "cursor": "groq.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -348,7 +348,37 @@
       "windstreamwholesale.com",
       "zayo.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "gevernova.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "fujikura.co.jp": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "airia.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "ubc.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "groq.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      }
+    },
     "slots": [
       "13:00"
     ],
@@ -766,5 +796,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:50:49.387624Z"
+  "updated_at": "2026-12-31T18:51:37.807411Z"
 }

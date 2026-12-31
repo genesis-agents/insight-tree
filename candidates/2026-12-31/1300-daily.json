@@ -3,6 +3,162 @@
   "date": "2026-12-31",
   "slot": "13:00",
   "role": "source-collector",
-  "candidates": [],
-  "attempts": []
+  "candidates": [
+    {
+      "url": "https://www.ubc.ca/about/",
+      "title": "About UBC",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "4f6ddde270b8d4de7ac0d99dcee1a51cf9209604a67f4f29c46c546672ce198e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/our-campuses/",
+      "title": "Our Campuses",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "d6a92a9ba6c1a2032c1a0e79189859f44caa90d64c9fb63d377de598ae937858",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/admissions/",
+      "title": "Admissions",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "cfd575929710582d095397aa55c0bfd948d5513be750b395a6b2fe1508e2b448",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/academics/",
+      "title": "Academics",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "e3b9f8a86647a15da72fc464b4b09b00d86e6cab2ba06558e17c79c3f35a930d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/strategic-directions/",
+      "title": "Strategic Directions",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "39cd17bef0f6a642e6a7d7c21f8e00cf5d729345f7362a4102456da97839da2b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/research/",
+      "title": "Research",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "cf674b8e522bd9af34fb1a85f1efb81e9647c0e558a11e86c5df996cb85186e4",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/campus-life/",
+      "title": "Campus Life",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "d6915961762cdd04e07012225ab6b2ef20fbbb01e751043bd97c3f24376da0f2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/prospective-students/",
+      "title": "Prospective Students",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "263cb75d224c54b2a8ee5c9931591c8dd8681e5c2d1bb19819bf08cf646b2c42",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/undergraduate-students/",
+      "title": "Undergraduate Students",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "a31826c9f2e710b75fea3573b94d4b456dcdac3950edf34d4f2f265a072e3604",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/graduate-students/",
+      "title": "Graduate Students",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "044b038c333dd016647c88557885cefeb36ef26c85c1e93dad55e87b4fdbf8a4",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/faculty-staff/",
+      "title": "Faculty & Staff",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "f1349e6e9ab7aee5b328bae9d1889d0c6d7a79809b8b50c2478a0ac82234476c",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/community-partners/",
+      "title": "Community Partners",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "2e55ce4fc212b5c0d8dffcdcfb6693c5ed3ed7372ab73c0572b2d35d94dcd3a8",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/archives/",
+      "title": "Research",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "d4033edfabed36d52d8c2bed21bebbb28a42d9049cbc7443fb80732d904810b5",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/about/contact.html",
+      "title": "Contact the Vancouver campus",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "73c723f3506d4798a5dff7f145573154794f4f425629457c3e1642eea238cb62",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ubc.ca/about/contact-okanagan.html",
+      "title": "Contact the Okanagan campus",
+      "published_hint": "",
+      "domain": "ubc.ca",
+      "key": "4e40301f06f0d6ec885da8a336cb5582261e7beea94d69b5f21f7adbf0075c1f",
+      "disposition": "unreviewed"
+    }
+  ],
+  "attempts": [
+    {
+      "domain": "gevernova.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "fujikura.co.jp",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
+    },
+    {
+      "domain": "airia.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ubc.ca",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "groq.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    }
+  ]
 }
