@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 112,
+    "requests": 119,
     "cap": 171,
-    "cursor": "sec.gov"
+    "cursor": "fiberlight.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -1019,6 +1019,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "fireworks.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "fcc.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "sigcomm.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fiberlight.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -1423,5 +1450,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:39:30.318164Z"
+  "updated_at": "2026-12-31T00:40:06.316475Z"
 }

@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 112,
+    "requests": 119,
     "cap": 171,
-    "cursor": "sec.gov"
+    "cursor": "fiberlight.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -1019,6 +1019,33 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "fireworks.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "fcc.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "sigcomm.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "flexential.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "fiberlight.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -5483,9 +5510,9 @@
       "route_url": "https://www.fcc.gov/",
       "preferred_url": "https://www.fcc.gov/",
       "route_kind": "page",
-      "digest": "aa959654cfffbf58af969d8846653c1b6efe672380a4529406160567eec47e3b",
-      "etag": "\"1798585736:dtagent10349261110171039GZlG\"",
-      "modified": "Tue, 29 Dec 2026 23:08:55 GMT",
+      "digest": "b7b9558510f32f0579b6613ebe87a9c01159d62b6d3b2cb8baa4843a80760b01",
+      "etag": "\"1798663742:dtagent10349261110171039GZlG\"",
+      "modified": "Wed, 30 Dec 2026 20:49:01 GMT",
       "seen": [
         "40710ec1369f0be8fd76fda68ed9941d88cf79f8a96da50f5500e5646d8e799d",
         "5671e17497d776f8533eb205c9fc12172724f27ff8d214911a58327234a20d4a",
@@ -5568,14 +5595,17 @@
         "463b4ee14d5144f293b65299b7affb2dbb8160dcdbad6e1260ab353e56d2101f",
         "6ffdce7a79bb1dc27d1d259cc935d23fac5d046d69ccc5528f31be691269b71b",
         "f6ffb5fe0b9bbef80cae219e6feb7a2c87b1ac3a84c9d338f3bbf666db58088e"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
-    "fiberlight.com": {},
+    "fiberlight.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "fireworks.ai": {
       "route_url": "https://fireworks.ai/",
       "preferred_url": "https://fireworks.ai/",
       "route_kind": "page",
-      "digest": "b5cbdc646be62a4169afece73be8daee303f20c5319ce8ccb348ef5f071864cf",
+      "digest": "5e8a2224e6068ea61bf2a0e6cb2aef1bbf470d58584aa96d0bc421ba242847b0",
       "etag": null,
       "modified": null,
       "seen": [
@@ -5620,8 +5650,12 @@
         "b4f573871fde520cef9640190e429f0d2d108c377fba296a288217c80561d2a7",
         "a14bbf1b553a3647e10aae6b8e38a5f52a8a857300f48d45828c139e05a74b41",
         "f3cd723579d811c6eff5cfcda26594e4d5ddcb01e8dab51d01b497777fa0f2cc",
-        "68ed10e5e12bbf4905b35ed9e847cf23b76cf23b68be0217635542bd65c7b8d6"
-      ]
+        "68ed10e5e12bbf4905b35ed9e847cf23b76cf23b68be0217635542bd65c7b8d6",
+        "faded15d205c77150356679cd92a7e6427041f7c6b90e20f3dde806202ea3b41",
+        "2f53c5e7af545cd6b5b1443853b505f6615a12dbdb0b406f78a4a8897bafad26",
+        "f608166d0b3146345096d9966a0dc530fde2088573dd5d1e88ce80e380cae30d"
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "firstnet.gov": {
       "route_url": "https://firstnet.gov/",
@@ -5713,7 +5747,9 @@
         "7b09b3e83fea8e0cc32e532578772a79c6101821134f833d67c75bc83ab06182"
       ]
     },
-    "flexential.com": {},
+    "flexential.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "fortinet.com": {
       "last_attempt_day": "2026-12-30"
     },
@@ -9986,6 +10022,9 @@
         "a1365eb256beb3adcfeee7e627129df9e91a6e140abec54c436c7e141e4cf4e8"
       ],
       "last_attempt_day": "2026-12-30"
+    },
+    "sigcomm.org": {
+      "last_attempt_day": "2026-12-30"
     }
   },
   "rounds": [
@@ -10120,5 +10159,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:39:30.318164Z"
+  "updated_at": "2026-12-31T00:40:06.316475Z"
 }

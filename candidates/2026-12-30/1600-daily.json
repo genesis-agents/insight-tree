@@ -3739,6 +3739,30 @@
       "domain": "sec.gov",
       "key": "a1365eb256beb3adcfeee7e627129df9e91a6e140abec54c436c7e141e4cf4e8",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://fireworks.ai/models/fireworks/glm-5p3-flash",
+      "title": "GLM 5.3 Flash $0.15/M Input • $0.5/M Output • 1,048,576 Context Vision",
+      "published_hint": "",
+      "domain": "fireworks.ai",
+      "key": "faded15d205c77150356679cd92a7e6427041f7c6b90e20f3dde806202ea3b41",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://fireworks.ai/models/fireworks/muse-spark-open",
+      "title": "NEW Muse Spark Open $1.25/M Input • $4.25/M Output • 1,048,576 Context Vision",
+      "published_hint": "",
+      "domain": "fireworks.ai",
+      "key": "2f53c5e7af545cd6b5b1443853b505f6615a12dbdb0b406f78a4a8897bafad26",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://fireworks.ai/models/fireworks/kimi-k3p2-flash",
+      "title": "NEW Kimi K3.2 Flash $0.3/M Input • $1.2/M Output Vision",
+      "published_hint": "",
+      "domain": "fireworks.ai",
+      "key": "f608166d0b3146345096d9966a0dc530fde2088573dd5d1e88ce80e380cae30d",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -4143,6 +4167,38 @@
       "reason": "metadata sample; truncated",
       "requests": 3,
       "route": "page"
+    },
+    {
+      "domain": "fireworks.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "fcc.gov",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "sigcomm.org",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "flexential.com",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "fiberlight.com",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
     }
   ]
 }
