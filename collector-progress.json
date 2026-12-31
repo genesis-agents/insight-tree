@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 9,
+    "requests": 17,
     "cap": 171,
-    "cursor": "celestica.com"
+    "cursor": "computeexpresslink.org"
   },
   "day": {
     "date": "2026-12-30",
@@ -706,6 +706,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "hotchips.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ciena.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -1110,5 +1138,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:30:21.414108Z"
+  "updated_at": "2026-12-31T00:31:10.799194Z"
 }

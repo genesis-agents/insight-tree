@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 9,
+    "requests": 17,
     "cap": 171,
-    "cursor": "celestica.com"
+    "cursor": "computeexpresslink.org"
   },
   "day": {
     "date": "2026-12-30",
@@ -706,6 +706,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "hotchips.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cohere.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ciena.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 1
+      },
+      "hpca-conf.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "computeexpresslink.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -2667,7 +2695,9 @@
       ],
       "last_attempt_day": "2026-12-30"
     },
-    "ciena.com": {},
+    "ciena.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "cisco.com": {
       "route_url": "https://www.cisco.com/",
       "preferred_url": "https://www.cisco.com/",
@@ -2998,7 +3028,8 @@
         "9a093df87ab4c0928aae4db4807de3e240e81d4118b7d816ec26da6c3031c709",
         "6113b294927992144dff082c672d2f53b4a49b2280d82ea8808101671d232bc9",
         "bc89bbb513fe423646b52f6472699679bae84aa4f5aa33ae2090b41fae536b6e"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "coherent.com": {
       "route_url": "https://www.coherent.com/",
@@ -3161,7 +3192,8 @@
         "24fd62a832b87ea77d21d8c24cb45d42489692c8ef6429bb1cd7b65b1e8e25e4",
         "332699ed1aefc08ff2327cecbb0b4a1fdca416b17a23c34818ce633a5049d250",
         "ebea22f09a2b2cdea0c3cb72e034d460441c9b828fa022be1037ad7a44f1f8e7"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "consoleconnect.com": {
       "route_url": "https://www.consoleconnect.com/comments/feed/",
@@ -6029,7 +6061,8 @@
         "2a57e6bc7bb3bb99f6c4cb29bff3227cec1f4e6512e0a8ac6963b875ad12abfd",
         "c8fc47ad0e9b6fd6b45ed874b32c3d6271c584a64d4a6a5a81176dfc5b141a54",
         "30decbad4bd357df18aeaa373e2f24bb1b8763173e2cefbbe0723521a08f2b15"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "hotwirecommunications.com": {
       "route_url": "https://hotwirecommunications.com/",
@@ -6075,7 +6108,9 @@
         "07c3f3f2ae8a65ca6ea08bca1be80cd2d4f1a0242d56a934c2f89ac68ac59d5a"
       ]
     },
-    "hpca-conf.org": {},
+    "hpca-conf.org": {
+      "last_attempt_day": "2026-12-30"
+    },
     "hpe.com": {},
     "huawei.com": {
       "preferred_url": "https://www.huawei.com/en/",
@@ -9215,5 +9250,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:30:21.414108Z"
+  "updated_at": "2026-12-31T00:31:10.799194Z"
 }
