@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "issue": 330,
+  "base_sha": "639273d71ccefda545b50d150a9362fdbbd0e4d2",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-76e1f084b8cf28f2552b5e68",
+      "event_key": "bfps-context-parallelism-ascend950dt-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "product-82f120268711dc99"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-55934ff14da77a54ed60e8c2",
+      "event_key": "lossslice-shared-kv-training-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-1516d443c91f71bd523216dc",
+      "event_key": "usg-pqc-followup-joint-statement-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-6fde99dd770f789ebfe185e1",
+          "title": "NSA 要求国家安全系统立即加速向后量子密码迁移",
+          "score": 0.633,
+          "title_similarity": 0.38,
+          "shared_entities": [
+            "org-dbbbbf89a0fc7f4f",
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nsa-immediate-post-quantum-transition-20261202"
+        },
+        {
+          "id": "e-1dfa569964c0647af3779200",
+          "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+          "score": 0.586,
+          "title_similarity": 0.148,
+          "shared_entities": [
+            "org-dbbbbf89a0fc7f4f",
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203"
+        },
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.493,
+          "title_similarity": 0.275,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        },
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.377,
+          "title_similarity": 0.271,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        }
+      ],
+      "resolved_entities": [
+        "org-dbbbbf89a0fc7f4f",
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    }
+  ]
+}
