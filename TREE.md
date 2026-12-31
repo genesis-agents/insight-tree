@@ -144,6 +144,7 @@
           - [Nokia 与 Airtel Africa 在赞比亚开通双频 FDD Massive MIMO 现网试验](nodes/e-d779c48c530416b328988429.md) · 已核实
         - [波形与编码演进](nodes/w-waveform.md) · 待核实
         - [频谱与新频段](nodes/w-spectrum.md) · 待核实
+          - [FCC 发布卫星直连手机 NPRM：SCS 频段拟由 5 个扩至 11 个，租赁与 GIA 要求拟改为共存协议](nodes/e-682e0dff5289361110fcb557.md) · 已核实
           - [FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统](nodes/e-e9236de18ed25c5e5b7946b1.md) · 已核实
           - [FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段](nodes/e-8ef1c5df8e7e20313cb874c4.md) · 已核实
           - [FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营](nodes/e-cce08ead73a5c8ed2839002b.md) · 已核实

@@ -12448,6 +12448,95 @@
       "entity_issues": []
     },
     {
+      "checked_date": "2026-12-31",
+      "source_type": "联邦公报拟议规则（Federal Register）",
+      "event_key": "fcc-26-71-scs-d2d-nprm-federal-register-20261221",
+      "event_date": "2026-12-21",
+      "summary": "FCC 26-71 号 NPRM 于联邦公报刊出，拟现代化学地频段直连设备规则：更新补充空间覆盖（SCS）框架并与移动卫星频谱规则协调。",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+      "title": "FCC 发布卫星直连手机 NPRM：SCS 频段拟由 5 个扩至 11 个，租赁与 GIA 要求拟改为共存协议",
+      "parent": "w-spectrum",
+      "source_key": "url:https://govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+      "id": "e-682e0dff5289361110fcb557",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "FCC 26-71",
+        "SCS",
+        "卫星直连",
+        "频谱"
+      ],
+      "related": [],
+      "entities": [],
+      "updated_at": "2026-12-31",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "fcc",
+            "mention": "FCC",
+            "verification": "Federal Communications Commission：原文为 FCC 发布的拟议规则文件。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "Federal Communications Commission",
+              "type": "organization",
+              "aliases": [
+                "Federal Communications Commission",
+                "FCC"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "scs",
+            "mention": "SCS",
+            "verification": "Supplemental Coverage From Space：原文称提案更新 SCS 框架并扩大可用频谱。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "Supplemental Coverage From Space",
+              "type": "concept",
+              "aliases": [
+                "Supplemental Coverage From Space",
+                "SCS"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [
+          {
+            "subject": "fcc",
+            "predicate": "publishes",
+            "object": "scs",
+            "statement": "FCC 发布拟议规则更新补充空间覆盖框架与频段清单。",
+            "boundary": "拟议规则未生效。",
+            "verification": "联邦公报原文明确 ACTION 为 Proposed rule。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "publication",
+              "source_locator": "Section: SUMMARY",
+              "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 339,
+        "base_sha": "420beb06e33a51b9a52df40c6cc935bc578d5bbb"
+      },
+      "path": "nodes/e-682e0dff5289361110fcb557.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "parent": "w-arch",
       "summary": "2026-12-24，华为与 Zain Bahrain 在深圳签署五年战略框架协议，华为将替换 Zain Bahrain 现有整网并升级至 5G-A，覆盖无线、核心网、传输、计费与托管服务全域，官方称其为 GCC 地区近十年最大整网替换项目。关键技术为双频 2.3GHz+C 波段 Massive MIMO AAU 与 FDD+TDD 载波聚合，配合 AI 智能运维，合作方向含用户体验分级、固定无线接入与企业专网，商业模式由流量变现转向体验变现。",
       "source_url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
@@ -33423,10 +33512,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 81,
-        "entity_candidates": 53,
-        "relation_candidates": 58,
+        "entity_candidates": 55,
+        "relation_candidates": 59,
         "trend_candidates": 4
       },
       "items": [
@@ -34578,6 +34667,64 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为单一公司财务数据披露，只涉及 NVIDIA 一个实体，不存在原文明确表述的实体间语义关系。"
+        },
+        {
+          "id": "e-682e0dff5289361110fcb557",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fcc",
+              "mention": "FCC",
+              "verification": "Federal Communications Commission：原文为 FCC 发布的拟议规则文件。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "Federal Communications Commission",
+                "type": "organization",
+                "aliases": [
+                  "Federal Communications Commission",
+                  "FCC"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "scs",
+              "mention": "SCS",
+              "verification": "Supplemental Coverage From Space：原文称提案更新 SCS 框架并扩大可用频谱。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "Supplemental Coverage From Space",
+                "type": "concept",
+                "aliases": [
+                  "Supplemental Coverage From Space",
+                  "SCS"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "fcc",
+              "predicate": "publishes",
+              "object": "scs",
+              "statement": "FCC 发布拟议规则更新补充空间覆盖框架与频段清单。",
+              "boundary": "拟议规则未生效。",
+              "verification": "联邦公报原文明确 ACTION 为 Proposed rule。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "publication",
+                "source_locator": "Section: SUMMARY",
+                "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-6900552ab1e1bb3e5d9df263",
@@ -36616,6 +36763,7 @@
         "e-2c4e012764d1e285c9a96ef9",
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
+        "e-682e0dff5289361110fcb557",
         "e-753f1ee74534d379bb6bdd31",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
@@ -36675,7 +36823,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 173,
+      "verified_evidence": 174,
       "evidence_with_relations": 77,
       "entities_with_relations": 149,
       "trends_with_related_evidence_pending_review": 35,
@@ -37723,6 +37871,84 @@
         "state": "review_existing"
       },
       {
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "related_verified_events": 7,
+        "candidate_evidence": [
+          {
+            "id": "e-f99137abcc898b894d4d0e46",
+            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
+            "source_url": "https://arxiv.org/abs/2612.36314",
+            "source_type": "原始研究论文预印本（arXiv v1）",
+            "event_date": "2026-12-22",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-682e0dff5289361110fcb557",
+            "title": "FCC 发布卫星直连手机 NPRM：SCS 频段拟由 5 个扩至 11 个，租赁与 GIA 要求拟改为共存协议",
+            "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+            "source_type": "联邦公报拟议规则（Federal Register）",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-a8efab6ffd25211bf6079aee",
+            "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
+            "source_type": "SEC 8-K 附件（业绩新闻稿）",
+            "event_date": "2026-11-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-e9236de18ed25c5e5b7946b1",
+            "title": "FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统",
+            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
+            "source_type": "FCC 局级命令（DA 26-1160）",
+            "event_date": "2026-10-27",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-c596ea01893fe07357c99198",
+            "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+            "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
+            "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
+            "event_date": "2026-10-13",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-cce08ead73a5c8ed2839002b",
+            "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
+            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
+            "source_type": "FCC 局级命令（DA 26-1078）",
+            "event_date": "2026-10-06",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-8ef1c5df8e7e20313cb874c4",
+            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
+            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
+            "source_type": "监管机构正式命令文本",
+            "event_date": "2026-07-22",
+            "reasons": [
+              "parent"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-mimo",
         "title": "极致 MIMO 与连续覆盖",
         "related_verified_events": 6,
@@ -37785,74 +38011,6 @@
             "event_date": "2026-05-20",
             "reasons": [
               "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "related_verified_events": 6,
-        "candidate_evidence": [
-          {
-            "id": "e-f99137abcc898b894d4d0e46",
-            "title": "Notre Dame 与 Celona 实测美国 CBRS 相邻频段干扰：TDD 对齐可缓解端间干扰但可能暴露上行风险",
-            "source_url": "https://arxiv.org/abs/2612.36314",
-            "source_type": "原始研究论文预印本（arXiv v1）",
-            "event_date": "2026-12-22",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-a8efab6ffd25211bf6079aee",
-            "title": "AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_1.htm",
-            "source_type": "SEC 8-K 附件（业绩新闻稿）",
-            "event_date": "2026-11-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-e9236de18ed25c5e5b7946b1",
-            "title": "FCC 批准 Amazon 受让 Globalstar 执照：用其 MSS 频谱与卫星基础设施部署全球卫星直连系统",
-            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.txt",
-            "source_type": "FCC 局级命令（DA 26-1160）",
-            "event_date": "2026-10-27",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-c596ea01893fe07357c99198",
-            "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
-            "source_url": "https://www.telecomtv.com/content/private-networks/nokia-to-sell-enterprise-campus-edge-business-to-aurelius-56449/",
-            "source_type": "公司新闻稿全文转载（TelecomTV，标注 Via Nokia；Nokia 官网对自动访问返回 403）",
-            "event_date": "2026-10-13",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-cce08ead73a5c8ed2839002b",
-            "title": "FCC 部分批准 SpaceX 1.5 万颗卫星直连星座：EchoStar 交易第二步完成前不得在相关频段运营",
-            "source_url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.txt",
-            "source_type": "FCC 局级命令（DA 26-1078）",
-            "event_date": "2026-10-06",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-8ef1c5df8e7e20313cb874c4",
-            "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
-            "source_url": "https://docs.fcc.gov/public/attachments/FCC-26-46A1.pdf",
-            "source_type": "监管机构正式命令文本",
-            "event_date": "2026-07-22",
-            "reasons": [
-              "parent"
             ]
           }
         ],
@@ -39724,6 +39882,18 @@
           "source_type": "厂商官方技术博客（Google DeepMind）",
           "checked_date": "2026-12-28",
           "parent": "sec-runtime-defense"
+        },
+        {
+          "id": "evt-8846b75e82d2e607a59ff641a0a0ccf6",
+          "event_key": "fcc-26-71-scs-d2d-nprm-federal-register-20261221",
+          "evidence_id": "e-682e0dff5289361110fcb557",
+          "title": "FCC 发布卫星直连手机 NPRM：SCS 频段拟由 5 个扩至 11 个，租赁与 GIA 要求拟改为共存协议",
+          "event_date": "2026-12-21",
+          "date_precision": "day",
+          "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+          "source_type": "联邦公报拟议规则（Federal Register）",
+          "checked_date": "2026-12-31",
+          "parent": "w-spectrum"
         },
         {
           "id": "evt-88d67928b44f15f3c1380b9e9fee6c3d",
@@ -43770,6 +43940,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-be612ccd0115c86847666be36ed24286",
+          "kind": "semantic_enrichment",
+          "target_id": "e-682e0dff5289361110fcb557",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-bf76b5d308dea326525ec3d839ce77a2",
           "kind": "semantic_enrichment",
           "target_id": "e-c44bd06533fb5bacb728c4f1",
@@ -44338,6 +44516,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-f99137abcc898b894d4d0e46",
+            "e-682e0dff5289361110fcb557",
             "e-a8efab6ffd25211bf6079aee",
             "e-e9236de18ed25c5e5b7946b1",
             "e-c596ea01893fe07357c99198",
@@ -44725,15 +44904,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 173,
+        "events": 174,
         "active_assertion_anchors": 114,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 104,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "de33a1cefe9b5214c7da637bcbf922fd90ea74fc02308828698da46628efd179"
+      "snapshot": "773ec75535a97087881e69e698b1968bd9b12c2baa58b44416abbfe09ba0a239"
     }
   },
   "trends": {
@@ -45975,6 +46154,35 @@
       },
       {
         "kind": "node",
+        "id": "w-spectrum",
+        "title": "频谱与新频段",
+        "signals": 5,
+        "publishers": 3,
+        "organizations": [
+          "org-59564408be4194dd",
+          "org-bb34f29d3f439433"
+        ],
+        "first": "2026-07-22",
+        "last": "2026-12-22",
+        "quarters": [
+          0,
+          0,
+          1,
+          4
+        ],
+        "evidence_ids": [
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-682e0dff5289361110fcb557",
+          "e-f99137abcc898b894d4d0e46"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "n-fabric",
         "title": "AI 集群网络与互联",
         "signals": 4,
@@ -46087,34 +46295,6 @@
           "e-d843efc125f297447c3db377",
           "e-157741701ab0bf5f9200b144",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "w-spectrum",
-        "title": "频谱与新频段",
-        "signals": 4,
-        "publishers": 2,
-        "organizations": [
-          "org-59564408be4194dd",
-          "org-bb34f29d3f439433"
-        ],
-        "first": "2026-07-22",
-        "last": "2026-12-22",
-        "quarters": [
-          0,
-          0,
-          1,
-          3
-        ],
-        "evidence_ids": [
-          "e-8ef1c5df8e7e20313cb874c4",
-          "e-cce08ead73a5c8ed2839002b",
-          "e-e9236de18ed25c5e5b7946b1",
-          "e-f99137abcc898b894d4d0e46"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -46664,6 +46844,31 @@
         "fingerprint": "cd501515da0e302e91cfa67242383622ca596ad83778261e99c2d2a1afa47657"
       },
       {
+        "key": "node|w-spectrum",
+        "title": "频谱与新频段",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|w-spectrum",
+            "evidence_ids": [
+              "e-682e0dff5289361110fcb557",
+              "e-8ef1c5df8e7e20313cb874c4",
+              "e-cce08ead73a5c8ed2839002b",
+              "e-e9236de18ed25c5e5b7946b1",
+              "e-f99137abcc898b894d4d0e46"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-682e0dff5289361110fcb557",
+          "e-8ef1c5df8e7e20313cb874c4",
+          "e-cce08ead73a5c8ed2839002b",
+          "e-e9236de18ed25c5e5b7946b1",
+          "e-f99137abcc898b894d4d0e46"
+        ],
+        "fingerprint": "80c8c3b4967a255fcead7e25f489ef964cf66915608b197f4abcd042e50a89ee"
+      },
+      {
         "key": "node|n-fabric",
         "title": "AI 集群网络与互联",
         "theme": "communication",
@@ -46790,29 +46995,6 @@
           "e-w-air"
         ],
         "fingerprint": "730f03b0bbdaef5fc602f9a0112f01b0957109cabdbf6ee6627296ab88bd0b44"
-      },
-      {
-        "key": "node|w-spectrum",
-        "title": "频谱与新频段",
-        "theme": "communication",
-        "members": [
-          {
-            "key": "node|w-spectrum",
-            "evidence_ids": [
-              "e-8ef1c5df8e7e20313cb874c4",
-              "e-cce08ead73a5c8ed2839002b",
-              "e-e9236de18ed25c5e5b7946b1",
-              "e-f99137abcc898b894d4d0e46"
-            ]
-          }
-        ],
-        "evidence_ids": [
-          "e-8ef1c5df8e7e20313cb874c4",
-          "e-cce08ead73a5c8ed2839002b",
-          "e-e9236de18ed25c5e5b7946b1",
-          "e-f99137abcc898b894d4d0e46"
-        ],
-        "fingerprint": "3d352754aa4075b20968aaba2087715edf9fb58f82036587b4f31634f787d208"
       },
       {
         "key": "node|w-test",
@@ -47321,7 +47503,7 @@
       {
         "id": "w-spectrum",
         "title": "频谱与新频段",
-        "signals": 4
+        "signals": 5
       },
       {
         "id": "w-test",
