@@ -4,5 +4,40 @@
   "slot": "16:00",
   "role": "source-collector",
   "candidates": [],
-  "attempts": []
+  "attempts": [
+    {
+      "domain": "chipsandcheese.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cablelabs.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "hai.stanford.edu",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cloud.google.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "celestica.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    }
+  ]
 }

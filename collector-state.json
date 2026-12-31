@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 0,
+    "requests": 9,
     "cap": 171,
-    "cursor": "chipsandcheese.com"
+    "cursor": "celestica.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -673,6 +673,35 @@
         "route": "page"
       },
       "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "chipsandcheese.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cablelabs.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "hai.stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cloud.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "celestica.com": {
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
@@ -2312,7 +2341,9 @@
       "seen": [],
       "last_attempt_day": "2026-12-30"
     },
-    "cablelabs.com": {},
+    "cablelabs.com": {
+      "last_attempt_day": "2026-12-30"
+    },
     "cadence.com": {
       "last_attempt_day": "2026-12-30"
     },
@@ -2541,7 +2572,7 @@
       "route_url": "https://www.celestica.com/",
       "preferred_url": "https://www.celestica.com/",
       "route_kind": "page",
-      "digest": "6834e8bf01d87a65d8d8ea32377c2159ef1bd7ca0da8b5f2d042270924a505c2",
+      "digest": "48cc785025185b9e1d4941bb380ef9607feba92ef53937363ef8b87078a8df35",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2595,7 +2626,8 @@
         "fc8c603de4b11bac95f909946bfabd9e7ff09ccafc1772e2bca7e9920fd703e6",
         "f199d9e7e066bc63c58047a90903700e005a890baff2e0c17e8d250f7c12bc88",
         "3c958caa7966a7fce8f002be06ef390d689a396869ecb9aa5b4ae417c8088c6e"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "cerebras.ai": {
       "route_url": "https://www.cerebras.ai/",
@@ -2686,7 +2718,7 @@
       "route_url": "https://cloud.google.com/",
       "preferred_url": "https://cloud.google.com/",
       "route_kind": "page",
-      "digest": "a224dda11688a8bc6bafddcd49e4e28b0e03c2e76b30b4ef985ca244a0811297",
+      "digest": "5fd0310d9e5c9882e1b60f76f9f403344737c550298c8aa2736aebb30a8b7f6a",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2770,7 +2802,8 @@
         "37cd0cf2e9c8b303f276c94f73c18a0c323b28f5f205d896c6c36ee8a6bdc18a",
         "8b30e352e3328d6eb5740047ac038b711a088f221eab72634b1e49cd04203753",
         "bfc3aaa2e34e29807e397a347a0c0ff793151df70af2ffa69fcc43dc9d9107a2"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "cloudflare.com": {
       "route_url": "https://www.cloudflare.com/",
@@ -3698,10 +3731,11 @@
       "route_url": "https://chipsandcheese.com/feed",
       "preferred_url": "https://chipsandcheese.com/feed",
       "route_kind": "page",
-      "digest": "62a89f361ab886bef2f40b462058a000a86555d0fe534708abe194773cde656e",
-      "etag": "W/\"1acebc-77tAXO2xmA9s0S7AYYTVnhqwwaw\"",
+      "digest": "5f24942530cf092b37d9eaa765552e62321002035a974d8ffaaa745b4f2c5a71",
+      "etag": "W/\"1acebc-8cGXWXt4UlDrWab7Um723p4DhVw\"",
       "modified": null,
-      "seen": []
+      "seen": [],
+      "last_attempt_day": "2026-12-30"
     },
     "darpa.mil": {
       "route_url": "https://www.darpa.mil/",
@@ -5734,7 +5768,7 @@
       "route_url": "https://hai.stanford.edu/",
       "preferred_url": "https://hai.stanford.edu/",
       "route_kind": "page",
-      "digest": "bf9dd9aefd25983e3f56eb15bf607f0b49e8cef9f3563da3f7a8b2ea384149ca",
+      "digest": "15bf87299b86008e20666b1619d8f9267533debbfac9f0ae35745bdda243a073",
       "etag": null,
       "modified": null,
       "seen": [
@@ -5799,7 +5833,8 @@
         "163fc5a77bc29cf9bdbdf2ac8123d754e24da264814c28f84b002e8dc2731727",
         "1f8f099649864c176e3cb778a6b716a9ee4533b5377131baac4bee1d2f6bb0ea",
         "71173aecd9b7a20e20e05a63b8de74226ed56efc33cacbe7c9c9ef6eb1421730"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "hamamatsu.com": {
       "preferred_url": "https://www.hamamatsu.com/jp/en.html",
@@ -9180,5 +9215,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:29:38.247099Z"
+  "updated_at": "2026-12-31T00:30:21.414108Z"
 }
