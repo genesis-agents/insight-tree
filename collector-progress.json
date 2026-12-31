@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 99,
+    "requests": 110,
     "cap": 171,
-    "cursor": "imec-int.com"
+    "cursor": "mlcommons.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -633,6 +633,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "mitsubishielectric.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "infinibandta.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "mlcommons.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -1052,5 +1081,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:59:30.495765Z"
+  "updated_at": "2026-12-31T19:00:30.809827Z"
 }

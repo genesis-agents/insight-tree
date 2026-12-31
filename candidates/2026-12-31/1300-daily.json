@@ -4644,6 +4644,40 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "mitsubishielectric.com",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
+    },
+    {
+      "domain": "infinibandta.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "berkeley.edu",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "mlcommons.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }

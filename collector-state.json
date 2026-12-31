@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 99,
+    "requests": 110,
     "cap": 171,
-    "cursor": "imec-int.com"
+    "cursor": "mlcommons.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -633,6 +633,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "mitsubishielectric.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "infinibandta.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "mlcommons.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -2061,7 +2090,7 @@
         "28594b5c470c19a6bcd9979d40e5e72cfc362f2164a43ef7d3067c1a9aebf0a2",
         "3da32c11a0bad4506628a9f447c449670be1486774a028849151e16e191f227b"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ayarlabs.com": {
       "last_attempt_day": "2026-12-30"
@@ -2258,7 +2287,7 @@
         "3c3d39da9ae59fb68b11742c21b25be2f09ce773c55ff6f4f1e3f697b067a3a8",
         "be1e8cc8bd7d0a272f2f78ece2242d06b883ad303158662cb32652d0104b8a56"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "broadcom.com": {
       "route_url": "https://www.broadcom.com/",
@@ -6540,12 +6569,12 @@
       "last_attempt_day": "2026-12-31"
     },
     "infinibandta.org": {
-      "route_url": "https://infinibandta.org/",
+      "route_url": "https://infinibandta.org/comments/feed/",
       "preferred_url": "https://infinibandta.org/comments/feed/",
-      "route_kind": "page",
-      "digest": "2d4428f715867e762f0d14d2e2d80cf0a631433436f4992f53d961cdec58b641",
-      "etag": null,
-      "modified": null,
+      "route_kind": "feed",
+      "digest": "c8d9c19fdc10a61cb4f7d38896e0c66f8467d6fb0df34e7d18357085d40be048",
+      "etag": "\"99f8c487aacc080228c64f45819f587c\"",
+      "modified": "Thu, 17 Dec 2026 15:38:24 GMT",
       "seen": [
         "1b873497b8eebd166ab5a5966f2101cde6af0d80a4147d131f24571afaa1a4f3",
         "cdff1bad9072415e364fb0944ddf982fe1d8349a0c40031bc84ae2856f618873",
@@ -6574,7 +6603,8 @@
         "1c768e8788deca6f0e0d12c742e626f1cfd19916ca1ee010c384d70a10da0216",
         "91bdb5cf098c84da4722933588f636d154eb5e00f29fa2cc525d00d52fe02a10",
         "bdf2cc3ba653434b12b878f08adac6f0958409d1c4b3db3f7339903882ea391f"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "innolight.com": {
       "route_url": "https://innolight.com/",
@@ -8047,7 +8077,9 @@
     "mit.edu": {
       "last_attempt_day": "2026-12-30"
     },
-    "mitsubishielectric.com": {},
+    "mitsubishielectric.com": {
+      "last_attempt_day": "2026-12-31"
+    },
     "mks.com": {
       "route_url": "https://www.mks.com/",
       "preferred_url": "https://www.mks.com/",
@@ -8139,12 +8171,12 @@
       ]
     },
     "mlcommons.org": {
-      "route_url": "https://mlcommons.org/",
+      "route_url": "https://mlcommons.org/comments/feed/",
       "preferred_url": "https://mlcommons.org/comments/feed/",
-      "route_kind": "page",
-      "digest": "80031058b61d539b10766d779b272873fcabce53a4cbcefb5a389888e9de972d",
-      "etag": null,
-      "modified": "Sun, 27 Dec 2026 00:58:51 GMT",
+      "route_kind": "feed",
+      "digest": "5d1a6c6e232cffab1512ed8d5c4b1d453416009ef5ad70bef9bc7782080904b4",
+      "etag": "W/\"5e1b8853cedb969f23e9a2ffae9270e9\"",
+      "modified": "Wed, 23 Dec 2026 02:06:00 GMT",
       "seen": [
         "d57b3c37b84fad43060015bcfe47fb821d26becb439f28379d237dfb9c70cb62",
         "0a2aa2bb76494cf73ff7dd668e8bc8ec0a52dec356331751db37ad1e59fcbf83",
@@ -8221,7 +8253,8 @@
         "1981eca6c6517b22133603d75a8f7e38f208abf53f9e82b6111736de0d989c7d",
         "5c93576241623106df879985c723ebabffbd453abfe7d380b751ceef7d71ddf0",
         "efa754d763ddfc241a5f53cf54136a77de3b26b33c6fd1dbc7103a86748586b0"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "nebius.com": {
       "route_url": "https://nebius.com/",
@@ -10464,5 +10497,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:59:30.495765Z"
+  "updated_at": "2026-12-31T19:00:30.809827Z"
 }
