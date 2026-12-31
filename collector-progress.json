@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 55,
+    "requests": 65,
     "cap": 171,
-    "cursor": "microarch.org"
+    "cursor": "crowncastle.com"
   },
   "day": {
     "date": "2026-12-30",
@@ -851,6 +851,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "delloro.com": {
+        "status": "blocked",
+        "reason": "content HTTP 404",
+        "requests": 2
+      },
+      "credosemi.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "deltaww.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "crowncastle.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1255,5 +1284,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:34:28.606378Z"
+  "updated_at": "2026-12-31T00:35:23.300998Z"
 }
