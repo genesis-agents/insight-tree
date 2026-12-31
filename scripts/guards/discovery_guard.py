@@ -18,6 +18,12 @@ LANES = {"open","industry","science","historical","market"}
 EXPECT_FROM = dt.date(2026,12,28)
 EXPECT_OUTCOMES = {"找到事实","无新事实","来源不可达"}
 MARKET_WINDOW = 90
+# From this date a run cannot satisfy the market lane or the expectation queue with a token:
+# market facts need >=2 queries over >=2 radar groups that each opened a page, and a
+# "找到事实" check must carry a fact found in THIS run (not a duplicate already in the tree).
+STRICT_FROM = dt.date(2027,1,1)
+MARKET_MIN_QUERIES = 2
+FOUND_DISPOSITIONS = {"published","submitted","held"}
 DERIVED = {"registry.json","TREE.md","tree.html"}
 # From this date every daily run must work the indicator collection queue (TRENDS.md).
 INDICATOR_FROM = dt.date(2026,12,27)
@@ -122,7 +128,7 @@ def validate(run, radar, registry=None, root=None):
             require(nonempty(c.get("next_check")),"held requires follow-up")
         if c.get("gap_issue"):
             require(nonempty(c.get("next_check")),"gap needs follow-up")
-    qids=set(); used=set(); lanes=set()
+    qids=set(); used=set(); lanes=set(); market=[]
     for q in qs:
         ident=q.get("id")
         require(isinstance(ident,str) and IDENT.fullmatch(ident) and ident not in qids,"duplicate/invalid query id")
@@ -138,6 +144,7 @@ def validate(run, radar, registry=None, root=None):
             require(days in {30,90,365},"historical query must select a rotation bucket")
         if lane=="market":
             require(days<=MARKET_WINDOW,f"market query window must be at most {MARKET_WINDOW} days (incremental, not a re-sweep)")
+            market.append(q)
         start,end=date(q.get("from")),date(q.get("to"))
         require(start<=end<=day and (day-start).days<=days+1,"query interval incompatible with bucket")
         opened=q.get("opened_urls")
@@ -151,6 +158,11 @@ def validate(run, radar, registry=None, root=None):
     base_lanes=LANES-{"market"}
     required=(LANES if day>=EXPECT_FROM else base_lanes) if cadence in {"daily","manual"} else {"open","industry"}
     require(required<=lanes,"missing independent search lanes")
+    strict=cadence in {"daily","manual"} and day>=STRICT_FROM
+    if strict:
+        require(len(market)>=MARKET_MIN_QUERIES and len({q["group"] for q in market})>=2,
+                "market lane needs at least 2 queries over at least 2 radar groups (wireless/optical/network/...)")
+        require(all(q["opened_urls"] for q in market if q["status"]!="blocked"),"every market query that ran must open at least one original page")
     checks=run.get("indicator_checks")
     if checks is not None or (cadence=="daily" and day>=INDICATOR_FROM):
         queue=((registry or {}).get("trends") or {}).get("indicator_queue")
@@ -161,10 +173,11 @@ def validate(run, radar, registry=None, root=None):
     expect=run.get("expectation_checks")
     if expect is not None or (cadence=="daily" and day>=EXPECT_FROM):
         queue=((registry or {}).get("trends") or {}).get("expectation_queue")
-        validate_expectation_checks(expect,ids,queue)
+        disp={c["id"]:c.get("disposition") for c in cs} if strict else None
+        validate_expectation_checks(expect,ids,queue,disp)
     return True
 
-def validate_expectation_checks(checks,candidate_ids,queue=None):
+def validate_expectation_checks(checks,candidate_ids,queue=None,dispositions=None):
     """Each daily run looks for new public facts on queued expectation items (proposition
     criteria, report hype gaps, stale market positions). "Nothing new" is a valid outcome."""
     require(isinstance(checks,list) and len(checks)<=30,"expectation_checks must be a bounded list")
@@ -179,6 +192,9 @@ def validate_expectation_checks(checks,candidate_ids,queue=None):
         refs=c["candidate_ids"]
         require(isinstance(refs,list) and all(x in candidate_ids for x in refs),"expectation check references unknown candidates")
         require(c["outcome"]!="找到事实" or refs,"a found fact must link to the evidence candidate that carries it")
+        if dispositions is not None and c["outcome"]=="找到事实":
+            require(any(dispositions.get(x) in FOUND_DISPOSITIONS for x in refs),
+                    "找到事实 must link a fact found in this run (published/submitted/held); a duplicate already in the tree is 无新事实")
         require(nonempty(c["note"]),"expectation check note required")
     if queue is not None:
         due={q["id"] for q in queue}
