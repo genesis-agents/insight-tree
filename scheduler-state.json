@@ -116,13 +116,25 @@
           "theme": "security"
         }
       ]
+    },
+    "2026-12-31": {
+      "reserved": 40,
+      "slots": [],
+      "maintenance_reservations": [
+        {
+          "kind": "operator-deployment",
+          "reserved": 40,
+          "at": "2026-12-31T14:27:30.378265+00:00",
+          "note": "Within existing 80/day only; includes 07:00 failed preflight (6), subsequent diagnostic reads and cold full-history clone, current deployment and verification. Explicit operator requested runtime recovery and completion of protected publishing under existing quota; preserve 10:00 plus one further 20-request ordinary slot. No additional capacity, no research claims or slot completion."
+        }
+      ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-30T22:09:55.040305Z",
+  "updated_at": "2026-12-31T14:27:30.378265+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
