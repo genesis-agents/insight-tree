@@ -1,0 +1,319 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2026-12-31",
+ "scan_base_sha": "420beb06e33a51b9a52df40c6cc935bc578d5bbb",
+ "base_sha": "48f2d6d4678bcb6a29c079a4ade8eda4066dbaec",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "query": "AI data center optical interconnect CPO microLED announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+   ],
+   "candidate_ids": [
+    "kopin-neural-io"
+   ],
+   "notes": "开放路 optical-device 组，Kopin/Fabric.AI Neural I/o 打开 GlobeNewswire 原文核实入库。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "facility",
+   "window_days": 30,
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "query": "data center power grid interconnection AI load December 2026 utility announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.nrg.com/en/about/newsroom/2026/46251"
+   ],
+   "candidate_ids": [
+    "nrg-byop"
+   ],
+   "notes": "产业路 facility 组轮转，NRG BYOP 约 1 GW 负荷打开官方新闻稿核实入库并绑指标。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "compute",
+   "window_days": 30,
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "query": "arXiv December 30 2026 KV cache compression inference serving systems",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.49014",
+    "https://arxiv.org/abs/2612.48839"
+   ],
+   "candidate_ids": [
+    "fap",
+    "invarikv",
+    "closed-loop-routing"
+   ],
+   "notes": "科研路 compute 组，早报 FaP/InvariKV 打开原文入库；Closed-Loop Routing 仿真单作者记 held。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "wireless",
+   "window_days": 90,
+   "from": "2026-10-02",
+   "to": "2026-12-31",
+   "query": "FCC spectrum wireless satellite direct to device December 2026 decision",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+   ],
+   "candidate_ids": [
+    "fcc-d2d-nprm"
+   ],
+   "notes": "历史路 wireless 90 日，FCC 26-71 NPRM 打开联邦公报原文核实入库。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "network",
+   "window_days": 90,
+   "from": "2026-10-02",
+   "to": "2026-12-31",
+   "query": "cybersecurity acquisition regulatory approval December 2026 networking company",
+   "status": "completed",
+   "opened_urls": [],
+   "candidate_ids": [
+    "crowdstrike-zscaler"
+   ],
+   "notes": "市场路 90 日，CrowdStrike 收购 Zscaler 已在树中记 duplicate，12-31 为转载非新事件。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "gennova",
+   "title": "GenNova 计算状态解耦",
+   "source_url": "https://arxiv.org/abs/2612.47964",
+   "event_date": "2026-12-30",
+   "event_key": "gennova-compute-state-disaggregation-ascend-20261230",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-3e7143729d056ff82d59ec47",
+   "upload_issue": 343,
+   "merge_pr": 344
+  },
+  {
+   "id": "protoguard",
+   "title": "ProtoGuard 形式化协议",
+   "source_url": "https://arxiv.org/abs/2612.48936",
+   "event_date": "2026-12-30",
+   "event_key": "protoguard-formal-protocol-multi-agent-20261230",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-e87fe329bb27286222f26868",
+   "upload_issue": 341,
+   "merge_pr": 342
+  },
+  {
+   "id": "reflection-beam",
+   "title": "Reflection Beam 1.0 量化推理",
+   "source_url": "https://reflection.ai/blog/beam-inference-efficiency",
+   "event_date": "2026-12-28",
+   "event_key": "reflection-beam10-fp8-nvfp4-inference-20261228",
+   "disposition": "published",
+   "reason": "早报条目，官方博客核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-e98bbc6bcaca0a4fa4a8595b",
+   "upload_issue": 343,
+   "merge_pr": 344
+  },
+  {
+   "id": "fap",
+   "title": "FaP KV Cache 3 bit 压缩",
+   "source_url": "https://arxiv.org/abs/2612.49014",
+   "event_date": "2026-12-30",
+   "event_key": "fap-kv-cache-3bit-transform-coding-20261230",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-43bdf34ff0831eb9939a2fe1",
+   "upload_issue": 341,
+   "merge_pr": 342
+  },
+  {
+   "id": "invarikv",
+   "title": "InvariKV 可复现推理",
+   "source_url": "https://arxiv.org/abs/2612.48839",
+   "event_date": "2026-12-30",
+   "event_key": "invarikv-bit-reproducible-inference-20261230",
+   "disposition": "published",
+   "reason": "早报条目，arXiv 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-b222d3526ec64ed779892850",
+   "upload_issue": 343,
+   "merge_pr": 344
+  },
+  {
+   "id": "kopin-neural-io",
+   "title": "Kopin/Fabric.AI Neural I/o",
+   "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html",
+   "event_date": "2026-12-23",
+   "event_key": "kopin-fabricai-neural-io-microled-ces2027-20261223",
+   "disposition": "published",
+   "reason": "开放路检索，GlobeNewswire 原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-6792573a9675bbcabbb97805",
+   "upload_issue": 343,
+   "merge_pr": 344
+  },
+  {
+   "id": "nrg-byop",
+   "title": "NRG BYOP 约 1 GW 负荷",
+   "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+   "event_date": "2026-12-30",
+   "event_key": "nrg-byop-donie-1gw-ppa-20261230",
+   "disposition": "published",
+   "reason": "产业路检索，官方新闻稿核实入库并绑 ai-compute-commitment-gw 指标。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-235db6fabbc7e4b729e00de7",
+   "upload_issue": 341,
+   "merge_pr": 342
+  },
+  {
+   "id": "fcc-d2d-nprm",
+   "title": "FCC 26-71 卫星直连 NPRM",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+   "event_date": "2026-12-21",
+   "event_key": "fcc-26-71-scs-d2d-nprm-federal-register-20261221",
+   "disposition": "published",
+   "reason": "历史路检索，联邦公报原文核实入库。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": "e-682e0dff5289361110fcb557",
+   "upload_issue": 339,
+   "merge_pr": 340
+  },
+  {
+   "id": "closed-loop-routing",
+   "title": "Closed-Loop Routing KV 管理",
+   "source_url": "https://arxiv.org/abs/2612.48021",
+   "event_date": "2026-12-30",
+   "event_key": "closed-loop-routing-kv-20261230",
+   "disposition": "held",
+   "reason": "单作者离散事件仿真，未打开原文逐项核实，留晚间班评估。",
+   "gap_issue": null,
+   "next_check": "2026-12-31 evening",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "crowdstrike-zscaler",
+   "title": "CrowdStrike 收购 Zscaler",
+   "source_url": "https://www.storagenewsletter.com/2026/12/31/crowdstrike-to-acquire-zscaler/",
+   "event_date": "2026-11-23",
+   "event_key": "crowdstrike-zscaler-acquisition-20261123",
+   "disposition": "duplicate",
+   "reason": "已在树中（e-8f518bb6e4183958096d6c86），12-31 为新闻稿转载。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  },
+  {
+   "id": "digest-rejected",
+   "title": "早报不入条目 3 条",
+   "source_url": "https://arxiv.org/abs/2612.47762",
+   "event_date": "2026-12-30",
+   "event_key": "digest-out-of-scope-20261231",
+   "disposition": "rejected",
+   "reason": "DofiAvatar 数字人应用、eSPIRIT 智能体科学发现、DreamLite2 移动图像生成属模型/应用层，不入通信/AI 基础设施/网络安全主干。",
+   "gap_issue": null,
+   "next_check": "",
+   "node_id": null,
+   "upload_issue": null,
+   "merge_pr": null
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 NVIDIA 投资者关系首页，无加速器出货/部署新数值。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://engineering.fb.com/"
+   ],
+   "candidate_ids": [],
+   "note": "打开 Meta Engineering 首页，无单集群加速器数量新数值。"
+  },
+  {
+   "indicator": "ai-compute-commitment-gw",
+   "outcome": "找到数值",
+   "opened_urls": [
+    "https://www.nrg.com/en/about/newsroom/2026/46251"
+   ],
+   "candidate_ids": [
+    "nrg-byop"
+   ],
+   "note": "NRG 官方新闻稿确认约 1 GW 数据中心负荷 PPA，已绑指标随证据入库。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "gap:monthly-2026-11-30:clues:0",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.49014"
+   ],
+   "candidate_ids": [
+    "fap"
+   ],
+   "note": "FaP 为 KV 压缩机制证据，未给出内存语义与网络语义按工作负载区分的市场事实。"
+  },
+  {
+   "item": "gap:monthly-2026-11-30:clues:1",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+   ],
+   "candidate_ids": [
+    "kopin-neural-io"
+   ],
+   "note": "Kopin/Fabric.AI 宣布 Neural I/o microLED 光互联并定 CES 2027 首展，链路工程与生产验证数字待首展披露。"
+  },
+  {
+   "item": "gap:weekly-2026-12-27:major_topics:0",
+   "outcome": "找到事实",
+   "opened_urls": [
+    "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+   ],
+   "candidate_ids": [
+    "kopin-neural-io"
+   ],
+   "note": "microLED 光互联进入上市公司联合首展，scale-up 电光选型新增公开事实，带宽能效数字未公布。"
+  }
+ ],
+ "limitations": "早间班五路齐（open/industry/science/historical/market 各 1 次，另定向检索 3 次），搜索 8 次、打开原文 10 页。早报 8 条中 5 条入库、3 条模型/应用层不入、0 条已在树；检索新增 Kopin、NRG、FCC 3 条，证据共 +8 分批合入 PR #340/#342/#344，实体 +14 合入 PR #346/#348。关系 8 条已组稿（分支 ontology/relations-2026-12-31-morning，PR #349）但派生 registry/tree/research 快照未重生成、quality 失败，已关闭 PR 并释放租约，留晚间班在 Mac 克隆 rebuild 后重提；本审计日志仅新增日志文件、不改派生 registry。新信源域名 reflection.ai、nrg.com、govinfo.gov 未走 source-admission，留晚间班按 SOURCE_RADAR 准入。"
+}
