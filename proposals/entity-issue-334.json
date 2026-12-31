@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "issue": 334,
+  "base_sha": "33074a036ca1f3631327c89a78bf6cd9a0952d66",
+  "agent": "star-digest",
+  "accepted_count": 9,
+  "results": [
+    {
+      "record": 0,
+      "name": "BFPS",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-98840f6a82256c9e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "Context Parallelism",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-f5438a04ef7e0677",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "MoonEP",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-4f5723d2027b31ed",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Expert Parallelism",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-3c94813a9122363b",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "FasterOmni",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-fba6333000084488",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Codec-Aware Inference",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-988bc6a6d668beb0",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "LossSlice",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-d7b66951e1205a8e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "National Institute of Standards and Technology",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-4bbefbbb5e93e5ee",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 8,
+      "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-bf33583913c677da",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "BFPS",
+        "type": "project",
+        "aliases": [
+          "BFPS",
+          "Bidirectional Folded Prefix Scan"
+        ],
+        "supports": [
+          {
+            "node_id": "e-76e1f084b8cf28f2552b5e68",
+            "mention": "BFPS",
+            "source_url": "https://arxiv.org/abs/2612.46190"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 BFPS 为双向折叠前缀扫描上下文并行策略，在 256 张昇腾 950DT 上加速 KDA。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Context Parallelism",
+        "type": "concept",
+        "aliases": [
+          "Context Parallelism",
+          "上下文并行"
+        ],
+        "supports": [
+          {
+            "node_id": "e-76e1f084b8cf28f2552b5e68",
+            "mention": "Context Parallelism",
+            "source_url": "https://arxiv.org/abs/2612.46190"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 context parallelism 将线性注意力扩展到长上下文，BFPS 为其三阶段实现。",
+        "distinct_from": {
+          "standard-4e9d1c3edd7305ea": "Model Context Protocol 是工具上下文协议，Context Parallelism 是序列分片并行计算机制，二者无关。"
+        }
+      },
+      {
+        "name": "MoonEP",
+        "type": "project",
+        "aliases": [
+          "MoonEP",
+          "MoonEP-PPU",
+          "MoonEP for PPU"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7f2eaa2d09fdca1ee19d15fe",
+            "mention": "MoonEP",
+            "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "GitHub README 称 MoonEP 通过复制忙专家跨 PPU 平衡 MoE 专家并行计算，每 rank 恰处理 S×K 行。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Expert Parallelism",
+        "type": "concept",
+        "aliases": [
+          "Expert Parallelism",
+          "专家并行"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7f2eaa2d09fdca1ee19d15fe",
+            "mention": "专家并行",
+            "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "README 称 MoonEP 平衡 mixture-of-experts 的 expert-parallel computation，即专家并行。",
+        "distinct_from": {}
+      },
+      {
+        "name": "FasterOmni",
+        "type": "project",
+        "aliases": [
+          "FasterOmni"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e34a024b62da502854260ed6",
+            "mention": "FasterOmni",
+            "source_url": "https://arxiv.org/abs/2612.46762"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 FasterOmni 为免训练 codec 感知流水线加速系统，加速全模态视频推理。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Codec-Aware Inference",
+        "type": "concept",
+        "aliases": [
+          "Codec-Aware Inference",
+          "编解码感知推理"
+        ],
+        "supports": [
+          {
+            "node_id": "e-e34a024b62da502854260ed6",
+            "mention": "Codec-Aware Inference",
+            "source_url": "https://arxiv.org/abs/2612.46762"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 FasterOmni 在压缩 GOP 域做 codec-aware 处理，移除上游解码与编码瓶颈。",
+        "distinct_from": {}
+      },
+      {
+        "name": "LossSlice",
+        "type": "project",
+        "aliases": [
+          "LossSlice"
+        ],
+        "supports": [
+          {
+            "node_id": "e-55934ff14da77a54ed60e8c2",
+            "mention": "LossSlice",
+            "source_url": "https://arxiv.org/abs/2612.46746"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "arXiv 原文称 LossSlice 解耦上下文访问与 token 更新，在 Shared-KV Transformer 上只更新受监督位置。",
+        "distinct_from": {}
+      },
+      {
+        "name": "National Institute of Standards and Technology",
+        "type": "organization",
+        "aliases": [
+          "National Institute of Standards and Technology",
+          "NIST"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1516d443c91f71bd523216dc",
+            "mention": "National Institute of Standards and Technology",
+            "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "NIST 页面发布五机构 PQC 迁移跟进声明，签署机构含 National Institute of Standards and Technology。",
+        "distinct_from": {}
+      },
+      {
+        "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "type": "concept",
+        "aliases": [
+          "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "PQC 迁移跟进声明"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1516d443c91f71bd523216dc",
+            "mention": "PQC 迁移跟进声明",
+            "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+          }
+        ],
+        "checked_date": "2026-12-30",
+        "verification": "页面标题为 USG Follow-Up Joint Statement on Post Quantum Cryptography，2026-12-30 发布并点名加速迁移算法。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
