@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2026-12-31",
+ "base_sha": "cfdb9d6cb0fa7d19ba21aaca27a7cf76601c2f23",
+ "limitations": "2026-12-31 早间班新域 reflection.ai、nrg.com、govinfo.gov 3 个，续跑班实际打开官方页面核实身份后准入；三域此前均不在 radar seeds。准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "reflection.ai",
+   "group": "compute",
+   "role": "AI 实验室官方博客（量化推理与投机解码部署）",
+   "source_url": "https://reflection.ai/blog/beam-inference-efficiency",
+   "title": "Serving Beam 1.0 efficiently",
+   "verification": "2026-12-31 实际打开 reflection.ai 官方博客，核对发布主体为 Reflection、技术范围为 Beam 1.0 FP8/NVFP4 量化与 DFlash2 投机解码在 B300 上的部署效率，与 compute 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-31",
+   "query": "arXiv December 30 2026 KV cache compression inference serving systems",
+   "status": "admitted"
+  },
+  {
+   "domain": "nrg.com",
+   "group": "facility",
+   "role": "电力公司官方新闻稿（数据中心负荷与新建发电配对）",
+   "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+   "title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+   "verification": "2026-12-31 实际打开 nrg.com 官方新闻稿，核对发布主体为 NRG Energy、技术范围为 Bring Your Own Power 策略下约 1 GW 数据中心负荷与 1.2 GW 新建燃气发电配对，与 facility 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-31",
+   "query": "data center power grid interconnection AI load December 2026 utility announcement",
+   "status": "admitted"
+  },
+  {
+   "domain": "govinfo.gov",
+   "group": "wireless",
+   "role": "美国政府出版局联邦公报原文（FCC 频谱与卫星直连拟议规则）",
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+   "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space (FCC 26-71)",
+   "verification": "2026-12-31 实际打开 govinfo.gov 联邦公报原文，核对发布主体为 Federal Register（FCC 26-71 NPRM）、技术范围为 SCS 卫星直连框架与频段清单更新，与 wireless 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2026-12-31",
+   "query": "FCC spectrum wireless satellite direct to device December 2026 decision",
+   "status": "admitted"
+  }
+ ]
+}
