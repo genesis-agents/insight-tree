@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 283,
+    "canonical_entity_count": 292,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4339,6 +4339,149 @@
           "source_url": "https://arxiv.org/abs/2612.47153"
         }
       ]
+    },
+    {
+      "id": "project-98840f6a82256c9e",
+      "name": "BFPS",
+      "type": "project",
+      "aliases": [
+        "BFPS",
+        "Bidirectional Folded Prefix Scan"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-76e1f084b8cf28f2552b5e68",
+          "mention": "BFPS",
+          "source_url": "https://arxiv.org/abs/2612.46190"
+        }
+      ]
+    },
+    {
+      "id": "concept-f5438a04ef7e0677",
+      "name": "Context Parallelism",
+      "type": "concept",
+      "aliases": [
+        "Context Parallelism",
+        "上下文并行"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-76e1f084b8cf28f2552b5e68",
+          "mention": "Context Parallelism",
+          "source_url": "https://arxiv.org/abs/2612.46190"
+        }
+      ]
+    },
+    {
+      "id": "project-4f5723d2027b31ed",
+      "name": "MoonEP",
+      "type": "project",
+      "aliases": [
+        "MoonEP",
+        "MoonEP-PPU",
+        "MoonEP for PPU"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "mention": "MoonEP",
+          "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f"
+        }
+      ]
+    },
+    {
+      "id": "concept-3c94813a9122363b",
+      "name": "Expert Parallelism",
+      "type": "concept",
+      "aliases": [
+        "Expert Parallelism",
+        "专家并行"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7f2eaa2d09fdca1ee19d15fe",
+          "mention": "专家并行",
+          "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f"
+        }
+      ]
+    },
+    {
+      "id": "project-fba6333000084488",
+      "name": "FasterOmni",
+      "type": "project",
+      "aliases": [
+        "FasterOmni"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e34a024b62da502854260ed6",
+          "mention": "FasterOmni",
+          "source_url": "https://arxiv.org/abs/2612.46762"
+        }
+      ]
+    },
+    {
+      "id": "concept-988bc6a6d668beb0",
+      "name": "Codec-Aware Inference",
+      "type": "concept",
+      "aliases": [
+        "Codec-Aware Inference",
+        "编解码感知推理"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e34a024b62da502854260ed6",
+          "mention": "Codec-Aware Inference",
+          "source_url": "https://arxiv.org/abs/2612.46762"
+        }
+      ]
+    },
+    {
+      "id": "project-d7b66951e1205a8e",
+      "name": "LossSlice",
+      "type": "project",
+      "aliases": [
+        "LossSlice"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-55934ff14da77a54ed60e8c2",
+          "mention": "LossSlice",
+          "source_url": "https://arxiv.org/abs/2612.46746"
+        }
+      ]
+    },
+    {
+      "id": "org-4bbefbbb5e93e5ee",
+      "name": "National Institute of Standards and Technology",
+      "type": "organization",
+      "aliases": [
+        "National Institute of Standards and Technology",
+        "NIST"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1516d443c91f71bd523216dc",
+          "mention": "National Institute of Standards and Technology",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "concept-bf33583913c677da",
+      "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "type": "concept",
+      "aliases": [
+        "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "PQC 迁移跟进声明"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1516d443c91f71bd523216dc",
+          "mention": "PQC 迁移跟进声明",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -6151,6 +6294,24 @@
       "path": "nodes/e-1516d443c91f71bd523216dc.md",
       "resolved_entities": [
         {
+          "id": "concept-bf33583913c677da",
+          "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "type": "concept",
+          "matched_aliases": [
+            "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+            "PQC 迁移跟进声明"
+          ]
+        },
+        {
+          "id": "org-4bbefbbb5e93e5ee",
+          "name": "National Institute of Standards and Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "National Institute of Standards and Technology",
+            "NIST"
+          ]
+        },
+        {
           "id": "org-dbbbbf89a0fc7f4f",
           "name": "National Security Agency",
           "type": "organization",
@@ -6889,6 +7050,14 @@
       },
       "path": "nodes/e-1dfa569964c0647af3779200.md",
       "resolved_entities": [
+        {
+          "id": "org-4bbefbbb5e93e5ee",
+          "name": "National Institute of Standards and Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "NIST"
+          ]
+        },
         {
           "id": "org-dbbbbf89a0fc7f4f",
           "name": "National Security Agency",
@@ -10600,6 +10769,14 @@
       "path": "nodes/e-55934ff14da77a54ed60e8c2.md",
       "resolved_entities": [
         {
+          "id": "project-d7b66951e1205a8e",
+          "name": "LossSlice",
+          "type": "project",
+          "matched_aliases": [
+            "LossSlice"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -13270,11 +13447,28 @@
       "path": "nodes/e-76e1f084b8cf28f2552b5e68.md",
       "resolved_entities": [
         {
+          "id": "concept-f5438a04ef7e0677",
+          "name": "Context Parallelism",
+          "type": "concept",
+          "matched_aliases": [
+            "Context Parallelism",
+            "上下文并行"
+          ]
+        },
+        {
           "id": "product-82f120268711dc99",
           "name": "Ascend 950DT",
           "type": "product",
           "matched_aliases": [
             "昇腾 950DT"
+          ]
+        },
+        {
+          "id": "project-98840f6a82256c9e",
+          "name": "BFPS",
+          "type": "project",
+          "matched_aliases": [
+            "BFPS"
           ]
         }
       ],
@@ -13737,7 +13931,26 @@
         "base_sha": "dace0787f806c9a5f75f89c035ab24d5ffc14e7a"
       },
       "path": "nodes/e-7f2eaa2d09fdca1ee19d15fe.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "concept-3c94813a9122363b",
+          "name": "Expert Parallelism",
+          "type": "concept",
+          "matched_aliases": [
+            "专家并行"
+          ]
+        },
+        {
+          "id": "project-4f5723d2027b31ed",
+          "name": "MoonEP",
+          "type": "project",
+          "matched_aliases": [
+            "MoonEP for PPU",
+            "MoonEP-PPU",
+            "MoonEP"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -22462,6 +22675,22 @@
       },
       "path": "nodes/e-e34a024b62da502854260ed6.md",
       "resolved_entities": [
+        {
+          "id": "concept-988bc6a6d668beb0",
+          "name": "Codec-Aware Inference",
+          "type": "concept",
+          "matched_aliases": [
+            "Codec-Aware Inference"
+          ]
+        },
+        {
+          "id": "project-fba6333000084488",
+          "name": "FasterOmni",
+          "type": "project",
+          "matched_aliases": [
+            "FasterOmni"
+          ]
+        },
         {
           "id": "tech-decode",
           "name": "Decode",
@@ -33029,7 +33258,7 @@
         "legacy_unreviewed": 23,
         "pending": 74,
         "closed": 76,
-        "entity_candidates": 63,
+        "entity_candidates": 53,
         "relation_candidates": 63,
         "trend_candidates": 4
       },
@@ -33297,38 +33526,7 @@
         {
           "id": "e-1516d443c91f71bd523216dc",
           "state": "pending",
-          "entities": [
-            {
-              "key": "nist",
-              "mention": "National Institute of Standards and Technology",
-              "verification": "声明签署机构含 NIST，页面由 NIST 发布。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "National Institute of Standards and Technology",
-                "type": "organization",
-                "aliases": [
-                  "National Institute of Standards and Technology",
-                  "NIST"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "guidance",
-              "mention": "PQC 迁移跟进声明",
-              "verification": "页面标题为 USG Follow-Up Joint Statement on Post Quantum Cryptography，即 PQC 迁移跟进声明，2026-12-30 由五机构联合发布。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-                "type": "concept",
-                "aliases": [
-                  "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-                  "PQC 迁移跟进声明"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "nist",
@@ -33344,9 +33542,9 @@
                 "source_locator": "页面标题与签署机构段",
                 "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "org-4bbefbbb5e93e5ee",
+              "object_id": "concept-bf33583913c677da"
             }
           ],
           "trend_candidates": [],
@@ -33423,20 +33621,6 @@
           "id": "e-1dfa569964c0647af3779200",
           "state": "pending",
           "entities": [
-            {
-              "key": "nist",
-              "mention": "NIST",
-              "verification": "声明由美国国家标准与技术研究院后量子密码项目发布。",
-              "candidate": {
-                "name": "National Institute of Standards and Technology",
-                "type": "organization",
-                "aliases": [
-                  "NIST"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
             {
               "key": "anth",
               "mention": "Anthropic",
@@ -34057,22 +34241,7 @@
         {
           "id": "e-55934ff14da77a54ed60e8c2",
           "state": "pending",
-          "entities": [
-            {
-              "key": "lossslice",
-              "mention": "LossSlice",
-              "verification": "原文称 LossSlice 追踪受监督位置依赖并跨 GPU 分发剩余工作。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "LossSlice",
-                "type": "project",
-                "aliases": [
-                  "LossSlice"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "lossslice",
@@ -34088,8 +34257,8 @@
                 "source_locator": "Abstract",
                 "predicate_reason": "LossSlice 以共享 KV 状态为手段实现稀疏更新，故用 uses。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-d7b66951e1205a8e",
               "object_id": "tech-kv-cache"
             }
           ],
@@ -34463,38 +34632,7 @@
         {
           "id": "e-76e1f084b8cf28f2552b5e68",
           "state": "pending",
-          "entities": [
-            {
-              "key": "bfps",
-              "mention": "BFPS",
-              "verification": "原文标题与摘要称 BFPS 为双向折叠前缀扫描上下文并行策略。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "BFPS",
-                "type": "project",
-                "aliases": [
-                  "BFPS",
-                  "Bidirectional Folded Prefix Scan"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cp",
-              "mention": "Context parallelism",
-              "verification": "原文称 context parallelism 将线性注意力扩展到长上下文。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Context Parallelism",
-                "type": "concept",
-                "aliases": [
-                  "Context Parallelism",
-                  "上下文并行"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "bfps",
@@ -34510,9 +34648,9 @@
                 "source_locator": "Abstract",
                 "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-98840f6a82256c9e",
+              "object_id": "concept-f5438a04ef7e0677"
             }
           ],
           "trend_candidates": [],
@@ -34572,39 +34710,7 @@
         {
           "id": "e-7f2eaa2d09fdca1ee19d15fe",
           "state": "pending",
-          "entities": [
-            {
-              "key": "moonep",
-              "mention": "MoonEP",
-              "verification": "仓库 README 称 MoonEP 通过复制忙专家跨 PPU 平衡 MoE 专家并行计算。",
-              "candidate": {
-                "name": "MoonEP",
-                "type": "project",
-                "aliases": [
-                  "MoonEP",
-                  "MoonEP-PPU",
-                  "MoonEP for PPU"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "ep",
-              "mention": "专家并行",
-              "verification": "README 称其平衡 mixture-of-experts 的 expert-parallel computation。",
-              "candidate": {
-                "name": "Expert Parallelism",
-                "type": "concept",
-                "aliases": [
-                  "Expert Parallelism",
-                  "专家并行"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "moonep",
@@ -34620,9 +34726,9 @@
                 "source_locator": "README 首段",
                 "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-4f5723d2027b31ed",
+              "object_id": "concept-3c94813a9122363b"
             }
           ],
           "trend_candidates": [],
@@ -35945,37 +36051,7 @@
         {
           "id": "e-e34a024b62da502854260ed6",
           "state": "pending",
-          "entities": [
-            {
-              "key": "fasteromni",
-              "mention": "FasterOmni",
-              "verification": "原文标题与摘要称 FasterOmni 为免训练 codec 感知流水线加速系统。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "FasterOmni",
-                "type": "project",
-                "aliases": [
-                  "FasterOmni"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "codec",
-              "mention": "Codec-Aware Inference",
-              "verification": "原文称其在压缩 GOP 域移除上游解码、编码与流水线瓶颈。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Codec-Aware Inference",
-                "type": "concept",
-                "aliases": [
-                  "Codec-Aware Inference",
-                  "编解码感知推理"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "fasteromni",
@@ -35991,9 +36067,9 @@
                 "source_locator": "Abstract",
                 "predicate_reason": "FasterOmni 是实现该机制的软件系统，故用 implements。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
-              "object_id": null
+              "state": "ready",
+              "subject_id": "project-fba6333000084488",
+              "object_id": "concept-988bc6a6d668beb0"
             }
           ],
           "trend_candidates": [],
@@ -36469,7 +36545,6 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
-        "e-7f2eaa2d09fdca1ee19d15fe",
         "e-8ef1c5df8e7e20313cb874c4",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
@@ -45189,6 +45264,7 @@
         "publishers": 6,
         "organizations": [
           "org-1db9e4de9eaff213",
+          "org-4bbefbbb5e93e5ee",
           "org-738e22f0acab814c",
           "org-ae51843234e102dd",
           "org-dbbbbf89a0fc7f4f",
@@ -45299,6 +45375,42 @@
       },
       {
         "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 9,
+        "publishers": 6,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-4bbefbbb5e93e5ee",
+          "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-30",
+        "quarters": [
+          1,
+          0,
+          0,
+          8
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
         "signals": 8,
@@ -45332,41 +45444,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-9a5685a750a3733ac422f1a5",
           "e-fcba3834e3508050619769a9"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
-        "signals": 9,
-        "publishers": 6,
-        "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f",
-          "org-ericsson"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-30",
-        "quarters": [
-          1,
-          0,
-          0,
-          8
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-0647524e5e0bb6d4cc3dc817",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb",
-          "e-1516d443c91f71bd523216dc"
         ],
         "covered_by": [],
         "state": "待命题化",
