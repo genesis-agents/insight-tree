@@ -133,12 +133,12 @@ def discovery_plan(state, registry, radar, base_sha):
     domain=min(domains,key=domain_rank) if domains else None
     lane = LANES[count % len(LANES)]
     window = WINDOWS[(count // len(LANES)) % len(WINDOWS)] if lane == "historical" else (90 if lane == "market" else 7)
-    # The formal audit contract accepts only existing radar groups and a
-    # positive window. Security remains a distinct thematic responsibility
-    # even though its historical source admissions used network/research.
+    # All security lanes use the independent security audit group when present.
+    # Keep the legacy fallback for pre-deployment snapshots.
     groups={x["id"] for x in radar["groups"]}
     require(groups,"at least one formal radar group required")
-    wanted=("research" if lane=="science" else
+    wanted=("security" if theme=="security" and "security" in groups else
+            "research" if lane=="science" else
             {"wireless":"wireless","optical":"optical-device","network":"network",
              "ai-compute-memory":"compute","ai-facility-energy":"facility",
              "sec-connectivity":"network","sec-ai-native":"network"}.get(domain,theme))
@@ -228,10 +228,11 @@ def collector_lanes(registry, radar):
     """
     rows = catalog(registry, radar)
     known = set().union(*(set(g["seeds"]) for g in radar["groups"]))
+    security_seeds = {d for group in radar["groups"] if group["id"]=="security" for d in group["seeds"]}
     result = {}
     for d in sorted(known):
         matches = [k for k, row in rows.items() if d in row["sources"]]
-        if "security" in matches and d in SECURITY_DOMAINS:
+        if "security" in matches and d in (SECURITY_DOMAINS | security_seeds):
             result[d] = "security"
         elif len(matches)==1:
             result[d] = matches[0]

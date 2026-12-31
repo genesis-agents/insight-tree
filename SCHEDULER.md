@@ -120,7 +120,7 @@ themes enter automatically. Lowest evidence count breaks initial/same-time
 ties, so security is the first unserved theme on today's snapshot. Within the chosen theme, its actual domains rotate independently by the same oldest-attempt rule. The lane
 rotates open, industry, science (first three use a 7-day sample), historical (30/90/365 successively), market
 (≤90d); source list suggestions are existing admitted domains, not restrictions
-on independent open discovery. The audit_group is an existing formal radar group, not a new source admission. Security retains a separate theme/domain and search scope even where the audit group is network/research. Existing full lane/indicator/expectation and
+on independent open discovery. The audit_group is an existing formal radar group, not a new source admission. Security uses its own formal `security` audit group for every lane, including science and historical 30/90/365; pre-deployment snapshots may still use the legacy network/research fallback. Prior audit records remain unchanged. Existing full lane/indicator/expectation and
 append-only audit gate rules are maintained across slots; a partial turn must
 not be represented as a completed daily audit. An audit may need several slots.
 
