@@ -72,6 +72,7 @@
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
         - [后量子 TLS 认证开销定位实测：受限链路上每千字节多等 7.65 ms，CPU 基准会漏报路径串行化成本](nodes/e-8404fc9e9c942bd9d79bc14d.md) · 已核实
         - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
+        - [美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移](nodes/e-1516d443c91f71bd523216dc.md) · 已核实
       - [CrowdStrike 宣布全股票收购 Zscaler：企业价值约 439 亿美元，进入网络安全与零信任市场](nodes/e-8f518bb6e4183958096d6c86.md) · 已核实
       - [IonQ 宣布以至多 13 亿美元全股票收购零信任安全公司 Elisity，结合后量子密码与量子密钥分发](nodes/e-0647524e5e0bb6d4cc3dc817.md) · 已核实
   - [通信技术](nodes/communication.md) · 结构

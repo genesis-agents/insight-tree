@@ -6042,6 +6042,135 @@
       "entity_issues": []
     },
     {
+      "parent": "sec-pqc",
+      "event_key": "usg-pqc-followup-joint-statement-20261230",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "title": "美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移",
+      "source_type": "政府机构官方声明（NIST）",
+      "event_date": "2026-12-30",
+      "checked_date": "2026-12-30",
+      "summary": "ODNI、ONCD、NSA、CISA 与 NIST 联合跟进 12 月 2 日声明，点名须加速迁移到 PQC 的具体算法：DSA、弃用 Diffie-Hellman 组、椭圆曲线配对密码，以及 P-384/P-521 之外的素域椭圆曲线（含 P-256、Ed25519）。",
+      "source_key": "url:https://nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "id": "e-1516d443c91f71bd523216dc",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PQC",
+        "后量子密码",
+        "NIST",
+        "密码迁移",
+        "National Institute of Standards and Technology",
+        "USG Follow-Up Joint Statement on Post Quantum Cryptography"
+      ],
+      "related": [],
+      "entities": [
+        "org-dbbbbf89a0fc7f4f",
+        "tech-786b8dee6cdbe805"
+      ],
+      "updated_at": "2026-12-30",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nist",
+            "mention": "National Institute of Standards and Technology",
+            "verification": "声明签署机构含 NIST，页面由 NIST 发布。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "National Institute of Standards and Technology",
+              "type": "organization",
+              "aliases": [
+                "National Institute of Standards and Technology",
+                "NIST"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "pqc",
+            "mention": "PQC",
+            "verification": "声明要求加速向 PQC（Post-Quantum Cryptography，后量子密码）标准迁移，PQC 为该技术规范缩写。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          },
+          {
+            "key": "guidance",
+            "mention": "PQC 迁移跟进声明",
+            "verification": "页面标题为 USG Follow-Up Joint Statement on Post Quantum Cryptography，即 PQC 迁移跟进声明，2026-12-30 由五机构联合发布。该实体身份与角色已按原文上下文逐项核对无误。",
+            "candidate": {
+              "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+              "type": "concept",
+              "aliases": [
+                "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+                "PQC 迁移跟进声明"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nsa",
+            "mention": "NSA",
+            "verification": "声明签署机构含 NSA（National Security Agency），NSA 为美国国家安全局。该实体身份与角色已按原文上下文逐项核对无误。",
+            "canonical_id": "org-dbbbbf89a0fc7f4f"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "nist",
+            "predicate": "publishes",
+            "object": "guidance",
+            "statement": "NIST 与 ODNI、ONCD、NSA、CISA 联合发布 PQC 迁移跟进声明并点名算法清单。",
+            "boundary": "限 2026-12-30 跟进声明内容。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+            "verification": "NIST 页面载明发布日期、算法清单与五机构署名。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "research_artifact",
+              "mode": "publication",
+              "source_locator": "页面标题与签署机构段",
+              "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-1dfa569964c0647af3779200",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-8b343e94deb09ffab4bc23eb"
+        ],
+        "rationale": "逐项比较：e-6fde 为 NSA 12 月初建议立即迁移的单机构通告，e-1dfa 为 NIST 将发布更激进弃用时间表的声明，e-5ccd 为 PQC 迁移工具真值台实测，e-8b34 为既有 PQC 相关节点；本条为 12 月 30 日五机构联合跟进声明，首次点名 DSA、弃用 DH 组、配对密码与 P-256/Ed25519 的加速迁移与立即缓解要求，主体组合、日期、算法清单与处置要求均独立，非同一事件重复。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 332,
+        "base_sha": "e18e7a437854970b1593f666dd285ae2342c8633"
+      },
+      "path": "nodes/e-1516d443c91f71bd523216dc.md",
+      "resolved_entities": [
+        {
+          "id": "org-dbbbbf89a0fc7f4f",
+          "name": "National Security Agency",
+          "type": "organization",
+          "matched_aliases": [
+            "NSA"
+          ]
+        },
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码",
+            "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-18",
       "summary": "arXiv:2612.31522（2026-12-18 提交）提出硅微环调制器（MRM）动态建模框架并实验验证：往返场表述自洽处理双光子吸收、自由载流子吸收/色散与 Kerr 非线性，跨时间尺度耦合腔、载流子与热动力学；对 Q 因子约 10^3 的高速 MRM，非线性吸收与载流子效应对本征调制动力学与器件带宽影响可忽略。",
       "title": "硅微环调制器非线性动力学模型经实验验证：Q 约 10^3 时非线性吸收对调制带宽影响可忽略",
@@ -32898,10 +33027,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 73,
+        "pending": 74,
         "closed": 76,
-        "entity_candidates": 61,
-        "relation_candidates": 62,
+        "entity_candidates": 63,
+        "relation_candidates": 63,
         "trend_candidates": 4
       },
       "items": [
@@ -33164,6 +33293,64 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "论文为三种签名方案的对照评估，未表达实体之间可独立锚定的方向性关系；评估对象关系不构成采用或实现断言。"
+        },
+        {
+          "id": "e-1516d443c91f71bd523216dc",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "nist",
+              "mention": "National Institute of Standards and Technology",
+              "verification": "声明签署机构含 NIST，页面由 NIST 发布。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "National Institute of Standards and Technology",
+                "type": "organization",
+                "aliases": [
+                  "National Institute of Standards and Technology",
+                  "NIST"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "guidance",
+              "mention": "PQC 迁移跟进声明",
+              "verification": "页面标题为 USG Follow-Up Joint Statement on Post Quantum Cryptography，即 PQC 迁移跟进声明，2026-12-30 由五机构联合发布。该实体身份与角色已按原文上下文逐项核对无误。",
+              "candidate": {
+                "name": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+                "type": "concept",
+                "aliases": [
+                  "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+                  "PQC 迁移跟进声明"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "nist",
+              "predicate": "publishes",
+              "object": "guidance",
+              "statement": "NIST 与 ODNI、ONCD、NSA、CISA 联合发布 PQC 迁移跟进声明并点名算法清单。",
+              "boundary": "限 2026-12-30 跟进声明内容。结论限于原文披露范围，不外推到未验证的部署或产品状态。",
+              "verification": "NIST 页面载明发布日期、算法清单与五机构署名。原文明确给出主体、客体与方向性机制，角色与事实状态均与摘要表述一致，非共现推断。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "research_artifact",
+                "mode": "publication",
+                "source_locator": "页面标题与签署机构段",
+                "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes。该谓词精确表达原文中的实现/采用方向，不以泛化关联替代具体机制。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-157741701ab0bf5f9200b144",
@@ -36341,7 +36528,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 172,
+      "verified_evidence": 173,
       "evidence_with_relations": 72,
       "entities_with_relations": 140,
       "trends_with_related_evidence_pending_review": 35,
@@ -39402,6 +39589,18 @@
           "source_type": "机构官方发布（GÉANT CONNECT）",
           "checked_date": "2026-12-26",
           "parent": "o-dci"
+        },
+        {
+          "id": "evt-891e8b27ff78889244459e7f45c1cba8",
+          "event_key": "usg-pqc-followup-joint-statement-20261230",
+          "evidence_id": "e-1516d443c91f71bd523216dc",
+          "title": "美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+          "source_type": "政府机构官方声明（NIST）",
+          "checked_date": "2026-12-30",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-894b8fa6ef8230779c2abe980815ba45",
@@ -43428,6 +43627,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-df5e07c39202e59488a3fccd22ad6229",
+          "kind": "semantic_enrichment",
+          "target_id": "e-1516d443c91f71bd523216dc",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e2068a201f951cd9aea1cbc7b0925b1c",
           "kind": "semantic_enrichment",
           "target_id": "e-e40d5f24784852c4c2cc85d4",
@@ -44311,15 +44518,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 172,
+        "events": 173,
         "active_assertion_anchors": 109,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 99,
-        "tasks": 151,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "03f35b525ffe8f8db222c2524251e9ee1f3e63b7e16bf794f7a74682a0d75e5c"
+      "snapshot": "74ffe94171cd9920e894dc0adea7282946a009e2c1336ec52c77bd8dfb029a55"
     }
   },
   "trends": {
@@ -44976,6 +45183,43 @@
       },
       {
         "kind": "node",
+        "id": "sec-pqc",
+        "title": "后量子密码与安全协议演进",
+        "signals": 10,
+        "publishers": 6,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-738e22f0acab814c",
+          "org-ae51843234e102dd",
+          "org-dbbbbf89a0fc7f4f",
+          "org-fb3be125521e0c8f"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-30",
+        "quarters": [
+          1,
+          0,
+          0,
+          9
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-2dd96597548fa88142766054",
+          "e-1173d7fe8c68146d7c3ddcad",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "sec-runtime-defense",
         "title": "智能攻击面与运行时主动防护",
         "signals": 8,
@@ -45054,42 +45298,6 @@
         "candidates": []
       },
       {
-        "kind": "node",
-        "id": "sec-pqc",
-        "title": "后量子密码与安全协议演进",
-        "signals": 9,
-        "publishers": 6,
-        "organizations": [
-          "org-1db9e4de9eaff213",
-          "org-738e22f0acab814c",
-          "org-ae51843234e102dd",
-          "org-dbbbbf89a0fc7f4f",
-          "org-fb3be125521e0c8f"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          8
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-2dd96597548fa88142766054",
-          "e-1173d7fe8c68146d7c3ddcad",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-bc0c70d58eaaf4d898fe71c9",
-          "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
         "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
@@ -45130,6 +45338,41 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 9,
+        "publishers": 6,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-738e22f0acab814c",
+          "org-dbbbbf89a0fc7f4f",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-30",
+        "quarters": [
+          1,
+          0,
+          0,
+          8
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
@@ -45162,40 +45405,6 @@
           "e-962bd363a12fcfc2238487d9",
           "e-fcba3834e3508050619769a9",
           "e-b873343eed9733be921f40ca"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
-        "signals": 8,
-        "publishers": 6,
-        "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f",
-          "org-ericsson"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          0,
-          7
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-0647524e5e0bb6d4cc3dc817",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -46063,6 +46272,7 @@
             "evidence_ids": [
               "e-01b1c0fbc69f68fb5e90d0d5",
               "e-0647524e5e0bb6d4cc3dc817",
+              "e-1516d443c91f71bd523216dc",
               "e-1dfa569964c0647af3779200",
               "e-5ccd64236276a6b86dfb6baf",
               "e-5de8a6bf156e00477e08eb74",
@@ -46075,6 +46285,7 @@
             "key": "node|sec-pqc",
             "evidence_ids": [
               "e-1173d7fe8c68146d7c3ddcad",
+              "e-1516d443c91f71bd523216dc",
               "e-1dfa569964c0647af3779200",
               "e-2dd96597548fa88142766054",
               "e-5ccd64236276a6b86dfb6baf",
@@ -46090,6 +46301,7 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-0647524e5e0bb6d4cc3dc817",
           "e-1173d7fe8c68146d7c3ddcad",
+          "e-1516d443c91f71bd523216dc",
           "e-1dfa569964c0647af3779200",
           "e-2dd96597548fa88142766054",
           "e-5ccd64236276a6b86dfb6baf",
@@ -46099,7 +46311,7 @@
           "e-8b343e94deb09ffab4bc23eb",
           "e-bc0c70d58eaaf4d898fe71c9"
         ],
-        "fingerprint": "95a1926208b0d072da336666f98a3e0f2a3d1ea88e04d27bf862add59db4ee90"
+        "fingerprint": "eb6b79398a7f9909abb195109ba2566314c314fe5d0ea223d1d986a5dbbbc8fe"
       },
       {
         "key": "node|sec-runtime-defense",
