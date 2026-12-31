@@ -46547,10 +46547,17 @@
           0,
           3
         ],
-        "counter_evidence": [],
+        "counter_evidence": [
+          {
+            "evidence_id": "e-592b203ed43f7f2011bb1f6f",
+            "event_date": "2026-11-03",
+            "rationale": "Astera Labs 财报称 Scorpio X 320 通道 fabric 交换已大规模量产并成为最大产品线，Orion 的交换 fabric 明确为 PCIe：当前量产的纵向扩展交换不是以太网，与“以以太网为主”相反；但它也不是专用 UALink 交换，不触发推翻判据。",
+            "path": "trends/bindings/2026-12-31-scaleup-airan.json"
+          }
+        ],
         "support_reviews": [],
-        "not_relevant": 0,
-        "pending_bindings": 2,
+        "not_relevant": 1,
+        "pending_bindings": 0,
         "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
@@ -46746,20 +46753,35 @@
           "e-fff172352e9764356a52954a",
           "e-dbaf909ea5fcbad7450a9d72",
           "e-592ec3119273aa43b72c1122",
-          "e-2067040fec9cdb50683e0733"
+          "e-2067040fec9cdb50683e0733",
+          "e-479d73e703b9091a41da3823"
         ],
-        "publishers": 4,
-        "last_signal": "2026-12-22",
+        "publishers": 5,
+        "last_signal": "2026-12-29",
         "quarters": [
           0,
           0,
           0,
-          4
+          5
         ],
-        "counter_evidence": [],
-        "support_reviews": [],
-        "not_relevant": 0,
-        "pending_bindings": 7,
+        "counter_evidence": [
+          {
+            "evidence_id": "e-a4de66cea520476845100b4b",
+            "event_date": "2026-12-11",
+            "rationale": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，运行在自研 Ericsson Silicon（EMCA）上，既非 CPU 原生 vRAN 也非 GPU：按厂商口径，最先达到规模商用的是专用芯片路线，与“最先规模商用的是 CPU 原生 AI vRAN”的表述相反；口径为厂商汇总，未按运营商拆分。",
+            "path": "trends/bindings/2026-12-31-scaleup-airan.json"
+          }
+        ],
+        "support_reviews": [
+          {
+            "evidence_id": "e-479d73e703b9091a41da3823",
+            "event_date": "2026-12-29",
+            "rationale": "ARISE 在私有 5G 测试床验证 GPU 上 AI 与 RAN 共享（64 并发推理用户），仍处研究测试床阶段，与“GPU 型仍停留在试验”一致；单篇研究，支持力度弱。",
+            "path": "trends/bindings/2026-12-31-scaleup-airan.json"
+          }
+        ],
+        "not_relevant": 5,
+        "pending_bindings": 0,
         "days_to_horizon": 366,
         "verdict": null,
         "state": "追踪中"
@@ -50806,18 +50828,6 @@
     ],
     "binding_queue": [
       {
-        "evidence_id": "e-bb82a00a82ccf8aaf475c05a",
-        "id": "n-scaleup-eth",
-        "event_date": "2026-04-07",
-        "title": "UALink 联盟发布四项规范：Common 2.0 与 200G DL/PL 2.0 等"
-      },
-      {
-        "evidence_id": "e-592b203ed43f7f2011bb1f6f",
-        "id": "n-scaleup-eth",
-        "event_date": "2026-11-03",
-        "title": "Astera Labs 2026 年三季度营收 5.849 亿美元同比增长 154%：Scorpio X 系列 320 通道纵向扩展交换进入大规模量产并成为最大产品线"
-      },
-      {
         "evidence_id": "e-d7ffd49f5b17128dce3445b5",
         "id": "o-cpo-volume",
         "event_date": "2026-03-11",
@@ -51038,48 +51048,6 @@
         "id": "o-dci-mofn",
         "event_date": "2026-12-21",
         "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路"
-      },
-      {
-        "evidence_id": "e-acde3a753a27125fd5da21cc",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-05-20",
-        "title": "Northeastern Open6G 联合展示开源 Massive MIMO AI-RAN 原型：GPU L1与CAT-B两级预编码"
-      },
-      {
-        "evidence_id": "e-09dca9f505e9507929cb97cd",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-06-08",
-        "title": "O-RAN Alliance 公告 R005：跨 Near-RT/Non-RT RIC 的 AI/ML 工作流与 D2"
-      },
-      {
-        "evidence_id": "e-a9a6713cd732cce12f852ab2",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-12-03",
-        "title": "Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%"
-      },
-      {
-        "evidence_id": "e-a4de66cea520476845100b4b",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-12-11",
-        "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构"
-      },
-      {
-        "evidence_id": "e-w-6g-ran-ericsson-20261221",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-12-21",
-        "title": "Ericsson 披露 3GPP 6G RAN 架构进展"
-      },
-      {
-        "evidence_id": "e-3b766ca0beec4ed8ae84bbac",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-12-22",
-        "title": "UC San Diego 与日本团队验证商用手机/O-RU 的 5G 上行 SRS 感知：有线相位校准显著降低角度误差"
-      },
-      {
-        "evidence_id": "e-479d73e703b9091a41da3823",
-        "id": "w-ai-ran-cpu",
-        "event_date": "2026-12-29",
-        "title": "ARISE 在商用射频单元私有 5G 测试床验证 AI-RAN GPU 共享：64 并发推理用户、功耗降 28%–44%"
       }
     ],
     "rules": {

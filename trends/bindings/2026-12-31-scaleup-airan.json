@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "agent": "trend-binding",
+  "review_date": "2026-12-31",
+  "base_sha": "d701caffc2cbe4246d388e45f7a89d9b257a2c13",
+  "items": [
+    {
+      "evidence_id": "e-bb82a00a82ccf8aaf475c05a",
+      "id": "n-scaleup-eth",
+      "stance": "无关",
+      "rationale": "UALink 联盟 2026-04 批准的是规范（Common 2.0、200G DL/PL 2.0 等），不是交换芯片量产或客户部署，既不满足成立判据也不触发推翻判据；只说明协议仍在演进。"
+    },
+    {
+      "evidence_id": "e-592b203ed43f7f2011bb1f6f",
+      "id": "n-scaleup-eth",
+      "stance": "反证",
+      "rationale": "Astera Labs 财报称 Scorpio X 320 通道 fabric 交换已大规模量产并成为最大产品线，Orion 的交换 fabric 明确为 PCIe：当前量产的纵向扩展交换不是以太网，与“以以太网为主”相反；但它也不是专用 UALink 交换，不触发推翻判据。"
+    },
+    {
+      "evidence_id": "e-acde3a753a27125fd5da21cc",
+      "id": "w-ai-ran-cpu",
+      "stance": "无关",
+      "rationale": "Northeastern Open6G 为开源实验室原型（NVIDIA Aerial GPU L1），不在运营商商用网络中，不计入任何路线的规模商用。"
+    },
+    {
+      "evidence_id": "e-09dca9f505e9507929cb97cd",
+      "id": "w-ai-ran-cpu",
+      "stance": "无关",
+      "rationale": "O-RAN Alliance R005 为 RIC AI/ML 工作流规范发布，不涉及 CPU 或 GPU 方案的运营商部署规模。"
+    },
+    {
+      "evidence_id": "e-a9a6713cd732cce12f852ab2",
+      "id": "w-ai-ran-cpu",
+      "stance": "无关",
+      "rationale": "Ericsson 与 Orange Spain 为马德里现网试验，在既有 Ericsson RAN 基础设施上软件激活，规模未达 100 站点；它属于专用芯片路线，单独看不构成规模商用，但与 Ericsson 6 万站点同属命题未覆盖的第三条路线。"
+    },
+    {
+      "evidence_id": "e-a4de66cea520476845100b4b",
+      "id": "w-ai-ran-cpu",
+      "stance": "反证",
+      "rationale": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，运行在自研 Ericsson Silicon（EMCA）上，既非 CPU 原生 vRAN 也非 GPU：按厂商口径，最先达到规模商用的是专用芯片路线，与“最先规模商用的是 CPU 原生 AI vRAN”的表述相反；口径为厂商汇总，未按运营商拆分。"
+    },
+    {
+      "evidence_id": "e-w-6g-ran-ericsson-20261221",
+      "id": "w-ai-ran-cpu",
+      "stance": "无关",
+      "rationale": "Ericsson 6G RAN 架构博客描述 3GPP 研究进度与 AI/ML 数据采集，不涉及 AI-RAN 算力路线的商用部署。"
+    },
+    {
+      "evidence_id": "e-3b766ca0beec4ed8ae84bbac",
+      "id": "w-ai-ran-cpu",
+      "stance": "无关",
+      "rationale": "UC San Diego 等的 SRS 感知相位校准为测试床研究，与 AI-RAN 算力路线的商用规模无关。"
+    },
+    {
+      "evidence_id": "e-479d73e703b9091a41da3823",
+      "id": "w-ai-ran-cpu",
+      "stance": "支持",
+      "rationale": "ARISE 在私有 5G 测试床验证 GPU 上 AI 与 RAN 共享（64 并发推理用户），仍处研究测试床阶段，与“GPU 型仍停留在试验”一致；单篇研究，支持力度弱。"
+    }
+  ]
+}
