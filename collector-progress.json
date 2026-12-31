@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "lambda.ai"
+    "cursor": "hotwirecommunications.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -491,6 +491,35 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "hamamatsu.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "f5.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "utoronto.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "lbl.gov": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "hotwirecommunications.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -910,5 +939,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:55:18.961030Z"
+  "updated_at": "2026-12-31T18:56:11.390512Z"
 }
