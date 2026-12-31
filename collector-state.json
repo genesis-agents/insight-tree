@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 41,
+    "requests": 51,
     "cap": 171,
-    "cursor": "usenix.org"
+    "cursor": "lambda.ai"
   },
   "day": {
     "date": "2026-12-31",
@@ -463,6 +463,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "iea.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "gtt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "deepmind.google": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "uspto.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "lambda.ai": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -5623,7 +5651,8 @@
         "196aa6f3cb871e2184517d77cec7fbb548d46f87780f84eb47aee5f99bf4f77d",
         "d8d1884e316a7d583fba90d9e2176c0c899ac1f83dccaadf4d74de406670c21d",
         "c65e8feecd4df059c8e18c7564dfc8b4386cb8fa8d7aea74a99bc303577af9de"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "hai.stanford.edu": {
       "route_url": "https://hai.stanford.edu/",
@@ -6188,7 +6217,9 @@
       ],
       "last_attempt_day": "2026-12-31"
     },
-    "iea.org": {},
+    "iea.org": {
+      "last_attempt_day": "2026-12-31"
+    },
     "ieee.org": {},
     "ietf.org": {
       "route_url": "https://www.ietf.org/",
@@ -6607,7 +6638,9 @@
     "keysight.com": {
       "preferred_url": "https://www.keysight.com/us/en/home.html"
     },
-    "lambda.ai": {},
+    "lambda.ai": {
+      "last_attempt_day": "2026-12-31"
+    },
     "lbl.gov": {},
     "lightcounting.com": {
       "route_url": "https://www.lightcounting.com/",
@@ -8964,7 +8997,7 @@
       "preferred_url": "https://deepmind.google/blog/rss.xml",
       "route_kind": "feed",
       "digest": "f66b2890b0b554a9b99d8e1d563b2b5fe202f35bca0ad3473bca81b73e7794bd",
-      "etag": "\"H7IipQ\"",
+      "etag": "\"ktowLg\"",
       "modified": null,
       "seen": [
         "7bddb731cc135da774ee252351af703dff03a4a1888914985c92955a5aef48e3",
@@ -9080,7 +9113,7 @@
         "ca0e62e19a60029074da40aca96cf903d511e68bc23a309d0aa6b212fe0e552f",
         "dc7439051cc248a6dc4935887b3ccefc1f5bce7efbf5eb53a56ee3b433a0b9d5"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "aviatrix.ai": {
       "route_url": "https://aviatrix.ai/",
@@ -9693,6 +9726,97 @@
     },
     "usenix.org": {
       "last_attempt_day": "2026-12-31"
+    },
+    "uspto.gov": {
+      "route_url": "https://www.uspto.gov/",
+      "preferred_url": "https://www.uspto.gov/",
+      "route_kind": "page",
+      "digest": "38d21829a5972c9cfe2622e5dd3caac6c4dbc22f1a768c3bf33e14607bd0b530",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "4acbcaad7b3d67f0586d63eec23d3d638bad1246184610334dba5242d96a71bd",
+        "c35d64d830109156c8da91b89e31e6cd7ff67eebc3a2bf28d4125b8bd92d9be4",
+        "f61b670cc2726e04eb71217698fe18b5f1a13be027d408a2507097792588ae95",
+        "5b911805d1ca629f6f4856d45d9e0a2eb66c512f3b2accce4a4d30f2e0d2dbb7",
+        "e2a638f5601bc76a537c65e5c22c6b9d07ac80c49d7da81807e7d09374d96d50",
+        "7430ad08cdce5323211ea79745286ce25226cdefb2b42b51202b1b531777b08e",
+        "ddeaf98163ee03d20ca73fa24fab03f9c37abda3595e252c193923b463a5f837",
+        "fc1ca49a0694bc84925e4174759bba78f5d0bad79b39fd04e1e24c61f6e091f7",
+        "fa218d3270bf53125af327741190345d51b28b2bf4ab9ef538614eba99d57ace",
+        "4a7ba6ab59c7ad69acbb64238d8e6f55c68c220304ab5ab0e68034822e3be254",
+        "623a436879c9f1312512a899a7b61dde3dbf173b6dce97c2c03784f10115f95d",
+        "e9d8acc19e0be5fc2d98185b0fd636851b8024d5125c76197de7cfead767630a",
+        "80ad34b71a7cae96951f0c9c5ec2f7ae57cc62ac951503aaee4bdd4d5fd44ade",
+        "30201e89c140c821e617574e473fc88121b3082da081bc5973800d58d375a0c4",
+        "34a23d47fe53230e4d14b810eab0c10672a386d78da1465d7b3ad35bd784119d",
+        "68d0ed7890738d69c4e4a84e809df4b3ef7e567fd0cca371e222ad1d1c2ede11",
+        "4000cbbd0bcce7f19607e43a997303d5a5bede6e75b5d0e751da6f697e47eb04",
+        "fe8cff0cf0eaeb2431bf27639016905c3ba048ff9043536662011760a0ef2ff3",
+        "42765136dec20e3730da1e070a6117f067f981cf46ccd9cdb14dd3a5fc905366",
+        "82a40bb0349a25e65776d572d9ac16a5c4226d4b44cc9f57f4ca35aecbb9ff82",
+        "8e2e97a47e070d145baea961035584b649ecc79b55abd8e344418e87cb6ed1b4",
+        "49974a49b735c3a2685c65cbc75ecd1b6fcbf49f1c9cde1fa6814a21994a3c8e",
+        "3bd7fc204484762977e9b7bf115c7dd6954d392ef286bfb9b58d4c29331a4f56",
+        "ec823b8261756d898d0674fb081f7c96f0400cf3b555b0989ed28e58118023bc",
+        "78a792042d3fa2e4634b7bc5fbab001cc100982afb9f4bcb3b7af4fb77909e64",
+        "93d21837268a74b8c9ddd53b8ed16c964d196c78fdec62dc5a44e4d5f1fda1be",
+        "c0c1b0203bb75defc7b51fc7b5a961a8a47bc4aab4a36df994e6d32e87cb9706",
+        "faa123ec67f2c671a0503eea154f4143123220c368f7f783897b71798dcb8a0d",
+        "c793959ffab6d594143e1e03760e7788e1c7ff52f569a1f454c7053bb535a173",
+        "09782484d71819339e037ce7c1282ceef1e4bbbe5c3587b9537bba1a57168b92",
+        "4de041b826632f95245a5175ba3f44fdc012406237ea876612c37e2a76fd4f0c",
+        "0bc2d18d170bce8a62416590aaa8d1a3cfd0e1977a2bbbeee821fab2d804e8aa",
+        "51a38755522acafc813a27653b30bde1aa4dc82b9657d3066f9838f57db2c9d8",
+        "57d0776f59833b883444c76d1453595455196e12f92aa6c1918e9ad6feb91692",
+        "48bfd0654ab6120535e538507d2614e9b6b6e5e4df4e86d7acd40107d047d11e",
+        "4c9453423777072b87c45d5e57480a6f00b99da1fb7048b4a33d5134c55f77cb",
+        "94a407a05f2d035e17ba8cf17bb53519a43708735db298f9c02c1b0b0b8d4a97",
+        "193f97ce024db6c1fbf8f435ca34ced7deba2fe9c32fd9e5fb7b520764776f54",
+        "6e276ff8d53d9bedcc16da67aaf0e29ea69be152727f11bc12acc3a15738b97f",
+        "ae0b9bd7d408c3bace5912f9910be05656f3e9c5019c758de0357310b3685acb",
+        "0a117e847e908ef043e4c1bc19d0ad2295c275d332852a8151e163ef734ed95c",
+        "4a9e13effd452f44852c45ada47e560b05e03a0ef68638310d14addde25e1a3c",
+        "4166f248bdde4c825455ff0c2bf3d7b778322518cffcc49e3e71986db313cf89",
+        "e7cc6d7896aa6a168656a7279d8a42e01fc37bde8418d9d1776bb3397e7cf423",
+        "051380e1e05d801782bbfabab5e6240cebb5e4416e11ebaa3351796408aa3ce0",
+        "20a807e8fe90eba6ab7313b49261d1bbeb283011bed60e7f771f7eb09ff014f1",
+        "72b4237fc7f41e3d53d73191bc0b68ffb83cbe394f60ee8093d73564a143a0e1",
+        "c622bce4ab1954d84b95c90e1b02cdce63aad2d0f97ab47a12fb4fa1a5bbaf8e",
+        "88fa67c9fe8927e3ad2665b035dbd5611427aff6c875c2bf88cbd07e1e1b009d",
+        "4ec0786eba1383b05f4cc14f2361ef52067787d1bfaa7f6594df199c1e954cf7",
+        "02539c90d6cdbadcee19b95ed7ca01af7112feeeadc7dda0b6e901297f43b5c4",
+        "c012b29cacd7af3f158eccbe5968f95d8ada05cac407eb2ea6b5568327180a9d",
+        "a3aeb15596a5ff8a4606e6e0183d7f6117d3afc78a4b2940566a32064a8c7002",
+        "9b174e04add6cf0629984ac0b42efe10dae792734f583bac4ca706c6dd60a2b6",
+        "90ea592edfbe7243d23efb3323848a90b7305f3ab2802c9982838c3fb2ca1c81",
+        "ad239c1efc1d405c27f31f34a0851c7715dd6d079e817dd577fafef7ee4b6cc5",
+        "977b6e0caf1d06431683f2c67ea3be2f7fd4129db83f58694fc4f959c256bb4a",
+        "102d1789dc8606f983912ddd2b1d7f06cb3ce1cb5461d05237f5b00179b27d00",
+        "5e0da51e2ef97f84fbb9da1aa1ddc5c86ee43408f406de6f4ee436849d342992",
+        "a6b030832f32413c19c7cba41e89a4f2bec8004e26702a8e9a3e74a1af866a69",
+        "5ad91dbcca61610130437ae01ed8efbadd2ddc37c881179fb95731c3e42568d0",
+        "3671a8f1339ceb9e3f5385818afb26984f05d998dbcef19b6eab40472aecfa97",
+        "affae4d159bdf7ff899248914972a05ecc341f8c95fe94e390606a0ca9474a3f",
+        "cfac67b81d0f8302cca5e644244f56643159976c8b10d21fb53ce81ae3516afa",
+        "af3aed2122ba269587eea9d09abf75840d584af123d9771a8b3ee1fc5e5abe25",
+        "fa56967dae095900de20bddfca6c53acc1bb8d4033c0c7ac51a13728e43b2ebe",
+        "8d1a266698e945bfc39a65a8cc756008d85f768947abc5f58806b1d017a516f2",
+        "9ead1ec9ad6dffacc5720b74cd7b78d8e4c3b89eb22e7d79d2e281832a483967",
+        "6b003b9aee52602179ad8e96c1f43494591ec358bf005260b0a01a3979d010b4",
+        "aa07be20ae3ea515e59fce3cb9914e472d222084e3b908e126e6842b617e8eca",
+        "beee2d5a68b67eb503cc81f3f9ef478774b8d0be805d269d4384c10a638f007a",
+        "4f4cc65a7a3f89042ba8be3ea509d1be5e85a23c6ccb2c848c7a029826cefe19",
+        "d21e9ada5f23fbe86203b2d7098ff6563388d7b3007222ecac6d0da4085a4a19",
+        "a9ba39ec8f9a445dfef441045a199727535b5715b4646f2ab551737f1bffb51c",
+        "93c1446690ccba3250a6869c0c1df17d6ad9c71ef680fe8cf8cfb8a89fd8c000",
+        "7a87ea894184ff13912deb74c9b0933d3ebf0bce58f881e48f35b14a12edd9ec",
+        "a4cc5514817661f6baf2b38c06ee23bd725c509a002dc802768600ee4a9c9565",
+        "6caa3b6e80c6d10eb14452e0ce17a184db504bf91d21b2890a21648375c75929",
+        "f1a52d6312c2afc1f155687f5f6f54565a95fa8c866503274db20d08327f0da2",
+        "2582c4ca409dc5f594398749a7a2a50d9178a73872da159568c37ef5a0574e02"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -9840,5 +9964,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:54:27.472401Z"
+  "updated_at": "2026-12-31T18:55:18.961030Z"
 }

@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 41,
+    "requests": 51,
     "cap": 171,
-    "cursor": "usenix.org"
+    "cursor": "lambda.ai"
   },
   "day": {
     "date": "2026-12-31",
@@ -463,6 +463,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 2
+      },
+      "iea.org": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "gtt.net": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "deepmind.google": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "uspto.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "lambda.ai": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -882,5 +910,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:54:27.472401Z"
+  "updated_at": "2026-12-31T18:55:18.961030Z"
 }
