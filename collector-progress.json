@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 17,
+    "requests": 26,
     "cap": 171,
-    "cursor": "computeexpresslink.org"
+    "cursor": "inrs.ca"
   },
   "day": {
     "date": "2026-12-30",
@@ -734,6 +734,35 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "feed"
+      },
+      "cisco.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "illinois.edu": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "inrs.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
       }
     },
     "slots": [
@@ -1138,5 +1167,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:31:10.799194Z"
+  "updated_at": "2026-12-31T00:31:57.544589Z"
 }

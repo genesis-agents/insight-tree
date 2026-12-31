@@ -71,6 +71,40 @@
       "reason": "conditional response",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "cisco.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "illinois.edu",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "coreweave.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cogentco.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "inrs.ca",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
     }
   ]
 }

@@ -77,9 +77,9 @@
       "firstnet.gov",
       "stanford.edu"
     ],
-    "requests": 17,
+    "requests": 26,
     "cap": 171,
-    "cursor": "computeexpresslink.org"
+    "cursor": "inrs.ca"
   },
   "day": {
     "date": "2026-12-30",
@@ -732,6 +732,35 @@
       "computeexpresslink.org": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "cisco.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "illinois.edu": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "coreweave.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "cogentco.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "inrs.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
       }
@@ -2702,7 +2731,7 @@
       "route_url": "https://www.cisco.com/",
       "preferred_url": "https://www.cisco.com/",
       "route_kind": "page",
-      "digest": "cd2c951bcb4422f517a2123fb32fe0458e6aacb58ec8c222f88a49245ac7269a",
+      "digest": "9eb7a23c36741f99ca588a89e2a3b7bf22d0397072f1d2fc32edce41ff868a21",
       "etag": null,
       "modified": null,
       "seen": [
@@ -2742,7 +2771,8 @@
         "e3f4335f7dd2ca2b0f8bd73f4f41a7acca002c92451bb8133c415f7d1400d291",
         "19706defe6cd3386808156b87e4128d5d055b645e003b6d7646dc4f7ca5b785b",
         "ea8ba09fd9a0d0b76449815d7505b318108e5df1a819c0d9c74f23310f4832e6"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "cloud.google.com": {
       "route_url": "https://cloud.google.com/",
@@ -2874,9 +2904,9 @@
       "preferred_url": "https://cogentco.com/en/",
       "route_url": "https://cogentco.com/en/",
       "route_kind": "page",
-      "digest": "69360e9060d627e9c65729bc3ec941a3630cb8340906ce4657fd2c8da91d3dee",
+      "digest": "1d8f776b6c1f1dcfb6bcb7d75bc3917d9f05520bafeb8b2ba6b683867816c839",
       "etag": null,
-      "modified": "Tue, 29 Dec 2026 19:01:35 GMT",
+      "modified": "Thu, 31 Dec 2026 00:31:46 GMT",
       "seen": [
         "9b593f8b13029dd0e5bfc4dc510ba11a0058bab8304db5ac87cf405470914e5d",
         "f0ca39c8130fec2b611512a0c79833df2f6e74a341b95e0c355018f56714e7d9",
@@ -2958,7 +2988,8 @@
         "972b4460ce8446721e1766068eb474a51082def06cebd394a25a4bd98e6807cd",
         "7c9eebde73719e74e3f35e0527010c987cfd5b341376d40b85f673ef3d520704",
         "875a64793bc8253e969d0489dbb178dd837f59ee88ba924c313ff87df9cff800"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "cohere.com": {
       "route_url": "https://cohere.com/",
@@ -3249,7 +3280,7 @@
       "route_url": "https://coreweave.com/",
       "preferred_url": "https://coreweave.com/",
       "route_kind": "page",
-      "digest": "e3ba6381eee9182eb07ec8f63581046b3aa59c327d7578e90e69adee2584c867",
+      "digest": "d93eafb8ac3952ce7c47860ece35963f44de33af937600cef12f819a8e3ecae3",
       "etag": null,
       "modified": null,
       "seen": [
@@ -3312,7 +3343,8 @@
         "8bf9653a2171649bc897dee2cebbbea48d3cf0b662b937339a3c6bb5e426eb6a",
         "c67f42cdd22528306f4efeaa028f50683f1ed24f47b92165c898ff62310384f4",
         "8adab5a439181ec4608ad04eb827729d9188e0a81b5e45121f9bf255e63626a9"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "cornell.edu": {
       "last_attempt_day": "2026-12-30"
@@ -6448,7 +6480,9 @@
         "44fa12578dcb4ced6486f05a77dbee3011a5b20ce0014ba0ada70c6245ae82c7"
       ]
     },
-    "illinois.edu": {},
+    "illinois.edu": {
+      "last_attempt_day": "2026-12-30"
+    },
     "imec-int.com": {
       "preferred_url": "https://www.imec-int.com/en"
     },
@@ -6515,12 +6549,12 @@
       ]
     },
     "inrs.ca": {
-      "route_url": "https://inrs.ca/",
+      "route_url": "https://inrs.ca/comments/feed/",
       "preferred_url": "https://inrs.ca/comments/feed/",
-      "route_kind": "page",
-      "digest": "fde81c183b0dc386e89ed8389693dd2f39e7c551a521cec5b148684594f127c8",
+      "route_kind": "feed",
+      "digest": "f62f405d87302542c6c5a759dcf835b2950b318de6b46017807c4b10c7dfbe5a",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 23:54:21 GMT",
+      "modified": "Sat, 19 Dec 2026 10:06:58 GMT",
       "seen": [
         "a503031040746037502b346fb69a41657ba6054054388298198c439267cc5790",
         "2546396e2a0cc821c2b4d8dce90701414cce51b9b293d7097d791ed907ac6927",
@@ -6602,7 +6636,8 @@
         "3b57c3743af2a84393323aac965c7174526ed993ad7ffe7b75ef6d0ad4b7070a",
         "f9af8d62fd7a8d0ac3b31ff69ca52b3618c9f5ca4000a166fda45a1d07f220d4",
         "ccd60850ad94a5461e9b5b77d4e68212397e91d45ca5077f3a0b162405f16d28"
-      ]
+      ],
+      "last_attempt_day": "2026-12-30"
     },
     "intel.com": {
       "preferred_url": "https://www.intel.com/content/www/us/en/homepage.html"
@@ -9250,5 +9285,5 @@
       "queue_path": "candidates/2026-12-30/1300-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T00:31:10.799194Z"
+  "updated_at": "2026-12-31T00:31:57.544589Z"
 }
