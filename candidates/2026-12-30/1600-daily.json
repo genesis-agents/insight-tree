@@ -3,7 +3,648 @@
   "date": "2026-12-30",
   "slot": "16:00",
   "role": "source-collector",
-  "candidates": [],
+  "candidates": [
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/overview.html",
+      "title": "Products Home",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "0b91db75490d957aa7ebde1b0e48f5930aebfa4d027005a926155ab3b45378cc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors.html",
+      "title": "Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "34c24a4a1c2b366b0fc4ec4b6975c1e0e8345d9efb4f51b20ddea6a1c90fe911",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+      "title": "Intel® Core™ Ultra Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "8f1a8b9ad0e71e87216f2c521119907a53ecfc48f5f6aa0784fc9fc47a34537a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+      "title": "Intel® Core™ Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "f59fcda6accdc8281794343bc2c74f561374b90a38e846b2ae0a3830e1c667ad",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/xeon.html",
+      "title": "Intel® Xeon® Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "15749464af4857fea69f9d7f7dfea91a3445c90fd8082ed15c82788e0559b1dc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/xeon/max-series.html",
+      "title": "Intel® Xeon® CPU Max Series",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "dc157c6367d719cfc8f3b55ff91790c884ad2d7b1204760d577ef8b355f9a546",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/arc/g-series/handheld-gaming.html",
+      "title": "Intel® Arc™ G-Series Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "ea4bbbb875433f2a4ac93a879704a0ae24790d58b6a6354c9329b92d70566bb1",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/atom.html",
+      "title": "Intel Atom® Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "0027a974fe0bb7284a0e1db9a48bc6aee3541f2591907023fd7d445b6d043c43",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/systems-devices.html",
+      "title": "Select Systems & Devices",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "8fb6146d94150d0aa6bae3a17b62300512b7276fe4e9e0624d4b8ca49dd4c0c3",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/ai-pc/overview.html",
+      "title": "AI PCs Powered by Intel",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "328781194007bf0d1c66d5b42b453f412ed515373e2ec66153c4df962dc5969d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/gaming/serious-gaming.html",
+      "title": "Gaming Systems",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "c0d5a99a4fff0fc34d49bbc9142339bb3cba012976de3036ab800fcb730e84a6",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/vpro/overview.html",
+      "title": "Intel vPro® for Business",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "8a7ef9a4c8c738931644bc6b54e732c84f5227a3cc1ba433bc1135e39995aefe",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/arc.html",
+      "title": "Intel® Arc™ Graphics",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "1c9130e65f488a59a8a4b45dddd2a47e645d778065e48ba904c49e612c16bd37",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/wireless.html",
+      "title": "Intel® Wi-Fi Products",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "ea59825e5e48e9568051b23dd265768b6ad8d1cc1b6701d8726050688ea620ef",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/docs/accelerator-engines/ai-engines.html",
+      "title": "AI Accelerators",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "3fb8543f18a39d1ada9fd2933d46834f6b6ea61506c8d7588ea13a8f5fbc5e2c",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+      "title": "Intel® Gaudi® AI Accelerators",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "923ed39addeeb70ea7732fc49093fc18fbf8efe1b1c8a70d7907999bc4c01575",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/discrete-gpus/data-center-gpu/flex-series.html",
+      "title": "Intel® Data Center GPU Flex Series",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "08c68ef357056d47c304de61ae1443ff86731bc93d5051fb138be7b144d1dba1",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/network-io.html",
+      "title": "Network to Edge",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "8866d233826af6640ed554a89ac5bb4147ddfff0df22882fd2201656cfa2f0a5",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/embedded-processors.html",
+      "title": "Edge and Embedded Processors",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "08620bb14c5609c766ee752e955ce2648bfeb27b4228a34199bae4072e4b9907",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/ethernet.html",
+      "title": "Intel® Ethernet Products",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "53180c9605cc05388d6862b8472d4fbca072ea47c5f3565aff1fe08deab97595",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/network-io/ipu.html",
+      "title": "Intel® Infrastructure Processing Unit (Intel® IPU)",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "23c7d94c2965d20d9ca13298b58e5a29d721ad034a62d356c8a9f58018cc3fb7",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/details/robotics.html",
+      "title": "Intel Robotics",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "9c0cfcc56ff7da129ae752c2704dd34de676c6bf06c771e7611d10dc678daaef",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/software/software-overview.html",
+      "title": "Software",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "c9ec67b4ffd42e3bb018ad84504ad0658a4a120980e46f7ac7868828f7086c60",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/tools/oneapi/overview.html",
+      "title": "oneAPI Unified Runtime",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "b88e90bd06895cd6ecb999c0834358c7bb1611c914dca495fe174a26ffacb724",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html",
+      "title": "OpenVINO™ Toolkit",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "55cf2d87edb2b54f0dc7139e593268219caae87033ccb491f7fda784c51c2144",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/security/trust-authority.html",
+      "title": "Intel® Trust Authority",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "b11505dceba494654d7d357abeb2344752af4543f3b161bb89ecac4f9b737411",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/open/project-catalog.html",
+      "title": "Open Source Projects",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "ea81154f568df60f1befa981ce7033ff07699268af80d89b87ee2a51973902b2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/tools/software-catalog/overview.html",
+      "title": "Intel® Developer Catalog",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "7df92220bb6cc021e854fe1aac47a73555b7d6089c965a541356dfdc9676e831",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/support/detect.html",
+      "title": "Auto-update your Drivers",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "6406dbe2c01e63d5e68219e9460b1210d47b25ac962ba5eb1bdca78d76448893",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/download-center/home.html",
+      "title": "Download Center",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "c6c87897c61043e3b35ce7635709fcd67a6485f6ef5f83f9facd56f742d5e5b2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/support.html",
+      "title": "Products",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "da7847d0d1139f9a09dab0ea1ac26d79066268f7ec07980d4536707171414097",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/get-help/overview.html",
+      "title": "Developers",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "e3739e4b62a9a80d9325d1dc6ca69c0fb98751003031ddf2523ea9dac6e48b14",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/supplier/resources/self-help/intel-corporation-support.html",
+      "title": "Suppliers",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "dc83165bd9963f65ce2593850cb52beebe418e35cc216f5015d9337182f47a9e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/support/contact-us.html",
+      "title": "Contact Support",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "47adc76a9a14e9f4a213eec4cd3e347db0b2290d4198fcef2e1e7b949de1a810",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/automotive/overview.html",
+      "title": "Automotive",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "072f47287a30de2f2bd519545c770c0cbfa0898a6a35dc29757e89de52371283",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/education/intel-education.html",
+      "title": "Education",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "7324b689cdaaf8e2549a299c63585ff92d2f60ce18162c8a29808d11569bebf6",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/energy/energy-overview.html",
+      "title": "Energy",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "39ea027856862e064f266b33693cb33dc59d2a7eca7a4d86b0e33615cd86156d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/financial-services-it/financial-services-overview.html",
+      "title": "Financial Services",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "1d5a486619d54931859d58867b8f4bcf567637c96dfc4737190c5ca67d188494",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/government/home.html",
+      "title": "Government",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "5ef9f4d1cc62a98e497ce37f4aa12a751c055526db07462aee82901d7f1f0978",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/healthcare-it/healthcare-overview.html",
+      "title": "Healthcare & Life Sciences",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "31d8bcec0721b093b7375274b0568b1c1b9fec28f2ee61f93a7adc316bcbbc39",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/manufacturing/manufacturing-industrial-overview.html",
+      "title": "Manufacturing",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "7007ba12eb416a0c5250d25b747dd1fd8b2b39f0001cedaf4faa545e1826b8c2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/retail/overview.html",
+      "title": "Retail",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "a5399a11b0e0e9549a7c8f1cd7f32c1193559f7fee5b636a939722c821f767fe",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/telecommunications/overview.html",
+      "title": "Telecommunications",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "3f4ba210c3ca23220c3c2d2fcc19858dae75499fa20aac0475beb0c83ba2189b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/industries/overview.html",
+      "title": "View all >",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "52760b590d5fc56e9e4540058adea2601ed46ccaa958f93da1a3059bd1d176ce",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/artificial-intelligence/overview.html",
+      "title": "AI",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "0fbb34953d3aafbd9440bcc1138d6076f12c4ac831f1046b39ab507512fad4f6",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/security/overview.html",
+      "title": "Security",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "489ac4fa88b7e60d87d96e7f845043f43d5d0947754a8f6ff784958378dcb3da",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/environment/sustainability.html",
+      "title": "Sustainability",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "966585839f81188339b0bbabfdaf851bce903e0f90b7956425f820be1516b2d1",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/topics/overview.html",
+      "title": "View all >",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "00b861e28f325bc73a45acb8181c1d2bf0fb4afecb98126dc29352a88033c136",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/customer-spotlight/overview.html",
+      "title": "Customer Case Studies",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "4073f075115e22b0743ddcc1db36987c8bdc055be1a713cdce65e183773889af",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/overview.html",
+      "title": "Developers Home",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "5983d6f9d4e7cf382f7c0190a047ce599bb717f93c52fe87195a310008e74c1a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/tools/overview.html",
+      "title": "Development Tools",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "6d76fd37b04f5cc3895231d677fc2d9f1ac6a30a057e7dd0a678978dd91b68b0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/overview.html",
+      "title": "Topics & Technologies",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "a3bb230de8a4d65facc200910dd87b8d41e54e067353ec2fae6489a56fe43a6b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/artificial-intelligence/overview.html",
+      "title": "Artificial Intelligence",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "5d142ea9ad6da33a7ded7a0f9d0c22b33434813e4bdda547bfd4a1e57764581a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/client/overview.html",
+      "title": "Client",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "97e4a4d480a315fb18654020bdd7abfe145f2646d2d0ee48f99f97e4677dc1d0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/cloud/overview.html",
+      "title": "Cloud",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "9c3248fa3dcbad1b7b66cba867f9a1eacb21922db0f28d60938f2340f47fef4b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/overview.html",
+      "title": "Game Development",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "f16cd9a9aac040f825717be20127a79c01001ceadb4f5b05bf0bfe48c84ce83a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/edge-5g/overview.html",
+      "title": "Edge, IoT & 5G",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "b2630dba6e13c62dfd41fb1ee7d9d4ad79d9890921737fc67db9ed4db9331b14",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/high-performance-computing/overview.html",
+      "title": "High Performance Computing (HPC)",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "2c03f74d83ee5a7aa4278765d70287cafc41926d7cc01d9800296788e3e570b2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/resources-documentation/developer.html",
+      "title": "Resources & Documentation",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "f1dcff75703d967a5541a9297edd5ace42dca30adc06a5965a121ce003c305f1",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/learn/overview.html",
+      "title": "Learn",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "6520e52d00b36ac2adb730841f53051986b7028c8f1e6c1657b626086757125a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/community/overview.html",
+      "title": "Communities & Events",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "bbb48070ef277bd3b1b4b41c3045ebe5a8b711a8d93fd6ff691ea38d6704fa7d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/programs/overview.html",
+      "title": "Developer Programs",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "a97abcedeca92101b65ac9894b32b3a3330612f7718cbf1f7304c35779f6c4f0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner-alliance/overview.html",
+      "title": "Partner Hub",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "e208faee89b0ddaca84db6c5fcdb110777b49b45bc603a45653c3e85cba83828",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner-alliance/membership/overview.html",
+      "title": "Intel® Partner Alliance: Membership",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "85ceb6eacc7d9415e83d9c981d07321e3929bfd1ab93eec5555bd13d2fc3dcd7",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/secure/partner-alliance/overview.html",
+      "title": "Already a Member? Login",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "e7b8cddda2375741f88cacee4c5d1d2e6c511c0fcfb084c97f9ec98c6f767e9e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner-alliance/community/cloud/sales-enablement.html",
+      "title": "Partner Enablement Resources",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "4393f45da40b11a5810bcd6b4595f29c64ab86369b11076a49fd5f47dbfd1123",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/secure/partner-alliance/zones/overview.html",
+      "title": "Enablement Zones",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "bd950319a44339b9b224aaee0090bb2c53487b43c87f481a029e38b40180659a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/secure/partner-alliance/sales-enablement/overview.html",
+      "title": "Product & Technology Seller Resources",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "2ca2da8d4ad1b9e651349a66249c2d760e3786a843fd55d7945b080fa0917259",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/secure/partner-alliance/content-library.html",
+      "title": "Knowledge & Resource Hub",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "2652aedd646ecc7491a76196c01ceafd69112d7f5149bc1a2ad49c260fbcbb37",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/secure/retail/partner-solutions/overview.html",
+      "title": "Retail Partner Solutions",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "70d99cd6749443e88cb2705051b8170834ac6dca2060f50416803f782feb2375",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner/showcase/overview.html",
+      "title": "Intel® Partner Showcase",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "4201d9603d36031674df68f82aff61896f125e90a9d944dbba8e4eaeb7a554e0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner/showcase/partner-directory/overview.html",
+      "title": "Partner Directory",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "2666bf844f9b6b1f27a6c6319d1bfa00f442b32116e348c1eaa3607e893aafd5",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/partner/showcase/partner-directory/distributor-select-region.html",
+      "title": "Distributor Directory",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "7fc54253d27811e3a97037c07460b8161e7840bb1a1bb301409cb12fe2eb3daf",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/overview.html",
+      "title": "Intel Foundry",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "d14eae8adc42f0bfc6ff60ae5e48b19729292a29b671ce92afcfab43990a15a3",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/process.html",
+      "title": "Process Technologies",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "4cbc0231baf0b4b42b33cae57507596903fb315a561492676ee6bce5f2fb803a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/packaging.html",
+      "title": "Advanced Packaging & Test",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "4619cc5d3bca4652e1169d7a023e820c0b13d92530ec234a163cc4f8a15b4efa",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/manufacturing.html",
+      "title": "Manufacturing",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "3403f027072b392ef2cd80c400de0f2b3dc795f6115852697a378e9381037eca",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/accelerator.html",
+      "title": "Accelerator Ecosystem Alliances",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "08419635e03e793267a78d640872e1602738e0fb2b4a441288691af46c1334a5",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/research.html",
+      "title": "Research",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "d5535a1c0496234f9232b257851478200510e6e74f32c3f58d1a1ed3abab01b2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/foundry/manufacturing/shuttle.html",
+      "title": "Shuttle",
+      "published_hint": "",
+      "domain": "intel.com",
+      "key": "2d7a916729ce43b6c14e5532592b11de0075210ad6b8087057b73c25ab1e2ae4",
+      "disposition": "unreviewed"
+    }
+  ],
   "attempts": [
     {
       "domain": "chipsandcheese.com",
@@ -105,6 +746,40 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "crusoe.ai",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "coherent.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "intel.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cummins.com",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "colt.net",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
