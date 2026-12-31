@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 70,
+    "requests": 80,
     "cap": 171,
-    "cursor": "nist.gov"
+    "cursor": "arxiv.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -548,6 +548,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "lmcache.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "huawei.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nsa.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -967,5 +995,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:56:58.482422Z"
+  "updated_at": "2026-12-31T18:57:50.298409Z"
 }

@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 70,
+    "requests": 80,
     "cap": 171,
-    "cursor": "nist.gov"
+    "cursor": "arxiv.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -548,6 +548,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "acm.org": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "lmcache.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "huawei.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nsa.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -974,7 +1002,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "acm.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ai-ran.org": {
       "route_url": "https://ai-ran.org/",
@@ -1573,7 +1601,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "arxiv.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ashrae.org": {
       "last_attempt_day": "2026-12-30"
@@ -6036,7 +6064,7 @@
       "preferred_url": "https://www.huawei.com/en/",
       "route_url": "https://www.huawei.com/en/",
       "route_kind": "page",
-      "digest": "ee188f7a7a39f9864052d1962dc81cf31e4e67451b664c6294e65449eae73782",
+      "digest": "478ad02f167e77f5c7fb61f28a5d7e4c816a330c8ab3b1ce00696a118008796e",
       "etag": null,
       "modified": null,
       "seen": [
@@ -6100,8 +6128,11 @@
         "8965f79bee3b832ba8a49170d22ce7d613efe78267ae7c8060b293afe11c387a",
         "64582bc2b257ce39baa0c7377531cde2fe14030683705b0a73d3ddb8e1abcb18",
         "5fc34818e96f6fd030c7cfbba90370aee9550c992d3645d75175da7ef8967819",
-        "97a065f31c34da235ed5b28a2df1bbca6a40843d4c5736de9b09afe49f9bebdd"
-      ]
+        "97a065f31c34da235ed5b28a2df1bbca6a40843d4c5736de9b09afe49f9bebdd",
+        "712098515338e45a4c8128a01893ec0e0bb52dacce6e9d9b930b1970e2c56e95",
+        "f5c2332d0099cee92a647b18bcaad1ab3e9e2a8cc4b30afea70ed6133c5ba9dd"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "huggingface.co": {
       "route_url": "https://huggingface.co/blog/feed.xml",
@@ -7098,11 +7129,11 @@
     },
     "lmcache.ai": {
       "preferred_url": "https://lmcache.ai/en/comments/feed/",
-      "route_url": "https://lmcache.ai/en/",
-      "route_kind": "page",
-      "digest": "86e9245dfb131204a964ef24c5eef11f8594c25d5d0fc227b6c96fcf1b2c7456",
-      "etag": null,
-      "modified": "Sun, 27 Dec 2026 00:55:23 GMT",
+      "route_url": "https://lmcache.ai/en/comments/feed/",
+      "route_kind": "feed",
+      "digest": "329e5aa9b25f66f147f2afe5bacc16e75aa4e9aed3f892a70d707e47d0b904e5",
+      "etag": "W/\"453a2987910f42495b5f5e6de91a7f74\"",
+      "modified": "Tue, 15 Dec 2026 22:16:00 GMT",
       "seen": [
         "d75f73b393615cdeb5c2a74869d3fa4eed66d5a520c331af9f48a63bd9c072a0",
         "4e76aeaf2cc696664f88aec0a915859a75d277e1b052732763fed9b870cadd0d",
@@ -7110,7 +7141,8 @@
         "75998489b86a8cdd1e8ca682ec14da471468e098ccc462f0d35ffb092bfe943d",
         "a7c7a4e5a560a2d979f23d0ad32b14a5840e7d9fd3cb1de9b59c9a1d28ae7af1",
         "9634d856b7ff1fb8eda516a6e71b8ee582e0fe3a65d6436af217cc48f3a7e480"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "lumen.com": {
       "preferred_url": "https://www.lumen.com/en-us/home.html"
@@ -9371,7 +9403,7 @@
       "route_url": "https://www.nsa.gov/",
       "preferred_url": "https://www.nsa.gov/",
       "route_kind": "page",
-      "digest": "4527982aea7fce6910c087171e29f483f95cdf0829756d6063364310ea14fd08",
+      "digest": "3e5222f9408115d36050fb1df73913992b3c63c1aa7c5a38ad60a64941d7bd23",
       "etag": null,
       "modified": null,
       "seen": [
@@ -9438,9 +9470,10 @@
         "fe4e19be6cf7fd0b2573206360f21eb25d230663b2539c1444286d3218b5934f",
         "9f8f8cb3d707f9b94055fd5d0a6413ccd726e82f6f809739f8c69d179efffe1b",
         "1d7c97ec64b8ec521381871d3d9b4a839db5cbab0b0143962176355841c685df",
-        "c4f743624cfc81589a2123ebd7cae09cae4c4683e53aa05a13c6f839bfc62f87"
+        "c4f743624cfc81589a2123ebd7cae09cae4c4683e53aa05a13c6f839bfc62f87",
+        "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "paloaltonetworks.com": {
       "route_url": "https://www.paloaltonetworks.com/",
@@ -10209,5 +10242,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T18:56:58.482422Z"
+  "updated_at": "2026-12-31T18:57:50.298409Z"
 }
