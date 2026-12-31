@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "48f2d6d4678bcb6a29c079a4ade8eda4066dbaec",
+ "records": [
+  {
+   "id": "r-c329921a89e78046a88c44f3",
+   "subject": "project-1ad83d97fe6b1142",
+   "predicate": "implements",
+   "object": "concept-2218d836809755a7",
+   "evidence_ids": [
+    "e-3e7143729d056ff82d59ec47"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "GenNova 在昇腾上实现计算与会话状态解耦调度。",
+   "boundary": "限论文实验配置。",
+   "verification": "arXiv 原文摘要明确 GenNova 与 compute-state 解耦机制，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-3e7143729d056ff82d59ec47": "Abstract"
+    },
+    "predicate_reason": "GenNova 是具体实现该机制的软件系统，故用 implements，较 uses 更窄、角色更精确。"
+   }
+  },
+  {
+   "id": "r-f8c2f91b0caace6a67899deb",
+   "subject": "project-959343b2f5870cb0",
+   "predicate": "uses",
+   "object": "concept-3414f9adfba67ed5",
+   "evidence_ids": [
+    "e-e87fe329bb27286222f26868"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "ProtoGuard 采用多方会话类型作为协议验证与角色契约派生的形式基础。",
+   "boundary": "限论文框架与基准设置。",
+   "verification": "arXiv 原文摘要明确 ProtoGuard 建立在 MPST 之上，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-e87fe329bb27286222f26868": "Abstract"
+    },
+    "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses，较 implements 更准确表达采用关系。"
+   }
+  },
+  {
+   "id": "r-3277a95192dcb3ad39731860",
+   "subject": "product-873e891e6a1c1658",
+   "predicate": "uses",
+   "object": "tech-98c013307c4a5345",
+   "evidence_ids": [
+    "e-e98bbc6bcaca0a4fa4a8595b"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "Beam 1.0 采用 DFlash2 草稿模型做投机解码加速单用户生成。",
+   "boundary": "限官方四引擎部署口径。",
+   "verification": "Reflection 官方博客首段明确 Beam 1.0 与 DFlash2 提速，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "product",
+    "object_role": "software",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-e98bbc6bcaca0a4fa4a8595b": "Section: 首段"
+    },
+    "predicate_reason": "Beam 1.0 以 DFlash2 为加速手段，故用 uses，较 develops 更窄。"
+   }
+  },
+  {
+   "id": "r-e742c2ce5091c09f67ad51d0",
+   "subject": "project-c80bd9c790fd1e2b",
+   "predicate": "implements",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-43bdf34ff0831eb9939a2fe1"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "FaP 实现面向 KV Cache 的多基变换编码与自适应 bit 分配。",
+   "boundary": "限论文模型与记账口径。",
+   "verification": "arXiv 原文摘要明确 FaP 与 KV Cache 编码机制，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "information_state",
+    "mode": "experiment",
+    "source_locator": {
+     "e-43bdf34ff0831eb9939a2fe1": "Abstract"
+    },
+    "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements，较 uses 更窄。"
+   }
+  },
+  {
+   "id": "r-7a638205586505106184e070",
+   "subject": "project-3fde5c96bc410f62",
+   "predicate": "implements",
+   "object": "concept-0f3727c085f38150",
+   "evidence_ids": [
+    "e-b222d3526ec64ed779892850"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "InvariKV 通过缓存、内核与调度协同实现调度不变性。",
+   "boundary": "限预设槽位数与论文测试。",
+   "verification": "arXiv 原文摘要明确 InvariKV 与调度不变性五条规则，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-b222d3526ec64ed779892850": "Abstract"
+    },
+    "predicate_reason": "InvariKV 是实现该机制的软件系统，故用 implements，较 uses 更窄。"
+   }
+  },
+  {
+   "id": "r-5244d4342755dc3089aa8720",
+   "subject": "org-2646ae0d3c7fab4d",
+   "predicate": "develops",
+   "object": "tech-28c987a385ad85c3",
+   "evidence_ids": [
+    "e-6792573a9675bbcabbb97805"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "Kopin 与 Fabric.AI 合作开发 Neural I/o MicroLED 光互联技术。",
+   "boundary": "性能数字未公布，限宣布口径。",
+   "verification": "GlobeNewswire 原文明确 Kopin 与 Neural I/o 合作开发，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "technical_mechanism",
+    "mode": "development",
+    "source_locator": {
+     "e-6792573a9675bbcabbb97805": "Section: 首段"
+    },
+    "predicate_reason": "原文明确主体研发该技术，故用 develops，较 uses 更窄。"
+   }
+  },
+  {
+   "id": "r-4fd98f508565e7fe21d536c7",
+   "subject": "org-1354084395ae19a4",
+   "predicate": "uses",
+   "object": "concept-e0370f20ec5cf0cc",
+   "evidence_ids": [
+    "e-235db6fabbc7e4b729e00de7"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "NRG 采用 Bring Your Own Power 策略将约 1 GW 新负荷与 1.2 GW 新建发电配对。",
+   "boundary": "限 Donie 首个项目与宣布口径。",
+   "verification": "NRG 官方新闻稿明确 NRG 与 Bring Your Own Power 首个项目，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-235db6fabbc7e4b729e00de7": "Section: 首段"
+    },
+    "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses，较 develops 更准确。"
+   }
+  },
+  {
+   "id": "r-f6833c6ee363be55f6c4e718",
+   "subject": "org-0a2adacf4ed16b69",
+   "predicate": "publishes",
+   "object": "concept-4dab7cc0ba203c4e",
+   "evidence_ids": [
+    "e-682e0dff5289361110fcb557"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "FCC 发布拟议规则更新补充空间覆盖框架与频段清单。",
+   "boundary": "拟议规则未生效。",
+   "verification": "联邦公报原文明确 FCC 与 SCS 提案，2026-12-31 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "publication",
+    "source_locator": {
+     "e-682e0dff5289361110fcb557": "Section: SUMMARY"
+    },
+    "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes，较 uses 更窄。"
+   }
+  }
+ ]
+}
