@@ -4743,6 +4743,20 @@
       "status": "blocked",
       "reason": "robots disallow",
       "requests": 2
+    },
+    {
+      "domain": "darpa.mil",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "openai.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }
