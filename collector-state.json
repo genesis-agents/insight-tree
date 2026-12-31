@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 119,
+    "requests": 129,
     "cap": 171,
-    "cursor": "bt.com"
+    "cursor": "juniper.net"
   },
   "day": {
     "date": "2026-12-31",
@@ -690,6 +690,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "nrel.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "ised-isde.canada.ca": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "nrg.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "juniper.net": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
       }
     },
     "slots": [
@@ -3279,7 +3306,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "cornell.edu": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "corning.com": {
       "preferred_url": "https://www.corning.com/worldwide/en.html",
@@ -6854,7 +6881,8 @@
         "68f2aa2777ed8c103eaaa07c920b771d438425e38071153708f2578e7adc76cd",
         "56cdc360a18f255183ce544127e79d606044d2a5bc048ee15dc87afb235ee3a9",
         "dee92a2d18271134292d23ccece8e68ce229f58acc5976b8294ccc33181ad716"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "isscc.org": {
       "preferred_url": "https://www.isscc.org/",
@@ -6915,7 +6943,9 @@
       ],
       "last_attempt_day": "2026-12-30"
     },
-    "juniper.net": {},
+    "juniper.net": {
+      "last_attempt_day": "2026-12-31"
+    },
     "keysight.com": {
       "preferred_url": "https://www.keysight.com/us/en/home.html"
     },
@@ -8550,7 +8580,9 @@
     "nrc.canada.ca": {
       "last_attempt_day": "2026-12-30"
     },
-    "nrel.gov": {},
+    "nrel.gov": {
+      "last_attempt_day": "2026-12-31"
+    },
     "nsf.gov": {
       "route_url": "https://www.nsf.gov/",
       "preferred_url": "https://www.nsf.gov/",
@@ -10383,6 +10415,16 @@
     },
     "investors.ao-inc.com": {
       "last_attempt_day": "2026-12-31"
+    },
+    "nrg.com": {
+      "route_url": "https://www.nrg.com/",
+      "preferred_url": "https://www.nrg.com/",
+      "route_kind": "page",
+      "digest": "bb712c5cc9b3978168ff6f7ba1a51c5f15e1f925842701cd9bcf8ba58c6c7392",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -10530,5 +10572,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T19:01:18.921327Z"
+  "updated_at": "2026-12-31T19:02:11.444814Z"
 }

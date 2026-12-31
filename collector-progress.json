@@ -75,9 +75,9 @@
       "darpa.mil",
       "openai.com"
     ],
-    "requests": 119,
+    "requests": 129,
     "cap": 171,
-    "cursor": "bt.com"
+    "cursor": "juniper.net"
   },
   "day": {
     "date": "2026-12-31",
@@ -690,6 +690,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "nrel.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "ised-isde.canada.ca": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "nrg.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "juniper.net": {
+        "status": "blocked",
+        "reason": "robots disallow",
+        "requests": 2
       }
     },
     "slots": [
@@ -1109,5 +1136,5 @@
       "queue_path": "candidates/2026-12-30/1600-daily.json"
     }
   ],
-  "updated_at": "2026-12-31T19:01:18.921327Z"
+  "updated_at": "2026-12-31T19:02:11.444814Z"
 }
