@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "216aada322eb487fa7c70a6ed8bc9329997de365",
+ "records": [
+  {
+   "id": "r-3515f65772fe550979874936",
+   "subject": "project-98840f6a82256c9e",
+   "predicate": "implements",
+   "object": "concept-f5438a04ef7e0677",
+   "evidence_ids": [
+    "e-76e1f084b8cf28f2552b5e68"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "BFPS 实现支持 zigzag 分区与非对角转移的上下文并行三阶段策略。",
+   "boundary": "限论文实验配置与 Ascend 950DT 平台。",
+   "verification": "arXiv 原文摘要明确三阶段设计与对数级通信，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-76e1f084b8cf28f2552b5e68": "Abstract"
+    },
+    "predicate_reason": "BFPS 是具体实现上下文并行机制的软件策略，故用 implements 精确表达实现方向。"
+   }
+  },
+  {
+   "id": "r-fd542ceb86aa5e58911ca4d8",
+   "subject": "project-4f5723d2027b31ed",
+   "predicate": "implements",
+   "object": "concept-3c94813a9122363b",
+   "evidence_ids": [
+    "e-7f2eaa2d09fdca1ee19d15fe"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "MoonEP 在 PPU 上实现复制高负载专家的专家并行负载均衡。",
+   "boundary": "限初始发布实现与 M890P 基准。",
+   "verification": "GitHub README 明确机制与每 rank S×K 行口径，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "development",
+    "source_locator": {
+     "e-7f2eaa2d09fdca1ee19d15fe": "README 首段"
+    },
+    "predicate_reason": "MoonEP 是实现专家并行机制的软件库，故用 implements 精确表达实现方向。"
+   }
+  },
+  {
+   "id": "r-46fbd00c86dd552950fe31fa",
+   "subject": "project-fba6333000084488",
+   "predicate": "implements",
+   "object": "concept-988bc6a6d668beb0",
+   "evidence_ids": [
+    "e-e34a024b62da502854260ed6"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "FasterOmni 实现压缩域取帧与跨查询缓存的编解码感知推理流水线。",
+   "boundary": "限论文模型与基准设置。",
+   "verification": "arXiv 原文摘要明确双阈值 I 帧门、异步预取与 EncoderCache，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-e34a024b62da502854260ed6": "Abstract"
+    },
+    "predicate_reason": "FasterOmni 是实现该机制的软件系统，故用 implements 精确表达实现方向。"
+   }
+  },
+  {
+   "id": "r-ed41b7d700634fc481a6f6bb",
+   "subject": "project-d7b66951e1205a8e",
+   "predicate": "uses",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-55934ff14da77a54ed60e8c2"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "LossSlice 利用共享 KV Cache 使上层只更新受监督位置而保留上下文访问。",
+   "boundary": "限 Shared-KV Transformer 与论文实验。",
+   "verification": "arXiv 原文摘要明确共享 KV 读取与梯度保留条件，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "information_state",
+    "mode": "experiment",
+    "source_locator": {
+     "e-55934ff14da77a54ed60e8c2": "Abstract"
+    },
+    "predicate_reason": "LossSlice 以共享 KV Cache 状态为手段实现稀疏更新，故用 uses 表达状态采用。"
+   }
+  },
+  {
+   "id": "r-23fc68f31588888e3638550d",
+   "subject": "org-4bbefbbb5e93e5ee",
+   "predicate": "publishes",
+   "object": "concept-bf33583913c677da",
+   "evidence_ids": [
+    "e-1516d443c91f71bd523216dc"
+   ],
+   "checked_date": "2026-12-30",
+   "statement": "NIST 与 ODNI、ONCD、NSA、CISA 联合发布 PQC 迁移跟进声明并点名算法清单。",
+   "boundary": "限 2026-12-30 跟进声明内容。",
+   "verification": "NIST 页面载明发布日期、算法清单与五机构署名，2026-12-30 复核。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "research_artifact",
+    "mode": "publication",
+    "source_locator": {
+     "e-1516d443c91f71bd523216dc": "页面标题与签署机构段"
+    },
+    "predicate_reason": "NIST 是声明的发布机构之一，故用 publishes 精确表达发布方向。"
+   }
+  }
+ ]
+}
