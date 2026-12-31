@@ -27,6 +27,7 @@
 每日先按 DISCOVERY.md 完成四路发现及历史补全（已可合入证据队列不延误），再处理已发布 registry 的 `ontology.enrichment.items`，包括 legacy_unreviewed、entity_review、ready、type_review、existing_relation_review、manual_review；证据可先作为普通证据合入，候选留在不可丢失的清单，未结案不等于已发布实体/关系。候选新实体沿 ENTITY_REVIEW.md 独立 Issue/PR；实体合入后重新读取 main，源明确的普通关系沿 ONTOLOGY.md 独立 PR；新关系类型、既有关系修改、反证与研究判断独立候选 PR 供独立 Agent 审核。历史证据通过 `ontology/reviews/` 纯新增源核验清单，禁止重写历史叶或伪造补全。所有变更经最新 main、required quality、expected_head_sha，UI 由 rebuild 同步生成。
 
 ## 趋势生成与指标演进（强制）
+新证据与已批准命题相关时，入库必须写明支持、反证或无关及理由（TRENDS.md 3.1），历史相关证据由趋势角色按 binding_queue 纯追加对照；反证与支持一同显示，命题修订与结案仍需人工审核。
 遵照 [TRENDS.md](TRENDS.md)：趋势按“已核实信号 → 自动信号簇 → 候选命题 → 独立 Agent 批准的命题 → 追踪结案”产生。领域名、技术名词只是范围标签，不是趋势；新 trend 节点必须带经独立 Agent 批准的 `proposition`（主体、机制、期限、成立/推翻判据、指标）。周期报告 v3 必须逐条处置新入库证据与待命题化信号簇。数值指标按 `metrics/indicators.json` 目录积累时间序列：证据 `metrics` 可直接绑定指标，合入即成为观测点；每日 discovery 必须处理 `registry.trends.indicator_queue` 并记录 `indicator_checks`（含“无新数值”）。不从二手汇总或记忆填数，研究机构数据库只作线索。提案 Agent 不得自批；正式命题必须引用已合入的独立复核记录。
 
 ## UI 生长与数据规模

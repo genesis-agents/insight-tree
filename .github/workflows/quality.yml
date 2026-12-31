@@ -24,6 +24,7 @@ jobs:
           python3 scripts/tests/test_synthesis_guard.py
           python3 scripts/tests/test_synthesis_cycle.py
           python3 scripts/tests/test_trend_engine.py
+          python3 scripts/tests/test_proposition_binding.py
           python3 scripts/tests/test_discovery_guard.py
           python3 scripts/tests/test_source_guard.py
           python3 scripts/tests/test_write_lease.py
@@ -53,7 +54,7 @@ jobs:
           git fetch --no-tags origin main:refs/remotes/origin/main
           changed=$(git diff --name-only --no-renames refs/remotes/origin/main...HEAD)
           python3 scripts/core/trend_engine.py --append-guard
-          if grep -Eq '^trends/(candidates|reviews|dispositions)/' <<< "$changed"; then
+          if grep -Eq '^trends/(candidates|reviews|dispositions|bindings)/' <<< "$changed"; then
             if [[ "$GITHUB_REF_NAME" != trends/* ]]; then
               echo "Trend work requires trends/ branch and independent append guard." >&2
               exit 1
