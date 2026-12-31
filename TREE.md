@@ -14,6 +14,7 @@
         - [PyTorch 重构 AMD GPU 上 index_select 反向路径：排序分块归约替代原子 scatter-add](nodes/e-a90d9817edae6eaaad1e1eb3.md) · 已核实
         - [Qwen FlashQLA 优化 PPU 上 GVA 梯度归约与 KKT 逆矩阵存储，归约分块改为 8-token](nodes/e-343aa5d0d7e98e8c64c0837a.md) · 已核实
         - [Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token](nodes/e-21547162b31307a3991e1f4c.md) · 已核实
+        - [Reflection 发布 Beam 1.0 量化推理方案：FP8 与 NVFP4 使 100 万 Token 上下文所需 B300 从 8 张降至 4 张](nodes/e-e98bbc6bcaca0a4fa4a8595b.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
@@ -92,6 +93,7 @@
           - [Avicena 与 Ennostar 合作量产 LightBundle microLED 光互联产品](nodes/e-2e34535db642df76aaf9111f.md) · 已核实
           - [Avicena 完成逾 1 亿美元 C 轮融资推进 LightBundle 商业化](nodes/e-641b369ac302c83f8bdb2d91.md) · 已核实
           - [Hyperlume / Credo：宽并行 microLED 光互联](nodes/e-o-micro.md) · 已核实
+          - [Kopin 与 Fabric.AI 将在 CES 2027 首展 Neural I/o MicroLED 光互联，带宽与能效细节届时公布](nodes/e-6792573a9675bbcabbb97805.md) · 已核实
         - [硅光与异质集成](nodes/o-sip.md) · 待核实
           - [Credo 发布224G/lane 1.6T ZeroFlap 光模块：将链路遥测融入器件](nodes/e-d843efc125f297447c3db377.md) · 已核实
           - [Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件](nodes/e-71636bdf3605352a4ea33ebc.md) · 已核实
@@ -223,6 +225,7 @@
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
         - [实例内 Prefix 与 KV 复用](nodes/n-kv1.md) · 待核实
           - [FaP 将长上下文 KV Cache 压缩至 3 bit：LongBench 保留 73%–83% 原答案，驻留缓存仅为 FP16 的 0.19 倍](nodes/e-43bdf34ff0831eb9939a2fe1.md) · 已核实
+          - [InvariKV 兼顾推理复现性与速度：64K Token 内跨负载与抢占逐位一致，4B 模型快于可复现 FP8 引擎 1.59–1.68 倍](nodes/e-b222d3526ec64ed779892850.md) · 已核实
           - [LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token](nodes/e-2d74ef904bedc3214d6a55be.md) · 已核实
           - [LossSlice 使 DeepSeek-V4.1-Flash 的 32K LoRA 更新提速 1.54 倍，并消除 94% 的工具后预测偏差](nodes/e-55934ff14da77a54ed60e8c2.md) · 已核实
           - [SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%](nodes/e-e40d5f24784852c4c2cc85d4.md) · 已核实
@@ -241,6 +244,7 @@
           - [vLLM 为 Mooncake Store 增加 SSD 编码器缓存卸载，编码器缓存扩展到第三层存储](nodes/e-b873343eed9733be921f40ca.md) · 已核实
         - [BIFOCAL 直接读取目标模型远端 KV 状态做长上下文投机解码：128K 下草稿 KV 减少超过 99.6%](nodes/e-8fa23614d18ed76e48b6b7e0.md) · 已核实
         - [Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒](nodes/e-9a5685a750a3733ac422f1a5.md) · 已核实
+        - [GenNova 在昇腾上解耦计算与会话状态调度：64 会话吞吐提升 1.33 倍、96 会话 1.18 倍](nodes/e-3e7143729d056ff82d59ec47.md) · 已核实
         - [Hammerspace 发布 Data System：以 Tier 0 把集群内服务器本地 NVMe 汇成共享 KV 缓存存储，OFP 存储 2027 年上半年出货](nodes/e-bb4d7efd13eaab2b6cf6b50d.md) · 已核实
         - [REDKNOT-MLA 复用多智能体工作流跨前缀深层状态，已部署于 8 张昇腾 950DT 集群](nodes/e-44805219d7be23ed2ea9c046.md) · 已核实
         - [RampMeter 防治智能体推理的 KV 容量亚稳崩溃：两条生产轨迹上恢复近 90% 调用满足 SLO](nodes/e-e18fd34e3b49d769b93a2363.md) · 已核实
