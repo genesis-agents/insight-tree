@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "issue": 347,
+  "base_sha": "8b9306e60a319773aea54771f26938f08a6893ec",
+  "agent": "star-digest",
+  "accepted_count": 2,
+  "results": [
+    {
+      "record": 0,
+      "name": "Kopin",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7f1372afe1651394",
+        "org-96eebba49dbbf422"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-2646ae0d3c7fab4d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "NRG Energy",
+      "matched_ids": [],
+      "near_ids": [
+        "org-7e26d134fd1ac467"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "org-1354084395ae19a4",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Kopin",
+        "type": "organization",
+        "aliases": [
+          "Kopin",
+          "Kopin Corporation"
+        ],
+        "supports": [
+          {
+            "node_id": "e-6792573a9675bbcabbb97805",
+            "mention": "Kopin",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "新闻稿称 Kopin 提供 MicroLED 显示与光学技术并与 Fabric.AI 合作开发 Neural I/o。",
+        "distinct_from": {
+          "org-7f1372afe1651394": "KDDI Corporation 是日本电信运营商，Kopin 是美国 MicroLED 与光学器件公司，二者无关。",
+          "org-96eebba49dbbf422": "Intel 是半导体公司，Kopin 是 MicroLED 显示与光互联器件公司，二者无关。"
+        }
+      },
+      {
+        "name": "NRG Energy",
+        "type": "organization",
+        "aliases": [
+          "NRG Energy",
+          "NRG"
+        ],
+        "supports": [
+          {
+            "node_id": "e-235db6fabbc7e4b729e00de7",
+            "mention": "NRG",
+            "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "NRG 官方新闻稿称 NRG Energy 签署约 1 GW 数据中心负荷 PPA 并将开发运营共址燃气电厂。",
+        "distinct_from": {
+          "org-7e26d134fd1ac467": "SB Energy Corp. 是另一家能源公司，NRG Energy 是美国电力与天然气零售及发电公司，二者无关。"
+        }
+      }
+    ]
+  }
+}

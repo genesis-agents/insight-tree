@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 304,
+    "canonical_entity_count": 306,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4670,6 +4670,38 @@
           "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
         }
       ]
+    },
+    {
+      "id": "org-2646ae0d3c7fab4d",
+      "name": "Kopin",
+      "type": "organization",
+      "aliases": [
+        "Kopin",
+        "Kopin Corporation"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-6792573a9675bbcabbb97805",
+          "mention": "Kopin",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "org-1354084395ae19a4",
+      "name": "NRG Energy",
+      "type": "organization",
+      "aliases": [
+        "NRG Energy",
+        "NRG"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-235db6fabbc7e4b729e00de7",
+          "mention": "NRG",
+          "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -7857,6 +7889,14 @@
           "type": "concept",
           "matched_aliases": [
             "Bring Your Own Power"
+          ]
+        },
+        {
+          "id": "org-1354084395ae19a4",
+          "name": "NRG Energy",
+          "type": "organization",
+          "matched_aliases": [
+            "NRG"
           ]
         }
       ],
@@ -13077,6 +13117,14 @@
       },
       "path": "nodes/e-6792573a9675bbcabbb97805.md",
       "resolved_entities": [
+        {
+          "id": "org-2646ae0d3c7fab4d",
+          "name": "Kopin",
+          "type": "organization",
+          "matched_aliases": [
+            "Kopin"
+          ]
+        },
         {
           "id": "tech-28c987a385ad85c3",
           "name": "Neural I/o",
@@ -34569,7 +34617,7 @@
         "legacy_unreviewed": 23,
         "pending": 77,
         "closed": 81,
-        "entity_candidates": 52,
+        "entity_candidates": 50,
         "relation_candidates": 66,
         "trend_candidates": 4
       },
@@ -34994,23 +35042,7 @@
         {
           "id": "e-235db6fabbc7e4b729e00de7",
           "state": "pending",
-          "entities": [
-            {
-              "key": "nrg",
-              "mention": "NRG",
-              "verification": "NRG Energy：原文称 NRG 签署 PPA 并将开发运营共址燃气电厂。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "NRG Energy",
-                "type": "organization",
-                "aliases": [
-                  "NRG Energy",
-                  "NRG"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "nrg",
@@ -35026,8 +35058,8 @@
                 "source_locator": "Section: 首段",
                 "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "org-1354084395ae19a4",
               "object_id": "concept-e0370f20ec5cf0cc"
             }
           ],
@@ -35823,23 +35855,7 @@
         {
           "id": "e-6792573a9675bbcabbb97805",
           "state": "pending",
-          "entities": [
-            {
-              "key": "kopin",
-              "mention": "Kopin",
-              "verification": "原文称 Kopin 提供 MicroLED 显示与光学技术并与 Fabric.AI 合作。该实体身份与角色已按原文上下文逐项核对无误。",
-              "candidate": {
-                "name": "Kopin",
-                "type": "organization",
-                "aliases": [
-                  "Kopin",
-                  "Kopin Corporation"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "kopin",
@@ -35855,8 +35871,8 @@
                 "source_locator": "Section: 首段",
                 "predicate_reason": "原文明确主体研发该技术，故用 develops。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 develops。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "org-2646ae0d3c7fab4d",
               "object_id": "tech-28c987a385ad85c3"
             }
           ],
@@ -47500,6 +47516,37 @@
         "candidates": []
       },
       {
+        "kind": "node",
+        "id": "o-microled",
+        "title": "短距 microLED 光互联",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-2646ae0d3c7fab4d",
+          "org-573fac8406a351f6",
+          "org-579231ad5cbe9cd3",
+          "org-credo",
+          "org-hyperlume"
+        ],
+        "first": "2025-09-29",
+        "last": "2026-12-23",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-o-micro",
+          "e-641b369ac302c83f8bdb2d91",
+          "e-2e34535db642df76aaf9111f",
+          "e-6792573a9675bbcabbb97805"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "entity",
         "id": "tech-16e7fcb5f951c374",
         "title": "ML-KEM",
@@ -47560,6 +47607,37 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-microled",
+        "title": "microLED",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-2646ae0d3c7fab4d",
+          "org-573fac8406a351f6",
+          "org-579231ad5cbe9cd3",
+          "org-credo",
+          "org-hyperlume"
+        ],
+        "first": "2025-09-29",
+        "last": "2026-12-23",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-o-micro",
+          "e-641b369ac302c83f8bdb2d91",
+          "e-2e34535db642df76aaf9111f",
+          "e-6792573a9675bbcabbb97805"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "n-fabric",
         "title": "AI 集群网络与互联",
@@ -47588,36 +47666,6 @@
         "candidates": []
       },
       {
-        "kind": "node",
-        "id": "o-microled",
-        "title": "短距 microLED 光互联",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-573fac8406a351f6",
-          "org-579231ad5cbe9cd3",
-          "org-credo",
-          "org-hyperlume"
-        ],
-        "first": "2025-09-29",
-        "last": "2026-12-23",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-o-micro",
-          "e-641b369ac302c83f8bdb2d91",
-          "e-2e34535db642df76aaf9111f",
-          "e-6792573a9675bbcabbb97805"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
         "kind": "entity",
         "id": "tech-96dffd307f7b4bcc",
         "title": "Transport Layer Security",
@@ -47640,36 +47688,6 @@
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-5ccd64236276a6b86dfb6baf",
           "e-8b343e94deb09ffab4bc23eb"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-microled",
-        "title": "microLED",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-573fac8406a351f6",
-          "org-579231ad5cbe9cd3",
-          "org-credo",
-          "org-hyperlume"
-        ],
-        "first": "2025-09-29",
-        "last": "2026-12-23",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-o-micro",
-          "e-641b369ac302c83f8bdb2d91",
-          "e-2e34535db642df76aaf9111f",
-          "e-6792573a9675bbcabbb97805"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -47710,6 +47728,34 @@
       },
       {
         "kind": "node",
+        "id": "ai-grid-workload-orchestration",
+        "title": "电网感知 AI 负载编排与算电协同",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-056e4910c0bd0594",
+          "org-1354084395ae19a4",
+          "org-ce1aa6a4d6926b4a"
+        ],
+        "first": "2026-12-15",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-34317325746f602708d10d78",
+          "e-cb4d733a437856bacd360b5f",
+          "e-235db6fabbc7e4b729e00de7"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "o-sip",
         "title": "硅光与异质集成",
         "signals": 4,
@@ -47733,33 +47779,6 @@
           "e-d843efc125f297447c3db377",
           "e-157741701ab0bf5f9200b144",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "ai-grid-workload-orchestration",
-        "title": "电网感知 AI 负载编排与算电协同",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-056e4910c0bd0594",
-          "org-ce1aa6a4d6926b4a"
-        ],
-        "first": "2026-12-15",
-        "last": "2026-12-30",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-34317325746f602708d10d78",
-          "e-cb4d733a437856bacd360b5f",
-          "e-235db6fabbc7e4b729e00de7"
         ],
         "covered_by": [],
         "state": "待命题化",
