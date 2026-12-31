@@ -190,8 +190,10 @@ def plan(today,base,reports,reg,read_registry,state=None):
         ids=review_delta(p,events,before)
         if ids:units.append(dict(action='review',cadence=c,period_start=p.start.isoformat(),period_end=e.isoformat(),
                                 path=revision_path(p,report_parts(path)[2]+1),previous_report=path,new_evidence_ids=sorted(ids),base_sha=base))
-    # Missing cadence reports first, then oldest closed period. Every cadence is independent.
-    return sorted(units,key=lambda u:(u['action']!='initial',u['period_end'],CADENCES.index(u['cadence'])))
+    # Missing reports first, newest closed period first: the latest week/month feeds the next
+    # round of growth, while an old backlog stays queued (it never vanishes) instead of making
+    # every new report wait behind it. Revisions of published reports come after all gaps.
+    return sorted(units,key=lambda u:(u['action']!='initial',-date.fromisoformat(u['period_end']).toordinal(),CADENCES.index(u['cadence'])))
 
 def validate_unit(unit,today):
     if not isinstance(unit,dict):raise ValueError("exact synthesis planner unit required")
