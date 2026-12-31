@@ -31033,6 +31033,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-3277a95192dcb3ad39731860",
+        "subject": "product-873e891e6a1c1658",
+        "predicate": "uses",
+        "object": "tech-98c013307c4a5345",
+        "evidence_ids": [
+          "e-e98bbc6bcaca0a4fa4a8595b"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "Beam 1.0 采用 DFlash2 草稿模型做投机解码加速单用户生成。",
+        "boundary": "限官方四引擎部署口径。",
+        "verification": "Reflection 官方博客首段明确 Beam 1.0 与 DFlash2 提速，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "product",
+          "object_role": "software",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-e98bbc6bcaca0a4fa4a8595b": "Section: 首段"
+          },
+          "predicate_reason": "Beam 1.0 以 DFlash2 为加速手段，故用 uses，较 develops 更窄。"
+        },
+        "sources": [
+          {
+            "id": "e-e98bbc6bcaca0a4fa4a8595b",
+            "source_url": "https://reflection.ai/blog/beam-inference-efficiency",
+            "event_date": "2026-12-28"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-3515f65772fe550979874936",
         "subject": "project-98840f6a82256c9e",
         "predicate": "implements",
@@ -31594,6 +31625,68 @@
           {
             "id": "e-8d92b7118b3ae223af5f8ab6",
             "source_url": "https://arxiv.org/abs/2612.38957",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-4fd98f508565e7fe21d536c7",
+        "subject": "org-1354084395ae19a4",
+        "predicate": "uses",
+        "object": "concept-e0370f20ec5cf0cc",
+        "evidence_ids": [
+          "e-235db6fabbc7e4b729e00de7"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "NRG 采用 Bring Your Own Power 策略将约 1 GW 新负荷与 1.2 GW 新建发电配对。",
+        "boundary": "限 Donie 首个项目与宣布口径。",
+        "verification": "NRG 官方新闻稿明确 NRG 与 Bring Your Own Power 首个项目，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-235db6fabbc7e4b729e00de7": "Section: 首段"
+          },
+          "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses，较 develops 更准确。"
+        },
+        "sources": [
+          {
+            "id": "e-235db6fabbc7e4b729e00de7",
+            "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-5244d4342755dc3089aa8720",
+        "subject": "org-2646ae0d3c7fab4d",
+        "predicate": "develops",
+        "object": "tech-28c987a385ad85c3",
+        "evidence_ids": [
+          "e-6792573a9675bbcabbb97805"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "Kopin 与 Fabric.AI 合作开发 Neural I/o MicroLED 光互联技术。",
+        "boundary": "性能数字未公布，限宣布口径。",
+        "verification": "GlobeNewswire 原文明确 Kopin 与 Neural I/o 合作开发，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-6792573a9675bbcabbb97805": "Section: 首段"
+          },
+          "predicate_reason": "原文明确主体研发该技术，故用 develops，较 uses 更窄。"
+        },
+        "sources": [
+          {
+            "id": "e-6792573a9675bbcabbb97805",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html",
             "event_date": "2026-12-23"
           }
         ],
@@ -32198,6 +32291,37 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-7a638205586505106184e070",
+        "subject": "project-3fde5c96bc410f62",
+        "predicate": "implements",
+        "object": "concept-0f3727c085f38150",
+        "evidence_ids": [
+          "e-b222d3526ec64ed779892850"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "InvariKV 通过缓存、内核与调度协同实现调度不变性。",
+        "boundary": "限预设槽位数与论文测试。",
+        "verification": "arXiv 原文摘要明确 InvariKV 与调度不变性五条规则，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-b222d3526ec64ed779892850": "Abstract"
+          },
+          "predicate_reason": "InvariKV 是实现该机制的软件系统，故用 implements，较 uses 更窄。"
+        },
+        "sources": [
+          {
+            "id": "e-b222d3526ec64ed779892850",
+            "source_url": "https://arxiv.org/abs/2612.48839",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-7bf36bb8732e24dc093c1138",
@@ -33047,6 +33171,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-c329921a89e78046a88c44f3",
+        "subject": "project-1ad83d97fe6b1142",
+        "predicate": "implements",
+        "object": "concept-2218d836809755a7",
+        "evidence_ids": [
+          "e-3e7143729d056ff82d59ec47"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "GenNova 在昇腾上实现计算与会话状态解耦调度。",
+        "boundary": "限论文实验配置。",
+        "verification": "arXiv 原文摘要明确 GenNova 与 compute-state 解耦机制，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-3e7143729d056ff82d59ec47": "Abstract"
+          },
+          "predicate_reason": "GenNova 是具体实现该机制的软件系统，故用 implements，较 uses 更窄、角色更精确。"
+        },
+        "sources": [
+          {
+            "id": "e-3e7143729d056ff82d59ec47",
+            "source_url": "https://arxiv.org/abs/2612.47964",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-c3a2c068d0d92348ec9c3b9b",
         "subject": "org-nvidia",
         "predicate": "develops",
@@ -33446,6 +33601,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-e742c2ce5091c09f67ad51d0",
+        "subject": "project-c80bd9c790fd1e2b",
+        "predicate": "implements",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-43bdf34ff0831eb9939a2fe1"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "FaP 实现面向 KV Cache 的多基变换编码与自适应 bit 分配。",
+        "boundary": "限论文模型与记账口径。",
+        "verification": "arXiv 原文摘要明确 FaP 与 KV Cache 编码机制，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-43bdf34ff0831eb9939a2fe1": "Abstract"
+          },
+          "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements，较 uses 更窄。"
+        },
+        "sources": [
+          {
+            "id": "e-43bdf34ff0831eb9939a2fe1",
+            "source_url": "https://arxiv.org/abs/2612.49014",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-ed41b7d700634fc481a6f6bb",
         "subject": "project-d7b66951e1205a8e",
         "predicate": "uses",
@@ -33580,6 +33766,68 @@
           "path": "ontology/confirmations/2026-12-23-source-precision.json",
           "agent": "ontology-precision"
         }
+      },
+      {
+        "id": "r-f6833c6ee363be55f6c4e718",
+        "subject": "org-0a2adacf4ed16b69",
+        "predicate": "publishes",
+        "object": "concept-4dab7cc0ba203c4e",
+        "evidence_ids": [
+          "e-682e0dff5289361110fcb557"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "FCC 发布拟议规则更新补充空间覆盖框架与频段清单。",
+        "boundary": "拟议规则未生效。",
+        "verification": "联邦公报原文明确 FCC 与 SCS 提案，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "publication",
+          "source_locator": {
+            "e-682e0dff5289361110fcb557": "Section: SUMMARY"
+          },
+          "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes，较 uses 更窄。"
+        },
+        "sources": [
+          {
+            "id": "e-682e0dff5289361110fcb557",
+            "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+            "event_date": "2026-12-21"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-f8c2f91b0caace6a67899deb",
+        "subject": "project-959343b2f5870cb0",
+        "predicate": "uses",
+        "object": "concept-3414f9adfba67ed5",
+        "evidence_ids": [
+          "e-e87fe329bb27286222f26868"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "ProtoGuard 采用多方会话类型作为协议验证与角色契约派生的形式基础。",
+        "boundary": "限论文框架与基准设置。",
+        "verification": "arXiv 原文摘要明确 ProtoGuard 建立在 MPST 之上，2026-12-31 复核。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e87fe329bb27286222f26868": "Abstract"
+          },
+          "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses，较 implements 更准确表达采用关系。"
+        },
+        "sources": [
+          {
+            "id": "e-e87fe329bb27286222f26868",
+            "source_url": "https://arxiv.org/abs/2612.48936",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
       },
       {
         "id": "r-fd542ceb86aa5e58911ca4d8",
@@ -33926,6 +34174,21 @@
           "r-a831b74955e8c8afb8359504",
           "r-0797f582ce5644e42159368c",
           "r-1a3eb21c495ed107de4f64a7"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-31-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-31",
+        "relation_ids": [
+          "r-c329921a89e78046a88c44f3",
+          "r-f8c2f91b0caace6a67899deb",
+          "r-3277a95192dcb3ad39731860",
+          "r-e742c2ce5091c09f67ad51d0",
+          "r-7a638205586505106184e070",
+          "r-5244d4342755dc3089aa8720",
+          "r-4fd98f508565e7fe21d536c7",
+          "r-f6833c6ee363be55f6c4e718"
         ]
       }
     ],
@@ -34615,10 +34878,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 77,
-        "closed": 81,
+        "pending": 69,
+        "closed": 89,
         "entity_candidates": 50,
-        "relation_candidates": 66,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -35041,28 +35304,9 @@
         },
         {
           "id": "e-235db6fabbc7e4b729e00de7",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "nrg",
-              "predicate": "uses",
-              "object": "byop",
-              "statement": "NRG 采用 Bring Your Own Power 策略将约 1 GW 新负荷与 1.2 GW 新建发电配对。",
-              "boundary": "限 Donie 首个项目与宣布口径。",
-              "verification": "原文明确 NRG 与 Bring Your Own Power 的关系：原文明确首个 BYOP 项目与配对结构。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "technical_mechanism",
-                "mode": "documented_operation",
-                "source_locator": "Section: 首段",
-                "predicate_reason": "NRG 以 BYOP 为交易与建设机制，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
-              },
-              "state": "ready",
-              "subject_id": "org-1354084395ae19a4",
-              "object_id": "concept-e0370f20ec5cf0cc"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -35429,28 +35673,9 @@
         },
         {
           "id": "e-3e7143729d056ff82d59ec47",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "gennova",
-              "predicate": "implements",
-              "object": "csd",
-              "statement": "GenNova 在昇腾上实现计算与会话状态解耦调度。",
-              "boundary": "限论文实验配置。",
-              "verification": "原文明确 GenNova 与 compute-state 的关系：原文摘要明确机制与实现平台。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Section: Abstract",
-                "predicate_reason": "GenNova 是具体实现该机制的软件系统，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
-              },
-              "state": "ready",
-              "subject_id": "project-1ad83d97fe6b1142",
-              "object_id": "concept-2218d836809755a7"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -35510,28 +35735,9 @@
         },
         {
           "id": "e-43bdf34ff0831eb9939a2fe1",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "fap",
-              "predicate": "implements",
-              "object": "kvcache",
-              "statement": "FaP 实现面向 KV Cache 的多基变换编码与自适应 bit 分配。",
-              "boundary": "限论文模型与记账口径。",
-              "verification": "原文明确 FaP 与 KV Cache 的关系：原文摘要明确编码机制。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "information_state",
-                "mode": "experiment",
-                "source_locator": "Section: Abstract",
-                "predicate_reason": "FaP 实现对 KV Cache 状态的编码机制，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
-              },
-              "state": "ready",
-              "subject_id": "project-c80bd9c790fd1e2b",
-              "object_id": "tech-kv-cache"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -35854,55 +36060,17 @@
         },
         {
           "id": "e-6792573a9675bbcabbb97805",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "kopin",
-              "predicate": "develops",
-              "object": "neuralio",
-              "statement": "Kopin 与 Fabric.AI 合作开发 Neural I/o MicroLED 光互联技术。",
-              "boundary": "性能数字未公布，限宣布口径。",
-              "verification": "原文明确 Kopin 与 Neural I/o 的关系：原文明确合作开发与 CES 首展。",
-              "semantics": {
-                "subject_role": "developer",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "Section: 首段",
-                "predicate_reason": "原文明确主体研发该技术，故用 develops。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 develops。"
-              },
-              "state": "ready",
-              "subject_id": "org-2646ae0d3c7fab4d",
-              "object_id": "tech-28c987a385ad85c3"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
         {
           "id": "e-682e0dff5289361110fcb557",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "fcc",
-              "predicate": "publishes",
-              "object": "scs",
-              "statement": "FCC 发布拟议规则更新补充空间覆盖框架与频段清单。",
-              "boundary": "拟议规则未生效。",
-              "verification": "联邦公报原文明确 ACTION 为 Proposed rule。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "technical_mechanism",
-                "mode": "publication",
-                "source_locator": "Section: SUMMARY",
-                "predicate_reason": "FCC 正式发布该框架的拟议规则文本，故用 publishes。"
-              },
-              "state": "ready",
-              "subject_id": "org-0a2adacf4ed16b69",
-              "object_id": "concept-4dab7cc0ba203c4e"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -36875,28 +37043,9 @@
         },
         {
           "id": "e-b222d3526ec64ed779892850",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "invarikv",
-              "predicate": "implements",
-              "object": "schedinv",
-              "statement": "InvariKV 通过缓存、内核与调度协同实现调度不变性。",
-              "boundary": "限预设槽位数与论文测试。",
-              "verification": "原文明确 InvariKV 与 调度不变性 的关系：原文摘要明确五条充分规则与逐位一致结果。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Section: Abstract",
-                "predicate_reason": "InvariKV 是实现该机制的软件系统，故用 implements。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 implements。"
-              },
-              "state": "ready",
-              "subject_id": "project-3fde5c96bc410f62",
-              "object_id": "concept-0f3727c085f38150"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -37598,28 +37747,9 @@
         },
         {
           "id": "e-e87fe329bb27286222f26868",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "protoguard",
-              "predicate": "uses",
-              "object": "mpst",
-              "statement": "ProtoGuard 采用多方会话类型作为协议验证与角色契约派生的形式基础。",
-              "boundary": "限论文框架与基准设置。",
-              "verification": "原文明确 ProtoGuard 与 MPST 的关系：原文摘要明确 Building on MPST。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "experiment",
-                "source_locator": "Section: Abstract",
-                "predicate_reason": "ProtoGuard 以 MPST 为手段实现治理，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-959343b2f5870cb0",
-              "object_id": "concept-3414f9adfba67ed5"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -37668,28 +37798,9 @@
         },
         {
           "id": "e-e98bbc6bcaca0a4fa4a8595b",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "beam",
-              "predicate": "uses",
-              "object": "dflash2",
-              "statement": "Beam 1.0 采用 DFlash2 草稿模型做投机解码加速单用户生成。",
-              "boundary": "限官方四引擎部署口径。",
-              "verification": "原文明确 Beam 1.0 与 DFlash2 的关系：原文首段与摘要明确 DFlash2 提速。",
-              "semantics": {
-                "subject_role": "product",
-                "object_role": "software",
-                "mode": "documented_operation",
-                "source_locator": "Section: 首段",
-                "predicate_reason": "Beam 1.0 以 DFlash2 为加速手段，故用 uses。 该谓词较 uses 等宽泛谓词更窄、角色更精确，故选 uses。"
-              },
-              "state": "ready",
-              "subject_id": "product-873e891e6a1c1658",
-              "object_id": "tech-98c013307c4a5345"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -38040,8 +38151,8 @@
     },
     "health": {
       "verified_evidence": 181,
-      "evidence_with_relations": 77,
-      "entities_with_relations": 149,
+      "evidence_with_relations": 85,
+      "entities_with_relations": 164,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -42936,6 +43047,26 @@
           "replacement_relation_id": "r-6cbacf3a47745611282f984a"
         },
         {
+          "id": "ast-420fb622515427a64c833534b2539837",
+          "relation_id": "r-f6833c6ee363be55f6c4e718",
+          "event_id": "evt-8846b75e82d2e607a59ff641a0a0ccf6",
+          "evidence_id": "e-682e0dff5289361110fcb557",
+          "subject": "org-0a2adacf4ed16b69",
+          "predicate": "publishes",
+          "object": "concept-4dab7cc0ba203c4e",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "publication",
+          "source_locator": "Section: SUMMARY",
+          "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm",
+          "source_event_date": "2026-12-21",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-426955544b5ab7fbb288ec4af33eb92f",
           "relation_id": "r-80e31c15d0add3b34e4dc7ca",
           "event_id": "evt-2b79667a77a8a9c5e62ff3503bafe50d",
@@ -43211,6 +43342,26 @@
           "source_url": "https://aviatrix.ai/newsroom/press-release/aviatrix-cloud-native-security-fabric-10-2/",
           "source_event_date": "2026-12-22",
           "checked_date": "2026-12-29",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-661ed9daa5093937badc3d517c59cf2b",
+          "relation_id": "r-4fd98f508565e7fe21d536c7",
+          "event_id": "evt-c1f7f39c4d7a30592f02c50f3cffa2b7",
+          "evidence_id": "e-235db6fabbc7e4b729e00de7",
+          "subject": "org-1354084395ae19a4",
+          "predicate": "uses",
+          "object": "concept-e0370f20ec5cf0cc",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Section: 首段",
+          "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -43676,6 +43827,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-8e8e45b21c04be4c3584ec8dc4309175",
+          "relation_id": "r-5244d4342755dc3089aa8720",
+          "event_id": "evt-76821a3e8cd00a57f21b85692da199f6",
+          "evidence_id": "e-6792573a9675bbcabbb97805",
+          "subject": "org-2646ae0d3c7fab4d",
+          "predicate": "develops",
+          "object": "tech-28c987a385ad85c3",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Section: 首段",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/23/3426751/0/en/kopin-and-fabric-ai-to-showcase-new-neural-i-o-ultra-high-speed-optical-interconnect-technology-for-data-centers-at-ces-2027.html",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-8ed2f2d1e1fe6b806d502a21cd701cf2",
           "relation_id": "r-1783a5b10361106076c1890d",
           "event_id": "evt-127e75fe1c24747af0b35922edd81918",
@@ -44116,6 +44287,26 @@
           "replacement_relation_id": "r-77ef8c7dd5cc3706940d75a7"
         },
         {
+          "id": "ast-b888120b7b509b0a05b2396ce74a7e21",
+          "relation_id": "r-7a638205586505106184e070",
+          "event_id": "evt-4a0ec05c999947b0dad10df038bb4fca",
+          "evidence_id": "e-b222d3526ec64ed779892850",
+          "subject": "project-3fde5c96bc410f62",
+          "predicate": "implements",
+          "object": "concept-0f3727c085f38150",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.48839",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-bb908d97ee5e7eb4c2501e5ab789bfd5",
           "relation_id": "r-47b1d984a50e10bd0841a738",
           "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
@@ -44331,6 +44522,26 @@
           "source_url": "https://arxiv.org/abs/2612.40521",
           "source_event_date": "2026-12-24",
           "checked_date": "2026-12-25",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-cb10c81cd7f2e875bf4d9dee26795fd7",
+          "relation_id": "r-e742c2ce5091c09f67ad51d0",
+          "event_id": "evt-d468252df386800c367cf63c4df61f58",
+          "evidence_id": "e-43bdf34ff0831eb9939a2fe1",
+          "subject": "project-c80bd9c790fd1e2b",
+          "predicate": "implements",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.49014",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -44576,6 +44787,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-e50c8d10d810f3925ce4bdda43b0d17f",
+          "relation_id": "r-c329921a89e78046a88c44f3",
+          "event_id": "evt-a70426af862ff2beb2e332fff77aba39",
+          "evidence_id": "e-3e7143729d056ff82d59ec47",
+          "subject": "project-1ad83d97fe6b1142",
+          "predicate": "implements",
+          "object": "concept-2218d836809755a7",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.47964",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-ea3618ee7ce168ba227fb5161d479485",
           "relation_id": "r-c296be4241a12c0dc48794a1",
           "event_id": "evt-eb527e8f23afc052a699c26479abc8a0",
@@ -44696,6 +44927,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-f30958c7ee5e1b8b9a2f53ab644eff2a",
+          "relation_id": "r-f8c2f91b0caace6a67899deb",
+          "event_id": "evt-d2d134c49f127dcd0f09febf32857bf2",
+          "evidence_id": "e-e87fe329bb27286222f26868",
+          "subject": "project-959343b2f5870cb0",
+          "predicate": "uses",
+          "object": "concept-3414f9adfba67ed5",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.48936",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-f312a464d3712e1aa9c094db4f52cf8b",
           "relation_id": "r-281f14410e89b76a3b670bdb",
           "event_id": "evt-7802417fd6af353d28811e369ffef700",
@@ -44791,6 +45042,26 @@
           "source_url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
           "source_event_date": "2025-03-18",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-fd7069ccf60f53dc68ad9e032e021ef0",
+          "relation_id": "r-3277a95192dcb3ad39731860",
+          "event_id": "evt-93ded3fdd3363613eab471a53df432ff",
+          "evidence_id": "e-e98bbc6bcaca0a4fa4a8595b",
+          "subject": "product-873e891e6a1c1658",
+          "predicate": "uses",
+          "object": "tech-98c013307c4a5345",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Section: 首段",
+          "source_url": "https://reflection.ai/blog/beam-inference-efficiency",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-31",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -44942,14 +45213,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-055baadb9afc161b40ef553bb42b4477",
-          "kind": "semantic_enrichment",
-          "target_id": "e-235db6fabbc7e4b729e00de7",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-0636efaae8e41a602920be9789780a4f",
           "kind": "semantic_enrichment",
           "target_id": "e-dc29a268c7324ee8939eabde",
@@ -44998,14 +45261,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-1b066782ce6028863d829d2ed9946014",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e87fe329bb27286222f26868",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -45017,14 +45272,6 @@
           "id": "task-213f6bf6560224ae0a88338ba2c38759",
           "kind": "semantic_enrichment",
           "target_id": "e-fcba3834e3508050619769a9",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-27ee1403b7fa9f3900011fe3543f6d02",
-          "kind": "semantic_enrichment",
-          "target_id": "e-6792573a9675bbcabbb97805",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -45214,14 +45461,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-84f51e7e64b924da99819fbf7bdf1d64",
-          "kind": "semantic_enrichment",
-          "target_id": "e-b222d3526ec64ed779892850",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
@@ -45278,14 +45517,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a3bec9f26534c5803056bacfbdcba2d9",
-          "kind": "semantic_enrichment",
-          "target_id": "e-3e7143729d056ff82d59ec47",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-aaed034197845ff8e60c310f6ad97c0b",
           "kind": "semantic_enrichment",
           "target_id": "e-0647524e5e0bb6d4cc3dc817",
@@ -45302,25 +45533,9 @@
           "referenced_ids": []
         },
         {
-          "id": "task-b55f9a8466dfc7c0476c03fef3314d3f",
-          "kind": "semantic_enrichment",
-          "target_id": "e-43bdf34ff0831eb9939a2fe1",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-b87b6cafee6937a8df114497ace8a985",
           "kind": "semantic_enrichment",
           "target_id": "e-f99137abcc898b894d4d0e46",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-be612ccd0115c86847666be36ed24286",
-          "kind": "semantic_enrichment",
-          "target_id": "e-682e0dff5289361110fcb557",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -45401,14 +45616,6 @@
           "id": "task-d9f1fb9074767ce5cdec42366f788a39",
           "kind": "semantic_enrichment",
           "target_id": "e-753f1ee74534d379bb6bdd31",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-e0ae03be41fa2d90c09897a3046578fa",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e98bbc6bcaca0a4fa4a8595b",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -46294,14 +46501,14 @@
       "feedback": [],
       "metrics": {
         "events": 181,
-        "active_assertion_anchors": 114,
+        "active_assertion_anchors": 122,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 104,
-        "tasks": 155,
+        "structured_active_anchors": 112,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "82c2d900a21905e47611f6bd0e6736138ff45416f5bdc5391106aa5aa067d74a"
+      "snapshot": "ee6b3f79a7c8aaec648f2d2fbb6e1b44bd12b179d5a0a9d2a006aa692ac33567"
     }
   },
   "trends": {
