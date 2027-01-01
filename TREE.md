@@ -140,6 +140,7 @@
         - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
           - [Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署](nodes/e-af43e8228c6da80a0b475c0e.md) · 已核实
           - [Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量](nodes/e-88e6d2430e56e5470bc9bb2a.md) · 已核实
+          - [香港理工大学与阿里云等完成全商用设备 C+L 波段空芯光纤现场传输：249 公里单向 77.6 Tb/s、142 公里双向各 77.6 Tb/s](nodes/e-82f3fd35504808ae8be1d23c.md) · 已核实
         - [112 Gb/s PAM4 PON 实验验证无乘法非线性均衡：两种 Kolmogorov-Arnold 网络算法跑通 C 波段链路](nodes/e-e9064eba74468bcc57e123d3.md) · 已核实
         - [Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元](nodes/e-e32808120d4db0d372a5feaa.md) · 已核实
         - [Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构](nodes/e-42ad5697a6e501960ecf7d7a.md) · 已核实
