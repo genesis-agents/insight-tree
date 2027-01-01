@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 314,
+    "canonical_entity_count": 320,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4826,6 +4826,97 @@
           "source_url": "https://www.polyu.edu.hk/media/media-releases/2026/1228_polyu-collaborates-with-alibaba-cloud/"
         }
       ]
+    },
+    {
+      "id": "project-ce6a0a137263161c",
+      "name": "PanAgretti",
+      "type": "project",
+      "aliases": [
+        "PanAgretti"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-e003b9a288f787604407e710",
+          "mention": "PanAgretti",
+          "source_url": "https://arxiv.org/abs/2612.49614"
+        }
+      ]
+    },
+    {
+      "id": "project-69d0028c60d52fea",
+      "name": "Tangra",
+      "type": "project",
+      "aliases": [
+        "Tangra"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-5ece3dca2c07a868cea673db",
+          "mention": "Tangra",
+          "source_url": "https://arxiv.org/abs/2612.50965"
+        }
+      ]
+    },
+    {
+      "id": "project-5e710b1a2b8654bb",
+      "name": "Meta-Infer",
+      "type": "project",
+      "aliases": [
+        "Meta-Infer"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-dc2e85f6943fe0b1bef81082",
+          "mention": "Meta-Infer",
+          "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer"
+        }
+      ]
+    },
+    {
+      "id": "org-31fd131951b51d45",
+      "name": "Panmnesia",
+      "type": "organization",
+      "aliases": [
+        "Panmnesia"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1053391891b0c06b8e1a6b5a",
+          "mention": "Panmnesia",
+          "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/"
+        }
+      ]
+    },
+    {
+      "id": "product-daa5f33589820841",
+      "name": "PCIe 6.4-CXL 3.2 Fusion Switch",
+      "type": "product",
+      "aliases": [
+        "PCIe 6.4-CXL 3.2 Fusion Switch"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1053391891b0c06b8e1a6b5a",
+          "mention": "PCIe 6.4-CXL 3.2 Fusion Switch",
+          "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/"
+        }
+      ]
+    },
+    {
+      "id": "tech-d3cb46298ed6ac39",
+      "name": "optical networking chiplets",
+      "type": "technology",
+      "aliases": [
+        "optical networking chiplets",
+        "光子网络芯粒"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-0affe8e898e5eb3f0360513b",
+          "mention": "光子网络芯粒",
+          "source_url": "https://arxiv.org/abs/2612.45924v1"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -6427,6 +6518,14 @@
       "path": "nodes/e-0affe8e898e5eb3f0360513b.md",
       "resolved_entities": [
         {
+          "id": "tech-d3cb46298ed6ac39",
+          "name": "optical networking chiplets",
+          "type": "technology",
+          "matched_aliases": [
+            "光子网络芯粒"
+          ]
+        },
+        {
           "id": "tech-silicon-photonics",
           "name": "Silicon Photonics",
           "type": "concept",
@@ -6631,6 +6730,22 @@
           "type": "organization",
           "matched_aliases": [
             "AMD"
+          ]
+        },
+        {
+          "id": "org-31fd131951b51d45",
+          "name": "Panmnesia",
+          "type": "organization",
+          "matched_aliases": [
+            "Panmnesia"
+          ]
+        },
+        {
+          "id": "product-daa5f33589820841",
+          "name": "PCIe 6.4-CXL 3.2 Fusion Switch",
+          "type": "product",
+          "matched_aliases": [
+            "PCIe 6.4-CXL 3.2 Fusion Switch"
           ]
         }
       ],
@@ -13139,6 +13254,14 @@
       },
       "path": "nodes/e-5ece3dca2c07a868cea673db.md",
       "resolved_entities": [
+        {
+          "id": "project-69d0028c60d52fea",
+          "name": "Tangra",
+          "type": "project",
+          "matched_aliases": [
+            "Tangra"
+          ]
+        },
         {
           "id": "tech-decode",
           "name": "Decode",
@@ -24321,6 +24444,14 @@
           ]
         },
         {
+          "id": "project-5e710b1a2b8654bb",
+          "name": "Meta-Infer",
+          "type": "project",
+          "matched_aliases": [
+            "Meta-Infer"
+          ]
+        },
+        {
           "id": "project-6c87e5496f592f3c",
           "name": "SGLang",
           "type": "project",
@@ -24425,6 +24556,14 @@
       },
       "path": "nodes/e-e003b9a288f787604407e710.md",
       "resolved_entities": [
+        {
+          "id": "project-ce6a0a137263161c",
+          "name": "PanAgretti",
+          "type": "project",
+          "matched_aliases": [
+            "PanAgretti"
+          ]
+        },
         {
           "id": "tech-decode",
           "name": "Decode",
@@ -36165,9 +36304,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 74,
-        "closed": 94,
-        "entity_candidates": 56,
+        "pending": 69,
+        "closed": 99,
+        "entity_candidates": 50,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -36399,24 +36538,8 @@
         },
         {
           "id": "e-0affe8e898e5eb3f0360513b",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "photonchiplet",
-              "mention": "光子网络芯粒",
-              "verification": "摘要明确称 architecture based on optical networking chiplets，光在其中同时实现通信与计算。",
-              "candidate": {
-                "name": "optical networking chiplets",
-                "type": "technology",
-                "aliases": [
-                  "optical networking chiplets",
-                  "光子网络芯粒"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -36450,37 +36573,8 @@
         },
         {
           "id": "e-1053391891b0c06b8e1a6b5a",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "panmnesia",
-              "mention": "Panmnesia",
-              "verification": "官方稿载明 Panmnesia 为 AI 基础设施链路解决方案开发商，宣布与 AMD 合作探索 CXL 内存扩展。",
-              "candidate": {
-                "name": "Panmnesia",
-                "type": "organization",
-                "aliases": [
-                  "Panmnesia"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "fusionswitch",
-              "mention": "PCIe 6.4-CXL 3.2 Fusion Switch",
-              "verification": "官方稿载明 Fusion Switch 桥接 CPU、内存扩展器与加速器并支持 port-based routing，现为预发布硅片。",
-              "candidate": {
-                "name": "PCIe 6.4-CXL 3.2 Fusion Switch",
-                "type": "product",
-                "aliases": [
-                  "PCIe 6.4-CXL 3.2 Fusion Switch"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -37384,23 +37478,8 @@
         },
         {
           "id": "e-5ece3dca2c07a868cea673db",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "tangra",
-              "mention": "Tangra",
-              "verification": "摘要明确称 We present Tangra, an AFD serving system，为自适应双向激活压缩服务系统。",
-              "candidate": {
-                "name": "Tangra",
-                "type": "project",
-                "aliases": [
-                  "Tangra"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -38982,46 +39061,16 @@
         },
         {
           "id": "e-dc2e85f6943fe0b1bef81082",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "metainfer",
-              "mention": "Meta-Infer",
-              "verification": "仓库 README 明确称 Meta-Infer is an inference engine for long-context workloads on PCIe-connected GPUs。",
-              "candidate": {
-                "name": "Meta-Infer",
-                "type": "project",
-                "aliases": [
-                  "Meta-Infer"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
         },
         {
           "id": "e-e003b9a288f787604407e710",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "panagretti",
-              "mention": "PanAgretti",
-              "verification": "摘要明确称 We propose PanAgretti，为面板级异构计算架构，集成计算与内存于玻璃面板。",
-              "candidate": {
-                "name": "PanAgretti",
-                "type": "project",
-                "aliases": [
-                  "PanAgretti"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -46958,14 +47007,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-3282b335f3769bc5a96d625bb51a57c0",
-          "kind": "semantic_enrichment",
-          "target_id": "e-0affe8e898e5eb3f0360513b",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-33236b545a15c572fc4aabc00d2013ef",
           "kind": "semantic_enrichment",
           "target_id": "e-2701672d804aadf91a348dae",
@@ -46977,14 +47018,6 @@
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-390b252a2da2e6cf7d8e32f1d14df7ce",
-          "kind": "semantic_enrichment",
-          "target_id": "e-dc2e85f6943fe0b1bef81082",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -47049,14 +47082,6 @@
           "id": "task-695d66012c2a662d23df0953fdf58056",
           "kind": "semantic_enrichment",
           "target_id": "e-d7ffd49f5b17128dce3445b5",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-6ce76a11924289a09dc351cd64cb61f0",
-          "kind": "semantic_enrichment",
-          "target_id": "e-1053391891b0c06b8e1a6b5a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -47166,14 +47191,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-9684bb47f0aa5310b142f7ca2111b343",
-          "kind": "semantic_enrichment",
-          "target_id": "e-e003b9a288f787604407e710",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-99526b1f6633ff46e289196864163a42",
           "kind": "semantic_enrichment",
           "target_id": "e-09dca9f505e9507929cb97cd",
@@ -47241,14 +47258,6 @@
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-c197595e3f6c10b9dce4408c56490c84",
-          "kind": "semantic_enrichment",
-          "target_id": "e-5ece3dca2c07a868cea673db",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -48203,11 +48212,11 @@
         "active_assertion_anchors": 125,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 115,
-        "tasks": 152,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "7f72d69376eedbe4f8bd195184617a9118f6eb6ac847b1bdca48a75f0557038e"
+      "snapshot": "ce66f451049e21ef2f47b37b427c3b6d274138cd7ab348722749d98a959d79a5"
     }
   },
   "trends": {
