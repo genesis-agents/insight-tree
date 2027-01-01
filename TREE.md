@@ -10,6 +10,7 @@
         - [CD-Spec 跨块自投机流水线让连续扩散语言模型解码提速 1.50–4.94 倍且不改变原生采样规则](nodes/e-45fcabdece018f7a55138d9f.md) · 已核实
         - [FasterOmni 将 Qwen2.5-Omni 视频推理端到端加速 3.32 倍，峰值显存从 30.05 GiB 降至 24.58 GiB](nodes/e-e34a024b62da502854260ed6.md) · 已核实
         - [FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径](nodes/e-279ee1d8ae8417a8466bf4b9.md) · 已核实
+        - [Meta-Infer 开源长上下文推理引擎：PCIe GPU 上较 SGLang 吞吐提升 1.66–2.79 倍](nodes/e-dc2e85f6943fe0b1bef81082.md) · 已核实
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
         - [PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%](nodes/e-fc8b2fc28c1b22ed593247f1.md) · 已核实
         - [PyTorch 重构 AMD GPU 上 index_select 反向路径：排序分块归约替代原子 scatter-add](nodes/e-a90d9817edae6eaaad1e1eb3.md) · 已核实
@@ -17,6 +18,7 @@
         - [Qwen4-35B-A3B 官方模型卡规格：35B 主模型 3B 激活、原生上下文 1,048,576 token](nodes/e-21547162b31307a3991e1f4c.md) · 已核实
         - [Reflection 发布 Beam 1.0 量化推理方案：FP8 与 NVFP4 使 100 万 Token 上下文所需 B300 从 8 张降至 4 张](nodes/e-e98bbc6bcaca0a4fa4a8595b.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
+        - [Tangra 自适应双向激活压缩加速 MoE 分离式推理：中位 TPOT 最多降 2.2 倍、吞吐升 2.03 倍](nodes/e-5ece3dca2c07a868cea673db.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [ZeroLattice 在单张 32GB RTX 5090 上运行 95.2B 模型：2M 上下文、解码 320–333 token/s](nodes/e-f78c7784cc5d8bcff6ffb950.md) · 已核实
@@ -37,6 +39,7 @@
       - [Intel 公布 GPU D270 推理实测：单卡 160GiB LPDDR5X、350W，Qwen4-35B-A3B 聚合输出超 2,000 token/s](nodes/e-d541cd30592eaed7e483cabd.md) · 已核实
       - [NVIDIA 2027 财年第三财季财报：数据中心营收 107.6B 美元，同比 +110%](nodes/e-d5b9e54d3c9425e663c0f9de.md) · 已核实
       - [NVIDIA 2027 财年第二财季财报：数据中心营收 89.0B 美元，同比 +117%](nodes/e-67257e4a91868503f4bf3e45.md) · 已核实
+      - [Panmnesia 与 AMD 合作探索 CXL 内存扩展：PCIe 6.4-CXL 3.2 Fusion Switch 支撑多机架共享内存池](nodes/e-1053391891b0c06b8e1a6b5a.md) · 已核实
       - [SGLang 1.0.1 发布：在线 NVFP4 量化让稠密模型单卡解码提速 1.8 倍](nodes/e-82cf11057499e945d3a85823.md) · 已核实
       - [vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%](nodes/e-71a08b8dccf8bfe2a3da4ac9.md) · 已核实
     - [算力设施与能源热管理](nodes/ai-facility-energy.md) · 结构
@@ -224,6 +227,7 @@
         - [BFPS 在 256 张昇腾 950DT 上将 Kimi Delta Attention 加速 2.36 倍，1B 混合模型训练吞吐提升 49.7%](nodes/e-76e1f084b8cf28f2552b5e68.md) · 已核实
         - [Cisco 2027 财年第一季度营收 185 亿美元同比增长 24%，将来自超大规模云厂商的 AI 基础设施收入预期上调至 90 亿美元](nodes/e-c2eabddef42b1a401de8bc44.md) · 已核实
         - [Moonshot AI 开源 MoonEP-PPU：将 MoE 专家并行扩展到国产 PPU，每 rank 恰处理 S×K 行](nodes/e-7f2eaa2d09fdca1ee19d15fe.md) · 已核实
+        - [PanAgretti 面板级智能体推理架构：600×600 毫米玻璃面板无交换机全光互连，解码达 NVLink 系统 7.7 倍](nodes/e-e003b9a288f787604407e710.md) · 已核实
       - [KVDN 与推理状态网络](nodes/n-kvdn.md) · 结构
         - [KV 感知路由](nodes/n-kv3.md) · 待核实
           - [NVIDIA US20260220434A1：跨模型中间状态转换](nodes/e-n-layer.md) · 已核实
@@ -260,6 +264,7 @@
           - [RTC Speed Test：北美高校以闭环流量与离线播放时序衡量跨接入网实时通信质量](nodes/e-8d92b7118b3ae223af5f8ab6.md) · 已核实
       - [网络原生智能与设备软件](nodes/n-intel.md) · 结构
         - [嵌入式推理数据总线](nodes/n-bus.md) · 待核实
+          - [光子网络芯粒可编程系统运行超 1 亿参数 Transformer：同一光路兼做通信与计算](nodes/e-0affe8e898e5eb3f0360513b.md) · 已核实
         - [网络数据与流式计算融合](nodes/n-data.md) · 待核实
         - [自治网络与网络智能体](nodes/n-autonomy.md) · 待核实
           - [闭环自治的安全回退边界](nodes/q-n-agent.md) · 待研究
