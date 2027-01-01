@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 19,
+    "requests": 30,
     "cap": 171,
-    "cursor": "lightmatter.co"
+    "cursor": "pjm.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -784,6 +784,35 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "gatech.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ornl.gov": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "lightmatter.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "pjm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1217,5 +1246,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:46:01.244340Z"
+  "updated_at": "2027-01-01T00:47:02.629845Z"
 }

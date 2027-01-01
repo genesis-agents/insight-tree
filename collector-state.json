@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 19,
+    "requests": 30,
     "cap": 171,
-    "cursor": "lightmatter.co"
+    "cursor": "pjm.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -784,6 +784,35 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "gatech.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ornl.gov": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "lightmatter.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "github.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "pjm.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -5505,9 +5534,9 @@
       "route_url": "https://www.gatech.edu/",
       "preferred_url": "https://www.gatech.edu/",
       "route_kind": "page",
-      "digest": "10bb9d9fd59b5df4194f0da69fb976c99604a89eb1464e1467ead3ba9369be4d",
-      "etag": "\"1798048562\"",
-      "modified": "Wed, 23 Dec 2026 17:56:02 GMT",
+      "digest": "fd00442ef2390d2873978b9648d5cb25d9a83fc910c586ae456a008b6a6bf3bc",
+      "etag": "\"1798041022\"",
+      "modified": "Wed, 23 Dec 2026 15:50:22 GMT",
       "seen": [
         "33d064cb1257e047c9a57c72b6eff67958c1889f3c3a039987eeafbefa5b3644",
         "eebb8b573c09353e010f6c808d8b7483842874a1df27ed09f1ec6d2e8aac53bd",
@@ -5534,7 +5563,7 @@
         "f5b8b8aefadbdbb12eb3d26676139ce36924ae01621fc31c7749c0616392b14b",
         "0405fdc352640712a54f35bd6951d55f0f5a6a877266608643a1b680305dfa05"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "gcore.com": {
       "route_url": "https://gcore.com/",
@@ -5687,8 +5716,8 @@
       "route_url": "https://github.com/",
       "preferred_url": "https://github.com/",
       "route_kind": "page",
-      "digest": "c5306f4eef733e97b4ec9104e2f62c9362cc39b14afb54d110bbafba3755977a",
-      "etag": "W/\"718d4293a15a3575c5ea326228343dfe\"",
+      "digest": "5d092d4cdd0687ef66241689ceaeae863b1c6a2efff102ce64997ebe10a31233",
+      "etag": "W/\"f9317053afd34b24611df8f62c185db0\"",
       "modified": null,
       "seen": [
         "f6cf006fbdea0d5a2799a174a09900aa29b890998146ed41c9cb71e922a150c7",
@@ -5816,9 +5845,28 @@
         "ee3131a513e6fb833432a059a18a637cf4db3091ceeb5224fed169813e4a10cc",
         "92e08c29ab9430064973ace044187aa174e65589ff64254d1ff67965f7a95176",
         "24d2ebb24ff35b75f31b1ebea440e9a7ede373c9794c62b2d92a1b95f87d8255",
-        "036f10c675f649661da12741545ee1239451adc30000020c79c65d3653dd3803"
+        "036f10c675f649661da12741545ee1239451adc30000020c79c65d3653dd3803",
+        "a2813c214c2ce2c168e10367a8951edfb6275d0d883fe65324b58905a80747e0",
+        "5bfd5eb4941c563a97dae1c0c237300663c6ce055c1fbd111efa93e1d49c5b4d",
+        "5ad32fb254e99796c40fe10349b230f0ba582aeb008d07bdf19b4eb0cb61f040",
+        "beda605fb8721146f9342202849db4b073476689b97018042c2a454ab8f3f1bc",
+        "c6cbacbb01a25a0c2f5b53248ab36775d72f55fa1071ed04691cc94ec81231f1",
+        "d8eb15317dd4f09f17410ca8b9c38048bab1910574cc966a5929cd23da1569b6",
+        "3aa32745f514d339e8cbe0d1c130f319d2a973e06099e00b5fc5a4f71a6679ec",
+        "403fffd5f164be943e9fc9e5211b74fc1ea4dd6f23f034a27471f8db9bfa7975",
+        "705ead914aaa2dafc6cb0c0c2a32ca3434482341aca80efb228d511472dac820",
+        "db6d1b576308567df421d47908261fe40aeecd1eae5a22d1d23d65130310ce52",
+        "34497e7f06b2858a6d69ab65245f988018413fe1252fdd2b1337e877fc3671c2",
+        "b5f460182954e6533e9047aab710ba6ba8bdb0297a2b515be8bc2cfa86098291",
+        "fd81e3fd09cfd0b8761b459a157eca324168710dd00674260bad19686833ed94",
+        "16e856239bca68b68bc6b1c003ea69693bc7fa591ab8f405e170cc80b9584f5a",
+        "676f349f8b1b1249cf31d8c8d48d9c8c8a47b0f8a9dd72d9ac435f9a419d3e83",
+        "8fb43f191cc62af1f389faa1d339e1f72281644cc669f851282fca312ef704e1",
+        "c750f525fc3dfb26b9af53282fd072c83f97b208a60a7d8e910cff1e7e750a3c",
+        "4cfef98803057911977ded45036d49c3b0cb9324708a9b597437117418ff29f6",
+        "26cd871cf3da67c74487c896ff729cc1ba76352da07438d1f22b9d1bb7bf295b"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "google.com": {
       "route_url": "https://www.google.com/",
@@ -10509,6 +10557,139 @@
     },
     "oracle.com": {
       "last_attempt_day": "2026-12-31"
+    },
+    "ornl.gov": {
+      "last_attempt_day": "2026-12-31"
+    },
+    "lightmatter.com": {
+      "route_url": "https://lightmatter.com/",
+      "preferred_url": "https://lightmatter.com/comments/feed/",
+      "route_kind": "page",
+      "digest": "36462611e1ab335202fccfdb863650b44e42bbfd59b83a2c6c327032711fb0c5",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "ce6861f25441c6a7d633fe88a4cb041d9a10f7a06109283cd9a6d3f7a32cecef",
+        "1bece8a24596271c6bc667863230125d4bd9fefdf40242515b9371b9d705dce8",
+        "87accb3854638715f675bb5be7bf91feebf0d78d5d66e08ff129daef326dfbf1",
+        "7b95652e21bdb8b7bbe99277d41c21e2e8f62b82b39d54d0349dc748f59fcc34",
+        "5709b84a6dad37f14b515d8df5a3bed3dc152f4905824903132cff44ea66b32d",
+        "27a87c6e73ddcaa90e126fc957e9abf3c964554dcebddc739c5d2b983230b0f0",
+        "7a4463e388291d0c37602007319647a10120d68dc22e8ff240d8235972cd258c",
+        "aa8a5a7007da5439eab4f0b120d4a44f313c1af36350af4a00bbc6e78770ea74",
+        "4184a1efb86d82b3ea0d3345f94a2a021b8cbe7deb78787c73413c1abb71c869",
+        "e6fff799cae6c3203e666b5259281cf944d83f0d69867a731179437194075398",
+        "e08e21dc45b45f2cecc0e3a27356fc8d4189bcf4bb29875203d03d3168d3474a",
+        "efeb156e5f836e38550f80472aa21a2b96f115cf17eb8912394b2ff24608ee08",
+        "332be7ea9835aab1393ecca572b2b5ed8a5bfee2f93181b62cddcd63942fc4bd",
+        "600ca5b448af5446a4eb6cba514ca117039833fdddf9016e605b46ee5de11531",
+        "18d3325cbede3801c76cbc43e8527e52e7f1b5c68d2cc96a186be45442b152d6",
+        "da6bc51e51e971fc2be45cfc293d1ebe0be4d7705c7db38793d7573e9724f313",
+        "83ed539c43e196e1c6e7096e7876d29c85f6306e4cb46b9830080403e8373160",
+        "ece0d9fb2550bd7d4a7e875747797e828dfca2191563fe6f1ee264fc008878a9",
+        "ddcee507c198512f0ef480e94e99aecf35ac2d2bc732105498e952de65adbc74",
+        "910befcae2b0e7f7a21694e49da8ca0606d45328efcfb08b16e493fa15f8764a",
+        "863ede59fc570b7011020d5c98d6b832311c0ff62c8b02b1c933520f2cbd839e",
+        "3567b6f4198345b9ed901146bb06b8488bf16ee5f06b5f79645b3e2fea267606",
+        "493519c4962ea65fb14224431eea6e9385174b473c7bff505ab7031964309b18",
+        "695c26daa4195ffe3f602dfeaadcb9d2b3f4714f3f9b3987f0d3f8bd99c56933",
+        "ba47c0541e5f77ebf3b1f107cfdd19b293683ab4cfeaa2631770dea9794280a4",
+        "440d2ab8ed886912561675d6d481c161c38fe8426ca282ddafbdc12b7f3ae3af",
+        "c873f9bf06931039a1f799ff6316a7a761af26c3ab2cf2ead182dc44265e7fe8",
+        "ffd6a9fb894c6c8862bf057c08fd957b5b4b6b3665eeafcdff15a6857f4a710f"
+      ],
+      "last_attempt_day": "2026-12-31"
+    },
+    "pjm.com": {
+      "route_url": "https://www.pjm.com/",
+      "preferred_url": "https://www.pjm.com/",
+      "route_kind": "page",
+      "digest": "ef994e2b6cebb29d366b75c464a4110dffbfbc9db84578b42eb949376e57a28c",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "ff867fd1fa39aaba074b5021e7ec5e47d029151ff1165826f4e39bf481aaad80",
+        "92a38faebd8dfd3d2fac953da741f8292b0b7ca9876a6c38f11e85aed156e125",
+        "791e80335e3c1239dfff3008e6484df6170ca57a88fef15ed108c7d05018e379",
+        "6d4edd23d7d62e6f23b0e63e4005af187fee6fb09fe70b93e98909a15e4e6ac6",
+        "ad3c7c852e2b0a4dadaa9a97b2ad7db57af597f9f198988bf7adb9db359c188d",
+        "668abe9eae62b7f3e1c9f013cadf2ea0758d185ac40f89c527a7cfc2c1df9896",
+        "4d5df65b11851a9cbde1d787e872d6afc2f5c63b41287c9c8d0466bf4207a8bc",
+        "30d41d9387f9bd77cad10b4d0ca5aa553723e2daa84b2058eb90d13ceb99c3c7",
+        "700ad3a68af5a981f20ed5a4c9c87867720573c6708dc4db9b778cfdc1d89fbd",
+        "7b82921487715151f87d96a8d35bb3dbdea13c3da1747908f069153be46edaee",
+        "1a38d46dc36cead0abbf2a3d16b8157ebbbb1405901da4c81edc00a585da4baf",
+        "3f2c4883763841ce043179f9da6efe0b3ec1100a0b6f97d4b389400f7875505a",
+        "022a6ddc62d677afe8e4e4cfc1172a0ce8ceeca27c228cca87e23f8b19ebab07",
+        "4b0c5179fd78244fac9d622fe5b2f2e60ad20f2811353a4a5a5573e24bd59c16",
+        "05b107dd5b55a0f5f4905f17db4827dfefd29ede242b479e8d9d08609bcc4d46",
+        "d4b25374e3532496111b8e06c99a182d8d4a9b9f4bd6928a044e9b26e3f32aa2",
+        "0cc0e4640d2f67f6f69e1f47a3ac5572c808807064b3ae5a344970c50a43bf7e",
+        "51d7dea6419f60f726f3def164d011bd62bb378d2281457105dab54dce7006bb",
+        "4bf4c37fe2fd587cb94ff434ae87a952abab1a666378b4f02256a70ff3a85af6",
+        "7560af35c59bbf9a3882cfd1800801bb9dcc493faf6ff90756404300190b77c1",
+        "b03c71712fccc09729fbc8698f86531718f845b0733a9a4f81a01a09647193da",
+        "16c72ce2d1c8c6e08fc3162d2b6312d564c00794a4abf1221e2d506548172604",
+        "92f757c54cdb9f47665c16c7db8ffc44a6a6e197b682eac323f60355b487fe6b",
+        "2304507feeecc679ac51efbe39081b1574c29c3937ac68a7dd0962afc36956d5",
+        "04b893bd4ee93f6219218fe089dc618e3f3c3aaa2d85fc86f80aeb783bbeee8c",
+        "b8e58d81ba58343b295d0f99e2411923269faf747ca07583b6efc0ed2b7fb4a7",
+        "0350959e33923746ea868e0a2add27960feac55752f1d5dddc31747ccfc334e3",
+        "05b940b692dca6381347804652c433cb3deaa1ccc4ae563dca3ea12f79a2b065",
+        "8d33ac6e55a36b74180632532f8676b6ccd8f7b26f89cee000f31e25f8a62cd3",
+        "8e76dcdd6649c13d2c0fe9c9093c89aebadfaaadd9c5f846d8c43412c33f0ebe",
+        "e724537e1140efd7341aeef77738c03ccc1ebb6fbbf1e1a968322ef3a01f5352",
+        "8e3bde31d1b55b281110b00c09c617580a315e895630677171239d13742285ba",
+        "eba9c5074ccbbb7f8894a09e83a984eda2292392d68f093f49918774d21d8154",
+        "67e62167f255d567e9d5a75424602487692f89dbd40923ca0ea0a71f998a29e8",
+        "5f337e40a9cb75a62a95ccaab073dbac80fd2b6d5f89d2492533bdf8f49b75f9",
+        "9ac24039c1831db230bfe81e92c2abf7171135c17467266db94b7c8641d06b7a",
+        "7951bab9bb8532a1adcaab411235ba62ac40eb0ab3434ab9f671d4326d3b28bb",
+        "378d413689792d1cec3d5f481189fb191b64e71703811040b24e6a22f76e15d8",
+        "dd1698f57b8844161b47db9852c8f1772d299da08f75b006666d9a567cf495c1",
+        "b4736781b2ccafcb9ad7308c9930807cec9fb04fd93925e7efd23e1df86d922d",
+        "88abda0120ef814791bda8eb5b01fc6bd67c7607b44cd0c7bdc235ff89bf500c",
+        "d6fb0e69e5f336843d78f349a4f40d0954699133c6003bde1b9eb64362a385a4",
+        "28b5161f97eb22568fedfa55f2c9b78c081a5296631e47f669cb9590309470de",
+        "b6504c17b146c753f384adce9b18443f220f5d752d6de8024d5a792ce300cd42",
+        "bcafc9a70a25c6e12cd7cbe83ad04e5d22a72e84221a45785ae33e83b5cd9f59",
+        "d20926191691f3750ddabd69f03e51d1c53d504b5576cda586dc87c14b77ce51",
+        "7934daa25236d8c5d6200d794c9236b4a9b9c54ce4729ad2c1a604868682f997",
+        "50cfbf27c3d45b290b2c8ea9c24dbe23924c36c3db7d42e8411170193ae8baad",
+        "7adec4324eeb7e1adf18ac0e6cbf0cc1e8b50eb3d039025c79529219d7c32725",
+        "11f0c1b6977076a5de831e8a8960ceb26b3b574bf145303c2ff0792c3469871f",
+        "3a09157cdaf537309ed483bf718dc998380fbc2b98a20236d4a12931083cb1e0",
+        "1cacdf08c37ad43a6b0d322497a0b85723d22191c241158be820c7d077a7bee4",
+        "08cda3edb9c4e760854331e3c11d07299912689ddf2a6b4c6511516027d043cb",
+        "150bfad738e012a780963b20fe3a4aa416be15764a1c4c85bf7ca1c26c2d58f6",
+        "7aae84b38b7de2b72b4bd6478a2383ee2ebdef45683682cb476a419c12152bf5",
+        "41f9ae1af7cf3df96fb60ba0d77a9896526a6ded2afc8a68448aa4a58b68b738",
+        "cde791eb38f68aae5a41dcb0136e6fc4c21bda7d2cc4b5b0e8b1bed8c1698893",
+        "983395c05ac6147315aeb5b2a210516b5f35dd97cf12182f68ec580bc96de0d2",
+        "296ef67c1b9695ef2922c9f4fd983564a3f6bf0cd5a82c3a33670740cdb2bdbe",
+        "3d4a9ce1a8a338e60ee24576740638ff0c81c3a2861119fd0055b81d909a74e4",
+        "90a847e9d0bc74a6d28b5d987cf6a21a2184602ad587227f5bf9fb13e8d908cb",
+        "3c314cc3adeaeaf97d9e520095c3cafb9de6c49f95ff2538a566d6b90bf4a9b4",
+        "d11d333cbb351e90ac2e6428cd43cfa38e2ace5f227d642479588c4d134fa35b",
+        "237dda18c75f67e428e92e7d72c222a14b6c83cdc1369da7cdcd997519e3d21c",
+        "7d2c838bd6077c469ce31073e76df6aac6555ce750033cccf834ca21b8e420e5",
+        "39880f956547208ec8032cc9861da30cf5e44a43ba70a4ea42671a21be95af7b",
+        "079511129a4f8d18c76063d1bf11967541f532f070c2af52859ec0b8f0272941",
+        "2e71863758bb3575baaa05c60a6e5906057893164c3eb1f84de7394c6dc74ef4",
+        "c38f60dfed751110e19330c684a3b9dba2a1bde4a61bda73c3e8dc2b95802041",
+        "dbe5b39dad83727c1fb4662e721da220974be6859fc0ab17fae24506741d8772",
+        "f5770e9eb880deb104ceb0714c16d15e43fc9367642791452e5fb834a5ba3f69",
+        "0d9f73da8780c77e3ae785d3232b7b8485b2c506ae2990d69ee98d3fc8afd875",
+        "510500e2871229a3ac832c308d1cf0381b6f9bee4ea68739973841d311f5727c",
+        "6cf98d56d9b31eed934023f2bdb8d317f23fc1552386cc714ee1510555f75a2a",
+        "f70462a6a60fb38291c7b78182a42eac7274041de4f387bf50373499f35dee07",
+        "91e6206ecdb435b69ae3d261d93e2ffbf9316b2ec6d6c0a6426d423fd2c4b793",
+        "37465dc953b1ecbd10febb625ba7a72d61e4b7180349919bc3c74b92904e5eec",
+        "993dd69669f9a370408bce7ab9014a327c66efca4aa0ef95b47405b709d2c995",
+        "bb5036e5c4e795099641bfc736d4aaa91f2337a90efac64fbad3c20a37607a91",
+        "588d18f1939448677619daa7bfeb543549bd7a1f4081da76bea4c3c132a64214"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -10669,5 +10850,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:46:01.244340Z"
+  "updated_at": "2027-01-01T00:47:02.629845Z"
 }
