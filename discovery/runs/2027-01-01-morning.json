@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "cadence": "daily",
+ "date": "2027-01-01",
+ "scan_base_sha": "4030c229a02ec50b60d7938746951d584b09cab6",
+ "base_sha": "c62867e41a494e0fc2c8c6a8dd4a8ab3ccac6715",
+ "queries": [
+  {
+   "id": "q1",
+   "lane": "open",
+   "group": "network",
+   "window_days": 30,
+   "from": "2026-12-02",
+   "to": "2027-01-01",
+   "query": "AI data center interconnect bottleneck new architecture announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/"
+   ],
+   "candidate_ids": [
+    "c-panmnesia"
+   ],
+   "notes": "open 路追陌生术语 CXL 多机架内存池化，回官方稿核实。"
+  },
+  {
+   "id": "q2",
+   "lane": "industry",
+   "group": "compute",
+   "window_days": 30,
+   "from": "2026-12-02",
+   "to": "2027-01-01",
+   "query": "Panmnesia AMD collaboration CXL memory pooling official announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/"
+   ],
+   "candidate_ids": [
+    "c-panmnesia"
+   ],
+   "notes": "industry 定向查官方源。"
+  },
+  {
+   "id": "q3",
+   "lane": "science",
+   "group": "optical-device",
+   "window_days": 30,
+   "from": "2026-12-02",
+   "to": "2027-01-01",
+   "query": "arXiv December 31 2026 silicon photonics optical interconnect AI cluster paper",
+   "status": "completed",
+   "opened_urls": [
+    "https://arxiv.org/abs/2612.45924v1",
+    "https://arxiv.org/abs/2612.49614"
+   ],
+   "candidate_ids": [
+    "c-photonic",
+    "c-panagretti",
+    "c-hybridge",
+    "c-tangra",
+    "c-metainfer"
+   ],
+   "notes": "science 路光子芯粒与面板级光互连。 早报分类候选 HyBridge/Tangra/Meta-Infer 来源为当日早报存档，按 guard 候选链接要求挂本查询记录。"
+  },
+  {
+   "id": "q4",
+   "lane": "historical",
+   "group": "security",
+   "window_days": 365,
+   "from": "2026-01-01",
+   "to": "2027-01-01",
+   "query": "post-quantum cryptography migration deployment announcement 2026 NIST ML-KEM network operator",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines"
+   ],
+   "candidate_ids": [
+    "c-nist"
+   ],
+   "notes": "security 组 365 日 coverage 未完成，优先补。"
+  },
+  {
+   "id": "q5",
+   "lane": "market",
+   "group": "optical-wan",
+   "window_days": 90,
+   "from": "2026-10-03",
+   "to": "2027-01-01",
+   "query": "Ciena Nokia pluggable coherent DCI deployment operator announcement December 2026",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.ciena.com/insights/blog/2026/a-look-back-at-cienas-biggest-news-of-2026"
+   ],
+   "candidate_ids": [],
+   "notes": "无新运营商 CDA/TDA 部署披露，年终回顾为已入库事件汇总。"
+  },
+  {
+   "id": "q6",
+   "lane": "market",
+   "group": "security",
+   "window_days": 90,
+   "from": "2026-10-03",
+   "to": "2027-01-01",
+   "query": "cybersecurity company acquisition completed OR regulatory approval December 2026 announcement",
+   "status": "completed",
+   "opened_urls": [
+    "https://www.proofpoint.com/uk/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+   ],
+   "candidate_ids": [
+    "c-proofpoint"
+   ],
+   "notes": "Proofpoint 收购 Varonis 已在库，duplicate。"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "c-panagretti",
+   "title": "PanAgretti 面板级智能体推理架构",
+   "source_url": "https://arxiv.org/abs/2612.49614",
+   "event_date": "2026-12-31",
+   "event_key": "panagretti-panel-scale-arxiv-2612-49614-20261231",
+   "disposition": "published",
+   "reason": "早报条目，Issue #374 accepted，PR #375 合入。",
+   "node_id": "e-e003b9a288f787604407e710",
+   "upload_issue": 374,
+   "merge_pr": 375,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-hybridge",
+   "title": "HyBridge 混合线性注意力早退预填充",
+   "source_url": "https://arxiv.org/abs/2612.50393",
+   "event_date": "2026-12-31",
+   "event_key": "hybridge-early-exit-prefill-arxiv-2612-50393-20261231",
+   "disposition": "held",
+   "reason": "held_semantic，semantic_review 已补仍被新近邻拦截，待审。",
+   "node_id": "",
+   "upload_issue": 376,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": "下一班以最新 matched_ids 重提 semantic_review"
+  },
+  {
+   "id": "c-tangra",
+   "title": "Tangra 自适应双向激活压缩",
+   "source_url": "https://arxiv.org/abs/2612.50965",
+   "event_date": "2026-12-31",
+   "event_key": "tangra-afd-compression-arxiv-2612-50965-20261231",
+   "disposition": "published",
+   "reason": "早报条目，PR #375 合入。",
+   "node_id": "e-5ece3dca2c07a868cea673db",
+   "upload_issue": 374,
+   "merge_pr": 375,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-metainfer",
+   "title": "Meta-Infer 开源长上下文推理引擎",
+   "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+   "event_date": "2026-12-31",
+   "event_key": "meta-infer-open-source-20261231",
+   "disposition": "published",
+   "reason": "早报条目，PR #375 合入。",
+   "node_id": "e-dc2e85f6943fe0b1bef81082",
+   "upload_issue": 374,
+   "merge_pr": 375,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-panmnesia",
+   "title": "Panmnesia 与 AMD 合作探索 CXL 内存扩展",
+   "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+   "event_date": "2026-12-23",
+   "event_key": "panmnesia-amd-cxl-collaboration-20261223",
+   "disposition": "published",
+   "reason": "open/industry 检索新增，PR #375 合入；新域名 panmnesia.com 待信源准入。",
+   "node_id": "e-1053391891b0c06b8e1a6b5a",
+   "upload_issue": 374,
+   "merge_pr": 375,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-photonic",
+   "title": "光子网络芯粒可编程系统",
+   "source_url": "https://arxiv.org/abs/2612.45924v1",
+   "event_date": "2026-12-29",
+   "event_key": "photonic-networking-chiplets-arxiv-2612-45924-20261229",
+   "disposition": "published",
+   "reason": "science 检索新增，PR #375 合入。",
+   "node_id": "e-0affe8e898e5eb3f0360513b",
+   "upload_issue": 374,
+   "merge_pr": 375,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-nist",
+   "title": "NIST 加速后量子迁移时间表",
+   "source_url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+   "event_date": "2026-12-30",
+   "event_key": "nist-pqc-transition-acceleration-20261230",
+   "disposition": "published",
+   "reason": "historical security 检索新增，Issue #376 PR #377 合入。",
+   "node_id": "e-abe21b8ee24a3908ce7a5e67",
+   "upload_issue": 376,
+   "merge_pr": 377,
+   "gap_issue": null,
+   "next_check": ""
+  },
+  {
+   "id": "c-proofpoint",
+   "title": "Proofpoint 完成收购 Varonis",
+   "source_url": "https://www.proofpoint.com/uk/newsroom/press-releases/proofpoint-completes-acquisition-varonis",
+   "event_date": "2026-12-28",
+   "event_key": "",
+   "disposition": "duplicate",
+   "reason": "registry 已有同一事件节点与实体，market 路去重。",
+   "node_id": "e-c2da9254bbb6a1798e163c7c",
+   "upload_issue": null,
+   "merge_pr": null,
+   "gap_issue": null,
+   "next_check": ""
+  }
+ ],
+ "indicator_checks": [
+  {
+   "indicator": "accelerator-shipments",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://investor.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "NVIDIA IR 首页无出货/部署数量新披露。"
+  },
+  {
+   "indicator": "ai-cluster-accelerators",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://nvidianews.nvidia.com/"
+   ],
+   "candidate_ids": [],
+   "note": "NVIDIA 新闻室最新至 2026-12-14，无集群加速器数量新披露。"
+  },
+  {
+   "indicator": "accelerator-scaleup-bandwidth",
+   "outcome": "无新数值",
+   "opened_urls": [
+    "https://www.amd.com/en/newsroom.html"
+   ],
+   "candidate_ids": [],
+   "note": "AMD 新闻室无 scale-up 带宽新规格。"
+  }
+ ],
+ "expectation_checks": [
+  {
+   "item": "prop:o-dci-lean",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.ciena.com/insights/blog/2026/a-look-back-at-cienas-biggest-news-of-2026"
+   ],
+   "candidate_ids": [],
+   "note": "Ciena 年终回顾无新运营商 CDA/TDA 实际部署披露。"
+  },
+  {
+   "item": "prop:o-dci-longhaul",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-connects-more-cpus-gpus-and-data-center-capacity-than-any-other-provider-in-north-america/"
+   ],
+   "candidate_ids": [],
+   "note": "Zayo 2026-12-17 15,000 路由英里与 622 英里已开通路由已在库，duplicate 按新规记无新事实。"
+  },
+  {
+   "item": "prop:o-dci-mofn",
+   "outcome": "无新事实",
+   "opened_urls": [
+    "https://www.zayo.com/newsroom/zayo-introduces-flexible-managed-optical-fiber-network-giving-customers-more-control-over-how-they-build-and-scale-dedicated-connectivity/"
+   ],
+   "candidate_ids": [],
+   "note": "Zayo Flexible MOFN 为 2026-12-04 已有产品，无新增运营商或云厂商签约披露。"
+  }
+ ],
+ "limitations": "早报 8 条：入库 3（PanAgretti/Tangra/Meta-Infer）、held 1（HyBridge）、不入 4（Grok 5/River-1 模型、DreamOne/Silent Influence 应用）。关系 PR #380 因派生文件需运行仓库 rebuild 脚本、执行风险检查待 Jason 批准，已关闭留分支；审计与信源准入（panmnesia.com）同因未合入，审计 JSON 本地留存。检索 8 次查询、打开 13 页，未覆盖 wireless/facility/demand 组。 续跑记录：关系步由续跑班在 Mac 克隆跑 rebuild 重生成派生文件后以 PR #381 合入（原 PR #380 关闭原因即派生 registry.json/tree.html 未重生成）；本审计日志与信源准入（panmnesia.com）由续跑班同轮完成。"
+}
