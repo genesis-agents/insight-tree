@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "issue": 374,
+  "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6",
+  "agent": "star-digest",
+  "accepted_count": 5,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-e003b9a288f787604407e710",
+      "event_key": "panagretti-panel-scale-arxiv-2612-49614-20261231",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-3a71f463617604a5ee042713",
+      "event_key": "hybridge-early-exit-prefill-arxiv-2612-50393-20261231",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-n-kv-llmd-tpu-20261222",
+          "title": "llm-d 在 TPU 上引入三层 KV 缓存",
+          "score": 0.452,
+          "title_similarity": 0.392,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "llm-d-tpu-three-tier-kv-cache-20261222"
+        },
+        {
+          "id": "e-2d74ef904bedc3214d6a55be",
+          "title": "LEND 用目标模型一组注意力头为草稿模型读远端 KV Cache，4K 训练处理 1M Token",
+          "score": 0.397,
+          "title_similarity": 0.295,
+          "shared_entities": [
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "lend-speculative-decoding-1m-20261228"
+        },
+        {
+          "id": "e-e003b9a288f787604407e710",
+          "title": "PanAgretti 面板级智能体推理架构：600×600 毫米玻璃面板无交换机全光互连，解码达 NVLink 系统 7.7 倍",
+          "score": 0.395,
+          "title_similarity": 0.205,
+          "shared_entities": [
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": true,
+          "event_key": "panagretti-panel-scale-arxiv-2612-49614-20261231"
+        },
+        {
+          "id": "e-e40d5f24784852c4c2cc85d4",
+          "title": "SluiceKV 协调分层 KV 缓存 I/O 与 GPU 准入：TTFT 目标达成率升至 94.38%、磁盘读取降 37.4%",
+          "score": 0.37,
+          "title_similarity": 0.257,
+          "shared_entities": [
+            "project-6c87e5496f592f3c",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "sluicekv-kv-cache-io-gpu-admission-20261223"
+        },
+        {
+          "id": "e-9a5685a750a3733ac422f1a5",
+          "title": "Cloudflare 多模态推理 TEPD 分离架构上线生产：p95 首 token 延迟从 10.31 秒降至 4.96 秒",
+          "score": 0.368,
+          "title_similarity": 0.115,
+          "shared_entities": [
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "cloudflare-tepd-disaggregation-production-20261223"
+        },
+        {
+          "id": "e-fcba3834e3508050619769a9",
+          "title": "Rivus 从远端 CPU 内存经 RDMA 提供 KV 缓存：达到本地 GPU 性能的 95.4%–99.7%，首 token 时延最多降低 19.9 倍",
+          "score": 0.359,
+          "title_similarity": 0.264,
+          "shared_entities": [
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "rivus-remote-cpu-kv-cache-rdma-20261224"
+        },
+        {
+          "id": "e-962bd363a12fcfc2238487d9",
+          "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+          "score": 0.357,
+          "title_similarity": 0.149,
+          "shared_entities": [
+            "project-6c87e5496f592f3c",
+            "tech-kv-cache",
+            "tech-prefill"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "atrium-oracle-kv-cache-management-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-5ece3dca2c07a868cea673db",
+      "event_key": "tangra-afd-compression-arxiv-2612-50965-20261231",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-decode"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-dc2e85f6943fe0b1bef81082",
+      "event_key": "meta-infer-open-source-20261231",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-nvidia",
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-1053391891b0c06b8e1a6b5a",
+      "event_key": "panmnesia-amd-cxl-collaboration-20261223",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-240389f4b730bad4"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-0affe8e898e5eb3f0360513b",
+      "event_key": "photonic-networking-chiplets-arxiv-2612-45924-20261229",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "tech-silicon-photonics"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 6,
+      "candidate_id": "e-abe21b8ee24a3908ce7a5e67",
+      "event_key": "nist-pqc-transition-acceleration-20261230",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-1516d443c91f71bd523216dc",
+          "title": "美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移",
+          "score": 0.538,
+          "title_similarity": 0.476,
+          "shared_entities": [
+            "org-4bbefbbb5e93e5ee"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "usg-pqc-followup-joint-statement-20261230"
+        }
+      ],
+      "resolved_entities": [
+        "org-4bbefbbb5e93e5ee",
+        "tech-16e7fcb5f951c374"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    }
+  ]
+}

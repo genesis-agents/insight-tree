@@ -6356,6 +6356,88 @@
       "entity_issues": []
     },
     {
+      "title": "光子网络芯粒可编程系统运行超 1 亿参数 Transformer：同一光路兼做通信与计算",
+      "summary": "论文构建基于光子网络芯粒的可编程系统，集成半导体膜激光阵列、可重构 Mach-Zehnder 干涉仪网格、硅光接收器与容错软件，在光硬件上执行 GPT-2 与 OPT-125M 等超 1 亿参数预训练 Transformer 的注意力动态矩阵积与线性投影，同一光路可在数据传输与计算间切换。",
+      "source_type": "原始论文预印本（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.45924v1",
+      "event_date": "2026-12-29",
+      "event_key": "photonic-networking-chiplets-arxiv-2612-45924-20261229",
+      "checked_date": "2027-01-01",
+      "parent": "n-bus",
+      "source_key": "url:https://arxiv.org/abs/2612.45924v1",
+      "id": "e-0affe8e898e5eb3f0360513b",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "光子计算",
+        "光子网络芯粒",
+        "在网计算",
+        "硅光"
+      ],
+      "related": [],
+      "entities": [
+        "tech-silicon-photonics"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "模型规模",
+          "value": "超 100 million 参数（GPT-2、OPT-125M）",
+          "context": "arXiv 预印本作者自报，2026-12-29"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "photonchiplet",
+            "mention": "光子网络芯粒",
+            "verification": "摘要明确称 architecture based on optical networking chiplets，光在其中同时实现通信与计算。",
+            "candidate": {
+              "name": "optical networking chiplets",
+              "type": "technology",
+              "aliases": [
+                "optical networking chiplets",
+                "光子网络芯粒"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "siliconphotonics",
+            "mention": "硅光",
+            "verification": "标签含硅光，摘要载明系统集成硅光接收器，硅光为接收端器件技术。",
+            "canonical_id": "tech-silicon-photonics"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 374,
+        "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6"
+      },
+      "path": "nodes/e-0affe8e898e5eb3f0360513b.md",
+      "resolved_entities": [
+        {
+          "id": "tech-silicon-photonics",
+          "name": "Silicon Photonics",
+          "type": "concept",
+          "matched_aliases": [
+            "硅光"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "astera-orion-compute-agnostic-rack-20261012",
       "title": "Astera Labs 发布 Orion：计算解耦的模块化机架互联参考架构",
       "parent": "n-scaleup-eth",
@@ -6454,6 +6536,101 @@
           "matched_aliases": [
             "Astera Labs Orion",
             "Orion"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "Panmnesia 与 AMD 合作探索 CXL 内存扩展：PCIe 6.4-CXL 3.2 Fusion Switch 支撑多机架共享内存池",
+      "summary": "Panmnesia 2026-12-23 宣布与 AMD 合作探索基于 CXL 的 AI 数据中心内存扩展，围绕其 PCIe 6.4-CXL 3.2 Fusion Switch 与 AMD EPYC 处理器；该交换芯片以端口路由（PBR）支撑单个大内存池跨多机架被 CPU 共享，现为预发布硅片。",
+      "source_type": "厂商官方新闻稿（Panmnesia）",
+      "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+      "event_date": "2026-12-23",
+      "event_key": "panmnesia-amd-cxl-collaboration-20261223",
+      "checked_date": "2027-01-01",
+      "parent": "ai-compute-memory",
+      "source_key": "url:https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng",
+      "id": "e-1053391891b0c06b8e1a6b5a",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Panmnesia",
+        "AMD",
+        "CXL",
+        "内存池化",
+        "Fusion Switch"
+      ],
+      "related": [],
+      "entities": [
+        "org-240389f4b730bad4"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "产品状态",
+          "value": "pre-release silicon（预发布硅片）",
+          "context": "Panmnesia 官方新闻稿，2026-12-23"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "panmnesia",
+            "mention": "Panmnesia",
+            "verification": "官方稿载明 Panmnesia 为 AI 基础设施链路解决方案开发商，宣布与 AMD 合作探索 CXL 内存扩展。",
+            "candidate": {
+              "name": "Panmnesia",
+              "type": "organization",
+              "aliases": [
+                "Panmnesia"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "amd",
+            "mention": "AMD",
+            "verification": "官方稿载明合作方 AMD 以 EPYC 处理器参与，AMD 数据中心生态副总裁引语确认探索 CXL 内存扩展。",
+            "canonical_id": "org-240389f4b730bad4"
+          },
+          {
+            "key": "fusionswitch",
+            "mention": "PCIe 6.4-CXL 3.2 Fusion Switch",
+            "verification": "官方稿载明 Fusion Switch 桥接 CPU、内存扩展器与加速器并支持 port-based routing，现为预发布硅片。",
+            "candidate": {
+              "name": "PCIe 6.4-CXL 3.2 Fusion Switch",
+              "type": "product",
+              "aliases": [
+                "PCIe 6.4-CXL 3.2 Fusion Switch"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 374,
+        "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6"
+      },
+      "path": "nodes/e-1053391891b0c06b8e1a6b5a.md",
+      "resolved_entities": [
+        {
+          "id": "org-240389f4b730bad4",
+          "name": "AMD",
+          "type": "organization",
+          "matched_aliases": [
+            "AMD"
           ]
         }
       ],
@@ -12887,6 +13064,87 @@
           "matched_aliases": [
             "后量子密码",
             "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "Tangra 自适应双向激活压缩加速 MoE 分离式推理：中位 TPOT 最多降 2.2 倍、吞吐升 2.03 倍",
+      "summary": "Tangra 面向 Attention-FFN 分离（AFD）的 MoE 服务，按方向与服务步长动态选择边界精度：双向编解码器 Riptide 与在线步长分桶速率控制器配合，论文报告中位 TPOT 最多降低 2.2 倍、输出吞吐提高 2.03 倍，生产轨迹质量成本降低 7.8 倍。",
+      "source_type": "原始论文预印本（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.50965",
+      "event_date": "2026-12-31",
+      "event_key": "tangra-afd-compression-arxiv-2612-50965-20261231",
+      "checked_date": "2027-01-01",
+      "parent": "ai-operator-compiler",
+      "source_key": "url:https://arxiv.org/abs/2612.50965",
+      "id": "e-5ece3dca2c07a868cea673db",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Tangra",
+        "MoE 分离式推理",
+        "激活压缩",
+        "TPOT"
+      ],
+      "related": [],
+      "entities": [
+        "tech-decode"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "中位 TPOT",
+          "value": "最多降低 2.2 倍（相对 BF16）",
+          "context": "arXiv 预印本作者自报，固定精度 Riptide，2026-12-31"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "tangra",
+            "mention": "Tangra",
+            "verification": "摘要明确称 We present Tangra, an AFD serving system，为自适应双向激活压缩服务系统。",
+            "candidate": {
+              "name": "Tangra",
+              "type": "project",
+              "aliases": [
+                "Tangra"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "摘要载明纯解码步与混合步的载荷波动，解码为 AFD 服务的步长类型。",
+            "canonical_id": "tech-decode"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 374,
+        "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6"
+      },
+      "path": "nodes/e-5ece3dca2c07a868cea673db.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
           ]
         }
       ],
@@ -23877,6 +24135,233 @@
           "type": "technology",
           "matched_aliases": [
             "卫星直连"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "Meta-Infer 开源长上下文推理引擎：PCIe GPU 上较 SGLang 吞吐提升 1.66–2.79 倍",
+      "summary": "Meta-Infer 于 2026-12-31 开源，面向 PCIe 互联 GPU 的长上下文推理，面向 NVIDIA SM120，结合低比特计算、量化通信与 KV Cache 压缩；仓库自报智能体回放下较 SGLang v1.0.1 吞吐提升 1.66–2.79 倍，GLM-5.3 达 530.6 tok/s、DeepSeek-V4.1-Flash 达 990.3 tok/s。",
+      "source_type": "开源项目仓库（GitHub）",
+      "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+      "event_date": "2026-12-31",
+      "event_key": "meta-infer-open-source-20261231",
+      "checked_date": "2027-01-01",
+      "parent": "ai-operator-compiler",
+      "source_key": "url:https://github.com/Meta-Stone-AI/Meta-Infer",
+      "id": "e-dc2e85f6943fe0b1bef81082",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Meta-Infer",
+        "SGLang",
+        "PCIe",
+        "KV Cache",
+        "长上下文推理",
+        "NVIDIA"
+      ],
+      "related": [],
+      "entities": [
+        "org-nvidia",
+        "project-6c87e5496f592f3c",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "吞吐提升",
+          "value": "1.66–2.79 倍（对 SGLang v1.0.1）",
+          "context": "项目方自报智能体回放基准，PCIe SM120 集群，2026-12-31"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "metainfer",
+            "mention": "Meta-Infer",
+            "verification": "仓库 README 明确称 Meta-Infer is an inference engine for long-context workloads on PCIe-connected GPUs。",
+            "candidate": {
+              "name": "Meta-Infer",
+              "type": "project",
+              "aliases": [
+                "Meta-Infer"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "sglang",
+            "mention": "SGLang",
+            "verification": "README 载明吞吐对比基线为 SGLang v1.0.1，SGLang 为被对比的推理框架。",
+            "canonical_id": "project-6c87e5496f592f3c"
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "README 载明引擎结合 KV cache compression 降低预填充与解码的时延和内存占用。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "nvidia",
+            "mention": "NVIDIA",
+            "verification": "摘要载明引擎面向 NVIDIA SM120 GPU，NVIDIA 为目标硬件厂商。",
+            "canonical_id": "org-nvidia"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 374,
+        "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6"
+      },
+      "path": "nodes/e-dc2e85f6943fe0b1bef81082.md",
+      "resolved_entities": [
+        {
+          "id": "org-nvidia",
+          "name": "NVIDIA",
+          "type": "organization",
+          "matched_aliases": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "id": "project-6c87e5496f592f3c",
+          "name": "SGLang",
+          "type": "project",
+          "matched_aliases": [
+            "SGLang"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
+      "title": "PanAgretti 面板级智能体推理架构：600×600 毫米玻璃面板无交换机全光互连，解码达 NVLink 系统 7.7 倍",
+      "summary": "PanAgretti 将预填充与解码专用节点、内存资源集成到 600×600 毫米玻璃面板，以无交换机全光全互连数据链路与路由感知供电连接，面板级会话恢复与动态重平衡加速 KV Cache 迁移；论文报告解码最高达 NVLink 系统 7.7 倍、晶圆级硅中介层系统 2.3 倍。",
+      "source_type": "原始论文预印本（arXiv）",
+      "source_url": "https://arxiv.org/abs/2612.49614",
+      "event_date": "2026-12-31",
+      "event_key": "panagretti-panel-scale-arxiv-2612-49614-20261231",
+      "checked_date": "2027-01-01",
+      "parent": "n-fabric",
+      "source_key": "url:https://arxiv.org/abs/2612.49614",
+      "id": "e-e003b9a288f787604407e710",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "PanAgretti",
+        "玻璃面板",
+        "全光互连",
+        "KV Cache",
+        "智能体推理"
+      ],
+      "related": [],
+      "entities": [
+        "tech-decode",
+        "tech-kv-cache",
+        "tech-prefill"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "解码加速",
+          "value": "最高 7.7 倍（对 NVLink 系统）",
+          "context": "arXiv 预印本作者自报，2026-12-31"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "panagretti",
+            "mention": "PanAgretti",
+            "verification": "摘要明确称 We propose PanAgretti，为面板级异构计算架构，集成计算与内存于玻璃面板。",
+            "candidate": {
+              "name": "PanAgretti",
+              "type": "project",
+              "aliases": [
+                "PanAgretti"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "摘要载明面板级会话恢复与动态重平衡加速 KV-cache transfers，KV Cache 为被迁移的会话状态。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "decode",
+            "mention": "解码",
+            "verification": "标题与摘要载明解码专用节点与解码加速倍数，解码为被加速的推理阶段。",
+            "canonical_id": "tech-decode"
+          },
+          {
+            "key": "prefill",
+            "mention": "预填充",
+            "verification": "摘要载明预填充与解码专用节点分离，预填充为面板上的专用节点角色。",
+            "canonical_id": "tech-prefill"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 374,
+        "base_sha": "4030c229a02ec50b60d7938746951d584b09cab6"
+      },
+      "path": "nodes/e-e003b9a288f787604407e710.md",
+      "resolved_entities": [
+        {
+          "id": "tech-decode",
+          "name": "Decode",
+          "type": "concept",
+          "matched_aliases": [
+            "解码"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        },
+        {
+          "id": "tech-prefill",
+          "name": "Prefill",
+          "type": "concept",
+          "matched_aliases": [
+            "预填充"
           ]
         }
       ],
@@ -35594,9 +36079,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 74,
         "closed": 93,
-        "entity_candidates": 50,
+        "entity_candidates": 56,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -35827,6 +36312,30 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-0affe8e898e5eb3f0360513b",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "photonchiplet",
+              "mention": "光子网络芯粒",
+              "verification": "摘要明确称 architecture based on optical networking chiplets，光在其中同时实现通信与计算。",
+              "candidate": {
+                "name": "optical networking chiplets",
+                "type": "technology",
+                "aliases": [
+                  "optical networking chiplets",
+                  "光子网络芯粒"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+        },
+        {
           "id": "e-0f1b24afbbae4bd95e5fc1a3",
           "state": "pending",
           "entities": [],
@@ -35852,6 +36361,43 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-1053391891b0c06b8e1a6b5a",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "panmnesia",
+              "mention": "Panmnesia",
+              "verification": "官方稿载明 Panmnesia 为 AI 基础设施链路解决方案开发商，宣布与 AMD 合作探索 CXL 内存扩展。",
+              "candidate": {
+                "name": "Panmnesia",
+                "type": "organization",
+                "aliases": [
+                  "Panmnesia"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "fusionswitch",
+              "mention": "PCIe 6.4-CXL 3.2 Fusion Switch",
+              "verification": "官方稿载明 Fusion Switch 桥接 CPU、内存扩展器与加速器并支持 port-based routing，现为预发布硅片。",
+              "candidate": {
+                "name": "PCIe 6.4-CXL 3.2 Fusion Switch",
+                "type": "product",
+                "aliases": [
+                  "PCIe 6.4-CXL 3.2 Fusion Switch"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
         },
         {
           "id": "e-1173d7fe8c68146d7c3ddcad",
@@ -36749,6 +37295,29 @@
           ],
           "trend_candidates": [],
           "no_relation_reason": ""
+        },
+        {
+          "id": "e-5ece3dca2c07a868cea673db",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "tangra",
+              "mention": "Tangra",
+              "verification": "摘要明确称 We present Tangra, an AFD serving system，为自适应双向激活压缩服务系统。",
+              "candidate": {
+                "name": "Tangra",
+                "type": "project",
+                "aliases": [
+                  "Tangra"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
         },
         {
           "id": "e-6176437a8a88cee9e75d3e05",
@@ -38318,6 +38887,52 @@
           "no_relation_reason": "原文为并购或出售公告，已登记关系类型（研发、发布、采用、依赖、运行平台等）中没有收购/出售谓词，不能以 uses 或 develops 替代，因此不建立方向性关系。"
         },
         {
+          "id": "e-dc2e85f6943fe0b1bef81082",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "metainfer",
+              "mention": "Meta-Infer",
+              "verification": "仓库 README 明确称 Meta-Infer is an inference engine for long-context workloads on PCIe-connected GPUs。",
+              "candidate": {
+                "name": "Meta-Infer",
+                "type": "project",
+                "aliases": [
+                  "Meta-Infer"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+        },
+        {
+          "id": "e-e003b9a288f787604407e710",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "panagretti",
+              "mention": "PanAgretti",
+              "verification": "摘要明确称 We propose PanAgretti，为面板级异构计算架构，集成计算与内存于玻璃面板。",
+              "candidate": {
+                "name": "PanAgretti",
+                "type": "project",
+                "aliases": [
+                  "PanAgretti"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+        },
+        {
           "id": "e-e18fd34e3b49d769b93a2363",
           "state": "pending",
           "entities": [],
@@ -38898,7 +39513,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 185,
+      "verified_evidence": 190,
       "evidence_with_relations": 88,
       "entities_with_relations": 170,
       "trends_with_related_evidence_pending_review": 35,
@@ -40709,6 +41324,34 @@
         "state": "review_existing"
       },
       {
+        "id": "n-bus",
+        "title": "嵌入式推理数据总线",
+        "related_verified_events": 2,
+        "candidate_evidence": [
+          {
+            "id": "e-0affe8e898e5eb3f0360513b",
+            "title": "光子网络芯粒可编程系统运行超 1 亿参数 Transformer：同一光路兼做通信与计算",
+            "source_url": "https://arxiv.org/abs/2612.45924v1",
+            "source_type": "原始论文预印本（arXiv）",
+            "event_date": "2026-12-29",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-fbbb5d399a2eb00eed14edc8",
+            "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
+            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-06-17",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-test",
         "title": "网络仿真与自主实验闭环",
         "related_verified_events": 2,
@@ -40897,24 +41540,6 @@
             "source_url": "https://ai-ran.org/wp-content/uploads/2024/12/AI-RAN_Alliance_Whitepaper.pdf",
             "source_type": "联盟白皮书",
             "event_date": "2024-12",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "n-bus",
-        "title": "嵌入式推理数据总线",
-        "related_verified_events": 1,
-        "candidate_evidence": [
-          {
-            "id": "e-fbbb5d399a2eb00eed14edc8",
-            "title": "Digital Realty 发布 ServiceFabric MCP：数据中心资源与互联控制面向 Agent 开放",
-            "source_url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-launches-servicefabricr-mcp-bringing-ai-native",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-06-17",
             "reasons": [
               "related"
             ]
@@ -41231,6 +41856,18 @@
           "parent": "o-transport"
         },
         {
+          "id": "evt-158842fb58f087b9ff7f49cc0cd4d63f",
+          "event_key": "panmnesia-amd-cxl-collaboration-20261223",
+          "evidence_id": "e-1053391891b0c06b8e1a6b5a",
+          "title": "Panmnesia 与 AMD 合作探索 CXL 内存扩展：PCIe 6.4-CXL 3.2 Fusion Switch 支撑多机架共享内存池",
+          "event_date": "2026-12-23",
+          "date_precision": "day",
+          "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+          "source_type": "厂商官方新闻稿（Panmnesia）",
+          "checked_date": "2027-01-01",
+          "parent": "ai-compute-memory"
+        },
+        {
           "id": "evt-17e4ed0ae9583e0ff909c261056e4074",
           "event_key": "flexcompute-tidy3d-smatrix-autograd-notebook",
           "evidence_id": "e-o-solver",
@@ -41241,6 +41878,18 @@
           "source_type": "官方可复现仿真 notebook",
           "checked_date": "2026-12-22",
           "parent": "o-physics"
+        },
+        {
+          "id": "evt-1803324437085c44700baaaa0f07b73d",
+          "event_key": "meta-infer-open-source-20261231",
+          "evidence_id": "e-dc2e85f6943fe0b1bef81082",
+          "title": "Meta-Infer 开源长上下文推理引擎：PCIe GPU 上较 SGLang 吞吐提升 1.66–2.79 倍",
+          "event_date": "2026-12-31",
+          "date_precision": "day",
+          "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+          "source_type": "开源项目仓库（GitHub）",
+          "checked_date": "2027-01-01",
+          "parent": "ai-operator-compiler"
         },
         {
           "id": "evt-1b30d694c54de60053f3744b4dd75f0f",
@@ -41855,6 +42504,18 @@
           "parent": "n-kvdn"
         },
         {
+          "id": "evt-6d8293d062661bf3eec074399fdf128a",
+          "event_key": "tangra-afd-compression-arxiv-2612-50965-20261231",
+          "evidence_id": "e-5ece3dca2c07a868cea673db",
+          "title": "Tangra 自适应双向激活压缩加速 MoE 分离式推理：中位 TPOT 最多降 2.2 倍、吞吐升 2.03 倍",
+          "event_date": "2026-12-31",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.50965",
+          "source_type": "原始论文预印本（arXiv）",
+          "checked_date": "2027-01-01",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-6e153c307115314fe0ed04404a6cee8f",
           "event_key": "zong-huawei-lampsite-islamabad-airport-5g-indoor-20261224",
           "evidence_id": "e-5a6e57f50f0a04b7f813da1d",
@@ -42189,6 +42850,18 @@
           "source_type": "FCC 局级命令（DA 26-1078）",
           "checked_date": "2026-12-25",
           "parent": "w-spectrum"
+        },
+        {
+          "id": "evt-981400fca8752bee3a103dccb9b720dd",
+          "event_key": "photonic-networking-chiplets-arxiv-2612-45924-20261229",
+          "evidence_id": "e-0affe8e898e5eb3f0360513b",
+          "title": "光子网络芯粒可编程系统运行超 1 亿参数 Transformer：同一光路兼做通信与计算",
+          "event_date": "2026-12-29",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.45924v1",
+          "source_type": "原始论文预印本（arXiv）",
+          "checked_date": "2027-01-01",
+          "parent": "n-bus"
         },
         {
           "id": "evt-98f5864f00d5f24da8a5db195590829b",
@@ -43209,6 +43882,18 @@
           "source_type": "公司财报新闻稿",
           "checked_date": "2026-12-25",
           "parent": "o-cpo-volume"
+        },
+        {
+          "id": "evt-f963ef600cb2d2bc33c917d4ff867f89",
+          "event_key": "panagretti-panel-scale-arxiv-2612-49614-20261231",
+          "evidence_id": "e-e003b9a288f787604407e710",
+          "title": "PanAgretti 面板级智能体推理架构：600×600 毫米玻璃面板无交换机全光互连，解码达 NVLink 系统 7.7 倍",
+          "event_date": "2026-12-31",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.49614",
+          "source_type": "原始论文预印本（arXiv）",
+          "checked_date": "2027-01-01",
+          "parent": "n-fabric"
         },
         {
           "id": "evt-fb25b8172a4ba4697ed0b57355fd27d7",
@@ -46167,6 +46852,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-3282b335f3769bc5a96d625bb51a57c0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-0affe8e898e5eb3f0360513b",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-33236b545a15c572fc4aabc00d2013ef",
           "kind": "semantic_enrichment",
           "target_id": "e-2701672d804aadf91a348dae",
@@ -46178,6 +46871,14 @@
           "id": "task-34bb90ee26581ca23a0fdc09016a622e",
           "kind": "semantic_enrichment",
           "target_id": "e-9a5685a750a3733ac422f1a5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-390b252a2da2e6cf7d8e32f1d14df7ce",
+          "kind": "semantic_enrichment",
+          "target_id": "e-dc2e85f6943fe0b1bef81082",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -46242,6 +46943,14 @@
           "id": "task-695d66012c2a662d23df0953fdf58056",
           "kind": "semantic_enrichment",
           "target_id": "e-d7ffd49f5b17128dce3445b5",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-6ce76a11924289a09dc351cd64cb61f0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-1053391891b0c06b8e1a6b5a",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -46351,6 +47060,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-9684bb47f0aa5310b142f7ca2111b343",
+          "kind": "semantic_enrichment",
+          "target_id": "e-e003b9a288f787604407e710",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-99526b1f6633ff46e289196864163a42",
           "kind": "semantic_enrichment",
           "target_id": "e-09dca9f505e9507929cb97cd",
@@ -46418,6 +47135,14 @@
           "id": "task-c1772cac09399ed4cf673546dfb53c4f",
           "kind": "semantic_enrichment",
           "target_id": "e-d843efc125f297447c3db377",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
+          "id": "task-c197595e3f6c10b9dce4408c56490c84",
+          "kind": "semantic_enrichment",
+          "target_id": "e-5ece3dca2c07a868cea673db",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -47081,6 +47806,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-0affe8e898e5eb3f0360513b",
             "e-fbbb5d399a2eb00eed14edc8"
           ]
         },
@@ -47367,15 +48093,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 185,
+        "events": 190,
         "active_assertion_anchors": 125,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 115,
-        "tasks": 147,
+        "tasks": 152,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "22834b67bf1455eb5ebffde4feab2570b6ab350f91a0039196f6f7283a9bcfc3"
+      "snapshot": "d796629eac34b764bff24d6399e3367782e2f4d7a3d8719ab8afae4fb3475dfa"
     }
   },
   "trends": {
@@ -47978,7 +48704,7 @@
         "kind": "node",
         "id": "ai-operator-compiler",
         "title": "AI 推理算子与编译优化",
-        "signals": 19,
+        "signals": 21,
         "publishers": 5,
         "organizations": [
           "org-240389f4b730bad4",
@@ -47991,7 +48717,7 @@
           0,
           0,
           0,
-          19
+          21
         ],
         "evidence_ids": [
           "e-21547162b31307a3991e1f4c",
@@ -48012,7 +48738,9 @@
           "e-e34a024b62da502854260ed6",
           "e-f78c7784cc5d8bcff6ffb950",
           "e-45fcabdece018f7a55138d9f",
-          "e-867f5644580328d0235f47a8"
+          "e-5ece3dca2c07a868cea673db",
+          "e-867f5644580328d0235f47a8",
+          "e-dc2e85f6943fe0b1bef81082"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -48148,6 +48876,47 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-prefill",
+        "title": "Prefill",
+        "signals": 9,
+        "publishers": 5,
+        "organizations": [
+          "org-0cd06ce83ffbb471",
+          "org-3df3aeffc010ed87",
+          "org-71f532cf0a4272bb",
+          "org-738e22f0acab814c",
+          "org-88a1a75812a05316",
+          "org-9fbf261b62c1d7c0",
+          "org-b3eee86d7071fe27",
+          "org-c47db7d91e32416a",
+          "org-cdfbd50464948366",
+          "org-nvidia"
+        ],
+        "first": "2026-03-12",
+        "last": "2026-12-31",
+        "quarters": [
+          1,
+          0,
+          1,
+          7
+        ],
+        "evidence_ids": [
+          "e-n-dynamo",
+          "e-n-layer",
+          "e-36a73e7707ac3599d2a0e1fc",
+          "e-470ae3b79587f43bb8f101c5",
+          "e-d5e8d0f5f53af1dfb8102226",
+          "e-962bd363a12fcfc2238487d9",
+          "e-9a5685a750a3733ac422f1a5",
+          "e-fcba3834e3508050619769a9",
+          "e-e003b9a288f787604407e710"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "sec-runtime-defense",
         "title": "智能攻击面与运行时主动防护",
@@ -48263,46 +49032,6 @@
         "candidates": []
       },
       {
-        "kind": "entity",
-        "id": "tech-prefill",
-        "title": "Prefill",
-        "signals": 8,
-        "publishers": 5,
-        "organizations": [
-          "org-0cd06ce83ffbb471",
-          "org-3df3aeffc010ed87",
-          "org-71f532cf0a4272bb",
-          "org-738e22f0acab814c",
-          "org-88a1a75812a05316",
-          "org-9fbf261b62c1d7c0",
-          "org-b3eee86d7071fe27",
-          "org-c47db7d91e32416a",
-          "org-cdfbd50464948366",
-          "org-nvidia"
-        ],
-        "first": "2026-03-12",
-        "last": "2026-12-24",
-        "quarters": [
-          1,
-          0,
-          1,
-          6
-        ],
-        "evidence_ids": [
-          "e-n-dynamo",
-          "e-n-layer",
-          "e-36a73e7707ac3599d2a0e1fc",
-          "e-470ae3b79587f43bb8f101c5",
-          "e-d5e8d0f5f53af1dfb8102226",
-          "e-962bd363a12fcfc2238487d9",
-          "e-9a5685a750a3733ac422f1a5",
-          "e-fcba3834e3508050619769a9"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
         "kind": "node",
         "id": "n-kv2",
         "title": "集群内共享与迁移",
@@ -48335,6 +49064,43 @@
           "e-962bd363a12fcfc2238487d9",
           "e-fcba3834e3508050619769a9",
           "e-b873343eed9733be921f40ca"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-silicon-photonics",
+        "title": "Silicon Photonics",
+        "signals": 8,
+        "publishers": 7,
+        "organizations": [
+          "org-3b2cd13bc3dc957e",
+          "org-b9a87b6de6ee1b7f",
+          "org-credo",
+          "org-e972546000b214f3",
+          "org-ef05ef74122c50e1",
+          "org-f00bcb5014fe7fe4",
+          "org-nvidia"
+        ],
+        "first": "2025-03-18",
+        "last": "2026-12-29",
+        "quarters": [
+          0,
+          1,
+          1,
+          5
+        ],
+        "evidence_ids": [
+          "e-o-cpo-nvidia-20250318",
+          "e-71636bdf3605352a4ea33ebc",
+          "e-d843efc125f297447c3db377",
+          "e-362826c558e046ae7a7c5388",
+          "e-157741701ab0bf5f9200b144",
+          "e-e854e30e4ae76d51d9ef653b",
+          "e-d9fd6d8f5ac14dd2851fe5d2",
+          "e-0affe8e898e5eb3f0360513b"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -48442,42 +49208,6 @@
       },
       {
         "kind": "entity",
-        "id": "tech-silicon-photonics",
-        "title": "Silicon Photonics",
-        "signals": 7,
-        "publishers": 7,
-        "organizations": [
-          "org-3b2cd13bc3dc957e",
-          "org-b9a87b6de6ee1b7f",
-          "org-credo",
-          "org-e972546000b214f3",
-          "org-ef05ef74122c50e1",
-          "org-f00bcb5014fe7fe4",
-          "org-nvidia"
-        ],
-        "first": "2025-03-18",
-        "last": "2026-12-26",
-        "quarters": [
-          0,
-          1,
-          1,
-          4
-        ],
-        "evidence_ids": [
-          "e-o-cpo-nvidia-20250318",
-          "e-71636bdf3605352a4ea33ebc",
-          "e-d843efc125f297447c3db377",
-          "e-362826c558e046ae7a7c5388",
-          "e-157741701ab0bf5f9200b144",
-          "e-e854e30e4ae76d51d9ef653b",
-          "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
         "id": "tech-523964194daadaf3",
         "title": "Direct-to-device satellite connectivity",
         "signals": 5,
@@ -48569,6 +49299,35 @@
           "e-3b766ca0beec4ed8ae84bbac",
           "e-1b1f35eb141e39157d9a7a5a",
           "e-6176437a8a88cee9e75d3e05"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "n-fabric",
+        "title": "AI 集群网络与互联",
+        "signals": 5,
+        "publishers": 4,
+        "organizations": [
+          "org-88a1a75812a05316",
+          "org-f745a15153c4dacf"
+        ],
+        "first": "2026-11-12",
+        "last": "2026-12-31",
+        "quarters": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-c2eabddef42b1a401de8bc44",
+          "e-82c1c76b43e420446caa5a47",
+          "e-76e1f084b8cf28f2552b5e68",
+          "e-7f2eaa2d09fdca1ee19d15fe",
+          "e-e003b9a288f787604407e710"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -48784,34 +49543,6 @@
           "e-641b369ac302c83f8bdb2d91",
           "e-2e34535db642df76aaf9111f",
           "e-6792573a9675bbcabbb97805"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
-        "id": "n-fabric",
-        "title": "AI 集群网络与互联",
-        "signals": 4,
-        "publishers": 4,
-        "organizations": [
-          "org-88a1a75812a05316",
-          "org-f745a15153c4dacf"
-        ],
-        "first": "2026-11-12",
-        "last": "2026-12-30",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-c2eabddef42b1a401de8bc44",
-          "e-82c1c76b43e420446caa5a47",
-          "e-76e1f084b8cf28f2552b5e68",
-          "e-7f2eaa2d09fdca1ee19d15fe"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -49220,11 +49951,13 @@
               "e-343aa5d0d7e98e8c64c0837a",
               "e-45fcabdece018f7a55138d9f",
               "e-4f483ac1f20633d8ac54019e",
+              "e-5ece3dca2c07a868cea673db",
               "e-783ae33a25c4813369710336",
               "e-867f5644580328d0235f47a8",
               "e-a90d9817edae6eaaad1e1eb3",
               "e-c4b638a9f3dc90e28b7e6281",
               "e-d90644965dde0f44e3f77d25",
+              "e-dc2e85f6943fe0b1bef81082",
               "e-e34a024b62da502854260ed6",
               "e-e69b0cf5471056e2980f6b7c",
               "e-e98bbc6bcaca0a4fa4a8595b",
@@ -49243,18 +49976,20 @@
           "e-343aa5d0d7e98e8c64c0837a",
           "e-45fcabdece018f7a55138d9f",
           "e-4f483ac1f20633d8ac54019e",
+          "e-5ece3dca2c07a868cea673db",
           "e-783ae33a25c4813369710336",
           "e-867f5644580328d0235f47a8",
           "e-a90d9817edae6eaaad1e1eb3",
           "e-c4b638a9f3dc90e28b7e6281",
           "e-d90644965dde0f44e3f77d25",
+          "e-dc2e85f6943fe0b1bef81082",
           "e-e34a024b62da502854260ed6",
           "e-e69b0cf5471056e2980f6b7c",
           "e-e98bbc6bcaca0a4fa4a8595b",
           "e-f78c7784cc5d8bcff6ffb950",
           "e-fc8b2fc28c1b22ed593247f1"
         ],
-        "fingerprint": "2d173c0d6ca931cdf49e2403280aabfe64276899a4711c593f7b975432f11907"
+        "fingerprint": "ffa62a6ff1cdbf3aed211e7cd997a7ec1e837c075e99a9f1f82053fbf8f918d8"
       },
       {
         "key": "node|sec-pqc",
@@ -49390,6 +50125,7 @@
               "e-962bd363a12fcfc2238487d9",
               "e-9a5685a750a3733ac422f1a5",
               "e-d5e8d0f5f53af1dfb8102226",
+              "e-e003b9a288f787604407e710",
               "e-fcba3834e3508050619769a9",
               "e-n-dynamo",
               "e-n-layer"
@@ -49415,12 +50151,13 @@
           "e-9a5685a750a3733ac422f1a5",
           "e-b873343eed9733be921f40ca",
           "e-d5e8d0f5f53af1dfb8102226",
+          "e-e003b9a288f787604407e710",
           "e-fcba3834e3508050619769a9",
           "e-n-dynamo",
           "e-n-kv-llmd-tpu-20261222",
           "e-n-layer"
         ],
-        "fingerprint": "a178bfd2f1a36e041278539e489c0c54b96a99dd7f0b9e855125ee4fbecd02b0"
+        "fingerprint": "0af6c4174768251d9dc600f89add3ce45504a1a11b45fb8f7b3531964a41429c"
       },
       {
         "key": "node|n-kvdn",
@@ -49464,6 +50201,31 @@
           "e-n-patent"
         ],
         "fingerprint": "1b0c8f533ebdaf544aba5f63e5c85793e6cbe9be3b9eabbcebb1d3d951010b2c"
+      },
+      {
+        "key": "node|n-fabric",
+        "title": "AI 集群网络与互联",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|n-fabric",
+            "evidence_ids": [
+              "e-76e1f084b8cf28f2552b5e68",
+              "e-7f2eaa2d09fdca1ee19d15fe",
+              "e-82c1c76b43e420446caa5a47",
+              "e-c2eabddef42b1a401de8bc44",
+              "e-e003b9a288f787604407e710"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-76e1f084b8cf28f2552b5e68",
+          "e-7f2eaa2d09fdca1ee19d15fe",
+          "e-82c1c76b43e420446caa5a47",
+          "e-c2eabddef42b1a401de8bc44",
+          "e-e003b9a288f787604407e710"
+        ],
+        "fingerprint": "3956e76b583b10e41d90907b73218cfe13d5f3f5c6ac8130f1c680153981a305"
       },
       {
         "key": "node|n-scaleout",
@@ -49514,29 +50276,6 @@
           "e-f99137abcc898b894d4d0e46"
         ],
         "fingerprint": "80c8c3b4967a255fcead7e25f489ef964cf66915608b197f4abcd042e50a89ee"
-      },
-      {
-        "key": "node|n-fabric",
-        "title": "AI 集群网络与互联",
-        "theme": "communication",
-        "members": [
-          {
-            "key": "node|n-fabric",
-            "evidence_ids": [
-              "e-76e1f084b8cf28f2552b5e68",
-              "e-7f2eaa2d09fdca1ee19d15fe",
-              "e-82c1c76b43e420446caa5a47",
-              "e-c2eabddef42b1a401de8bc44"
-            ]
-          }
-        ],
-        "evidence_ids": [
-          "e-76e1f084b8cf28f2552b5e68",
-          "e-7f2eaa2d09fdca1ee19d15fe",
-          "e-82c1c76b43e420446caa5a47",
-          "e-c2eabddef42b1a401de8bc44"
-        ],
-        "fingerprint": "43a06cc0d75bc389ee39fc012234f1b89c0390aa1896494bb460dd0ae29b0a4a"
       },
       {
         "key": "node|o-device",
@@ -49601,6 +50340,7 @@
           {
             "key": "entity|tech-silicon-photonics",
             "evidence_ids": [
+              "e-0affe8e898e5eb3f0360513b",
               "e-157741701ab0bf5f9200b144",
               "e-362826c558e046ae7a7c5388",
               "e-71636bdf3605352a4ea33ebc",
@@ -49621,6 +50361,7 @@
           }
         ],
         "evidence_ids": [
+          "e-0affe8e898e5eb3f0360513b",
           "e-157741701ab0bf5f9200b144",
           "e-362826c558e046ae7a7c5388",
           "e-71636bdf3605352a4ea33ebc",
@@ -49629,7 +50370,7 @@
           "e-e854e30e4ae76d51d9ef653b",
           "e-o-cpo-nvidia-20250318"
         ],
-        "fingerprint": "b39038454917e9797935a2f962c28869468e83e9db15f955461dc69de26ee556"
+        "fingerprint": "7298f1ca9ced5a03d56eefb46c12b6d03e7481ae281886dd3a0bbb457cca08b6"
       },
       {
         "key": "node|w-ai-ran",
@@ -50043,7 +50784,7 @@
       {
         "id": "n-bus",
         "title": "嵌入式推理数据总线",
-        "signals": 0
+        "signals": 1
       },
       {
         "id": "n-data",
