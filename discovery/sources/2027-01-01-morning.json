@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2027-01-01",
+ "base_sha": "2cfe90b3a1d30453ee9a7a9d37b3231e7cf1b678",
+ "limitations": "2027-01-01 早间班新域 panmnesia.com 1 个，续跑班实际打开官方新闻稿核实身份后准入；该域此前不在 radar seeds。准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "panmnesia.com",
+   "group": "compute",
+   "role": "厂商官方新闻稿（CXL 内存池化互连芯片）",
+   "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+   "title": "Panmnesia Collaborates with AMD to Advance CXL-Based AI Data Centers",
+   "verification": "2027-01-01 实际打开 panmnesia.com 官方新闻稿，核对发布主体为 Panmnesia（AI 基础设施链路解决方案开发商，CEO Myoungsoo Jung），技术范围为 PCIe 6.4-CXL 3.2 Fusion Switch 多机架 CXL 内存池化，与 compute 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2027-01-01",
+   "query": "Panmnesia AMD collaboration CXL memory pooling official announcement December 2026",
+   "status": "admitted"
+  }
+ ]
+}
