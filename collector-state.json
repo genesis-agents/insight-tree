@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 0,
+    "requests": 10,
     "cap": 171,
-    "cursor": "keysight.com"
+    "cursor": "ecoc2026.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -725,6 +725,35 @@
       },
       "openai.com": {
         "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "keysight.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "digitalrealty.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "openrouter.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "lightcounting.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
@@ -4358,8 +4387,8 @@
       "route_url": "https://www.digitalrealty.com/",
       "preferred_url": "https://www.digitalrealty.com/",
       "route_kind": "page",
-      "digest": "69a48a4d58e904951e945bc87107193410775ed40f854bacbf0d89b023b82614",
-      "etag": "\"ba0qfxb1zy783f\"",
+      "digest": "18b4b6192bcaccba0fca30cef7712fc741e2211f05cb118004a02eabff355c1f",
+      "etag": "\"fa4sj7xwhn783f\"",
       "modified": null,
       "seen": [
         "fe540ce30163c24047daa19f3f1c7223f6aa66ff4eec3895d72d25e1b5f26968",
@@ -4437,7 +4466,7 @@
         "168664f39f570d8638df7649034f6780de28d6056b534434502a8756e6c37ca7",
         "4be1f48017232eef2ae68571678578619ffa4b6d77a1a1a1b3eda843a364f304"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "dish.com": {
       "route_url": "https://www.dish.com/",
@@ -4609,7 +4638,7 @@
         "139a42e5ce421d14de7eac01d78f5dfca8d6dd59d9be184efdfc5f164710c76f",
         "ff37fab547551f3c329fcc6ea5c781d42c27ae029d72730a65e1fc5378151d71"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "eia.gov": {
       "route_url": "https://www.eia.gov/",
@@ -6959,7 +6988,8 @@
       "last_attempt_day": "2026-12-31"
     },
     "keysight.com": {
-      "preferred_url": "https://www.keysight.com/us/en/home.html"
+      "preferred_url": "https://www.keysight.com/us/en/home.html",
+      "last_attempt_day": "2026-12-31"
     },
     "lambda.ai": {
       "last_attempt_day": "2026-12-31"
@@ -6971,7 +7001,7 @@
       "route_url": "https://www.lightcounting.com/",
       "preferred_url": "https://www.lightcounting.com/",
       "route_kind": "page",
-      "digest": "d94350bcc38e05670c66f5ff20b5ac828f9411492b752e68ac8629ca2b7ba7f9",
+      "digest": "687dd93046a32f70b661d938ca0218e71609e619c48d154b2e41643bc7fe0d44",
       "etag": null,
       "modified": null,
       "seen": [
@@ -7054,8 +7084,12 @@
         "9f456a2effc78d6fb1e56f5874d1e4b355ebc3ddb063034203536c47b61427a7",
         "1ef93a6e83848e7916a91915e9bc645f5bc303690ca22bf2e89d0c993b2eed58",
         "b823c3a460deac0e1d580f0da7d65dfa53b3eb171c2cbc2936bc1b598c07a30e",
-        "8127642d036645bc5e9f371a381d3120333bad4c5ce99c52a2fad1bc6414b050"
-      ]
+        "8127642d036645bc5e9f371a381d3120333bad4c5ce99c52a2fad1bc6414b050",
+        "393ac23e1b844059d0fc127e00066d1bbcb796cf477ae3c5a4aec9af93f35973",
+        "4a4348a0d489bf2ddd10c4c6638aff1fe7113c0640532bca599671cd4696c830",
+        "de2f0e141035c8051bff35d8221c2ff8ae30d4534407541942a903e989bbfd5b"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "lightelligence.ai": {},
     "lightmatter.co": {},
@@ -9265,7 +9299,7 @@
       "route_url": "https://openrouter.ai/",
       "preferred_url": "https://openrouter.ai/",
       "route_kind": "page",
-      "digest": "8088a07cf1e6e3e8221c97d8e816602d6b667a450ffcf1d3a33868c38cec516d",
+      "digest": "ecbdba284aa49eda1ad428d280cd0e619c9432a6e32566711778522ddd91623c",
       "etag": null,
       "modified": null,
       "seen": [
@@ -9317,8 +9351,10 @@
         "9636f4517bdaad8bc7bc0757e850385e2ac6349c0e6c49339214937b70fda114",
         "62e5a2d5fe3e8769f067ec3dd7cc606cdd52eff7c0749f51a4e16f1d8c60bd42",
         "375552cca79233023927bc9e210c5d73ae14bea0d44340d71656ce0bba15939a",
-        "3724882da5df337d5ea09ea47a826e2582e6d4ae12c3281bc1de1b4f836a5ef5"
-      ]
+        "3724882da5df337d5ea09ea47a826e2582e6d4ae12c3281bc1de1b4f836a5ef5",
+        "24f69828e44117caba966fb960632f0d640ff279a9070f4ab1ac92eef093e815"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "openvswitch.org": {},
     "openxla.org": {
@@ -10598,5 +10634,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:44:23.707691Z"
+  "updated_at": "2027-01-01T00:45:14.180674Z"
 }

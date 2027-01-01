@@ -3,6 +3,74 @@
   "date": "2026-12-31",
   "slot": "16:00",
   "role": "source-collector",
-  "candidates": [],
-  "attempts": []
+  "candidates": [
+    {
+      "url": "https://openrouter.ai/upstage/solar-mini-4-5",
+      "title": "Solar Mini 4.5 upstage/solar-mini-4-5 Tokens this week 6.8T Change from last week +34%",
+      "published_hint": "",
+      "domain": "openrouter.ai",
+      "key": "24f69828e44117caba966fb960632f0d640ff279a9070f4ab1ac92eef093e815",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.lightcounting.com/report/december-2026-optical-sensors-368",
+      "title": "December 2026 Optical Sensors",
+      "published_hint": "",
+      "domain": "lightcounting.com",
+      "key": "393ac23e1b844059d0fc127e00066d1bbcb796cf477ae3c5a4aec9af93f35973",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.lightcounting.com/add-to-cart/368",
+      "title": "ADD",
+      "published_hint": "",
+      "domain": "lightcounting.com",
+      "key": "4a4348a0d489bf2ddd10c4c6638aff1fe7113c0640532bca599671cd4696c830",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.lightcounting.com/add-to-cart/447",
+      "title": "ADD",
+      "published_hint": "",
+      "domain": "lightcounting.com",
+      "key": "de2f0e141035c8051bff35d8221c2ff8ae30d4534407541942a903e989bbfd5b",
+      "disposition": "unreviewed"
+    }
+  ],
+  "attempts": [
+    {
+      "domain": "keysight.com",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "digitalrealty.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "openrouter.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "lightcounting.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ecoc2026.org",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    }
+  ]
 }
