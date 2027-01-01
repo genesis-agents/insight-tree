@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "issue": 364,
+  "base_sha": "f6a964faa6588b48ca34586b01ec0de5d8b9a353",
+  "agent": "entity-review",
+  "accepted_count": 7,
+  "results": [
+    {
+      "record": 0,
+      "name": "llama.cpp",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-052ed538af1ee603",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 1,
+      "name": "ggml",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-20dacd925aeceadc",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "CD-Spec",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-dc23ebec65925342",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Continuous Diffusion Language Models",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-20eb05053a455715",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Android",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "product-f60ed56a9c827589",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "X25519MLKEM768",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "concept-8047f9b1ae63bc2f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Conscrypt",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-492fb3d79436037c",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "entity-review",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "llama.cpp",
+        "type": "project",
+        "aliases": [
+          "llama.cpp"
+        ],
+        "supports": [
+          {
+            "node_id": "e-867f5644580328d0235f47a8",
+            "mention": "llama.cpp",
+            "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "2026-12-31 打开 GitHub Release 原文，llama.cpp v1.3.0 发布说明明确其磁盘级 MoE 缓存与服务模式，身份为开源本地推理项目。",
+        "distinct_from": {}
+      },
+      {
+        "name": "ggml",
+        "type": "project",
+        "aliases": [
+          "ggml"
+        ],
+        "supports": [
+          {
+            "node_id": "e-867f5644580328d0235f47a8",
+            "mention": "ggml",
+            "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "同一发布说明称 ggml 更新至 v1.4.0 并列出后端变化，ggml 为 llama.cpp 依赖的张量计算库项目。",
+        "distinct_from": {}
+      },
+      {
+        "name": "CD-Spec",
+        "type": "project",
+        "aliases": [
+          "CD-Spec"
+        ],
+        "supports": [
+          {
+            "node_id": "e-45fcabdece018f7a55138d9f",
+            "mention": "CD-Spec",
+            "source_url": "https://arxiv.org/abs/2612.49068"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "2026-12-31 打开 arXiv 原文，CD-Spec 为跨块自投机轨迹流水线方法，提速 1.50–4.94 倍。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Continuous Diffusion Language Models",
+        "type": "concept",
+        "aliases": [
+          "CDLM",
+          "连续扩散语言模型"
+        ],
+        "supports": [
+          {
+            "node_id": "e-45fcabdece018f7a55138d9f",
+            "mention": "连续扩散语言模型",
+            "source_url": "https://arxiv.org/abs/2612.49068"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "arXiv 摘要首句定义连续扩散与流语言模型（CDLM）经迭代双向精修生成，为模型概念而非具体产品。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Android",
+        "type": "product",
+        "aliases": [
+          "Android"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cba27177366aa86fae2a0368",
+            "mention": "Android",
+            "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "2026-12-31 打开 Android Developers Blog 原文，受支持 Android 12+ 设备为后量子网络栈推送对象，Android 为移动操作系统产品。",
+        "distinct_from": {}
+      },
+      {
+        "name": "X25519MLKEM768",
+        "type": "concept",
+        "aliases": [
+          "X25519MLKEM768"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cba27177366aa86fae2a0368",
+            "mention": "X25519MLKEM768",
+            "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "原文首段称 X25519MLKEM768 为混合后量子密钥交换机制，将成为 TLS 1.3 首选。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Conscrypt",
+        "type": "project",
+        "aliases": [
+          "Conscrypt"
+        ],
+        "supports": [
+          {
+            "node_id": "e-cba27177366aa86fae2a0368",
+            "mention": "Conscrypt",
+            "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+          }
+        ],
+        "checked_date": "2026-12-31",
+        "verification": "原文明确 Conscrypt 默认密钥交换顺序 2027 年 1 月变更，Conscrypt 为 Android TLS 安全提供者项目。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}

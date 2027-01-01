@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 306,
+    "canonical_entity_count": 313,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4700,6 +4700,113 @@
           "node_id": "e-235db6fabbc7e4b729e00de7",
           "mention": "NRG",
           "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+        }
+      ]
+    },
+    {
+      "id": "project-052ed538af1ee603",
+      "name": "llama.cpp",
+      "type": "project",
+      "aliases": [
+        "llama.cpp"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-867f5644580328d0235f47a8",
+          "mention": "llama.cpp",
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
+      "id": "project-20dacd925aeceadc",
+      "name": "ggml",
+      "type": "project",
+      "aliases": [
+        "ggml"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-867f5644580328d0235f47a8",
+          "mention": "ggml",
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
+      "id": "project-dc23ebec65925342",
+      "name": "CD-Spec",
+      "type": "project",
+      "aliases": [
+        "CD-Spec"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-45fcabdece018f7a55138d9f",
+          "mention": "CD-Spec",
+          "source_url": "https://arxiv.org/abs/2612.49068"
+        }
+      ]
+    },
+    {
+      "id": "concept-20eb05053a455715",
+      "name": "Continuous Diffusion Language Models",
+      "type": "concept",
+      "aliases": [
+        "Continuous Diffusion Language Models",
+        "CDLM",
+        "连续扩散语言模型"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-45fcabdece018f7a55138d9f",
+          "mention": "连续扩散语言模型",
+          "source_url": "https://arxiv.org/abs/2612.49068"
+        }
+      ]
+    },
+    {
+      "id": "product-f60ed56a9c827589",
+      "name": "Android",
+      "type": "product",
+      "aliases": [
+        "Android"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "Android",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
+    },
+    {
+      "id": "concept-8047f9b1ae63bc2f",
+      "name": "X25519MLKEM768",
+      "type": "concept",
+      "aliases": [
+        "X25519MLKEM768"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "X25519MLKEM768",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
+    },
+    {
+      "id": "project-492fb3d79436037c",
+      "name": "Conscrypt",
+      "type": "project",
+      "aliases": [
+        "Conscrypt"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "Conscrypt",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
         }
       ]
     }
@@ -10721,6 +10828,22 @@
       "path": "nodes/e-45fcabdece018f7a55138d9f.md",
       "resolved_entities": [
         {
+          "id": "concept-20eb05053a455715",
+          "name": "Continuous Diffusion Language Models",
+          "type": "concept",
+          "matched_aliases": [
+            "连续扩散语言模型"
+          ]
+        },
+        {
+          "id": "project-dc23ebec65925342",
+          "name": "CD-Spec",
+          "type": "project",
+          "matched_aliases": [
+            "CD-Spec"
+          ]
+        },
+        {
           "id": "tech-decode",
           "name": "Decode",
           "type": "concept",
@@ -15477,7 +15600,24 @@
         "base_sha": "0ca1cb5d6160dda114229b8581637a3bf3073bce"
       },
       "path": "nodes/e-867f5644580328d0235f47a8.md",
-      "resolved_entities": [],
+      "resolved_entities": [
+        {
+          "id": "project-052ed538af1ee603",
+          "name": "llama.cpp",
+          "type": "project",
+          "matched_aliases": [
+            "llama.cpp"
+          ]
+        },
+        {
+          "id": "project-20dacd925aeceadc",
+          "name": "ggml",
+          "type": "project",
+          "matched_aliases": [
+            "ggml"
+          ]
+        }
+      ],
       "entity_issues": []
     },
     {
@@ -15850,6 +15990,14 @@
       },
       "path": "nodes/e-8b343e94deb09ffab4bc23eb.md",
       "resolved_entities": [
+        {
+          "id": "concept-8047f9b1ae63bc2f",
+          "name": "X25519MLKEM768",
+          "type": "concept",
+          "matched_aliases": [
+            "X25519MLKEM768"
+          ]
+        },
         {
           "id": "standard-ba13f10ffb4c9980",
           "name": "FIPS 204",
@@ -21441,11 +21589,35 @@
       "path": "nodes/e-cba27177366aa86fae2a0368.md",
       "resolved_entities": [
         {
+          "id": "concept-8047f9b1ae63bc2f",
+          "name": "X25519MLKEM768",
+          "type": "concept",
+          "matched_aliases": [
+            "X25519MLKEM768"
+          ]
+        },
+        {
           "id": "org-google",
           "name": "Google",
           "type": "organization",
           "matched_aliases": [
             "Google"
+          ]
+        },
+        {
+          "id": "product-f60ed56a9c827589",
+          "name": "Android",
+          "type": "product",
+          "matched_aliases": [
+            "Android"
+          ]
+        },
+        {
+          "id": "project-492fb3d79436037c",
+          "name": "Conscrypt",
+          "type": "project",
+          "matched_aliases": [
+            "Conscrypt"
           ]
         }
       ],
@@ -35159,9 +35331,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 72,
-        "closed": 89,
-        "entity_candidates": 57,
+        "pending": 69,
+        "closed": 92,
+        "entity_candidates": 50,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -36063,38 +36235,8 @@
         },
         {
           "id": "e-45fcabdece018f7a55138d9f",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "cdspec",
-              "mention": "CD-Spec",
-              "verification": "原文标题与摘要明确称 CD-Spec 为免训练、算法无损的跨块自投机轨迹流水线，用于连续扩散语言模型解码。",
-              "candidate": {
-                "name": "CD-Spec",
-                "type": "project",
-                "aliases": [
-                  "CD-Spec"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cdlm",
-              "mention": "连续扩散语言模型",
-              "verification": "原文摘要首句定义连续扩散与流语言模型（CDLM）经迭代双向精修生成，并指出块间等待限制解码速度。",
-              "candidate": {
-                "name": "Continuous Diffusion Language Models",
-                "type": "concept",
-                "aliases": [
-                  "CDLM",
-                  "连续扩散语言模型"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -36729,37 +36871,8 @@
         },
         {
           "id": "e-867f5644580328d0235f47a8",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "llamacpp",
-              "mention": "llama.cpp",
-              "verification": "发布说明 Overview 明确称 llama.cpp v1.3.0 扩展 MoE 缓存至磁盘级主机层，并加入稀疏 KV 卸载与持久化提示缓存。",
-              "candidate": {
-                "name": "llama.cpp",
-                "type": "project",
-                "aliases": [
-                  "llama.cpp"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "ggml",
-              "mention": "ggml",
-              "verification": "发布说明 Overview 与 ggml changes 节明确称 ggml 更新至 v1.4.0，并列出后端与数值更新。",
-              "candidate": {
-                "name": "ggml",
-                "type": "project",
-                "aliases": [
-                  "ggml"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -37663,51 +37776,8 @@
         },
         {
           "id": "e-cba27177366aa86fae2a0368",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "android",
-              "mention": "Android",
-              "verification": "原文称受支持的 Android 12 及以上设备将自动获得防护，无需用户更改设置，覆盖默认网络栈应用。",
-              "candidate": {
-                "name": "Android",
-                "type": "product",
-                "aliases": [
-                  "Android"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "x25519mlkem768",
-              "mention": "X25519MLKEM768",
-              "verification": "原文首段称 X25519MLKEM768 为混合后量子密钥交换，将在 2027 年 1 月成为 TLS 1.3 首选机制。",
-              "candidate": {
-                "name": "X25519MLKEM768",
-                "type": "concept",
-                "aliases": [
-                  "X25519MLKEM768"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "conscrypt",
-              "mention": "Conscrypt",
-              "verification": "原文明确 Conscrypt 默认密钥交换顺序计划于 2027 年 1 月变更为 X25519MLKEM768、P-384、X25519、P-256。",
-              "candidate": {
-                "name": "Conscrypt",
-                "type": "project",
-                "aliases": [
-                  "Conscrypt"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -38500,7 +38570,6 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
-        "e-867f5644580328d0235f47a8",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
@@ -45841,14 +45910,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-6fff91efe708f9eaaaf8cd5ab55038d5",
-          "kind": "semantic_enrichment",
-          "target_id": "e-cba27177366aa86fae2a0368",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-73fc3c23f258a3fdc93cd4b4acce95e7",
           "kind": "semantic_enrichment",
           "target_id": "e-071a7ad4a0538da550b9400c",
@@ -45908,14 +45969,6 @@
           "id": "task-8266137fac347d9a4090576593f46fc6",
           "kind": "semantic_enrichment",
           "target_id": "e-dbaf909ea5fcbad7450a9d72",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-8bec0fb88976215e8ac4b362d6852f49",
-          "kind": "semantic_enrichment",
-          "target_id": "e-867f5644580328d0235f47a8",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -46100,14 +46153,6 @@
           "id": "task-e422998fb7dc4fc1107c16c764a44f69",
           "kind": "semantic_enrichment",
           "target_id": "e-295b63f4e4db8e3dbd464b19",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-e4b4d3ec9b61cf799b2914482d24e222",
-          "kind": "semantic_enrichment",
-          "target_id": "e-45fcabdece018f7a55138d9f",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -46972,11 +47017,11 @@
         "active_assertion_anchors": 122,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 112,
-        "tasks": 150,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "7e07fc16e2c02fe535c70dcdd949744ad1fbd5c8473df60a02703652395b4b89"
+      "snapshot": "29ba26d468a1ec6026e51777bfc9f1493c8ef56abff1bcb50f39c7fdc67c51f3"
     }
   },
   "trends": {
