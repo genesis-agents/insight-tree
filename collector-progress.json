@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 111,
+    "requests": 121,
     "cap": 171,
-    "cursor": "ntia.gov"
+    "cursor": "synopsys.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -1043,6 +1043,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "nrc.canada.ca": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "switch.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "o-ran.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nsf.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "synopsys.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
       }
     },
     "slots": [
@@ -1476,5 +1504,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:54:15.240361Z"
+  "updated_at": "2027-01-01T00:55:07.093202Z"
 }

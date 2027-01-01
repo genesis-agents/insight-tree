@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 111,
+    "requests": 121,
     "cap": 171,
-    "cursor": "ntia.gov"
+    "cursor": "synopsys.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -1043,6 +1043,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "nrc.canada.ca": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 2
+      },
+      "switch.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "o-ran.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nsf.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "synopsys.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
       }
     },
     "slots": [
@@ -9174,7 +9202,7 @@
       "last_attempt_day": "2026-12-31"
     },
     "nrc.canada.ca": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "nrel.gov": {
       "last_attempt_day": "2026-12-31"
@@ -9183,9 +9211,9 @@
       "route_url": "https://www.nsf.gov/",
       "preferred_url": "https://www.nsf.gov/",
       "route_kind": "page",
-      "digest": "8439547105a17f4fabd7bda0deb3a74692b1ce28511c46203aedc531c0d3fa8c",
-      "etag": "\"1798667405\"",
-      "modified": "Wed, 30 Dec 2026 21:50:05 GMT",
+      "digest": "ce2d72fb1ed3c2e6ead45447de8b4d4a832b633d58ce6e9c8391bd58260b58c6",
+      "etag": "\"1798751407\"",
+      "modified": "Thu, 31 Dec 2026 21:10:07 GMT",
       "seen": [
         "da45cb08ed4b2f14125a0b843ec250ec90b1c4f52e8ba6a13e18b84ba4250b25",
         "1e80c4a23bad6327d612858c9d572bb5471eaae4c04fac176fdb249471e24c39",
@@ -9268,7 +9296,7 @@
         "66d1d5f3b371913b4dd017f5893581c5aab8e1d98030f320cf2553bc37278b12",
         "c4b2b16ef34eabd66cd2d2f490198058d5f9ffb17a38df2dae335cc7fa159021"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ntia.gov": {
       "route_url": "https://www.ntia.gov/",
@@ -9431,9 +9459,9 @@
       "route_url": "https://www.o-ran.org/",
       "preferred_url": "https://www.o-ran.org/",
       "route_kind": "page",
-      "digest": "919037de3eb4cc27ac3b3aaed92201cabde564e0d1b1694ffc79d87f95e99948",
+      "digest": "8c4bd9359534101526603571210ead5db68be3e3e35b37ea45ffceef3fb8556b",
       "etag": null,
-      "modified": "Wed, 23 Dec 2026 14:36:14 GMT",
+      "modified": "Wed, 30 Dec 2026 17:01:26 GMT",
       "seen": [
         "fa549c52c3c2fb7b92b1b32fb3bb0c3f2d07ef4219efd4bf2d351f9e874f75b4",
         "f878c0cb40fc52045bc04c565e9020eafee2d5b9dea98834ccb23be047e67392",
@@ -9465,7 +9493,8 @@
         "5a12de70f7ed0fda42d6b45c49529a5d64e6ea413b45583d8bc495e2126fcb7c",
         "8c068c7375d57652164ae4a4039c8ef097c03bb83576b480d691ac60b02226bc",
         "1862155a8e1c872b4d566967452b5adf723e4f391ad3cd3e11077ae21f52a3ec"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "ofcconference.org": {
       "route_url": "https://www.ofcconference.org/",
@@ -11679,6 +11708,58 @@
     },
     "slac.stanford.edu": {
       "last_attempt_day": "2026-12-31"
+    },
+    "switch.com": {
+      "route_url": "https://www.switch.com/",
+      "preferred_url": "https://www.switch.com/comments/feed/",
+      "route_kind": "page",
+      "digest": "66e68d111d8c0e0ab4bd302031078c55376bf7b449f69573c299d0440d23669b",
+      "etag": null,
+      "modified": "Fri, 01 Jan 2027 00:54:40 GMT",
+      "seen": [
+        "0dd763cc9a49ff7d0881714f8e339c02465569d29ade96de99d2a7272eae8736",
+        "d5f1bf686eb1fa5e55bd6980f06a0ff9e3e212e407a5981ef3541990cc50b6eb",
+        "9e0e1e60d297445b03b368ec25b8d1937b76e5c5d6722910b0eec96d35f721c2",
+        "3dcbbc34cf37ae113b551b8460de00d741c076ba3ee8d671bffbe0b7db676c00",
+        "af3c82f12ae0afa5e1e83229ecf39d686a6b2a5b8e76a9fe9346e1c014782169",
+        "a00d3031a60022918b1ead3da4c0b29a7bbf426698cea03e6fb1a315d9067955",
+        "a5403996a4cf964e2322074af3a656949f33ebe1adf4fce103b98ac89491a244",
+        "596a1c32ee156b8495c8b081490b032653894943958748b8a79b284517adc397",
+        "a3cf8fe37a8bbdd31cd82a7532819f46be9c041aa1b4f51d74aca557f46aabf4",
+        "c7f838d2c64f505e2b3d223c1f5b8b1c045277fb4c0ba68f5c9300332d8b6113",
+        "a54202c24769bf90c97f2d1e97f6de6fe69ca2ea87e5477e5f6b58b9ef3b9ac5",
+        "d46d9cf6431fa2cb06ba196c01d76c1359933eb6494afc52cb05cbd6f4bbb310",
+        "aa2f9531832659460be02afdfe0bc6e6c94771e68c9ec093af5e840a2e8bf83e",
+        "d016e33335083b248fe6e72f58370be1b614920de7c25638aa19fef7f2d6fb27",
+        "81eafeed18a18c7804dd96ac92d43a635458ba7d82fd97d732b8eaaf7c8f191c",
+        "5548f04e6f4a064f624f340c6962a5b839a2eee784a352fbc872e17f73016cf1",
+        "19d020524df114aced77a04493c2cf8a46410b7c16d71c699316f53859641e87",
+        "8b6f2f410dae23a9deb809750a500b88769d97c65e10c2a70a16ad18b36344e1",
+        "3b97294c0da8078f5a3845db142ce22c7fc15de1d7ecdf6122c2ade3174704e0",
+        "51c11f2eabde139413c46b1d66e803a03cc3a6fac5d51e38bfbe63b5ef3a7235",
+        "d66587b707a36c63c0c1d3d1ac93d024b89bccb27b7d95faeea5db1802aa98bb",
+        "a856899a0bf995a84520948caaefd7b194a0568cc9ae63075cd34534804396f0",
+        "41f339a75b2e87ce6ad4e312c8fe605dfb2db6311b569a0b3b6f4bbc4cf90c2d",
+        "e81fd81e6a341cd22f17acef90015e3a51ae79b784153905251f7af70d301811",
+        "98c0ea9479ab3e85b8a4bb3a3209010d3c7789e21d2177d47b91b8fb04291f11",
+        "65fb0abe082055e022fdffb42dccc54a196ff7208dddd01f7be80e769bc9fdd5",
+        "ca18d2edb1a4de8273cb7f2529f707da71249edad9fc4daaf02c26dbd2c5d12d",
+        "610e532f55eb2d0ad1c33e3c85f80887c2749a950ef1468106d8c4ab8d360001",
+        "ed796a3e4ee8504916f07374299d6e4a845e29faa595e617680a780643662fa9",
+        "eff45541f5017c9ddaf1372ca57e271628d448ebce185f32906e84dd6f34ae68",
+        "4d3821996d865ccf05e5df6ed6669760a12e7d8258e4dab43a48151c80e75b9d",
+        "ee6749f1e5b98bcfaab3b8405dfecc676982970fc45b5b7aac9a7d32e1b4c4c6",
+        "13f3d0e1bdeb3addad14459474061c876380c492c233ad13b570aab731faef48",
+        "f204d19fbaa7ae9d1628c11b67bc844ccd451cfbc97ec9893cf1c11cbac7e85f",
+        "2b2d9bed5bbca47f5d219260de646df75dde073f08b8798e9e5ba098d81e179b",
+        "c3821c8858a9349e7edd9b6937aa8042e2f7e37ae59269e3e2279c8338c33683",
+        "fc3b6d972cbec2948856e641deb97f19233ecaa2225892a6dc704e56bb52e82a",
+        "c51720e67d5d797e3b5fd74c2ffec1950d86f097965cd127a3f4c886a21a2395"
+      ],
+      "last_attempt_day": "2026-12-31"
+    },
+    "synopsys.com": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11839,5 +11920,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:54:15.240361Z"
+  "updated_at": "2027-01-01T00:55:07.093202Z"
 }
