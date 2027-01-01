@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 313,
+    "canonical_entity_count": 314,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4807,6 +4807,23 @@
           "node_id": "e-cba27177366aa86fae2a0368",
           "mention": "Conscrypt",
           "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
+    },
+    {
+      "id": "org-ad43d353cfba52bb",
+      "name": "The Hong Kong Polytechnic University",
+      "type": "organization",
+      "aliases": [
+        "The Hong Kong Polytechnic University",
+        "PolyU",
+        "香港理工大学"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-82f3fd35504808ae8be1d23c",
+          "mention": "香港理工大学",
+          "source_url": "https://www.polyu.edu.hk/media/media-releases/2026/1228_polyu-collaborates-with-alibaba-cloud/"
         }
       ]
     }
@@ -15304,6 +15321,14 @@
       },
       "path": "nodes/e-82f3fd35504808ae8be1d23c.md",
       "resolved_entities": [
+        {
+          "id": "org-ad43d353cfba52bb",
+          "name": "The Hong Kong Polytechnic University",
+          "type": "organization",
+          "matched_aliases": [
+            "香港理工大学"
+          ]
+        },
         {
           "id": "tech-51deb08e9dcc846f",
           "name": "Hollow Core Fiber",
@@ -35530,9 +35555,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
-        "closed": 92,
-        "entity_candidates": 51,
+        "pending": 69,
+        "closed": 93,
+        "entity_candidates": 50,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -37034,24 +37059,8 @@
         },
         {
           "id": "e-82f3fd35504808ae8be1d23c",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "polyu",
-              "mention": "香港理工大学",
-              "verification": "原文标题与首段明确香港理工大学团队与阿里云等合作完成该现场试验，身份为大学研究机构。",
-              "candidate": {
-                "name": "The Hong Kong Polytechnic University",
-                "type": "organization",
-                "aliases": [
-                  "PolyU",
-                  "香港理工大学"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
@@ -46443,14 +46452,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-e525697afb561bbdeda5d32b79f0e66d",
-          "kind": "semantic_enrichment",
-          "target_id": "e-82f3fd35504808ae8be1d23c",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-e72e6b541317610865ed3bb36c46e147",
           "kind": "semantic_enrichment",
           "target_id": "e-7c64d7d26390da4bff724495",
@@ -47311,11 +47312,11 @@
         "active_assertion_anchors": 124,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 114,
-        "tasks": 148,
+        "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "51b2642cb90517b51c3c265560d8b079696c741b175bbb4118439e997dcaf031"
+      "snapshot": "8dce60af55fe4eb1a5eb66b3d88b6d2112fd82019b783f9e5890f7e04ea4a1ed"
     }
   },
   "trends": {
@@ -48787,6 +48788,64 @@
       },
       {
         "kind": "node",
+        "id": "o-hcf",
+        "title": "空芯光纤与低时延光链路",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-0600b138b0fb4684",
+          "org-9fbf261b62c1d7c0",
+          "org-ad43d353cfba52bb",
+          "org-ea868b87014143c3"
+        ],
+        "first": "2026-10-13",
+        "last": "2026-12-28",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-af43e8228c6da80a0b475c0e",
+          "e-88e6d2430e56e5470bc9bb2a",
+          "e-82f3fd35504808ae8be1d23c"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
+        "id": "tech-51deb08e9dcc846f",
+        "title": "Hollow Core Fiber",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-0600b138b0fb4684",
+          "org-9fbf261b62c1d7c0",
+          "org-ad43d353cfba52bb",
+          "org-ea868b87014143c3"
+        ],
+        "first": "2026-10-13",
+        "last": "2026-12-28",
+        "quarters": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "evidence_ids": [
+          "e-af43e8228c6da80a0b475c0e",
+          "e-88e6d2430e56e5470bc9bb2a",
+          "e-82f3fd35504808ae8be1d23c"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "signals": 4,
@@ -48848,34 +48907,6 @@
       },
       {
         "kind": "node",
-        "id": "o-hcf",
-        "title": "空芯光纤与低时延光链路",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-0600b138b0fb4684",
-          "org-9fbf261b62c1d7c0",
-          "org-ea868b87014143c3"
-        ],
-        "first": "2026-10-13",
-        "last": "2026-12-28",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-af43e8228c6da80a0b475c0e",
-          "e-88e6d2430e56e5470bc9bb2a",
-          "e-82f3fd35504808ae8be1d23c"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "o-sip",
         "title": "硅光与异质集成",
         "signals": 4,
@@ -48899,34 +48930,6 @@
           "e-d843efc125f297447c3db377",
           "e-157741701ab0bf5f9200b144",
           "e-d9fd6d8f5ac14dd2851fe5d2"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-51deb08e9dcc846f",
-        "title": "Hollow Core Fiber",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-0600b138b0fb4684",
-          "org-9fbf261b62c1d7c0",
-          "org-ea868b87014143c3"
-        ],
-        "first": "2026-10-13",
-        "last": "2026-12-28",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-af43e8228c6da80a0b475c0e",
-          "e-88e6d2430e56e5470bc9bb2a",
-          "e-82f3fd35504808ae8be1d23c"
         ],
         "covered_by": [],
         "state": "待命题化",
