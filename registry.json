@@ -51316,32 +51316,6 @@
         "last_outcome": "无新数值"
       },
       {
-        "id": "accelerator-hbm-capacity",
-        "name": "单加速器 HBM 容量",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 44,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": "2026-12-26",
-        "last_outcome": "找到数值"
-      },
-      {
         "id": "accelerator-scaleup-bandwidth",
         "name": "单加速器 scale-up 互联带宽",
         "state": "单时点",
@@ -51636,6 +51610,32 @@
         "last_outcome": "无新数值"
       },
       {
+        "id": "accelerator-hbm-capacity",
+        "name": "单加速器 HBM 容量",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 44,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格表 / 发布新闻稿中的 HBM GB 数。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2026-12-31",
+        "last_outcome": "无新数值"
+      },
+      {
         "id": "ai-compute-commitment-gw",
         "name": "AI 算力电力规模承诺",
         "state": "单时点",
@@ -51663,36 +51663,6 @@
       }
     ],
     "expectation_queue": [
-      {
-        "id": "gap:baseline-2026-12-23:clues:1",
-        "kind": "期望定位缺口",
-        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-29",
-        "last_outcome": "找到事实"
-      },
-      {
-        "id": "gap:baseline-2026-12-23:major_topics:0",
-        "kind": "期望定位缺口",
-        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
-        "node": null,
-        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-29",
-        "last_outcome": "无新事实"
-      },
-      {
-        "id": "prop:o-dci-100t",
-        "kind": "命题检验",
-        "title": "新建 AI DCI 线路以 C+L 与 1.2T 单波为基线",
-        "node": "o-dci-100t",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。 推翻：期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
-        "last_checked": "2026-12-29",
-        "last_outcome": "无新事实"
-      },
       {
         "id": "prop:o-dci-lean",
         "kind": "命题检验",
@@ -51784,6 +51754,26 @@
         "last_outcome": "找到事实"
       },
       {
+        "id": "gap:baseline-2026-12-23:clues:1",
+        "kind": "期望定位缺口",
+        "title": "TDD 跨网同步不能单独解决 CBRS 邻频干扰",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-31",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "gap:baseline-2026-12-23:major_topics:0",
+        "kind": "期望定位缺口",
+        "title": "KVDN：状态–算力–请求联合编排及跨层成本模型",
+        "node": null,
+        "reason": "baseline-2026-12-23 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
+        "last_checked": "2026-12-31",
+        "last_outcome": "无新事实"
+      },
+      {
         "id": "gap:monthly-2026-11-30:clues:0",
         "kind": "期望定位缺口",
         "title": "开放超节点互联中的内存语义与网络语义仍需按工作负载区分",
@@ -51810,6 +51800,16 @@
         "node": null,
         "reason": "weekly-2026-12-27 中这一项还没有可放上期望曲线的公开事实",
         "look_for": "缺少把电、光纵向扩展方案放在同一部署中比较的公开事实（例如同一客户的选型公告或分方案出货数据）；下一期在厂商财报与 OFC 2027 公告中查找。",
+        "last_checked": "2026-12-31",
+        "last_outcome": "找到事实"
+      },
+      {
+        "id": "prop:o-dci-100t",
+        "kind": "命题检验",
+        "title": "新建 AI DCI 线路以 C+L 与 1.2T 单波为基线",
+        "node": "o-dci-100t",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。 推翻：期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
         "last_checked": "2026-12-31",
         "last_outcome": "找到事实"
       }
