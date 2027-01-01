@@ -7,6 +7,7 @@
   - [AI 算力基础设施](nodes/ai-infrastructure.md) · 结构
     - [AI 加速器与存储架构](nodes/ai-compute-memory.md) · 结构
       - [AI 推理算子与编译优化](nodes/ai-operator-compiler.md) · 结构
+        - [CD-Spec 跨块自投机流水线让连续扩散语言模型解码提速 1.50–4.94 倍且不改变原生采样规则](nodes/e-45fcabdece018f7a55138d9f.md) · 已核实
         - [FasterOmni 将 Qwen2.5-Omni 视频推理端到端加速 3.32 倍，峰值显存从 30.05 GiB 降至 24.58 GiB](nodes/e-e34a024b62da502854260ed6.md) · 已核实
         - [FlashInfer 将 D512 多头潜变量 MoE 扩展至 BF16、FP8、MXFP8 与 NVFP4 四种低精度路径](nodes/e-279ee1d8ae8417a8466bf4b9.md) · 已核实
         - [NumericBridge 开源框架自动诊断修复 GPU 与 NPU 栈间数值差异：社区已记录 1,109 个案例、279 个验证修复](nodes/e-d90644965dde0f44e3f77d25.md) · 已核实
@@ -71,6 +72,7 @@
         - [Aviatrix Cloud Native Security Fabric 10.2 默认开启混合 ML-KEM-1024 后量子密钥交换](nodes/e-bc0c70d58eaaf4d898fe71c9.md) · 已核实
         - [BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM 量子安全连接](nodes/e-2dd96597548fa88142766054.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
+        - [Google 公布 Android 后量子网络栈路线：2027 年 1 月 X25519MLKEM768 成为 TLS 1.3 首选密钥交换，P-256 公共 CA 信任随后退出](nodes/e-cba27177366aa86fae2a0368.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
