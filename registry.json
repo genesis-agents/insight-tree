@@ -32411,6 +32411,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-32e99446f6a210ec4ef89325",
+        "subject": "project-5e710b1a2b8654bb",
+        "predicate": "uses",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-dc2e85f6943fe0b1bef81082"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "Meta-Infer 结合 KV Cache 压缩降低长上下文预填充与解码的时延和内存占用。",
+        "boundary": "限仓库 README 所述 SM120 长上下文推理配置。",
+        "verification": "2027-01-01 打开 GitHub 仓库 README 原文，KV cache compression 为三大核心优化之一。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "information_state",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-dc2e85f6943fe0b1bef81082": "README Highlights 与 Key Optimizations"
+          },
+          "predicate_reason": "Meta-Infer 在实际引擎中采用 KV Cache 压缩作为内存优化手段，故用 uses 表达已落实的机制采用。"
+        },
+        "sources": [
+          {
+            "id": "e-dc2e85f6943fe0b1bef81082",
+            "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+            "event_date": "2026-12-31"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-3515f65772fe550979874936",
         "subject": "project-98840f6a82256c9e",
         "predicate": "implements",
@@ -33245,6 +33276,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-5fd27f796594240459465410",
+        "subject": "org-31fd131951b51d45",
+        "predicate": "develops",
+        "object": "product-daa5f33589820841",
+        "evidence_ids": [
+          "e-1053391891b0c06b8e1a6b5a"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "Panmnesia 开发 PCIe 6.4-CXL 3.2 Fusion Switch，现为预发布硅片并与 AMD 探索 CXL 内存扩展合作。",
+        "boundary": "限 2026-12-23 官方稿的预发布状态，无量产出货。",
+        "verification": "2027-01-01 打开 Panmnesia 官方稿原文，产品归属、桥接功能与预发布状态明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "developer",
+          "object_role": "hardware",
+          "mode": "development",
+          "source_locator": {
+            "e-1053391891b0c06b8e1a6b5a": "Availability 节与产品介绍段"
+          },
+          "predicate_reason": "官方稿明确 Fusion Switch 为 Panmnesia 自有产品并已出预发布硅片，属研发主体关系，故用 develops。"
+        },
+        "sources": [
+          {
+            "id": "e-1053391891b0c06b8e1a6b5a",
+            "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+            "event_date": "2026-12-23"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-60904164d7b6952bffca516b",
         "subject": "org-nvidia",
         "predicate": "uses",
@@ -33556,6 +33618,37 @@
             "id": "e-2e34535db642df76aaf9111f",
             "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
             "event_date": "2026-12-02"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-7514ff8b16cc828d5f486ec2",
+        "subject": "project-ce6a0a137263161c",
+        "predicate": "transfers",
+        "object": "tech-kv-cache",
+        "evidence_ids": [
+          "e-e003b9a288f787604407e710"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "PanAgretti 以面板级会话恢复与动态会话重平衡加速 KV Cache 在预填充/解码节点间的迁移。",
+        "boundary": "限 arXiv 预印本的架构设计与作者自报评估。",
+        "verification": "2027-01-01 打开 arXiv 摘要原文，session recovery 与 dynamic rebalancing 加速 KV-cache transfers 明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "information_state",
+          "mode": "experiment",
+          "source_locator": {
+            "e-e003b9a288f787604407e710": "Abstract"
+          },
+          "predicate_reason": "PanAgretti 的机制实质是传输 KV Cache 会话状态，故用 transfers 而非泛化 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-e003b9a288f787604407e710",
+            "source_url": "https://arxiv.org/abs/2612.49614",
+            "event_date": "2026-12-31"
           }
         ],
         "semantic_contract": "structured"
@@ -35615,6 +35708,16 @@
           "r-5244d4342755dc3089aa8720",
           "r-4fd98f508565e7fe21d536c7",
           "r-f6833c6ee363be55f6c4e718"
+        ]
+      },
+      {
+        "path": "ontology/relations/2027-01-01-morning.json",
+        "agent": "star-digest",
+        "checked_date": "2027-01-01",
+        "relation_ids": [
+          "r-5fd27f796594240459465410",
+          "r-32e99446f6a210ec4ef89325",
+          "r-7514ff8b16cc828d5f486ec2"
         ]
       }
     ],
@@ -39657,8 +39760,8 @@
     },
     "health": {
       "verified_evidence": 191,
-      "evidence_with_relations": 88,
-      "entities_with_relations": 170,
+      "evidence_with_relations": 91,
+      "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -44873,6 +44976,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-571a2826aba8501db0049e47e592ea51",
+          "relation_id": "r-32e99446f6a210ec4ef89325",
+          "event_id": "evt-1803324437085c44700baaaa0f07b73d",
+          "evidence_id": "e-dc2e85f6943fe0b1bef81082",
+          "subject": "project-5e710b1a2b8654bb",
+          "predicate": "uses",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "README Highlights 与 Key Optimizations",
+          "source_url": "https://github.com/Meta-Stone-AI/Meta-Infer",
+          "source_event_date": "2026-12-31",
+          "checked_date": "2027-01-01",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-576a260fb1011ca3ea0ad7666c573055",
           "relation_id": "r-23fc68f31588888e3638550d",
           "event_id": "evt-891e8b27ff78889244459e7f45c1cba8",
@@ -45973,6 +46096,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-bb42033fb7d8511e3a69bfa2ad097c40",
+          "relation_id": "r-5fd27f796594240459465410",
+          "event_id": "evt-158842fb58f087b9ff7f49cc0cd4d63f",
+          "evidence_id": "e-1053391891b0c06b8e1a6b5a",
+          "subject": "org-31fd131951b51d45",
+          "predicate": "develops",
+          "object": "product-daa5f33589820841",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "Availability 节与产品介绍段",
+          "source_url": "https://panmnesia.com/news/en/2026-12-23-panmnesia-amd-eng/",
+          "source_event_date": "2026-12-23",
+          "checked_date": "2027-01-01",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-bb908d97ee5e7eb4c2501e5ab789bfd5",
           "relation_id": "r-47b1d984a50e10bd0841a738",
           "event_id": "evt-c63bea2e767bea9b2456a60f46f14565",
@@ -46708,6 +46851,26 @@
           "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
           "source_event_date": "2026-12-21",
           "checked_date": "2026-12-23",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-fb61aa140f2470e22ea23fe0b6924987",
+          "relation_id": "r-7514ff8b16cc828d5f486ec2",
+          "event_id": "evt-f963ef600cb2d2bc33c917d4ff867f89",
+          "evidence_id": "e-e003b9a288f787604407e710",
+          "subject": "project-ce6a0a137263161c",
+          "predicate": "transfers",
+          "object": "tech-kv-cache",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.49614",
+          "source_event_date": "2026-12-31",
+          "checked_date": "2027-01-01",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -48209,14 +48372,14 @@
       "feedback": [],
       "metrics": {
         "events": 191,
-        "active_assertion_anchors": 125,
+        "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 115,
+        "structured_active_anchors": 118,
         "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "ce66f451049e21ef2f47b37b427c3b6d274138cd7ab348722749d98a959d79a5"
+      "snapshot": "4235ae531b30f4097a6805addd877505264356423b02c310685247cff441f44e"
     }
   },
   "trends": {

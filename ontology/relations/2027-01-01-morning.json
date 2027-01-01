@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "c0a3de4d7561d3397abc60210d7f5f24d2ba4a70",
+ "records": [
+  {
+   "id": "r-5fd27f796594240459465410",
+   "subject": "org-31fd131951b51d45",
+   "predicate": "develops",
+   "object": "product-daa5f33589820841",
+   "evidence_ids": [
+    "e-1053391891b0c06b8e1a6b5a"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "Panmnesia 开发 PCIe 6.4-CXL 3.2 Fusion Switch，现为预发布硅片并与 AMD 探索 CXL 内存扩展合作。",
+   "boundary": "限 2026-12-23 官方稿的预发布状态，无量产出货。",
+   "verification": "2027-01-01 打开 Panmnesia 官方稿原文，产品归属、桥接功能与预发布状态明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "developer",
+    "object_role": "hardware",
+    "mode": "development",
+    "source_locator": {
+     "e-1053391891b0c06b8e1a6b5a": "Availability 节与产品介绍段"
+    },
+    "predicate_reason": "官方稿明确 Fusion Switch 为 Panmnesia 自有产品并已出预发布硅片，属研发主体关系，故用 develops。"
+   }
+  },
+  {
+   "id": "r-32e99446f6a210ec4ef89325",
+   "subject": "project-5e710b1a2b8654bb",
+   "predicate": "uses",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-dc2e85f6943fe0b1bef81082"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "Meta-Infer 结合 KV Cache 压缩降低长上下文预填充与解码的时延和内存占用。",
+   "boundary": "限仓库 README 所述 SM120 长上下文推理配置。",
+   "verification": "2027-01-01 打开 GitHub 仓库 README 原文，KV cache compression 为三大核心优化之一。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "information_state",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-dc2e85f6943fe0b1bef81082": "README Highlights 与 Key Optimizations"
+    },
+    "predicate_reason": "Meta-Infer 在实际引擎中采用 KV Cache 压缩作为内存优化手段，故用 uses 表达已落实的机制采用。"
+   }
+  },
+  {
+   "id": "r-7514ff8b16cc828d5f486ec2",
+   "subject": "project-ce6a0a137263161c",
+   "predicate": "transfers",
+   "object": "tech-kv-cache",
+   "evidence_ids": [
+    "e-e003b9a288f787604407e710"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "PanAgretti 以面板级会话恢复与动态会话重平衡加速 KV Cache 在预填充/解码节点间的迁移。",
+   "boundary": "限 arXiv 预印本的架构设计与作者自报评估。",
+   "verification": "2027-01-01 打开 arXiv 摘要原文，session recovery 与 dynamic rebalancing 加速 KV-cache transfers 明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "research_artifact",
+    "object_role": "information_state",
+    "mode": "experiment",
+    "source_locator": {
+     "e-e003b9a288f787604407e710": "Abstract"
+    },
+    "predicate_reason": "PanAgretti 的机制实质是传输 KV Cache 会话状态，故用 transfers 而非泛化 uses。"
+   }
+  }
+ ]
+}
