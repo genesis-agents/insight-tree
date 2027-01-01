@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 71,
+    "requests": 82,
     "cap": 171,
-    "cursor": "isscc.org"
+    "cursor": "mediatek.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -930,6 +930,36 @@
         "reason": "conditional response",
         "requests": 2,
         "route": "page"
+      },
+      "sambanova.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "marvell.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "llm-d.ai": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "sandia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "mediatek.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1363,5 +1393,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:50:42.310628Z"
+  "updated_at": "2027-01-01T00:51:41.475774Z"
 }

@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 71,
+    "requests": 82,
     "cap": 171,
-    "cursor": "isscc.org"
+    "cursor": "mediatek.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -928,6 +928,36 @@
       "isscc.org": {
         "status": "unchanged",
         "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "sambanova.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "marvell.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "llm-d.ai": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "sandia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "mediatek.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -7558,8 +7588,8 @@
       "preferred_url": "https://llm-d.ai/blog/atom.xml",
       "route_kind": "page",
       "digest": "0cd35016795d33f3e3709b441f7d94b391dfd024ba156eafcb17ea9a20003112",
-      "etag": "\"6b347fbd-d8393\"",
-      "modified": "Wed, 30 Dec 2026 03:51:25 GMT",
+      "etag": "\"6b35ae8f-d8393\"",
+      "modified": "Thu, 31 Dec 2026 01:23:27 GMT",
       "seen": [
         "1b6ae90b1fee10b35c74a6d5cdb7313b1324c2505fc528c927f31f618e4d5eaf",
         "7102d63514a615531024d8454952cd092a0c31d925b2f3d073be98a9263fd243",
@@ -7588,7 +7618,7 @@
         "38dad33d5f598c3b7fa0946305bdb32738ca37f4ea09df7b6d8a3e3b6c0e83e1",
         "b7c161913deb3ff79ed10b23eac1a7e6df7657e192acb9b85fdaaf338663b527"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "lmcache.ai": {
       "preferred_url": "https://lmcache.ai/en/comments/feed/",
@@ -7943,7 +7973,8 @@
         "b1bccacb6dcbc34f40e2d8e4360d5be77fd20b51f1cdbd1b2791b68fe69c2919",
         "05fb9e0387294da9324ebb7761ce82a731a9b8007fb33d9d10cc1a8862a3e526",
         "418bbe03c20778d2fe8158cbad57efb0bb0095e6d49db07bdf3a4b9b368479fd"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "mcgill.ca": {
       "preferred_url": "https://www.mcgill.ca/",
@@ -8011,9 +8042,9 @@
       "route_url": "https://www.mediatek.com/",
       "preferred_url": "https://www.mediatek.com/",
       "route_kind": "page",
-      "digest": "f8befe175051460c7400dceac15688fd507bbf793eb5350892d2059f76abc53d",
-      "etag": "\"aabd7e3346c1a33d06782c3239be409b\"",
-      "modified": "Thu, 24 Dec 2026 06:14:09 GMT",
+      "digest": "8ce3af64b4541f6d83e32bf9885e71a755be80f543b13c6a62e7fe29e6dc4b9b",
+      "etag": "W/\"ebcbb97884e95053192f90bec4b42d24\"",
+      "modified": "Thu, 31 Dec 2026 18:47:20 GMT",
       "seen": [
         "fdde74b747452864aaef3144fa5cf2275c71abd3a0feeb5a6fba239b09936fbd",
         "347da661647671f402fd341f729b8fd1c5f5dc55f553a287438e7cc87ecdd3ae",
@@ -8095,7 +8126,8 @@
         "244914e522dc3e39859047bfa7ff5b2100afbcfc4e8e581d455cb26f753e7ad4",
         "1520c1442df0d874c8e69d92fa5c7c697b2ab73aa87a83a59116abb6e6311bf2",
         "e9f058968f4c57c4c6bad25cebf95cfbb2ec8a1a791f61c1ab098c789547f28c"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "megaport.com": {
       "route_url": "https://www.megaport.com/",
@@ -11288,6 +11320,128 @@
         "c43f9e3dcb1390f6eb085d7b91fbcfcb993a76aeff17341403faafdf03f49940"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "sambanova.ai": {
+      "route_url": "https://sambanova.ai/",
+      "preferred_url": "https://sambanova.ai/",
+      "route_kind": "page",
+      "digest": "7e268bc7b1bd826407a1156286ddd2686630b1aae55b985d16c1fb7b15fe34b7",
+      "etag": null,
+      "modified": "Thu, 31 Dec 2026 12:26:18 GMT",
+      "seen": [
+        "d25d5c85a408bf76152e3877167c06d27588b59eb9b816def5e7540bcaa02f88",
+        "ccd1ef4e005b7d9fe1e874f784935df954eed618ca69fe7e0868e15c181a7a69",
+        "38ee4d6c68bd68851928b10e0a2911a119d5eeeb5e73db4a1c19fd2672aa49b7",
+        "8698a2c1fda60006128475fa2b867e801a32ac6a27e391c7a1dea694cb59e369",
+        "5b1a33ba3e1e2fbee308adf1255e8d62d69168b4e393dc2ad0975961074e3f1d",
+        "005a8f2b73c0aaced33018326f6b8b741f862e359a9dedc1e029530d128f2b80",
+        "1d40d0ca90103fe15d7c2b7e0cd458c79c8dd50fc41b9f2da9c41dc5b8ba1299",
+        "42319d14250d88a761740150708b69a0f7127982f2c1e7631220881bae27c5a8",
+        "35ca394a19137656487254025f9efce54630ea3395585f7bf539ec2a6b0b226b",
+        "f2431f21c9619ef66f535a0e8680db65bdd19974412f29a8394f811ef00dcc22",
+        "8b095ff442ee04d9fd42c49f1613e98c9667e5bde51e22f862dac2ae830dabea",
+        "8ea1f90df47272444ff7c4a8cff46709114b287974f965608c21f0e9738a6f4b",
+        "f1647ab5eb083cc06db6132b5128e2a4cb084d3d1c5f49ea96c746d79900cf9c",
+        "2b3761d543345c97c30e69e786b8c5be4a87e0194b157104b9ad550299018523",
+        "3b689b1aad5cd5b817b4598978309501851a2213d66801b2df0b96a57cae92af",
+        "887b72030e0849d8ea39f5d35660a6ccb9c7758f3fb81fd29aa5c4011969da1d",
+        "b8774817225f162a7f83e5be93c2c34e55bcab756df83ea8046df869ab8ce7d1",
+        "e0d55272c687587ee7c48c00068eab5615e3e65df74699881a5eb093b813d470",
+        "fc3c0d8dfb1b675bcb2fad06ef5abf63c9af503dd8e2dd2728130b3cfc56fc0f",
+        "653712b0995313ed271cf93e1883c276fc034599a8ef9b3f0d77f30230087861",
+        "395feb6a08d4b1ebbd0c68ffb0c98cc3e6c757bf213e2e4a4f6e06bd565425d9",
+        "bcac6aee3de6d8d6f6fe395c35cfd4fed6a38e629094943c37a97b062d7122ea",
+        "5729aaa7562feda62747743056e754ef7c74c4db0ddf3f0172819b11b1120480",
+        "c60cf19c229c7481dfe15bd4d61b5dff4c04c2dc07de360e74e61b4193344277",
+        "de712e4adb6b7a2a585f9bf9c32279f55dc3cfc4b18a86de4d4648eb65085709",
+        "73516ac891f8ce29e5c688fcf48c3c9976eadd3ed8ec14dde51fa7c9f7e049ee",
+        "91eb2fced2c6fe3f056ca30f5b79eddaa9be667bda14bccf607c31b154a8b1db",
+        "2e0d047bc0b4c86cec442b2ff9fedab9da09099ab5f6e5ccd97ab25001f9beab",
+        "5613688b3f2910a51cc84936cde1b5ae208a416990f9c71287d0db4d50fc1e2a",
+        "6a7a724cda07f32d7a4f7e8724629d19b7db532db02ce642816dce7672eb3514",
+        "18d5519b0953abfa7d275c56f422204008b1cf6e4fbff6fc7a15a120079183ef",
+        "cc7d0ad829c86926b8d3561b0a6901722b6c9e4d681b8b97cff83d0ea9e138bd",
+        "c89dc45838899805a1da35d59a65df85ea40f3b3a901d1e43367550ec6f8c86e",
+        "4cc2cacb34e32ff527a2a4ea12657c48df8e6e9d2af712ebd878a7bba891d4bb",
+        "d672d6dc738f3ac64c935c62ebef09cc4cbb293cca21c0d429b410be21facd70",
+        "ca6661a78aba5bdc119bc28c44ccd40d03eb2acd29bbc4ee91da76f457704237",
+        "1847c75bbcce995518868239aff199f608614544e3fbb18606c230f74bd70167",
+        "3c85d36ef623761f3da0d049bd3e1c572a483e8e26080d631057b85696d751e2",
+        "3b45bc428655fa02c58d04fbf62b9d61528783aae423996db3cdc2d30cbf131c"
+      ],
+      "last_attempt_day": "2026-12-31"
+    },
+    "sandia.gov": {
+      "route_url": "https://www.sandia.gov/",
+      "preferred_url": "https://www.sandia.gov/comments/feed/",
+      "route_kind": "page",
+      "digest": "073120df9ddac05aacd033866249f8bd376b373a4e825952ab1373e4af0be226",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "7b7d64cfcbe315a15fc1c77464a3375a84c1a1eceada53e34424a032a08be4c3",
+        "d3c96870e27895d25ae6feaa7de7f0aedb8e3e4ed42f111ee801916dccda8de3",
+        "339c8003a00841ab8bb15a783a5073e51872181d2e5ce13920ae64aceba35982",
+        "f3f3c406b1dbf86c3456b1b5b07572d780c1fd4d3e6fbe5dae8fbeedb6eb2ced",
+        "a7f8c3c720c06c1a5bc0383d57e2d63a14ad70af11d3f3563fcd8f87115664cc",
+        "ab084b0ce46082c32ac0bfde8c2c0fe2b39d107e1424d63443154ba7c21ed090",
+        "4261bb075102288e3db1755aae13af97f5cb3dc52824f6c58c59f68afe1e3889",
+        "bef7e2df9fe6d8a6142a08370c621920b319ecea694b90cefff70bb6a6defa29",
+        "a5a4d103ae3373556c3f564384e20588a3490156b17b80b0a605f64e75920adf",
+        "c30642bc7b6c510a4e64afa3c98b4312395f89f4d30da6bb8f79ce34ce7f39a6",
+        "5c820fd488ebefe3587113886814513f4fef4f75b94878215404252f31c3e6c2",
+        "22ac416d14dfe1287c7934763e5a555c0bdfe4eb5affd35fe86795dc6fdf1a73",
+        "e7e3180a66bf5a897a9e71ec993821dec342026f85b652311d59813c261bc153",
+        "26bc8ed58c8e99ae758321e6931bbf9fc96692006346dda4dcdca5a69e16de32",
+        "6463c199e250f42436a93108ea3b5a8c8ef722ac8525b03f682b82226c89d0cb",
+        "97d52b1ab8ad158ef30d4e8034383aeeae2d6307361f4e9c3838f88b2f4afc04",
+        "ec2bc93313ace79617c26bd686d130ef123e0045fe37bdb7cf840bb20f1a47ce",
+        "6b20c5a1dcb92cbbd008533572d909271570e0cff9ffd2c671102dd531d518ce",
+        "9cc8a65a3b33c3c305edeff74af0f4d03690905ab2a19e489a9bd6a04a7eede9",
+        "a0c38fb24987d2a065f2def0e8928bc628c450c663e19ab763a74b9fb349c1c8",
+        "aae4951cc518d63a557ed391c75eb3cfb057d6cda22002018746ac22c8c508c5",
+        "7549e0de09f99b83edbe9fe7332be6d2c4593fe4a365cd29f948f9aca7a7d855",
+        "f07f7a35d7b31d0da900ea82a0db1f53a98e5924e27149d70eca3188fa7d8829",
+        "97effb14b24e9933329fd7d052e623be74ea8b48a4ab68016ceaea7385d427e5",
+        "0d266b37c03f3dbd564151fd4032a3cf5ef1f43a67c160f73f296da61474f4d8",
+        "fe853fbc9e49755992017d608a3ede55aa400802cbe6aa9d3b0fdb40a775f2f5",
+        "523ea44b78c78c8721ec91b342816ab0b761634d0521d0c333b2de555282056e",
+        "d936cc6b4709eccf6693f07e36f6732e4751ac91b6513be081f782e2a141b3ba",
+        "6396d0793f71e241358084312cbea99e26ea5d371d55ae8e96c14a1f4aa40407",
+        "34e6a82319d25638478fc77cbc39229887b235fa3e23c4b45ad5ef0bb414dd7a",
+        "f2c25c9c85a4c23f0b4c3661b572e6c7dd305f21474e060b65a2c5fb2dbb160c",
+        "fcf996a882919c1d8267c5c7883365c3593712d3140731ee70a3944a2ecefc7e",
+        "48f4bc04897c07729db8375d193dca16de2d32399a5f3ad7bf5708cc280d43ce",
+        "eeb30409dee66b886fd07b371af654f2e1d5d73b3a475a52380af6dea5a7eb0c",
+        "80baef8977c8165b2775ae82b7c9ee0665b9e561611a85f4a3dc45ea437414f8",
+        "21efd5832a70124b6424529f281e60f05bf89ad5bf917d11473b3372036dff07",
+        "70a6bc1b77200b48d51ece982597f19a0ac621045ba99d7e8e11cad4aab0dbbe",
+        "1b46ace407e1f66d5046f067994a38a1d7f65fb7eb87418e80437973db792d47",
+        "7f70fea1bf4fdcdc4ffc29a761f05c87c1720664baae321ec2f28b66fdebb9fb",
+        "1f3f6fd84c32202e14883287dd49a18a180caf3fb8eea2331e245dba9dc19ae5",
+        "b8110c2f1d7d75485daaa14afc5a86aa645d163bb22b21f47afb3965ae5dc736",
+        "9e8fd0cf948e0a3d98f8e9f793058228e9a650c6166c0631da015234bc74f2d9",
+        "3264f3d77e86397450987c0240d8c21fce335b1872dabc466e80620989f34e1c",
+        "2a2abfa50493e46d4b69b67176ea35d6cb0278b28402a22cebf3e0e12956d136",
+        "3e90cdfcd4aa57eecfa077dd80963f6b35a684599f3e70db78d7994c87778dd8",
+        "c532a3f788ecfa0f7cbf0ecf7cea5686a66c3b38c73dcda21cb521a2c7bd7c18",
+        "72834575856739a12e50c59e15319e2064b9d37ecc45de45889a48ccad056e09",
+        "e116863a422bfe082f19e2e0474cff073b058ede3332edf4f087cb7640102f69",
+        "caf517366145abcfc772766cf9af3c54fa119d062727d71c7d4ed12925c42451",
+        "2afc4d7ff0ed593e7e9aa21ad67ae89282336fa0ab241df3b89c84aa95b5aed2",
+        "0b77464b317b2931488c91536710b7725450e6d64f172b28b8008f41622bdc23",
+        "ddd5f5d4f02bb76b485f4897b03c007f6fb91239200cc9b74ee3b9ac79b39e03",
+        "012d37459729594360716329365283c5947370405036cb529363826c27a644b2",
+        "f5d3186f492439b6bea9361a54cb2ecf6139186545c3fbc20ef10868b3e4b6b9",
+        "732a7832aac4ac8e6e916f240beeab95102158a11f3e3b5614befce36c27f391",
+        "79470de3df3428fea28be31eaf10c520043b43d0a3fd0daeccafe67eb8e8cd88",
+        "618b34f0e48c9edcd2856415c3ebd5ee50ee255a136ef0ac2033355d2ca3fb56",
+        "2aa99502b27931b38c0eb5c0886790c5b9203111a991ad29a57d6ef4f0039ae9",
+        "8e8a8184dfd7e8516c56e014cf8b2da22954314ab865077eb508a0342674887d",
+        "36e304920db38d70179073ed6eb660028a57e41421cc08e1dd3be3f2c805c75b",
+        "2f313eeaebfdeafa07a9eeeefefc3b971d3f68530e68e041a0ba1d3b0f00e9d0"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11448,5 +11602,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:50:42.310628Z"
+  "updated_at": "2027-01-01T00:51:41.475774Z"
 }
