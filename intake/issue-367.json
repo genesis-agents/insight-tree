@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "issue": 367,
+  "base_sha": "2c6ac29fb5ce68f2074d10bf5df8d15373d67c71",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-82f3fd35504808ae8be1d23c",
+      "event_key": "polyu-alibaba-cloud-hollow-core-fiber-cl-field-trial-20261228",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-88e6d2430e56e5470bc9bb2a",
+          "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+          "score": 0.436,
+          "title_similarity": 0.065,
+          "shared_entities": [
+            "tech-51deb08e9dcc846f"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "microsoft-azure-hcf-15000km-20261215"
+        }
+      ],
+      "resolved_entities": [
+        "tech-51deb08e9dcc846f",
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
