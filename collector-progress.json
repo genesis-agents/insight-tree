@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 30,
+    "requests": 41,
     "cap": 171,
-    "cursor": "pjm.com"
+    "cursor": "hotchips.org"
   },
   "day": {
     "date": "2026-12-31",
@@ -813,6 +813,36 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "lightpathfiber.com": {
+        "status": "unchanged",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "hai.stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "pnnl.gov": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
+      },
+      "linuxfoundation.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "hotchips.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1246,5 +1276,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:47:02.629845Z"
+  "updated_at": "2027-01-01T00:48:00.629286Z"
 }
