@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "7e13e048e20f880a5d6b8eaf768830275db05e88",
+ "records": [
+  {
+   "id": "r-b985ff738529c789b55e8057",
+   "subject": "project-052ed538af1ee603",
+   "predicate": "depends_on",
+   "object": "project-20dacd925aeceadc",
+   "evidence_ids": [
+    "e-867f5644580328d0235f47a8"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "llama.cpp v1.3.0 以 ggml v1.4.0 为张量计算后端，发布说明单列 ggml changes。",
+   "boundary": "限 v1.3.0 发布说明所列版本组合。",
+   "verification": "2026-12-31 打开 GitHub Release 原文，Overview 与 ggml changes 节明确版本对应与后端更新。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "software",
+    "mode": "documented_operation",
+    "source_locator": {
+     "e-867f5644580328d0235f47a8": "Overview; ggml changes"
+    },
+    "predicate_reason": "llama.cpp 的推理后端实质依赖 ggml 张量库，缺失 ggml 无法构建运行，故用 depends_on 而非单次采用的 uses。"
+   }
+  },
+  {
+   "id": "r-46cd1f6a9a36f0b208c07ecd",
+   "subject": "project-dc23ebec65925342",
+   "predicate": "implements",
+   "object": "concept-20eb05053a455715",
+   "evidence_ids": [
+    "e-45fcabdece018f7a55138d9f"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "CD-Spec 为连续扩散语言模型实现跨块自投机轨迹流水线，平均解码提速 1.50–4.94 倍。",
+   "boundary": "限论文 3 个模型族 6 种配置与 4 个基准的作者实验。",
+   "verification": "2026-12-31 打开 arXiv 原文摘要，机制、模型族与提速区间均明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "research_artifact",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-45fcabdece018f7a55138d9f": "Abstract"
+    },
+    "predicate_reason": "CD-Spec 是实际实现跨块投机解码机制的方法并经实验验证，故用 implements 而非泛化关联。"
+   }
+  }
+ ]
+}

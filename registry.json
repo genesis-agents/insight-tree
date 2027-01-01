@@ -31923,6 +31923,37 @@
         }
       },
       {
+        "id": "r-46cd1f6a9a36f0b208c07ecd",
+        "subject": "project-dc23ebec65925342",
+        "predicate": "implements",
+        "object": "concept-20eb05053a455715",
+        "evidence_ids": [
+          "e-45fcabdece018f7a55138d9f"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "CD-Spec 为连续扩散语言模型实现跨块自投机轨迹流水线，平均解码提速 1.50–4.94 倍。",
+        "boundary": "限论文 3 个模型族 6 种配置与 4 个基准的作者实验。",
+        "verification": "2026-12-31 打开 arXiv 原文摘要，机制、模型族与提速区间均明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "research_artifact",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-45fcabdece018f7a55138d9f": "Abstract"
+          },
+          "predicate_reason": "CD-Spec 是实际实现跨块投机解码机制的方法并经实验验证，故用 implements 而非泛化关联。"
+        },
+        "sources": [
+          {
+            "id": "e-45fcabdece018f7a55138d9f",
+            "source_url": "https://arxiv.org/abs/2612.49068",
+            "event_date": "2026-12-30"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-46fbd00c86dd552950fe31fa",
         "subject": "project-fba6333000084488",
         "predicate": "implements",
@@ -33503,6 +33534,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-b985ff738529c789b55e8057",
+        "subject": "project-052ed538af1ee603",
+        "predicate": "depends_on",
+        "object": "project-20dacd925aeceadc",
+        "evidence_ids": [
+          "e-867f5644580328d0235f47a8"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "llama.cpp v1.3.0 以 ggml v1.4.0 为张量计算后端，发布说明单列 ggml changes。",
+        "boundary": "限 v1.3.0 发布说明所列版本组合。",
+        "verification": "2026-12-31 打开 GitHub Release 原文，Overview 与 ggml changes 节明确版本对应与后端更新。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "documented_operation",
+          "source_locator": {
+            "e-867f5644580328d0235f47a8": "Overview; ggml changes"
+          },
+          "predicate_reason": "llama.cpp 的推理后端实质依赖 ggml 张量库，缺失 ggml 无法构建运行，故用 depends_on 而非单次采用的 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-867f5644580328d0235f47a8",
+            "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+            "event_date": "2026-12-31"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-bc3588142210bc99a52448a3",
         "subject": "project-ec8207a3dde607f7",
         "predicate": "uses",
@@ -34627,6 +34689,15 @@
           "r-a831b74955e8c8afb8359504",
           "r-0797f582ce5644e42159368c",
           "r-1a3eb21c495ed107de4f64a7"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-31-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-31",
+        "relation_ids": [
+          "r-b985ff738529c789b55e8057",
+          "r-46cd1f6a9a36f0b208c07ecd"
         ]
       },
       {
@@ -38628,8 +38699,8 @@
     },
     "health": {
       "verified_evidence": 184,
-      "evidence_with_relations": 85,
-      "entities_with_relations": 164,
+      "evidence_with_relations": 87,
+      "entities_with_relations": 168,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -43240,6 +43311,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-1c6c6ef8398bd5fde5aec0ca499e77db",
+          "relation_id": "r-b985ff738529c789b55e8057",
+          "event_id": "evt-b16b92cd63a443cd840a6503543921b8",
+          "evidence_id": "e-867f5644580328d0235f47a8",
+          "subject": "project-052ed538af1ee603",
+          "predicate": "depends_on",
+          "object": "project-20dacd925aeceadc",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "documented_operation",
+          "source_locator": "Overview; ggml changes",
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "source_event_date": "2026-12-31",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-1dc7305ce6cd23c61d6440a0a103f9d9",
           "relation_id": "r-b9598db8a7a49a952e0b5337",
           "event_id": "evt-eb69127b10cdf47fedf9b13af19e4bde",
@@ -44935,6 +45026,26 @@
           "source_url": "https://arxiv.org/abs/2612.24477v1",
           "source_event_date": "2026-12-15",
           "checked_date": "2026-12-28",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-c3113401c0cdf658b52e310b78127193",
+          "relation_id": "r-46cd1f6a9a36f0b208c07ecd",
+          "event_id": "evt-48344203492c780f0caeed9bc88b7665",
+          "evidence_id": "e-45fcabdece018f7a55138d9f",
+          "subject": "project-dc23ebec65925342",
+          "predicate": "implements",
+          "object": "concept-20eb05053a455715",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.49068",
+          "source_event_date": "2026-12-30",
+          "checked_date": "2026-12-31",
           "valid_from": null,
           "valid_to": null,
           "replacement_relation_id": null
@@ -47014,14 +47125,14 @@
       "feedback": [],
       "metrics": {
         "events": 184,
-        "active_assertion_anchors": 122,
+        "active_assertion_anchors": 124,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 112,
+        "structured_active_anchors": 114,
         "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "29ba26d468a1ec6026e51777bfc9f1493c8ef56abff1bcb50f39c7fdc67c51f3"
+      "snapshot": "69bbc0f4fa6d061a2b76f75938f7f9e0fc280493d9e29cd5c6170659f1ac64c8"
     }
   },
   "trends": {
