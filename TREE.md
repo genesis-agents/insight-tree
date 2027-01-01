@@ -76,6 +76,7 @@
         - [BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM 量子安全连接](nodes/e-2dd96597548fa88142766054.md) · 已核实
         - [Cloudflare 将后量子密码扩展至 WAN IPsec 与 Cloudflare One Appliance](nodes/e-5de8a6bf156e00477e08eb74.md) · 已核实
         - [Google 公布 Android 后量子网络栈路线：2027 年 1 月 X25519MLKEM768 成为 TLS 1.3 首选密钥交换，P-256 公共 CA 信任随后退出](nodes/e-cba27177366aa86fae2a0368.md) · 已核实
+        - [NIST 加速后量子迁移时间表：P-256 与 Ed25519 即刻弃用，2027 年底后禁用](nodes/e-abe21b8ee24a3908ce7a5e67.md) · 已核实
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实

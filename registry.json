@@ -19635,6 +19635,92 @@
       "entity_issues": []
     },
     {
+      "checked_date": "2027-01-01",
+      "event_date": "2026-12-30",
+      "title": "NIST 加速后量子迁移时间表：P-256 与 Ed25519 即刻弃用，2027 年底后禁用",
+      "parent": "sec-pqc",
+      "event_key": "nist-pqc-transition-acceleration-20261230",
+      "source_type": "标准组织官方公告（NIST）",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+      "summary": "NIST 2026-12-30 与 ODNI、ONCD、NSA、CISA 联合声明后修订密码算法过渡时间表：小于 384 位的椭圆曲线（含 P-256、Ed25519）即刻弃用、2027-12-31 后禁用（遗留验签与密钥重算除外），RSA 与 P-384 以上曲线 2028-12-31 后弃用，量子脆弱公钥算法计划 2032-12-31 后全面禁用，迁移目标为 ML-KEM、ML-DSA、SLH-DSA。",
+      "source_key": "url:https://nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+      "id": "e-abe21b8ee24a3908ce7a5e67",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "NIST",
+        "后量子密码",
+        "ML-KEM",
+        "P-256",
+        "Ed25519"
+      ],
+      "related": [],
+      "entities": [
+        "org-4bbefbbb5e93e5ee",
+        "tech-16e7fcb5f951c374"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "小曲线禁用",
+          "value": "2027-12-31 后禁用（P-256、Ed25519）",
+          "context": "NIST 官方公告修订时间表，2026-12-30"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "nist",
+            "mention": "NIST",
+            "verification": "公告为 NIST 官方发布，载明 NIST 修订过渡时间表并发布逐算法状态页面。",
+            "canonical_id": "org-4bbefbbb5e93e5ee"
+          },
+          {
+            "key": "mlkem",
+            "mention": "ML-KEM",
+            "verification": "公告载明迁移目标为 ML-KEM (FIPS 203)、ML-DSA (FIPS 204) 与 SLH-DSA (FIPS 205)。",
+            "canonical_id": "tech-16e7fcb5f951c374"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "rationale": "本条为 NIST 2026-12-30 新修订的加速过渡时间表（P-256/Ed25519 即刻弃用、2027 年底禁用），与近邻的既有 PQC 部署/标准事件在事件日期、主体动作与时间表内容上均不同，是独立的新政策事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 376,
+        "base_sha": "006c4e64d207fc2a85733a2b6fcc0b9b5762532a"
+      },
+      "path": "nodes/e-abe21b8ee24a3908ce7a5e67.md",
+      "resolved_entities": [
+        {
+          "id": "org-4bbefbbb5e93e5ee",
+          "name": "National Institute of Standards and Technology",
+          "type": "organization",
+          "matched_aliases": [
+            "NIST"
+          ]
+        },
+        {
+          "id": "tech-16e7fcb5f951c374",
+          "name": "ML-KEM",
+          "type": "technology",
+          "matched_aliases": [
+            "ML-KEM"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "厂商官方新闻稿（Vistra）",
       "checked_date": "2026-12-27",
       "event_date": "2026-12-02",
@@ -36080,7 +36166,7 @@
       "counts": {
         "legacy_unreviewed": 23,
         "pending": 74,
-        "closed": 93,
+        "closed": 94,
         "entity_candidates": 56,
         "relation_candidates": 58,
         "trend_candidates": 4
@@ -38300,6 +38386,14 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-abe21b8ee24a3908ce7a5e67",
+          "state": "closed",
+          "entities": [],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "关系在本班实体合入后以独立关系批次提交，证据阶段不内嵌关系候选以避免谓词角色误判。"
+        },
+        {
           "id": "e-ac93d383b606cb804ac35eae",
           "state": "closed",
           "entities": [],
@@ -39513,7 +39607,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 190,
+      "verified_evidence": 191,
       "evidence_with_relations": 88,
       "entities_with_relations": 170,
       "trends_with_related_evidence_pending_review": 35,
@@ -42514,6 +42608,18 @@
           "source_type": "原始论文预印本（arXiv）",
           "checked_date": "2027-01-01",
           "parent": "ai-operator-compiler"
+        },
+        {
+          "id": "evt-6d9e58ddb3fb436a9a1b1fc2ca3035a1",
+          "event_key": "nist-pqc-transition-acceleration-20261230",
+          "evidence_id": "e-abe21b8ee24a3908ce7a5e67",
+          "title": "NIST 加速后量子迁移时间表：P-256 与 Ed25519 即刻弃用，2027 年底后禁用",
+          "event_date": "2026-12-30",
+          "date_precision": "day",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines",
+          "source_type": "标准组织官方公告（NIST）",
+          "checked_date": "2027-01-01",
+          "parent": "sec-pqc"
         },
         {
           "id": "evt-6e153c307115314fe0ed04404a6cee8f",
@@ -48093,7 +48199,7 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 190,
+        "events": 191,
         "active_assertion_anchors": 125,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 115,
@@ -48101,7 +48207,7 @@
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "d796629eac34b764bff24d6399e3367782e2f4d7a3d8719ab8afae4fb3475dfa"
+      "snapshot": "7f72d69376eedbe4f8bd195184617a9118f6eb6ac847b1bdca48a75f0557038e"
     }
   },
   "trends": {
@@ -48795,7 +48901,7 @@
         "kind": "node",
         "id": "sec-pqc",
         "title": "后量子密码与安全协议演进",
-        "signals": 11,
+        "signals": 12,
         "publishers": 7,
         "organizations": [
           "org-1db9e4de9eaff213",
@@ -48812,7 +48918,7 @@
           1,
           0,
           0,
-          10
+          11
         ],
         "evidence_ids": [
           "e-5de8a6bf156e00477e08eb74",
@@ -48825,7 +48931,8 @@
           "e-bc0c70d58eaaf4d898fe71c9",
           "e-8b343e94deb09ffab4bc23eb",
           "e-cba27177366aa86fae2a0368",
-          "e-1516d443c91f71bd523216dc"
+          "e-1516d443c91f71bd523216dc",
+          "e-abe21b8ee24a3908ce7a5e67"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -49239,6 +49346,37 @@
         "candidates": []
       },
       {
+        "kind": "entity",
+        "id": "tech-16e7fcb5f951c374",
+        "title": "ML-KEM",
+        "signals": 5,
+        "publishers": 4,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-4bbefbbb5e93e5ee",
+          "org-ae51843234e102dd",
+          "org-fb3be125521e0c8f"
+        ],
+        "first": "2026-12-14",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-bc0c70d58eaaf4d898fe71c9",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-abe21b8ee24a3908ce7a5e67"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
         "kind": "node",
         "id": "o-device",
         "title": "光器件与集成光子",
@@ -49452,35 +49590,6 @@
           "e-641b369ac302c83f8bdb2d91",
           "e-2e34535db642df76aaf9111f",
           "e-6792573a9675bbcabbb97805"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-16e7fcb5f951c374",
-        "title": "ML-KEM",
-        "signals": 4,
-        "publishers": 3,
-        "organizations": [
-          "org-1db9e4de9eaff213",
-          "org-ae51843234e102dd",
-          "org-fb3be125521e0c8f"
-        ],
-        "first": "2026-12-14",
-        "last": "2026-12-24",
-        "quarters": [
-          0,
-          0,
-          0,
-          4
-        ],
-        "evidence_ids": [
-          "e-2dd96597548fa88142766054",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-bc0c70d58eaaf4d898fe71c9",
-          "e-8b343e94deb09ffab4bc23eb"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -50022,6 +50131,7 @@
               "e-6fde99dd770f789ebfe185e1",
               "e-8404fc9e9c942bd9d79bc14d",
               "e-8b343e94deb09ffab4bc23eb",
+              "e-abe21b8ee24a3908ce7a5e67",
               "e-bc0c70d58eaaf4d898fe71c9",
               "e-cba27177366aa86fae2a0368"
             ]
@@ -50039,10 +50149,11 @@
           "e-6fde99dd770f789ebfe185e1",
           "e-8404fc9e9c942bd9d79bc14d",
           "e-8b343e94deb09ffab4bc23eb",
+          "e-abe21b8ee24a3908ce7a5e67",
           "e-bc0c70d58eaaf4d898fe71c9",
           "e-cba27177366aa86fae2a0368"
         ],
-        "fingerprint": "fd3e16851365a9684782f7d899e3908f7751487b669a97f01d00bf1a129db81b"
+        "fingerprint": "6ffc69401627d5a082e506b5792ecf342c6f94b9696758024f848d2e51e55346"
       },
       {
         "key": "node|w-arch",
@@ -50592,6 +50703,31 @@
         "fingerprint": "2854292b429db9126288e50952b80ca3098bafdd80eb9ad7e7bf948c389c0d39"
       },
       {
+        "key": "entity|tech-16e7fcb5f951c374",
+        "title": "ML-KEM",
+        "theme": "security",
+        "members": [
+          {
+            "key": "entity|tech-16e7fcb5f951c374",
+            "evidence_ids": [
+              "e-2dd96597548fa88142766054",
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-8b343e94deb09ffab4bc23eb",
+              "e-abe21b8ee24a3908ce7a5e67",
+              "e-bc0c70d58eaaf4d898fe71c9"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-2dd96597548fa88142766054",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-abe21b8ee24a3908ce7a5e67",
+          "e-bc0c70d58eaaf4d898fe71c9"
+        ],
+        "fingerprint": "922b6f4e9de7d93059dc0a59997f0ce056641017489e305f00b000f840da11cc"
+      },
+      {
         "key": "entity|tech-523964194daadaf3",
         "title": "Direct-to-device satellite connectivity",
         "theme": "communication",
@@ -50640,29 +50776,6 @@
           "e-d779c48c530416b328988429"
         ],
         "fingerprint": "083ec2ed2a29ee5a8210f32e1af8f69ff84297687dbd1045af366acbe5c4069a"
-      },
-      {
-        "key": "entity|tech-16e7fcb5f951c374",
-        "title": "ML-KEM",
-        "theme": "security",
-        "members": [
-          {
-            "key": "entity|tech-16e7fcb5f951c374",
-            "evidence_ids": [
-              "e-2dd96597548fa88142766054",
-              "e-5ccd64236276a6b86dfb6baf",
-              "e-8b343e94deb09ffab4bc23eb",
-              "e-bc0c70d58eaaf4d898fe71c9"
-            ]
-          }
-        ],
-        "evidence_ids": [
-          "e-2dd96597548fa88142766054",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb",
-          "e-bc0c70d58eaaf4d898fe71c9"
-        ],
-        "fingerprint": "39d78619452e787f7a5674299d2010fb8b8fc8c6ba0638d69f740c2981d7298b"
       },
       {
         "key": "entity|tech-96dffd307f7b4bcc",
