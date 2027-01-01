@@ -4697,6 +4697,113 @@
           "source_url": "https://www.nrg.com/en/about/newsroom/2026/46251"
         }
       ]
+    },
+    {
+      "id": "project-052ed538af1ee603",
+      "name": "llama.cpp",
+      "type": "project",
+      "aliases": [
+        "llama.cpp"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-867f5644580328d0235f47a8",
+          "mention": "llama.cpp",
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
+      "id": "project-20dacd925aeceadc",
+      "name": "ggml",
+      "type": "project",
+      "aliases": [
+        "ggml"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-867f5644580328d0235f47a8",
+          "mention": "ggml",
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
+      "id": "project-dc23ebec65925342",
+      "name": "CD-Spec",
+      "type": "project",
+      "aliases": [
+        "CD-Spec"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-45fcabdece018f7a55138d9f",
+          "mention": "CD-Spec",
+          "source_url": "https://arxiv.org/abs/2612.49068"
+        }
+      ]
+    },
+    {
+      "id": "concept-20eb05053a455715",
+      "name": "Continuous Diffusion Language Models",
+      "type": "concept",
+      "aliases": [
+        "Continuous Diffusion Language Models",
+        "CDLM",
+        "连续扩散语言模型"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-45fcabdece018f7a55138d9f",
+          "mention": "连续扩散语言模型",
+          "source_url": "https://arxiv.org/abs/2612.49068"
+        }
+      ]
+    },
+    {
+      "id": "product-f60ed56a9c827589",
+      "name": "Android",
+      "type": "product",
+      "aliases": [
+        "Android"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "Android",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
+    },
+    {
+      "id": "concept-8047f9b1ae63bc2f",
+      "name": "X25519MLKEM768",
+      "type": "concept",
+      "aliases": [
+        "X25519MLKEM768"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "X25519MLKEM768",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
+    },
+    {
+      "id": "project-492fb3d79436037c",
+      "name": "Conscrypt",
+      "type": "project",
+      "aliases": [
+        "Conscrypt"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-cba27177366aa86fae2a0368",
+          "mention": "Conscrypt",
+          "source_url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+        }
+      ]
     }
   ]
 }
