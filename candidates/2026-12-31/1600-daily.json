@@ -71,6 +71,38 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "openxla.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "lightelligence.ai",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "equinix.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "oracle.com",
+      "status": "blocked",
+      "reason": "content HTTP 403",
+      "requests": 3
+    },
+    {
+      "domain": "lightmatter.co",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
     }
   ]
 }

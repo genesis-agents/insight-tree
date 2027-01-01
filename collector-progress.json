@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 10,
+    "requests": 19,
     "cap": 171,
-    "cursor": "ecoc2026.org"
+    "cursor": "lightmatter.co"
   },
   "day": {
     "date": "2026-12-31",
@@ -757,6 +757,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "openxla.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "lightelligence.ai": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "equinix.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "oracle.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "lightmatter.co": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -1190,5 +1217,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:45:14.180674Z"
+  "updated_at": "2027-01-01T00:46:01.244340Z"
 }

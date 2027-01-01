@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 10,
+    "requests": 19,
     "cap": 171,
-    "cursor": "ecoc2026.org"
+    "cursor": "lightmatter.co"
   },
   "day": {
     "date": "2026-12-31",
@@ -757,6 +757,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "openxla.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "lightelligence.ai": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "equinix.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "oracle.com": {
+        "status": "blocked",
+        "reason": "content HTTP 403",
+        "requests": 3
+      },
+      "lightmatter.co": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -4850,7 +4877,7 @@
       "route_url": "https://www.equinix.com/",
       "preferred_url": "https://www.equinix.com/",
       "route_kind": "page",
-      "digest": "46c7bd68ab3b54716b5475cbb9a7f71c9a83039b7f252dccf80b3cd9182a1fdd",
+      "digest": "89eebef900a2bec1701f6fd28add120210fa1d611e14cec6e4001017a22cabac",
       "etag": "W/\"2c2c5-662a05402f7ac-gzip\"",
       "modified": "Mon, 14 Dec 2026 23:23:24 GMT",
       "seen": [
@@ -4919,7 +4946,7 @@
         "0579003aa6a05ebef4a2ebb11b3e1b550fc7f5b15891f4a94095bda76b286a4e",
         "a18202050e08c242be5b01dfe51d4ef2cbe68e38dc51a8f9f1753f869116c596"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "ercot.com": {
       "route_url": "https://www.ercot.com/",
@@ -7091,8 +7118,12 @@
       ],
       "last_attempt_day": "2026-12-31"
     },
-    "lightelligence.ai": {},
-    "lightmatter.co": {},
+    "lightelligence.ai": {
+      "last_attempt_day": "2026-12-31"
+    },
+    "lightmatter.co": {
+      "last_attempt_day": "2026-12-31"
+    },
     "lightpathfiber.com": {
       "route_url": "https://lightpathfiber.com/",
       "preferred_url": "https://lightpathfiber.com/",
@@ -9361,7 +9392,7 @@
       "route_url": "https://openxla.org/",
       "preferred_url": "https://openxla.org/",
       "route_kind": "page",
-      "digest": "84d1f66b39705c1677039b1229b39be51462cfba226a6e68ebb10e2a4da3c433",
+      "digest": "0a7b4f0c3d81829f1a06223dad41a2b9c6309ebf8edef46eb99a746d6299683c",
       "etag": null,
       "modified": "Thu, 05 Nov 2026 16:01:39 GMT",
       "seen": [
@@ -9374,7 +9405,8 @@
         "c25d4b1dfb6c59ffb413a3bf8120945dd5b412072dd3f094baa2c95f54cd2915",
         "6cc9fe3a82164e9b272b9bfc6fb09329717c2398737b9cf62fcbecdd51b487eb",
         "080394747e2a0600d85dec3ab64257bcd42cce8a8adcdc1bd8f63e33a6a6d34b"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "connect.geant.org": {
       "last_attempt_day": "2026-12-30"
@@ -10474,6 +10506,9 @@
       "modified": null,
       "seen": [],
       "last_attempt_day": "2026-12-31"
+    },
+    "oracle.com": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -10634,5 +10669,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:45:14.180674Z"
+  "updated_at": "2027-01-01T00:46:01.244340Z"
 }
