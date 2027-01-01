@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "actions-53069865150-1",
+    "branch": "intake/issue-360-53069865150-1",
+    "base_sha": "0ca1cb5d6160dda114229b8581637a3bf3073bce",
+    "acquired_at": "2027-01-01T01:35:15.090071+00:00"
+  },
   "last_release": {
     "owner": "operator-security-admission-20261231-myc10x2t",
     "branch": "source-admission/2026-12-31-security-first-myc10x2t",
