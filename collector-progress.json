@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 82,
+    "requests": 91,
     "cap": 171,
-    "cursor": "mediatek.com"
+    "cursor": "schneider-electric.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -960,6 +960,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "mcgill.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "scaleway.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "megaport.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "microarch.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "schneider-electric.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -1393,5 +1421,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:51:41.475774Z"
+  "updated_at": "2027-01-01T00:52:29.368622Z"
 }

@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 82,
+    "requests": 91,
     "cap": 171,
-    "cursor": "mediatek.com"
+    "cursor": "schneider-electric.com"
   },
   "day": {
     "date": "2026-12-31",
@@ -960,6 +960,34 @@
         "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
+      },
+      "mcgill.ca": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "scaleway.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "megaport.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "feed"
+      },
+      "microarch.org": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "schneider-electric.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
       }
     },
     "slots": [
@@ -7980,9 +8008,9 @@
       "preferred_url": "https://www.mcgill.ca/",
       "route_url": "https://www.mcgill.ca/",
       "route_kind": "page",
-      "digest": "070cb8c634ed53b199279a3a747bbebd1beb9b83237c25340346ab7cb50c3bbe",
-      "etag": "W/\"1798610880-1\"",
-      "modified": "Wed, 30 Dec 2026 06:08:00 GMT",
+      "digest": "6579efaaedd7ce53a5db7b974028c7a887188f36ceb0660d40a37ea2fdba4931",
+      "etag": "W/\"1798700450-1\"",
+      "modified": "Thu, 31 Dec 2026 07:00:50 GMT",
       "seen": [
         "f80d8ddd0e2ce584fbad0644e5e8e6e7bea897148e3b86808de8c552c09da8e7",
         "75ba6949fa8359f78741c39b10010b8217e27afc8aeb7a97da27752162a9d0ce",
@@ -8036,7 +8064,7 @@
         "ec5b578c441429c7ae8da0b6fa79f8dadb40691a7bf65c229ab0787e3f95e748",
         "8a3d73ff4ed7991b8b54f4f1a44253b8d9758125f78c84b0dd9ef3754406df14"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "mediatek.com": {
       "route_url": "https://www.mediatek.com/",
@@ -8130,11 +8158,11 @@
       "last_attempt_day": "2026-12-31"
     },
     "megaport.com": {
-      "route_url": "https://www.megaport.com/",
+      "route_url": "https://www.megaport.com/blog/index.xml",
       "preferred_url": "https://www.megaport.com/blog/index.xml",
-      "route_kind": "page",
-      "digest": "11dd06bb7b260d4bd8dce59d18c1eff941d868775837f08d983f20d0cacc852f",
-      "etag": "\"b9d3d03ae3bc5485bb4e85be7d28f5ef-ssl\"",
+      "route_kind": "feed",
+      "digest": "a90bf0ee1880ab75697bce1000688f862d62381260800e18e2a588b2d182a751",
+      "etag": "\"b7c53c0a095f777aafb3e3bbf07673a6-ssl\"",
       "modified": null,
       "seen": [
         "c96d90cee0dda619c3187c168ad29764479481032803f0622656fdf19b70b511",
@@ -8213,8 +8241,88 @@
         "8663cc6b4c40784ca4744fa7a9f8f597453d8d5b2491febf7fa4d172ad01bd91",
         "4246a326cdc7774848a23d8e9c6fbd6ad88ae4b74cb840a2972bbdb04c6136e2",
         "6e3b659e111b751bce5a3eafe73faeda3b6fea0c1737bf1de828ba7443b6f982",
-        "9866330f38735daf1869c8aec73fd3597179ef07ecdfcbfc150f8a1f73dd4422"
-      ]
+        "9866330f38735daf1869c8aec73fd3597179ef07ecdfcbfc150f8a1f73dd4422",
+        "996bcabe3c7cdfd67462a7a6be03aacdd919e3b6907af15b800bf87a2808caee",
+        "89ea5c9d92b8e29def254cdb51c2794ebee5103237b2bb19de0e3eb918ea77f1",
+        "ebc806530af6f9f236c9e5bed2db90a1d788bce4ca8959826622a77af6769aab",
+        "4a53453e00dcce4e32cb4c77526cb4abd99e70699886b8728199319453d9f320",
+        "877560e27ba116d9ae37278d1879614edacffc8008f792305babcb1afefda8d0",
+        "196cce731c1a0074beefa0a4d7f6d2d4c98308c9f363555f7dc6779be1d92083",
+        "2f5c051aec7e10c5cbd17647e978485fcb0cff26274f6d0b6c52802c54e636c0",
+        "51cdc49ec98087c06e9aba3d2a2a76a5c0f95f79c25c5d9a226ce396d8871145",
+        "399673d71a542af3d3203c2e6b9ee1c2f0d6af93afa3393b943765de0fa6a30c",
+        "e505989b9285f133559a3f175b6931b3ba3b84c717ccee45930c760df6808bcd",
+        "5ece87fa6d733e1be828fdea1c86ec544575234d67172e611b98718b5c819faf",
+        "776d658ff4ac92ae8052fa90800807911a6e61c719febe0cea61f94a8bde8e5b",
+        "c6aa103e46098bd1da23554a13e621de18752c98a06315ac0c20f945c2b392f3",
+        "ee9723782a80226a565b2b500a96de072ed9bdbefe91f53677043a07c9e0481d",
+        "ea4ac6bd8b084194a104502d2eb4378b20eceafdd232cd3efb46415a6132ad05",
+        "2d031c0946b50717a79339a10b05a6a2a36c3fe79da5f6bf0ed9d6387af072e6",
+        "72fb3d1c1f684e3786fd0635390bfa70077e1ba6786ff4204577ac832f2cdbf1",
+        "5365f49e50ef3de72ff2087779668ce53eb4e99ecf881f581b035be581709249",
+        "548ae6d1751c66c39875c2e921be7b24012dee9c11e2123da2845cdb508602e2",
+        "3d37e816cd368b5ba58ff8fafb0eff538f219d3b0befa09f328337d2e1ec6608",
+        "ce2b72ed5b4dfba0c820b1a0a45c363ee7f5705d0c2da7b5fc74a51dee547358",
+        "88a9b3ff2fd89e9fc590fee1facd9feb19c53b42e70cdb1a8d2aad28eeeada3d",
+        "5b995993018835e0981357eb71354284f3f9721fa2625a75ce066123fa1ab89b",
+        "3c46e2e4f4e896198a35f9cf1cf24580624a71c9fb09a3d986d5670e7b70e2ab",
+        "27a6e16a8ed2619741a95d07ee8b8e84ea4dee1a73ccbd9928c43d18f253b529",
+        "a424f34c5557e9b8812b4e78480d0d83235469d59b2d3a7a4b37c81fbc66c117",
+        "3dede3e24046de0dae70a1b13a25b070b972b0d9fcc37438e1ece98caeabfc35",
+        "579ca655c0aa4a20d56644a37956629a8a3b8f29500bde0bd8dfe8c68ff6dee1",
+        "7847c102240e2ab2debccddc8b2ce01cf94cf2affa6424ecbb45b1b271563268",
+        "c25fb9b59f090fc3310b3b387c58df0268d1a3d4b69951c23f155f97913324e7",
+        "f25f565ee0e468f5ad9b55cb27033a3797d49d531df798c60c83148aa3e6f8bb",
+        "d13280de9187e03946b2344a18e9b4f45816aac2a14dd5dcadd65fe9652c1138",
+        "55e983d7342bdb76663f0ed5ce0f29414fd19835a6c713507a8d5400d04ad0fb",
+        "a1d7e5f2f3d098f2165397830b2ff06f6fa7ebac43b484bd453c0b2e3c0d67b5",
+        "c37721faa881e32b79ece23578c7512dc7cf6c8e4f7f45a0ff60606c36ed2991",
+        "c308accc598527ba4872074e012ffaf0fd22b6ddc84699a5f97cdfd828cc8b67",
+        "f66e104d842dc9ff841721655ef0a7908833329cda7bd3001d963270b6c4507c",
+        "7486c9867b60058197e70555fee39449fa90e135feedb58aa54b8e663290dc9e",
+        "aafcda726751275ec3bbe1a442f421b377331ef55362fe8e89017876846a4a5d",
+        "eee3f8e25ed662d7356d646486a9403f169e9e83e678305f68808707254f9105",
+        "1172902a4025a5094a93dda4897bc55daee129c02d62d464145ca1e68f9b0b05",
+        "edb36cf4904200f045243ce5bd3c7d3d4099195c36be0b449b5f676aa045f6fd",
+        "292e3533be2c0bda9524d0a8f57d8c140a70fe23c68527a981eebdb20aca842e",
+        "1f3cb933db86caef4765959ff2001c54bbe6f453e1c57b06aa0cfce847cfd90e",
+        "d6d3f3fa4f5a1aeba8e2bd80289890a2ccd387f836c756d1c56539d9ad43d31c",
+        "0ebbf7f5977578bd4f5551c80e451190d1843f94273c5904a9888b6111b53a93",
+        "5b937c3d4e4d9b4221c4e1c2aa3a3c5a733fd76e2cace33c481eb6ae784c46de",
+        "175b69a98bf83f724d73769e259786c5e3beb5a966aa18144e859f3a21533c2a",
+        "bc64a7b7b32cf53d6b93852a1191b751e8096e7699f381f122e34fc522d0070d",
+        "a873351e3b69e76287dc362790c23b2e49eb3c0f64515f65f5dd11d4d853c08f",
+        "4b6c6240de055a012f1cdd741aadc6e434a6c787753be9e5833e823fcf9fa773",
+        "7069de343bfc92724ee41927a821527c6904e64446f659efa82da229eabe23f8",
+        "491b41879aa664512660f4896d1f7c702f9a38f4c1d3419f0805743360332278",
+        "a2537c65dbcef497ada7a17711c5249278607fc346daedea2506b818ae565df6",
+        "bf6a3825567a387f6e8ebde37a57e62fdf23dfe6639f2593022d605f3e44b14c",
+        "ab52c50f42d1224d7664fd982b6d096adfe3fd0a24c2ca6ab0d964107685a970",
+        "3be06c1bc12f4e69af054e7040e4bc02f67a9e3730f056a438c006ac9ebf5c75",
+        "75401d8550430aa2b46f5604d4ff80fea5f2394285a9dcd7d611520e567a18c7",
+        "c12a29a817b69ede42b41fa3996412f5848f6ec3f253b9f7aefa4b7faa905028",
+        "c482e4d9b577bd8cd65c16f882a970429ddc3f9aabc5f154b3eda85d6e3fc30f",
+        "ec83cd522980129649aca79855fcf3aa0c578de4751c2544efc2dea3aa009915",
+        "276919d37063834c5e830596e5c156e8e3442caa98b40f5dba1794fe23e8150e",
+        "e16b3d280dc3709ce30b772a3cfcd73d10861ab09d922cbf49733e187af7898f",
+        "803a457cf97abf56715160051559976d48b5a97196e501dab489efd22572c8e3",
+        "6feac0393812b5d1acf766aeec60592f53214a02c594be116915643f9da25b2f",
+        "8fe08721b71f098b332acc748fe0c2ba57c3f3673ae3eb9981b10907a4cf8111",
+        "705b1517333259972657bc1c87eb69b17c6d2a56c456fb092094181cd6298411",
+        "dda64c9550d12591a6c7579e94b570fd716a6216c7a35486e224f9add12b91c1",
+        "ba287fa88720824f086e2dc1b1a018eba805716c59f16dcd410a4b0b9e93ad57",
+        "221edfb0a0af30ccd11fdeda1946ff8956a35b89005ac5932484efcf0a92f348",
+        "494c658bf663fd44c6f7b4921b1a3c0de203c6cb8c19342ed43019243ea6cdeb",
+        "539cf080d3d222a9258168a09ac67f444a6075ab41261498950cca99459c11b4",
+        "cce5418dd2d6a53e6ff30361ce409ac76be9a9c843d88ecaa2609c1942b3fcf1",
+        "97ca539c246c6c84f3c1725cc9d2e83bcd0e0b09b9a07c1c3c3bfeb44a42f5cd",
+        "fa5e9a428f0ee8f034b78948866eb34d6fde4849fe77a8154079b432a6e520e4",
+        "36152179df267303e01c21b54b119f0825963b2a69a7c547c85992f538d7ab31",
+        "61c6ca194f0d7d04db465d4e32dfeb52c15e751817d2aa2bdfcd10c22c466c4e",
+        "5ea3402b8b74170f3f1352aab665f4c53559e4b0745c3b4ba252a0639606c3d5",
+        "1e0ab4316417ae659d6c1d6b93dd5015ee87e51831cc533158966191e7076e14"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "meta.com": {
       "route_url": "https://www.meta.com/blog/rss/",
@@ -8263,7 +8371,7 @@
         "22395547371bdba2fc7a13e061b1308caa78106a152b4a6027d89e520c8d208f",
         "08dc2297cd13989a8f8aa082509e1d8571508540f51b5a01a5d34e0918ab300e"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "micron.com": {
       "route_url": "https://www.micron.com/",
@@ -11442,6 +11550,12 @@
         "2f313eeaebfdeafa07a9eeeefefc3b971d3f68530e68e041a0ba1d3b0f00e9d0"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "scaleway.com": {
+      "last_attempt_day": "2026-12-31"
+    },
+    "schneider-electric.com": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11602,5 +11716,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:51:41.475774Z"
+  "updated_at": "2027-01-01T00:52:29.368622Z"
 }
