@@ -1,7 +1,7 @@
 {
  "version": 1,
  "agent": "star-digest",
- "base_sha": "7e13e048e20f880a5d6b8eaf768830275db05e88",
+ "base_sha": "81eb5576bdcfd6718e264f0ec4eb261f189d34c3",
  "records": [
   {
    "id": "r-b985ff738529c789b55e8057",
@@ -47,6 +47,29 @@
      "e-45fcabdece018f7a55138d9f": "Abstract"
     },
     "predicate_reason": "CD-Spec 是实际实现跨块投机解码机制的方法并经实验验证，故用 implements 而非泛化关联。"
+   }
+  },
+  {
+   "id": "r-2f88300f343c8a5c0fbe7a6c",
+   "subject": "org-ad43d353cfba52bb",
+   "predicate": "uses",
+   "object": "tech-51deb08e9dcc846f",
+   "evidence_ids": [
+    "e-82f3fd35504808ae8be1d23c"
+   ],
+   "checked_date": "2026-12-31",
+   "statement": "香港理工大学团队在已部署空芯光纤链路上以全商用设备完成 C+L 满载 77.6 Tb/s 现场传输。",
+   "boundary": "限 2026-12-28 公布的现场试验配置，链路地点与光纤厂商未披露。",
+   "verification": "2026-12-31 打开 PolyU 官方新闻稿原文，合作方、介质与两组速率距离数字明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "experiment",
+    "source_locator": {
+     "e-82f3fd35504808ae8be1d23c": "首段与试验结果段"
+    },
+    "predicate_reason": "PolyU 团队实际采用空芯光纤作为传输介质完成试验，故用 uses 表达已落实的实验采用，而非研发或部署关系。"
    }
   }
  ]
