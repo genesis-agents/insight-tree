@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "lumentum.com"
+    "cursor": "reflection.ai"
   },
   "day": {
     "date": "2026-12-31",
@@ -872,6 +872,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "illinois.edu": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "ray.io": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "lunainc.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "inrs.ca": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "reflection.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1305,5 +1334,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:48:54.297031Z"
+  "updated_at": "2027-01-01T00:49:46.966574Z"
 }

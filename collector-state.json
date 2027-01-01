@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "lumentum.com"
+    "cursor": "reflection.ai"
   },
   "day": {
     "date": "2026-12-31",
@@ -870,6 +870,35 @@
       "lumentum.com": {
         "status": "accessed",
         "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "illinois.edu": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "ray.io": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "lunainc.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "inrs.ca": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "reflection.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -6723,7 +6752,7 @@
       "last_attempt_day": "2026-12-31"
     },
     "illinois.edu": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "imec-int.com": {
       "preferred_url": "https://www.imec-int.com/en",
@@ -6951,7 +6980,7 @@
         "f9af8d62fd7a8d0ac3b31ff69ca52b3618c9f5ca4000a166fda45a1d07f220d4",
         "ccd60850ad94a5461e9b5b77d4e68212397e91d45ca5077f3a0b162405f16d28"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "intel.com": {
       "preferred_url": "https://www.intel.com/content/www/us/en/homepage.html",
@@ -7705,7 +7734,8 @@
         "8a5da5ae6058e226a944bb4f3b84f40a6ecdd4b26ca83cfd2ed3953fbb112869",
         "4070cea86b755f09f7506301079625e0dfd1831eda8f8bfe7e8630b09b30a7c4",
         "ccc493e1cf540e70de90ef5b8be12cd80b73117718e59d7719e780b363450d5c"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "lynk.world": {},
     "macom.com": {
@@ -11025,6 +11055,41 @@
         "70feaf46da3a6a4b559fc00bff60e7b6b1cc8150d009a8bcb897601dfa2a71d5"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "ray.io": {
+      "route_url": "https://www.ray.io/",
+      "preferred_url": "https://www.ray.io/",
+      "route_kind": "page",
+      "digest": "f1b0c9fca7cb679781a9f1de3293d7cf82cac96fcdd0dff07d4206b3defe8512",
+      "etag": "\"7nijll3pqd3iv8\"",
+      "modified": null,
+      "seen": [
+        "b32b85e6922fec9acef69b87086ce5bc6bb3974cb7d83d4dc928ef0f610d984a",
+        "099f35efa0f6340c3676243d6a432acc66b7f815df89e2c47a3d6c38b0233d37"
+      ],
+      "last_attempt_day": "2026-12-31"
+    },
+    "reflection.ai": {
+      "route_url": "https://reflection.ai/",
+      "preferred_url": "https://reflection.ai/",
+      "route_kind": "page",
+      "digest": "3ac7d5aa54f37d6d9312090cfacc26d529fd133e6fe3422537cd86df30abd245",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "a7c02b85e81c224ef7c479ccd7673c375d7434cde9f25aff2adb1fd0286846f6",
+        "c4ed4f69a18f86597732b501c1a90fea9fa11dc206839dce5b3804c16d2543cc",
+        "0b85f858e47868c458a3470b4fdba635c81b50fc5314f04ebde56c46df50cc53",
+        "3a59d9ceb166607e3d46c7768f3c51bbaa32a50ed686fe0b4abe94fcda2bc695",
+        "304cd32e7f7351373e55581feb73176264e65bd242836e04beda2bbe5a45e199",
+        "c4cb5f22f530f6e4ec0d7c6e69ab03c4fdd9ced54a33c537e296989e4117825d",
+        "2948e4f52617e630537c9d938462bfa1c300e2374d1ce4913cee22e88d7f545b",
+        "4039cb72272ee4a21ba28a23c0c05d98dd32c6cdecaadd94092ab9bb542ce1fc",
+        "322be42877d3736e84c280fdfd3684b8b7329c77e69df90ea1d6c3d16c74a2fc",
+        "da1506a4a793b726294cad6ceb2218d7d3c1c446cfec73371cdd3e28aa2510a4",
+        "958b825b12e391dadf2f431e3761d261338b71830b3a5ea83092033dedc2ee5d"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11185,5 +11250,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:48:54.297031Z"
+  "updated_at": "2027-01-01T00:49:46.966574Z"
 }

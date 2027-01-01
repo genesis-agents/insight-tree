@@ -2907,6 +2907,110 @@
       "domain": "rambus.com",
       "key": "70feaf46da3a6a4b559fc00bff60e7b6b1cc8150d009a8bcb897601dfa2a71d5",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ray.io/join-slack",
+      "title": "Join Ray Slack",
+      "published_hint": "",
+      "domain": "ray.io",
+      "key": "b32b85e6922fec9acef69b87086ce5bc6bb3974cb7d83d4dc928ef0f610d984a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.ray.io/cookies",
+      "title": "Cookies",
+      "published_hint": "",
+      "domain": "ray.io",
+      "key": "099f35efa0f6340c3676243d6a432acc66b7f815df89e2c47a3d6c38b0233d37",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/project-iris",
+      "title": "Safety",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "a7c02b85e81c224ef7c479ccd7673c375d7434cde9f25aff2adb1fd0286846f6",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/blog",
+      "title": "Blog",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "c4ed4f69a18f86597732b501c1a90fea9fa11dc206839dce5b3804c16d2543cc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/about",
+      "title": "About",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "0b85f858e47868c458a3470b4fdba635c81b50fc5314f04ebde56c46df50cc53",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/careers",
+      "title": "Careers",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "3a59d9ceb166607e3d46c7768f3c51bbaa32a50ed686fe0b4abe94fcda2bc695",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/beam-model-card",
+      "title": "Beam Model card",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "304cd32e7f7351373e55581feb73176264e65bd242836e04beda2bbe5a45e199",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/contact",
+      "title": "Get in touch",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "c4cb5f22f530f6e4ec0d7c6e69ab03c4fdd9ced54a33c537e296989e4117825d",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/blog/beam-is-available",
+      "title": "Learn more",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "2948e4f52617e630537c9d938462bfa1c300e2374d1ce4913cee22e88d7f545b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/newsroom",
+      "title": "Newsroom",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "4039cb72272ee4a21ba28a23c0c05d98dd32c6cdecaadd94092ab9bb542ce1fc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/legal/privacy-policy",
+      "title": "Privacy Policy",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "322be42877d3736e84c280fdfd3684b8b7329c77e69df90ea1d6c3d16c74a2fc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/legal/terms-of-service",
+      "title": "Terms of Service",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "da1506a4a793b726294cad6ceb2218d7d3c1c446cfec73371cdd3e28aa2510a4",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://reflection.ai/legal/other-policies",
+      "title": "Other Policies",
+      "published_hint": "",
+      "domain": "reflection.ai",
+      "key": "958b825b12e391dadf2f431e3761d261338b71830b3a5ea83092033dedc2ee5d",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -3076,6 +3180,40 @@
       "domain": "lumentum.com",
       "status": "accessed",
       "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "illinois.edu",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "ray.io",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "lunainc.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "inrs.ca",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "reflection.ai",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
     }
