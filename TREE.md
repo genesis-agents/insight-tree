@@ -19,6 +19,7 @@
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [ZeroLattice 在单张 32GB RTX 5090 上运行 95.2B 模型：2M 上下文、解码 320–333 token/s](nodes/e-f78c7784cc5d8bcff6ffb950.md) · 已核实
+        - [llama.cpp 1.3.0 发布：磁盘级 MoE 缓存、稀疏 KV 卸载与持久化服务端提示缓存，新增 llama serve 服务模式](nodes/e-867f5644580328d0235f47a8.md) · 已核实
         - [lmdeploy 为昇腾增加 GLM-5.3-Flash 的 ModelSlim W8A8 量化推理支持](nodes/e-23e371bbda7ab66114b3cd42.md) · 已核实
         - [vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache](nodes/e-0a52ba949465d704a45a60b0.md) · 已核实
         - [vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格](nodes/e-783ae33a25c4813369710336.md) · 已核实
