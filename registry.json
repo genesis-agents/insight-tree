@@ -52312,7 +52312,7 @@
             "url": "https://www.sec.gov/edgar/search/"
           }
         ],
-        "last_checked": "2026-12-31",
+        "last_checked": "2027-01-01",
         "last_outcome": "无新数值"
       },
       {
@@ -52338,34 +52338,8 @@
             "url": "https://www.aboutamazon.com/news"
           }
         ],
-        "last_checked": "2026-12-31",
+        "last_checked": "2027-01-01",
         "last_outcome": "无新数值"
-      },
-      {
-        "id": "accelerator-scaleup-bandwidth",
-        "name": "单加速器 scale-up 互联带宽",
-        "state": "单时点",
-        "cadence": "代际",
-        "last": "2026-11-17",
-        "age_days": 44,
-        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
-        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
-        "watch": [
-          {
-            "name": "NVIDIA 新闻",
-            "url": "https://nvidianews.nvidia.com/"
-          },
-          {
-            "name": "AMD 新闻",
-            "url": "https://www.amd.com/en/newsroom.html"
-          },
-          {
-            "name": "Google Cloud 博客",
-            "url": "https://cloud.google.com/blog"
-          }
-        ],
-        "last_checked": "2026-12-26",
-        "last_outcome": "找到数值"
       },
       {
         "id": "open-model-active-params",
@@ -52686,39 +52660,35 @@
         ],
         "last_checked": "2026-12-31",
         "last_outcome": "找到数值"
+      },
+      {
+        "id": "accelerator-scaleup-bandwidth",
+        "name": "单加速器 scale-up 互联带宽",
+        "state": "单时点",
+        "cadence": "代际",
+        "last": "2026-11-17",
+        "age_days": 44,
+        "reason": "只有一个时点，需要补上一代/上一期或等下一期",
+        "collect": "官方规格中的 NVLink / Infinity Fabric / ICI 带宽，注明双向或单向。",
+        "watch": [
+          {
+            "name": "NVIDIA 新闻",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "name": "AMD 新闻",
+            "url": "https://www.amd.com/en/newsroom.html"
+          },
+          {
+            "name": "Google Cloud 博客",
+            "url": "https://cloud.google.com/blog"
+          }
+        ],
+        "last_checked": "2027-01-01",
+        "last_outcome": "无新数值"
       }
     ],
     "expectation_queue": [
-      {
-        "id": "prop:o-dci-lean",
-        "kind": "命题检验",
-        "title": "DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合",
-        "node": "o-dci-lean",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。 推翻：公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
-        "last_checked": "2026-12-29",
-        "last_outcome": "无新事实"
-      },
-      {
-        "id": "prop:o-dci-longhaul",
-        "kind": "命题检验",
-        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
-        "node": "o-dci-longhaul",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2028-12-31）",
-        "look_for": "成立：到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。 推翻：新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
-        "last_checked": "2026-12-29",
-        "last_outcome": "无新事实"
-      },
-      {
-        "id": "prop:o-dci-mofn",
-        "kind": "命题检验",
-        "title": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
-        "node": "o-dci-mofn",
-        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
-        "look_for": "成立：期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。 推翻：期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
-        "last_checked": "2026-12-29",
-        "last_outcome": "无新事实"
-      },
       {
         "id": "gap:baseline-2026-12-23:clues:0",
         "kind": "期望定位缺口",
@@ -52838,6 +52808,36 @@
         "look_for": "成立：期限内至少 3 个独立运营商的新建线路公开同时采用 C+L 与不低于 1.2T 的单波，或披露单纤对设计容量不低于 100 Tb/s。 推翻：期限内新建线路公开配置仍以 400G/800G 单波、仅 C 波段为主。",
         "last_checked": "2026-12-31",
         "last_outcome": "找到事实"
+      },
+      {
+        "id": "prop:o-dci-lean",
+        "kind": "命题检验",
+        "title": "DCI 光层做减法：CDA/TDA 与可插拔相干、IP 光融合",
+        "node": "o-dci-lean",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内至少 2 家运营商公开披露在网络中实际部署 CDA/TDA 或 IP 光融合架构（不只是厂商方案或计划）。 推翻：公开的新建 DCI 网络仍以 CDC ROADM 与独立转发器为主，或已宣布的融合项目推迟或取消。",
+        "last_checked": "2027-01-01",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:o-dci-longhaul",
+        "kind": "命题检验",
+        "title": "AI 园区驱动北美新建长途光纤路由，而非扩容旧路由",
+        "node": "o-dci-longhaul",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2028-12-31）",
+        "look_for": "成立：到期前 Zayo 公布的已投入服务新建里程超过其 15,000 路由英里计划的一半，或另有至少 2 家运营商公布可核实的 AI 专用新建长途路由并已开通。 推翻：新建计划推迟、缩减或只停留在宣布阶段，已开通里程没有增长。",
+        "last_checked": "2027-01-01",
+        "last_outcome": "无新事实"
+      },
+      {
+        "id": "prop:o-dci-mofn",
+        "kind": "命题检验",
+        "title": "北美运营商从卖暗纤转向交付托管专用光网络 MOFN",
+        "node": "o-dci-mofn",
+        "reason": "核查是否出现满足成立或推翻判据的新公开事实（期限 2027-12-31）",
+        "look_for": "成立：期限内再有至少 1 家北美大型运营商（Lumen、Zayo 以外）公开推出 MOFN 类产品，或有超大规模云厂商公开签订 MOFN 合同并披露规模。 推翻：期限内没有新增运营商产品、也没有云厂商公开签约，或现有产品下线；超大规模云仍以自租暗纤、自建光层为主。",
+        "last_checked": "2027-01-01",
+        "last_outcome": "无新事实"
       }
     ],
     "binding_queue": [
