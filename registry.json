@@ -31608,6 +31608,37 @@
         "semantic_contract": "structured"
       },
       {
+        "id": "r-2f88300f343c8a5c0fbe7a6c",
+        "subject": "org-ad43d353cfba52bb",
+        "predicate": "uses",
+        "object": "tech-51deb08e9dcc846f",
+        "evidence_ids": [
+          "e-82f3fd35504808ae8be1d23c"
+        ],
+        "checked_date": "2026-12-31",
+        "statement": "香港理工大学团队在已部署空芯光纤链路上以全商用设备完成 C+L 满载 77.6 Tb/s 现场传输。",
+        "boundary": "限 2026-12-28 公布的现场试验配置，链路地点与光纤厂商未披露。",
+        "verification": "2026-12-31 打开 PolyU 官方新闻稿原文，合作方、介质与两组速率距离数字明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "experiment",
+          "source_locator": {
+            "e-82f3fd35504808ae8be1d23c": "首段与试验结果段"
+          },
+          "predicate_reason": "PolyU 团队实际采用空芯光纤作为传输介质完成试验，故用 uses 表达已落实的实验采用，而非研发或部署关系。"
+        },
+        "sources": [
+          {
+            "id": "e-82f3fd35504808ae8be1d23c",
+            "source_url": "https://www.polyu.edu.hk/media/media-releases/2026/1228_polyu-collaborates-with-alibaba-cloud/",
+            "event_date": "2026-12-28"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-30d18d50017adf2d44230b3b",
         "subject": "project-e8795e623be803af",
         "predicate": "runs_on",
@@ -34842,6 +34873,14 @@
           "r-a831b74955e8c8afb8359504",
           "r-0797f582ce5644e42159368c",
           "r-1a3eb21c495ed107de4f64a7"
+        ]
+      },
+      {
+        "path": "ontology/relations/2026-12-31-evening-2.json",
+        "agent": "star-digest",
+        "checked_date": "2026-12-31",
+        "relation_ids": [
+          "r-2f88300f343c8a5c0fbe7a6c"
         ]
       },
       {
@@ -38860,8 +38899,8 @@
     },
     "health": {
       "verified_evidence": 185,
-      "evidence_with_relations": 87,
-      "entities_with_relations": 168,
+      "evidence_with_relations": 88,
+      "entities_with_relations": 170,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -45834,6 +45873,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-fb7b4d8e4e84fbbbf54645408d84de75",
+          "relation_id": "r-2f88300f343c8a5c0fbe7a6c",
+          "event_id": "evt-ca77d2e8a90d4de01ee742a1b98a2c4b",
+          "evidence_id": "e-82f3fd35504808ae8be1d23c",
+          "subject": "org-ad43d353cfba52bb",
+          "predicate": "uses",
+          "object": "tech-51deb08e9dcc846f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "首段与试验结果段",
+          "source_url": "https://www.polyu.edu.hk/media/media-releases/2026/1228_polyu-collaborates-with-alibaba-cloud/",
+          "source_event_date": "2026-12-28",
+          "checked_date": "2026-12-31",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-fbe23cb6f75c7f4e2ad03c611b6089de",
           "relation_id": "r-60904164d7b6952bffca516b",
           "event_id": "evt-7c8d6570f3afa3dc7b51b232461427f3",
@@ -47309,14 +47368,14 @@
       "feedback": [],
       "metrics": {
         "events": 185,
-        "active_assertion_anchors": 124,
+        "active_assertion_anchors": 125,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 114,
+        "structured_active_anchors": 115,
         "tasks": 147,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "8dce60af55fe4eb1a5eb66b3d88b6d2112fd82019b783f9e5890f7e04ea4a1ed"
+      "snapshot": "22834b67bf1455eb5ebffde4feab2570b6ab350f91a0039196f6f7283a9bcfc3"
     }
   },
   "trends": {
