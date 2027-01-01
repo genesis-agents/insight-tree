@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 100,
+    "requests": 111,
     "cap": 171,
-    "cursor": "mit.edu"
+    "cursor": "ntia.gov"
   },
   "day": {
     "date": "2026-12-31",
@@ -1016,6 +1016,33 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "siemens.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "nokia.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "northeastern.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "slac.stanford.edu": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "ntia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1449,5 +1476,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:53:17.155267Z"
+  "updated_at": "2027-01-01T00:54:15.240361Z"
 }

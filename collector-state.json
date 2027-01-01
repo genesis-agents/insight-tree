@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 100,
+    "requests": 111,
     "cap": 171,
-    "cursor": "mit.edu"
+    "cursor": "ntia.gov"
   },
   "day": {
     "date": "2026-12-31",
@@ -1016,6 +1016,33 @@
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
+      },
+      "siemens.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "nokia.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "northeastern.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "slac.stanford.edu": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "ntia.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -9051,9 +9078,9 @@
       "route_url": "https://www.nokia.com/",
       "preferred_url": "https://www.nokia.com/",
       "route_kind": "page",
-      "digest": "3d125b5ff2ec0bd96f0ebecc455563f3f4c378c91a4a0ba5783b159b5f877338",
+      "digest": "edc792078f5de2fc2ff28eefdda58ceca3aacab9aaefb011a73bf0050b813283",
       "etag": null,
-      "modified": "Sat, 26 Dec 2026 10:08:18 GMT",
+      "modified": "Thu, 31 Dec 2026 09:34:27 GMT",
       "seen": [
         "5a77ebb22fe3e2e629d75c0d6e50a00c65839c18fae446151f28b990450bf143",
         "3b53f08d70522bd12fb41202ccae17ee7e0eaa9705b5ee7a66bbef7a635daa63",
@@ -9134,11 +9161,17 @@
         "c6a23104bb9c2a5e10ff817c4c036f122487e8cc4f3a3f64c933833d1fe4f22c",
         "6ed5d07c3f998bf3000f370818fab55de4b5024617e3cf590c897f3980f5ec63",
         "a40306b327e106ae8fe857bb8b077d63d7dfcde7341ba7945738927be0953f1d",
-        "0377497e3ac219430b5c20e328e789e02ee12063afcd6167a201192675354de0"
-      ]
+        "0377497e3ac219430b5c20e328e789e02ee12063afcd6167a201192675354de0",
+        "5f7c06f629f4688f6a93efb66af0560e030db52eaa9088351f7fdfea8124d987",
+        "1cb9edde4ee6e9af9c4f091ec74d38df7ddfca3343e3eff90e8beb81c2086cf6",
+        "5df023b6658145e6713a625fe48a21b89b1cdc68d23b153b8801ec1bbfb74b10",
+        "6d414c4b25b8c88851246a59ecdae2284765a17710c14ee9af2f5b34f37ca94f",
+        "f57d3c5fc06e75ff5e17660f746d04592124e6055a84393115f670fb6d3fb296"
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "northeastern.edu": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "nrc.canada.ca": {
       "last_attempt_day": "2026-12-30"
@@ -9241,9 +9274,9 @@
       "route_url": "https://www.ntia.gov/",
       "preferred_url": "https://www.ntia.gov/",
       "route_kind": "page",
-      "digest": "a38caefe13313faaa8fb9b0a1165a2b5e81e9f6fc53d2fa04df3fba4725e3991",
+      "digest": "e53e6a2379872a76d3ef821e2f088714139febad4b068daf0491314f111f373e",
       "etag": null,
-      "modified": "Mon, 21 Dec 2026 08:26:14 GMT",
+      "modified": "Thu, 31 Dec 2026 22:09:04 GMT",
       "seen": [
         "dcb7423d84c5b57c7608bafda53c7551344f9cc61bddb22ac2e8bebc8d96f1cc",
         "6c2fc8e6060e1cbde15152d737cbdc15e9ea6929b12db6712803b9b899efef40",
@@ -9300,7 +9333,8 @@
         "e444887106b6fd8ee065e5081ae05ca037af17a161b0a9262ca31366a25c007b",
         "b1e92bfbbded6acbdede2249de391cc296088d34488e25f307ae0bc65885bbeb",
         "d105477248e955d016885363abdd79ece7d9ca94d8564e9751dcd55b1f502a43"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "nvidia.com": {
       "preferred_url": "https://www.nvidia.com/en-us/",
@@ -11638,6 +11672,13 @@
         "015215a299ca66412bbf2f86b0fd6fe65f7d0fbc6b3cbe4aff2ec3fbda3f2211"
       ],
       "last_attempt_day": "2026-12-31"
+    },
+    "siemens.com": {
+      "preferred_url": "https://www.siemens.com/en-us/",
+      "last_attempt_day": "2026-12-31"
+    },
+    "slac.stanford.edu": {
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11798,5 +11839,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:53:17.155267Z"
+  "updated_at": "2027-01-01T00:54:15.240361Z"
 }
