@@ -74,9 +74,9 @@
       "opencompute.org",
       "terraflowenergy.com"
     ],
-    "requests": 91,
+    "requests": 100,
     "cap": 171,
-    "cursor": "schneider-electric.com"
+    "cursor": "mit.edu"
   },
   "day": {
     "date": "2026-12-31",
@@ -985,6 +985,34 @@
         "route": "page"
       },
       "schneider-electric.com": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "mks.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "microsoft.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "semianalysis.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "nec.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 301",
+        "requests": 2
+      },
+      "mit.edu": {
         "status": "partial",
         "reason": "robots redirect pending",
         "requests": 1
@@ -8468,7 +8496,7 @@
       "preferred_url": "https://www.microsoft.com/en-us",
       "route_url": "https://www.microsoft.com/en-us",
       "route_kind": "page",
-      "digest": "aa81497b3c16cd46f892ac107ce013e32233ddd313eb131824067d10e88aa2ea",
+      "digest": "6e001412bc3ec8037b48954f750c14ff6910aa4d8bd38d00215a7048d6134ab0",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8541,9 +8569,10 @@
         "639e59b8864aab6bb43e7fedeb55da60c7c10fae8b5fc2479051167df5e6a9f3",
         "093eb272ac0909a65bd826788c98a924ac1cf8ba57a29734c0c78668c100e94a",
         "f546dd92a4624913daec2367cd3748cbbfdcfa0942290f7ef689b18f38979636",
-        "d0a313a9e801725cde6e2d75a08c3629805d1e4f07ca526116fac0120bbec4a3"
+        "d0a313a9e801725cde6e2d75a08c3629805d1e4f07ca526116fac0120bbec4a3",
+        "c83c9da9ad3dc6fcef6b5ded8a58fc6c9ee1eb098c1df2a300079406ddf23f40"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "mistral.ai": {
       "route_url": "https://mistral.ai/news/rss",
@@ -8665,7 +8694,7 @@
       "last_attempt_day": "2026-12-31"
     },
     "mit.edu": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2026-12-31"
     },
     "mitsubishielectric.com": {
       "last_attempt_day": "2026-12-31"
@@ -8674,8 +8703,8 @@
       "route_url": "https://www.mks.com/",
       "preferred_url": "https://www.mks.com/",
       "route_kind": "page",
-      "digest": "22044887fe6074d57cb654ba05814e0f85d7c4029f0242dce553d379885d0c20",
-      "etag": "W/\"48ab2-lSPT3fReaGdINWbVM4gcwJVBdDI\"",
+      "digest": "984f852cb0a75236f96108c17767290f3a0ec069955ca31a2d17dbe8c2ae097f",
+      "etag": "W/\"48a0f-camY6w6kAx/FTtmFq142t+wS46w\"",
       "modified": null,
       "seen": [
         "99106041840ef864e4f7e4dd081af73beb1551ef40d5bf3e1964a07b9eddec33",
@@ -8758,7 +8787,8 @@
         "82c0e3535e744ec839b7552fdbe4f21c18843b80a709b28d2db42165bc927dd0",
         "a40cb704f359a1bc8543185a74e70147089afe03edfeff1e710db4e6540b61ff",
         "c3ad0075e03b228ac93080b3d7ac9b9d04c51dbda32638e542979027dffc53dc"
-      ]
+      ],
+      "last_attempt_day": "2026-12-31"
     },
     "mlcommons.org": {
       "route_url": "https://mlcommons.org/comments/feed/",
@@ -8923,7 +8953,9 @@
       ],
       "last_attempt_day": "2026-12-31"
     },
-    "nec.com": {},
+    "nec.com": {
+      "last_attempt_day": "2026-12-31"
+    },
     "nist.gov": {
       "route_url": "https://www.nist.gov/",
       "preferred_url": "https://www.nist.gov/",
@@ -11556,6 +11588,56 @@
     },
     "schneider-electric.com": {
       "last_attempt_day": "2026-12-31"
+    },
+    "semianalysis.com": {
+      "route_url": "https://semianalysis.com/",
+      "preferred_url": "https://semianalysis.com/home/feed/",
+      "route_kind": "page",
+      "digest": "761b302243d69e898abec829f56730ad6a88fe8f686a71851835fca9a8b5de90",
+      "etag": null,
+      "modified": "Fri, 01 Jan 2027 00:48:47 GMT",
+      "seen": [
+        "7f241bec380ab202664dc8b72208523db8678bbcb382644788f51fc3ce9766f4",
+        "1cb451b1fce829d152951703508027c57fb2e8def3267ba38db73dcb5300dcb8",
+        "977b92480a39cfa47a2ccc619062b4f672daabef52c8479f2dfd7ee60cad5a06",
+        "8a7df18c13ee078c927d3ef03a0786dd2f91d00e108266126adfb44d12f02b54",
+        "28ce53ad320bf15620290b740bee9296e5657914e1ab9cb347c6bd1eff91c186",
+        "a778445f25e2f026c05fb2afe8925e9cabcdcc91c6a01d71a0ff1fed2414fabd",
+        "2650b97c627caf34e1e769c87fd66f25f46a9f85c3d4e17c64a38fcdb7f2cd2a",
+        "26e5f87298cecdaaa33fe4e8aa745e458814144c5ed07f53de34d9a7230f3d0c",
+        "35a709e3cc7c7bd1ffcf2c8f202b6eb10f88a7d4c622f7559406d6c742c32543",
+        "d0c7530cd1a19bc9379ba32b25ba652d0fb1ef34ae4afdaf1ec1eb2e3ec99714",
+        "26556727067f1ed590155da1d8f4e025adc049b478e23f109fbfff1b0359d4d1",
+        "6d7bcc697cedee8c785fb236b05c424a8c5825edbcee0cec27729c08a4a94e59",
+        "dfdf9a2276d44de02e6d0cde77d1be9a869dcce0befa27b7428ea02d51f5f888",
+        "089951b20cb8a90a4040b0dd356c4061d1e46aea09d96dac37eb009c77deb78c",
+        "4cde36f78ab835b64a396134c474d61b39ef9ba30501839bf84a8974a6df4e72",
+        "0a5ff46c8deeab045a008118d6c6f26307149708de9061902e44ae0c01dbe440",
+        "ae6062d5ba6fbf4a14c45e541bce706eb01a2652255d8d6baa50724a0247d17c",
+        "5b4310ecd9191d82ad50e97b58637bdf03f4310dfec7ec1501ca79f38275ecd2",
+        "cf7923cd68e585ffc3ecbb4b1e768baed0376b50f888103b912102f2e9712b5a",
+        "3bf55a4a74f534236e7614ca4d241d341993df7871501682ab7160dcc965ec4b",
+        "35ca25be723fe23b2c1243541b3560766d1568766a919b86a325743ffc9b7d33",
+        "fc4dcb878d0713273570778315488a75fba2b43b373fa18f4db3356756e8178f",
+        "ea03d9c7869b0aa557ae9b801d90c59fbf899c8830725eefc26ed48164bfae03",
+        "58a9f3fff57bb7a721d0b5f7646c1a339d7aa56c3ff88d5dea28b18a0c700bd0",
+        "066044ea9f3cf59a1fc59a46c72759f1f328be19f96e597c7b93022a1536a553",
+        "eade6dd582ebb9aa3d757d566a3b36147329400e17a958bdebe41061e5ddef85",
+        "99fcb8bc19f84badb283c58f429839380e8b5095bb3c6f19c46ab9ec72a2d0a6",
+        "0afd159c537f083766eaeed0d946b1f4cf920e69534e40508fe8028f2e55aaaf",
+        "92f9067d679dc7795fbd4ec9c69e883ca1a041962b67cf9a1902f94eb588cb91",
+        "18edf48d19edcc533d90ccebfb4629f8355fec46a5ee1558ec310547a92097c5",
+        "b7d4ac08d27210071e43ddb724f3bb40b049e95cedb18d241bd759ed47cf72b0",
+        "12490b0ede7ce98b45eda61ef804a7e62b38a105c936019b817bd75b35dbda4d",
+        "a32fb003e490ed596691fc4ae83c767daaed44f3a6a6f6a08cbb3795bd47c501",
+        "f799ba588c403af69fa5e05930b7f4c35ec705c50eef3405e243d0bc7eb65f4d",
+        "a4ee7122b6cc8162a43e2b27abd01ed459ccf174cd9b0d0b53ebc4464656b263",
+        "342727da3839874112654b2ffdc332b236f397df4c68b44b11c37474608866a7",
+        "c63805282d4bb466546ca961b92f56b656f07954cda79a14947c85d3038bb7ad",
+        "6a6f2c3a20e493b0c861f4d680e10b0eb08e10af29d1bd17da419a7cc4cc89cf",
+        "015215a299ca66412bbf2f86b0fd6fe65f7d0fbc6b3cbe4aff2ec3fbda3f2211"
+      ],
+      "last_attempt_day": "2026-12-31"
     }
   },
   "rounds": [
@@ -11716,5 +11798,5 @@
       "queue_path": "candidates/2026-12-31/1300-daily.json"
     }
   ],
-  "updated_at": "2027-01-01T00:52:29.368622Z"
+  "updated_at": "2027-01-01T00:53:17.155267Z"
 }
