@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 111,
+    "requests": 121,
     "cap": 171,
-    "cursor": "sentinelone.com"
+    "cursor": "broadcom.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -693,6 +693,35 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "vultr.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "ranovus.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "snyk.io": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -2341,17 +2370,17 @@
         "3c3d39da9ae59fb68b11742c21b25be2f09ce773c55ff6f4f1e3f697b067a3a8",
         "be1e8cc8bd7d0a272f2f78ece2242d06b883ad303158662cb32652d0104b8a56"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "broadcom.com": {
       "route_url": "https://www.broadcom.com/",
       "preferred_url": "https://www.broadcom.com/",
       "route_kind": "page",
-      "digest": "e79b5ece81f77096fbbdc0fc1e1bd1b6b405f2c0ce150f71a2674694ca148525",
+      "digest": "09b10e042bb9f1d5200a94fc36d96fb6e5183d7653562cc2b4f461f3eccd48d3",
       "etag": null,
-      "modified": "Wed, 30 Dec 2026 17:26:39 GMT",
+      "modified": "Thu, 31 Dec 2026 09:55:40 GMT",
       "seen": [],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "cablelabs.com": {
       "last_attempt_day": "2026-12-30"
@@ -11709,6 +11738,34 @@
     },
     "sentinelone.com": {
       "last_attempt_day": "2027-01-01"
+    },
+    "vultr.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "ranovus.com": {
+      "route_url": "https://ranovus.com/",
+      "preferred_url": "https://ranovus.com/comments/feed/",
+      "route_kind": "page",
+      "digest": "df5c0f1ab06a046c98850b4606ac97bfb4a87fc36a73724b76dff6c55ceb2645",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "snyk.io": {
+      "route_url": "https://snyk.io/",
+      "preferred_url": "https://snyk.io/blog/",
+      "route_kind": "page",
+      "digest": "05a1653c9a3b824a60059afb7d292ce3153f7ce26eb7e4fdd48b0aa3d50d9351",
+      "etag": "W/\"5mm72mtxr5jhof\"",
+      "modified": null,
+      "seen": [
+        "30a7ddffa8c23ead486d32cbf0fd836b737f48f4c1893848afe80299e0b89ff1",
+        "9575f1d002f989a5393945a83a550dda5226fea4e35881bc6fb29bcdc09e6e92",
+        "3e525870a5020dcfb9caf9309f4256e034dead2e7c86dea88d281c0b1b24feb6",
+        "43ce37f9aa4c5ba51cb1eb7249593638ae3e634c5e53ee638b2dc7519f263f1e"
+      ],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11918,5 +11975,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:58:04.496266Z"
+  "updated_at": "2027-01-02T01:58:58.118261Z"
 }

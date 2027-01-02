@@ -355,6 +355,38 @@
       "domain": "vllm.ai",
       "key": "3ee7af849234569cd421120625842962c0eba27a9631f21ce20c2dc6b8588af5",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
+      "title": "The Proof Is in the Pudding: The Best of Snyk Content in 2026",
+      "published_hint": "",
+      "domain": "snyk.io",
+      "key": "30a7ddffa8c23ead486d32cbf0fd836b737f48f4c1893848afe80299e0b89ff1",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
+      "title": "Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab",
+      "published_hint": "",
+      "domain": "snyk.io",
+      "key": "9575f1d002f989a5393945a83a550dda5226fea4e35881bc6fb29bcdc09e6e92",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://snyk.io/blog/vulnbump/",
+      "title": "VulnBump: Can AI Agents Fix Vulnerable Dependencies Without Breaking the Build?",
+      "published_hint": "",
+      "domain": "snyk.io",
+      "key": "3e525870a5020dcfb9caf9309f4256e034dead2e7c86dea88d281c0b1b24feb6",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://snyk.io/blog/announcing-snyk-agentic-appsec/",
+      "title": "Introducing Evo Agentic AppSec: Security That Keeps Up With AI Development",
+      "published_hint": "",
+      "domain": "snyk.io",
+      "key": "43ce37f9aa4c5ba51cb1eb7249593638ae3e634c5e53ee638b2dc7519f263f1e",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -717,6 +749,40 @@
       "status": "partial",
       "reason": "domain budget used by robots",
       "requests": 2
+    },
+    {
+      "domain": "berkeley.edu",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "vultr.com",
+      "status": "blocked",
+      "reason": "robots HTTP 403",
+      "requests": 2
+    },
+    {
+      "domain": "ranovus.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "snyk.io",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "broadcom.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

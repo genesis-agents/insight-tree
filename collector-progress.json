@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 111,
+    "requests": 121,
     "cap": 171,
-    "cursor": "sentinelone.com"
+    "cursor": "broadcom.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -693,6 +693,35 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "berkeley.edu": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "feed"
+      },
+      "vultr.com": {
+        "status": "blocked",
+        "reason": "robots HTTP 403",
+        "requests": 2
+      },
+      "ranovus.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "snyk.io": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "broadcom.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1197,5 +1226,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:58:04.496266Z"
+  "updated_at": "2027-01-02T01:58:58.118261Z"
 }
