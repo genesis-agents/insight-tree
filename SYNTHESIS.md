@@ -100,9 +100,9 @@ cadence 可为 baseline、weekly、monthly、quarterly、yearly（年度，1 月
 ## 发布与闭环
 
 1. 读取当前 main HEAD、AGENTS.md、GROWTH.md、STRUCTURE.md、DEDUP.md、AGENT_API.md、ENTITY_REVIEW.md、registry.json、entities.json、TREE.md、最近日志/回执/已发布报告/开放队列。对相关节点正文逐项查证，必要时重新打开原始公开来源。事件日期以实际记录为准，不将历史节点更新时间当事件日期。主动发现前期未覆盖主干、证据断层和待验证线索，为下一次 daily/weekly Agent 格式化研究问题。
-2. 每份报告单独从最新 main 创建 `synthesis/<cadence>-<period_end>` 唯一暂存分支，只新增一个 JSON 和更新生成的 tree.html（新报告会改变期望核查队列，因此允许同时提交 rebuild 重新生成的 registry.json 与 TREE.md，质量门禁重建比对，不能手改），禁止改变任何节点、字典、历史报告、工作流、规则，禁止手改 registry.json、TREE.md。运行 test_dedup、test_intake、test_structure_guard、test_entity_review、test_synthesis_guard、dedup.py、rebuild.py。将报告放入最新基线临时工作区，用真实 HEAD 计算 stats，测试/重建生成文件确定性。
-3. 创建独立受保护 PR，标题 `[Synthesis] <cadence> <period_end>`。专用 quality 门禁重算 stats、校验完整时间窗口与引用的已核验证据、核对数量、跨分支、独立事件/URL、文件范围、真实基线。规则校验不能代替 Agent 的事实/机制/语义审视。
-4. 逐项独立复核报告全文，确认同仓库分支、最新 main 等于 report.base_sha、PR head 实际 SHA、完整差异，仅允许报告与生成网页；核实同一 head 的 **push** 事件 quality 通过（GitHub Actions integration 15368），mergeable_state=clean 后使用 expected_head_sha 正常 merge。检查失败、拒绝或等待则不绕过；基线陈旧关闭本 Agent 的陈旧 PR 保存历史，从最新 main 重新审视并构建/提交。不得更新 main ref、强推或改变保护规则。不对其他分支添加 CI 空提交。
+2. （2027-01-02 起）不自建分支、不开 PR、不取写锁、不提交 registry.json/TREE.md/tree.html。报告完成后按 AGENT_API.md「发布上传」开 `[Agent Upload] publish <cadence> <period_end>` Issue，正文含完整报告 JSON（路径 `synthesis/<cadence>-<period_end>.json`）。服务端在最新 main 上运行与 quality 相同的 synthesis_guard（重算 stats、完整时间窗口、已核验证据引用、文件范围、真实基线），通过后获取研判线写锁并开受保护 PR；不通过则在 Issue 中给出原因，修正后重新加标签。规则校验不能代替 Agent 的事实/机制/语义审视。
+3. 读到 Publish receipt 后，对该 PR 分支推一次同文件树提交（AGENT_API.md 第 2 步，3 次调用），以触发 push quality；之后由服务端 `intake-finish.yml` 合并、释放写锁、发布 Pages 并关闭 Issue。不得更新 main ref、强推或改变保护规则。
+4. 调用预算（单个 20 次时段）：准入 4 + 原始来源复核至多 4（报告归纳已核实证据，只在判断依赖且未复核时重开原文）+ 开 publish Issue 1 + 读回执 1 + 同文件树推送 3 + 结案 4 = 17，留 3 次余量。若预计不足，先开 publish Issue 保存完整草稿（服务端会校验并保留），同文件树推送与结案留给下一研判时段；不得因预算丢弃已完成的草稿。
 5. 回读 main 的报告、树网页及质量，核对 Pages 部署（若不能直接打开，诚实说明）。周期洞察页展示真实历史报告、证据链接及 snapshot 数据。报告已入库只是研究判断归纳，不属于新证据或正式趋势状态变更。重要新趋势、已有命题改写和结构迁移仍独立候选人工审议。
 6. 每次回报实际时间区间、关键趋势/线索/大颗粒数量、代表判断、证据范围和缺失、后续检索方向、PR/commit/Pages URL。每日 Agent 和每周结构 Agent 读取最新 reports，把可验证问题作为候选检索/分类任务，不重复造叶或部门信息。
 

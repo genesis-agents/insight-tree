@@ -183,7 +183,7 @@ registry.json 不在 main 中：读 `control/derived` 分支的 `registry.json`�
 2. 约 1–2 分钟后读一次 Issue 评论：若是 Publish receipt，取其中 PR 分支的 head，推同文件树提交（3 次调用：读 commit、建 commit、force=false 更新 ref）；若是 rejected，按原因修正后重新加标签，本槽内最多一次。
 3. 服务端在 push quality 通过后合并、释放锁、发布 Pages 并关闭 Issue。下一槽开始时读一次 Issue 状态即可写 `layer_receipt` published（path 与关闭评论中的 merge commit）。
 
-整个发布约 6–7 次调用（原流程约 15 次），一个 20 次的槽能完成一份月报的起草与发布。
+整个发布约 5 次调用（开 Issue 1、读回执 1、推送 3；原流程约 15 次）。研判时段预算按 SYNTHESIS.md「发布与闭环」第 4 步：准入 4 + 原文复核至多 4 + 发布 5 + 结案 4 = 17。2027-01-01 的 12 月月报正是因为 12 次原文复核用尽预算、草稿未保存而丢失；今后预算不足时先开 publish Issue 保存完整草稿，下一时段只做推送与结案。
 
 ## 趋势角色的产出优先级（2027-01-01 起）
 
