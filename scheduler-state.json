@@ -2,24 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2027-01-02T00:00",
-    "owner": "manual-synthesis-20270102-monthly",
-    "role": "synthesis",
-    "started_at": "2027-01-02T04:46:40Z",
-    "deadline": "2027-01-02T04:56:40Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": null,
-    "synthesis_plan": {
-      "action": "initial",
-      "cadence": "monthly",
-      "period_start": "2026-12-01",
-      "period_end": "2026-12-31",
-      "path": "synthesis/monthly-2026-12-31.json",
-      "base_sha": "8ecfdee5991d4d9ffe3b859dd22ee17465af1feb"
-    }
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -178,9 +161,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2027-01-02T04:46:40Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2027-01-02T04:50:02Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -847,6 +830,33 @@
         "status": "not_attempted",
         "reason": "12月月报V5研究草稿已基于精确main生成及校验：191条已核实证据，129期内精确日期证据叶，2关键趋势、3重点线索、1大颗粒机会、2深度链、3主题审视、152新入库证据引用或逐条处置、36待命题化簇。12次原始来源访问，10个有效正文，1个403、1个防机器人页面未重核；没有429。正式发布未执行：本槽20次已全部安排（4准入+12来源+4结案），无余量完成独立树外审计及受保护PR/写锁闭环。本地草稿、专门校验、去重和重建完成；未取得写锁、未发布，欠报保留。SHA256 8ab4279453f3affbf6987486240d3cc4c6c86c989d2e4aa6bba520f504f3b797"
       }
+    },
+    {
+      "slot": "2027-01-02T00:00",
+      "owner": "manual-synthesis-20270102-monthly",
+      "role": "synthesis",
+      "started_at": "2027-01-02T04:46:40Z",
+      "deadline": "2027-01-02T04:56:40Z",
+      "requests": 17,
+      "phase": "admitted",
+      "cursor": null,
+      "synthesis_plan": {
+        "action": "initial",
+        "cadence": "monthly",
+        "period_start": "2026-12-01",
+        "period_end": "2026-12-31",
+        "path": "synthesis/monthly-2026-12-31.json",
+        "base_sha": "8ecfdee5991d4d9ffe3b859dd22ee17465af1feb"
+      },
+      "ended_at": "2027-01-02T04:50:02Z",
+      "outcome": "completed",
+      "note": "Manual synthesis trial (user: 现在系统跑一次). Draft written before admission from the exact main snapshot 8ecfdee with no external calls; inside the slot: 4 source re-checks (NIST 2026-12-30 deprecation, PJM 2026-12-22 auction PDF, Azure HCF 2026-12-15, Ericsson 2026-12-11), all consistent with the draft, no edits; publish Issue #430 -> server gate passed -> same-tree push -> required quality -> server merged PR #431 as bde745a. requests=17 counted per SYNTHESIS.md categories (4 admission, 4 source, 1 issue, 1 receipt read, 3 push, 4 close); status polling reads are not counted.",
+      "synthesis_receipt": {
+        "status": "published",
+        "reason": "December 2026 monthly report published via the publish Issue flow; merged by the server after required quality.",
+        "path": "synthesis/monthly-2026-12-31.json",
+        "merge_commit": "bde745a72e95cda33589da54670ac23f7712e8f4"
+      }
     }
   ],
   "coverage": {
@@ -1162,11 +1172,12 @@
     "kind": "manual",
     "authorization": "manual-synthesis-20270102-monthly",
     "allowed_slot": "2027-01-02T00:00",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "auto_retry": false,
     "max_requests": 20,
     "scope": "User-authorized one-time synthesis run (2027-01-02 '现在系统跑一次'): the exact next dispatch synthesis unit (monthly 2026-12-31) via the publish Issue flow. Draft prepared from the main snapshot without external calls; at most 4 source re-checks inside the slot. No retry. Slot moved from 01:30 to 00:00 before use (operator: run now; draft ready early).",
     "requires_review_before_recurring": true,
-    "owner": "manual-synthesis-20270102-monthly"
+    "owner": "manual-synthesis-20270102-monthly",
+    "outcome": "completed"
   }
 }
