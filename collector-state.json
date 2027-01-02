@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "top500.org"
+    "cursor": "p4.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -526,6 +526,33 @@
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 3,
+        "route": "page"
+      },
+      "openzrplus.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "mitre.org": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sigops.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "trane.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "p4.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
         "route": "page"
       }
     },
@@ -10113,7 +10140,7 @@
       "last_attempt_day": "2027-01-01"
     },
     "sigops.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "stanford.edu": {
       "route_url": "https://www.stanford.edu/",
@@ -11355,6 +11382,33 @@
         "b4189fe82a4fb97d8f81a0be45c861488c2a0deee08c649596d2d0c6a4ac8df9"
       ],
       "last_attempt_day": "2027-01-01"
+    },
+    "openzrplus.org": {
+      "route_url": "https://openzrplus.org/",
+      "preferred_url": "https://openzrplus.org/feed/",
+      "route_kind": "page",
+      "digest": "5f2ff0462de56c2b5be52c5a2c41fbbeb7ae13029205ca6f2295eaf1d9683126",
+      "etag": null,
+      "modified": "Sat, 02 Jan 2027 01:52:47 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "mitre.org": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "trane.com": {
+      "preferred_url": "https://www.trane.com/index.html",
+      "last_attempt_day": "2027-01-01"
+    },
+    "p4.org": {
+      "route_url": "https://p4.org/",
+      "preferred_url": "https://p4.org/comments/feed/",
+      "route_kind": "page",
+      "digest": "4f9fde723414ec94c2079377b2d61a7c8ec420d5b32d5e6606548740787ea70a",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11564,5 +11618,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:52:36.770037Z"
+  "updated_at": "2027-01-02T01:53:30.459417Z"
 }

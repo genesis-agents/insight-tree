@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 51,
+    "requests": 61,
     "cap": 171,
-    "cursor": "top500.org"
+    "cursor": "p4.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -526,6 +526,33 @@
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 3,
+        "route": "page"
+      },
+      "openzrplus.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "mitre.org": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sigops.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "trane.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "p4.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
         "route": "page"
       }
     },
@@ -1031,5 +1058,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:52:36.770037Z"
+  "updated_at": "2027-01-02T01:53:30.459417Z"
 }
