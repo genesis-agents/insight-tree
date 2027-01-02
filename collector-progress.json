@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 61,
+    "requests": 71,
     "cap": 171,
-    "cursor": "p4.org"
+    "cursor": "ndss-symposium.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -554,6 +554,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "ncsc.gov.uk": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "trendforce.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "packetfabric.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ndss-symposium.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
       }
     },
     "slots": [
@@ -1058,5 +1086,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:53:30.459417Z"
+  "updated_at": "2027-01-02T01:54:25.036809Z"
 }

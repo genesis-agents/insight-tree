@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 61,
+    "requests": 71,
     "cap": 171,
-    "cursor": "p4.org"
+    "cursor": "ndss-symposium.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -554,6 +554,34 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "ncsc.gov.uk": {
+        "status": "partial",
+        "reason": "robots redirect pending",
+        "requests": 1
+      },
+      "stanford.edu": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "trendforce.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "packetfabric.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ndss-symposium.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
       }
     },
     "slots": [
@@ -10146,8 +10174,8 @@
       "route_url": "https://www.stanford.edu/",
       "preferred_url": "https://www.stanford.edu/",
       "route_kind": "page",
-      "digest": "936ba1770b143ac078cf60db26067ceaaca10158b39f557a80ab862fffb5141f",
-      "etag": "\"13genyjfx6tgseb\"",
+      "digest": "bed9663d9f1c16f29eb81a2ab09da13457730e68d4df0a5916bc569cf26a3010",
+      "etag": "\"10a9trfv5slgs3r\"",
       "modified": null,
       "seen": [
         "79f7594b221980c868fabe2743d68c55b93b23e1812e7f1a6e8d38a0d08587d1",
@@ -10175,7 +10203,7 @@
         "1d27ec1223145f53104a4187f7f1f75b89be82451a6953681276dceeee54a3b2",
         "ce6e72749faa5fecc97485aac2a4014c11a5cbf4dea168fd13e67cb466e760d9"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "ubc.ca": {
       "route_url": "https://www.ubc.ca/",
@@ -11409,6 +11437,43 @@
       "modified": null,
       "seen": [],
       "last_attempt_day": "2027-01-01"
+    },
+    "ncsc.gov.uk": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "trendforce.com": {
+      "route_url": "https://www.trendforce.com/",
+      "preferred_url": "https://www.trendforce.com/news/",
+      "route_kind": "page",
+      "digest": "bacc0b61f5feee573a01b4685681c2bdec397f6cc1569d4261ecd4d6381eccea",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "a4d658c45751177733a0411543dea5e0275ce1987299ee23a510fb114ff22231",
+        "0cf74e3ed178ea76e10f4ab7f0b9cdbd85d53bc1da305ca3ae7cb4a1e6cc2fbe",
+        "6545bd44a555f2dcfd2bf96faf2ab5eb19c329ca3de5542613151ee8e75bab4a",
+        "79a94078ac645b52b08dcecf5f4ede912f2e81d6023a2a4dcba043a6bdf143f0",
+        "8cd10895dff3d88b110a8f8218de16f694d1c0615e1f460662ba426c89e31683",
+        "93d19cd8985e998592b5e69cf0b3824daf8b6cb0eec1cadc1e04fe13ebcf6ff9",
+        "9c85dcd98e9652ff4ca07de67470a2aa4221e2999e71e5c42cf774cf42517210"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "packetfabric.com": {
+      "route_url": "https://packetfabric.com/",
+      "preferred_url": "https://packetfabric.com/comments/feed",
+      "route_kind": "page",
+      "digest": "2c7c85be2d3c9ba1ec2513b5522996b1320f8c35157ebbb6160fadd18f4dda3d",
+      "etag": null,
+      "modified": "Sat, 02 Jan 2027 01:48:12 GMT",
+      "seen": [
+        "483eb3cbc04c3eed1d86bb52ead90262e8fb249c37e85bf2be6f50027ac05a75"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "ndss-symposium.org": {
+      "preferred_url": "https://www.ndss-symposium.org/",
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11618,5 +11683,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:53:30.459417Z"
+  "updated_at": "2027-01-02T01:54:25.036809Z"
 }

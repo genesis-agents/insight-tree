@@ -195,6 +195,70 @@
       "domain": "top500.org",
       "key": "b4189fe82a4fb97d8f81a0be45c861488c2a0deee08c649596d2d0c6a4ac8df9",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/from-1500-tools-to-12-passive-alignment",
+      "title": "CPO Coupling Deep Dive →",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "a4d658c45751177733a0411543dea5e0275ce1987299ee23a510fb114ff22231",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/advanced-packaging-hybrid-bonding",
+      "title": "Track 3D IC Trends →",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "0cf74e3ed178ea76e10f4ab7f0b9cdbd85d53bc1da305ca3ae7cb4a1e6cc2fbe",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/data-center-tracker-002",
+      "title": "Where Are AI Data Centers Going? Power Is the Key This issue tracks the latest hyperscaler data center build-outs across the US, Europe, Brazil, China, and other markets.",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "6545bd44a555f2dcfd2bf96faf2ab5eb19c329ca3de5542613151ee8e75bab4a",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/data-center-tracker-001",
+      "title": "TrendForce Data Center Tracker: Where AI Demand Lands How much data center capacity do hyperscalers still need to bring online, and how real are those plans? TrendForce verifies it",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "79a94078ac645b52b08dcecf5f4ede912f2e81d6023a2a4dcba043a6bdf143f0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/agentic-ai-cpu-gpu",
+      "title": "Not Just GPUs: Agentic AI Brings CPUs Back Agentic AI is driving a resurgence in CPU demand. Explore the structural rebalance and the competitive dynamics between Intel and rising ",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "8cd10895dff3d88b110a8f8218de16f694d1c0615e1f460662ba426c89e31683",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/memory-hierarchy-paradigm-shift",
+      "title": "Beyond HBM: AI Inference Reshapes the Memory Hierarchy KV Cache brings new capacity and bandwidth challenges. Unpack how HBF and SSD POD are filling the gap.",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "93d19cd8985e998592b5e69cf0b3824daf8b6cb0eec1cadc1e04fe13ebcf6ff9",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.trendforce.com/insights/cpo-testing-market-opportunities",
+      "title": "CPO Testing: The Last Mile to Mass Production As CPO moves toward commercialization, testing remains the critical bottleneck. Explore the four key testing stages and the CPO test e",
+      "published_hint": "",
+      "domain": "trendforce.com",
+      "key": "9c85dcd98e9652ff4ca07de67470a2aa4221e2999e71e5c42cf774cf42517210",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://packetfabric.com/blog/the-wan-is-now-cloud-service-and-so-can-you",
+      "title": "Latest Blog Post WAN as a Cloud Service: How NaaS Modernizes Your WAN The WAN is now a cloud service. See how network as a service (NaaS) turns your WAN into on-demand, cloud-like ",
+      "published_hint": "",
+      "domain": "packetfabric.com",
+      "key": "483eb3cbc04c3eed1d86bb52ead90262e8fb249c37e85bf2be6f50027ac05a75",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -393,6 +457,39 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "ncsc.gov.uk",
+      "status": "partial",
+      "reason": "robots redirect pending",
+      "requests": 1
+    },
+    {
+      "domain": "stanford.edu",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "trendforce.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "packetfabric.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "ndss-symposium.org",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 2
     }
   ]
 }
