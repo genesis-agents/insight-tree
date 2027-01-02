@@ -25,6 +25,7 @@ jobs:
         run: |
           git fetch -q origin control/insight-scheduler
           git show origin/control/insight-scheduler:scheduler-state.json > "$RUNNER_TEMP/scheduler.json"
+          python3 scripts/core/rebuild.py
           python3 scripts/pipeline/growth_health.py --scheduler "$RUNNER_TEMP/scheduler.json" --out "$RUNNER_TEMP/health.md" | tee "$RUNNER_TEMP/health.log"
           echo "stalled=$(grep -oP '^STALLED=\K\d+' "$RUNNER_TEMP/health.log")" >> "$GITHUB_OUTPUT"
       - name: Open, update or close the single alert issue

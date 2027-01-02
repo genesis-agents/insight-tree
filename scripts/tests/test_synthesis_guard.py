@@ -116,7 +116,7 @@ class SynthesisTests(unittest.TestCase):
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html')]),PATH)
         with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','tree.html'),('M','nodes/a.md')])
         self.assertEqual(changed_paths([('A',PATH),('M','tree.html'),('M','registry.json'),('M','TREE.md')]),PATH)
-        with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','registry.json')])
+        self.assertEqual(changed_paths([('A',PATH)]),PATH)  # derived views are no longer committed
         with self.assertRaises(ValueError):changed_paths([('A',PATH),('M','tree.html'),('M','entities.json')])
     def test_stale(self):
         with self.assertRaises(ValueError):validate(R,REPORT,'different',PATH)

@@ -1,6 +1,8 @@
 name: Publish GitHub Pages
 # Builds the public site from main's source files: rebuild derived registry/tree first,
-# then the same Jekyll build the legacy branch publisher used. Merges made by the server
+# then the same Jekyll build the legacy branch publisher used. Derived files are not in
+# git; this also appends the snapshot to control/derived for Agents that read the repo.
+# Merges made by the server
 # (GITHUB_TOKEN) do not start push workflows, so the finish step dispatches this; the
 # hourly schedule is a fallback so the site never lags main for long.
 on:
@@ -10,12 +12,12 @@ on:
   schedule:
     - cron: '23 * * * *'
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,6 +28,25 @@ jobs:
           ref: main
       - name: Regenerate derived registry, tree and TREE.md from sources
         run: python3 scripts/core/rebuild.py
+      - name: Publish the snapshot to control/derived for repository (connector) readers
+        # Append-only, fast-forward only: parent is the current control/derived head.
+        run: |
+          set -euo pipefail
+          main=$(git rev-parse HEAD)
+          printf '{"main_sha":"%s","generated_at":"%s"}\n' "$main" "$(date -u +%FT%TZ)" > derived-state.json
+          tree=$(for f in registry.json TREE.md derived-state.json; do
+            printf '100644 blob %s\t%s\n' "$(git hash-object -w "$f")" "$f"
+          done | git mktree)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git fetch -q --no-tags origin refs/heads/control/derived:refs/remotes/origin/control/derived 2>/dev/null; then
+            parent=(-p "$(git rev-parse refs/remotes/origin/control/derived)")
+          else
+            parent=()
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "derived: snapshot of main ${main:0:7}")
+          git push -q origin "$commit:refs/heads/control/derived"
+          rm derived-state.json
       - uses: actions/configure-pages@v5
       - uses: actions/jekyll-build-pages@v1
         with:

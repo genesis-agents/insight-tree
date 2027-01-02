@@ -13,6 +13,21 @@ class WriteLeaseTest(unittest.TestCase):
         for i,r in enumerate(refs[1:]):
             with self.assertRaises(Hold):acquire(s,owner=f"writer-{i+2:03}",ref=r,base=BASE,live_main=BASE,acquired_at="later")
             with self.assertRaises(Hold):check(s,ref=r,live_main=BASE,head=HEAD,merge_base=BASE)
+    def test_lanes_are_isolated(self):
+        self.assertEqual([lane_of(r) for r in ("intake/issue-1-2-1","entity/issue-3","structure/w","maint/x","synthesis/issue-4-5-1","trends/issue-6","discovery/run-issue-7","source-admission/a")],
+                         ["evidence"]*4+["research"]*2+["discovery"]*2)
+        self.assertNotEqual(control_ref("synthesis/issue-4-5-1"),control_ref("intake/issue-1-2-1"))
+        self.assertEqual(control_ref("maint/x")[0],"refs/heads/control/insight-write")
+        s=acquire(initial(),owner="actions-1-1",ref="intake/issue-1-2-1",base=BASE,live_main=BASE,acquired_at="now")
+        # another lane merged a report and a binding: evidence proposal stays fresh
+        self.assertTrue(check(s,ref="intake/issue-1-2-1",live_main=NEXT,head=HEAD,merge_base=BASE,
+                              changed_since_base=["synthesis/monthly-2026-12-31.json","trends/bindings/2027-01-02-x.json","discovery/runs/a.json"]))
+        # a new evidence leaf or code change on main makes it stale
+        for path in ("nodes/e-1.md","entities.json","scripts/core/rebuild.py"):
+            with self.assertRaises(Hold):check(s,ref="intake/issue-1-2-1",live_main=NEXT,head=HEAD,merge_base=BASE,changed_since_base=[path])
+        r=acquire(initial(),owner="actions-2-1",ref="synthesis/issue-4-5-1",base=BASE,live_main=BASE,acquired_at="now")
+        self.assertTrue(check(r,ref="synthesis/issue-4-5-1",live_main=NEXT,head=HEAD,merge_base=BASE,changed_since_base=["nodes/e-1.md"]))
+        with self.assertRaises(Hold):check(r,ref="synthesis/issue-4-5-1",live_main=NEXT,head=HEAD,merge_base=BASE,changed_since_base=["synthesis/weekly-2027-01-03.json"])
     def test_stale_main_and_no_valid_lease(self):
         with self.assertRaises(Hold):acquire(initial(),owner="writer-001",ref="intake/issue-145",base=BASE,live_main=NEXT,acquired_at="now")
         with self.assertRaises(Hold):check(initial(),ref="intake/issue-145",live_main=BASE,head=HEAD,merge_base=BASE)

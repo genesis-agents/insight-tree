@@ -11,6 +11,8 @@ if [[ -n "$existing" ]]; then echo "An entity PR is already open: $existing"; ex
 git fetch origin main --quiet
 git checkout --detach origin/main
 base=$(git rev-parse HEAD)
+# Derived views are not committed; generate main's snapshot for the checks below.
+python3 scripts/core/rebuild.py
 jq -r '.body // ""' "$work/issue.json" > "$work/submission.json"
 python3 scripts/tests/test_entity_review.py
 if ! python3 scripts/pipeline/entity_review.py --input "$work/submission.json" --issue "$ISSUE_NUMBER" --base-sha "$base" --receipt "$work/receipt.json" --apply; then
@@ -33,7 +35,7 @@ git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 # before creating/pushing the proposal. Busy or stale admission stops here.
 python3 scripts/pipeline/write_lease.py acquire --owner "actions-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --ref "$branch" --base "$base"
 git checkout -b "$branch"
-git add entities.json registry.json tree.html "proposals/entity-issue-$ISSUE_NUMBER.json"
+git add entities.json "proposals/entity-issue-$ISSUE_NUMBER.json"
 git commit -m "entity: issue #$ISSUE_NUMBER source-backed canonical candidates"
 python3 scripts/pipeline/entity_review.py --guard
 git push origin "HEAD:refs/heads/$branch"

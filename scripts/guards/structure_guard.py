@@ -12,6 +12,7 @@ from dedup import normurl
 from pathlib import Path
 from urllib.parse import urlparse
 from rebuild import read_node, ROOT
+from derived import registry_at
 
 GENERATED = {"registry.json", "TREE.md", "tree.html"}
 PROPOSAL = re.compile(r"proposals/structure-\d{4}-\d{2}-\d{2}-[a-z0-9_-]+\.json")
@@ -128,7 +129,7 @@ def main():
     require(git("merge-base",base_sha,"HEAD")==base_sha,"Main is not ancestor of structure branch")
     changes = [line.split("\t", 1) for line in git("diff", "--name-status", "--no-renames", base_sha, "HEAD").splitlines()]
     paths, prop_path = changed_paths(changes)
-    base = json.loads(git("show", f"{base_sha}:registry.json"))["nodes"]
+    base = registry_at(base_sha)["nodes"]
     new = [read_node(ROOT / path)[0] for path in paths]
     prop = json.loads((ROOT / prop_path).read_text(encoding="utf-8"))
     count = validate(base, new, prop, base_sha)

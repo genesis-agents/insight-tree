@@ -2,10 +2,9 @@
 # Server-side completion of a trusted intake proposal, started when the required
 # push-triggered quality run on an intake branch finishes. The Agent's last action
 # is the push that starts that run; merge, lease release, Pages and issue closure
-# happen here. Nothing is bypassed: GitHub still enforces the required check and
-# the strict up-to-date rule at merge time.
-#   quality passed on the PR head + main == admitted base -> merge, release, close
-#   main moved since admission                            -> close stale PR, release, regenerate
+# happen here. Nothing is bypassed: GitHub still enforces the required check at merge.
+#   quality passed on the PR head + lane paths unchanged on main -> merge, release, close
+#   main changed this lane's paths since admission               -> close stale PR, release, regenerate
 #   anything else                                         -> do nothing (PR and lease stay for review)
 set -euo pipefail
 repo=$GITHUB_REPOSITORY
@@ -25,18 +24,21 @@ head=$(jq -r .headRefOid <<<"$pr_json")
 
 git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-git fetch -q --no-tags origin main control/insight-write
-lease=$(git show origin/control/insight-write:writer-state.json | jq -c .lease)
+git fetch -q --no-tags origin main
+lease=$(python3 scripts/pipeline/write_lease.py show --ref "$branch")
 owner=$(jq -r '.owner // empty' <<<"$lease")
-[[ "$(jq -r '.branch // empty' <<<"$lease")" == "$branch" && "$owner" == actions-* ]] || { echo "Branch does not hold the server intake lease"; exit 0; }
+[[ "$(jq -r '.branch // empty' <<<"$lease")" == "$branch" && "$owner" == actions-* ]] || { echo "Branch does not hold its lane's server lease"; exit 0; }
 base=$(jq -r .base_sha <<<"$lease")
 live=$(git rev-parse origin/main)
 release() { python3 scripts/pipeline/write_lease.py release --owner "$owner" --ref "$branch" --pr "$pr"; }
+git fetch -q --no-tags origin "$head"
 
-if [[ "$live" != "$base" ]]; then
-  gh pr close "$pr" --repo "$repo" --comment "Server finish: main moved from ${base:0:7} to ${live:0:7} after admission; stale proposal closed, lease released, regenerating from latest main." >/dev/null
+# Other lanes may merge in between (disjoint paths); only a change to this lane's own
+# paths since admission makes the proposal stale.
+if ! why=$(python3 scripts/pipeline/write_lease.py check --ref "$branch" --head "$head" 2>&1); then
+  gh pr close "$pr" --repo "$repo" --comment "Server finish: ${why#Write gate held: } (base ${base:0:7}, main ${live:0:7}); stale proposal closed, lease released, regenerating from latest main." >/dev/null
   release
-  # workflow_dispatch is the event GITHUB_TOKEN may start; intake re-dedups on the new main.
+  # workflow_dispatch is the event GITHUB_TOKEN may start; the upload is re-validated on the new main.
   gh workflow run agent-intake.yml --repo "$repo" -f issue="$issue"
   exit 0
 fi

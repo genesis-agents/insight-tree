@@ -237,6 +237,7 @@ def main():
     show=lambda sha,path:json.loads(g('show',f'{sha}:{path}'))
     reports={path:show(base,path) for path in g('ls-tree','-r','--name-only',base,'synthesis').splitlines() if report_file(path)}
     state=json.load(open(a.state,encoding='utf-8')) if a.state else {}
-    print(json.dumps(plan(date.fromisoformat(a.today),base,reports,show(base,'registry.json'),lambda sha:show(sha,'registry.json'),state),ensure_ascii=False,indent=2))
+    from derived import registry_at
+    print(json.dumps(plan(date.fromisoformat(a.today),base,reports,registry_at(base),registry_at,state),ensure_ascii=False,indent=2))
 
 if __name__=='__main__':main()
