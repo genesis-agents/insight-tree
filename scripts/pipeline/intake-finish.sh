@@ -44,8 +44,9 @@ fi
 gh pr merge "$pr" --repo "$repo" --merge --match-head-commit "$head"
 release
 merge=$(gh pr view "$pr" --repo "$repo" --json mergeCommit -q .mergeCommit.oid)
-# A merge made with GITHUB_TOKEN does not start a Pages build; request it explicitly.
-gh api -X POST "repos/$repo/pages/builds" >/dev/null || echo "Pages build request failed; the next push will publish."
+# A merge made with GITHUB_TOKEN does not start push workflows; publish the site explicitly
+# (workflow_dispatch is allowed; pages.yml also runs hourly as a fallback).
+gh workflow run pages.yml --repo "$repo" --ref main || echo "Pages dispatch failed; the hourly run will publish."
 gh issue close "$issue" --repo "$repo" --reason completed \
   --comment "Server finish: required quality passed on ${head:0:7}; merged as ${merge:0:7}; lease released." >/dev/null
 echo "Merged PR $pr as $merge"
