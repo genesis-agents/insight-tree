@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 101,
+    "requests": 111,
     "cap": 171,
-    "cursor": "prysmian.com"
+    "cursor": "sentinelone.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -665,6 +665,34 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "sei.cmu.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "vllm.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "qualcomm.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sentinelone.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -1169,5 +1197,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:57:11.979692Z"
+  "updated_at": "2027-01-02T01:58:04.496266Z"
 }

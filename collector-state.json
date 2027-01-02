@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 101,
+    "requests": 111,
     "cap": 171,
-    "cursor": "prysmian.com"
+    "cursor": "sentinelone.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -662,6 +662,34 @@
         "route": "page"
       },
       "prysmian.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sei.cmu.edu": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aws.amazon.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "vllm.ai": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "qualcomm.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sentinelone.com": {
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
@@ -2116,7 +2144,7 @@
         "28594b5c470c19a6bcd9979d40e5e72cfc362f2164a43ef7d3067c1a9aebf0a2",
         "3da32c11a0bad4506628a9f447c449670be1486774a028849151e16e191f227b"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "ayarlabs.com": {
       "last_attempt_day": "2026-12-30"
@@ -11644,6 +11672,43 @@
     },
     "prysmian.com": {
       "last_attempt_day": "2027-01-01"
+    },
+    "sei.cmu.edu": {
+      "route_url": "https://sei.cmu.edu/",
+      "preferred_url": "https://sei.cmu.edu/news/",
+      "route_kind": "page",
+      "digest": "e963b814b590e21b27482d857e3819ab747c6949768f4120ef0cc8b1ce747746",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "c6d6740d0a22996cc297ae0cdec07d4158995f78289605584caaf678f05b4e1e",
+        "be1bae8d06155ccbca372c6316aecbc74ef806537e999cd160f7500a0789580c",
+        "9c0cb8a31b26b1353cc58950815e4711e79bf52bf481b3a1ac3a7c9af2e69235",
+        "9becb2963f68527fe2b6ce27f868d607141ccd7bd1a2ec2d73ae29f268bbf2d0",
+        "811d73190953bae98d132b030f4f88014ce7c700885c79d0df9561ba9ee0ed02",
+        "5bee0bc5f8076a17241ee611105c72a5dc58e56e9b5fa2457038bce0434063b9",
+        "e0489507fcffe622c14b023656ca9e680b3b3fd8753541d8fc2f5788f7c12c52"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "vllm.ai": {
+      "route_url": "https://vllm.ai/",
+      "preferred_url": "https://vllm.ai/blog",
+      "route_kind": "page",
+      "digest": "8499f8966bbee9d36f0edb9b79bbf62544ede6fed2dd12de0362485a95cadff9",
+      "etag": "\"hbcncgxweo2h1s\"",
+      "modified": null,
+      "seen": [
+        "06f0c76680369c0bca53bd261713638082df21fa97a212f9466f6812bd8bf05c",
+        "3ee7af849234569cd421120625842962c0eba27a9631f21ce20c2dc6b8588af5"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "qualcomm.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "sentinelone.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11853,5 +11918,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:57:11.979692Z"
+  "updated_at": "2027-01-02T01:58:04.496266Z"
 }

@@ -283,6 +283,78 @@
       "domain": "openssf.org",
       "key": "b8b7d9953a0579a5583fbebec0a2dd398c17581ef2eb8b16d53ecd28d931596d",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/ai-robustness-tool-increases-trust-in-artificial-intelligence/",
+      "title": "AI Robustness Tool Increases Trust in Artificial Intelligence",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "c6d6740d0a22996cc297ae0cdec07d4158995f78289605584caaf678f05b4e1e",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/analyzing-tradeoffs-and-zero-trust-principles-in-weapon-systems/",
+      "title": "Analyzing Tradeoffs and Zero Trust Principles in Weapon Systems",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "be1bae8d06155ccbca372c6316aecbc74ef806537e999cd160f7500a0789580c",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/pentagon-releases-sei-framework-for-defense-software-system-modernization/",
+      "title": "Pentagon Releases SEI Framework for Defense Software System Modernization",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "9c0cb8a31b26b1353cc58950815e4711e79bf52bf481b3a1ac3a7c9af2e69235",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/sei-defines-framework-for-national-security-cyber-research/",
+      "title": "SEI Defines Framework for National Security Cyber Research",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "9becb2963f68527fe2b6ce27f868d607141ccd7bd1a2ec2d73ae29f268bbf2d0",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/carnegie-mellon-university-names-jason-brown-next-director-and-ceo-of-the-software-engineering-institute/",
+      "title": "November 2, 2026 Carnegie Mellon University Names Jason Brown Next Director and CEO of the Software Engineering Institute Brown will lead the SEI as it drives the frontiers of soft",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "811d73190953bae98d132b030f4f88014ce7c700885c79d0df9561ba9ee0ed02",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/sei-fellow-john-goodenough-named-to-acm-sigsoft-software-engineering-academy/",
+      "title": "August 7, 2026 SEI Fellow John Goodenough Named to ACM SIGSOFT Software Engineering Academy The new body honors software engineering luminaries, including Goodenough, SEI co-founde",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "5bee0bc5f8076a17241ee611105c72a5dc58e56e9b5fa2457038bce0434063b9",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://sei.cmu.edu/news/paul-nielsen-to-conclude-over-two-decades-of-guiding-the-seis-growth-and-success/",
+      "title": "February 3, 2026 Paul Nielsen to Conclude Over Two Decades of Guiding the SEI's Growth and Success Nielsen will transition out of his role as director and chief executive officer o",
+      "published_hint": "",
+      "domain": "sei.cmu.edu",
+      "key": "e0489507fcffe622c14b023656ca9e680b3b3fd8753541d8fc2f5788f7c12c52",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "title": "📝 Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "published_hint": "",
+      "domain": "vllm.ai",
+      "key": "06f0c76680369c0bca53bd261713638082df21fa97a212f9466f6812bd8bf05c",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "title": "✨ MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "published_hint": "",
+      "domain": "vllm.ai",
+      "key": "3ee7af849234569cd421120625842962c0eba27a9631f21ce20c2dc6b8588af5",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -609,6 +681,39 @@
     },
     {
       "domain": "prysmian.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "sei.cmu.edu",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "vllm.ai",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "qualcomm.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "sentinelone.com",
       "status": "partial",
       "reason": "domain budget used by robots",
       "requests": 2
