@@ -54599,6 +54599,36 @@
     ],
     "expectation_queue": [
       {
+        "id": "gap:monthly-2026-12-31:key_trends:2",
+        "kind": "期望定位缺口",
+        "title": "KV 独立成层",
+        "node": null,
+        "reason": "monthly-2026-12-31 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "缺少 KV 存储产品的出货量、收入或采购披露，无法定位市场预期阶段。",
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "gap:monthly-2026-12-31:key_trends:3",
+        "kind": "期望定位缺口",
+        "title": "柔性并网",
+        "node": null,
+        "reason": "monthly-2026-12-31 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "缺少柔性并网合同的规模与价格披露，无法定位市场预期阶段。",
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
+        "id": "gap:monthly-2026-12-31:major_topics:1",
+        "kind": "期望定位缺口",
+        "title": "推理栈跨硬件",
+        "node": null,
+        "reason": "monthly-2026-12-31 中这一项还没有可放上期望曲线的公开事实",
+        "look_for": "缺少各硬件推理市场份额或采购数据，无法定位市场预期阶段。",
+        "last_checked": null,
+        "last_outcome": null
+      },
+      {
         "id": "prop:n-scaleup-eth",
         "kind": "命题检验",
         "title": "纵向扩展交换以以太网为主，专用 UALink 交换难量产",
@@ -54647,26 +54677,6 @@
         "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
         "last_checked": "2026-12-31",
         "last_outcome": "无新事实"
-      },
-      {
-        "id": "gap:monthly-2026-11-30:clues:0",
-        "kind": "期望定位缺口",
-        "title": "开放超节点互联中的内存语义与网络语义仍需按工作负载区分",
-        "node": null,
-        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-31",
-        "last_outcome": "无新事实"
-      },
-      {
-        "id": "gap:monthly-2026-11-30:clues:1",
-        "kind": "期望定位缺口",
-        "title": "microLED 芯片间光互联应补齐链路工程与生产验证",
-        "node": null,
-        "reason": "monthly-2026-11-30 中这一项还没有可放上期望曲线的公开事实",
-        "look_for": "能说明期望升降的公开市场事实：订单、商用或规模部署、融资与并购、推迟、退出、监管决定、财报披露",
-        "last_checked": "2026-12-31",
-        "last_outcome": "找到事实"
       },
       {
         "id": "gap:weekly-2026-12-27:major_topics:0",
