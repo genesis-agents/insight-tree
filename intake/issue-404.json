@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "issue": 404,
+  "base_sha": "9fd8210ec0ef08228b55ed0d5edd96a34f54f0a6",
+  "agent": "star-digest",
+  "accepted_count": 4,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-7ee1c3deb7b09ffbf16028bf",
+      "event_key": "att-open-ran-70-percent-traffic-20261216",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-dbaf909ea5fcbad7450a9d72",
+          "title": "T-Mobile 在商用网络少数站点以 AI-RAN 承载真实用户流量：Nokia 构建、NVIDIA Aerial RAN Computer 驱动",
+          "score": 0.431,
+          "title_similarity": 0.332,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d",
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "t-mobile-ai-ran-live-commercial-traffic-20261203"
+        },
+        {
+          "id": "e-w-6g-ran-ericsson-20261221",
+          "title": "Ericsson 披露 3GPP 6G RAN 架构进展",
+          "score": 0.427,
+          "title_similarity": 0.423,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "ericsson-3gpp-6g-ran-architecture-blog-20261221"
+        },
+        {
+          "id": "e-a4de66cea520476845100b4b",
+          "title": "Ericsson 称其 AI RAN 已在商用客户网络中超过 6 万个站点运行，基于自研 Ericsson Silicon 与多核架构",
+          "score": 0.414,
+          "title_similarity": 0.394,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-ai-ran-live-60000-sites-20261211"
+        },
+        {
+          "id": "e-a9a6713cd732cce12f852ab2",
+          "title": "Ericsson 与 Orange Spain 在马德里现网完成 AI 原生链路自适应试验，频谱效率提升 10%",
+          "score": 0.363,
+          "title_similarity": 0.231,
+          "shared_entities": [
+            "org-ericsson",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "ericsson-orange-spain-ai-ran-scheduler-20261203"
+        },
+        {
+          "id": "e-fff172352e9764356a52954a",
+          "title": "SoftBank 与 Nokia 将于 2027 年在 SoftBank 商用网络开展 AI-RAN 现场试验：anyRAN 运行于 AITRAS",
+          "score": 0.352,
+          "title_similarity": 0.239,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d",
+            "tech-ran"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "softbank-nokia-ai-ran-commercial-network-trial-2027-20261020"
+        }
+      ],
+      "resolved_entities": [
+        "org-2ab6d53e717a0e0d",
+        "org-ericsson",
+        "org-f745a15153c4dacf",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_proposition",
+      "reason": "compare with approved propositions (stance 支持/反证/无关 + rationale): w-ai-ran-cpu",
+      "propositions": [
+        "w-ai-ran-cpu"
+      ]
+    },
+    {
+      "record": 1,
+      "candidate_id": "e-4d2d95472fcbd01efeba45ac",
+      "event_key": "post-quantum-openid-connect-measurement-arxiv-2612-40065-20261224",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-8b343e94deb09ffab4bc23eb",
+          "title": "已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768",
+          "score": 0.486,
+          "title_similarity": 0.23,
+          "shared_entities": [
+            "tech-16e7fcb5f951c374",
+            "tech-919975ec4001295d"
+          ],
+          "same_parent": true,
+          "same_date": true,
+          "event_key": "pqc-migration-deployed-quantum-platform-ml-dsa-attestation-20261224"
+        },
+        {
+          "id": "e-1173d7fe8c68146d7c3ddcad",
+          "title": "5G NR-V2X 安全消息的后量子签名开销评估：FN-DSA-512 与 ML-DSA-44 对照 ECDSA P-256",
+          "score": 0.475,
+          "title_similarity": 0.19,
+          "shared_entities": [
+            "tech-919975ec4001295d"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-v2x-signature-overhead-arxiv-2612.33376-20261220"
+        }
+      ],
+      "resolved_entities": [
+        "tech-16e7fcb5f951c374",
+        "tech-919975ec4001295d"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 3,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 2,
+      "candidate_id": "e-a86d17d0e9b741d130c46772",
+      "event_key": "osfi-pqc-migration-expectation-20261211",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-1516d443c91f71bd523216dc",
+          "title": "美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移",
+          "score": 0.536,
+          "title_similarity": 0.312,
+          "shared_entities": [
+            "org-4bbefbbb5e93e5ee",
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "usg-pqc-followup-joint-statement-20261230"
+        },
+        {
+          "id": "e-6fde99dd770f789ebfe185e1",
+          "title": "NSA 要求国家安全系统立即加速向后量子密码迁移",
+          "score": 0.512,
+          "title_similarity": 0.427,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nsa-immediate-post-quantum-transition-20261202"
+        },
+        {
+          "id": "e-1dfa569964c0647af3779200",
+          "title": "NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心",
+          "score": 0.496,
+          "title_similarity": 0.097,
+          "shared_entities": [
+            "org-4bbefbbb5e93e5ee",
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "nist-statement-more-aggressive-deprecation-timeline-20261203"
+        },
+        {
+          "id": "e-5ccd64236276a6b86dfb6baf",
+          "title": "PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法",
+          "score": 0.434,
+          "title_similarity": 0.246,
+          "shared_entities": [
+            "tech-786b8dee6cdbe805"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "pqc-readiness-tools-ground-truth-testbed-20261221"
+        }
+      ],
+      "resolved_entities": [
+        "org-4bbefbbb5e93e5ee",
+        "tech-786b8dee6cdbe805"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 3,
+      "candidate_id": "e-a3469812b82d9157b7fefb9e",
+      "event_key": "timetable-efficiency-context-arxiv-2612-49771-20261231",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-053c0d469e99d571747ac2fc",
+          "title": "vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配",
+          "score": 0.423,
+          "title_similarity": 0.079,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228"
+        },
+        {
+          "id": "e-0a52ba949465d704a45a60b0",
+          "title": "vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache",
+          "score": 0.371,
+          "title_similarity": 0.144,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-release-0-36-0-20261225"
+        },
+        {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "score": 0.361,
+          "title_similarity": 0.025,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224"
+        },
+        {
+          "id": "e-783ae33a25c4813369710336",
+          "title": "vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格",
+          "score": 0.352,
+          "title_similarity": 0.105,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-mamba-replayssm-gb300-persistent-grid-20261228"
+        }
+      ],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "decision": "held_semantic",
+      "reason": "semantic neighbors need Agent review, matched IDs and distinct-event rationale"
+    },
+    {
+      "record": 4,
+      "candidate_id": "e-54b4e3a22fb130cb10393376",
+      "event_key": "vllm-tree-speculative-decoding-hooks-20270101",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-fc8b2fc28c1b22ed593247f1",
+          "title": "PlateauTree 在昇腾 950DT 上实现免训练草稿树投机解码：端到端吞吐最高提升 15.7%",
+          "score": 0.518,
+          "title_similarity": 0.288,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "plateautree-ascend-draft-tree-speculative-decoding-20261224"
+        },
+        {
+          "id": "e-71a08b8dccf8bfe2a3da4ac9",
+          "title": "vLLM 为 Amazon Ergo 引入激活稀疏内核：B200 智能体解码提速 7%–10%、最高 16%",
+          "score": 0.453,
+          "title_similarity": 0.315,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-decode"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "vllm-ergo-activation-sparsity-kernels-20261222"
+        },
+        {
+          "id": "e-053c0d469e99d571747ac2fc",
+          "title": "vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配",
+          "score": 0.444,
+          "title_similarity": 0.175,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-per-layer-mla-kv-cache-dtype-20261228"
+        },
+        {
+          "id": "e-783ae33a25c4813369710336",
+          "title": "vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格",
+          "score": 0.383,
+          "title_similarity": 0.112,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-mamba-replayssm-gb300-persistent-grid-20261228"
+        },
+        {
+          "id": "e-0a52ba949465d704a45a60b0",
+          "title": "vLLM 0.36.0 发布：Qwen4 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU，加入 Hopper 原生 FP8-KV Attention 与 NVFP4 KV Cache",
+          "score": 0.378,
+          "title_similarity": 0.152,
+          "shared_entities": [
+            "project-ec8207a3dde607f7",
+            "tech-kv-cache"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-release-0-36-0-20261225"
+        },
+        {
+          "id": "e-c4b638a9f3dc90e28b7e6281",
+          "title": "vLLM 新增 ROCm MXFP6 W6A16 线性内核，MI350/MI355 原生运行",
+          "score": 0.374,
+          "title_similarity": 0.099,
+          "shared_entities": [
+            "project-ec8207a3dde607f7"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "vllm-rocm-mxfp6-w6a16-gfx950-20261228"
+        },
+        {
+          "id": "e-45fcabdece018f7a55138d9f",
+          "title": "CD-Spec 跨块自投机流水线让连续扩散语言模型解码提速 1.50–4.94 倍且不改变原生采样规则",
+          "score": 0.365,
+          "title_similarity": 0.326,
+          "shared_entities": [
+            "tech-decode"
+          ],
+          "same_parent": true,
+          "same_date": false,
+          "event_key": "cd-spec-cross-block-self-speculative-decoding-20261230"
+        },
+        {
+          "id": "e-962bd363a12fcfc2238487d9",
+          "title": "Atrium 把分离推理的解码副本做成唯一 KV 主副本：命中率达 oracle 界的 99.1%–100.0%，NVL72 吞吐最高 1.68 倍",
+          "score": 0.352,
+          "title_similarity": 0.249,
+          "shared_entities": [
+            "tech-decode",
+            "tech-kv-cache"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "atrium-oracle-kv-cache-management-20261223"
+        }
+      ],
+      "resolved_entities": [
+        "project-ec8207a3dde607f7",
+        "tech-decode",
+        "tech-kv-cache"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 1,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    },
+    {
+      "record": 5,
+      "candidate_id": "e-1372474ed70dde01550ec365",
+      "event_key": "zainar-series-a2-190m-20261210",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [
+        "org-2ab6d53e717a0e0d",
+        "tech-airan",
+        "tech-ran"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 1,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
