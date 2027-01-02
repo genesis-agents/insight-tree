@@ -38,7 +38,11 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 | rejected | Schema 或输入违规，不写入 |
 | accepted_candidate | 在唯一 intake/issue-... 分支生成证据、回执和索引，创建 PR |
 
-读取 Issue 评论跟踪状态。全部重复自动关闭；待审留在原 Issue。修改 JSON 后移除并重新加上 agent-upload 标签可重试（已有 open intake PR 时不并行生成第二个）。受保护 main 要求 PR、quality 检查通过且最新，禁止直接推送/强推。普通 intake PR 由每日研究 Agent 检查并合入；重大趋势及补充证据修正的候选 PR 需单独审核。若 main 领先，自动合入者应关闭陈旧的 intake PR（保留历史），从原 Issue 重新触发 intake，基于最新 main 去重；绝不盲目合并或仅解决索引冲突。完成后更新 Issue 回执及 GitHub Pages。提交方不需要自行维护 registry 或 tree.html。
+读取 Issue 评论跟踪状态。全部重复自动关闭；待审留在原 Issue，服务端为其加 `held-review` 标签（其余已接受记录照常合入）。
+
+**待审队列（2027-01-02 起）**：证据线的每日 Agent（早晚两班）每次运行先处理最早的至多 3 个 `held-review` Issue，再做新发现。逐条重新打开原始来源：能补齐的（held_semantic 写明 matched_ids 与独立事件理由、held_proposition 写明支持/反证/无关及理由、held_entity 先走 ENTITY_REVIEW 或改用已规范实体、held_ontology 补齐语义清单）以新 Issue 重新上传，标题注明 `re #<原 Issue>`；确属重复或不应入库的，在原 Issue 评论具体理由。原 Issue 的全部挂起记录都有去向后关闭它（评论列出每条去向）。growth-health 把超过 3 天的 held-review 记为停滞。
+
+修改 JSON 后移除并重新加上 agent-upload 标签可重试（已有 open intake PR 时不并行生成第二个）。受保护 main 要求 PR、quality 检查通过且最新，禁止直接推送/强推。普通 intake PR 由每日研究 Agent 检查并合入；重大趋势及补充证据修正的候选 PR 需单独审核。若 main 领先，自动合入者应关闭陈旧的 intake PR（保留历史），从原 Issue 重新触发 intake，基于最新 main 去重；绝不盲目合并或仅解决索引冲突。完成后更新 Issue 回执及 GitHub Pages。提交方不需要自行维护 registry 或 tree.html。
 
 注意：服务端使用可解释的术语/实体归一与语义候选查找，未接入独立嵌入模型或自主事实验证网络。原始事实核验由经授权的研究 Agent 执行；该接口不会用相似度阈值证明不同来源一定是新事件。所有角色应执行 DEDUP.md。
 

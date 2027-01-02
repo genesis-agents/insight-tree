@@ -55,6 +55,9 @@ if [[ "$count" == 0 ]]; then
   gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$work/comment.md"
   if jq -e 'all(.results[]; .decision == "skipped_duplicate")' "$work/receipt.json" >/dev/null; then
     gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --reason completed
+  elif jq -e 'any(.results[]; .decision|startswith("held_"))' "$work/receipt.json" >/dev/null; then
+    gh label create held-review --repo "$GITHUB_REPOSITORY" --color FBCA04 --description "挂起待审的上传记录" 2>/dev/null || true
+    gh issue edit "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label held-review
   fi
   exit 0
 fi
