@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 80,
+    "requests": 91,
     "cap": 171,
-    "cursor": "arxiv.org"
+    "cursor": "vertiv.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -610,6 +610,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "uptimeinstitute.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "poet-technologies.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "owasp.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "vertiv.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -1664,7 +1692,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "asplos-conference.org": {
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "ast-science.com": {
       "route_url": "https://ast-science.com/comments/feed/",
@@ -11536,6 +11564,40 @@
         "b8b7d9953a0579a5583fbebec0a2dd398c17581ef2eb8b16d53ecd28d931596d"
       ],
       "last_attempt_day": "2027-01-01"
+    },
+    "uptimeinstitute.com": {
+      "route_url": "https://uptimeinstitute.com/",
+      "preferred_url": "https://uptimeinstitute.com/",
+      "route_kind": "page",
+      "digest": "3e81f11e9e7c00314a3e5c3efc8d571b66669a01011651b8f63b1c732305d6fc",
+      "etag": null,
+      "modified": "Sat, 02 Jan 2027 01:55:22 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "poet-technologies.com": {
+      "route_url": "https://www.poet-technologies.com/",
+      "preferred_url": "https://www.poet-technologies.com/",
+      "route_kind": "page",
+      "digest": "f688734d3031e715faba29fb28b946c421d9fed69c25a70c7bc0bd8052ba68f5",
+      "etag": null,
+      "modified": "Mon, 28 Dec 2026 23:41:10 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "owasp.org": {
+      "route_url": "https://owasp.org/",
+      "preferred_url": "https://owasp.org/news",
+      "route_kind": "page",
+      "digest": "022efce886a25a8faf16e4d42ce4ec57f5605adb88bb58d7fb25b271c072485b",
+      "etag": "\"12stmndhaqi21fq\"",
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "vertiv.com": {
+      "preferred_url": "https://www.vertiv.com/en-us/",
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11745,5 +11807,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:55:12.237375Z"
+  "updated_at": "2027-01-02T01:56:09.648484Z"
 }

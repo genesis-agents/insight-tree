@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 80,
+    "requests": 91,
     "cap": 171,
-    "cursor": "arxiv.org"
+    "cursor": "vertiv.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -610,6 +610,34 @@
         "status": "partial",
         "reason": "crawl delay exceeds slot policy",
         "requests": 1
+      },
+      "uptimeinstitute.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "poet-technologies.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "owasp.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "asplos-conference.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
+      },
+      "vertiv.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
       }
     },
     "slots": [
@@ -1114,5 +1142,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:55:12.237375Z"
+  "updated_at": "2027-01-02T01:56:09.648484Z"
 }

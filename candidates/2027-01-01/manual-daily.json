@@ -547,6 +547,39 @@
       "status": "partial",
       "reason": "crawl delay exceeds slot policy",
       "requests": 1
+    },
+    {
+      "domain": "uptimeinstitute.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "poet-technologies.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "owasp.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "asplos-conference.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
+    },
+    {
+      "domain": "vertiv.com",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
     }
   ]
 }
