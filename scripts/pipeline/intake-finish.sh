@@ -10,8 +10,9 @@
 set -euo pipefail
 repo=$GITHUB_REPOSITORY
 [[ "$RUN_EVENT" == push && "$RUN_CONCLUSION" == success ]] || { echo "Not a passed push quality run"; exit 0; }
-[[ "$RUN_BRANCH" =~ ^intake/issue-([1-9][0-9]*)-[0-9]+-[0-9]+$ ]] || { echo "Not an intake branch"; exit 0; }
-issue=${BASH_REMATCH[1]}
+# Server-generated proposals only: evidence intake and Agent publish uploads.
+[[ "$RUN_BRANCH" =~ ^(intake/issue|synthesis/issue|trends/issue|discovery/run-issue)-([1-9][0-9]*)-[0-9]+-[0-9]+$ ]] || { echo "Not a server proposal branch"; exit 0; }
+issue=${BASH_REMATCH[2]}
 branch=$RUN_BRANCH
 
 pr_json=$(gh pr list --repo "$repo" --state open --head "$branch" --json number,headRefOid,baseRefName,author -q '.[0] // empty')

@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   finish:
-    if: github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'intake/issue-')
+    if: github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && (startsWith(github.event.workflow_run.head_branch, 'intake/issue-') || startsWith(github.event.workflow_run.head_branch, 'synthesis/issue-') || startsWith(github.event.workflow_run.head_branch, 'trends/issue-') || startsWith(github.event.workflow_run.head_branch, 'discovery/run-issue-'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
