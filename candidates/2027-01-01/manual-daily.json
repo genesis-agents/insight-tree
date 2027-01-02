@@ -99,6 +99,102 @@
       "domain": "ookla.com",
       "key": "d11df1eb34bb95ceb1aa8463dd115f85f269c476f9cd1456049ae0471b433e45",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.hiddenlayer.com/news/hiddenlayer-100m-series-b-ai-security",
+      "title": "HiddenLayer Raises $100M Series B LEARN MORE",
+      "published_hint": "",
+      "domain": "hiddenlayer.com",
+      "key": "e7ee3459b2d1526fa60a0e23ba497d5b942a852837a7173bccf18d451c288320",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/top500/2026/11/",
+      "title": "November 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "59ed5f063fa87455b0a9f0261b7e759594f96b1cd2afb4bfa406a327ecde71c9",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/top500/2026/06/",
+      "title": "June 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "064e3d955caa60ffb9510850b10c478b8f48aeb9e04eebb33f81ab42882872da",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/hpcg/2026/11/",
+      "title": "HPCG - November 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "70fd2c8c13dd9ffe7cfbc0020c5035fdb58bd21714719893be57308e61b7cae8",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/hpcg/2026/06/",
+      "title": "HPCG - June 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "d3168f439accd777cb5d20245bcc592bf11a5d9c69252f540e153785dbda2eb8",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/green500/2026/11/",
+      "title": "November 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "f8912e5c545d314f6a7b854a1ccdb40abaae300642e5a29ae8adf4623742a9ed",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/green500/2026/06/",
+      "title": "June 2026",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "b43febcf5522ba0611d80e71899a2a2ac5ed420be236cd498753b914e620d0f7",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/news/top500-leadership-holds-steady-new-system-turnover-falls-historic-low/",
+      "title": "TOP500 Leadership Holds Steady as New System Turnover Falls to a Historic Low",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "b16f9e10d1c2da982dc01d502e71f7c5b61a37056d2e604d8da800821abf95e2",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/news/lineshine-debuts-no-1-top500-enters-new-global-exascale-era/",
+      "title": "LineShine Debuts at No. 1 as the TOP500 Enters a New Global Exascale Era",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "fe82106e8cc5b2df27bb739864a42c3518fcc0217db9febcfbee9b86f63f895f",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/news/el-capitan-retains-1-as-jupiter-becomes-europes-first-exascale-system-in-the-66th-top500-list/",
+      "title": "El Capitan Retains #1 as JUPITER Becomes Europe’s First Exascale System in the 66th TOP500 List",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "5b3c6f4d55191f96b1c0dfa3b3092f9f8ea4d9ef72538e205bfeb283ec5a9bf5",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/top500/2026/11/highs",
+      "title": "11/2026 Highlights",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "55e1616ffc31942ffa4c8bd0c0694d9801471b5d87cc653441245570be2e46a4",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://top500.org/lists/top500/2026/11",
+      "title": "Current List",
+      "published_hint": "",
+      "domain": "top500.org",
+      "key": "b4189fe82a4fb97d8f81a0be45c861488c2a0deee08c649596d2d0c6a4ac8df9",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -232,6 +328,38 @@
       "status": "accessed",
       "reason": "metadata sample",
       "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "together.ai",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "openvswitch.org",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "hiddenlayer.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "sigcomm.org",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "top500.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
       "route": "page"
     }
   ]

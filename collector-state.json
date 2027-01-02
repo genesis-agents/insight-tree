@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 41,
+    "requests": 51,
     "cap": 171,
-    "cursor": "sec.gov"
+    "cursor": "top500.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -499,6 +499,33 @@
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
+        "route": "page"
+      },
+      "together.ai": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "openvswitch.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "hiddenlayer.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "sigcomm.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "top500.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
         "route": "page"
       }
     },
@@ -9403,7 +9430,9 @@
       ],
       "last_attempt_day": "2026-12-31"
     },
-    "openvswitch.org": {},
+    "openvswitch.org": {
+      "last_attempt_day": "2027-01-01"
+    },
     "openxla.org": {
       "route_url": "https://openxla.org/",
       "preferred_url": "https://openxla.org/",
@@ -10081,7 +10110,7 @@
       "last_attempt_day": "2027-01-01"
     },
     "sigcomm.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "sigops.org": {
       "last_attempt_day": "2026-12-30"
@@ -11289,6 +11318,43 @@
     },
     "cyber.gc.ca": {
       "last_attempt_day": "2027-01-01"
+    },
+    "together.ai": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "hiddenlayer.com": {
+      "route_url": "https://www.hiddenlayer.com/",
+      "preferred_url": "https://www.hiddenlayer.com/newsroom",
+      "route_kind": "page",
+      "digest": "f918985a8e7c89dbb9f485ec1af99de23e31b87161252988a270b47fdd4097fe",
+      "etag": null,
+      "modified": "Thu, 31 Dec 2026 18:26:37 GMT",
+      "seen": [
+        "e7ee3459b2d1526fa60a0e23ba497d5b942a852837a7173bccf18d451c288320"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "top500.org": {
+      "route_url": "https://top500.org/",
+      "preferred_url": "https://top500.org/news/",
+      "route_kind": "page",
+      "digest": "324d511dff61849711d306697a8da62cb52981c1abe77315d8e179026ce6cfe8",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "59ed5f063fa87455b0a9f0261b7e759594f96b1cd2afb4bfa406a327ecde71c9",
+        "064e3d955caa60ffb9510850b10c478b8f48aeb9e04eebb33f81ab42882872da",
+        "70fd2c8c13dd9ffe7cfbc0020c5035fdb58bd21714719893be57308e61b7cae8",
+        "d3168f439accd777cb5d20245bcc592bf11a5d9c69252f540e153785dbda2eb8",
+        "f8912e5c545d314f6a7b854a1ccdb40abaae300642e5a29ae8adf4623742a9ed",
+        "b43febcf5522ba0611d80e71899a2a2ac5ed420be236cd498753b914e620d0f7",
+        "b16f9e10d1c2da982dc01d502e71f7c5b61a37056d2e604d8da800821abf95e2",
+        "fe82106e8cc5b2df27bb739864a42c3518fcc0217db9febcfbee9b86f63f895f",
+        "5b3c6f4d55191f96b1c0dfa3b3092f9f8ea4d9ef72538e205bfeb283ec5a9bf5",
+        "55e1616ffc31942ffa4c8bd0c0694d9801471b5d87cc653441245570be2e46a4",
+        "b4189fe82a4fb97d8f81a0be45c861488c2a0deee08c649596d2d0c6a4ac8df9"
+      ],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11498,5 +11564,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:51:44.959620Z"
+  "updated_at": "2027-01-02T01:52:36.770037Z"
 }

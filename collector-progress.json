@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 41,
+    "requests": 51,
     "cap": 171,
-    "cursor": "sec.gov"
+    "cursor": "top500.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -499,6 +499,33 @@
         "status": "accessed",
         "reason": "metadata sample",
         "requests": 2,
+        "route": "page"
+      },
+      "together.ai": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "openvswitch.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "hiddenlayer.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "sigcomm.org": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "top500.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
         "route": "page"
       }
     },
@@ -1004,5 +1031,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:51:44.959620Z"
+  "updated_at": "2027-01-02T01:52:36.770037Z"
 }
