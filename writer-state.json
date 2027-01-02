@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-yearly",
+    "branch": "maint/yearly-synthesis",
+    "base_sha": "3870645cf05f632d1257b0f0c5eb0d82ed83ef7f",
+    "acquired_at": "2027-01-02T01:55:46.718589+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-cooldown",
     "branch": "maint/collector-domain-cooldown",
