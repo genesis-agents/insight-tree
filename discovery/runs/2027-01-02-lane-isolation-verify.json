@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "agent": "claude-lane-verify",
+  "cadence": "audit",
+  "date": "2027-01-02",
+  "scan_base_sha": "4d943c6c0fbd167490e7fc9c35971c6cbd0ff949",
+  "base_sha": "4d943c6c0fbd167490e7fc9c35971c6cbd0ff949",
+  "queries": [
+    {
+      "id": "q1",
+      "lane": "open",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "December 2026 wireless carrier announces 5G standalone network slicing launch press release",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [],
+      "notes": "结果均为 2023–2026 年已知切片/SA 旧事件，无期内新事件，未打开。"
+    },
+    {
+      "id": "q2",
+      "lane": "open",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "\"December 2026\" announces 800G OR 1.6T OR coherent optical network operator",
+      "status": "completed",
+      "opened_urls": [
+        "https://convergedigest.com/wow-ribbon-800g-augusta-charleston-optical-transport/"
+      ],
+      "candidate_ids": [
+        "c-wow"
+      ],
+      "notes": "线索：WOW! 在 Ribbon 平台点亮首个 800G 波长（二手报道，页面 403）；其余为二手汇总、付费稿或非北美，未入选。"
+    },
+    {
+      "id": "q3",
+      "lane": "industry",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "Ribbon Communications 新闻中心 2026 年 12 月新闻稿列表（ribboncommunications.com）",
+      "status": "completed",
+      "opened_urls": [
+        "https://ribboncommunications.com/company/media-center/press-releases",
+        "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion"
+      ],
+      "candidate_ids": [
+        "c-wow"
+      ],
+      "notes": "定位并打开 Ribbon 原文（HTTP 200）逐字核对；同列表 12-01 CC Communications DCI 稿未在本轮处理。"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c-wow",
+      "title": "WOW! 在 Ribbon Apollo 9608 上点亮首个 800G 波长",
+      "source_url": "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+      "event_date": "2026-12-17",
+      "event_key": "wow-ribbon-apollo-9608-first-800g-augusta-charleston-20261217",
+      "disposition": "submitted",
+      "reason": "原文核实后以 Issue #399 上传证据线，与本审计（发现线）并行提交，用于验证分线隔离。",
+      "node_id": null,
+      "upload_issue": 399,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": "服务端合入后由下一次发现审计记为 published；Ribbon 与 WOW! 两个候选实体待 ENTITY_REVIEW。"
+    }
+  ],
+  "limitations": "本审计只记录 2027-01-02 分线隔离验证期间的 3 次真实查询（打开 3 页，其中 1 页 403 仅作线索），仅覆盖 wireless 与 optical-wan 组的开放与产业路径；未做市场、科研与历史路径，不代表当日完整发现覆盖。Ribbon 12-01 CC Communications DCI 稿留待后续。"
+}
