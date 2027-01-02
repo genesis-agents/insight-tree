@@ -132,6 +132,11 @@ def choose(state,reg,base,units,day):
         q['synthesis']=units
     eligible=[k for k,v in q.items() if v]
     if not eligible:return {'role':'discovery','unit':None}
+    # A closed period's missing report gets a turn every day: the first turn of a day
+    # goes to synthesis while any initial report is due and synthesis has not run today.
+    today=[r for r in state.get('rounds',[]) if r.get('slot','')[:10]==day]
+    if 'synthesis' in eligible and units[0]['action']=='initial' and not any(r.get('role')=='synthesis' for r in today):
+        return {'role':'synthesis','unit':units[0]}
     last={r:max((x.get('ended_at','') for x in state.get('rounds',[]) if x.get('role')==r),default='') for r in eligible}
     # On first bootstrap prioritize a historic missing initial report, then
     # rotate across independent downstream layers according to last service.
