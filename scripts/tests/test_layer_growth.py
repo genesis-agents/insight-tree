@@ -31,6 +31,7 @@ class FourLayer(unittest.TestCase):
    self.assertEqual(s['days'][day]['reserved'],80)
   self.assertEqual(set(roles),{'structure','trend','synthesis'})
   self.assertEqual(roles.count('discovery'),0)
+  self.assertEqual([roles[i] for i in (0,4,8)],['synthesis']*3)  # a due report gets each day's first turn
  def test_single_converted_maintenance_trial_no_new_daily_budget(self):
   day='2026-12-31';slot=day+'T17:00';now=day+'T22:00:00Z';at=day+'T21:00:00Z'
   s=initial('2026-12-24');s['days'][day]={'reserved':180,'slots':[],'maintenance_reservations':[{'kind':'operator-cleanup','reserved':100,'at':at}]}
