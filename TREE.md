@@ -197,6 +197,7 @@
         - [Token 通信与语义传输](nodes/w-token.md) · 待核实
         - [ARISE 在商用射频单元私有 5G 测试床验证 AI-RAN GPU 共享：64 并发推理用户、功耗降 28%–44%](nodes/e-479d73e703b9091a41da3823.md) · 已核实
         - [AST SpaceMobile 2026 年三季度：仍无商用服务，目标年底前实现间歇性全国覆盖，三颗卫星待 SpaceX 确认发射日期](nodes/e-a8efab6ffd25211bf6079aee.md) · 已核实
+        - [AT&T 达成 Open RAN 目标：70% 无线流量走开放平台，Ericsson 与 Nokia 供 600 MHz 射频](nodes/e-7ee1c3deb7b09ffbf16028bf.md) · 已核实
         - [AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个卫星直连手机战略伙伴](nodes/e-8978553a8ccbe4bd38c91713.md) · 已核实
         - [Ericsson 与 Telefónica Germany 完成量子安全 5G 漫游 PoC：SEPP 混合后量子 TLS 与传统加密互通](nodes/e-01b1c0fbc69f68fb5e90d0d5.md) · 已核实
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实

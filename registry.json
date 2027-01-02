@@ -15620,6 +15620,176 @@
       "entity_issues": []
     },
     {
+      "checked_date": "2027-01-01",
+      "source_type": "运营商官方发布（AT&T）",
+      "title": "AT&T 达成 Open RAN 目标：70% 无线流量走开放平台，Ericsson 与 Nokia 供 600 MHz 射频",
+      "event_date": "2026-12-16",
+      "parent": "w-arch",
+      "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+      "summary": "AT&T 宣布达成 2023 年 12 月设定的 Open RAN 目标：70% 无线网络流量已流经开放能力平台；1Finity 射频在 Ericsson Intelligent Automation Platform 上达到商用可用，Ericsson 与 Nokia 将共同供应新的 600 MHz 射频，AT&T 无线流量自 2023 年以来翻倍、近三年年增近 30%。",
+      "event_key": "att-open-ran-70-percent-traffic-20261216",
+      "source_key": "url:https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+      "id": "e-7ee1c3deb7b09ffbf16028bf",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "AT&T",
+        "Open RAN",
+        "Ericsson",
+        "Nokia",
+        "1Finity",
+        "600 MHz"
+      ],
+      "related": [],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "org-ericsson",
+        "org-f745a15153c4dacf",
+        "tech-ran"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "开放平台无线流量占比",
+          "value": "70%",
+          "context": "AT&T 官方 2026-12-16 自报，统计口径未公开"
+        }
+      ],
+      "proposition_review": [
+        {
+          "id": "w-ai-ran-cpu",
+          "stance": "无关",
+          "rationale": "AT&T 70% 流量走开放平台是 Open RAN 架构里程碑，未披露 CPU 原生或 GPU 型 AI-RAN 的站点规模商用部署，不触及命题成立或推翻的规模判据，故为无关。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "att",
+            "mention": "AT&T",
+            "verification": "原文发布方为 AT&T，宣布其无线网络 Open RAN 目标达成，机构身份与运营商角色明确。",
+            "canonical_id": "org-f745a15153c4dacf"
+          },
+          {
+            "key": "ericsson",
+            "mention": "Ericsson",
+            "verification": "原文载明 AT&T 与 Ericsson 2023 年 12 月战略合作及 Ericsson Intelligent Automation Platform，机构身份明确。",
+            "canonical_id": "org-ericsson"
+          },
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "verification": "原文载明 Nokia 与 Ericsson 共同供应新的 600 MHz 射频，为射频供应商角色。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "openran",
+            "mention": "Open RAN",
+            "verification": "原文以 Open RAN 指开放接口、多供应商的无线接入网架构，70% 流量目标即以此计。",
+            "candidate": {
+              "name": "Open Radio Access Network",
+              "type": "technology",
+              "aliases": [
+                "Open RAN"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "onefinity",
+            "mention": "1Finity",
+            "verification": "原文载明 1Finity 射频在 Ericsson 开放平台上达到商用可用，为第三方射频供应商。",
+            "candidate": {
+              "name": "1Finity",
+              "type": "organization",
+              "aliases": [
+                "1Finity"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ran",
+            "mention": "RAN",
+            "verification": "标题 Open RAN 中的 RAN 即无线接入网，与已登记 Radio Access Network 概念一致。",
+            "canonical_id": "tech-ran"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "att",
+            "predicate": "uses",
+            "object": "openran",
+            "statement": "AT&T 已有 70% 无线流量流经开放能力平台，Open RAN 架构进入生产承载。",
+            "boundary": "限 AT&T 自报流量口径，开放能力不等于全部接口开放互通。",
+            "verification": "原文 At-a-glance 与 What's new 两节明确 70% 流量流经 open-capable platforms 并达成 2023 年目标。",
+            "semantics": {
+              "subject_role": "organization",
+              "object_role": "technical_mechanism",
+              "mode": "production",
+              "source_locator": "At-a-glance 与 What's new 节",
+              "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-a4de66cea520476845100b4b",
+          "e-a9a6713cd732cce12f852ab2",
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-fff172352e9764356a52954a",
+          "e-w-6g-ran-ericsson-20261221"
+        ],
+        "rationale": "近邻为 T-Mobile AI-RAN 商用站点、Ericsson 6G RAN 架构、Ericsson AI RAN 6 万站点、Orange Spain 试验与 SoftBank AI-RAN 试验计划；本条为 AT&T 2026-12-16 宣布 70% 流量走开放平台及双供应商 600 MHz 射频，运营商、事件与日期均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 407,
+        "base_sha": "11b556a90191d76f81dc9387dea0970a2ee19b09"
+      },
+      "path": "nodes/e-7ee1c3deb7b09ffbf16028bf.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "org-ericsson",
+          "name": "Ericsson",
+          "type": "organization",
+          "matched_aliases": [
+            "Ericsson"
+          ]
+        },
+        {
+          "id": "org-f745a15153c4dacf",
+          "name": "AT&T",
+          "type": "organization",
+          "matched_aliases": [
+            "AT&T"
+          ]
+        },
+        {
+          "id": "tech-ran",
+          "name": "Radio Access Network",
+          "type": "concept",
+          "matched_aliases": [
+            "RAN"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "source_type": "开源仓库初始发布提交（GitHub）",
       "source_url": "https://github.com/MoonshotAI/MoonEP-PPU/commit/dc234e8f",
       "summary": "MoonEP for PPU 初始发布：复制高负载专家跨 PPU 平衡专家并行计算，默认每 rank 填充前恰处理 S×K 行，附 M890P 基准与完整 dispatch/combine 实现。",
@@ -37216,10 +37386,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 76,
+        "pending": 77,
         "closed": 99,
-        "entity_candidates": 60,
-        "relation_candidates": 59,
+        "entity_candidates": 62,
+        "relation_candidates": 60,
         "trend_candidates": 4
       },
       "items": [
@@ -38769,6 +38939,62 @@
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为收购公告与产品描述；收购无对应谓词，Dreadnode 测试 MCP 服务器属于测试对象关系，已登记谓词中没有“测试/评估”类型，不能写成 uses，因此不建立方向性关系。"
+        },
+        {
+          "id": "e-7ee1c3deb7b09ffbf16028bf",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "openran",
+              "mention": "Open RAN",
+              "verification": "原文以 Open RAN 指开放接口、多供应商的无线接入网架构，70% 流量目标即以此计。",
+              "candidate": {
+                "name": "Open Radio Access Network",
+                "type": "technology",
+                "aliases": [
+                  "Open RAN"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "onefinity",
+              "mention": "1Finity",
+              "verification": "原文载明 1Finity 射频在 Ericsson 开放平台上达到商用可用，为第三方射频供应商。",
+              "candidate": {
+                "name": "1Finity",
+                "type": "organization",
+                "aliases": [
+                  "1Finity"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "att",
+              "predicate": "uses",
+              "object": "openran",
+              "statement": "AT&T 已有 70% 无线流量流经开放能力平台，Open RAN 架构进入生产承载。",
+              "boundary": "限 AT&T 自报流量口径，开放能力不等于全部接口开放互通。",
+              "verification": "原文 At-a-glance 与 What's new 两节明确 70% 流量流经 open-capable platforms 并达成 2023 年目标。",
+              "semantics": {
+                "subject_role": "organization",
+                "object_role": "technical_mechanism",
+                "mode": "production",
+                "source_locator": "At-a-glance 与 What's new 节",
+                "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
+              },
+              "state": "entity_pending",
+              "subject_id": "org-f745a15153c4dacf",
+              "object_id": null
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
         },
         {
           "id": "e-7f2eaa2d09fdca1ee19d15fe",
@@ -40795,7 +41021,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 198,
+      "verified_evidence": 199,
       "evidence_with_relations": 91,
       "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
@@ -45338,6 +45564,18 @@
           "parent": "sec-ai-native"
         },
         {
+          "id": "evt-fd087898c28b82e17d43070f86ccc4fa",
+          "event_key": "att-open-ran-70-percent-traffic-20261216",
+          "evidence_id": "e-7ee1c3deb7b09ffbf16028bf",
+          "title": "AT&T 达成 Open RAN 目标：70% 无线流量走开放平台，Ericsson 与 Nokia 供 600 MHz 射频",
+          "event_date": "2026-12-16",
+          "date_precision": "day",
+          "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+          "source_type": "运营商官方发布（AT&T）",
+          "checked_date": "2027-01-01",
+          "parent": "w-arch"
+        },
+        {
           "id": "evt-fd20d314138d95b4307ed72313cf0fe0",
           "event_key": "broadcom-tomahawk5-bcm78900-ships-20220816",
           "evidence_id": "e-92a6ddbcc22c931af906b426",
@@ -48554,6 +48792,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-a141b2c45df94d1a932da2b40fc484a7",
+          "kind": "semantic_enrichment",
+          "target_id": "e-7ee1c3deb7b09ffbf16028bf",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -49591,15 +49837,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 198,
+        "events": 199,
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 154,
+        "tasks": 155,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "a4a2d6e9c2c09f3157c333aaec1c7290aac6b4025bb1fbef61d9e752a1195708"
+      "snapshot": "851f8c9f8280d89968257d856b2c966302794107dad43a44362da981ce8e7e25"
     }
   },
   "trends": {
@@ -49917,7 +50163,7 @@
             "path": "trends/bindings/2026-12-31-scaleup-airan.json"
           }
         ],
-        "not_relevant": 6,
+        "not_relevant": 7,
         "pending_bindings": 0,
         "days_to_horizon": 364,
         "verdict": null,
@@ -50279,7 +50525,7 @@
         "kind": "node",
         "id": "w-arch",
         "title": "无线网络架构",
-        "signals": 12,
+        "signals": 13,
         "publishers": 7,
         "organizations": [
           "org-1a99ed672ed4cbae",
@@ -50301,12 +50547,13 @@
           0,
           0,
           0,
-          12
+          13
         ],
         "evidence_ids": [
           "e-c596ea01893fe07357c99198",
           "e-a8efab6ffd25211bf6079aee",
           "e-1372474ed70dde01550ec365",
+          "e-7ee1c3deb7b09ffbf16028bf",
           "e-dc29a268c7324ee8939eabde",
           "e-01b1c0fbc69f68fb5e90d0d5",
           "e-8978553a8ccbe4bd38c91713",
@@ -51641,6 +51888,7 @@
               "e-5a6e57f50f0a04b7f813da1d",
               "e-5abba90b18557cab50ea147f",
               "e-6900552ab1e1bb3e5d9df263",
+              "e-7ee1c3deb7b09ffbf16028bf",
               "e-8978553a8ccbe4bd38c91713",
               "e-a8efab6ffd25211bf6079aee",
               "e-c596ea01893fe07357c99198",
@@ -51657,6 +51905,7 @@
           "e-5a6e57f50f0a04b7f813da1d",
           "e-5abba90b18557cab50ea147f",
           "e-6900552ab1e1bb3e5d9df263",
+          "e-7ee1c3deb7b09ffbf16028bf",
           "e-8978553a8ccbe4bd38c91713",
           "e-a8efab6ffd25211bf6079aee",
           "e-c596ea01893fe07357c99198",
@@ -51664,7 +51913,7 @@
           "e-f0c5cf8eec70d71e4d2c0183",
           "e-w-6g-ran-ericsson-20261221"
         ],
-        "fingerprint": "fafb971bf5f1bacd583a8cf0bb41b4399f00025cdc2f365f70d4e5b96271dfc6"
+        "fingerprint": "60faced4e71d6cde8d04729e174f0a6625b26a4fff9449dd47cf4074b9d3eef5"
       },
       {
         "key": "node|sec-runtime-defense",
