@@ -22,6 +22,8 @@ head=$(jq -r .headRefOid <<<"$pr_json")
 # The passed run must be for the PR head exactly; a newer push gets its own run.
 [[ "$head" == "$RUN_SHA" ]] || { echo "Run is not for the current PR head"; exit 0; }
 
+git config user.name 'github-actions[bot]'
+git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 git fetch -q --no-tags origin main control/insight-write
 lease=$(git show origin/control/insight-write:writer-state.json | jq -c .lease)
 owner=$(jq -r '.owner // empty' <<<"$lease")
