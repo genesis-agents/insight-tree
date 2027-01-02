@@ -2,24 +2,7 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": {
-    "slot": "2027-01-01T19:29",
-    "owner": "cycle-synthesis-a2b6b012ae84",
-    "role": "synthesis",
-    "started_at": "2027-01-02T00:30:26.117608Z",
-    "deadline": "2027-01-02T00:40:26.117608Z",
-    "requests": null,
-    "phase": "admitted",
-    "cursor": null,
-    "synthesis_plan": {
-      "action": "initial",
-      "cadence": "monthly",
-      "period_start": "2026-12-01",
-      "period_end": "2026-12-31",
-      "path": "synthesis/monthly-2026-12-31.json",
-      "base_sha": "1aede262d76135cb12ac20179d8c0d1dd89776d3"
-    }
-  },
+  "lease": null,
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -172,9 +155,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": false,
-  "halt_reason": null,
-  "updated_at": "2027-01-02T00:30:26.117608Z",
+  "halted": true,
+  "halt_reason": "trial_complete",
+  "updated_at": "2027-01-02T00:37:26.909908Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -816,6 +799,31 @@
           "sec-pqc"
         ]
       }
+    },
+    {
+      "slot": "2027-01-01T19:29",
+      "owner": "cycle-synthesis-a2b6b012ae84",
+      "role": "synthesis",
+      "started_at": "2027-01-02T00:30:26.117608Z",
+      "deadline": "2027-01-02T00:40:26.117608Z",
+      "requests": 20,
+      "phase": "admitted",
+      "cursor": null,
+      "synthesis_plan": {
+        "action": "initial",
+        "cadence": "monthly",
+        "period_start": "2026-12-01",
+        "period_end": "2026-12-31",
+        "path": "synthesis/monthly-2026-12-31.json",
+        "base_sha": "1aede262d76135cb12ac20179d8c0d1dd89776d3"
+      },
+      "ended_at": "2027-01-02T00:37:26.909908Z",
+      "outcome": "budget",
+      "note": "Real research and validated draft performed; canonical publication receipt not_attempted means publication not attempted, not that draft research was absent. No quality gate bypass.",
+      "synthesis_receipt": {
+        "status": "not_attempted",
+        "reason": "12月月报V5研究草稿已基于精确main生成及校验：191条已核实证据，129期内精确日期证据叶，2关键趋势、3重点线索、1大颗粒机会、2深度链、3主题审视、152新入库证据引用或逐条处置、36待命题化簇。12次原始来源访问，10个有效正文，1个403、1个防机器人页面未重核；没有429。正式发布未执行：本槽20次已全部安排（4准入+12来源+4结案），无余量完成独立树外审计及受保护PR/写锁闭环。本地草稿、专门校验、去重和重建完成；未取得写锁、未发布，欠报保留。SHA256 8ab4279453f3affbf6987486240d3cc4c6c86c989d2e4aa6bba520f504f3b797"
+      }
     }
   ],
   "coverage": {
@@ -1117,10 +1125,11 @@
   },
   "trial": {
     "kind": "manual",
-    "status": "in_progress",
+    "status": "awaiting_review",
     "allowed_slot": "2027-01-01T19:29",
     "auto_retry": false,
     "authorization": "manual-cycle-synthesis-6bca3f13fe6f",
-    "owner": "cycle-synthesis-a2b6b012ae84"
+    "owner": "cycle-synthesis-a2b6b012ae84",
+    "outcome": "budget"
   }
 }
