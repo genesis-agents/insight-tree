@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-dailysyn",
+    "branch": "maint/daily-synthesis",
+    "base_sha": "7862575309e6ec187556258df4530884bd8e3381",
+    "acquired_at": "2027-01-02T03:37:27.470111+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-researchslots",
     "branch": "maint/research-slots",
