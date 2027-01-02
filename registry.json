@@ -34444,6 +34444,37 @@
         "semantic_contract": "legacy_unreviewed"
       },
       {
+        "id": "r-54e35207ca479378709ce7a6",
+        "subject": "org-f745a15153c4dacf",
+        "predicate": "uses",
+        "object": "tech-04cc017bb40fcfc2",
+        "evidence_ids": [
+          "e-7ee1c3deb7b09ffbf16028bf"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "AT&T 已有 70% 无线流量流经开放能力平台，Open RAN 架构进入生产承载。",
+        "boundary": "限 AT&T 自报流量口径，开放能力不等于全部接口开放互通。",
+        "verification": "2027-01-01 打开 AT&T 官方原文，70% 流量与 Open RAN 目标达成表述明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "organization",
+          "object_role": "technical_mechanism",
+          "mode": "production",
+          "source_locator": {
+            "e-7ee1c3deb7b09ffbf16028bf": "At-a-glance 与 What's new 节"
+          },
+          "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
+        },
+        "sources": [
+          {
+            "id": "e-7ee1c3deb7b09ffbf16028bf",
+            "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+            "event_date": "2026-12-16"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
         "id": "r-598cfa186afa553c5a21597d",
         "subject": "tech-d8e9cc6cd06afaa2",
         "predicate": "runs_on",
@@ -34501,6 +34532,37 @@
             "id": "e-fc8b2fc28c1b22ed593247f1",
             "source_url": "https://arxiv.org/abs/2612.40521",
             "event_date": "2026-12-24"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-5af5b020974ff6d266a6ca94",
+        "subject": "project-f09390ae1c6aed06",
+        "predicate": "uses",
+        "object": "project-ec8207a3dde607f7",
+        "evidence_ids": [
+          "e-a3469812b82d9157b7fefb9e"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "Timetable 在 vLLM 上评估智能体会话暂停预测与 KV 保留调度，吞吐达最佳基线 2.1 倍。",
+        "boundary": "限论文实验环境与三类智能体负载，非生产部署。",
+        "verification": "2027-01-01 打开 arXiv 摘要，Evaluated on vLLM 表述明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "software",
+          "mode": "experiment",
+          "source_locator": {
+            "e-a3469812b82d9157b7fefb9e": "Abstract 摘要段末句 Evaluated on vLLM across three agents"
+          },
+          "predicate_reason": "论文明确以 vLLM 为评估运行时，属实验性使用关系，故用 uses。"
+        },
+        "sources": [
+          {
+            "id": "e-a3469812b82d9157b7fefb9e",
+            "source_url": "https://arxiv.org/abs/2612.49771",
+            "event_date": "2026-12-31"
           }
         ],
         "semantic_contract": "structured"
@@ -34916,6 +34978,37 @@
             "id": "e-2e34535db642df76aaf9111f",
             "source_url": "https://www.businesswire.com/news/home/20261202980132/en/Avicena-and-Ennostar-Announce-Strategic-Partnership-for-LightBundle-microLED-Based-Optical-Interconnect-Products",
             "event_date": "2026-12-02"
+          }
+        ],
+        "semantic_contract": "structured"
+      },
+      {
+        "id": "r-74eb289d51ea0143eba3b52a",
+        "subject": "project-ec8207a3dde607f7",
+        "predicate": "implements",
+        "object": "tech-56c8eadc6f5a820f",
+        "evidence_ids": [
+          "e-54b4e3a22fb130cb10393376"
+        ],
+        "checked_date": "2027-01-01",
+        "statement": "vLLM 新增树状投机解码钩子，Speculator 接口支持草稿树生成与树形验证。",
+        "boundary": "限 2027-01-01 提交的接口钩子，完整树形验证路径成熟度待后续版本确认。",
+        "verification": "2027-01-01 打开 vLLM GitHub 提交原文，接口与树形验证说明明确。",
+        "claim_level": "source_documented",
+        "semantics": {
+          "subject_role": "software",
+          "object_role": "technical_mechanism",
+          "mode": "development",
+          "source_locator": {
+            "e-54b4e3a22fb130cb10393376": "提交说明 Speculator 接口段"
+          },
+          "predicate_reason": "提交在 vLLM 代码中实现树状投机解码接口，属实现关系，故用 implements。"
+        },
+        "sources": [
+          {
+            "id": "e-54b4e3a22fb130cb10393376",
+            "source_url": "https://github.com/vllm-project/vllm/commit/d31d8c2f648a02a90bc8da8be385dc414a5713d4",
+            "event_date": "2027-01-01"
           }
         ],
         "semantic_contract": "structured"
@@ -37009,6 +37102,16 @@
         ]
       },
       {
+        "path": "ontology/relations/2027-01-01-evening.json",
+        "agent": "star-digest",
+        "checked_date": "2027-01-01",
+        "relation_ids": [
+          "r-54e35207ca479378709ce7a6",
+          "r-5af5b020974ff6d266a6ca94",
+          "r-74eb289d51ea0143eba3b52a"
+        ]
+      },
+      {
         "path": "ontology/relations/2027-01-01-morning.json",
         "agent": "star-digest",
         "checked_date": "2027-01-01",
@@ -37705,10 +37808,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 75,
-        "closed": 102,
+        "pending": 72,
+        "closed": 105,
         "entity_candidates": 55,
-        "relation_candidates": 61,
+        "relation_candidates": 58,
         "trend_candidates": 4
       },
       "items": [
@@ -38734,28 +38837,9 @@
         },
         {
           "id": "e-54b4e3a22fb130cb10393376",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "vllm",
-              "predicate": "implements",
-              "object": "treespec",
-              "statement": "vLLM 实现草稿树生成接口与树形验证路径。",
-              "boundary": "限主干提交所述接口与限制，未附收益数字。",
-              "verification": "提交文档明确子类化 DraftModelSpeculator、设置 drafts_trees 并写 spec_tree_parents 后由 vLLM 定位验证行与接受路径。",
-              "semantics": {
-                "subject_role": "software",
-                "object_role": "technical_mechanism",
-                "mode": "development",
-                "source_locator": "提交文档树状草稿段",
-                "predicate_reason": "原文证明软件已实现该机制的接口与验证流程，故用 implements 而非泛化 uses。"
-              },
-              "state": "ready",
-              "subject_id": "project-ec8207a3dde607f7",
-              "object_id": "tech-56c8eadc6f5a820f"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -39216,28 +39300,9 @@
         },
         {
           "id": "e-7ee1c3deb7b09ffbf16028bf",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "att",
-              "predicate": "uses",
-              "object": "openran",
-              "statement": "AT&T 已有 70% 无线流量流经开放能力平台，Open RAN 架构进入生产承载。",
-              "boundary": "限 AT&T 自报流量口径，开放能力不等于全部接口开放互通。",
-              "verification": "原文 At-a-glance 与 What's new 两节明确 70% 流量流经 open-capable platforms 并达成 2023 年目标。",
-              "semantics": {
-                "subject_role": "organization",
-                "object_role": "technical_mechanism",
-                "mode": "production",
-                "source_locator": "At-a-glance 与 What's new 节",
-                "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
-              },
-              "state": "ready",
-              "subject_id": "org-f745a15153c4dacf",
-              "object_id": "tech-04cc017bb40fcfc2"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -39857,28 +39922,9 @@
         },
         {
           "id": "e-a3469812b82d9157b7fefb9e",
-          "state": "pending",
+          "state": "closed",
           "entities": [],
-          "relations": [
-            {
-              "subject": "timetable",
-              "predicate": "uses",
-              "object": "vllm",
-              "statement": "Timetable 在 vLLM 上实现并评估其 eCtx 调度。",
-              "boundary": "限论文评估配置，未证明生产部署形态。",
-              "verification": "摘要明确 Evaluated on vLLM across three agents and two benchmark suites。",
-              "semantics": {
-                "subject_role": "research_artifact",
-                "object_role": "software",
-                "mode": "experiment",
-                "source_locator": "Abstract 摘要段末句 Evaluated on vLLM across three agents",
-                "predicate_reason": "原文证明该系统以 vLLM 为实验载体采用其服务栈，故用 uses 并限定实验模式。"
-              },
-              "state": "ready",
-              "subject_id": "project-f09390ae1c6aed06",
-              "object_id": "project-ec8207a3dde607f7"
-            }
-          ],
+          "relations": [],
           "trend_candidates": [],
           "no_relation_reason": ""
         },
@@ -41265,8 +41311,8 @@
     },
     "health": {
       "verified_evidence": 200,
-      "evidence_with_relations": 91,
-      "entities_with_relations": 174,
+      "evidence_with_relations": 94,
+      "entities_with_relations": 178,
       "trends_with_related_evidence_pending_review": 35,
       "trends_without_direct_evidence_links": 10
     },
@@ -46289,6 +46335,26 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-29647776aba84b1bd9eac1faa28745a6",
+          "relation_id": "r-54e35207ca479378709ce7a6",
+          "event_id": "evt-fd087898c28b82e17d43070f86ccc4fa",
+          "evidence_id": "e-7ee1c3deb7b09ffbf16028bf",
+          "subject": "org-f745a15153c4dacf",
+          "predicate": "uses",
+          "object": "tech-04cc017bb40fcfc2",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "production",
+          "source_locator": "At-a-glance 与 What's new 节",
+          "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+          "source_event_date": "2026-12-16",
+          "checked_date": "2027-01-01",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-2bbfc78441a8f085410d115ac72122f4",
           "relation_id": "r-ffe9b84944d66afb61b12b37",
           "event_id": "evt-e784c11bffc05f3a9c76b63b67e4fa4a",
@@ -48289,6 +48355,46 @@
           "replacement_relation_id": null
         },
         {
+          "id": "ast-e81deac8c376c9c5c4a6ec9ec0ca6cf2",
+          "relation_id": "r-74eb289d51ea0143eba3b52a",
+          "event_id": "evt-f1832f903c470974a6bb05b03ab09ac6",
+          "evidence_id": "e-54b4e3a22fb130cb10393376",
+          "subject": "project-ec8207a3dde607f7",
+          "predicate": "implements",
+          "object": "tech-56c8eadc6f5a820f",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "development",
+          "source_locator": "提交说明 Speculator 接口段",
+          "source_url": "https://github.com/vllm-project/vllm/commit/d31d8c2f648a02a90bc8da8be385dc414a5713d4",
+          "source_event_date": "2027-01-01",
+          "checked_date": "2027-01-01",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
+          "id": "ast-e903a9d782875ebbfd3c84c910247f72",
+          "relation_id": "r-5af5b020974ff6d266a6ca94",
+          "event_id": "evt-c6192c6911df31eba843db0159a47770",
+          "evidence_id": "e-a3469812b82d9157b7fefb9e",
+          "subject": "project-f09390ae1c6aed06",
+          "predicate": "uses",
+          "object": "project-ec8207a3dde607f7",
+          "claim_level": "source_documented",
+          "state": "active",
+          "semantic_contract": "structured",
+          "mode": "experiment",
+          "source_locator": "Abstract 摘要段末句 Evaluated on vLLM across three agents",
+          "source_url": "https://arxiv.org/abs/2612.49771",
+          "source_event_date": "2026-12-31",
+          "checked_date": "2027-01-01",
+          "valid_from": null,
+          "valid_to": null,
+          "replacement_relation_id": null
+        },
+        {
           "id": "ast-ea3618ee7ce168ba227fb5161d479485",
           "relation_id": "r-c296be4241a12c0dc48794a1",
           "event_id": "evt-eb527e8f23afc052a699c26479abc8a0",
@@ -48783,14 +48889,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-187842ab85ebaae67a810478eab646b0",
-          "kind": "semantic_enrichment",
-          "target_id": "e-a3469812b82d9157b7fefb9e",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -49047,14 +49145,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-a141b2c45df94d1a932da2b40fc484a7",
-          "kind": "semantic_enrichment",
-          "target_id": "e-7ee1c3deb7b09ffbf16028bf",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-a325d1884c1ad8504cfaed330d93e44f",
           "kind": "semantic_enrichment",
           "target_id": "e-e18fd34e3b49d769b93a2363",
@@ -49258,14 +49348,6 @@
           "id": "task-f3dda063398b62c3b48c2b5582a54b6b",
           "kind": "semantic_enrichment",
           "target_id": "e-9435a4fd45d1b8afd6a14acf",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-f7922231214bad729bcc2e3f57bc12e3",
-          "kind": "semantic_enrichment",
-          "target_id": "e-54b4e3a22fb130cb10393376",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -50077,14 +50159,14 @@
       "feedback": [],
       "metrics": {
         "events": 200,
-        "active_assertion_anchors": 128,
+        "active_assertion_anchors": 131,
         "superseded_assertion_anchors": 9,
-        "structured_active_anchors": 118,
-        "tasks": 153,
+        "structured_active_anchors": 121,
+        "tasks": 150,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "584679fff1166f41c4f08e669b2eda60abb1e6e7424e1bd89b89b8a82942964d"
+      "snapshot": "3069c6c83d6586ba993a416178cd35537786da2ba133849811b7f2a785a03a0d"
     }
   },
   "trends": {
