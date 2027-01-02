@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 320,
+    "canonical_entity_count": 327,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -4917,6 +4917,117 @@
           "source_url": "https://arxiv.org/abs/2612.45924v1"
         }
       ]
+    },
+    {
+      "id": "org-06387a0996f7413e",
+      "name": "1Finity",
+      "type": "organization",
+      "aliases": [
+        "1Finity"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+          "mention": "1Finity",
+          "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
+        }
+      ]
+    },
+    {
+      "id": "standard-ce76d9e1101319a1",
+      "name": "OpenID Connect",
+      "type": "standard",
+      "aliases": [
+        "OpenID Connect",
+        "OIDC"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-4d2d95472fcbd01efeba45ac",
+          "mention": "OpenID Connect",
+          "source_url": "https://arxiv.org/html/2612.40065"
+        }
+      ]
+    },
+    {
+      "id": "org-c3e62fd0f3621be2",
+      "name": "Office of the Superintendent of Financial Institutions",
+      "type": "organization",
+      "aliases": [
+        "Office of the Superintendent of Financial Institutions",
+        "OSFI",
+        "加拿大金融机构监管局"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a86d17d0e9b741d130c46772",
+          "mention": "OSFI",
+          "source_url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+        }
+      ]
+    },
+    {
+      "id": "org-872ade829dee6663",
+      "name": "Canadian Centre for Cyber Security",
+      "type": "organization",
+      "aliases": [
+        "Canadian Centre for Cyber Security",
+        "CCCS",
+        "加拿大网络安全中心"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a86d17d0e9b741d130c46772",
+          "mention": "CCCS",
+          "source_url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+        }
+      ]
+    },
+    {
+      "id": "project-f09390ae1c6aed06",
+      "name": "Timetable",
+      "type": "project",
+      "aliases": [
+        "Timetable"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-a3469812b82d9157b7fefb9e",
+          "mention": "Timetable",
+          "source_url": "https://arxiv.org/abs/2612.49771"
+        }
+      ]
+    },
+    {
+      "id": "tech-56c8eadc6f5a820f",
+      "name": "Tree Speculative Decoding",
+      "type": "technology",
+      "aliases": [
+        "Tree Speculative Decoding",
+        "树状投机解码"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-54b4e3a22fb130cb10393376",
+          "mention": "树状投机解码",
+          "source_url": "https://github.com/vllm-project/vllm/commit/d31d8c2f648a02a90bc8da8be385dc414a5713d4"
+        }
+      ]
+    },
+    {
+      "id": "org-ddd75f18029f200d",
+      "name": "ZaiNar",
+      "type": "organization",
+      "aliases": [
+        "ZaiNar"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-1372474ed70dde01550ec365",
+          "mention": "ZaiNar",
+          "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+        }
+      ]
     }
   ],
   "nodes": [
@@ -6924,6 +7035,14 @@
           "type": "organization",
           "matched_aliases": [
             "Nokia"
+          ]
+        },
+        {
+          "id": "org-ddd75f18029f200d",
+          "name": "ZaiNar",
+          "type": "organization",
+          "matched_aliases": [
+            "ZaiNar"
           ]
         },
         {
@@ -11866,6 +11985,14 @@
       "path": "nodes/e-4d2d95472fcbd01efeba45ac.md",
       "resolved_entities": [
         {
+          "id": "standard-ce76d9e1101319a1",
+          "name": "OpenID Connect",
+          "type": "standard",
+          "matched_aliases": [
+            "OpenID Connect"
+          ]
+        },
+        {
           "id": "tech-16e7fcb5f951c374",
           "name": "ML-KEM",
           "type": "technology",
@@ -12122,6 +12249,14 @@
           "type": "project",
           "matched_aliases": [
             "vLLM"
+          ]
+        },
+        {
+          "id": "tech-56c8eadc6f5a820f",
+          "name": "Tree Speculative Decoding",
+          "type": "technology",
+          "matched_aliases": [
+            "树状投机解码"
           ]
         },
         {
@@ -15754,6 +15889,14 @@
       },
       "path": "nodes/e-7ee1c3deb7b09ffbf16028bf.md",
       "resolved_entities": [
+        {
+          "id": "org-06387a0996f7413e",
+          "name": "1Finity",
+          "type": "organization",
+          "matched_aliases": [
+            "1Finity"
+          ]
+        },
         {
           "id": "org-2ab6d53e717a0e0d",
           "name": "Nokia",
@@ -19621,6 +19764,14 @@
           ]
         },
         {
+          "id": "project-f09390ae1c6aed06",
+          "name": "Timetable",
+          "type": "project",
+          "matched_aliases": [
+            "Timetable"
+          ]
+        },
+        {
           "id": "tech-kv-cache",
           "name": "KV Cache",
           "type": "concept",
@@ -19836,6 +19987,24 @@
           "type": "organization",
           "matched_aliases": [
             "NIST"
+          ]
+        },
+        {
+          "id": "org-872ade829dee6663",
+          "name": "Canadian Centre for Cyber Security",
+          "type": "organization",
+          "matched_aliases": [
+            "加拿大网络安全中心",
+            "CCCS"
+          ]
+        },
+        {
+          "id": "org-c3e62fd0f3621be2",
+          "name": "Office of the Superintendent of Financial Institutions",
+          "type": "organization",
+          "matched_aliases": [
+            "加拿大金融机构监管局",
+            "OSFI"
           ]
         },
         {
@@ -37511,9 +37680,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 78,
-        "closed": 99,
-        "entity_candidates": 63,
+        "pending": 75,
+        "closed": 102,
+        "entity_candidates": 56,
         "relation_candidates": 61,
         "trend_candidates": 4
       },
@@ -37796,23 +37965,8 @@
         },
         {
           "id": "e-1372474ed70dde01550ec365",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "zainar",
-              "mention": "ZaiNar",
-              "verification": "新闻稿发布方为 ZaiNar, Inc.，无线空间感知软件公司，总部加州 Belmont。",
-              "candidate": {
-                "name": "ZaiNar",
-                "type": "organization",
-                "aliases": [
-                  "ZaiNar"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文为融资与集成宣称：ZaiNar 技术集成进 Nokia 平台的合作关系无现行谓词可准确表达，融资关系亦不在谓词集内，故保留实体清单不造边。"
@@ -38505,23 +38659,8 @@
         },
         {
           "id": "e-4d2d95472fcbd01efeba45ac",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "oidc",
-              "mention": "OpenID Connect",
-              "verification": "论文研究对象为 OpenID Connect 授权码流程的后量子迁移，标题与摘要明确。",
-              "candidate": {
-                "name": "OpenID Connect",
-                "type": "standard",
-                "aliases": [
-                  "OIDC"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "论文是迁移成本测量而非已部署采用：OpenID Connect 尚未在生产中采用 ML-DSA，原文关系为待选参数集的实验对照，用 uses 会误写为已落实部署，故不建方向性关系。"
@@ -38571,22 +38710,7 @@
         {
           "id": "e-54b4e3a22fb130cb10393376",
           "state": "pending",
-          "entities": [
-            {
-              "key": "treespec",
-              "mention": "树状投机解码",
-              "verification": "提交标题 Hooks for speculators that draft trees，文档定义草稿树生成与树形验证机制。",
-              "candidate": {
-                "name": "Tree Speculative Decoding",
-                "type": "technology",
-                "aliases": [
-                  "树状投机解码"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "vllm",
@@ -38602,9 +38726,9 @@
                 "source_locator": "提交文档树状草稿段",
                 "predicate_reason": "原文证明软件已实现该机制的接口与验证流程，故用 implements 而非泛化 uses。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "project-ec8207a3dde607f7",
-              "object_id": null
+              "object_id": "tech-56c8eadc6f5a820f"
             }
           ],
           "trend_candidates": [],
@@ -39078,20 +39202,6 @@
                 "type": "technology",
                 "aliases": [
                   "Open RAN"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "onefinity",
-              "mention": "1Finity",
-              "verification": "原文载明 1Finity 射频在 Ericsson 开放平台上达到商用可用，为第三方射频供应商。",
-              "candidate": {
-                "name": "1Finity",
-                "type": "organization",
-                "aliases": [
-                  "1Finity"
                 ],
                 "distinct_from": {}
               },
@@ -39738,22 +39848,7 @@
         {
           "id": "e-a3469812b82d9157b7fefb9e",
           "state": "pending",
-          "entities": [
-            {
-              "key": "timetable",
-              "mention": "Timetable",
-              "verification": "摘要明确称 We propose Timetable，为智能体推理服务系统。",
-              "candidate": {
-                "name": "Timetable",
-                "type": "project",
-                "aliases": [
-                  "Timetable"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "timetable",
@@ -39769,8 +39864,8 @@
                 "source_locator": "Abstract 摘要段末句 Evaluated on vLLM across three agents",
                 "predicate_reason": "原文证明该系统以 vLLM 为实验载体采用其服务栈，故用 uses 并限定实验模式。"
               },
-              "state": "entity_pending",
-              "subject_id": null,
+              "state": "ready",
+              "subject_id": "project-f09390ae1c6aed06",
               "object_id": "project-ec8207a3dde607f7"
             }
           ],
@@ -39787,37 +39882,8 @@
         },
         {
           "id": "e-a86d17d0e9b741d130c46772",
-          "state": "pending",
-          "entities": [
-            {
-              "key": "osfi",
-              "mention": "OSFI",
-              "verification": "原文发布方为加拿大金融机构监管局 OSFI，信函对象为联邦监管金融机构，监管角色明确。",
-              "candidate": {
-                "name": "Office of the Superintendent of Financial Institutions",
-                "type": "organization",
-                "aliases": [
-                  "OSFI"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            },
-            {
-              "key": "cccs",
-              "mention": "CCCS",
-              "verification": "原文要求路线图与 Canadian Centre for Cyber Security 里程碑对齐，CCCS 为加拿大网络安全中心。",
-              "candidate": {
-                "name": "Canadian Centre for Cyber Security",
-                "type": "organization",
-                "aliases": [
-                  "CCCS"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "state": "closed",
+          "entities": [],
           "relations": [],
           "trend_candidates": [],
           "no_relation_reason": "原文是监管期望与评估安排，OSFI 与后量子密码之间为监管要求关系，现行谓词无 requires 类别，用 uses 或 publishes 都会误写事实，故保留实体清单不造边。"
@@ -48819,14 +48885,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-55a6f0ac5c4862014d353a807bccd707",
-          "kind": "semantic_enrichment",
-          "target_id": "e-4d2d95472fcbd01efeba45ac",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-58f4bb1e820bb0bd751ac7422f425d52",
           "kind": "semantic_enrichment",
           "target_id": "e-fff172352e9764356a52954a",
@@ -49067,14 +49125,6 @@
           "referenced_ids": []
         },
         {
-          "id": "task-c96940c7367cdfc2c72308815176c31b",
-          "kind": "semantic_enrichment",
-          "target_id": "e-a86d17d0e9b741d130c46772",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
           "id": "task-ce1357a2cd41451fdcb05e3efbc4f7d5",
           "kind": "semantic_enrichment",
           "target_id": "e-34317325746f602708d10d78",
@@ -49134,14 +49184,6 @@
           "id": "task-e422998fb7dc4fc1107c16c764a44f69",
           "kind": "semantic_enrichment",
           "target_id": "e-295b63f4e4db8e3dbd464b19",
-          "priority": 15,
-          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
-          "referenced_ids": []
-        },
-        {
-          "id": "task-e46173b56b55b49bde758523d41a143f",
-          "kind": "semantic_enrichment",
-          "target_id": "e-1372474ed70dde01550ec365",
           "priority": 15,
           "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
           "referenced_ids": []
@@ -50028,11 +50070,11 @@
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 156,
+        "tasks": 153,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "602d57d82e0a5336ed8b8cde333a3ce020ef844eedab6a1bd358259357a53c09"
+      "snapshot": "584679fff1166f41c4f08e669b2eda60abb1e6e7424e1bd89b89b8a82942964d"
     }
   },
   "trends": {
@@ -50716,6 +50758,7 @@
         "signals": 13,
         "publishers": 7,
         "organizations": [
+          "org-06387a0996f7413e",
           "org-1a99ed672ed4cbae",
           "org-27c348ea4f724d9a",
           "org-2976e152ef2a14ca",
@@ -50725,6 +50768,7 @@
           "org-aacca8bcb37aefa0",
           "org-b81c8201acfc7639",
           "org-d78c885f62110165",
+          "org-ddd75f18029f200d",
           "org-e8d21ba25e3fae48",
           "org-ericsson",
           "org-f745a15153c4dacf"
@@ -50766,7 +50810,9 @@
           "org-1db9e4de9eaff213",
           "org-4bbefbbb5e93e5ee",
           "org-738e22f0acab814c",
+          "org-872ade829dee6663",
           "org-ae51843234e102dd",
+          "org-c3e62fd0f3621be2",
           "org-dbbbbf89a0fc7f4f",
           "org-fb3be125521e0c8f",
           "org-google"
@@ -50801,6 +50847,48 @@
       },
       {
         "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 11,
+        "publishers": 8,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-456f45fddc2e725c",
+          "org-4bbefbbb5e93e5ee",
+          "org-738e22f0acab814c",
+          "org-847ae937a99a88fc",
+          "org-872ade829dee6663",
+          "org-c3e62fd0f3621be2",
+          "org-dbbbbf89a0fc7f4f",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-30",
+        "quarters": [
+          1,
+          0,
+          0,
+          10
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-d90f5911df21972f6d227c6d",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-a86d17d0e9b741d130c46772",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-airan",
         "title": "AI-RAN",
         "signals": 11,
@@ -50815,6 +50903,7 @@
           "org-aacca8bcb37aefa0",
           "org-b652e109ac0596b1",
           "org-d8d02e583533f33f",
+          "org-ddd75f18029f200d",
           "org-ericsson",
           "org-nvidia",
           "org-softbank"
@@ -50839,46 +50928,6 @@
           "e-a4de66cea520476845100b4b",
           "e-2067040fec9cdb50683e0733",
           "e-479d73e703b9091a41da3823"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
-        "signals": 11,
-        "publishers": 8,
-        "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-456f45fddc2e725c",
-          "org-4bbefbbb5e93e5ee",
-          "org-738e22f0acab814c",
-          "org-847ae937a99a88fc",
-          "org-dbbbbf89a0fc7f4f",
-          "org-ericsson"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-30",
-        "quarters": [
-          1,
-          0,
-          0,
-          10
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-0647524e5e0bb6d4cc3dc817",
-          "e-d90f5911df21972f6d227c6d",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-a86d17d0e9b741d130c46772",
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb",
-          "e-1516d443c91f71bd523216dc"
         ],
         "covered_by": [],
         "state": "待命题化",
