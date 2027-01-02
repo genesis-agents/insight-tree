@@ -161,9 +161,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2027-01-02T04:50:02Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2027-01-02T04:50:23Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -1053,6 +1053,20 @@
       "closed_at": "2027-01-02T00:38:00.680313+00:00",
       "requests": 20,
       "operator_verified_receipt": "December V5 draft validated; publication pending independent audit/PR and ordinary future budget."
+    },
+    {
+      "kind": "manual",
+      "authorization": "manual-synthesis-20270102-monthly",
+      "allowed_slot": "2027-01-02T00:00",
+      "status": "closed",
+      "auto_retry": false,
+      "max_requests": 20,
+      "scope": "User-authorized one-time synthesis run (2027-01-02 '现在系统跑一次'): the exact next dispatch synthesis unit (monthly 2026-12-31) via the publish Issue flow. Draft prepared from the main snapshot without external calls; at most 4 source re-checks inside the slot. No retry. Slot moved from 01:30 to 00:00 before use (operator: run now; draft ready early).",
+      "requires_review_before_recurring": true,
+      "owner": "manual-synthesis-20270102-monthly",
+      "outcome": "completed",
+      "reviewed_at": "2027-01-02T04:50:23Z",
+      "review": "Operator-authorized review: merge bde745a verified on main; synthesis/monthly-2026-12-31.json present (v5, base 8ecfdee); round closed completed with published receipt; 17/20 requests; lease released; 2027-01-02 reserved 20/80. Ordinary dispatch resumes."
     }
   ],
   "resume_after_manual": {
@@ -1167,17 +1181,5 @@
       "structure:security": "2027-01-02T00:28:45.294530Z",
       "structure:node|sec-pqc": "2027-01-02T00:28:45.294530Z"
     }
-  },
-  "trial": {
-    "kind": "manual",
-    "authorization": "manual-synthesis-20270102-monthly",
-    "allowed_slot": "2027-01-02T00:00",
-    "status": "awaiting_review",
-    "auto_retry": false,
-    "max_requests": 20,
-    "scope": "User-authorized one-time synthesis run (2027-01-02 '现在系统跑一次'): the exact next dispatch synthesis unit (monthly 2026-12-31) via the publish Issue flow. Draft prepared from the main snapshot without external calls; at most 4 source re-checks inside the slot. No retry. Slot moved from 01:30 to 00:00 before use (operator: run now; draft ready early).",
-    "requires_review_before_recurring": true,
-    "owner": "manual-synthesis-20270102-monthly",
-    "outcome": "completed"
   }
 }
