@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 0,
+    "requests": 19,
     "cap": 171,
-    "cursor": "panmnesia.com"
+    "cursor": "ookla.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -388,7 +388,66 @@
       "zayo.com",
       "zscaler.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "panmnesia.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ofcconference.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "checkpoint.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "nvidia.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "tenstorrent.com": {
+        "status": "blocked",
+        "reason": "HTTP 429",
+        "retry_after": "",
+        "requests": 1
+      },
+      "oiforum.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "cisa.gov": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "opencompute.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "terraflowenergy.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ookla.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      }
+    },
     "slots": [
       "16:00",
       "manual"
@@ -8791,7 +8850,7 @@
         "5c5c7b2de9d8fa00b19e587d90a1e5b363a0281469c53b5adf0aefbc2e449181",
         "45ef7acb7fe940082e1709da9c68f2a599c8cc66085920f89bc2f32ef6f9c845"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "o-ran.org": {
       "route_url": "https://www.o-ran.org/",
@@ -8838,7 +8897,7 @@
       "route_url": "https://www.ofcconference.org/",
       "preferred_url": "https://www.ofcconference.org/",
       "route_kind": "page",
-      "digest": "60e11cdf02c80c3f8b0759a04f61e057a573dc7b3719d3ca96fed40153585f17",
+      "digest": "47c32ec7d0d43044b1523ab63170c42b00e5d97f92824106025a84a01b1e09fd",
       "etag": null,
       "modified": null,
       "seen": [
@@ -8894,16 +8953,19 @@
         "15472ff5d4dc9358dc761defb768929e151340c14cf7991a7a21d7eb88d29a64",
         "af46ce0b037d798d5e48a0c00f51d4cfab2ea5e1ad44cf52a221c402a15f1807",
         "5082b0b570775befea3846f39e478f5c19624edfe011a4481ce31bd4582e5a36"
-      ]
+      ],
+      "last_attempt_day": "2027-01-01"
     },
-    "oiforum.com": {},
+    "oiforum.com": {
+      "last_attempt_day": "2027-01-01"
+    },
     "ookla.com": {
-      "route_url": "https://www.ookla.com/",
+      "route_url": "https://www.ookla.com/feed",
       "preferred_url": "https://www.ookla.com/feed",
-      "route_kind": "page",
-      "digest": "5b0b3f20d9c358ac9dbca5f753ed5bbd6aa7ccaa610629c7f5caa9e5865d768e",
-      "etag": "W/\"22b65-1a2a007d2c8\"",
-      "modified": "Tue, 22 Dec 2026 23:13:17 GMT",
+      "route_kind": "feed",
+      "digest": "1e82e475125c11e2da6f59568d1d6dcc2589d86d921d90e56875f55c49b0d45b",
+      "etag": "W/\"83a8-1a2c2300668\"",
+      "modified": "Tue, 29 Dec 2026 14:24:17 GMT",
       "seen": [
         "207d5956a03e76f55cede349b6204bc210b2248b19143828f61267a3a6580500",
         "cb656dd65d68cf64f4a023730d2ba0aaeec118d8767809529258fe569bedaf93",
@@ -8973,8 +9035,19 @@
         "9f9f9b0bb481733e5f52643ea80f9d42ac0c2708793c51999b5dd98f2ee254c1",
         "67b47df471e69f78e949e29fbffdb628115ffb3bd6e362753a466fdd7eb23068",
         "4aa7e97f291ba2706128d693b7687e6d873da0ad82fb94494d2584346d2ee446",
-        "109b8364c7c7ea197ff6a6ad711aa9226865073ade69269c7d547578bf32f05d"
-      ]
+        "109b8364c7c7ea197ff6a6ad711aa9226865073ade69269c7d547578bf32f05d",
+        "76834166ce5f56fdca15960be5b4ba565a19c816f360a32b3da322168006e818",
+        "28fa08f352af05fe769a443c727f969f0b4c31201c465635590baf5848fb4d34",
+        "7b6a8ae8afcc182040a413f7929e5ef62f4484da0d3810d021b3548d572a6555",
+        "821932ec5694db7feeb4db14998332e5f567aa3e93f13bbc0b0914db8c9df002",
+        "67f612796a5b24dc864712c36bf54d01330034133a8849fd3097c787f158fe2b",
+        "76e69006ca37e6f7c1147e4db7adefebcf52efdb52b05f54beada6abe8115783",
+        "8a3ab292829a3ca80803e82d0a8933f277ba2fdd44401ffcb6db03025d4720a7",
+        "df70cc85a044a195426aad996b3406f593ff0401d91a4aab98cfa647d9a1df84",
+        "56863dd4ef49ab835f19f7cbb5f6cdc557060ef4164a6b5f97dc7ace03e47036",
+        "d11df1eb34bb95ceb1aa8463dd115f85f269c476f9cd1456049ae0471b433e45"
+      ],
+      "last_attempt_day": "2027-01-01"
     },
     "openai.com": {
       "route_url": "https://openai.com/",
@@ -9041,11 +9114,11 @@
     },
     "opencompute.org": {
       "route_url": "https://www.opencompute.org/",
-      "preferred_url": "https://www.opencompute.org/",
+      "preferred_url": "https://www.opencompute.org/news",
       "route_kind": "page",
       "digest": "f03b206d03ada06182922f11d182abe2be7a206a5faad4164f964a8fc28ba58d",
       "etag": null,
-      "modified": "Thu, 31 Dec 2026 00:31:53 GMT",
+      "modified": "Sat, 02 Jan 2027 01:49:25 GMT",
       "seen": [
         "e279a5b3f95f787bce0450a24ad71f6247212e8af6d31698541dd6d582df735b",
         "afdecf212b1ebc52d2969644c38147a11f79b5cec867f8eef2575566b558834e",
@@ -9115,7 +9188,7 @@
         "7eb49227427c80f18ea886af5bcad34cab81ebc8b1b7bc75c2c85bf8e6456317",
         "35f56f2a9253aca8575e14bba28ce18f48222452ec0a4e2bdc05d78d5b90ab6b"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "openlightphotonics.com": {
       "route_url": "https://openlightphotonics.com/",
@@ -11098,6 +11171,46 @@
     },
     "synopsys.com": {
       "last_attempt_day": "2026-12-31"
+    },
+    "panmnesia.com": {
+      "route_url": "https://panmnesia.com/",
+      "preferred_url": "https://panmnesia.com/",
+      "route_kind": "page",
+      "digest": "df6e0b2c0c88a7c1e161e800720fd4ec0357e9caab8961dfdfac5673a5a22668",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "c64ea353b001784597872554723b540d058825af18e50cd197e1c35a52148795",
+        "b2d54e64a41165551ec96de4850cbf5f8779a7add2b71e37f409d3ec0fbabda4"
+      ],
+      "last_attempt_day": "2027-01-01"
+    },
+    "checkpoint.com": {
+      "route_url": "https://www.checkpoint.com/",
+      "preferred_url": "https://www.checkpoint.com/press-releases/",
+      "route_kind": "page",
+      "digest": "cfce6f684e8967d45f4611b4bb82da72f90007950b8f775b5553c045001f8d3b",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "tenstorrent.com": {
+      "cooldown_until": "2027-01-08",
+      "last_attempt_day": "2027-01-01"
+    },
+    "cisa.gov": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "terraflowenergy.com": {
+      "route_url": "https://terraflowenergy.com/",
+      "preferred_url": "https://terraflowenergy.com/comments/feed/",
+      "route_kind": "page",
+      "digest": "4a10d85ba62f0e4b30f2435687d78e74dab4b83ef555cdba86bd899aaf3f2f8c",
+      "etag": null,
+      "modified": "Fri, 01 Jan 2027 17:00:56 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11307,5 +11420,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:48:01.943823Z"
+  "updated_at": "2027-01-02T01:49:46.482818Z"
 }

@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 0,
+    "requests": 19,
     "cap": 171,
-    "cursor": "panmnesia.com"
+    "cursor": "ookla.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -388,7 +388,66 @@
       "zayo.com",
       "zscaler.com"
     ],
-    "attempts": {},
+    "attempts": {
+      "panmnesia.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ofcconference.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "checkpoint.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "nvidia.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "tenstorrent.com": {
+        "status": "blocked",
+        "reason": "HTTP 429",
+        "retry_after": "",
+        "requests": 1
+      },
+      "oiforum.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "cisa.gov": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "opencompute.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "terraflowenergy.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "ookla.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      }
+    },
     "slots": [
       "16:00",
       "manual"
@@ -891,5 +950,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:48:01.943823Z"
+  "updated_at": "2027-01-02T01:49:46.482818Z"
 }
