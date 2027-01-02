@@ -22,11 +22,22 @@ jobs:
           fetch-depth: 0
       - name: Evaluate every growth dimension
         id: health
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git fetch -q origin control/insight-scheduler
-          git show origin/control/insight-scheduler:scheduler-state.json > "$RUNNER_TEMP/scheduler.json"
+          T=$RUNNER_TEMP
+          git fetch -q origin control/insight-scheduler control/source-crawl control/derived             control/insight-write control/insight-write-intake control/insight-write-research control/insight-write-discovery
+          git show origin/control/insight-scheduler:scheduler-state.json > "$T/scheduler.json"
+          git show origin/control/source-crawl:collector-state.json > "$T/collector.json"
+          git show origin/control/derived:derived-state.json > "$T/derived.json"
+          leases=()
+          for lane in evidence intake research discovery; do
+            ref=control/insight-write; [ "$lane" != evidence ] && ref=control/insight-write-$lane
+            git show "origin/$ref:writer-state.json" > "$T/lease-$lane.json"; leases+=(--lease "$lane=$T/lease-$lane.json")
+          done
+          gh issue list --label agent-upload --state open --limit 200 --json number,createdAt,labels > "$T/uploads.json"
           python3 scripts/core/rebuild.py
-          python3 scripts/pipeline/growth_health.py --scheduler "$RUNNER_TEMP/scheduler.json" --out "$RUNNER_TEMP/health.md" | tee "$RUNNER_TEMP/health.log"
+          python3 scripts/pipeline/growth_health.py --scheduler "$T/scheduler.json" --collector "$T/collector.json"             --derived "$T/derived.json" "${leases[@]}" --uploads "$T/uploads.json" --out "$T/health.md" | tee "$T/health.log"
           echo "stalled=$(grep -oP '^STALLED=\K\d+' "$RUNNER_TEMP/health.log")" >> "$GITHUB_OUTPUT"
       - name: Open, update or close the single alert issue
         env:

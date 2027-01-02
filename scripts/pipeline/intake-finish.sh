@@ -66,6 +66,15 @@ merge=$(gh pr view "$pr" --repo "$repo" --json mergeCommit -q .mergeCommit.oid)
 # A merge made with GITHUB_TOKEN does not start push workflows; publish the site explicitly
 # (workflow_dispatch is allowed; pages.yml also runs hourly as a fallback).
 gh workflow run pages.yml --repo "$repo" --ref main || echo "Pages dispatch failed; the hourly run will publish."
-gh issue close "$issue" --repo "$repo" --reason completed \
-  --comment "Server finish: required quality passed on ${head:0:7}; merged as ${merge:0:7}; lease released." >/dev/null
+msg="Server finish: required quality passed on ${head:0:7}; merged as ${merge:0:7}; lease released."
+# Records the intake held for review stay in the queue: the issue remains open and is
+# labelled held-review until an Agent re-submits or closes them with a reason.
+receipt=$(gh issue view "$issue" --repo "$repo" --json comments -q '[.comments[].body|select(startswith("## Agent intake receipt"))]|last // ""')
+if grep -qE '\*\*held_[a-z_]+\*\*' <<<"$receipt"; then
+  gh label create held-review --repo "$repo" --color FBCA04 --description "挂起待审的上传记录" 2>/dev/null || true
+  gh issue edit "$issue" --repo "$repo" --add-label held-review >/dev/null
+  gh issue comment "$issue" --repo "$repo" --body "$msg Accepted records are on main; held records above remain open for review (label held-review)." >/dev/null
+else
+  gh issue close "$issue" --repo "$repo" --reason completed --comment "$msg" >/dev/null
+fi
 echo "Merged PR $pr as $merge"
