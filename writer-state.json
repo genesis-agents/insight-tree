@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-cooldown",
+    "branch": "maint/collector-domain-cooldown",
+    "base_sha": "11b556a90191d76f81dc9387dea0970a2ee19b09",
+    "acquired_at": "2027-01-02T01:45:45.911352+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-parallel",
     "branch": "maint/parallel-intake",
