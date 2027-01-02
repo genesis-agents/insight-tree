@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 161,
+    "requests": 171,
     "cap": 171,
-    "cursor": "ecoc2026.org"
+    "cursor": "artificialanalysis.ai"
   },
   "day": {
     "date": "2027-01-01",
@@ -832,6 +832,35 @@
       "ecoc2026.org": {
         "status": "unchanged",
         "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arm.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "servethehome.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "airia.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "equinix.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "artificialanalysis.ai": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
         "requests": 2,
         "route": "page"
       }
@@ -1795,7 +1824,7 @@
       "route_url": "https://www.arm.com/",
       "preferred_url": "https://www.arm.com/",
       "route_kind": "page",
-      "digest": "532ac4c305bbc36c80145f8ce26dcaa5937606471e9f9ff8e2d227d073b8086a",
+      "digest": "98474429ec68b4bc1ffe1fbb955829a7049c477e364a1453a66d0a55e8c46fe1",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1880,7 +1909,7 @@
         "e9008a19e53c881abc556abe8fd037cec45bbddbec513176759f8d6e078a7f05",
         "215ae9b788e954eafd7c673a27a2a15c61a0458b967732990fdee21464ad57d2"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "arxiv.org": {
       "last_attempt_day": "2027-01-01"
@@ -3854,8 +3883,8 @@
       "route_url": "https://artificialanalysis.ai/",
       "preferred_url": "https://artificialanalysis.ai/",
       "route_kind": "page",
-      "digest": "76a9ad7759491236bcf00560cff8155dd9cdd813f191238160d523eb46698aff",
-      "etag": "\"5020e6fb594c9ffc37919a95abc0b306\"",
+      "digest": "624425864dda2403cc423c23edd9f7014577f9b2170005b5d225dcb74c229bc2",
+      "etag": "\"f7fab38bd04dff43e5b3b32b97f07301\"",
       "modified": null,
       "seen": [
         "cdf1260adb8e75179e4c3eaffac4869485efe3f00fbcf42d68a868245bdc4291",
@@ -3935,9 +3964,10 @@
         "3eae2290fba61e1ecd7bbeaae6813d3c5dd3cf47cf66ef081d60dc39d5be1489",
         "1d31ec9ff3aeab600b26f9c3c7e5eed77eb888d553821303c23ece6a847c2310",
         "2034e17f9f4e6ffc7de09d31c6439005f997d9d936cfd8d671f9694e23d3ea3c",
-        "798bcfe05f85bbb3d1246d40d28e6e0cf501ec1a36fbf6b82b3af53069e3830d"
+        "798bcfe05f85bbb3d1246d40d28e6e0cf501ec1a36fbf6b82b3af53069e3830d",
+        "982abc292cee1db809c61ec6db0190f87c6e92ea79c3e4f5574f20ec49de0e3e"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "chipsandcheese.com": {
       "route_url": "https://chipsandcheese.com/feed",
@@ -4948,9 +4978,9 @@
     },
     "equinix.com": {
       "route_url": "https://www.equinix.com/",
-      "preferred_url": "https://www.equinix.com/",
+      "preferred_url": "https://www.equinix.com/newsroom",
       "route_kind": "page",
-      "digest": "89eebef900a2bec1701f6fd28add120210fa1d611e14cec6e4001017a22cabac",
+      "digest": "8630e6f40d0f60e1b542fe31e494a1d3504dd5c646597f91b036d67c3f2934fb",
       "etag": "W/\"2c2c5-662a05402f7ac-gzip\"",
       "modified": "Mon, 14 Dec 2026 23:23:24 GMT",
       "seen": [
@@ -5019,7 +5049,7 @@
         "0579003aa6a05ebef4a2ebb11b3e1b550fc7f5b15891f4a94095bda76b286a4e",
         "a18202050e08c242be5b01dfe51d4ef2cbe68e38dc51a8f9f1753f869116c596"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "ercot.com": {
       "route_url": "https://www.ercot.com/",
@@ -9798,7 +9828,7 @@
         "e2016382f91779b616399ba1303131cbfd413f9be33fe931a1b34d9914f63951",
         "4d57fe8493eb2495e553ff7fd681f30c9d646cbcd2d541ae4b2adadf40f71120"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "arcticwolf.com": {
       "route_url": "https://arcticwolf.com/comments/feed/",
@@ -11944,6 +11974,9 @@
     },
     "zscaler.com": {
       "last_attempt_day": "2027-01-01"
+    },
+    "servethehome.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -12153,5 +12186,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:02:34.089414Z"
+  "updated_at": "2027-01-02T02:03:27.042673Z"
 }

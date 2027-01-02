@@ -435,6 +435,14 @@
       "domain": "amd.com",
       "key": "152f28b25fbed5bfc9285448ca7dbb139956786479b6d063d50dd74c986dd67d",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+      "published_hint": "",
+      "domain": "artificialanalysis.ai",
+      "key": "982abc292cee1db809c61ec6db0190f87c6e92ea79c3e4f5574f20ec49de0e3e",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -961,6 +969,40 @@
       "domain": "ecoc2026.org",
       "status": "unchanged",
       "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arm.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "servethehome.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "airia.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "equinix.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "artificialanalysis.ai",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
       "requests": 2,
       "route": "page"
     }
