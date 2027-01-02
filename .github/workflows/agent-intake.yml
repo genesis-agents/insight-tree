@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   intake:
-    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, '[Agent Upload]') && contains(github.event.issue.labels.*.name, 'agent-upload'))
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, '[Agent Upload]') && contains(github.event.issue.labels.*.name, 'agent-upload') && (github.event.action == 'opened' || github.event.label.name == 'agent-upload'))
     # The privileged label can only be attached by authorized repository actors.
     concurrency:
       group: insight-intake-${{ github.event.issue.number || inputs.issue }}
