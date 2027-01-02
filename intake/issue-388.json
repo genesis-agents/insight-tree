@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "issue": 388,
+  "base_sha": "ff6d59b2938f0ffc0948c5d31ca31011dcc116ec",
+  "agent": "claude-live-verify",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-c5544fb13dfde68c3669e9fb",
+      "event_key": "uniti-nokia-800ge-single-fiber-pair-trial-20261112",
+      "identity_matches": [],
+      "semantic_candidates": [
+        {
+          "id": "e-c596ea01893fe07357c99198",
+          "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
+          "score": 0.369,
+          "title_similarity": 0.233,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nokia-enterprise-campus-edge-sale-aurelius-20261013"
+        },
+        {
+          "id": "e-42ad5697a6e501960ecf7d7a",
+          "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+          "score": 0.352,
+          "title_similarity": 0.142,
+          "shared_entities": [
+            "org-2ab6d53e717a0e0d"
+          ],
+          "same_parent": false,
+          "same_date": false,
+          "event_key": "nokia-application-optimized-optical-portfolio-20260316"
+        }
+      ],
+      "resolved_entities": [
+        "org-2ab6d53e717a0e0d",
+        "tech-dci"
+      ],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 4,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
