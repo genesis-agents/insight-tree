@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-lanes",
+    "branch": "maint/derived-out-of-git",
+    "base_sha": "b79cefbc7315b0051735b016dc3269e21a0c4954",
+    "acquired_at": "2027-01-02T01:11:33.441512+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-pages",
     "branch": "maint/pages-actions",
