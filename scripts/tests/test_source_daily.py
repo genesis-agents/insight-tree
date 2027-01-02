@@ -48,6 +48,20 @@ class DailyTest(unittest.TestCase):
         self.assertEqual(a["route"],"feed");self.assertEqual(len(items),1);self.assertTrue(items[0]["url"].endswith("/news/b"))
         source,a,items=scan(d,source,Budget(3,third,0))
         self.assertEqual(a["status"],"unchanged");self.assertFalse(items)
+    def test_navigation_is_not_a_candidate_and_newsroom_becomes_route(self):
+        from datetime import date
+        today=date(2027,1,2)
+        self.assertTrue(is_article("https://x.com/press-releases/acme-selects-ribbon","Acme selects Ribbon","page",today))
+        self.assertTrue(is_article("https://x.com/2026/12/17/launch/","Launch of new optics","page",today))
+        for u,t in (("https://x.com/contact-us","Contact Us"),("https://x.com/products/foo","Foo platform for AI"),
+                    ("https://x.com/blog/category/ai","AI posts here"),("https://x.com/news/media-hub","Press Releases"),
+                    ("https://x.com/blog/why-x","Read the Blog"),("https://x.com/2023/09/18/old.html","An old announcement")):
+            self.assertFalse(is_article(u,t,"page",today),u)
+        home=b'<a href="/products">Products</a><a href="/careers">Careers</a><a href="/newsroom">Newsroom</a>'
+        def fetch(url,h):
+            return (200,{},ROBOTS,False) if url.endswith("robots.txt") else (200,{"Content-Type":"text/html"},home,False)
+        source,a,items=scan("example.com",None,Budget(3,fetch,0))
+        self.assertEqual(items,[]);self.assertEqual(source["preferred_url"],"https://example.com/newsroom")
     def test_429_is_sticky_and_no_retry(self):
         calls=[];saved=[]
         def fetch(url,h):

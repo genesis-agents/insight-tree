@@ -138,6 +138,31 @@ class Page(HTMLParser):
             if len(self.items)<400:self.items.append((self.link," ".join(" ".join(self.words).split())[:180],""))
             self.link=None;self.words=[]
 
+# A homepage lists navigation (products, careers, legal) far more than events. Page links
+# become candidates only when the URL looks like a dated article or a news/press/blog
+# post; feed items are always articles. A newsroom link found on a homepage becomes the
+# next route, so later scans read the news index instead of the navigation.
+ARTICLE=re.compile(r"/(news|newsroom|press|press-?releases?|media-?center|media|blogs?|insights|articles?|stories|announcements?|updates|research/publications)/[^/?#]+|/20\d\d[/-](0[1-9]|1[0-2])|/20\d\d/",re.I)
+LISTING=re.compile(r"/(page|category|categories|tag|tags|author|topics?|archive)(/|$)|[?&](page|tag|category)=",re.I)
+NEWS_INDEX=re.compile(r"^/((company|about|corporate|en|en-us|us)/)?(news|newsroom|news-?room|press|press-?releases?|press-?room|media-?center|media|blog)/?$",re.I)
+
+GENERIC=re.compile(r"^(read|learn|view|see|explore|discover|watch|download|visit|go to|more)\b|^(press releases?|news(room)?|blogs?|media|all news|latest news|events?)$",re.I)
+DATED=re.compile(r"/(20\d\d)[/-]")
+
+def is_article(url,title,kind,today=None):
+    dated=DATED.search(urlsplit(url).path)
+    if dated and int(dated.group(1))<(today or datetime.now(timezone.utc).date()).year-1:return False
+    if kind=="feed":return True
+    path=urlsplit(url).path+("?"+urlsplit(url).query if urlsplit(url).query else "")
+    return (bool(ARTICLE.search(path)) and not LISTING.search(path) and len(title.split())>=2
+            and not GENERIC.search(title.strip()))
+
+def news_index(items,url,domain):
+    for href,title,_ in items:
+        x=safe_url(urljoin(url,href),domain) if href else None
+        if x and urlsplit(x).hostname==urlsplit(url).hostname and NEWS_INDEX.match(urlsplit(x).path):return x
+    return None
+
 def extract(body,content_type,url,domain):
     items=[];feed=None;kind="page";limited=False
     if "xml" in content_type or b"<rss" in body[:300] or b"<feed" in body[:300]:
@@ -157,10 +182,11 @@ def extract(body,content_type,url,domain):
     if kind=="page":
         parser=Page();parser.feed(body.decode("utf-8","replace"));items=parser.items
         feed=safe_url(urljoin(url,parser.feed_link),domain) if parser.feed_link else None
+        if not feed and urlsplit(url).path in ("","/"):feed=news_index(items,url,domain)
     out=[];seen=set()
     for href,title,published in items:
         x=safe_url(urljoin(url,href),domain) if href else None
-        if not x or x in seen or x==url or not title:continue
+        if not x or x in seen or x==url or not title or not is_article(x,title,kind):continue
         seen.add(x)
         if len(out)>=80:limited=True;break
         out.append({"url":x,"title":title,"published_hint":published})
