@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Server-side completion of a trusted intake proposal, started when the required
+# push-triggered quality run on an intake branch finishes. The Agent's last action
+# is the push that starts that run; merge, lease release, Pages and issue closure
+# happen here. Nothing is bypassed: GitHub still enforces the required check and
+# the strict up-to-date rule at merge time.
+#   quality passed on the PR head + main == admitted base -> merge, release, close
+#   main moved since admission                            -> close stale PR, release, regenerate
+#   anything else                                         -> do nothing (PR and lease stay for review)
+set -euo pipefail
+repo=$GITHUB_REPOSITORY
+[[ "$RUN_EVENT" == push && "$RUN_CONCLUSION" == success ]] || { echo "Not a passed push quality run"; exit 0; }
+[[ "$RUN_BRANCH" =~ ^intake/issue-([1-9][0-9]*)-[0-9]+-[0-9]+$ ]] || { echo "Not an intake branch"; exit 0; }
+issue=${BASH_REMATCH[1]}
+branch=$RUN_BRANCH
+
+pr_json=$(gh pr list --repo "$repo" --state open --head "$branch" --json number,headRefOid,baseRefName,author -q '.[0] // empty')
+[[ -n "$pr_json" ]] || { echo "No open PR for $branch"; exit 0; }
+pr=$(jq -r .number <<<"$pr_json")
+head=$(jq -r .headRefOid <<<"$pr_json")
+[[ "$(jq -r .baseRefName <<<"$pr_json")" == main ]] || { echo "PR does not target main"; exit 0; }
+# The passed run must be for the PR head exactly; a newer push gets its own run.
+[[ "$head" == "$RUN_SHA" ]] || { echo "Run is not for the current PR head"; exit 0; }
+
+git fetch -q --no-tags origin main control/insight-write
+lease=$(git show origin/control/insight-write:writer-state.json | jq -c .lease)
+owner=$(jq -r '.owner // empty' <<<"$lease")
+[[ "$(jq -r '.branch // empty' <<<"$lease")" == "$branch" && "$owner" == actions-* ]] || { echo "Branch does not hold the server intake lease"; exit 0; }
+base=$(jq -r .base_sha <<<"$lease")
+live=$(git rev-parse origin/main)
+release() { python3 scripts/pipeline/write_lease.py release --owner "$owner" --ref "$branch" --pr "$pr"; }
+
+if [[ "$live" != "$base" ]]; then
+  gh pr close "$pr" --repo "$repo" --comment "Server finish: main moved from ${base:0:7} to ${live:0:7} after admission; stale proposal closed, lease released, regenerating from latest main." >/dev/null
+  release
+  # workflow_dispatch is the event GITHUB_TOKEN may start; intake re-dedups on the new main.
+  gh workflow run agent-intake.yml --repo "$repo" -f issue="$issue"
+  exit 0
+fi
+
+gh pr merge "$pr" --repo "$repo" --merge --match-head-commit "$head"
+release
+merge=$(gh pr view "$pr" --repo "$repo" --json mergeCommit -q .mergeCommit.oid)
+# A merge made with GITHUB_TOKEN does not start a Pages build; request it explicitly.
+gh api -X POST "repos/$repo/pages/builds" >/dev/null || echo "Pages build request failed; the next push will publish."
+gh issue close "$issue" --repo "$repo" --reason completed \
+  --comment "Server finish: required quality passed on ${head:0:7}; merged as ${merge:0:7}; lease released." >/dev/null
+echo "Merged PR $pr as $merge"
