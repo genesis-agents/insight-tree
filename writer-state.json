@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-health",
+    "branch": "maint/growth-health",
+    "base_sha": "0b46de415b593e8116729dd6526238332597bb26",
+    "acquired_at": "2027-01-02T00:27:30.893447+00:00"
+  },
   "last_release": {
     "owner": "claude-trend-binding-0102",
     "branch": "trends/bindings-2027-01-02-dci-cpo",
