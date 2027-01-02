@@ -154,7 +154,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2027-01-02T00:23:00.860750+00:00",
+  "updated_at": "2027-01-02T00:25:29.120940+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -999,5 +999,12 @@
       "trend:security": "2026-12-30T22:09:55.040305Z",
       "trend:node|sec-pqc": "2026-12-30T22:09:55.040305Z"
     }
+  },
+  "trial": {
+    "kind": "manual",
+    "status": "armed",
+    "allowed_slot": "2027-01-01T19:25",
+    "auto_retry": false,
+    "authorization": "manual-cycle-structure-b8f3bfaedb3f"
   }
 }
