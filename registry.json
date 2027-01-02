@@ -48454,22 +48454,30 @@
           "basis": "维护者于 2026-12-25 明确批准本批候选命题（7 项）并授权合入；批准记录由维护者授权的 Agent 写入。"
         },
         "evidence_ids": [
+          "e-91ad05a9298763223a9f9333",
           "e-915c151227d89adedf0d9a9b",
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b"
         ],
-        "publishers": 3,
+        "publishers": 4,
         "last_signal": "2026-12-22",
         "quarters": [
           0,
           0,
           0,
-          3
+          4
         ],
         "counter_evidence": [],
-        "support_reviews": [],
-        "not_relevant": 0,
-        "pending_bindings": 4,
+        "support_reviews": [
+          {
+            "evidence_id": "e-91ad05a9298763223a9f9333",
+            "event_date": "2026-10-12",
+            "rationale": "Lightmatter 在 OCP 展出交换托盘生产验证平台与四加速器 XPU 纵向扩展托盘，属于命题机制中“量产前制造验证”一步；但厂商明确不是量产出货或客户部署，尚未满足成立判据。",
+            "path": "trends/bindings/2027-01-02-dci-cpo.json"
+          }
+        ],
+        "not_relevant": 3,
+        "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
         "state": "追踪中"
@@ -48518,8 +48526,8 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 0,
-        "pending_bindings": 8,
+        "not_relevant": 8,
+        "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
         "state": "追踪中"
@@ -48558,7 +48566,14 @@
           0,
           2
         ],
-        "counter_evidence": [],
+        "counter_evidence": [
+          {
+            "evidence_id": "e-o-dci-tejas-20261221",
+            "event_date": "2026-12-21",
+            "rationale": "Tejas 为 PowerTel 部署 100 多套 TJ1600 OTN/DWDM 系统并以 400G/800G 外来波长承载，是分层的 OTN 加 DWDM 光层而非光层减法或 IP 光融合；但这是印度单个案例，只能算弱反证，不说明新建 DCI 仍以此为主。",
+            "path": "trends/bindings/2027-01-02-dci-cpo.json"
+          }
+        ],
         "support_reviews": [
           {
             "evidence_id": "e-82f3fd35504808ae8be1d23c",
@@ -48567,8 +48582,8 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 0,
-        "pending_bindings": 8,
+        "not_relevant": 7,
+        "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
         "state": "追踪中"
@@ -48596,20 +48611,35 @@
         },
         "evidence_ids": [
           "e-a98e5b510cb88f397b3170cb",
-          "e-21aa1cbcea3487ebf8063488"
+          "e-071a7ad4a0538da550b9400c",
+          "e-21aa1cbcea3487ebf8063488",
+          "e-eb369291255846a7f4ca1681"
         ],
-        "publishers": 2,
-        "last_signal": "2026-12-04",
+        "publishers": 3,
+        "last_signal": "2026-12-17",
         "quarters": [
           0,
+          1,
           0,
-          0,
-          1
+          2
         ],
         "counter_evidence": [],
-        "support_reviews": [],
-        "not_relevant": 1,
-        "pending_bindings": 9,
+        "support_reviews": [
+          {
+            "evidence_id": "e-071a7ad4a0538da550b9400c",
+            "event_date": "2026-05-14",
+            "rationale": "Ciena 专文描述 MOFN 服务趋势及以 CDA/TDA 简化光层来支撑 MOFN，正是命题机制中设备商降低运营商运维成本的一环；但它是设备商观点，不是新运营商产品或云厂商签约，未满足成立判据。",
+            "path": "trends/bindings/2027-01-02-dci-cpo.json"
+          },
+          {
+            "evidence_id": "e-eb369291255846a7f4ca1681",
+            "event_date": "2026-12-17",
+            "rationale": "Zayo 在规模公告中把 Flexible MOFN 作为面向新云、AI 基础设施商的数据中心互联交付方式，印证 MOFN 被当作 AI 交付形态；但 Zayo 已在命题主体内，不满足“再有一家运营商”的成立判据。",
+            "path": "trends/bindings/2027-01-02-dci-cpo.json"
+          }
+        ],
+        "not_relevant": 8,
+        "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
         "state": "追踪中"
@@ -48718,8 +48748,8 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 0,
-        "pending_bindings": 8,
+        "not_relevant": 8,
+        "pending_bindings": 0,
         "days_to_horizon": 731,
         "verdict": null,
         "state": "追踪中"
@@ -52840,230 +52870,7 @@
         "last_outcome": "无新事实"
       }
     ],
-    "binding_queue": [
-      {
-        "evidence_id": "e-d7ffd49f5b17128dce3445b5",
-        "id": "o-cpo-volume",
-        "event_date": "2026-03-11",
-        "title": "Lightmatter 与 Qualcomm 披露16波长 CPO 光引擎样片，单纤1.6 Tb/s"
-      },
-      {
-        "evidence_id": "e-91ad05a9298763223a9f9333",
-        "id": "o-cpo-volume",
-        "event_date": "2026-10-12",
-        "title": "Lightmatter 把 Passage CPO 装进开放机架：204.8 Tbps 交换托盘与 102.4 Tbps 四加速器 XPU 托盘在 OCP 展出"
-      },
-      {
-        "evidence_id": "e-c1d60d9d061cf2ba20a538cb",
-        "id": "o-cpo-volume",
-        "event_date": "2026-11-24",
-        "title": "AOI 与一级超大规模客户签四年长期协议，800G 光模块与激光二极管最低承诺约 22 亿美元"
-      },
-      {
-        "evidence_id": "e-1b8ea66d21f27412401f023c",
-        "id": "o-cpo-volume",
-        "event_date": "2026-12-28",
-        "title": "MetaOptics 与 UT Austin 合作玻璃基金属透镜 CPO 研究，目标做出单透镜聚焦加转向的演示器"
-      },
-      {
-        "evidence_id": "e-71636bdf3605352a4ea33ebc",
-        "id": "o-dci-100t",
-        "event_date": "2026-04-22",
-        "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件"
-      },
-      {
-        "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
-        "id": "o-dci-100t",
-        "event_date": "2026-05-12",
-        "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工"
-      },
-      {
-        "evidence_id": "e-071a7ad4a0538da550b9400c",
-        "id": "o-dci-100t",
-        "event_date": "2026-05-14",
-        "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护"
-      },
-      {
-        "evidence_id": "e-4ada081877438011cdbc4ee5",
-        "id": "o-dci-100t",
-        "event_date": "2026-11-04",
-        "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络"
-      },
-      {
-        "evidence_id": "e-d6081968ec32a02da152d860",
-        "id": "o-dci-100t",
-        "event_date": "2026-12-03",
-        "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载"
-      },
-      {
-        "evidence_id": "e-21aa1cbcea3487ebf8063488",
-        "id": "o-dci-100t",
-        "event_date": "2026-12-04",
-        "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交"
-      },
-      {
-        "evidence_id": "e-e32808120d4db0d372a5feaa",
-        "id": "o-dci-100t",
-        "event_date": "2026-12-10",
-        "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元"
-      },
-      {
-        "evidence_id": "e-eb369291255846a7f4ca1681",
-        "id": "o-dci-100t",
-        "event_date": "2026-12-17",
-        "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场"
-      },
-      {
-        "evidence_id": "e-71636bdf3605352a4ea33ebc",
-        "id": "o-dci-lean",
-        "event_date": "2026-04-22",
-        "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件"
-      },
-      {
-        "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
-        "id": "o-dci-lean",
-        "event_date": "2026-05-12",
-        "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工"
-      },
-      {
-        "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
-        "id": "o-dci-lean",
-        "event_date": "2026-06-18",
-        "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署"
-      },
-      {
-        "evidence_id": "e-d6081968ec32a02da152d860",
-        "id": "o-dci-lean",
-        "event_date": "2026-12-03",
-        "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载"
-      },
-      {
-        "evidence_id": "e-21aa1cbcea3487ebf8063488",
-        "id": "o-dci-lean",
-        "event_date": "2026-12-04",
-        "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交"
-      },
-      {
-        "evidence_id": "e-e32808120d4db0d372a5feaa",
-        "id": "o-dci-lean",
-        "event_date": "2026-12-10",
-        "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元"
-      },
-      {
-        "evidence_id": "e-eb369291255846a7f4ca1681",
-        "id": "o-dci-lean",
-        "event_date": "2026-12-17",
-        "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场"
-      },
-      {
-        "evidence_id": "e-o-dci-tejas-20261221",
-        "id": "o-dci-lean",
-        "event_date": "2026-12-21",
-        "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路"
-      },
-      {
-        "evidence_id": "e-71636bdf3605352a4ea33ebc",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-04-22",
-        "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件"
-      },
-      {
-        "evidence_id": "e-071a7ad4a0538da550b9400c",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-05-14",
-        "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护"
-      },
-      {
-        "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-06-18",
-        "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署"
-      },
-      {
-        "evidence_id": "e-4ada081877438011cdbc4ee5",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-11-04",
-        "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络"
-      },
-      {
-        "evidence_id": "e-d6081968ec32a02da152d860",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-12-03",
-        "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载"
-      },
-      {
-        "evidence_id": "e-21aa1cbcea3487ebf8063488",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-12-04",
-        "title": "Zayo 发布 Flexible MOFN：专用 L1 光网络托管与可选建设—运营—移交"
-      },
-      {
-        "evidence_id": "e-e32808120d4db0d372a5feaa",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-12-10",
-        "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元"
-      },
-      {
-        "evidence_id": "e-o-dci-tejas-20261221",
-        "id": "o-dci-longhaul",
-        "event_date": "2026-12-21",
-        "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路"
-      },
-      {
-        "evidence_id": "e-71636bdf3605352a4ea33ebc",
-        "id": "o-dci-mofn",
-        "event_date": "2026-04-22",
-        "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件"
-      },
-      {
-        "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
-        "id": "o-dci-mofn",
-        "event_date": "2026-05-12",
-        "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工"
-      },
-      {
-        "evidence_id": "e-071a7ad4a0538da550b9400c",
-        "id": "o-dci-mofn",
-        "event_date": "2026-05-14",
-        "title": "Ciena 披露 MOFN 光架构演进：CDA ROADM、TDA、相干光模块及保护"
-      },
-      {
-        "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
-        "id": "o-dci-mofn",
-        "event_date": "2026-06-18",
-        "title": "Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署"
-      },
-      {
-        "evidence_id": "e-4ada081877438011cdbc4ee5",
-        "id": "o-dci-mofn",
-        "event_date": "2026-11-04",
-        "title": "Hotwire 与 Nokia 宣布北卡罗来纳 AI-fabric-ready IP光融合网络"
-      },
-      {
-        "evidence_id": "e-d6081968ec32a02da152d860",
-        "id": "o-dci-mofn",
-        "event_date": "2026-12-03",
-        "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载"
-      },
-      {
-        "evidence_id": "e-e32808120d4db0d372a5feaa",
-        "id": "o-dci-mofn",
-        "event_date": "2026-12-10",
-        "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元"
-      },
-      {
-        "evidence_id": "e-eb369291255846a7f4ca1681",
-        "id": "o-dci-mofn",
-        "event_date": "2026-12-17",
-        "title": "Zayo 公布北美光纤规模与 15,000 路由英里扩建：连接 210,000 路由英里网络与 400 多个都会市场"
-      },
-      {
-        "evidence_id": "e-o-dci-tejas-20261221",
-        "id": "o-dci-mofn",
-        "event_date": "2026-12-21",
-        "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路"
-      }
-    ],
+    "binding_queue": [],
     "rules": {
       "cluster_days": 730,
       "recent_days": 180,
