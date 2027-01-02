@@ -19508,6 +19508,131 @@
       "entity_issues": []
     },
     {
+      "summary": "Timetable 为长会话智能体推理提出 efficiency context（eCtx）：复用会话上下文并追加历史动作时长反馈，由写出动作的模型自身估计暂停时长，结合块粒度 defer-or-evict 决策与缓存感知调度管理 KV Cache；摘要报告 eCtx 使时长加权排序反转减少 1.9–4.3 倍，在 vLLM 三类智能体与两个基准套件上吞吐达最佳基线 2.1 倍（带 KV 卸载 1.8 倍），竞争下 P90 首响应时间降低 2–10 倍以上。",
+      "source_url": "https://arxiv.org/abs/2612.49771",
+      "checked_date": "2027-01-01",
+      "source_type": "原始论文预印本（arXiv）",
+      "event_date": "2026-12-31",
+      "event_key": "timetable-efficiency-context-arxiv-2612-49771-20261231",
+      "title": "Timetable 以 efficiency context 预测智能体会话暂停：vLLM 上吞吐达最佳基线 2.1 倍",
+      "parent": "ai-operator-compiler",
+      "source_key": "url:https://arxiv.org/abs/2612.49771",
+      "id": "e-a3469812b82d9157b7fefb9e",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Timetable",
+        "efficiency context",
+        "KV Cache",
+        "vLLM",
+        "智能体推理"
+      ],
+      "related": [],
+      "entities": [
+        "project-ec8207a3dde607f7",
+        "tech-kv-cache"
+      ],
+      "updated_at": "2027-01-01",
+      "additional_sources": [],
+      "metrics": [
+        {
+          "label": "推理吞吐",
+          "value": "达最佳基线 2.1 倍",
+          "context": "vLLM 三类智能体两基准套件，论文自报"
+        },
+        {
+          "label": "P90 首响应时间",
+          "value": "降低 2–10 倍以上",
+          "context": "竞争场景，论文自报"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "timetable",
+            "mention": "Timetable",
+            "verification": "摘要明确称 We propose Timetable，为智能体推理服务系统。",
+            "candidate": {
+              "name": "Timetable",
+              "type": "project",
+              "aliases": [
+                "Timetable"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "kvcache",
+            "mention": "KV Cache",
+            "verification": "摘要载明动作间空闲 KV caches 占用 GPU 显存，KV Cache 为被调度保留的会话状态。",
+            "canonical_id": "tech-kv-cache"
+          },
+          {
+            "key": "vllm",
+            "mention": "vLLM",
+            "verification": "摘要载明 Evaluated on vLLM，vLLM 为评估所用推理服务项目。",
+            "canonical_id": "project-ec8207a3dde607f7"
+          }
+        ],
+        "relations": [
+          {
+            "subject": "timetable",
+            "predicate": "uses",
+            "object": "vllm",
+            "statement": "Timetable 在 vLLM 上实现并评估其 eCtx 调度。",
+            "boundary": "限论文评估配置，未证明生产部署形态。",
+            "verification": "摘要明确 Evaluated on vLLM across three agents and two benchmark suites。",
+            "semantics": {
+              "subject_role": "research_artifact",
+              "object_role": "software",
+              "mode": "experiment",
+              "source_locator": "Abstract 摘要段末句 Evaluated on vLLM across three agents",
+              "predicate_reason": "原文证明该系统以 vLLM 为实验载体采用其服务栈，故用 uses 并限定实验模式。"
+            }
+          }
+        ],
+        "trend_candidates": [],
+        "no_relation_reason": ""
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-053c0d469e99d571747ac2fc",
+          "e-0a52ba949465d704a45a60b0",
+          "e-54b4e3a22fb130cb10393376",
+          "e-783ae33a25c4813369710336",
+          "e-fc8b2fc28c1b22ed593247f1"
+        ],
+        "rationale": "近邻为 vLLM 树状投机解码钩子、逐层 KV 类型、0.36.0 发布、PlateauTree 草稿树投机与 Mamba 调优；本条为 Timetable 以 efficiency context 预测智能体会话暂停并做 KV 保留调度，系统、机制与来源均不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "star-digest",
+        "issue": 410,
+        "base_sha": "178e0e5f10751467c61c485f200c50b819016958"
+      },
+      "path": "nodes/e-a3469812b82d9157b7fefb9e.md",
+      "resolved_entities": [
+        {
+          "id": "project-ec8207a3dde607f7",
+          "name": "vLLM",
+          "type": "project",
+          "matched_aliases": [
+            "vLLM"
+          ]
+        },
+        {
+          "id": "tech-kv-cache",
+          "name": "KV Cache",
+          "type": "concept",
+          "matched_aliases": [
+            "KV Cache",
+            "KV cache"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_date": "2026-12-11",
       "checked_date": "2026-12-26",
       "parent": "w-ai-ran",
@@ -37386,10 +37511,10 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 77,
+        "pending": 78,
         "closed": 99,
-        "entity_candidates": 62,
-        "relation_candidates": 60,
+        "entity_candidates": 63,
+        "relation_candidates": 61,
         "trend_candidates": 4
       },
       "items": [
@@ -39611,6 +39736,48 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-a3469812b82d9157b7fefb9e",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "timetable",
+              "mention": "Timetable",
+              "verification": "摘要明确称 We propose Timetable，为智能体推理服务系统。",
+              "candidate": {
+                "name": "Timetable",
+                "type": "project",
+                "aliases": [
+                  "Timetable"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [
+            {
+              "subject": "timetable",
+              "predicate": "uses",
+              "object": "vllm",
+              "statement": "Timetable 在 vLLM 上实现并评估其 eCtx 调度。",
+              "boundary": "限论文评估配置，未证明生产部署形态。",
+              "verification": "摘要明确 Evaluated on vLLM across three agents and two benchmark suites。",
+              "semantics": {
+                "subject_role": "research_artifact",
+                "object_role": "software",
+                "mode": "experiment",
+                "source_locator": "Abstract 摘要段末句 Evaluated on vLLM across three agents",
+                "predicate_reason": "原文证明该系统以 vLLM 为实验载体采用其服务栈，故用 uses 并限定实验模式。"
+              },
+              "state": "entity_pending",
+              "subject_id": null,
+              "object_id": "project-ec8207a3dde607f7"
+            }
+          ],
+          "trend_candidates": [],
+          "no_relation_reason": ""
+        },
+        {
           "id": "e-a4de66cea520476845100b4b",
           "state": "closed",
           "entities": [],
@@ -41021,7 +41188,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 199,
+      "verified_evidence": 200,
       "evidence_with_relations": 91,
       "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
@@ -44880,6 +45047,18 @@
           "parent": "w-arch"
         },
         {
+          "id": "evt-c6192c6911df31eba843db0159a47770",
+          "event_key": "timetable-efficiency-context-arxiv-2612-49771-20261231",
+          "evidence_id": "e-a3469812b82d9157b7fefb9e",
+          "title": "Timetable 以 efficiency context 预测智能体会话暂停：vLLM 上吞吐达最佳基线 2.1 倍",
+          "event_date": "2026-12-31",
+          "date_precision": "day",
+          "source_url": "https://arxiv.org/abs/2612.49771",
+          "source_type": "原始论文预印本（arXiv）",
+          "checked_date": "2027-01-01",
+          "parent": "ai-operator-compiler"
+        },
+        {
           "id": "evt-c63bea2e767bea9b2456a60f46f14565",
           "event_key": "rtc-speed-test-arxiv-2612.38957-v1",
           "evidence_id": "e-8d92b7118b3ae223af5f8ab6",
@@ -48528,6 +48707,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-187842ab85ebaae67a810478eab646b0",
+          "kind": "semantic_enrichment",
+          "target_id": "e-a3469812b82d9157b7fefb9e",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-1cffd72f88b5d9b985c110b967f135bd",
           "kind": "semantic_enrichment",
           "target_id": "e-85f3e7bc5ced21cf21b4c4b3",
@@ -49837,15 +50024,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 199,
+        "events": 200,
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 155,
+        "tasks": 156,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "851f8c9f8280d89968257d856b2c966302794107dad43a44362da981ce8e7e25"
+      "snapshot": "602d57d82e0a5336ed8b8cde333a3ce020ef844eedab6a1bd358259357a53c09"
     }
   },
   "trends": {
@@ -50478,7 +50665,7 @@
         "kind": "node",
         "id": "ai-operator-compiler",
         "title": "AI 推理算子与编译优化",
-        "signals": 22,
+        "signals": 23,
         "publishers": 5,
         "organizations": [
           "org-240389f4b730bad4",
@@ -50491,7 +50678,7 @@
           0,
           0,
           0,
-          22
+          23
         ],
         "evidence_ids": [
           "e-21547162b31307a3991e1f4c",
@@ -50514,6 +50701,7 @@
           "e-45fcabdece018f7a55138d9f",
           "e-5ece3dca2c07a868cea673db",
           "e-867f5644580328d0235f47a8",
+          "e-a3469812b82d9157b7fefb9e",
           "e-dc2e85f6943fe0b1bef81082",
           "e-54b4e3a22fb130cb10393376"
         ],
@@ -51774,6 +51962,7 @@
               "e-5ece3dca2c07a868cea673db",
               "e-783ae33a25c4813369710336",
               "e-867f5644580328d0235f47a8",
+              "e-a3469812b82d9157b7fefb9e",
               "e-a90d9817edae6eaaad1e1eb3",
               "e-c4b638a9f3dc90e28b7e6281",
               "e-d90644965dde0f44e3f77d25",
@@ -51800,6 +51989,7 @@
           "e-5ece3dca2c07a868cea673db",
           "e-783ae33a25c4813369710336",
           "e-867f5644580328d0235f47a8",
+          "e-a3469812b82d9157b7fefb9e",
           "e-a90d9817edae6eaaad1e1eb3",
           "e-c4b638a9f3dc90e28b7e6281",
           "e-d90644965dde0f44e3f77d25",
@@ -51810,7 +52000,7 @@
           "e-f78c7784cc5d8bcff6ffb950",
           "e-fc8b2fc28c1b22ed593247f1"
         ],
-        "fingerprint": "8977c56c77bb7aefd01c21fda646148f4b21f428acac9fb216b37d29b61738e3"
+        "fingerprint": "b5b4331510302896992104becb2ff6dd8a626f63759cdac9baff8bae1662847f"
       },
       {
         "key": "node|sec-pqc",

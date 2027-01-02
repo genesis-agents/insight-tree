@@ -19,6 +19,7 @@
         - [Reflection 发布 Beam 1.0 量化推理方案：FP8 与 NVFP4 使 100 万 Token 上下文所需 B300 从 8 张降至 4 张](nodes/e-e98bbc6bcaca0a4fa4a8595b.md) · 已核实
         - [SymbolicLight V3 原生激活稀疏语言模型：跳过 59.94% 骨干权重读取，11 域困惑度 35.53 优于稠密基线 37.82](nodes/e-e69b0cf5471056e2980f6b7c.md) · 已核实
         - [Tangra 自适应双向激活压缩加速 MoE 分离式推理：中位 TPOT 最多降 2.2 倍、吞吐升 2.03 倍](nodes/e-5ece3dca2c07a868cea673db.md) · 已核实
+        - [Timetable 以 efficiency context 预测智能体会话暂停：vLLM 上吞吐达最佳基线 2.1 倍](nodes/e-a3469812b82d9157b7fefb9e.md) · 已核实
         - [TorchSpec 把投机解码草稿训练拆到独立 GPU 池：Kimi-K3 64K 上下文免落盘隐藏状态，DFlash2 并发 1 提速 2.1 倍](nodes/e-295b63f4e4db8e3dbd464b19.md) · 已核实
         - [VECD-MoE 在线补偿让 4-bit 投机解码超过均匀 5-bit：草稿与目标 KL 散度下降 48% 至 50%](nodes/e-4f483ac1f20633d8ac54019e.md) · 已核实
         - [ZeroLattice 在单张 32GB RTX 5090 上运行 95.2B 模型：2M 上下文、解码 320–333 token/s](nodes/e-f78c7784cc5d8bcff6ffb950.md) · 已核实
