@@ -17370,6 +17370,82 @@
       "entity_issues": []
     },
     {
+      "title": "WOW! 在 Ribbon Apollo 9608 上点亮公司首个 800G 波长，新建 Augusta—Charleston 高容量传输路由",
+      "event_date": "2026-12-17",
+      "event_key": "wow-ribbon-apollo-9608-first-800g-augusta-charleston-20261217",
+      "summary": "Ribbon 于 2026-12-17（Plano, TX）宣布，美国有线与光纤宽带运营商 WOW!（WOW! Internet）选用其 Apollo 9608 模块化光传输平台，在东南服务区新建 Augusta（佐治亚州）至 Charleston（南卡罗来纳州）的高容量传输路由；WOW! 首席技术与信息官称公司已在 Ribbon 基础设施上点亮历史上首个 800G 波长。",
+      "source_url": "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+      "parent": "o-coherent",
+      "source_type": "公司新闻稿（Ribbon Communications 新闻中心）",
+      "checked_date": "2027-01-02",
+      "source_key": "url:https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+      "id": "e-8e929fb0823619ca1bee0030",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "WOW!",
+        "Ribbon",
+        "800G",
+        "相干光",
+        "区域光纤网络"
+      ],
+      "related": [
+        "o-dci"
+      ],
+      "entities": [],
+      "updated_at": "2027-01-02",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "wow",
+            "mention": "WOW!",
+            "verification": "Ribbon 新闻稿标题称 WOW! 选用其光传输方案，并引用 WOW! 首席技术与信息官 Aaron Brace 的发言，WOW! Internet 为美国宽带运营商。",
+            "candidate": {
+              "name": "WOW!",
+              "type": "organization",
+              "aliases": [
+                "WOW! Internet",
+                "WideOpenWest"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "ribbon",
+            "mention": "Ribbon",
+            "verification": "新闻稿由 Ribbon Communications（Nasdaq: RBBN）发布，提供 Apollo 9608 光传输平台。",
+            "candidate": {
+              "name": "Ribbon Communications",
+              "type": "organization",
+              "aliases": [
+                "Ribbon",
+                "RBBN"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "两方均为待审候选实体，尚未进入规范词典；部署关系待实体审核后按 ONTOLOGY.md 单独提交，不在本条中用候选实体建立关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [],
+        "rationale": "Canonical source/event unique; no semantic candidates or unresolved aliases in current registry."
+      },
+      "ingestion": {
+        "agent": "claude-lane-verify",
+        "issue": 399,
+        "base_sha": "4d943c6c0fbd167490e7fc9c35971c6cbd0ff949"
+      },
+      "path": "nodes/e-8e929fb0823619ca1bee0030.md",
+      "resolved_entities": [],
+      "entity_issues": []
+    },
+    {
       "title": "FCC 通过 Upper C-band 报告与命令（FCC 26-46）：拍卖 3.98–4.2 GHz 中 160 MHz，与下 C 频段合成 440 MHz 连续中频段",
       "source_type": "监管机构正式命令文本",
       "checked_date": "2026-12-25",
@@ -36667,9 +36743,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 71,
+        "pending": 72,
         "closed": 99,
-        "entity_candidates": 53,
+        "entity_candidates": 55,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -38352,6 +38428,45 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-8e929fb0823619ca1bee0030",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "wow",
+              "mention": "WOW!",
+              "verification": "Ribbon 新闻稿标题称 WOW! 选用其光传输方案，并引用 WOW! 首席技术与信息官 Aaron Brace 的发言，WOW! Internet 为美国宽带运营商。",
+              "candidate": {
+                "name": "WOW!",
+                "type": "organization",
+                "aliases": [
+                  "WOW! Internet",
+                  "WideOpenWest"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "ribbon",
+              "mention": "Ribbon",
+              "verification": "新闻稿由 Ribbon Communications（Nasdaq: RBBN）发布，提供 Apollo 9608 光传输平台。",
+              "candidate": {
+                "name": "Ribbon Communications",
+                "type": "organization",
+                "aliases": [
+                  "Ribbon",
+                  "RBBN"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "两方均为待审候选实体，尚未进入规范词典；部署关系待实体审核后按 ONTOLOGY.md 单独提交，不在本条中用候选实体建立关系。"
+        },
+        {
           "id": "e-8ef1c5df8e7e20313cb874c4",
           "state": "pending",
           "entities": [
@@ -40024,6 +40139,7 @@
         "e-33e145d5b538ea9f109a1d33",
         "e-44a3a7587444562d448ac4a7",
         "e-753f1ee74534d379bb6bdd31",
+        "e-8e929fb0823619ca1bee0030",
         "e-8f518bb6e4183958096d6c86",
         "e-92a6ddbcc22c931af906b426",
         "e-9435a4fd45d1b8afd6a14acf",
@@ -40081,7 +40197,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 193,
+      "verified_evidence": 194,
       "evidence_with_relations": 91,
       "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
@@ -40385,6 +40501,124 @@
         "state": "review_existing"
       },
       {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 11,
+        "candidate_evidence": [
+          {
+            "id": "e-8e929fb0823619ca1bee0030",
+            "title": "WOW! 在 Ribbon Apollo 9608 上点亮公司首个 800G 波长，新建 Augusta—Charleston 高容量传输路由",
+            "source_url": "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+            "source_type": "公司新闻稿（Ribbon Communications 新闻中心）",
+            "event_date": "2026-12-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-e32808120d4db0d372a5feaa",
+            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d6081968ec32a02da152d860",
+            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+            "source_type": "机构官方发布（GÉANT CONNECT）",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c5544fb13dfde68c3669e9fb",
+            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+            "event_date": "2026-11-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-cc1ee7c9d1b6c261d4229015",
+            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+            "source_type": "厂商官方新闻稿（Lightpath）",
+            "event_date": "2026-05-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "n-kv1",
         "title": "实例内 Prefix 与 KV 复用",
         "related_verified_events": 10,
@@ -40595,114 +40829,6 @@
             "event_date": "2026-03-16",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 10,
-        "candidate_evidence": [
-          {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-e32808120d4db0d372a5feaa",
-            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
-            "source_type": "SEC 8-K 附件（财报新闻稿）",
-            "event_date": "2026-12-10",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-9435a4fd45d1b8afd6a14acf",
-            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
-            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
-            "source_type": "标准组织官方标准页",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-362826c558e046ae7a7c5388",
-            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
-            "source_type": "公司新闻稿（GlobeNewswire 分发）",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d6081968ec32a02da152d860",
-            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
-            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
-            "source_type": "机构官方发布（GÉANT CONNECT）",
-            "event_date": "2026-12-03",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-c5544fb13dfde68c3669e9fb",
-            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
-            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
-            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
-            "event_date": "2026-11-12",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-cc1ee7c9d1b6c261d4229015",
-            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
-            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
-            "source_type": "厂商官方新闻稿（Lightpath）",
-            "event_date": "2026-05-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-42ad5697a6e501960ecf7d7a",
-            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
-            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-16",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -41237,6 +41363,74 @@
         "state": "review_existing"
       },
       {
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "related_verified_events": 6,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-8e929fb0823619ca1bee0030",
+            "title": "WOW! 在 Ribbon Apollo 9608 上点亮公司首个 800G 波长，新建 Augusta—Charleston 高容量传输路由",
+            "source_url": "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+            "source_type": "公司新闻稿（Ribbon Communications 新闻中心）",
+            "event_date": "2026-12-17",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-c5544fb13dfde68c3669e9fb",
+            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+            "event_date": "2026-11-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-mimo",
         "title": "极致 MIMO 与连续覆盖",
         "related_verified_events": 6,
@@ -41483,64 +41677,6 @@
             "event_date": "2025-04-08",
             "reasons": [
               "parent"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-coherent",
-        "title": "相干光与 oDSP 演进",
-        "related_verified_events": 5,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-c5544fb13dfde68c3669e9fb",
-            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
-            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
-            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
-            "event_date": "2026-11-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-71636bdf3605352a4ea33ebc",
-            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
-            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-04-22",
-            "reasons": [
-              "related"
             ]
           }
         ],
@@ -43150,6 +43286,18 @@
           "source_type": "联合新闻稿（Zscaler 官网）",
           "checked_date": "2026-12-25",
           "parent": "sec-connectivity"
+        },
+        {
+          "id": "evt-72144e955ddb60cbfb39c35c624dbb7f",
+          "event_key": "wow-ribbon-apollo-9608-first-800g-augusta-charleston-20261217",
+          "evidence_id": "e-8e929fb0823619ca1bee0030",
+          "title": "WOW! 在 Ribbon Apollo 9608 上点亮公司首个 800G 波长，新建 Augusta—Charleston 高容量传输路由",
+          "event_date": "2026-12-17",
+          "date_precision": "day",
+          "source_url": "https://ribboncommunications.com/company/media-center/press-releases/wow-selects-ribbons-high-capacity-optical-transport-solution-accelerate-its-fiber-network-expansion",
+          "source_type": "公司新闻稿（Ribbon Communications 新闻中心）",
+          "checked_date": "2027-01-02",
+          "parent": "o-coherent"
         },
         {
           "id": "evt-76821a3e8cd00a57f21b85692da199f6",
@@ -47896,6 +48044,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-e4667d43a74126cbcd9a0fbdec37a8fa",
+          "kind": "semantic_enrichment",
+          "target_id": "e-8e929fb0823619ca1bee0030",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-e72e6b541317610865ed3bb36c46e147",
           "kind": "semantic_enrichment",
           "target_id": "e-7c64d7d26390da4bff724495",
@@ -48298,6 +48454,7 @@
           "priority": 30,
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
+            "e-8e929fb0823619ca1bee0030",
             "e-88e6d2430e56e5470bc9bb2a",
             "e-e32808120d4db0d372a5feaa",
             "e-9435a4fd45d1b8afd6a14acf",
@@ -48537,6 +48694,7 @@
           "reason": "复核现有导航证据，不等于支持命题。",
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
+            "e-8e929fb0823619ca1bee0030",
             "e-3fca8079600546da742aff41",
             "e-c5544fb13dfde68c3669e9fb",
             "e-abcb0b2df097f7d13c7d4444",
@@ -48755,15 +48913,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 193,
+        "events": 194,
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 149,
+        "tasks": 150,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "5e13eaf731a492a503b9e181900a520400fd010abdbb9feae0c19c9f0571cc1c"
+      "snapshot": "87afeee7faa715c9b9a947f4ca7a0ac8a54ed311a1a144ba1f69fc443c2fd5f6"
     }
   },
   "trends": {
@@ -50513,6 +50671,34 @@
       },
       {
         "kind": "node",
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "signals": 3,
+        "publishers": 3,
+        "organizations": [
+          "org-1db9e4de9eaff213",
+          "org-515be83ca6902753",
+          "org-8533f7b52fecc8de"
+        ],
+        "first": "2026-09-09",
+        "last": "2026-12-17",
+        "quarters": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "evidence_ids": [
+          "e-abcb0b2df097f7d13c7d4444",
+          "e-3fca8079600546da742aff41",
+          "e-8e929fb0823619ca1bee0030"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
         "id": "o-cpo",
         "title": "CPO / 光 I/O",
         "signals": 3,
@@ -51189,6 +51375,27 @@
         "fingerprint": "7e737f73aa97c1f377f3d2d966c80d6ea806f45b6b34bd58838be13cbb6d75b9"
       },
       {
+        "key": "node|o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "theme": "communication",
+        "members": [
+          {
+            "key": "node|o-coherent",
+            "evidence_ids": [
+              "e-3fca8079600546da742aff41",
+              "e-8e929fb0823619ca1bee0030",
+              "e-abcb0b2df097f7d13c7d4444"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-3fca8079600546da742aff41",
+          "e-8e929fb0823619ca1bee0030",
+          "e-abcb0b2df097f7d13c7d4444"
+        ],
+        "fingerprint": "f78501bb6343e2962be24f64672125a5b1756f8344931aa1af2d826e1ec84a5c"
+      },
+      {
         "key": "node|o-cpo",
         "title": "CPO / 光 I/O",
         "theme": "communication",
@@ -51568,7 +51775,7 @@
       {
         "id": "o-coherent",
         "title": "相干光与 oDSP 演进",
-        "signals": 2
+        "signals": 3
       },
       {
         "id": "o-cpo",

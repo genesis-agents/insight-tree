@@ -143,6 +143,7 @@
         - [相干光与 oDSP 演进](nodes/o-coherent.md) · 待核实
           - [Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验](nodes/e-3fca8079600546da742aff41.md) · 已核实
           - [OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里](nodes/e-abcb0b2df097f7d13c7d4444.md) · 已核实
+          - [WOW! 在 Ribbon Apollo 9608 上点亮公司首个 800G 波长，新建 Augusta—Charleston 高容量传输路由](nodes/e-8e929fb0823619ca1bee0030.md) · 已核实
         - [空芯光纤与低时延光链路](nodes/o-hcf.md) · 待核实
           - [Colt 与 Relativity Networks 在伦敦现网完成 ChronoCore 空芯光纤验证部署](nodes/e-af43e8228c6da80a0b475c0e.md) · 已核实
           - [Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量](nodes/e-88e6d2430e56e5470bc9bb2a.md) · 已核实
