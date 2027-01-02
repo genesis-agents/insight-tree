@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-parallel",
+    "branch": "maint/parallel-intake",
+    "base_sha": "c701b974f50f4511dc7d347b25353183ec7c256f",
+    "acquired_at": "2027-01-02T01:40:11.415744+00:00"
+  },
   "last_release": {
     "owner": "actions-53230301484-1",
     "branch": "intake/issue-404-53230301484-1",
