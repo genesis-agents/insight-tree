@@ -69,8 +69,9 @@ class DailyTest(unittest.TestCase):
             return (200,{},ROBOTS,False) if url.endswith("robots.txt") else (429,{"Retry-After":"60"},b"",False)
         def save(s,path,q):saved.append(copy.deepcopy(s))
         s=run_batch(initial(),["a.example.com","b.example.com"],"2026-12-25","07:00","a",save,fetch,gap=0)
-        self.assertEqual(len(calls),2);self.assertTrue(s["halted"])
-        self.assertEqual(s["halt_reason"],"source_429");self.assertEqual(s["rounds"][-1]["requests"],2)
+        # Two different sites throttling in one run halts everything (runner-level limit).
+        self.assertEqual(len(calls),4);self.assertTrue(s["halted"])
+        self.assertEqual(s["halt_reason"],"source_429");self.assertEqual(s["rounds"][-1]["requests"],4)
         # No external checkpoint AFTER 429. The committed admission lease is
         # intentionally retained, blocking another process until reconciled.
         self.assertFalse(saved[-1]["halted"])
@@ -79,7 +80,25 @@ class DailyTest(unittest.TestCase):
         self.assertIsNotNone(s["lease"])
         with self.assertRaises(Hold):run_batch(saved[-1],["a.example.com","b.example.com"],"2026-12-26","07:00","b",save,fetch,gap=0)
         with self.assertRaises(Hold):run_batch(s,["a.example.com","b.example.com"],"2026-12-26","07:00","b",save,fetch,gap=0)
-        self.assertEqual(len(calls),2)
+        self.assertEqual(len(calls),4)
+    def test_single_site_429_cools_that_site_and_continues(self):
+        calls=[];saved=[]
+        def fetch(url,h):
+            calls.append(url)
+            if url.endswith("robots.txt"):return 200,{},ROBOTS,False
+            if "a.example.com" in url:return 429,{"Retry-After":"60"},b"",False
+            return 200,{"Content-Type":"text/html"},PAGE,False
+        def save(st,path,q):saved.append(copy.deepcopy(st))
+        doms=["a.example.com","b.example.com","c.example.com"]
+        s=run_batch(initial(),doms,"2026-12-25","07:00","a",save,fetch,gap=0)
+        self.assertFalse(s["halted"]);self.assertIsNone(s["lease"])
+        self.assertEqual(s["sources"]["a.example.com"]["cooldown_until"],"2027-01-01")
+        self.assertEqual([c for c in calls if "a.example.com" in c and not c.endswith("robots.txt")],["https://a.example.com/"])
+        self.assertIn("b.example.com",s["sources"]);self.assertIn("c.example.com",s["sources"])
+        calls.clear()
+        s=run_batch(s,doms,"2026-12-26","07:00","b",save,fetch,gap=0)
+        self.assertFalse(any("a.example.com" in c for c in calls))
+        self.assertEqual(cooldown_end("2026-12-25","1209600"),"2027-01-08")
     def test_robots_block_and_rate(self):
         for content,status in [(b"User-agent: *\nDisallow: /\n","blocked"),(b"User-agent: *\nRequest-rate: 1/60\n","partial")]:
             b=Budget(3,lambda u,h:(200,{},content,False),0)

@@ -133,8 +133,9 @@ class CollectorFair(unittest.TestCase):
             calls.append(url);return (429,{"Retry-After":"60"},b"",False)
         def save(s,path,q):saves.append(copy.deepcopy(s))
         s=run_batch(collector_initial(),sorted(lanes),D,"07:00","owner",save,fetch,gap=0,lane_by_domain=lanes)
-        self.assertEqual(len(calls),1);self.assertEqual(len(saves),1)
+        # every site throttles: halt at the second 429 (SOURCE_DAILY.md), one request each
+        self.assertEqual(len(calls),2);self.assertEqual(len(saves),1)
         self.assertTrue(s["halted"]);self.assertIsNotNone(saves[-1]["lease"])
         with self.assertRaises(Exception):run_batch(saves[-1],sorted(lanes),D,"10:00","other",save,fetch,gap=0,lane_by_domain=lanes)
-        self.assertEqual(len(calls),1)
+        self.assertEqual(len(calls),2)
 if __name__=="__main__":unittest.main()
