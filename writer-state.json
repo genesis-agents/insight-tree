@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-snapshot",
+    "branch": "maint/snapshot-base-all-lanes",
+    "base_sha": "e84fe960420112cc169ec6ccb1d8d5df35403ccb",
+    "acquired_at": "2027-01-02T02:01:07.728851+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-synbudget",
     "branch": "maint/synthesis-publish-budget",
