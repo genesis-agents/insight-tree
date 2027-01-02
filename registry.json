@@ -24089,6 +24089,132 @@
       "entity_issues": []
     },
     {
+      "source_url": "https://ir.lumen.com/news/news-details/2026/Lumen-is-Redefining-Networking-for-the-AI-and-Quantum-Eras/default.aspx",
+      "source_type": "公司新闻稿（Business Wire，Lumen 投资者关系页）",
+      "summary": "Lumen 于 2026-10-29 宣布三项举措：与 Emerald AI 合作开发按电力可用性在站点间自动迁移 AI 计算的能力，并同时考虑网络性能、时延、安全与成本，双方正在探索利用 Lumen 边缘与网络基础设施的试点；Emerald AI 称其 Conductor 平台结合 Lumen 光纤网络，正在开发把推理请求路由到有可用电力位置的能源感知路由；Lumen 出资支持 Ohio State 的量子长距组网与分布式传感研究；并计划在基于 Fortinet 的 SASE 中引入后量子密码（PQC）能力。",
+      "checked_date": "2027-01-02",
+      "event_date": "2026-10-29",
+      "title": "Lumen 与 Emerald AI 探索按电力可用性跨站点迁移 AI 推理负载的试点，并计划 2027 年 1 月为 SASE 全面提供后量子密码",
+      "event_key": "lumen-emerald-ai-energy-aware-routing-pqc-sase-20261029",
+      "parent": "ai-grid-workload-orchestration",
+      "source_key": "url:https://ir.lumen.com/news/news-details/2026/Lumen-is-Redefining-Networking-for-the-AI-and-Quantum-Eras/default.aspx",
+      "id": "e-d90f5911df21972f6d227c6d",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Lumen",
+        "Emerald AI",
+        "能源感知调度",
+        "电网约束",
+        "后量子密码"
+      ],
+      "related": [
+        "sec-pqc"
+      ],
+      "entities": [
+        "org-456f45fddc2e725c",
+        "org-847ae937a99a88fc",
+        "product-8be07525da2cadc1",
+        "tech-786b8dee6cdbe805"
+      ],
+      "updated_at": "2027-01-02",
+      "additional_sources": [],
+      "metrics": [],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "lumen",
+            "mention": "Lumen",
+            "verification": "新闻稿由 Lumen Technologies（Nasdaq: LUMN）发布，为既有 Lumen 实体。",
+            "canonical_id": "org-456f45fddc2e725c"
+          },
+          {
+            "key": "emerald",
+            "mention": "Emerald AI",
+            "verification": "新闻稿称 Lumen 与 Emerald AI 合作开发按电力可用性迁移 AI 计算的能力，并引用其创始人兼 CEO 的表态，为既有 Emerald AI 实体。",
+            "canonical_id": "org-847ae937a99a88fc"
+          },
+          {
+            "key": "conductor",
+            "mention": "Conductor",
+            "verification": "Emerald AI 在原文中称其 Emerald Conductor 平台结合 Lumen 光纤网络开发能源感知路由，即既有 Emerald AI Conductor 产品。",
+            "canonical_id": "product-8be07525da2cadc1"
+          },
+          {
+            "key": "pqc",
+            "mention": "后量子密码",
+            "verification": "原文称 Lumen 计划在 SASE 中引入 Fortinet 后量子密码（PQC）能力，即既有后量子密码技术实体。",
+            "canonical_id": "tech-786b8dee6cdbe805"
+          },
+          {
+            "key": "fortinet",
+            "mention": "Fortinet",
+            "verification": "原文称 Lumen 的 SASE 以 FortiGate 技术为基础，并计划引入 Fortinet 的 PQC 能力，Fortinet 为网络安全厂商。",
+            "candidate": {
+              "name": "Fortinet",
+              "type": "organization",
+              "aliases": [
+                "FortiGate"
+              ],
+              "distinct_from": {}
+            }
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "能源感知迁移仍是“探索试点”，PQC 为计划上线，均未发生部署或运行；把意图写成 uses 或 deploys 会夸大事实，Fortinet 也仍是候选实体，因此本条不建立方向性关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-c1af66c1f7bd0b4860e67fb8"
+        ],
+        "rationale": "近邻是 2026-09-15 NVIDIA 与 Emerald AI 在 Silicon Valley Power 的柔性负荷降载演示；本条是 2026-10-29 Lumen 宣布与 Emerald AI 探索跨站点迁移推理负载的网络侧试点，主体（Lumen）、机制（广域网络路由迁移而非园区内降载）与日期都不同，为独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-live-verify",
+        "issue": 391,
+        "base_sha": "521ff242bf7042345ee9ebd5934501141d8270c4"
+      },
+      "path": "nodes/e-d90f5911df21972f6d227c6d.md",
+      "resolved_entities": [
+        {
+          "id": "org-456f45fddc2e725c",
+          "name": "Lumen",
+          "type": "organization",
+          "matched_aliases": [
+            "Lumen"
+          ]
+        },
+        {
+          "id": "org-847ae937a99a88fc",
+          "name": "Emerald AI",
+          "type": "organization",
+          "matched_aliases": [
+            "Emerald AI"
+          ]
+        },
+        {
+          "id": "product-8be07525da2cadc1",
+          "name": "Emerald AI Conductor",
+          "type": "product",
+          "matched_aliases": [
+            "Conductor"
+          ]
+        },
+        {
+          "id": "tech-786b8dee6cdbe805",
+          "name": "Post-Quantum Cryptography",
+          "type": "technology",
+          "matched_aliases": [
+            "后量子密码",
+            "PQC"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "event_key": "xingyao-8inch-silicon-photonics-line-suzhou-20261226",
       "title": "星钥光子 8 英寸硅光量产线在苏州通线：一期规划年产能 6 万片晶圆（中国对比样本）",
       "checked_date": "2026-12-26",
@@ -36541,9 +36667,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 70,
+        "pending": 71,
         "closed": 99,
-        "entity_candidates": 52,
+        "entity_candidates": 53,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -39247,6 +39373,29 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-d90f5911df21972f6d227c6d",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "fortinet",
+              "mention": "Fortinet",
+              "verification": "原文称 Lumen 的 SASE 以 FortiGate 技术为基础，并计划引入 Fortinet 的 PQC 能力，Fortinet 为网络安全厂商。",
+              "candidate": {
+                "name": "Fortinet",
+                "type": "organization",
+                "aliases": [
+                  "FortiGate"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "能源感知迁移仍是“探索试点”，PQC 为计划上线，均未发生部署或运行；把意图写成 uses 或 deploys 会夸大事实，Fortinet 也仍是候选实体，因此本条不建立方向性关系。"
+        },
+        {
           "id": "e-d9fd6d8f5ac14dd2851fe5d2",
           "state": "closed",
           "entities": [],
@@ -39932,7 +40081,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 192,
+      "verified_evidence": 193,
       "evidence_with_relations": 91,
       "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
@@ -42209,6 +42358,18 @@
           "source_type": "企业或机构官方发布",
           "checked_date": "2026-12-24",
           "parent": "o-coherent"
+        },
+        {
+          "id": "evt-0af110bf931578cbf562a4cd9c82766e",
+          "event_key": "lumen-emerald-ai-energy-aware-routing-pqc-sase-20261029",
+          "evidence_id": "e-d90f5911df21972f6d227c6d",
+          "title": "Lumen 与 Emerald AI 探索按电力可用性跨站点迁移 AI 推理负载的试点，并计划 2027 年 1 月为 SASE 全面提供后量子密码",
+          "event_date": "2026-10-29",
+          "date_precision": "day",
+          "source_url": "https://ir.lumen.com/news/news-details/2026/Lumen-is-Redefining-Networking-for-the-AI-and-Quantum-Eras/default.aspx",
+          "source_type": "公司新闻稿（Business Wire，Lumen 投资者关系页）",
+          "checked_date": "2027-01-02",
+          "parent": "ai-grid-workload-orchestration"
         },
         {
           "id": "evt-0b60840c7ccef8a3559bc57bf297cc17",
@@ -47543,6 +47704,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-82955bc5442ad2e940e1cd328f75bfff",
+          "kind": "semantic_enrichment",
+          "target_id": "e-d90f5911df21972f6d227c6d",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-923515f749924964ef8307e36bea5ff2",
           "kind": "semantic_enrichment",
           "target_id": "e-a98e5b510cb88f397b3170cb",
@@ -48586,15 +48755,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 192,
+        "events": 193,
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 148,
+        "tasks": 149,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "0fc26e399e33b9f756e44b360f4edeea2e77c452b60704868e27f0ceb569a414"
+      "snapshot": "5e13eaf731a492a503b9e181900a520400fd010abdbb9feae0c19c9f0571cc1c"
     }
   },
   "trends": {
@@ -49401,6 +49570,45 @@
       },
       {
         "kind": "entity",
+        "id": "tech-786b8dee6cdbe805",
+        "title": "Post-Quantum Cryptography",
+        "signals": 10,
+        "publishers": 7,
+        "organizations": [
+          "org-27c348ea4f724d9a",
+          "org-456f45fddc2e725c",
+          "org-4bbefbbb5e93e5ee",
+          "org-738e22f0acab814c",
+          "org-847ae937a99a88fc",
+          "org-dbbbbf89a0fc7f4f",
+          "org-ericsson"
+        ],
+        "first": "2026-02-23",
+        "last": "2026-12-30",
+        "quarters": [
+          1,
+          0,
+          0,
+          9
+        ],
+        "evidence_ids": [
+          "e-5de8a6bf156e00477e08eb74",
+          "e-0647524e5e0bb6d4cc3dc817",
+          "e-d90f5911df21972f6d227c6d",
+          "e-6fde99dd770f789ebfe185e1",
+          "e-1dfa569964c0647af3779200",
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-01b1c0fbc69f68fb5e90d0d5",
+          "e-5ccd64236276a6b86dfb6baf",
+          "e-8b343e94deb09ffab4bc23eb",
+          "e-1516d443c91f71bd523216dc"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "entity",
         "id": "tech-prefill",
         "title": "Prefill",
         "signals": 9,
@@ -49514,42 +49722,6 @@
           "e-o-cpo-senko-jpt-20261221",
           "e-e854e30e4ae76d51d9ef653b",
           "e-1b8ea66d21f27412401f023c"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "entity",
-        "id": "tech-786b8dee6cdbe805",
-        "title": "Post-Quantum Cryptography",
-        "signals": 9,
-        "publishers": 6,
-        "organizations": [
-          "org-27c348ea4f724d9a",
-          "org-4bbefbbb5e93e5ee",
-          "org-738e22f0acab814c",
-          "org-dbbbbf89a0fc7f4f",
-          "org-ericsson"
-        ],
-        "first": "2026-02-23",
-        "last": "2026-12-30",
-        "quarters": [
-          1,
-          0,
-          0,
-          8
-        ],
-        "evidence_ids": [
-          "e-5de8a6bf156e00477e08eb74",
-          "e-0647524e5e0bb6d4cc3dc817",
-          "e-6fde99dd770f789ebfe185e1",
-          "e-1dfa569964c0647af3779200",
-          "e-8404fc9e9c942bd9d79bc14d",
-          "e-01b1c0fbc69f68fb5e90d0d5",
-          "e-5ccd64236276a6b86dfb6baf",
-          "e-8b343e94deb09ffab4bc23eb",
-          "e-1516d443c91f71bd523216dc"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -49854,6 +50026,37 @@
           "e-3b766ca0beec4ed8ae84bbac",
           "e-1b1f35eb141e39157d9a7a5a",
           "e-6176437a8a88cee9e75d3e05"
+        ],
+        "covered_by": [],
+        "state": "待命题化",
+        "candidates": []
+      },
+      {
+        "kind": "node",
+        "id": "ai-grid-workload-orchestration",
+        "title": "电网感知 AI 负载编排与算电协同",
+        "signals": 4,
+        "publishers": 4,
+        "organizations": [
+          "org-056e4910c0bd0594",
+          "org-1354084395ae19a4",
+          "org-456f45fddc2e725c",
+          "org-847ae937a99a88fc",
+          "org-ce1aa6a4d6926b4a"
+        ],
+        "first": "2026-10-29",
+        "last": "2026-12-30",
+        "quarters": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "evidence_ids": [
+          "e-d90f5911df21972f6d227c6d",
+          "e-34317325746f602708d10d78",
+          "e-cb4d733a437856bacd360b5f",
+          "e-235db6fabbc7e4b729e00de7"
         ],
         "covered_by": [],
         "state": "待命题化",
@@ -50195,34 +50398,6 @@
       },
       {
         "kind": "node",
-        "id": "ai-grid-workload-orchestration",
-        "title": "电网感知 AI 负载编排与算电协同",
-        "signals": 3,
-        "publishers": 3,
-        "organizations": [
-          "org-056e4910c0bd0594",
-          "org-1354084395ae19a4",
-          "org-ce1aa6a4d6926b4a"
-        ],
-        "first": "2026-12-15",
-        "last": "2026-12-30",
-        "quarters": [
-          0,
-          0,
-          0,
-          3
-        ],
-        "evidence_ids": [
-          "e-34317325746f602708d10d78",
-          "e-cb4d733a437856bacd360b5f",
-          "e-235db6fabbc7e4b729e00de7"
-        ],
-        "covered_by": [],
-        "state": "待命题化",
-        "candidates": []
-      },
-      {
-        "kind": "node",
         "id": "o-sip",
         "title": "硅光与异质集成",
         "signals": 4,
@@ -50533,7 +50708,8 @@
               "e-5de8a6bf156e00477e08eb74",
               "e-6fde99dd770f789ebfe185e1",
               "e-8404fc9e9c942bd9d79bc14d",
-              "e-8b343e94deb09ffab4bc23eb"
+              "e-8b343e94deb09ffab4bc23eb",
+              "e-d90f5911df21972f6d227c6d"
             ]
           },
           {
@@ -50568,9 +50744,10 @@
           "e-8b343e94deb09ffab4bc23eb",
           "e-abe21b8ee24a3908ce7a5e67",
           "e-bc0c70d58eaaf4d898fe71c9",
-          "e-cba27177366aa86fae2a0368"
+          "e-cba27177366aa86fae2a0368",
+          "e-d90f5911df21972f6d227c6d"
         ],
-        "fingerprint": "6ffc69401627d5a082e506b5792ecf342c6f94b9696758024f848d2e51e55346"
+        "fingerprint": "718d305d08655409d8907f4c68d2584d0e28638085787eb7b969a6a535bb86f1"
       },
       {
         "key": "node|w-arch",
@@ -50806,6 +50983,29 @@
         "fingerprint": "80c8c3b4967a255fcead7e25f489ef964cf66915608b197f4abcd042e50a89ee"
       },
       {
+        "key": "node|ai-grid-workload-orchestration",
+        "title": "电网感知 AI 负载编排与算电协同",
+        "theme": "ai-infrastructure",
+        "members": [
+          {
+            "key": "node|ai-grid-workload-orchestration",
+            "evidence_ids": [
+              "e-235db6fabbc7e4b729e00de7",
+              "e-34317325746f602708d10d78",
+              "e-cb4d733a437856bacd360b5f",
+              "e-d90f5911df21972f6d227c6d"
+            ]
+          }
+        ],
+        "evidence_ids": [
+          "e-235db6fabbc7e4b729e00de7",
+          "e-34317325746f602708d10d78",
+          "e-cb4d733a437856bacd360b5f",
+          "e-d90f5911df21972f6d227c6d"
+        ],
+        "fingerprint": "0703a482d92413e1216415edb208ae916d5e49f8d9e14d936e07969839f6d532"
+      },
+      {
         "key": "node|o-device",
         "title": "光器件与集成光子",
         "theme": "communication",
@@ -50966,27 +51166,6 @@
           "e-acde3a753a27125fd5da21cc"
         ],
         "fingerprint": "5211b905a62f22098c9c6a2dd2b43d33eb873cf054b40cf0330efd4526dde4e8"
-      },
-      {
-        "key": "node|ai-grid-workload-orchestration",
-        "title": "电网感知 AI 负载编排与算电协同",
-        "theme": "ai-infrastructure",
-        "members": [
-          {
-            "key": "node|ai-grid-workload-orchestration",
-            "evidence_ids": [
-              "e-235db6fabbc7e4b729e00de7",
-              "e-34317325746f602708d10d78",
-              "e-cb4d733a437856bacd360b5f"
-            ]
-          }
-        ],
-        "evidence_ids": [
-          "e-235db6fabbc7e4b729e00de7",
-          "e-34317325746f602708d10d78",
-          "e-cb4d733a437856bacd360b5f"
-        ],
-        "fingerprint": "84b91ad2c74fa6e863c4bfca8c82c39fa07330318ca798d9b0218ab74fc5379c"
       },
       {
         "key": "node|ai-modular-power-cooling",
