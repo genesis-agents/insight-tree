@@ -136,13 +136,25 @@
           "note": "One-time explicitly authorized operator maintenance ceiling 200 total for this date (60 already reserved + 140 maintenance), including preflight, protected security source-group deployment and validation. Canonical routine 20/80 and four-slot rules unchanged; remaining ordinary admissions today do not pass the existing cap. No new research trigger or coverage claim."
         }
       ]
+    },
+    "2027-01-01": {
+      "reserved": 40,
+      "slots": [],
+      "maintenance_reservations": [
+        {
+          "kind": "operator-cleanup",
+          "reserved": 40,
+          "at": "2027-01-02T00:23:00.860750+00:00",
+          "note": "Explicit operator authorization to reconcile independently terminated source collector HTTP 429 lease and verify runtime; covers earlier same-date preflight and this maintenance/configuration, conservative reservation within ordinary 80/day. Preserve two 20-request non-discovery trial slots if admitted independently. No research completion claim; no quota increase."
+        }
+      ]
     }
   },
   "cooldown_until": null,
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2026-12-31T20:25:52.738Z",
+  "updated_at": "2027-01-02T00:23:00.860750+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
