@@ -20,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: One formal source, no production write or model
-        run: python3 scripts/pipeline/source_daily.py --radar discovery/radar.json --state-dir "$RUNNER_TEMP/source-pilot" --pilot ietf.org
+        run: |
+          python3 scripts/core/rebuild.py
+          python3 scripts/pipeline/source_daily.py --radar discovery/radar.json --state-dir "$RUNNER_TEMP/source-pilot" --pilot ietf.org
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -39,4 +41,5 @@ jobs:
           git worktree add --detach "$RUNNER_TEMP/source-crawl" refs/remotes/origin/control/source-crawl
           git config user.name "insight-tree-source-collector"
           git config user.email "source-collector@users.noreply.github.com"
+          python3 "$GITHUB_WORKSPACE/scripts/core/rebuild.py"
           python3 "$GITHUB_WORKSPACE/scripts/pipeline/source_daily.py" --radar "$GITHUB_WORKSPACE/discovery/radar.json" --state-dir "$RUNNER_TEMP/source-crawl" ${{ github.event_name == 'workflow_dispatch' && '--manual' || '' }}

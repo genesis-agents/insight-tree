@@ -12,11 +12,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Enforce exclusive protected-main write admission
+      - name: Enforce per-lane protected-main write admission
         if: github.ref_name != 'main' && !startsWith(github.ref_name, 'control/')
         run: python3 scripts/pipeline/write_lease.py check --ref "$GITHUB_REF_NAME"
       - name: Validate evidence identity, entity registry and generated tree
         run: |
+          # Derived views are generated (Pages publishes them), never committed.
+          if git ls-files --error-unmatch registry.json TREE.md tree.html >/dev/null 2>&1; then
+            echo "registry.json, TREE.md and tree.html are generated; do not commit them." >&2; exit 1
+          fi
+          python3 scripts/core/rebuild.py
           python3 scripts/tests/test_dedup.py
           python3 scripts/tests/test_intake.py
           python3 scripts/tests/test_structure_guard.py
@@ -39,8 +44,6 @@ jobs:
           python3 scripts/guards/source_guard.py
           python3 scripts/guards/discovery_guard.py
           python3 scripts/core/dedup.py
-          python3 scripts/core/rebuild.py
-          git diff --exit-code -- registry.json TREE.md tree.html
       - name: Enforce pure-additive structure proposal
         if: startsWith(github.ref_name, 'structure/')
         run: |

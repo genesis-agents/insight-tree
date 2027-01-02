@@ -8,6 +8,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 from dedup import normalize,normurl
+from derived import registry_at
 from structure_guard import require
 from signal_review import validate_analysis,exact_group
 SHA=re.compile(r'[0-9a-f]{40}')
@@ -86,7 +87,7 @@ def main():
         require(not added and len(new_trends)<=3,'adoption requires separate pure-additive PR')
         paths={p for p,n in new_trends}
         require(all((st=='A' and p in paths) or (st=='M' and p in ('registry.json','TREE.md','tree.html')) for st,p in changes),'adoption cannot move or overwrite existing nodes')
-        reg=json.loads(g('show',base+':registry.json'));by={n['id']:n for n in reg['nodes']}
+        reg=registry_at(base);by={n['id']:n for n in reg['nodes']}
         adopted=set()
         for path,node in new_trends:
             a=node.get('proposition',{}).get('approval',{})
@@ -99,7 +100,7 @@ def main():
     if not added:return
     require(len(added)<=3 and all(st=='A' and p in added or st=='M' and p in ('registry.json','TREE.md','tree.html') for st,p in changes),'trend work must be pure additive, at most three review/candidate files')
     require(len({p.split('/')[1] for p in added})==1,'separate candidate, review and disposition PR')
-    reg=json.loads(g('show',base+':registry.json'));by={n['id']:n for n in reg['nodes']}
+    reg=registry_at(base);by={n['id']:n for n in reg['nodes']}
     if added[0].startswith('trends/bindings/'):
         # Proposition bindings answer the exact pending queue of the latest main, nothing else.
         require(len(added)==1,'one binding file per PR')

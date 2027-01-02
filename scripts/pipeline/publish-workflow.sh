@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Server-side publishing of an Agent "publish" upload: synthesis report, trend bindings
 # or discovery audit. The Agent only uploads the finished file(s) in an issue; the server
-# writes them, rebuilds derived files, runs the same guard quality uses, takes the write
-# lease and opens the protected PR. intake-finish.yml completes it after push quality.
+# writes them, runs the same guard quality uses, takes its lane's write lease and opens
+# the protected PR. intake-finish.yml completes it after push quality.
 set -euo pipefail
 [[ "$ISSUE_NUMBER" =~ ^[1-9][0-9]*$ ]]
 repo=$GITHUB_REPOSITORY
@@ -18,6 +18,8 @@ done
 git fetch origin main --quiet
 git checkout --detach origin/main
 base=$(git rev-parse HEAD)
+# Derived views are not committed; generate main's snapshot for the checks below.
+python3 scripts/core/rebuild.py
 jq -r '.body // ""' "$work/issue.json" > "$work/submission.json"
 reject() { gh issue comment "$ISSUE_NUMBER" --repo "$repo" --body "$1" >/dev/null; exit 1; }
 if ! kind=$(python3 scripts/pipeline/publish_submission.py "$work/submission.json" 2>"$work/err"); then
@@ -32,7 +34,7 @@ python3 scripts/core/rebuild.py
 git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 git checkout -q -b "$branch"
-git add -A synthesis trends discovery registry.json TREE.md tree.html
+git add -A synthesis trends discovery
 git commit -q -m "$kind: publish issue #$ISSUE_NUMBER"
 # Same guard the quality gate applies to this branch kind; a failure writes nothing.
 export GITHUB_REF_NAME="$branch"

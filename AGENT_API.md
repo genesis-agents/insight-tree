@@ -50,10 +50,14 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 
 1. 查看最新 PR head 的 Actions 运行、check runs 与合并状态。若已存在 `push` 触发的强制 quality 检查，等待它完成；不要反复触发。只有 `workflow_dispatch` 预检成功且缺少合规检查时执行下一步。
 2. 使用合入 Agent 的现有 GitHub connector 凭据读取 `GET /repos/genesis-agents/insight-tree/git/commits/{head_sha}`，获得当前 PR head 的 `tree.sha`；用 `github_create_commit` 创建父提交为该 head、文件树 SHA 完全相同的零内容变更提交（message: `ci: trigger required quality gate via push (no content changes)`）。用 `github_update_ref` 仅对该 PR 的 `intake/issue-...` 分支执行 fast-forward，传入新 SHA、旧 head 的 `expected_sha` 和 `force=false`。绝不能更新 main ref。
-3. 到此为止。第 2 步的推送触发真实的 push quality；通过后，服务端工作流 `intake-finish.yml`（trusted main 代码）自动完成后续：确认 PR head 等于该次通过的提交、分支持有服务端 intake 租约、main 仍等于租约基线，然后以 `--match-head-commit` 正常合并、释放写锁、请求 Pages 构建并关闭 Issue。若 main 已变化，它关闭陈旧 PR、释放写锁，并从最新 main 重新生成 intake；若 quality 失败则不做任何事，PR 与租约保留待审。GitHub 在合并时仍强制执行必需检查与基线最新规则，服务端不代报、不放宽任何检查。
+3. 到此为止。第 2 步的推送触发真实的 push quality；通过后，服务端工作流 `intake-finish.yml`（trusted main 代码）自动完成后续：确认 PR head 等于该次通过的提交、分支持有其所在线的服务端租约、main 上本线负责的路径自租约基线以来没有变化（其他线的合入不影响），然后以 `--match-head-commit` 正常合并、释放写锁、发布 Pages 并关闭 Issue。若本线路径已变化，它关闭陈旧 PR、释放写锁，并从最新 main 重新生成；若 quality 失败则不做任何事，PR 与租约保留待审。GitHub 在合并时仍强制执行必需检查，服务端不代报、不放宽任何检查。
 4. Agent 只需确认原 Issue 已由服务端关闭（或读取其回执评论）。有 held/rejected 记录的 Issue 保留待审。
 
-2027-01-02 起合并、释放、关闭改由服务端完成，每次入库省去 Agent 轮询 CI、合并、释放与回读的调用。
+2027-01-02 起合并、释放、关闭改由服务端完成，每次入库省去 Agent 轮询 CI、合并、释放与回读的调用。同日起 PR 不再包含 registry.json、TREE.md、tree.html（派生文件由 Pages 构建并写入 `control/derived`），各线 PR 修改的文件互不重叠，ruleset 不再要求分支与 main 同步。
+
+## 发布上传（周期报告、趋势对照、发现审计）
+
+标题 `[Agent Upload] publish <说明>`、标签 `agent-upload`，正文为 `{"version":1,"agent":"<名称>","files":[{"path":"<路径>","content":{...}}]}`。只允许纯新增、一次一类：`synthesis/*.json`、`trends/bindings/YYYY-MM-DD-*.json`、`discovery/runs|sources/YYYY-MM-DD-*.json`（发现类必须含 run 审计），最多 3 个文件。服务端写入文件，运行与 quality 相同的门禁（synthesis_guard、trend_work_guard、discovery_guard），获取本线写锁并开 PR；Agent 之后只推同文件树提交（上节第 2 步），其余由 `intake-finish.yml` 完成。门禁失败时 Issue 会收到原因，修正后重新加标签。
 
 2026-12-22 [PR #15](https://github.com/genesis-agents/insight-tree/pull/15) 已实测上述流程：预检 success 但 blocked；同文件树的 fast-forward 触发真实 push CI，quality 通过后 clean 并正常合入。外部上传 Agent 仍然只需 Issue 接口，无需新增权限或共享凭据；该流程由每日研究合入 Agent 执行。
 

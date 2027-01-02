@@ -103,13 +103,14 @@ def guard():
     base=git('rev-parse','refs/remotes/origin/main')
     changed=[line.split('\t',1) for line in git('diff','--name-status','--no-renames',base,'HEAD').splitlines()]
     receipts=[p for status,p in changed if status=='A' and re.fullmatch(r'proposals/entity-issue-[1-9][0-9]*\.json',p)]
-    require(len(receipts)==1 and set(map(tuple,changed))=={('A',receipts[0]),('M','entities.json'),('M','registry.json'),('M','tree.html')},'entity PR must only add one receipt and change canonical dictionary plus generated registry/tree')
+    require(len(receipts)==1 and {('A',receipts[0]),('M','entities.json')}<=set(map(tuple,changed))<={('A',receipts[0]),('M','entities.json'),('M','registry.json'),('M','tree.html')},'entity PR must only add one receipt and change canonical dictionary plus generated registry/tree')
     require(git('merge-base',base,'HEAD')==base,'main is not the ancestor of entity proposal')
     receipt=json.loads((ROOT/receipts[0]).read_text(encoding='utf-8'))
     issue=int(re.search(r'(\d+)\.json$',receipts[0]).group(1))
     require(receipt['issue']==issue and receipt['base_sha']==base,'stale or mismatched entity receipt')
     dictionary=json.loads(git('show',f'{base}:entities.json'))
-    rows=json.loads(git('show',f'{base}:registry.json'))['nodes']
+    from derived import registry_at
+    rows=registry_at(base)['nodes']
     expected,replayed=review(receipt['submission'],dictionary,rows,base,issue)
     require(replayed==receipt and receipt['accepted_count']>0,'receipt does not replay')
     require(expected==json.loads((ROOT/'entities.json').read_text(encoding='utf-8')),'dictionary differs from pure-additive replay')

@@ -110,9 +110,9 @@ def main():
     now = datetime.fromisoformat(a.now.replace("Z", "+00:00")) if a.now else datetime.now(timezone.utc)
     base = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     reports = {p.relative_to(root).as_posix(): json.loads(p.read_text(encoding="utf-8")) for p in (root / "synthesis").glob("*.json")}
+    from derived import registry_at
     def read_registry(sha):
-        out = subprocess.run(["git", "-C", str(root), "show", f"{sha}:registry.json"], capture_output=True, text=True, encoding="utf-8")
-        return json.loads(out.stdout)
+        return registry_at(sha, root)
     units = plan(now.astimezone(TZ).date(), base, reports, reg, read_registry, state)
     results = evaluate(root, reg, state, units, now)
     bad, body = render(results, now, base)

@@ -212,7 +212,8 @@ def guard_ci(root):
         batch=load(root/added[0])
         require(batch.get("base_sha")==base,"stale confirmation base")
         # New confirmations must target active legacy relations on main, not retired IDs.
-        prior=json.loads(git("show",base+":registry.json"))["ontology"]
+        from derived import registry_at
+        prior=registry_at(base)["ontology"]
         active={r["id"] for r in prior["relations"] if r.get("semantic_contract")=="legacy_unreviewed" and r["claim_level"]=="source_documented"}
         require(all(r.get("relation_id") in active for r in batch["records"]),"confirmation needs active legacy source-documented relation")
         return
