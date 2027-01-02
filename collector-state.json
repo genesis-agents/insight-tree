@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 19,
+    "requests": 31,
     "cap": 171,
-    "cursor": "ookla.com"
+    "cursor": "crowdstrike.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -446,6 +446,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "cisecurity.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "optica.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "thegreengrid.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "openlightphotonics.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "crowdstrike.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -9192,9 +9219,9 @@
     },
     "openlightphotonics.com": {
       "route_url": "https://openlightphotonics.com/",
-      "preferred_url": "https://openlightphotonics.com/",
+      "preferred_url": "https://openlightphotonics.com/press-releases",
       "route_kind": "page",
-      "digest": "b8895ddf6de9d71dc0b77576edc6ef28e7e84ad8e6c9c8d896fa70451e663d19",
+      "digest": "48a5f465282de0517ef9afff3fc4e0a61769ffff14ff558b621202734ad59c7c",
       "etag": null,
       "modified": null,
       "seen": [
@@ -9227,7 +9254,8 @@
         "ae6262118a1de28489d49be98eeec9d1bb187b258435edfffc67bd31cbb794f3",
         "b716f57f9c33755b417d1886e99d75f7015c311f4d0ba422c80e8da5874f173c",
         "67a30e9e474c08e76cbe028dbd027990b303d4d6325d82f8a3be108d3489f53c"
-      ]
+      ],
+      "last_attempt_day": "2027-01-01"
     },
     "opennetworking.org": {
       "route_url": "https://opennetworking.org/",
@@ -9928,7 +9956,7 @@
       "last_attempt_day": "2026-12-31"
     },
     "optica.org": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "princeton.edu": {
       "last_attempt_day": "2026-12-30"
@@ -11211,6 +11239,22 @@
       "modified": "Fri, 01 Jan 2027 17:00:56 GMT",
       "seen": [],
       "last_attempt_day": "2027-01-01"
+    },
+    "cisecurity.org": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "thegreengrid.org": {
+      "route_url": "https://www.thegreengrid.org/",
+      "preferred_url": "https://www.thegreengrid.org/",
+      "route_kind": "page",
+      "digest": "fd98702a1e9cadf68379323f91e7b06aaf3cc8de7ab23439f4ac911ba430fdbf",
+      "etag": "\"1797299286\"",
+      "modified": "Tue, 15 Dec 2026 01:48:06 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "crowdstrike.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11420,5 +11464,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:49:46.482818Z"
+  "updated_at": "2027-01-02T01:50:51.705272Z"
 }

@@ -169,6 +169,38 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "feed"
+    },
+    {
+      "domain": "cisecurity.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "optica.org",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 3
+    },
+    {
+      "domain": "thegreengrid.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "openlightphotonics.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "crowdstrike.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
     }
   ]
 }

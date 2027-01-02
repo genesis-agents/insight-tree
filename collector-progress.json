@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 19,
+    "requests": 31,
     "cap": 171,
-    "cursor": "ookla.com"
+    "cursor": "crowdstrike.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -446,6 +446,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "feed"
+      },
+      "cisecurity.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "optica.org": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 3
+      },
+      "thegreengrid.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "openlightphotonics.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "crowdstrike.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -950,5 +977,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:49:46.482818Z"
+  "updated_at": "2027-01-02T01:50:51.705272Z"
 }
