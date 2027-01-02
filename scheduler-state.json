@@ -2,7 +2,24 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2027-01-01T19:29",
+    "owner": "cycle-synthesis-a2b6b012ae84",
+    "role": "synthesis",
+    "started_at": "2027-01-02T00:30:26.117608Z",
+    "deadline": "2027-01-02T00:40:26.117608Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": null,
+    "synthesis_plan": {
+      "action": "initial",
+      "cadence": "monthly",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "path": "synthesis/monthly-2026-12-31.json",
+      "base_sha": "1aede262d76135cb12ac20179d8c0d1dd89776d3"
+    }
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -138,9 +155,10 @@
       ]
     },
     "2027-01-01": {
-      "reserved": 60,
+      "reserved": 80,
       "slots": [
-        "2027-01-01T19:25"
+        "2027-01-01T19:25",
+        "2027-01-01T19:29"
       ],
       "maintenance_reservations": [
         {
@@ -156,7 +174,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2027-01-02T00:29:45.483123+00:00",
+  "updated_at": "2027-01-02T00:30:26.117608Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -1099,9 +1117,10 @@
   },
   "trial": {
     "kind": "manual",
-    "status": "armed",
+    "status": "in_progress",
     "allowed_slot": "2027-01-01T19:29",
     "auto_retry": false,
-    "authorization": "manual-cycle-synthesis-6bca3f13fe6f"
+    "authorization": "manual-cycle-synthesis-6bca3f13fe6f",
+    "owner": "cycle-synthesis-a2b6b012ae84"
   }
 }
