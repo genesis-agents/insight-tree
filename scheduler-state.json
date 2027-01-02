@@ -157,7 +157,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2027-01-02T03:50:00Z",
+  "updated_at": "2027-01-02T03:47:00Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -1138,11 +1138,11 @@
   "trial": {
     "kind": "manual",
     "authorization": "manual-synthesis-20270102-monthly",
-    "allowed_slot": "2027-01-02T01:30",
+    "allowed_slot": "2027-01-02T00:00",
     "status": "armed",
     "auto_retry": false,
     "max_requests": 20,
-    "scope": "User-authorized one-time synthesis run (2027-01-02 '现在系统跑一次'): the exact next dispatch synthesis unit (monthly 2026-12-31) via the publish Issue flow. Draft prepared from the main snapshot without external calls; at most 4 source re-checks inside the slot. No retry.",
+    "scope": "User-authorized one-time synthesis run (2027-01-02 '现在系统跑一次'): the exact next dispatch synthesis unit (monthly 2026-12-31) via the publish Issue flow. Draft prepared from the main snapshot without external calls; at most 4 source re-checks inside the slot. No retry. Slot moved from 01:30 to 00:00 before use (operator: run now; draft ready early).",
     "requires_review_before_recurring": true
   }
 }
