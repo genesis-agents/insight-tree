@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "star-digest-evening-2027-01-01-source",
+    "branch": "source-admission/2027-01-01-osfi",
+    "base_sha": "784bc3ce49a20f75d3c9fc5dce56ae5f0909e266",
+    "acquired_at": "2027-01-02T02:31:46.326371+00:00"
+  },
   "last_release": {
     "owner": "actions-53235804928-1",
     "branch": "discovery/run-issue-422-53235804928-1",
