@@ -67,11 +67,14 @@ def admit(state,domains,day,slot,owner,pilot=False,lane_by_domain=None):
     # Keep existing 171/slot, 684/day ceilings. Above 228, reserve a
     # minimum two-request sample (robots + route) per source and allocate
     # optional redirects only from the leftover pool. No hidden fan-out.
-    remaining=len(set(domains)-set(d["attempts"]))
+    # A domain that answered 429 is left alone until its cooldown ends (no retry).
+    cooled={x:{"status":"cooldown"} for x in domains if (state["sources"].get(x) or {}).get("cooldown_until","")>day}
+    seen={**cooled,**d["attempts"]}
+    remaining=len(set(domains)-set(seen))
     flexible=len(domains)>4*BATCH and not pilot
     available_slots=4-len(d["slots"])
     n=1 if pilot else min(SLOT_CAP//2,(remaining+available_slots-1)//available_slots) if flexible else BATCH
-    selected=collector_order(domains,d["attempts"],state["sources"],d["lane_by_domain"],n)
+    selected=collector_order(domains,seen,state["sources"],d["lane_by_domain"],n)
     if not selected: raise Hold("no remaining daily sources")
     cap=min(SLOT_CAP, len(selected)*DOMAIN_CAP)
     if d["reserved"]+cap>DAILY_CAP:raise Hold("daily HTTP budget")
@@ -254,6 +257,16 @@ def scan(domain,previous,budget,domain_cap=DOMAIN_CAP):
     except (OSError,ValueError,URLError) as e:
         return source,{"status":"partial","reason":type(e).__name__,"requests":budget.count-start},[]
 
+HALT_AFTER_429=2
+COOLDOWN_DAYS=7
+
+def cooldown_end(day,retry_after=""):
+    """Skip a throttled domain for COOLDOWN_DAYS, or longer if Retry-After asks for it."""
+    from datetime import date,timedelta
+    days=COOLDOWN_DAYS
+    if str(retry_after).strip().isdigit():days=max(days,-(-int(retry_after)//86400))
+    return (date.fromisoformat(day)+timedelta(days=days)).isoformat()
+
 def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=False,seconds=35*60,lane_by_domain=None):
     admit(state,domains,day,slot,owner,pilot=pilot,lane_by_domain=lane_by_domain)
     rows=[];candidates=[];lease=state["lease"]
@@ -263,7 +276,7 @@ def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=Fals
         persist(state,queue_path,{"version":1,"date":day,"slot":slot,"role":"source-collector","candidates":candidates,"attempts":rows})
     save() # true lease commit must succeed before ANY source HTTP.
     budget=Budget(lease["cap"],fetch,gap,time.monotonic()+seconds)
-    outcome="completed"
+    outcome="completed";limited=[]
     for idx,domain in enumerate(lease["selected"]):
         lease["cursor"]=domain
         try:
@@ -276,7 +289,16 @@ def run_batch(state,domains,day,slot,owner,persist,fetch=http,gap=GAP,pilot=Fals
         except Limit as e:
             result={"status":"blocked","reason":"HTTP 429","retry_after":e.retry,"requests":budget.count-lease["requests"]}
             state["day"]["attempts"][domain]=result;rows.append({"domain":domain,**result})
-            state["halted"]=True;state["halt_reason"]="source_429";outcome="429";break
+            limited.append(domain)
+            if len(limited)>=HALT_AFTER_429:
+                # Several sites throttling in one run points at the runner, not one site.
+                state["halted"]=True;state["halt_reason"]="source_429";outcome="429";break
+            # One site's 429: never contact it again this run, cool it down, continue.
+            src=dict(state["sources"].get(domain) or {})
+            src["cooldown_until"]=cooldown_end(day,e.retry)
+            src["last_attempt_day"]=day;state["sources"][domain]=src
+            lease["requests"]=budget.count
+            continue
         except Hold:
             outcome="budget";break
         src["last_attempt_day"]=day
