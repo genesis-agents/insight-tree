@@ -43,6 +43,23 @@ if ! why=$(python3 scripts/pipeline/write_lease.py check --ref "$branch" --head 
   exit 0
 fi
 
+# Parallel evidence: other Agents' leaves may have merged since admission. Validate the
+# exact merge result (same scripts quality runs) so a concurrently ingested duplicate
+# event is caught here instead of landing twice.
+if [[ "$live" != "$base" && "$branch" == intake/* ]]; then
+  git checkout -q --detach origin/main
+  if ! { git merge -q --no-ff --no-edit "$head" >/dev/null 2>&1 \
+         && python3 scripts/core/rebuild.py >/dev/null && python3 scripts/core/dedup.py >/dev/null \
+         && python3 scripts/tests/test_dedup.py >/dev/null 2>&1; }; then
+    git merge --abort 2>/dev/null || true
+    gh pr close "$pr" --repo "$repo" --comment "Server finish: evidence merged by another Agent since admission conflicts with this proposal (merge or hard dedup failed on main ${live:0:7}); closed, lease released, re-running intake on latest main." >/dev/null
+    release
+    gh workflow run agent-intake.yml --repo "$repo" -f issue="$issue"
+    exit 0
+  fi
+  echo "Merged-result dedup passed on main ${live:0:7}"
+fi
+
 gh pr merge "$pr" --repo "$repo" --merge --match-head-commit "$head"
 release
 merge=$(gh pr view "$pr" --repo "$repo" --json mergeCommit -q .mergeCommit.oid)

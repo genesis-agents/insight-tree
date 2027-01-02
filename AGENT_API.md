@@ -53,7 +53,7 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 3. 到此为止。第 2 步的推送触发真实的 push quality；通过后，服务端工作流 `intake-finish.yml`（trusted main 代码）自动完成后续：确认 PR head 等于该次通过的提交、分支持有其所在线的服务端租约、main 上本线负责的路径自租约基线以来没有变化（其他线的合入不影响），然后以 `--match-head-commit` 正常合并、释放写锁、发布 Pages 并关闭 Issue。若本线路径已变化，它关闭陈旧 PR、释放写锁，并从最新 main 重新生成；若 quality 失败则不做任何事，PR 与租约保留待审。GitHub 在合并时仍强制执行必需检查，服务端不代报、不放宽任何检查。
 4. Agent 只需确认原 Issue 已由服务端关闭（或读取其回执评论）。有 held/rejected 记录的 Issue 保留待审。
 
-2027-01-02 起合并、释放、关闭改由服务端完成，每次入库省去 Agent 轮询 CI、合并、释放与回读的调用。同日起 PR 不再包含 registry.json、TREE.md、tree.html（派生文件由 Pages 构建并写入 `control/derived`），各线 PR 修改的文件互不重叠，ruleset 不再要求分支与 main 同步。
+2027-01-02 起合并、释放、关闭改由服务端完成，每次入库省去 Agent 轮询 CI、合并、释放与回读的调用。同日起 PR 不再包含 registry.json、TREE.md、tree.html（派生文件由 Pages 构建并写入 `control/derived`），各线 PR 修改的文件互不重叠，ruleset 不再要求分支与 main 同步。多个 Agent 可同时上传证据 Issue：每个 Issue 独立获取并行证据线的名额，不需要等待别的 Agent；若另一 Agent 先合入同一事件，服务端在合并前的重复检查会关闭后到的 PR 并按最新 main 重新处理该 Issue。
 
 ## 发布上传（周期报告、趋势对照、发现审计）
 
