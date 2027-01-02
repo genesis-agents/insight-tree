@@ -897,6 +897,39 @@
       "status": "partial",
       "reason": "domain budget used by robots",
       "requests": 2
+    },
+    {
+      "domain": "varonis.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "darpa.mil",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "anl.gov",
+      "status": "partial",
+      "reason": "gaierror",
+      "requests": 1
+    },
+    {
+      "domain": "santec.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "wiz.io",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 3,
+      "route": "page"
     }
   ]
 }

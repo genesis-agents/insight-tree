@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 141,
+    "requests": 151,
     "cap": 171,
-    "cursor": "samsung.com"
+    "cursor": "wiz.io"
   },
   "day": {
     "date": "2027-01-01",
@@ -778,6 +778,34 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "varonis.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "santec.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "wiz.io": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1524,7 +1552,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "anl.gov": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "anritsu.com": {
       "preferred_url": "https://www.anritsu.com/en-us",
@@ -3895,11 +3923,11 @@
     },
     "darpa.mil": {
       "route_url": "https://www.darpa.mil/",
-      "preferred_url": "https://www.darpa.mil/",
+      "preferred_url": "https://www.darpa.mil/news",
       "route_kind": "page",
-      "digest": "05a73dc0dd3a60a70ead43205ca087978426eba7866ac5d0b6b120dff3dfef1c",
-      "etag": "\"a355ee3eeed09ee285a0d66bfd373be4\"",
-      "modified": "Thu, 31 Dec 2026 09:04:05 GMT",
+      "digest": "b39e2bcc43f88c7c3590414e7f0f20c1581e8ecd5e6900cd6efd7559683f021e",
+      "etag": "\"390ef2560fa3f7f91ec58079a6bace02\"",
+      "modified": "Fri, 01 Jan 2027 09:04:03 GMT",
       "seen": [
         "399c83325a525c56d69f7e63e9c345eec43edfd071915f792ee0f4c52ea3f6a2",
         "8110d1e0d57e8128a569489e3343dba4ff68de806e29b0bc0419bfd9eb60c2da",
@@ -3954,7 +3982,7 @@
         "2f9c9d324b7306abcb21032259f21efe7ea92fb9fb328750b2bd69b4d7d16a40",
         "7c0e8735b12653e6468a4534a48e9d522221c803bb21ca0cee3949b9768f1034"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "databricks.com": {
       "route_url": "https://www.databricks.com/",
@@ -11859,6 +11887,29 @@
     },
     "samsung.com": {
       "last_attempt_day": "2027-01-01"
+    },
+    "varonis.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "santec.com": {
+      "route_url": "https://santec.com/",
+      "preferred_url": "https://santec.com/",
+      "route_kind": "page",
+      "digest": "b634918f71177bcf46f4ac79bceb8d57f74cc5cc575535ea4fa285e2eb88a577",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "wiz.io": {
+      "route_url": "https://www.wiz.io/",
+      "preferred_url": "https://www.wiz.io/blog",
+      "route_kind": "page",
+      "digest": "81c4c26c1fc488707fe26876c987f44c639fc0f40b411d35ba40897e4047c14b",
+      "etag": "\"82ej83i0zbgo76\"",
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -12068,5 +12119,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:00:46.281896Z"
+  "updated_at": "2027-01-02T02:01:40.422517Z"
 }

@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 141,
+    "requests": 151,
     "cap": 171,
-    "cursor": "samsung.com"
+    "cursor": "wiz.io"
   },
   "day": {
     "date": "2027-01-01",
@@ -778,6 +778,34 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "varonis.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "darpa.mil": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "anl.gov": {
+        "status": "partial",
+        "reason": "gaierror",
+        "requests": 1
+      },
+      "santec.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "wiz.io": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 3,
+        "route": "page"
       }
     },
     "slots": [
@@ -1282,5 +1310,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:00:46.281896Z"
+  "updated_at": "2027-01-02T02:01:40.422517Z"
 }
