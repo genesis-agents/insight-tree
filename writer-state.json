@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-researchslots",
+    "branch": "maint/research-slots",
+    "base_sha": "16683f0eed8c2c599e2f0fabb26e24f92f74f572",
+    "acquired_at": "2027-01-02T03:33:49.269649+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-labeltrigger",
     "branch": "maint/intake-label-trigger",
