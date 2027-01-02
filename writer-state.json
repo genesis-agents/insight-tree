@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-schdoc",
+    "branch": "maint/scheduler-publish-docs",
+    "base_sha": "b57b357133bbf0d8e8bc00b2b3088e0752315acf",
+    "acquired_at": "2027-01-02T01:13:44.937664+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-lanes",
     "branch": "maint/derived-out-of-git",
