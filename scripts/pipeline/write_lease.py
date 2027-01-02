@@ -89,6 +89,26 @@ def acquire_git(*,owner,ref,base):
     valid(old2==commit and live2==base and state2==next_state,"lease/base changed after admission")
     return commit
 
+def release_git(*,owner,ref,pr):
+    """Release after the PR is closed; a merge must be verified on live main."""
+    info=json.loads(subprocess.run(["gh","pr","view",str(pr),"--json","state,closedAt,mergeCommit,headRefName"],
+                                   capture_output=True,text=True,check=True).stdout)
+    valid(info["headRefName"]==ref and info["state"] in ("MERGED","CLOSED"),"PR not closed for this branch")
+    merged=info["state"]=="MERGED"
+    mc=info["mergeCommit"]["oid"] if merged else None
+    live,old,state=read_control()
+    anc=merged and subprocess.run(["git","merge-base","--is-ancestor",mc,TRACK_MAIN]).returncode==0
+    next_state=release(state,owner=owner,pr_ref=ref,pr_state="closed",merged=merged,merge_commit=mc,
+                       merged_is_ancestor=anc,closed_at=info["closedAt"])
+    payload=json.dumps(next_state,ensure_ascii=False,indent=2)+"\n"
+    blob=git("hash-object","-w","--stdin",input=payload)
+    tree=git("mktree",input=f"100644 blob {blob}\t{STATE}\n")
+    commit=git("commit-tree",tree,"-p",old,"-m","control: release "+ref)
+    git("push","--porcelain","origin",commit+":"+CONTROL)
+    _,old2,state2=read_control()
+    valid(old2==commit and state2==next_state,"control changed after release")
+    return commit
+
 def check_git(ref):
     live,control,state=read_control()
     head=git("rev-parse","HEAD")
@@ -96,14 +116,17 @@ def check_git(ref):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description="Single protected-main write gate")
-    ap.add_argument("command",choices=["acquire","check"])
+    ap.add_argument("command",choices=["acquire","check","release"])
     ap.add_argument("--ref",required=True)
     ap.add_argument("--owner")
     ap.add_argument("--base")
+    ap.add_argument("--pr")
     args=ap.parse_args()
     try:
         if args.command=="check":
             check_git(args.ref)
+        elif args.command=="release":
+            print(release_git(owner=args.owner,ref=args.ref,pr=args.pr))
         else:
             print(acquire_git(owner=args.owner,ref=args.ref,base=args.base))
     except (Hold,ValueError,KeyError,TypeError) as exc:

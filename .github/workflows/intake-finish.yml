@@ -1,0 +1,35 @@
+name: Intake server finish
+# When the required push-triggered quality run on an intake branch passes, finish the
+# proposal on the server (merge, lease release, Pages, issue closure) so the Agent
+# does not spend calls polling CI and merging. Runs trusted main code only.
+on:
+  workflow_run:
+    workflows: ["Insight Tree quality gate"]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+  pages: write
+concurrency:
+  group: intake-finish
+  cancel-in-progress: false
+jobs:
+  finish:
+    if: github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'intake/issue-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge, release the lease and close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_EVENT: ${{ github.event.workflow_run.event }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          RUN_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: bash scripts/pipeline/intake-finish.sh

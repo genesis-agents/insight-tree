@@ -50,8 +50,10 @@ version=1，agent 为稳定 Agent 名称，records 为数组。每条必填 titl
 
 1. 查看最新 PR head 的 Actions 运行、check runs 与合并状态。若已存在 `push` 触发的强制 quality 检查，等待它完成；不要反复触发。只有 `workflow_dispatch` 预检成功且缺少合规检查时执行下一步。
 2. 使用合入 Agent 的现有 GitHub connector 凭据读取 `GET /repos/genesis-agents/insight-tree/git/commits/{head_sha}`，获得当前 PR head 的 `tree.sha`；用 `github_create_commit` 创建父提交为该 head、文件树 SHA 完全相同的零内容变更提交（message: `ci: trigger required quality gate via push (no content changes)`）。用 `github_update_ref` 仅对该 PR 的 `intake/issue-...` 分支执行 fast-forward，传入新 SHA、旧 head 的 `expected_sha` 和 `force=false`。绝不能更新 main ref。
-3. 确认 PR 新 head/文件树符合预期，`push` 触发的 `quality` 来自 GitHub Actions、对应最新 head、状态 completed/success。再次检查 main HEAD 等于回执 base_sha，PR mergeable_state 为 clean，再传新 `expected_head_sha` 正常合并。若基线变化，按上文重处理；若 quality 缺失、失败、等待或规则拒绝，禁止绕过或放宽规则。
-4. 成功后读取 main 验证合入、记录 PR/commit，更新原 Issue 回执；所有记录 accepted 或 skipped 时才关闭 Issue，有 held/rejected 则保留待审。
+3. 到此为止。第 2 步的推送触发真实的 push quality；通过后，服务端工作流 `intake-finish.yml`（trusted main 代码）自动完成后续：确认 PR head 等于该次通过的提交、分支持有服务端 intake 租约、main 仍等于租约基线，然后以 `--match-head-commit` 正常合并、释放写锁、请求 Pages 构建并关闭 Issue。若 main 已变化，它关闭陈旧 PR、释放写锁，并从最新 main 重新生成 intake；若 quality 失败则不做任何事，PR 与租约保留待审。GitHub 在合并时仍强制执行必需检查与基线最新规则，服务端不代报、不放宽任何检查。
+4. Agent 只需确认原 Issue 已由服务端关闭（或读取其回执评论）。有 held/rejected 记录的 Issue 保留待审。
+
+2027-01-02 起合并、释放、关闭改由服务端完成，每次入库省去 Agent 轮询 CI、合并、释放与回读的调用。
 
 2026-12-22 [PR #15](https://github.com/genesis-agents/insight-tree/pull/15) 已实测上述流程：预检 success 但 blocked；同文件树的 fast-forward 触发真实 push CI，quality 通过后 clean 并正常合入。外部上传 Agent 仍然只需 Issue 接口，无需新增权限或共享凭据；该流程由每日研究合入 Agent 执行。
 
