@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 121,
+    "requests": 131,
     "cap": 171,
-    "cursor": "broadcom.com"
+    "cursor": "aligneddc.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -722,6 +722,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "rogers.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "tenable.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1115,11 +1144,11 @@
       "preferred_url": "https://www.abb.com/global/en",
       "route_url": "https://www.abb.com/global/en",
       "route_kind": "page",
-      "digest": "6ce2854f3d44287409a25f2cd2192ddc99a8492583fcf2f0f6d0258a3749aff7",
-      "etag": "W/\"5dd7-663dddde140a0-gzip\"",
-      "modified": "Wed, 30 Dec 2026 18:13:41 GMT",
+      "digest": "2ca69c712f81e6372f16f41d801e31b503b002750f63d1cc01f2ebb6d1172afb",
+      "etag": "\"5dd7-6640c45b9316a-gzip\"",
+      "modified": "Sat, 02 Jan 2027 01:35:32 GMT",
       "seen": [],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "acacia-inc.com": {
       "route_url": "https://acacia-inc.com/comments/feed/",
@@ -1278,7 +1307,7 @@
       "route_url": "https://aligneddc.com/",
       "preferred_url": "https://aligneddc.com/",
       "route_kind": "page",
-      "digest": "02787c0991428070eee393346f8ccc6622b69cdb2f35ad8e75c323d5e9e992d7",
+      "digest": "1721873716417aa678fd3ee1ae77dfda4344f250997f57ea5804ca89a16bb91c",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1324,7 +1353,7 @@
         "8259083d7460e09db99293fb8d7edc049bc10fc46e49c010efd35f7127301250",
         "2386fecdabe9e6e6d04298c1b0b58bb33094f10943e507932a2e154b3c8893cb"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "amd.com": {
       "preferred_url": "https://www.amd.com/en.html",
@@ -10024,8 +10053,8 @@
       "route_url": "https://www.bt.com/",
       "preferred_url": "https://www.bt.com/",
       "route_kind": "page",
-      "digest": "6b89cab7325794601e2a35d1f1e2dd6e6cd1b95c2a8158f6b372af99ccfc2906",
-      "etag": "\"3rznqzt4e54t8e:dtagent10351261123132658Y+DK\"",
+      "digest": "eeb9eb9b70fd6a38a76a8a13522bb5657bfbe6e1f4cb6f16b9598b91c3a0519c",
+      "etag": "\"164vt2qd38d4t8e:dtagent10351261123132658Y+DK\"",
       "modified": null,
       "seen": [
         "175c01a4766fbbf70b76410e765a1282a9c19fab506acf75eae674e075758553",
@@ -10035,7 +10064,7 @@
         "325daf878f7ceb19e05cd5c8643504b6fbaaaedd91198bbb29c29bafbe8f42fc",
         "a084917edeb77b3241e7baa0e38f30bfc486310173c26ce897a2a84cff80b09b"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "nsa.gov": {
       "route_url": "https://www.nsa.gov/",
@@ -11766,6 +11795,25 @@
         "43ce37f9aa4c5ba51cb1eb7249593638ae3e634c5e53ee638b2dc7519f263f1e"
       ],
       "last_attempt_day": "2027-01-01"
+    },
+    "rogers.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "tenable.com": {
+      "route_url": "https://www.tenable.com/",
+      "preferred_url": "https://www.tenable.com/blog",
+      "route_kind": "page",
+      "digest": "94e8f1fc4969bf770bc1ad5ce7f64fb632e2f6474edfd41b2475d2892f23746f",
+      "etag": null,
+      "modified": "Fri, 01 Jan 2027 23:17:16 GMT",
+      "seen": [
+        "40d78924ee5d040f8c7d417fa1f23042af8f926b7acdaf95c73da2fbb0681129",
+        "435e8232faea0ed1fc26f799c931818d4d8eecc77b581a78af68469b33a818fc",
+        "208fe4e2c032dbae591611a24344facadc861c852545ef266159877e21bece17",
+        "73435082a17af4bc79e45c9dab8f894d294324c4fb4dbe2f7591638ec0e8c945",
+        "0bbfad5aa9c9513a4a49c769bcffd4ad56f9776d9b093f53553c951b6ce9937d"
+      ],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11975,5 +12023,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:58:58.118261Z"
+  "updated_at": "2027-01-02T01:59:51.579756Z"
 }

@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 121,
+    "requests": 131,
     "cap": 171,
-    "cursor": "broadcom.com"
+    "cursor": "aligneddc.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -722,6 +722,35 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "abb.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "rogers.com": {
+        "status": "partial",
+        "reason": "URLError",
+        "requests": 1
+      },
+      "tenable.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 3,
+        "route": "page"
+      },
+      "bt.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "aligneddc.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1226,5 +1255,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:58:58.118261Z"
+  "updated_at": "2027-01-02T01:59:51.579756Z"
 }

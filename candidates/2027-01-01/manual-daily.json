@@ -387,6 +387,46 @@
       "domain": "snyk.io",
       "key": "43ce37f9aa4c5ba51cb1eb7249593638ae3e634c5e53ee638b2dc7519f263f1e",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+      "title": "Choose the AI model behind your exposure decisions, starting with Mistral AI in Tenable Hexa AI.",
+      "published_hint": "",
+      "domain": "tenable.com",
+      "key": "40d78924ee5d040f8c7d417fa1f23042af8f926b7acdaf95c73da2fbb0681129",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.tenable.com/blog/tenable-one-adversary-view-claude-mythos-break-attack-paths",
+      "title": "Tenable One Adversary View brings Claude Mythos’ adversarial reasoning to your environment",
+      "published_hint": "",
+      "domain": "tenable.com",
+      "key": "435e8232faea0ed1fc26f799c931818d4d8eecc77b581a78af68469b33a818fc",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.tenable.com/blog/anthropic-claude-mythos-tenable-joins-project-glasswing",
+      "title": "Tenable joins Anthropic’s Project Glasswing to advance AI-era cyber defense",
+      "published_hint": "",
+      "domain": "tenable.com",
+      "key": "208fe4e2c032dbae591611a24344facadc861c852545ef266159877e21bece17",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.tenable.com/press-releases/tenable-partners-with-anthropic-for-ai-driven-exposure-management",
+      "title": "Tenable partners with Anthropic for AI-driven exposure management.",
+      "published_hint": "",
+      "domain": "tenable.com",
+      "key": "73435082a17af4bc79e45c9dab8f894d294324c4fb4dbe2f7591638ec0e8c945",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.tenable.com/blog/gartner-names-tenable-company-to-beat-in-ai-powered-exposure-management",
+      "title": "AI-powered exposure management platform",
+      "published_hint": "",
+      "domain": "tenable.com",
+      "key": "0bbfad5aa9c9513a4a49c769bcffd4ad56f9776d9b093f53553c951b6ce9937d",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -779,6 +819,40 @@
     },
     {
       "domain": "broadcom.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "abb.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "rogers.com",
+      "status": "partial",
+      "reason": "URLError",
+      "requests": 1
+    },
+    {
+      "domain": "tenable.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 3,
+      "route": "page"
+    },
+    {
+      "domain": "bt.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "aligneddc.com",
       "status": "accessed",
       "reason": "metadata sample",
       "requests": 2,
