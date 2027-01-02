@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "agent": "trend-binding",
+  "review_date": "2027-01-02",
+  "base_sha": "c2667c5e11d8e34b5731b31d62b3f32a89560f93",
+  "items": [
+    {
+      "evidence_id": "e-1b8ea66d21f27412401f023c",
+      "id": "o-cpo-volume",
+      "stance": "无关",
+      "rationale": "MetaOptics 与 UT Austin 的金属透镜 CPO 研究处于早期、结果未知，属于器件研究，与期限内量产出货的成立或推翻判据都无关。"
+    },
+    {
+      "evidence_id": "e-91ad05a9298763223a9f9333",
+      "id": "o-cpo-volume",
+      "stance": "支持",
+      "rationale": "Lightmatter 在 OCP 展出交换托盘生产验证平台与四加速器 XPU 纵向扩展托盘，属于命题机制中“量产前制造验证”一步；但厂商明确不是量产出货或客户部署，尚未满足成立判据。"
+    },
+    {
+      "evidence_id": "e-c1d60d9d061cf2ba20a538cb",
+      "id": "o-cpo-volume",
+      "stance": "无关",
+      "rationale": "AOI 四年最低承诺针对 800G 光模块与激光二极管，原文未限定为纵向扩展 NPO/CPO 出货，客户未具名；不能算作该命题的量产出货或单列收入证据。"
+    },
+    {
+      "evidence_id": "e-d7ffd49f5b17128dce3445b5",
+      "id": "o-cpo-volume",
+      "stance": "无关",
+      "rationale": "Lightmatter 2026-03 披露的是 16 波长 CPO 光引擎样片与评估套件，属于样片阶段，既不是量产出货也没有单列收入；期限未到，也不构成推翻判据。"
+    },
+    {
+      "evidence_id": "e-071a7ad4a0538da550b9400c",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Ciena 博客只把 C+L 放大列为城域 DCI 的可选能力，属于设备商观点而非运营商新建线路的公开配置，不计入成立判据的运营商数量。"
+    },
+    {
+      "evidence_id": "e-21aa1cbcea3487ebf8063488",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Zayo Flexible MOFN 是交付与运维模式的产品发布，原文未涉及波段与单波速率配置，与本命题的技术基线判据无关。"
+    },
+    {
+      "evidence_id": "e-4ada081877438011cdbc4ee5",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Hotwire 与 Nokia 的公告聚焦 IP 与光层融合，未披露单波速率、波段或单纤容量，无法对照本命题的 C+L 与 1.2T 判据。"
+    },
+    {
+      "evidence_id": "e-71636bdf3605352a4ea33ebc",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Marvell 收购 Polariton 是相干调制器件研发布局，不是任何新建 DCI 线路的波段或单波速率配置，与成立和推翻判据都无关。"
+    },
+    {
+      "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Lightpath 公告的是 Columbus–Chicago 多管道光纤路由与 LightCube 节点，原文未披露波段与单波速率，无法判断是否采用 C+L 与 1.2T。"
+    },
+    {
+      "evidence_id": "e-d6081968ec32a02da152d860",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "GÉANT 跨大西洋路由是海缆 IRU 频谱，可扩容量约 10 Tbps，属于科研网海缆场景，不是新建 AI 数据中心互联长途线路，与本命题判据无关。"
+    },
+    {
+      "evidence_id": "e-e32808120d4db0d372a5feaa",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Ciena 季度财报只披露营收、订单与指引，没有任何线路的波段或单波速率信息，无法对照本命题。"
+    },
+    {
+      "evidence_id": "e-eb369291255846a7f4ca1681",
+      "id": "o-dci-100t",
+      "stance": "无关",
+      "rationale": "Zayo 北美规模与 15,000 路由英里扩建公告只涉及路由里程，未披露光层波段与单波速率，与本命题判据无关。"
+    },
+    {
+      "evidence_id": "e-21aa1cbcea3487ebf8063488",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Zayo Flexible MOFN 描述的是托管交付与运维责任划分，原文未涉及光层架构选型，与本命题判据无关。"
+    },
+    {
+      "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Nokia、t3 与 Aureon 的部署列明 1830 GX 转发器与 Super C/L，原文未说明 ROADM 类型或 IP 光融合，不能据此判断是否做了光层减法。"
+    },
+    {
+      "evidence_id": "e-71636bdf3605352a4ea33ebc",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Marvell 收购 Polariton 是调制器件研发，不涉及运营商网络是否部署 CDA/TDA 或 IP 光融合架构。"
+    },
+    {
+      "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Lightpath 公告描述光纤路由与放大、托管节点，未说明光层采用 CDA/TDA 或 IP 光融合，无法对照本命题判据。"
+    },
+    {
+      "evidence_id": "e-d6081968ec32a02da152d860",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "GÉANT 海缆升级由 Nokia 负责 SLTE 激活与验收，属于海缆线路终端场景，与陆地 DCI 光层的 CDA/TDA 或 IP 光融合无关。"
+    },
+    {
+      "evidence_id": "e-e32808120d4db0d372a5feaa",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Ciena 财报未按架构拆分收入，也未披露客户部署的光层形态，不能用来判断 CDA/TDA 或融合是否落地。"
+    },
+    {
+      "evidence_id": "e-eb369291255846a7f4ca1681",
+      "id": "o-dci-lean",
+      "stance": "无关",
+      "rationale": "Zayo 规模与扩建公告只涉及路由里程与托管产品，没有光层架构信息，与本命题判据无关。"
+    },
+    {
+      "evidence_id": "e-o-dci-tejas-20261221",
+      "id": "o-dci-lean",
+      "stance": "反证",
+      "rationale": "Tejas 为 PowerTel 部署 100 多套 TJ1600 OTN/DWDM 系统并以 400G/800G 外来波长承载，是分层的 OTN 加 DWDM 光层而非光层减法或 IP 光融合；但这是印度单个案例，只能算弱反证，不说明新建 DCI 仍以此为主。"
+    },
+    {
+      "evidence_id": "e-071a7ad4a0538da550b9400c",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Ciena MOFN 博客讨论光层架构趋势，不涉及任何新建长途路由的宣布或开通里程。"
+    },
+    {
+      "evidence_id": "e-21aa1cbcea3487ebf8063488",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Zayo Flexible MOFN 是交付模式产品，没有新建路由里程或开通信息，与本命题里程判据无关。"
+    },
+    {
+      "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Nokia、t3 与 Aureon 公告的是北达科他至芝加哥的光网络部署与设计容量，原文未说明是新建光纤路由还是在既有光纤上扩容，不能计入新建路由开通。"
+    },
+    {
+      "evidence_id": "e-4ada081877438011cdbc4ee5",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Hotwire 在北卡罗来纳建设的是区域 IP 光融合网络，预计 2027 年初上线，不是 AI 园区专用的新建长途路由。"
+    },
+    {
+      "evidence_id": "e-71636bdf3605352a4ea33ebc",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Marvell 收购 Polariton 是器件研发，与北美新建长途光纤路由的里程兑现无关。"
+    },
+    {
+      "evidence_id": "e-d6081968ec32a02da152d860",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "GÉANT 跨大西洋科研网海缆频谱与北美陆地长途路由的新建或扩容无关。"
+    },
+    {
+      "evidence_id": "e-e32808120d4db0d372a5feaa",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Ciena 财报反映设备需求，但不提供任何运营商新建长途路由的里程或开通事实。"
+    },
+    {
+      "evidence_id": "e-o-dci-tejas-20261221",
+      "id": "o-dci-longhaul",
+      "stance": "无关",
+      "rationale": "Tejas 链路在印度，且以外来波长在既有系统上开通容量，不是北美新建长途路由，与本命题无关。"
+    },
+    {
+      "evidence_id": "e-071a7ad4a0538da550b9400c",
+      "id": "o-dci-mofn",
+      "stance": "支持",
+      "rationale": "Ciena 专文描述 MOFN 服务趋势及以 CDA/TDA 简化光层来支撑 MOFN，正是命题机制中设备商降低运营商运维成本的一环；但它是设备商观点，不是新运营商产品或云厂商签约，未满足成立判据。"
+    },
+    {
+      "evidence_id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Aureon 与 t3 为超大规模 AI 连接部署光网络，但原文未说明以托管专用光网络 MOFN 形式交付，不能计为新的 MOFN 产品或签约。"
+    },
+    {
+      "evidence_id": "e-4ada081877438011cdbc4ee5",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Hotwire 是区域运营商自建 IP 光融合网络，未涉及为客户交付托管专用光网络，与本命题判据无关。"
+    },
+    {
+      "evidence_id": "e-71636bdf3605352a4ea33ebc",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Marvell 收购 Polariton 是器件研发，与运营商是否以 MOFN 作为交付形态无关。"
+    },
+    {
+      "evidence_id": "e-cc1ee7c9d1b6c261d4229015",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Lightpath 新长途路由提供管道、暗纤、托管与波长服务，原文未推出 MOFN 类托管专用光网络产品，锚定客户与服务形态未披露。"
+    },
+    {
+      "evidence_id": "e-d6081968ec32a02da152d860",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "GÉANT 以长期 IRU 频谱采购跨洋容量，是欧洲科研网的海缆频谱模式，不是北美运营商的 MOFN 产品或云厂商签约。"
+    },
+    {
+      "evidence_id": "e-e32808120d4db0d372a5feaa",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Ciena 财报未单列 MOFN 或运营商托管光网络收入，不能据此判断 MOFN 是否成为主要交付形态。"
+    },
+    {
+      "evidence_id": "e-eb369291255846a7f4ca1681",
+      "id": "o-dci-mofn",
+      "stance": "支持",
+      "rationale": "Zayo 在规模公告中把 Flexible MOFN 作为面向新云、AI 基础设施商的数据中心互联交付方式，印证 MOFN 被当作 AI 交付形态；但 Zayo 已在命题主体内，不满足“再有一家运营商”的成立判据。"
+    },
+    {
+      "evidence_id": "e-o-dci-tejas-20261221",
+      "id": "o-dci-mofn",
+      "stance": "无关",
+      "rationale": "Tejas 为印度 PowerTel 开通 DWDM 链路，是设备交付而非北美运营商的托管专用光网络，与本命题无关。"
+    }
+  ]
+}
