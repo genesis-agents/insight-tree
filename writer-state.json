@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-pages",
+    "branch": "maint/pages-actions",
+    "base_sha": "8acde5839249770fbf4183f0261efa235faf6761",
+    "acquired_at": "2027-01-02T01:01:04.363806+00:00"
+  },
   "last_release": {
     "owner": "actions-53226119404-1",
     "branch": "discovery/run-issue-394-53226119404-1",
