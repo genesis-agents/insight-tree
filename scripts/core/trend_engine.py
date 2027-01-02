@@ -167,7 +167,7 @@ def expectation_checks(root):
     return last
 
 
-REPORT_FILE = re.compile(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?\.json')
+REPORT_FILE = re.compile(r'(baseline|weekly|monthly|quarterly|yearly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?\.json')
 REPORT_SECTIONS = ('key_trends', 'major_topics', 'clues')
 
 

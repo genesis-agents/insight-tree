@@ -140,6 +140,14 @@ class SynthesisTests(unittest.TestCase):
     def test_bad_period(self):
         p=deepcopy(REPORT);p['period_start']='2026-12-20'
         with self.assertRaises(ValueError):validate(R,p,'base',PATH)
+    def test_yearly_period(self):
+        from synthesis_guard import period
+        from datetime import date
+        period('yearly',date(2026,1,1),date(2026,12,31),date(2027,1,2))
+        for start,end in ((date(2026,1,2),date(2026,12,31)),(date(2026,1,1),date(2026,12,30)),(date(2025,1,1),date(2026,12,31))):
+            with self.assertRaises(ValueError):period('yearly',start,end,date(2027,1,2))
+        from synthesis_cycle import report_file
+        self.assertTrue(report_file('synthesis/yearly-2026-12-31.json'))
     def test_empty_allowed(self):
         p=deepcopy(REPORT);p['key_trends']=[]
         self.assertEqual(validate(R,p,'base',PATH),0)

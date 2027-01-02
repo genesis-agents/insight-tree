@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 import calendar
 
-CADENCES = ("weekly", "monthly", "quarterly")
+CADENCES = ("weekly", "monthly", "quarterly", "yearly")
 
 
 @dataclass(frozen=True, order=True)
@@ -34,6 +34,9 @@ def containing(day, cadence):
         start = date(day.year, month, 1)
         final_month = month + 2
         end = date(day.year, final_month, calendar.monthrange(day.year, final_month)[1])
+    elif cadence == "yearly":
+        start = date(day.year, 1, 1)
+        end = date(day.year, 12, 31)
     else:
         raise ValueError("unknown cadence")
     return Period(cadence, start, end)
@@ -108,7 +111,7 @@ def decide_revision(period, previous_revision, new_ids, material_change, explana
 
 # Exact report identities; r001 is always the unsuffixed initial report.
 import re
-REPORT = re.compile(r'synthesis/(baseline|weekly|monthly|quarterly)-(\d{4}-\d{2}-\d{2})(?:-r(\d{3,}))?\.json')
+REPORT = re.compile(r'synthesis/(baseline|weekly|monthly|quarterly|yearly)-(\d{4}-\d{2}-\d{2})(?:-r(\d{3,}))?\.json')
 
 def report_parts(path):
     m=REPORT.fullmatch(path)

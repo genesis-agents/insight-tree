@@ -819,7 +819,7 @@ function evCard(n){const dm=domain(n)||theme(n),hist=n.event_date&&n.checked_dat
  (ms.length?'<div class="ev-metrics">'+ms.map(m=>'<span class="ev-metric" title="'+esc(m.context)+'"><b>'+esc(m.value)+'</b><span>'+esc(m.label)+'</span></span>').join('')+'</div>':'')+
  '<div class="ev-foot"><span class="row" style="gap:6px"><span class="sdot ok"></span>'+esc(n.source_type||'原始资料')+'</span><span>'+(S.dailySort==='checked_date'?'事件 '+date(n.event_date):'核实 '+date(n.checked_date))+'</span><span class="spacer"></span>'+link('查阅证据','evidence',n.id)+'</div></article>'}
 function brief(r,index){if(!r)return '';const cols=[['trends','关键趋势',r.key_trends||[],'judg'],['topics','研究机会',r.major_topics||[],'ring']];
- return '<section class="panel brief"><div class="brief-head"><div><div class="eyebrow">本期研判 · '+esc(({baseline:'基线',weekly:'周报',monthly:'月报',quarterly:'季报'})[r.cadence]||r.cadence)+' · 审视 '+date(r.review_date)+'</div><h2>'+esc(r.title)+'</h2></div>'+link('完整报告','openInsight',index+'|overview|')+'</div><div class="brief-cols">'+
+ return '<section class="panel brief"><div class="brief-head"><div><div class="eyebrow">本期研判 · '+esc(({baseline:'基线',weekly:'周报',monthly:'月报',quarterly:'季报',yearly:'年报'})[r.cadence]||r.cadence)+' · 审视 '+date(r.review_date)+'</div><h2>'+esc(r.title)+'</h2></div>'+link('完整报告','openInsight',index+'|overview|')+'</div><div class="brief-cols">'+
  cols.map(([tab,label,rows,dot])=>'<div class="brief-col"><h4><span class="sdot '+dot+'"></span>'+label+' · '+rows.length+'</h4>'+(rows.length?rows.map((item,i)=>[item,i]).sort((a,b)=>(PRIO[b[0].priority]||0)-(PRIO[a[0].priority]||0)).slice(0,3).map(([item,i])=>'<button class="brief-item" data-action="openInsight" data-value="'+index+'|'+tab+'|'+i+'"><b>'+esc(item.headline||item.title)+'</b><p>'+esc(str(item.implication||item.assessment))+'</p><div class="meta">'+(item.priority?badge('优先级 '+item.priority,item.priority==='高'?'blue':''):'')+badge(item.change||'待审视','violet')+'<span>'+(item.evidence_ids||[]).length+' 条证据支撑</span></div></button>').join(''):empty('本期没有达到门槛的'+label+'。'))+'</div>').join('')+'</div></section>'}
 function clusterReviewState(c,r){
  const review=(r?.cluster_review||[]).find(x=>x.cluster_id===c.id);
@@ -868,7 +868,7 @@ function renderDaily(){
 /* 趋势研判：先结论、再重点、再逐项证据强度与验证路径 */
 const SYN_KIND={trends:['key_trends','关键趋势','多个独立来源指向同一方向性变化','judg'],topics:['major_topics','大颗粒机会','跨领域的研究切入点，需要系统级验证','ring'],clues:['clues','重点线索','单点信号，值得追踪，证据尚不足','warn']};
 const PRIO={高:3,中:2,低:1};
-const CADENCE={baseline:'研究基线',weekly:'周度研判',monthly:'月度研判',quarterly:'季度研判'};
+const CADENCE={baseline:'研究基线',weekly:'周度研判',monthly:'月度研判',quarterly:'季度研判',yearly:'年度研判'};
 function itemStrength(t){
  const evs=(t.evidence_ids||[]).map(id=>N.get(id)).filter(Boolean),events=new Set(evs.map(n=>n.event_key||n.id)),doms=new Set(),orgs=new Set();
  for(const n of evs){const d=domain(n);if(d)doms.add(d.id);for(const id of idx().evEnts.get(n.id)||[])if(E.get(id)?.type==='organization')orgs.add(id)}

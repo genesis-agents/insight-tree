@@ -81,6 +81,9 @@ def period(cadence,start,end,review):
         require(start.month in (1,4,7,10) and start.day==1 and end.year==start.year
                 and end.month==start.month+2 and end.day==calendar.monthrange(end.year,end.month)[1],
                 'Quarter must cover one full calendar quarter')
+    elif cadence=='yearly':
+        require((start.month,start.day)==(1,1) and (end.month,end.day)==(12,31) and end.year==start.year,
+                'Year must cover one full calendar year')
     else:
         require(cadence=='baseline','Unknown cadence')
 
@@ -112,7 +115,7 @@ def validate_stages(stages,support):
         require(isinstance(ids,list) and ids and all(isinstance(i,str) for i in ids) and len(ids)==len(set(ids)) and set(ids)<=set(support),
                 'Stage placement must cite its own supporting evidence')
 
-ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.json')
+ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly|yearly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.json')
 ADD_FIELDS={'version','agent','report','review_date','base_sha','method','items'}
 ADD_ITEM={'section','index','title','priority','stages'}  # optional 'short' (same rule as v3 items)
 
@@ -138,7 +141,7 @@ def validate_addendum(report,add,base_sha,path):
     require(highs<=MAX_HIGH,'At most two items per report may be high priority')
     return len(items)
 
-HYPE_ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.hype\.json')
+HYPE_ADDENDUM=re.compile(r'synthesis/stages/((?:baseline|weekly|monthly|quarterly|yearly)-\d{4}-\d{2}-\d{2}(?:-r\d{3,})?)\.hype\.json')
 HYPE_ITEM={'section','index','title','stage'}
 
 def validate_hype_addendum(report,add,base_sha,path):

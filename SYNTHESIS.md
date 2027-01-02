@@ -83,7 +83,7 @@
 }
 ```
 
-cadence 可为 baseline、weekly、monthly、quarterly。三个数组使用同一 ITEM 字段（v2 含 headline、priority、implication、signals、stages；2026-12-26 前审视的历史报告保留 v1，不改写），数量和支撑证据门槛不同，引用真实 ID。禁止复制原文大段文本或编造计量、关系、实验结果。
+cadence 可为 baseline、weekly、monthly、quarterly、yearly（年度，1 月 1 日至 12 月 31 日，2027-01-02 起）。三个数组使用同一 ITEM 字段（v2 含 headline、priority、implication、signals、stages；2026-12-26 前审视的历史报告保留 v1，不改写），数量和支撑证据门槛不同，引用真实 ID。禁止复制原文大段文本或编造计量、关系、实验结果。
 
 ### 契约 v3：漏检防线（2026-12-27 起审视的报告必须使用）
 

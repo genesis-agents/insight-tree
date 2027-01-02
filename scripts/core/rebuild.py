@@ -112,7 +112,7 @@ def rebuild():
                     for p in sorted((ROOT/'proposals').glob('entity-issue-*.json'),reverse=True)]
     syntheses=[{'path':str(p.relative_to(ROOT)),**json.loads(p.read_text(encoding='utf-8'))}
                for p in sorted((ROOT/'synthesis').glob('*.json'))
-               if re.fullmatch(r'(baseline|weekly|monthly|quarterly)-\d{4}-\d{2}-\d{2}',p.stem)]
+               if re.fullmatch(r'(baseline|weekly|monthly|quarterly|yearly)-\d{4}-\d{2}-\d{2}',p.stem)]
     by_path={x['path'].replace(chr(92),'/'):x for x in syntheses}
     for p in sorted((ROOT/'synthesis'/'stages').glob('*.json')):
         if p.name.endswith('.hype.json'):continue

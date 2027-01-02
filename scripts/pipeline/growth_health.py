@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("America/Toronto")
 SCHEDULER_HOURS = 24      # one missed day of all four slots is a stall
 EVIDENCE_DAYS = 2         # star-digest runs twice a day
-SYNTHESIS_GRACE_DAYS = 2  # a closed week/month/quarter gets a report within 2 days
+SYNTHESIS_GRACE_DAYS = 2  # a closed week/month/quarter/year gets a report within 2 days
 BINDING_DAYS = 7          # queued proposition comparisons wait at most a week
 STRUCTURE_DAYS = 8        # structure is reviewed at least weekly
 
