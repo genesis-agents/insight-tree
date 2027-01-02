@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "agent": "star-digest",
+  "cadence": "daily",
+  "date": "2027-01-01",
+  "scan_base_sha": "a1dbbaadefbee6acc9b9aea65fa0b3f9d9460e67",
+  "base_sha": "d47db55d83ade1b8930d57d36e235e51fb131f0b",
+  "queries": [
+    {
+      "id": "q1",
+      "lane": "open",
+      "group": "facility",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "AI data center grid interconnection flexible load announcement December 2026 utility",
+      "status": "completed",
+      "opened_urls": [
+        "https://camus.energy/"
+      ],
+      "candidate_ids": [
+        "c-camus"
+      ],
+      "notes": "Camus/PPL FlexConnect 已在树，重复。"
+    },
+    {
+      "id": "q2",
+      "lane": "industry",
+      "group": "wireless",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "Nokia Ericsson AI-RAN Open RAN deployment announcement December 2026 operator",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [
+        "c-ericsson60k",
+        "c-att"
+      ],
+      "notes": "Ericsson 6万站点重复；AT&T 70% 线索转 q3 核实。"
+    },
+    {
+      "id": "q3",
+      "lane": "industry",
+      "group": "wireless",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "site:att.com December 2026 70% wireless traffic open platforms Nokia 600 MHz",
+      "status": "completed",
+      "opened_urls": [
+        "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
+      ],
+      "candidate_ids": [
+        "c-att"
+      ],
+      "notes": "AT&T 官方稿核实入库。"
+    },
+    {
+      "id": "q4",
+      "lane": "science",
+      "group": "security",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "arXiv December 2026 post-quantum cryptography network migration ML-KEM paper",
+      "status": "completed",
+      "opened_urls": [
+        "https://arxiv.org/html/2612.40065"
+      ],
+      "candidate_ids": [
+        "c-pqoidc",
+        "c-pqtestbed"
+      ],
+      "notes": "PQ OpenID Connect 入库；PQC testbed 重复。"
+    },
+    {
+      "id": "q5",
+      "lane": "historical",
+      "group": "security",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "network operator post-quantum cryptography deployment announcement December 2026 Canada United States",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [
+        "c-osfi"
+      ],
+      "notes": "historical security 30日窗口；OSFI 线索转 q6；PLANET 仅转载 held。"
+    },
+    {
+      "id": "q6",
+      "lane": "market",
+      "group": "security",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "site:osfi-bsif.gc.ca post-quantum cryptography December 2026 federally regulated financial institutions",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+      ],
+      "candidate_ids": [
+        "c-osfi"
+      ],
+      "notes": "OSFI 监管期望入库，market 监管事实。"
+    },
+    {
+      "id": "q7",
+      "lane": "industry",
+      "group": "optical-device",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "co-packaged optics CPO NPO volume shipment customer announcement December 2026 Broadcom Marvell",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.broadcom.com/"
+      ],
+      "candidate_ids": [
+        "c-broadcom",
+        "c-marvell"
+      ],
+      "notes": "Broadcom Davisson 仅二手 held；Marvell UALink 退出重复。"
+    },
+    {
+      "id": "q8",
+      "lane": "market",
+      "group": "optical-device",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "site:broadcom.com Tomahawk 6 Davisson co-packaged optics production shipment December 2026",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.broadcom.com/"
+      ],
+      "candidate_ids": [
+        "c-broadcom"
+      ],
+      "notes": "Broadcom 官方无 12 月量产出货稿，held 待一手源。"
+    },
+    {
+      "id": "q9",
+      "lane": "science",
+      "group": "compute",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "open weight model active parameters December 2026 release model card activated parameters",
+      "status": "completed",
+      "opened_urls": [
+        "https://huggingface.co/models"
+      ],
+      "candidate_ids": [],
+      "notes": "指标 open-model-active-params 核查，仅二手线索无一手模型卡。"
+    },
+    {
+      "id": "q10",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "5G SRS sensing RF phase calibration commercial deployment order announcement 2026",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+      ],
+      "candidate_ids": [
+        "c-zainar",
+        "c-srs"
+      ],
+      "notes": "ZaiNar 线索转 q11；SRS AoA/ToF 论文重复。"
+    },
+    {
+      "id": "q11",
+      "lane": "market",
+      "group": "wireless",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "ZaiNar $190 million Series A2 December 10 2026 official announcement",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+      ],
+      "candidate_ids": [
+        "c-zainar"
+      ],
+      "notes": "ZaiNar 融资与感知部署入库。"
+    },
+    {
+      "id": "q12",
+      "lane": "science",
+      "group": "wireless",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "communications AI scientist autonomous experiment funding deployment announcement December 2026 wireless research",
+      "status": "completed",
+      "opened_urls": [
+        "https://arxiv.org/abs/2612.23943"
+      ],
+      "candidate_ids": [
+        "c-wiscientist"
+      ],
+      "notes": "WiScientist 重复；Cisco CUACAR 无一手源 held。"
+    },
+    {
+      "id": "q13",
+      "lane": "market",
+      "group": "optical-device",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "AI infrastructure optical electrical co-design deployment order announcement December 2026 CPO lifecycle",
+      "status": "completed",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+      ],
+      "candidate_ids": [
+        "c-metaoptics"
+      ],
+      "notes": "MetaOptics 金属透镜 CPO 订单已在树，重复。"
+    },
+    {
+      "id": "q14",
+      "lane": "market",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-10-03",
+      "to": "2027-01-01",
+      "query": "site:cisco.com University of Alberta consortium agentic research December 15 2026 wireless satellite",
+      "status": "blocked",
+      "opened_urls": [],
+      "candidate_ids": [],
+      "notes": "未找到 Cisco/UAlberta 一手源，候选 held 记录于 limitations，next_check 2027-01-08。"
+    },
+    {
+      "id": "q15",
+      "lane": "open",
+      "group": "research",
+      "window_days": 30,
+      "from": "2026-12-02",
+      "to": "2027-01-01",
+      "query": "2027-01-01 evening digest items classification",
+      "status": "completed",
+      "opened_urls": [
+        "https://arxiv.org/abs/2612.49771"
+      ],
+      "candidate_ids": [
+        "c-timetable",
+        "c-vllmtree",
+        "c-tta",
+        "c-deepseek",
+        "c-worldrw",
+        "c-sapience"
+      ],
+      "notes": "当日晚报 6 条逐条分类，非检索查询；回一手源核实后入库 2、held 1、不入 3。"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c-att",
+      "title": "AT&T 达成 Open RAN 目标 70% 流量",
+      "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html",
+      "event_date": "2026-12-16",
+      "event_key": "att-open-ran-70-percent-traffic-20261216",
+      "disposition": "published",
+      "reason": "Issue #407 accepted，PR #408 合入。",
+      "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+      "upload_issue": 407,
+      "merge_pr": 408,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-pqoidc",
+      "title": "后量子 OpenID Connect 测量",
+      "source_url": "https://arxiv.org/html/2612.40065",
+      "event_date": "2026-12-24",
+      "event_key": "post-quantum-openid-connect-measurement-arxiv-2612-40065-20261224",
+      "disposition": "published",
+      "reason": "Issue #404 accepted，PR #405 合入。",
+      "node_id": "e-4d2d95472fcbd01efeba45ac",
+      "upload_issue": 404,
+      "merge_pr": 405,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-osfi",
+      "title": "OSFI 要求金融机构加速 PQC 迁移",
+      "source_url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+      "event_date": "2026-12-11",
+      "event_key": "osfi-pqc-migration-expectation-20261211",
+      "disposition": "published",
+      "reason": "Issue #404 accepted，PR #405 合入。",
+      "node_id": "e-a86d17d0e9b741d130c46772",
+      "upload_issue": 404,
+      "merge_pr": 405,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-timetable",
+      "title": "Timetable efficiency context 预测会话暂停",
+      "source_url": "https://arxiv.org/abs/2612.49771",
+      "event_date": "2026-12-31",
+      "event_key": "timetable-efficiency-context-arxiv-2612-49771-20261231",
+      "disposition": "published",
+      "reason": "晚报条目，Issue #410 accepted，PR #411 合入。",
+      "node_id": "e-a3469812b82d9157b7fefb9e",
+      "upload_issue": 410,
+      "merge_pr": 411,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-vllmtree",
+      "title": "vLLM 树状投机解码钩子",
+      "source_url": "https://github.com/vllm-project/vllm/commit/d31d8c2f648a02a90bc8da8be385dc414a5713d4",
+      "event_date": "2027-01-01",
+      "event_key": "vllm-tree-speculative-decoding-hooks-20270101",
+      "disposition": "published",
+      "reason": "晚报条目，Issue #404 accepted，PR #405 合入。",
+      "node_id": "e-54b4e3a22fb130cb10393376",
+      "upload_issue": 404,
+      "merge_pr": 405,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-zainar",
+      "title": "ZaiNar Series A2 1.9亿美元",
+      "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+      "event_date": "2026-12-10",
+      "event_key": "zainar-series-a2-190m-20261210",
+      "disposition": "published",
+      "reason": "Issue #404 accepted，PR #405 合入。",
+      "node_id": "e-1372474ed70dde01550ec365",
+      "upload_issue": 404,
+      "merge_pr": 405,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-camus",
+      "title": "Camus/PPL FlexConnect",
+      "source_url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+      "event_date": "2026-12-15",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-34317325746f602708d10d78。",
+      "node_id": "e-34317325746f602708d10d78",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-ericsson60k",
+      "title": "Ericsson AI RAN 60000 站点",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-a4de66cea520476845100b4b。",
+      "node_id": "e-a4de66cea520476845100b4b",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-pqtestbed",
+      "title": "PQC readiness testbed arXiv:2612.35590",
+      "source_url": "https://arxiv.org/abs/2612.35590",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-5ccd64236276a6b86dfb6baf。",
+      "node_id": "e-5ccd64236276a6b86dfb6baf",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-wiscientist",
+      "title": "WiScientist arXiv:2612.23943",
+      "source_url": "https://arxiv.org/abs/2612.23943",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-f591b623e05518973ff86495。",
+      "node_id": "e-f591b623e05518973ff86495",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-metaoptics",
+      "title": "MetaOptics 金属透镜 CPO 订单",
+      "source_url": "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-1b8ea66d21f27412401f023c。",
+      "node_id": "e-1b8ea66d21f27412401f023c",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-marvell",
+      "title": "Marvell UALink 交换退出",
+      "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/0001104659-26-133817.pdf",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-1c1705d32c94bf85bdbec373。",
+      "node_id": "e-1c1705d32c94bf85bdbec373",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-srs",
+      "title": "SRS AoA/ToF arXiv:2612.36860",
+      "source_url": "https://arxiv.org/abs/2612.36860",
+      "event_date": "",
+      "event_key": "",
+      "disposition": "duplicate",
+      "reason": "已在树 e-3b766ca0beec4ed8ae84bbac。",
+      "node_id": "e-3b766ca0beec4ed8ae84bbac",
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-broadcom",
+      "title": "Broadcom Tomahawk 6 Davisson CPO 量产宣称",
+      "source_url": "https://www.broadcom.com/",
+      "event_date": "2026-12-01",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "仅二手报道，Broadcom 官方索引无 12 月量产出货稿。",
+      "node_id": null,
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": "2027-01-08 复查 Broadcom 官方发布"
+    },
+    {
+      "id": "c-tta",
+      "title": "TTA Open RAN 测试床（韩国）",
+      "source_url": "https://www.newsworks.co.kr/",
+      "event_date": "2027-01-01",
+      "event_key": "",
+      "disposition": "held",
+      "reason": "晚报条目，仅媒体源，无 TTA 一手源。",
+      "node_id": null,
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": "2027-01-08 查 TTA 官方"
+    },
+    {
+      "id": "c-deepseek",
+      "title": "DeepSeek expert pruning arXiv:2612.51082",
+      "source_url": "https://arxiv.org/abs/2612.51082",
+      "event_date": "2026-12-31",
+      "event_key": "",
+      "disposition": "rejected",
+      "reason": "晚报条目，模型结构，不入树。",
+      "node_id": null,
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-worldrw",
+      "title": "WorldRW arXiv:2612.51197",
+      "source_url": "https://arxiv.org/abs/2612.51197",
+      "event_date": "2026-12-31",
+      "event_key": "",
+      "disposition": "rejected",
+      "reason": "晚报条目，世界模型，不入树。",
+      "node_id": null,
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-sapience",
+      "title": "Sapience arXiv:2612.51130",
+      "source_url": "https://arxiv.org/abs/2612.51130",
+      "event_date": "2026-12-31",
+      "event_key": "",
+      "disposition": "rejected",
+      "reason": "晚报条目，智能体记忆，不入树。",
+      "node_id": null,
+      "upload_issue": null,
+      "merge_pr": null,
+      "gap_issue": null,
+      "next_check": ""
+    }
+  ],
+  "indicator_checks": [
+    {
+      "indicator": "accelerator-shipments",
+      "outcome": "无新数值",
+      "opened_urls": [
+        "https://investor.nvidia.com/"
+      ],
+      "candidate_ids": [],
+      "note": "NVIDIA IR 首页无出货/部署数量新披露。"
+    },
+    {
+      "indicator": "ai-cluster-accelerators",
+      "outcome": "无新数值",
+      "opened_urls": [
+        "https://engineering.fb.com/"
+      ],
+      "candidate_ids": [],
+      "note": "Meta 工程博客无新集群加速器数量披露。"
+    },
+    {
+      "indicator": "open-model-active-params",
+      "outcome": "无新数值",
+      "opened_urls": [
+        "https://huggingface.co/models"
+      ],
+      "candidate_ids": [],
+      "note": "仅二手线索，无范围内一手模型卡核实；模型证据不入树。"
+    }
+  ],
+  "expectation_checks": [
+    {
+      "item": "gap:baseline-2026-12-23:clues:0",
+      "outcome": "找到事实",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+      ],
+      "candidate_ids": [
+        "c-zainar"
+      ],
+      "note": "ZaiNar 1.9亿美元 Series A2 与运营商感知部署宣称，5G 信号感知进入融资与签约阶段。"
+    },
+    {
+      "item": "gap:baseline-2026-12-23:major_topics:1",
+      "outcome": "无新事实",
+      "opened_urls": [
+        "https://arxiv.org/abs/2612.23943"
+      ],
+      "candidate_ids": [],
+      "note": "WiScientist 已在树为实验室证据；Cisco CUACAR 无一手源确认。"
+    },
+    {
+      "item": "gap:baseline-2026-12-23:major_topics:2",
+      "outcome": "无新事实",
+      "opened_urls": [
+        "https://www.prnewswire.com/news-releases/metaoptics-partners-with-the-university-of-texas-at-austin-to-advance-glass-based-metalenses-for-co-packaged-optics-302975190.html"
+      ],
+      "candidate_ids": [],
+      "note": "MetaOptics CPO 订单已在树，按新规重复不计找到事实。"
+    }
+  ],
+  "limitations": "晚报 6 条：入库 2（Timetable/vLLM 树状投机）、held 1（TTA 仅媒体源）、不入 3（DeepSeek/WorldRW/Sapience 模型与智能体）。检索 14 次查询、打开 13 页；historical 取 security 30 日窗口。source-crawl 最新候选未读。实体 +8（PR #416/#418），关系 +3（PR #420）。 held 另有 PLANET PQC 网关与 Cisco CUACAR（无一手源，next_check 2027-01-08）。"
+}
