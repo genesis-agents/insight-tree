@@ -1,0 +1,46 @@
+name: Growth health check
+# Read-only watchdog. Reports a stalled growth dimension as one alert issue the same
+# day; never triggers an Agent, never writes research data, never takes the write lease.
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '40 */6 * * *'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: growth-health
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Evaluate every growth dimension
+        id: health
+        run: |
+          git fetch -q origin control/insight-scheduler
+          git show origin/control/insight-scheduler:scheduler-state.json > "$RUNNER_TEMP/scheduler.json"
+          python3 scripts/pipeline/growth_health.py --scheduler "$RUNNER_TEMP/scheduler.json" --out "$RUNNER_TEMP/health.md" | tee "$RUNNER_TEMP/health.log"
+          echo "stalled=$(grep -oP '^STALLED=\K\d+' "$RUNNER_TEMP/health.log")" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the single alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STALLED: ${{ steps.health.outputs.stalled }}
+        run: |
+          gh label create growth-health --color B60205 --description "自动生长健康巡检" 2>/dev/null || true
+          open=$(gh issue list --label growth-health --state open --json number -q '.[0].number')
+          if [ "$STALLED" != "0" ]; then
+            if [ -n "$open" ]; then
+              gh issue edit "$open" --body-file "$RUNNER_TEMP/health.md"
+            else
+              gh issue create --title "[生长巡检] 有维度停滞" --label growth-health --body-file "$RUNNER_TEMP/health.md"
+            fi
+          elif [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$RUNNER_TEMP/health.md"
+            gh issue close "$open" --reason completed
+          fi
