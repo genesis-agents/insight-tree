@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "agent": "claude-live-verify",
+  "cadence": "audit",
+  "date": "2027-01-02",
+  "scan_base_sha": "1aede262d76135cb12ac20179d8c0d1dd89776d3",
+  "base_sha": "b9a5f53e6725dfdee4dd682e538a677007e81fbf",
+  "queries": [
+    {
+      "id": "q1",
+      "lane": "open",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "December 2026 press release fiber network deployment 800G wavelength operator announces",
+      "status": "completed",
+      "opened_urls": [
+        "https://finviz.com/news/421558/uniti-demonstrates-industrys-first-single-fiber-800g-service-simplifying-high-capacity-connectivity-for-customers"
+      ],
+      "candidate_ids": [
+        "c-uniti"
+      ],
+      "notes": "结果多为旧事件；Uniti 11 月 800GE 试验不在库中，二手转载仅作线索，回原文核实。"
+    },
+    {
+      "id": "q2",
+      "lane": "industry",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "globenewswire Uniti industry's first single-fiber 800G service Nokia Chicago Lexington（限 globenewswire.com、uniti.com）",
+      "status": "completed",
+      "opened_urls": [
+        "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service"
+      ],
+      "candidate_ids": [
+        "c-uniti"
+      ],
+      "notes": "定位并打开 Uniti 投资者关系页原文（HTTP 200），逐字核对。"
+    },
+    {
+      "id": "q3",
+      "lane": "open",
+      "group": "optical-wan",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "December 2026 announces 1.6T coherent optics trial operator press release",
+      "status": "completed",
+      "opened_urls": [],
+      "candidate_ids": [],
+      "notes": "结果均为 2025 年至 2026 年 3 月的旧试验，未发现期内新事件，未打开。"
+    },
+    {
+      "id": "q4",
+      "lane": "industry",
+      "group": "network",
+      "window_days": 90,
+      "from": "2026-10-04",
+      "to": "2027-01-02",
+      "query": "Lumen Technologies announces network AI fiber（限 lumen.com 域）",
+      "status": "completed",
+      "opened_urls": [
+        "https://ir.lumen.com/news/news-details/2026/Lumen-is-Redefining-Networking-for-the-AI-and-Quantum-Eras/default.aspx"
+      ],
+      "candidate_ids": [
+        "c-lumen"
+      ],
+      "notes": "Lumen 2026-10-29 三项举措，其中 Emerald AI 能源感知迁移不在库中；打开投资者关系页原文核实。"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c-uniti",
+      "title": "Uniti Wholesale 与 Nokia 单光纤对 800GE 业务试验",
+      "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+      "event_date": "2026-11-12",
+      "event_key": "uniti-nokia-800ge-single-fiber-pair-trial-20261112",
+      "disposition": "published",
+      "reason": "原文核实后 Issue #388 上传，PR #389 由服务端合并（服务端收尾首次真实运行）。",
+      "node_id": "e-c5544fb13dfde68c3669e9fb",
+      "upload_issue": 388,
+      "merge_pr": 389,
+      "gap_issue": null,
+      "next_check": ""
+    },
+    {
+      "id": "c-lumen",
+      "title": "Lumen 与 Emerald AI 能源感知跨站点迁移 AI 负载试点",
+      "source_url": "https://ir.lumen.com/news/news-details/2026/Lumen-is-Redefining-Networking-for-the-AI-and-Quantum-Eras/default.aspx",
+      "event_date": "2026-10-29",
+      "event_key": "lumen-emerald-ai-energy-aware-routing-pqc-sase-20261029",
+      "disposition": "published",
+      "reason": "原文核实后 Issue #391 上传，PR #392 由服务端合并并释放写锁。",
+      "node_id": "e-d90f5911df21972f6d227c6d",
+      "upload_issue": 391,
+      "merge_pr": 392,
+      "gap_issue": null,
+      "next_check": ""
+    }
+  ],
+  "limitations": "本审计记录 2027-01-02 服务端收尾验证期间的真实检索：4 次查询、打开 3 页（1 页为二手转载线索），入库 2 条。只覆盖 optical-wan 与 network 组的开放与产业路径，未做市场、科研与历史回溯路径，不代表当日完整发现覆盖。"
+}
