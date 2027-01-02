@@ -8,6 +8,10 @@ gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" > "$work/issue.json"
 if ! jq -e '.state == "open" and (.title|startswith("[Agent Upload]")) and any(.labels[]; .name=="agent-upload") and (has("pull_request")|not)' "$work/issue.json" >/dev/null; then
   echo 'Not an authorized open intake issue'; exit 0
 fi
+if jq -e '.title|startswith("[Agent Upload] publish ")' "$work/issue.json" >/dev/null; then
+  bash scripts/pipeline/publish-workflow.sh
+  exit $?
+fi
 if jq -e '.title|startswith("[Agent Upload] entity-review ")' "$work/issue.json" >/dev/null; then
   bash scripts/pipeline/entity-workflow.sh
   exit $?
