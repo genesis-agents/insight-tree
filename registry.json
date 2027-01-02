@@ -3,7 +3,7 @@
   "root": "root",
   "quality": {
     "hard_duplicate_issues": 0,
-    "canonical_entity_count": 327,
+    "canonical_entity_count": 328,
     "nodes_with_unresolved_entity_aliases": 0
   },
   "entities": [
@@ -5026,6 +5026,23 @@
           "node_id": "e-1372474ed70dde01550ec365",
           "mention": "ZaiNar",
           "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+        }
+      ]
+    },
+    {
+      "id": "tech-04cc017bb40fcfc2",
+      "name": "Open Radio Access Network",
+      "type": "technology",
+      "aliases": [
+        "Open Radio Access Network",
+        "Open RAN",
+        "开放式无线接入网"
+      ],
+      "evidence": [
+        {
+          "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+          "mention": "Open RAN",
+          "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
         }
       ]
     }
@@ -15919,6 +15936,14 @@
           "type": "organization",
           "matched_aliases": [
             "AT&T"
+          ]
+        },
+        {
+          "id": "tech-04cc017bb40fcfc2",
+          "name": "Open Radio Access Network",
+          "type": "technology",
+          "matched_aliases": [
+            "Open RAN"
           ]
         },
         {
@@ -37682,7 +37707,7 @@
         "legacy_unreviewed": 23,
         "pending": 75,
         "closed": 102,
-        "entity_candidates": 56,
+        "entity_candidates": 55,
         "relation_candidates": 61,
         "trend_candidates": 4
       },
@@ -39192,22 +39217,7 @@
         {
           "id": "e-7ee1c3deb7b09ffbf16028bf",
           "state": "pending",
-          "entities": [
-            {
-              "key": "openran",
-              "mention": "Open RAN",
-              "verification": "原文以 Open RAN 指开放接口、多供应商的无线接入网架构，70% 流量目标即以此计。",
-              "candidate": {
-                "name": "Open Radio Access Network",
-                "type": "technology",
-                "aliases": [
-                  "Open RAN"
-                ],
-                "distinct_from": {}
-              },
-              "state": "entity_review"
-            }
-          ],
+          "entities": [],
           "relations": [
             {
               "subject": "att",
@@ -39223,9 +39233,9 @@
                 "source_locator": "At-a-glance 与 What's new 节",
                 "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
               },
-              "state": "entity_pending",
+              "state": "ready",
               "subject_id": "org-f745a15153c4dacf",
-              "object_id": null
+              "object_id": "tech-04cc017bb40fcfc2"
             }
           ],
           "trend_candidates": [],
