@@ -301,19 +301,9 @@ def changed_paths(changes):
             'Synthesis PR must add exactly one report or stage addendum and nothing else')
     return added[0]
 
-SNAPSHOT_MAX_AGE_DAYS=3
-
 def snapshot_base(declared,live):
-    """A report is a snapshot of main at its declared base_sha. Other lanes (evidence,
-    discovery) keep merging while it is written, so the declared base is accepted when it
-    is on main, recent, and no synthesis file changed since; otherwise the exact live main
-    is required as before."""
-    if not isinstance(declared,str) or declared==live:return live
-    if subprocess.run(['git','merge-base','--is-ancestor',declared,live],cwd=ROOT,capture_output=True).returncode!=0:return live
-    if git('diff','--name-only','--no-renames',declared,live,'--','synthesis'):return live
-    from datetime import datetime,timezone
-    age=datetime.now(timezone.utc)-datetime.fromisoformat(git('show','-s','--format=%cI',declared))
-    return declared if age.days<SNAPSHOT_MAX_AGE_DAYS else live
+    from derived import snapshot_base as snap
+    return snap(declared,live,('synthesis',))
 
 def main():
     live=git('rev-parse','refs/remotes/origin/main')

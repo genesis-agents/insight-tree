@@ -100,6 +100,10 @@ def main():
     if not added:return
     require(len(added)<=3 and all(st=='A' and p in added or st=='M' and p in ('registry.json','TREE.md','tree.html') for st,p in changes),'trend work must be pure additive, at most three review/candidate files')
     require(len({p.split('/')[1] for p in added})==1,'separate candidate, review and disposition PR')
+    # Snapshot rule (derived.snapshot_base): other lanes may merge while this is written.
+    from derived import snapshot_base
+    declared=json.loads((root/added[0]).read_text(encoding='utf-8')).get('base_sha')
+    base=snapshot_base(declared,base,('trends',))
     reg=registry_at(base);by={n['id']:n for n in reg['nodes']}
     if added[0].startswith('trends/bindings/'):
         # Proposition bindings answer the exact pending queue of the latest main, nothing else.

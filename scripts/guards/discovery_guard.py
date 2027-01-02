@@ -291,7 +291,9 @@ def append_guard():
     require(str(path.parent)=="discovery/runs" and FILE.fullmatch(path.name),"invalid run path")
     require(git("merge-base",base,"HEAD")==base,"discovery branch must derive from latest main")
     run=load(ROOT/path)
-    require(run["base_sha"]==base,"audit base must equal current main")
+    # Snapshot rule (derived.snapshot_base): other lanes may merge while the audit is written.
+    from derived import snapshot_base
+    require(run["base_sha"]==snapshot_base(run["base_sha"],base,("discovery",)),"audit base must be current main or a recent snapshot with no discovery change since")
     require(path.name.startswith(run["date"]+"-"),"filename date mismatch")
     validate(run,load(ROOT/"discovery"/"radar.json"),load(ROOT/"registry.json"),ROOT)
 
