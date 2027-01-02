@@ -2,9 +2,90 @@
   "version": 1,
   "halted": false,
   "halt_reason": null,
-  "lease": null,
+  "lease": {
+    "owner": "gh-53224853267-1",
+    "slot": "16:00",
+    "started_at": "2027-01-02T00:45:17.899123Z",
+    "selected": [
+      "panmnesia.com",
+      "ofcconference.org",
+      "checkpoint.com",
+      "nvidia.com",
+      "tenstorrent.com",
+      "oiforum.com",
+      "cisa.gov",
+      "opencompute.org",
+      "terraflowenergy.com",
+      "ookla.com",
+      "cisecurity.org",
+      "optica.org",
+      "thegreengrid.org",
+      "openlightphotonics.com",
+      "crowdstrike.com",
+      "princeton.edu",
+      "tierpoint.com",
+      "opennetworking.org",
+      "cyber.gc.ca",
+      "sec.gov",
+      "together.ai",
+      "openvswitch.org",
+      "hiddenlayer.com",
+      "sigcomm.org",
+      "top500.org",
+      "openzrplus.org",
+      "mitre.org",
+      "sigops.org",
+      "trane.com",
+      "p4.org",
+      "ncsc.gov.uk",
+      "stanford.edu",
+      "trendforce.com",
+      "packetfabric.com",
+      "ndss-symposium.org",
+      "acm.org",
+      "triton-lang.org",
+      "patents.google.com",
+      "openssf.org",
+      "arxiv.org",
+      "uptimeinstitute.com",
+      "poet-technologies.com",
+      "owasp.org",
+      "asplos-conference.org",
+      "vertiv.com",
+      "polyu.edu.hk",
+      "rapid7.com",
+      "asteralabs.com",
+      "vistracorp.com",
+      "prysmian.com",
+      "sei.cmu.edu",
+      "aws.amazon.com",
+      "vllm.ai",
+      "qualcomm.com",
+      "sentinelone.com",
+      "berkeley.edu",
+      "vultr.com",
+      "ranovus.com",
+      "snyk.io",
+      "broadcom.com",
+      "abb.com",
+      "rogers.com",
+      "tenable.com",
+      "bt.com",
+      "aligneddc.com",
+      "rohde-schwarz.com",
+      "trailofbits.com",
+      "cornell.edu",
+      "amd.com",
+      "samsung.com",
+      "varonis.com",
+      "darpa.mil"
+    ],
+    "requests": 0,
+    "cap": 171,
+    "cursor": "panmnesia.com"
+  },
   "day": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "targets": [
       "3gpp.org",
       "abb.com",
@@ -50,9 +131,12 @@
       "caterpillar.com",
       "celestica.com",
       "cerebras.ai",
+      "checkpoint.com",
       "chipsandcheese.com",
       "ciena.com",
+      "cisa.gov",
       "cisco.com",
+      "cisecurity.org",
       "cloud.google.com",
       "cloudflare.com",
       "cogentco.com",
@@ -66,9 +150,11 @@
       "cornell.edu",
       "corning.com",
       "credosemi.com",
+      "crowdstrike.com",
       "crowncastle.com",
       "crusoe.ai",
       "cummins.com",
+      "cyber.gc.ca",
       "cyrusone.com",
       "d-matrix.ai",
       "darpa.mil",
@@ -115,6 +201,7 @@
       "gtt.net",
       "hai.stanford.edu",
       "hamamatsu.com",
+      "hiddenlayer.com",
       "hitachienergy.com",
       "hotchips.org",
       "hotwirecommunications.com",
@@ -163,9 +250,12 @@
       "microsoft.com",
       "mistral.ai",
       "mit.edu",
+      "mitre.org",
       "mitsubishielectric.com",
       "mks.com",
       "mlcommons.org",
+      "ncsc.gov.uk",
+      "ndss-symposium.org",
       "nebius.com",
       "nec.com",
       "nist.gov",
@@ -187,19 +277,23 @@
       "openlightphotonics.com",
       "opennetworking.org",
       "openrouter.ai",
+      "openssf.org",
       "openvswitch.org",
       "openxla.org",
       "openzrplus.org",
       "optica.org",
       "oracle.com",
       "ornl.gov",
+      "owasp.org",
       "p4.org",
       "packetfabric.com",
       "paloaltonetworks.com",
+      "panmnesia.com",
       "patents.google.com",
       "pjm.com",
       "pnnl.gov",
       "poet-technologies.com",
+      "polyu.edu.hk",
       "princeton.edu",
       "proofpoint.com",
       "prysmian.com",
@@ -207,6 +301,7 @@
       "qualcomm.com",
       "rambus.com",
       "ranovus.com",
+      "rapid7.com",
       "ray.io",
       "reflection.ai",
       "riscv.org",
@@ -219,8 +314,10 @@
       "scaleway.com",
       "schneider-electric.com",
       "sec.gov",
+      "sei.cmu.edu",
       "semianalysis.com",
       "semtech.com",
+      "sentinelone.com",
       "servethehome.com",
       "siemens.com",
       "sigcomm.org",
@@ -228,6 +325,7 @@
       "sivers-semiconductors.com",
       "slac.stanford.edu",
       "snia.org",
+      "snyk.io",
       "sonicfoundation.dev",
       "spirent.com",
       "srsran.com",
@@ -241,6 +339,7 @@
       "t3broadband.com",
       "telegeography.com",
       "telus.com",
+      "tenable.com",
       "tenstorrent.com",
       "terraflowenergy.com",
       "thegreengrid.org",
@@ -249,6 +348,7 @@
       "together.ai",
       "top500.org",
       "towersemi.com",
+      "trailofbits.com",
       "trane.com",
       "trendforce.com",
       "triton-lang.org",
@@ -263,6 +363,7 @@
       "uspto.gov",
       "utoronto.ca",
       "uwaterloo.ca",
+      "varonis.com",
       "verizon.com",
       "vertiv.com",
       "viavisolutions.com",
@@ -270,739 +371,15 @@
       "vllm.ai",
       "vultr.com",
       "windstreamwholesale.com",
-      "zayo.com"
+      "wiz.io",
+      "zayo.com",
+      "zscaler.com"
     ],
-    "attempts": {
-      "gevernova.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "fujikura.co.jp": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "airia.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "ubc.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "groq.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "furukawa.co.jp": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "akamai.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ucsd.edu": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hitachienergy.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "google.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "arcticwolf.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "ulaval.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "huggingface.co": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "govinfo.gov": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "aviatrix.ai": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "uottawa.ca": {
-        "status": "partial",
-        "reason": "content redirect pending next daily check",
-        "requests": 3
-      },
-      "ibm.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "gsma.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 1
-      },
-      "cloudflare.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "usenix.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "iea.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 2
-      },
-      "gtt.net": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "deepmind.google": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "feed"
-      },
-      "uspto.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 3,
-        "route": "page"
-      },
-      "lambda.ai": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "hamamatsu.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "f5.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "utoronto.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "lbl.gov": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "hotwirecommunications.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "fortinet.com": {
-        "status": "blocked",
-        "reason": "robots disallow",
-        "requests": 2
-      },
-      "uwaterloo.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "linaro.org": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "feed"
-      },
-      "hpe.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "nist.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "acm.org": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 3
-      },
-      "lmcache.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "huawei.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nsa.gov": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "arxiv.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "meta.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "ieee.org": {
-        "status": "blocked",
-        "reason": "robots HTTP 202",
-        "requests": 2
-      },
-      "paloaltonetworks.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "asplos-conference.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "micron.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "ietf.org": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "proofpoint.com": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "asteralabs.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "mistral.ai": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "feed"
-      },
-      "imec-int.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "aws.amazon.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "mitsubishielectric.com": {
-        "status": "partial",
-        "reason": "content redirect pending next daily check",
-        "requests": 3
-      },
-      "infinibandta.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "berkeley.edu": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "mlcommons.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "feed"
-      },
-      "innolight.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "broadcom.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nebius.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "investors.ao-inc.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 2
-      },
-      "bt.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nrel.gov": {
-        "status": "partial",
-        "reason": "gaierror",
-        "requests": 1
-      },
-      "ised-isde.canada.ca": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "cornell.edu": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "nrg.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "juniper.net": {
-        "status": "blocked",
-        "reason": "robots disallow",
-        "requests": 2
-      },
-      "darpa.mil": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "openai.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "keysight.com": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "digitalrealty.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "openrouter.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "lightcounting.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "ecoc2026.org": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "openxla.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "lightelligence.ai": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "equinix.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "oracle.com": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 3
-      },
-      "lightmatter.co": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "gatech.edu": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "ornl.gov": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "lightmatter.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "github.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "pjm.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 3,
-        "route": "page"
-      },
-      "lightpathfiber.com": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "hai.stanford.edu": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "pnnl.gov": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 3,
-        "route": "page"
-      },
-      "linuxfoundation.org": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hotchips.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "pytorch.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "lumen.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "hpca-conf.org": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 1
-      },
-      "rambus.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "lumentum.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "illinois.edu": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      },
-      "ray.io": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "lunainc.com": {
-        "status": "unchanged",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "inrs.ca": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "feed"
-      },
-      "reflection.ai": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "lynk.world": {
-        "status": "partial",
-        "reason": "content redirect pending next daily check",
-        "requests": 2
-      },
-      "intel.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "riscv.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "macom.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "isscc.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "sambanova.ai": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "marvell.com": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "llm-d.ai": {
-        "status": "unchanged",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "sandia.gov": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "mediatek.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "mcgill.ca": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "scaleway.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 403",
-        "requests": 2
-      },
-      "megaport.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "feed"
-      },
-      "microarch.org": {
-        "status": "unchanged",
-        "reason": "conditional response",
-        "requests": 2,
-        "route": "page"
-      },
-      "schneider-electric.com": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "mks.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "microsoft.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "semianalysis.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nec.com": {
-        "status": "blocked",
-        "reason": "robots HTTP 301",
-        "requests": 2
-      },
-      "mit.edu": {
-        "status": "partial",
-        "reason": "robots redirect pending",
-        "requests": 1
-      },
-      "siemens.com": {
-        "status": "partial",
-        "reason": "content redirect pending next daily check",
-        "requests": 3
-      },
-      "nokia.com": {
-        "status": "accessed",
-        "reason": "metadata sample; truncated",
-        "requests": 2,
-        "route": "page"
-      },
-      "northeastern.edu": {
-        "status": "partial",
-        "reason": "crawl delay exceeds slot policy",
-        "requests": 2
-      },
-      "slac.stanford.edu": {
-        "status": "partial",
-        "reason": "content redirect pending next daily check",
-        "requests": 2
-      },
-      "ntia.gov": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nrc.canada.ca": {
-        "status": "blocked",
-        "reason": "content HTTP 403",
-        "requests": 2
-      },
-      "switch.com": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 3,
-        "route": "page"
-      },
-      "o-ran.org": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "nsf.gov": {
-        "status": "accessed",
-        "reason": "metadata sample",
-        "requests": 2,
-        "route": "page"
-      },
-      "synopsys.com": {
-        "status": "partial",
-        "reason": "URLError",
-        "requests": 1
-      }
-    },
+    "attempts": {},
     "slots": [
-      "13:00",
       "16:00"
     ],
-    "reserved": 342,
+    "reserved": 171,
     "lane_by_domain": {
       "3gpp.org": "communication",
       "abb.com": "ai-infrastructure",
@@ -1048,9 +425,12 @@
       "caterpillar.com": "ai-infrastructure",
       "celestica.com": "communication",
       "cerebras.ai": "ai-infrastructure",
+      "checkpoint.com": "security",
       "chipsandcheese.com": "ai-infrastructure",
       "ciena.com": "communication",
+      "cisa.gov": "security",
       "cisco.com": "communication",
+      "cisecurity.org": "security",
       "cloud.google.com": "ai-infrastructure",
       "cloudflare.com": "security",
       "cogentco.com": "communication",
@@ -1064,9 +444,11 @@
       "cornell.edu": "shared",
       "corning.com": "communication",
       "credosemi.com": "communication",
+      "crowdstrike.com": "security",
       "crowncastle.com": "communication",
       "crusoe.ai": "ai-infrastructure",
       "cummins.com": "ai-infrastructure",
+      "cyber.gc.ca": "security",
       "cyrusone.com": "communication",
       "d-matrix.ai": "ai-infrastructure",
       "darpa.mil": "shared",
@@ -1113,6 +495,7 @@
       "gtt.net": "communication",
       "hai.stanford.edu": "shared",
       "hamamatsu.com": "communication",
+      "hiddenlayer.com": "security",
       "hitachienergy.com": "ai-infrastructure",
       "hotchips.org": "shared",
       "hotwirecommunications.com": "communication",
@@ -1161,9 +544,12 @@
       "microsoft.com": "shared",
       "mistral.ai": "ai-infrastructure",
       "mit.edu": "shared",
+      "mitre.org": "security",
       "mitsubishielectric.com": "ai-infrastructure",
       "mks.com": "communication",
       "mlcommons.org": "ai-infrastructure",
+      "ncsc.gov.uk": "security",
+      "ndss-symposium.org": "security",
       "nebius.com": "ai-infrastructure",
       "nec.com": "communication",
       "nist.gov": "security",
@@ -1185,19 +571,23 @@
       "openlightphotonics.com": "communication",
       "opennetworking.org": "communication",
       "openrouter.ai": "ai-infrastructure",
+      "openssf.org": "security",
       "openvswitch.org": "communication",
       "openxla.org": "ai-infrastructure",
       "openzrplus.org": "communication",
       "optica.org": "shared",
       "oracle.com": "ai-infrastructure",
       "ornl.gov": "ai-infrastructure",
+      "owasp.org": "security",
       "p4.org": "communication",
       "packetfabric.com": "communication",
       "paloaltonetworks.com": "security",
+      "panmnesia.com": "ai-infrastructure",
       "patents.google.com": "communication",
       "pjm.com": "ai-infrastructure",
       "pnnl.gov": "ai-infrastructure",
       "poet-technologies.com": "communication",
+      "polyu.edu.hk": "communication",
       "princeton.edu": "shared",
       "proofpoint.com": "security",
       "prysmian.com": "communication",
@@ -1205,6 +595,7 @@
       "qualcomm.com": "communication",
       "rambus.com": "ai-infrastructure",
       "ranovus.com": "communication",
+      "rapid7.com": "security",
       "ray.io": "ai-infrastructure",
       "reflection.ai": "ai-infrastructure",
       "riscv.org": "ai-infrastructure",
@@ -1217,8 +608,10 @@
       "scaleway.com": "ai-infrastructure",
       "schneider-electric.com": "ai-infrastructure",
       "sec.gov": "shared",
+      "sei.cmu.edu": "security",
       "semianalysis.com": "ai-infrastructure",
       "semtech.com": "communication",
+      "sentinelone.com": "security",
       "servethehome.com": "communication",
       "siemens.com": "ai-infrastructure",
       "sigcomm.org": "shared",
@@ -1226,6 +619,7 @@
       "sivers-semiconductors.com": "communication",
       "slac.stanford.edu": "ai-infrastructure",
       "snia.org": "communication",
+      "snyk.io": "security",
       "sonicfoundation.dev": "communication",
       "spirent.com": "communication",
       "srsran.com": "communication",
@@ -1239,6 +633,7 @@
       "t3broadband.com": "communication",
       "telegeography.com": "communication",
       "telus.com": "communication",
+      "tenable.com": "security",
       "tenstorrent.com": "ai-infrastructure",
       "terraflowenergy.com": "ai-infrastructure",
       "thegreengrid.org": "ai-infrastructure",
@@ -1247,6 +642,7 @@
       "together.ai": "ai-infrastructure",
       "top500.org": "ai-infrastructure",
       "towersemi.com": "communication",
+      "trailofbits.com": "security",
       "trane.com": "ai-infrastructure",
       "trendforce.com": "ai-infrastructure",
       "triton-lang.org": "ai-infrastructure",
@@ -1261,6 +657,7 @@
       "uspto.gov": "shared",
       "utoronto.ca": "shared",
       "uwaterloo.ca": "shared",
+      "varonis.com": "security",
       "verizon.com": "communication",
       "vertiv.com": "ai-infrastructure",
       "viavisolutions.com": "communication",
@@ -1268,7 +665,9 @@
       "vllm.ai": "ai-infrastructure",
       "vultr.com": "ai-infrastructure",
       "windstreamwholesale.com": "communication",
-      "zayo.com": "communication"
+      "wiz.io": "security",
+      "zayo.com": "communication",
+      "zscaler.com": "security"
     }
   },
   "sources": {
@@ -11869,5 +11268,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T00:23:56.101570Z"
+  "updated_at": "2027-01-02T00:45:17.899153Z"
 }
