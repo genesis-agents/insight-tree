@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-finish",
+    "branch": "maint/server-finish-intake",
+    "base_sha": "1aede262d76135cb12ac20179d8c0d1dd89776d3",
+    "acquired_at": "2027-01-02T00:38:19.817163+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-health",
     "branch": "maint/growth-health",
