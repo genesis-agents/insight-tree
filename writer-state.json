@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-trend-binding-0102",
+    "branch": "trends/bindings-2027-01-02-dci-cpo",
+    "base_sha": "c2667c5e11d8e34b5731b31d62b3f32a89560f93",
+    "acquired_at": "2027-01-02T00:10:17.182969+00:00"
+  },
   "last_release": {
     "owner": "star-digest-morning-2027-01-01-resume",
     "branch": "source-admission/2027-01-01-morning",
