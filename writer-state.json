@@ -1,16 +1,11 @@
 {
   "version": 1,
-  "lease": {
+  "lease": null,
+  "last_release": {
     "owner": "claude-maint-cooldown",
     "branch": "maint/collector-domain-cooldown",
-    "base_sha": "11b556a90191d76f81dc9387dea0970a2ee19b09",
-    "acquired_at": "2027-01-02T01:45:45.911352+00:00"
-  },
-  "last_release": {
-    "owner": "claude-maint-parallel",
-    "branch": "maint/parallel-intake",
     "merged": true,
-    "merge_commit": "11b556a90191d76f81dc9387dea0970a2ee19b09",
-    "closed_at": "2027-01-02T01:41:40Z"
+    "merge_commit": "178e0e5f10751467c61c485f200c50b819016958",
+    "closed_at": "2027-01-02T01:47:15Z"
   }
 }
