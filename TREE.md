@@ -49,6 +49,7 @@
         - [Vistra、Diamondback 与 Helix 组桥接电网合资：486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年](nodes/e-ac93d383b606cb804ac35eae.md) · 已核实
       - [电网感知 AI 负载编排与算电协同](nodes/ai-grid-workload-orchestration.md) · 结构
         - [Camus 与 PPL 扩大 FlexConnect 灵活并网合作：以电网状态运行限额换数据中心更快接入](nodes/e-34317325746f602708d10d78.md) · 已核实
+        - [Lumen 与 Emerald AI 探索按电力可用性跨站点迁移 AI 推理负载的试点，并计划 2027 年 1 月为 SASE 全面提供后量子密码](nodes/e-d90f5911df21972f6d227c6d.md) · 已核实
         - [NRG 与未具名超大规模云厂商签约约 1 GW 数据中心负荷，Donie 共址新建 1.2 GW 燃气机组](nodes/e-235db6fabbc7e4b729e00de7.md) · 已核实
         - [PJM 2029/2030 容量拍卖缺口扩至 16,313 MW：数据中心负荷增速为首要驱动，拟对未带自有电源的大负荷实行非 firm 供电](nodes/e-cb4d733a437856bacd360b5f.md) · 已核实
       - [ERCOT 公布数据中心影响报告与 Batch Zero 核查：252 个大负荷中 234 个（155,555 MW）合格，2026 年 8 月起暂停 75 MW 以上数据中心通电](nodes/e-44a3a7587444562d448ac4a7.md) · 已核实
