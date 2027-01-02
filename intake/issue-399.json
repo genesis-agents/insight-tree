@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "issue": 399,
+  "base_sha": "4d943c6c0fbd167490e7fc9c35971c6cbd0ff949",
+  "agent": "claude-lane-verify",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "candidate_id": "e-8e929fb0823619ca1bee0030",
+      "event_key": "wow-ribbon-apollo-9608-first-800g-augusta-charleston-20261217",
+      "identity_matches": [],
+      "semantic_candidates": [],
+      "resolved_entities": [],
+      "unresolved_entities": [],
+      "ontology_review": {
+        "entities": 2,
+        "new_entity_candidates": 2,
+        "relations": 0,
+        "trend_candidates": 0
+      },
+      "decision": "accepted_candidate",
+      "reason": "quality intake passed; subject to protected PR and latest-main check"
+    }
+  ]
+}
