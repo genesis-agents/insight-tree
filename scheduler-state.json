@@ -2,7 +2,38 @@
   "version": 1,
   "as_of": "2026-12-24",
   "mode": "backfill",
-  "lease": null,
+  "lease": {
+    "slot": "2027-01-01T19:25",
+    "owner": "cycle-structure-4f33dd8deb5e",
+    "role": "structure",
+    "started_at": "2027-01-02T00:26:02.087114Z",
+    "deadline": "2027-01-02T00:36:02.087114Z",
+    "requests": null,
+    "phase": "admitted",
+    "cursor": "ontology:relation-ready:e-5de8a6bf156e00477e08eb74:product-d15f2763e4640e7a:uses:tech-786b8dee6cdbe805:r-02c7c2ab6763c176c4634f1a:base-f340d4e72eb14f1416595613820dc11fe910bfeb:source-checked-2026-12-30:blocked-full-rebuild;discovery:OIF-1600ZRplus-2026-10-13-held:agendaPDF-current-work;collector:celestica-DS6010-2026-07-23:held-AMD-schema+ARL;structure:2026-W53:topology-aware-resource-scheduling:held-dates-parent;synthesis:week-2026-12-27-main:49refs-ok:6late:audit-pending;market:UALink-memory-2026-12",
+    "layer_plan": {
+      "role": "structure",
+      "subject": "node|sec-pqc",
+      "theme": "security",
+      "base_sha": "0b46de415b593e8116729dd6526238332597bb26",
+      "evidence_ids": [
+        "e-1173d7fe8c68146d7c3ddcad",
+        "e-1516d443c91f71bd523216dc",
+        "e-1dfa569964c0647af3779200",
+        "e-2dd96597548fa88142766054",
+        "e-5ccd64236276a6b86dfb6baf",
+        "e-5de8a6bf156e00477e08eb74",
+        "e-6fde99dd770f789ebfe185e1",
+        "e-8404fc9e9c942bd9d79bc14d",
+        "e-8b343e94deb09ffab4bc23eb",
+        "e-abe21b8ee24a3908ce7a5e67",
+        "e-bc0c70d58eaaf4d898fe71c9",
+        "e-cba27177366aa86fae2a0368"
+      ],
+      "fingerprint": "38bb3de80cffcc426816eada42f60e4e7347cc30c0cd2d06c9d858de03cbc934",
+      "key": "structure:node|sec-pqc"
+    }
+  },
   "days": {
     "2026-12-24": {
       "reserved": 80,
@@ -138,8 +169,10 @@
       ]
     },
     "2027-01-01": {
-      "reserved": 40,
-      "slots": [],
+      "reserved": 60,
+      "slots": [
+        "2027-01-01T19:25"
+      ],
       "maintenance_reservations": [
         {
           "kind": "operator-cleanup",
@@ -154,7 +187,7 @@
   "consecutive_429": 0,
   "halted": false,
   "halt_reason": null,
-  "updated_at": "2027-01-02T00:25:29.120940+00:00",
+  "updated_at": "2027-01-02T00:26:02.087114Z",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -1002,9 +1035,10 @@
   },
   "trial": {
     "kind": "manual",
-    "status": "armed",
+    "status": "in_progress",
     "allowed_slot": "2027-01-01T19:25",
     "auto_retry": false,
-    "authorization": "manual-cycle-structure-b8f3bfaedb3f"
+    "authorization": "manual-cycle-structure-b8f3bfaedb3f",
+    "owner": "cycle-structure-4f33dd8deb5e"
   }
 }
