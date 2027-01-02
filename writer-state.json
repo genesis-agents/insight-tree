@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "actions-53225223406-1",
+    "branch": "intake/issue-391-53225223406-1",
+    "base_sha": "521ff242bf7042345ee9ebd5934501141d8270c4",
+    "acquired_at": "2027-01-02T00:50:24.732582+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-identity",
     "branch": "maint/finish-git-identity",
