@@ -172,6 +172,19 @@ page reads this state without extra external polls.
 
 通过独立复核的候选下一次 L3 进入 adopt| 工作单元，走 TRENDS.md 自主采纳门禁；无需等待用户。
 
+## 隔离的三条线与服务端发布（2027-01-02 起，节省每槽调用）
+
+三条线各有写锁、互不阻塞：证据线（早晚两班 star-digest：证据入库与实体）、发现线（早晚两班兼做：发现审计、信源准入）、研判线（本调度器：周期报告、趋势对照、结构）。本调度器不再承担证据入库与发现审计；dispatch 分到 L1 时仅在早晚两班当日未运行时兜底。
+
+registry.json 不在 main 中：读 `control/derived` 分支的 `registry.json`（`derived-state.json` 给出对应 main_sha，作为 exact base），无需克隆或重建。
+
+周期报告、趋势对照和发现审计一律用 AGENT_API.md 的「发布上传」：
+1. 按 SYNTHESIS.md / TRENDS.md 完成文件后，开 `[Agent Upload] publish ...` Issue（标签 agent-upload，正文含完整文件）。不要自己建分支、开 PR、取写锁、轮询 CI、合并或释放。
+2. 约 1–2 分钟后读一次 Issue 评论：若是 Publish receipt，取其中 PR 分支的 head，推同文件树提交（3 次调用：读 commit、建 commit、force=false 更新 ref）；若是 rejected，按原因修正后重新加标签，本槽内最多一次。
+3. 服务端在 push quality 通过后合并、释放锁、发布 Pages 并关闭 Issue。下一槽开始时读一次 Issue 状态即可写 `layer_receipt` published（path 与关闭评论中的 merge commit）。
+
+整个发布约 6–7 次调用（原流程约 15 次），一个 20 次的槽能完成一份月报的起草与发布。
+
 ## 趋势角色的产出优先级（2027-01-01 起）
 
 趋势角色先领取 `bind|<命题>`（命题对照，见 TRENDS.md 3.1）：读取已核实证据与命题判据，产出纯追加 `trends/bindings/` 文件，不重开原文，一个时段可完成。其次才是信号组起草。起草时：120 天内入库核实的证据计入 `fresh_evidence_ids`，不必重开原文；只有更早的证据列入 `remaining_evidence_ids` 需要原文复核。原文复核记录按证据保存，信号组新增证据不会让已有复核作废，只把新证据加入待复核。这样既有证据不会被反复重读，预算用于产出候选与对照。
