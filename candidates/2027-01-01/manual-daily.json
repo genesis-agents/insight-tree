@@ -259,6 +259,30 @@
       "domain": "packetfabric.com",
       "key": "483eb3cbc04c3eed1d86bb52ead90262e8fb249c37e85bf2be6f50027ac05a75",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openssf.org/blog/2026/12/14/tech-talk-recap-how-upstream-contribution-minimizes-technical-debt-and-streamlines-cra-reporting/",
+      "title": "Tech Talk Recap: How Upstream Contribution Minimizes Technical Debt and Streamlines CRA Reporting",
+      "published_hint": "",
+      "domain": "openssf.org",
+      "key": "a3a615ccd47a1bc676e9c79b683c4a0347edcaf60dfa8577b91e3be4e82a943b",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openssf.org/blog/2026/12/10/case-study-cloudnativepg-strengthens-security-with-osps-baseline-and-gemara/",
+      "title": "Case Study: CloudNativePG Strengthens Security with OSPS Baseline, Security Insights, and Gemara",
+      "published_hint": "",
+      "domain": "openssf.org",
+      "key": "5689a7bb0948ec8dcdf84a651e50c8dc96b911a37c3de9bbef5c677b430c7358",
+      "disposition": "unreviewed"
+    },
+    {
+      "url": "https://openssf.org/blog/2026/12/09/the-next-chapter-what-comes-after-slsa-github-generator-and-slsa-verifier/",
+      "title": "The Next Chapter: What comes after slsa-github-generator and slsa-verifier",
+      "published_hint": "",
+      "domain": "openssf.org",
+      "key": "b8b7d9953a0579a5583fbebec0a2dd398c17581ef2eb8b16d53ecd28d931596d",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -490,6 +514,39 @@
       "status": "partial",
       "reason": "content redirect pending next daily check",
       "requests": 2
+    },
+    {
+      "domain": "acm.org",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "triton-lang.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "patents.google.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "openssf.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "arxiv.org",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 1
     }
   ]
 }

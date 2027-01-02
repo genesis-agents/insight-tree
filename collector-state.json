@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 71,
+    "requests": 80,
     "cap": 171,
-    "cursor": "ndss-symposium.org"
+    "cursor": "arxiv.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -582,6 +582,34 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 2
+      },
+      "acm.org": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "triton-lang.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "patents.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "openssf.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -1031,7 +1059,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "acm.org": {
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "ai-ran.org": {
       "route_url": "https://ai-ran.org/",
@@ -1630,7 +1658,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "arxiv.org": {
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "ashrae.org": {
       "last_attempt_day": "2026-12-30"
@@ -11474,6 +11502,40 @@
     "ndss-symposium.org": {
       "preferred_url": "https://www.ndss-symposium.org/",
       "last_attempt_day": "2027-01-01"
+    },
+    "triton-lang.org": {
+      "route_url": "https://triton-lang.org/",
+      "preferred_url": "https://triton-lang.org/",
+      "route_kind": "page",
+      "digest": "f0b21e14e48ae066499afaa8f10da4479d1eaf35d7003b68c37435d446224a27",
+      "etag": "\"6b37e398-137\"",
+      "modified": "Fri, 01 Jan 2027 17:34:16 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "patents.google.com": {
+      "route_url": "https://patents.google.com/",
+      "preferred_url": "https://patents.google.com/",
+      "route_kind": "page",
+      "digest": "f9da397a1a039ff76e7667f760daf46449772f661be3a8c03ca3690f54b0996e",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "openssf.org": {
+      "route_url": "https://openssf.org/",
+      "preferred_url": "https://openssf.org/comments/feed/",
+      "route_kind": "page",
+      "digest": "193f645cc3e872fc0532ddd1e62b4207763f2a1fae7f148ff9e469b488b25d9d",
+      "etag": null,
+      "modified": null,
+      "seen": [
+        "a3a615ccd47a1bc676e9c79b683c4a0347edcaf60dfa8577b91e3be4e82a943b",
+        "5689a7bb0948ec8dcdf84a651e50c8dc96b911a37c3de9bbef5c677b430c7358",
+        "b8b7d9953a0579a5583fbebec0a2dd398c17581ef2eb8b16d53ecd28d931596d"
+      ],
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11683,5 +11745,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:54:25.036809Z"
+  "updated_at": "2027-01-02T01:55:12.237375Z"
 }

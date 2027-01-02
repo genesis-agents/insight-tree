@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 71,
+    "requests": 80,
     "cap": 171,
-    "cursor": "ndss-symposium.org"
+    "cursor": "arxiv.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -582,6 +582,34 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 2
+      },
+      "acm.org": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "triton-lang.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "patents.google.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "openssf.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "arxiv.org": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 1
       }
     },
     "slots": [
@@ -1086,5 +1114,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:54:25.036809Z"
+  "updated_at": "2027-01-02T01:55:12.237375Z"
 }
