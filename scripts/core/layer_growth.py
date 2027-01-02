@@ -123,13 +123,9 @@ def choose(state,reg,base,units,day):
     date.fromisoformat(day);check(SHA.fullmatch(base),'invalid exact main')
     b=state.get('days',{}).get(day,{});remaining=(80-b.get('reserved',0))//20
     check(remaining>0,'daily budget exhausted')
-    today=[r for r in state.get('rounds',[]) if r.get('slot','')[:10]==day]
-    discoveries=sum(r.get('role')=='discovery' for r in today)
-    other=len(today)-discoveries
-    # First and third slots (when available) discovery. A maintenance reservation
-    # consumes capacity, so never steal the last feasible discovery opportunity.
-    if discoveries==0 or remaining<=max(0,2-discoveries) or other>=2 or discoveries<=other:
-        return {'role':'discovery','unit':None}
+    # Since 2027-01-02 (operator decision) fresh discovery is done twice a day by the
+    # morning/evening star-digest engine, so every ordinary turn here goes to the research
+    # layers; discovery is only the fallback when no layer has work.
     q={k:tasks(reg,base,state,k) for k in ('structure','trend')}
     if units:
         check(all(x.get('base_sha')==base for x in units),'stale synthesis unit')

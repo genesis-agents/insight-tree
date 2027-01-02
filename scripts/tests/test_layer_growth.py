@@ -29,8 +29,8 @@ class FourLayer(unittest.TestCase):
      p=l['growth_plan'];kw['growth_receipt']={**{k:p[k] for k in ('theme','domain','lane','audit_group','window_days')},'status':'not_attempted','query':'','opened_urls':[],'reason':'fixture','work_ids':[],'deferred':[]}
     s=close(s,owner=l['owner'],now=now,requests=3,outcome='paused',note='isolated fixture',**kw)
    self.assertEqual(s['days'][day]['reserved'],80)
-  self.assertEqual(set(roles),{'discovery','structure','trend','synthesis'})
-  self.assertEqual(roles.count('discovery'),6)
+  self.assertEqual(set(roles),{'structure','trend','synthesis'})
+  self.assertEqual(roles.count('discovery'),0)
  def test_single_converted_maintenance_trial_no_new_daily_budget(self):
   day='2026-12-31';slot=day+'T17:00';now=day+'T22:00:00Z';at=day+'T21:00:00Z'
   s=initial('2026-12-24');s['days'][day]={'reserved':180,'slots':[],'maintenance_reservations':[{'kind':'operator-cleanup','reserved':100,'at':at}]}
