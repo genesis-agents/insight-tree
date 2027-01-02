@@ -580,6 +580,38 @@
       "status": "partial",
       "reason": "content redirect pending next daily check",
       "requests": 3
+    },
+    {
+      "domain": "polyu.edu.hk",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "rapid7.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "asteralabs.com",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "vistracorp.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "prysmian.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
     }
   ]
 }

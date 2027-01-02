@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 91,
+    "requests": 101,
     "cap": 171,
-    "cursor": "vertiv.com"
+    "cursor": "prysmian.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -638,6 +638,33 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 3
+      },
+      "polyu.edu.hk": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "rapid7.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "asteralabs.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "vistracorp.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "prysmian.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -1733,7 +1760,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "asteralabs.com": {
-      "preferred_url": "https://www.asteralabs.com/",
+      "preferred_url": "https://www.asteralabs.com/newsroom/",
       "route_url": "https://www.asteralabs.com/",
       "route_kind": "page",
       "digest": "931e06c6d9d8fadafed438f362eb5091eb0759879bf86ffceea56f240f8bac7e",
@@ -1820,7 +1847,7 @@
         "b7c0511a352a596742808c1b14ef4283964757a4938717684d1417a31ae88594",
         "e37dd04d13e8955252b28f849289c494e954aa7c152204ab12be5570c21f7c5f"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "atis.org": {
       "route_url": "https://atis.org/feed/",
@@ -11598,6 +11625,25 @@
     "vertiv.com": {
       "preferred_url": "https://www.vertiv.com/en-us/",
       "last_attempt_day": "2027-01-01"
+    },
+    "polyu.edu.hk": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "rapid7.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "vistracorp.com": {
+      "route_url": "https://vistracorp.com/",
+      "preferred_url": "https://vistracorp.com/feed/",
+      "route_kind": "page",
+      "digest": "f0bbfccf74f1076102e72dd77e24e6dbce18c4f013234b638a2d6013e44746a8",
+      "etag": null,
+      "modified": null,
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "prysmian.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11807,5 +11853,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:56:09.648484Z"
+  "updated_at": "2027-01-02T01:57:11.979692Z"
 }

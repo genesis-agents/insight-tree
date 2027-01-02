@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 91,
+    "requests": 101,
     "cap": 171,
-    "cursor": "vertiv.com"
+    "cursor": "prysmian.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -638,6 +638,33 @@
         "status": "partial",
         "reason": "content redirect pending next daily check",
         "requests": 3
+      },
+      "polyu.edu.hk": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "rapid7.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "asteralabs.com": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "vistracorp.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "prysmian.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -1142,5 +1169,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:56:09.648484Z"
+  "updated_at": "2027-01-02T01:57:11.979692Z"
 }
