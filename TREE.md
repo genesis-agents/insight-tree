@@ -28,6 +28,7 @@
         - [vLLM 为 GB300 调优 Mamba ReplaySSM 前缀物化持久化网格](nodes/e-783ae33a25c4813369710336.md) · 已核实
         - [vLLM 支持逐层配置 MLA KV Cache 数据类型，fp8_ds_mla 与 nvfp4_ds_mla 可按层混配](nodes/e-053c0d469e99d571747ac2fc.md) · 已核实
         - [vLLM 新增 ROCm MXFP6 W6A16 线性内核，MI350/MI355 原生运行](nodes/e-c4b638a9f3dc90e28b7e6281.md) · 已核实
+        - [vLLM 新增树状投机解码钩子：Speculator 接口支持草稿树生成与树形验证](nodes/e-54b4e3a22fb130cb10393376.md) · 已核实
       - [HBM 与先进封装](nodes/ai-hbm-packaging.md) · 结构
         - [Micron 新加坡 HBM 先进封装厂首台设备进厂，2027 年初初始产出](nodes/e-e3a22073a1d53e95f6a75e13.md) · 已核实
         - [NVIDIA HGX B300 参考架构规格：单 GPU 288GB HBM3e、带宽至 8 TB/s、NVLink GPU 间 1800 GB/s](nodes/e-7855168a55f1f21911d4e73f.md) · 已核实
@@ -81,6 +82,8 @@
         - [NIST 声明将发布更激进的量子脆弱算法弃用时间表，并重申对后量子密码标准的信心](nodes/e-1dfa569964c0647af3779200.md) · 已核实
         - [NSA 要求国家安全系统立即加速向后量子密码迁移](nodes/e-6fde99dd770f789ebfe185e1.md) · 已核实
         - [PQC 迁移工具真值台实测：16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法](nodes/e-5ccd64236276a6b86dfb6baf.md) · 已核实
+        - [加拿大 OSFI 要求联邦金融机构立即加速后量子密码迁移并纳入持续监管评估](nodes/e-a86d17d0e9b741d130c46772.md) · 已核实
+        - [后量子 OpenID Connect 测量：混合密钥协商每握手加 2.3 KB，ML-DSA-65 证书链多一个往返](nodes/e-4d2d95472fcbd01efeba45ac.md) · 已核实
         - [后量子 TLS 认证开销定位实测：受限链路上每千字节多等 7.65 ms，CPU 基准会漏报路径串行化成本](nodes/e-8404fc9e9c942bd9d79bc14d.md) · 已核实
         - [已部署量子计算平台的后量子迁移实测：ML-DSA-65 证明与远程就绪探针，六个依赖端点全部协商 X25519MLKEM768](nodes/e-8b343e94deb09ffab4bc23eb.md) · 已核实
         - [美国政府发布 PQC 迁移跟进声明：DSA、弃用 DH 组与配对密码立即缓解，P-256/Ed25519 加速迁移](nodes/e-1516d443c91f71bd523216dc.md) · 已核实
@@ -199,6 +202,7 @@
         - [Ericsson 披露 3GPP 6G RAN 架构进展](nodes/e-w-6g-ran-ericsson-20261221.md) · 已核实
         - [Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成](nodes/e-c596ea01893fe07357c99198.md) · 已核实
         - [Rocket Lab 完成收购 Iridium：每股 27 美元现金加 0.4 股，Iridium 服务含卫星直连](nodes/e-dc29a268c7324ee8939eabde.md) · 已核实
+        - [ZaiNar 完成 1.9 亿美元 Series A2：以 5G 与 Wi-Fi 信号做三维空间感知，称签约与 MOU 超 50 亿美元](nodes/e-1372474ed70dde01550ec365.md) · 已核实
         - [ruApps 将可编程智能下沉至 O-RU 射频边缘：本地处理避开每发射链 15.7 Gb/s 的 I/Q 前传导出](nodes/e-5abba90b18557cab50ea147f.md) · 已核实
         - [加拿大 UBC 提出 Sparc：面向稀疏 LEO 网络的连通性优先拓扑与优先级安全容量调度](nodes/e-f0c5cf8eec70d71e4d2c0183.md) · 已核实
         - [华为与 Zain Bahrain 签署五年框架整网替换升级 5G-A：双频 Massive MIMO 与 FDD+TDD 载波聚合，GCC 近十年最大整网替换](nodes/e-6900552ab1e1bb3e5d9df263.md) · 已核实
