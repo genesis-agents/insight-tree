@@ -40,6 +40,26 @@ def registry_at(sha, root=ROOT):
     return data
 
 
+SNAPSHOT_MAX_AGE_DAYS = 3
+
+
+def snapshot_base(declared, live, paths, root=ROOT, max_age_days=SNAPSHOT_MAX_AGE_DAYS):
+    """An Agent's artifact is a snapshot of main at its declared base_sha. Other lanes keep
+    merging while it is written, so the declared base is accepted when it is on main, at
+    most max_age_days old, and none of `paths` (what the artifact depends on / competes
+    with) changed since. Otherwise the exact live main is required, as before."""
+    if not isinstance(declared, str) or declared == live:
+        return live
+    if subprocess.run(["git", "-C", str(root), "merge-base", "--is-ancestor", declared, live],
+                      capture_output=True).returncode != 0:
+        return live
+    if _git("diff", "--name-only", "--no-renames", declared, live, "--", *paths, root=root):
+        return live
+    from datetime import datetime, timezone
+    when = datetime.fromisoformat(_git("show", "-s", "--format=%cI", declared, root=root))
+    return declared if (datetime.now(timezone.utc) - when).days < max_age_days else live
+
+
 def registry_text_at(sha, root=ROOT):
     return json.dumps(registry_at(sha, root), ensure_ascii=False)
 
