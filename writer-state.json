@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-heldqueue",
+    "branch": "maint/held-review-queue",
+    "base_sha": "815dcb506ae1d0c6c31863cea893ebf65a63411a",
+    "acquired_at": "2027-01-02T02:16:09.578730+00:00"
+  },
   "last_release": {
     "owner": "actions-53234140828-1",
     "branch": "entity/issue-417-53234140828-1",
