@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-synbudget",
+    "branch": "maint/synthesis-publish-budget",
+    "base_sha": "26c8acb3deafeb24ebd8a2a3b327f144a87348b0",
+    "acquired_at": "2027-01-02T01:58:45.923456+00:00"
+  },
   "last_release": {
     "owner": "claude-maint-yearly",
     "branch": "maint/yearly-synthesis",
