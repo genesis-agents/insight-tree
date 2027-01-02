@@ -32,6 +32,7 @@ jobs:
           python3 scripts/tests/test_growth_policy.py
           python3 scripts/tests/test_layer_growth.py
           python3 scripts/tests/test_scheduler_state.py
+          python3 scripts/tests/test_growth_health.py
           python3 scripts/tests/test_source_daily.py
           python3 -m unittest discover -s scripts/tests -p test_ui_scaling.py
           python3 scripts/guards/source_guard.py
