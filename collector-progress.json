@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 151,
+    "requests": 161,
     "cap": 171,
-    "cursor": "wiz.io"
+    "cursor": "ecoc2026.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -806,6 +806,34 @@
         "reason": "metadata sample; truncated",
         "requests": 3,
         "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "semtech.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "zscaler.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -1310,5 +1338,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:01:40.422517Z"
+  "updated_at": "2027-01-02T02:02:34.089414Z"
 }

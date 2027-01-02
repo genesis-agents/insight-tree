@@ -930,6 +930,39 @@
       "reason": "metadata sample; truncated",
       "requests": 3,
       "route": "page"
+    },
+    {
+      "domain": "digitalrealty.com",
+      "status": "unchanged",
+      "reason": "conditional response",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "anthropic.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "semtech.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "zscaler.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "ecoc2026.org",
+      "status": "unchanged",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 151,
+    "requests": 161,
     "cap": 171,
-    "cursor": "wiz.io"
+    "cursor": "ecoc2026.org"
   },
   "day": {
     "date": "2027-01-01",
@@ -805,6 +805,34 @@
         "status": "accessed",
         "reason": "metadata sample; truncated",
         "requests": 3,
+        "route": "page"
+      },
+      "digitalrealty.com": {
+        "status": "unchanged",
+        "reason": "conditional response",
+        "requests": 2,
+        "route": "page"
+      },
+      "anthropic.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "semtech.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "zscaler.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "ecoc2026.org": {
+        "status": "unchanged",
+        "reason": "metadata sample",
+        "requests": 2,
         "route": "page"
       }
     },
@@ -1639,9 +1667,9 @@
     },
     "anthropic.com": {
       "route_url": "https://www.anthropic.com/",
-      "preferred_url": "https://www.anthropic.com/",
+      "preferred_url": "https://www.anthropic.com/news",
       "route_kind": "page",
-      "digest": "8069917f1f4419a3119bd9e473dba96bfba8529f21002accc2840db08c390df1",
+      "digest": "671491d2aeeb0f4511005af316a2642a9bb505ac08aacbfdf849132bfda05f80",
       "etag": null,
       "modified": null,
       "seen": [
@@ -1665,7 +1693,7 @@
         "47324c7aa82a31984b9411ffb585b52a2ac397752bd650b4ae8b9b8001f21bf4",
         "5fa46de681ff990216524217e75beaa269d06401f70e0e0ca332985116f9a832"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "arelion.com": {
       "route_url": "https://www.arelion.com/",
@@ -4538,7 +4566,7 @@
         "168664f39f570d8638df7649034f6780de28d6056b534434502a8756e6c37ca7",
         "4be1f48017232eef2ae68571678578619ffa4b6d77a1a1a1b3eda843a364f304"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "dish.com": {
       "route_url": "https://www.dish.com/",
@@ -4710,7 +4738,7 @@
         "139a42e5ce421d14de7eac01d78f5dfca8d6dd59d9be184efdfc5f164710c76f",
         "ff37fab547551f3c329fcc6ea5c781d42c27ae029d72730a65e1fc5378151d71"
       ],
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "eia.gov": {
       "route_url": "https://www.eia.gov/",
@@ -11910,6 +11938,12 @@
       "modified": null,
       "seen": [],
       "last_attempt_day": "2027-01-01"
+    },
+    "semtech.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "zscaler.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -12119,5 +12153,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:01:40.422517Z"
+  "updated_at": "2027-01-02T02:02:34.089414Z"
 }
