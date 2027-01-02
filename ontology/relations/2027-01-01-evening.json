@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "agent": "star-digest",
+ "base_sha": "321bf0fe4e076a09b57d0dfa0390f4e974cb6f39",
+ "records": [
+  {
+   "id": "r-54e35207ca479378709ce7a6",
+   "subject": "org-f745a15153c4dacf",
+   "predicate": "uses",
+   "object": "tech-04cc017bb40fcfc2",
+   "evidence_ids": [
+    "e-7ee1c3deb7b09ffbf16028bf"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "AT&T 已有 70% 无线流量流经开放能力平台，Open RAN 架构进入生产承载。",
+   "boundary": "限 AT&T 自报流量口径，开放能力不等于全部接口开放互通。",
+   "verification": "2027-01-01 打开 AT&T 官方原文，70% 流量与 Open RAN 目标达成表述明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "organization",
+    "object_role": "technical_mechanism",
+    "mode": "production",
+    "source_locator": {
+     "e-7ee1c3deb7b09ffbf16028bf": "At-a-glance 与 What's new 节"
+    },
+    "predicate_reason": "原文证明运营商在生产网络中实际采用开放架构承载流量，故用 uses 而非计划或共现关系。"
+   }
+  },
+  {
+   "id": "r-5af5b020974ff6d266a6ca94",
+   "subject": "project-f09390ae1c6aed06",
+   "predicate": "uses",
+   "object": "project-ec8207a3dde607f7",
+   "evidence_ids": [
+    "e-a3469812b82d9157b7fefb9e"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "Timetable 在 vLLM 上评估智能体会话暂停预测与 KV 保留调度，吞吐达最佳基线 2.1 倍。",
+   "boundary": "限论文实验环境与三类智能体负载，非生产部署。",
+   "verification": "2027-01-01 打开 arXiv 摘要，Evaluated on vLLM 表述明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "software",
+    "mode": "experiment",
+    "source_locator": {
+     "e-a3469812b82d9157b7fefb9e": "Abstract 摘要段末句 Evaluated on vLLM across three agents"
+    },
+    "predicate_reason": "论文明确以 vLLM 为评估运行时，属实验性使用关系，故用 uses。"
+   }
+  },
+  {
+   "id": "r-74eb289d51ea0143eba3b52a",
+   "subject": "project-ec8207a3dde607f7",
+   "predicate": "implements",
+   "object": "tech-56c8eadc6f5a820f",
+   "evidence_ids": [
+    "e-54b4e3a22fb130cb10393376"
+   ],
+   "checked_date": "2027-01-01",
+   "statement": "vLLM 新增树状投机解码钩子，Speculator 接口支持草稿树生成与树形验证。",
+   "boundary": "限 2027-01-01 提交的接口钩子，完整树形验证路径成熟度待后续版本确认。",
+   "verification": "2027-01-01 打开 vLLM GitHub 提交原文，接口与树形验证说明明确。",
+   "claim_level": "source_documented",
+   "semantics": {
+    "subject_role": "software",
+    "object_role": "technical_mechanism",
+    "mode": "development",
+    "source_locator": {
+     "e-54b4e3a22fb130cb10393376": "提交说明 Speculator 接口段"
+    },
+    "predicate_reason": "提交在 vLLM 代码中实现树状投机解码接口，属实现关系，故用 implements。"
+   }
+  }
+ ]
+}
