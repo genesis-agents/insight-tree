@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 131,
+    "requests": 141,
     "cap": 171,
-    "cursor": "aligneddc.com"
+    "cursor": "samsung.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -751,6 +751,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "rohde-schwarz.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "trailofbits.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "samsung.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -1359,9 +1386,9 @@
       "preferred_url": "https://www.amd.com/en.html",
       "route_url": "https://www.amd.com/en.html",
       "route_kind": "page",
-      "digest": "a0356f216d098cee468c8d476fbe2e7f6e45dac5afd1646d3d0dc1aa4baea1ce",
+      "digest": "068aed45d8f942dcfd4995a8d663b8d708728a61caa1280d7ca8f99ffb582bf8",
       "etag": null,
-      "modified": "Wed, 30 Dec 2026 17:42:16 GMT",
+      "modified": "Fri, 01 Jan 2027 13:46:35 GMT",
       "seen": [
         "160d5c372b76b0ffeca2cc1f6a752e86a615803000637467a4d84c7c2c307724",
         "e7c4af095482faf699070dce86dd8ce846622026988725914cdf1982f0f07060",
@@ -1442,9 +1469,10 @@
         "af7fff2beda328e4a00a650203ec563780d4a13fdd2f69e9a8758524b60dff18",
         "8c429a05dddb67adf644a747279f9788662ea87f21f9efc763b7d9ff46e50bfd",
         "c2965e83f7a9af0c7ab689f094c333ce00c87b5af7e6c4fc48c0ce728f2a067e",
-        "ebe283520bcc3e5420a1e84f755a706be69c80267a7a45e6c48ad53e4cde1916"
+        "ebe283520bcc3e5420a1e84f755a706be69c80267a7a45e6c48ad53e4cde1916",
+        "152f28b25fbed5bfc9285448ca7dbb139956786479b6d063d50dd74c986dd67d"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "amplitechgroup.com": {
       "route_url": "https://www.amplitechgroup.com/comments/feed/",
@@ -3363,7 +3391,7 @@
       "last_attempt_day": "2026-12-30"
     },
     "cornell.edu": {
-      "last_attempt_day": "2026-12-31"
+      "last_attempt_day": "2027-01-01"
     },
     "corning.com": {
       "preferred_url": "https://www.corning.com/worldwide/en.html",
@@ -11814,6 +11842,23 @@
         "0bbfad5aa9c9513a4a49c769bcffd4ad56f9776d9b093f53553c951b6ce9937d"
       ],
       "last_attempt_day": "2027-01-01"
+    },
+    "rohde-schwarz.com": {
+      "preferred_url": "https://rohde-schwarz.com/us/home_48230.html",
+      "last_attempt_day": "2027-01-01"
+    },
+    "trailofbits.com": {
+      "route_url": "https://trailofbits.com/",
+      "preferred_url": "https://trailofbits.com/",
+      "route_kind": "page",
+      "digest": "6b71a9c2d25970615014af3b0827df7fc256c3707844cf3d93acf3a92f3cffcc",
+      "etag": null,
+      "modified": "Tue, 29 Dec 2026 20:48:40 GMT",
+      "seen": [],
+      "last_attempt_day": "2027-01-01"
+    },
+    "samsung.com": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -12023,5 +12068,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:59:51.579756Z"
+  "updated_at": "2027-01-02T02:00:46.281896Z"
 }

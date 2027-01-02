@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 131,
+    "requests": 141,
     "cap": 171,
-    "cursor": "aligneddc.com"
+    "cursor": "samsung.com"
   },
   "day": {
     "date": "2027-01-01",
@@ -751,6 +751,33 @@
         "reason": "metadata sample",
         "requests": 2,
         "route": "page"
+      },
+      "rohde-schwarz.com": {
+        "status": "partial",
+        "reason": "content redirect pending next daily check",
+        "requests": 2
+      },
+      "trailofbits.com": {
+        "status": "accessed",
+        "reason": "metadata sample; truncated",
+        "requests": 2,
+        "route": "page"
+      },
+      "cornell.edu": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "amd.com": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
+      },
+      "samsung.com": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
       }
     },
     "slots": [
@@ -1255,5 +1282,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:59:51.579756Z"
+  "updated_at": "2027-01-02T02:00:46.281896Z"
 }

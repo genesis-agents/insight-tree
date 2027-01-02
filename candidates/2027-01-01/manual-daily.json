@@ -427,6 +427,14 @@
       "domain": "tenable.com",
       "key": "0bbfad5aa9c9513a4a49c769bcffd4ad56f9776d9b093f53553c951b6ce9937d",
       "disposition": "unreviewed"
+    },
+    {
+      "url": "https://www.amd.com/en/newsroom/media-library.html",
+      "title": "Media Library",
+      "published_hint": "",
+      "domain": "amd.com",
+      "key": "152f28b25fbed5bfc9285448ca7dbb139956786479b6d063d50dd74c986dd67d",
+      "disposition": "unreviewed"
     }
   ],
   "attempts": [
@@ -857,6 +865,38 @@
       "reason": "metadata sample",
       "requests": 2,
       "route": "page"
+    },
+    {
+      "domain": "rohde-schwarz.com",
+      "status": "partial",
+      "reason": "content redirect pending next daily check",
+      "requests": 2
+    },
+    {
+      "domain": "trailofbits.com",
+      "status": "accessed",
+      "reason": "metadata sample; truncated",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "cornell.edu",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "amd.com",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
+    },
+    {
+      "domain": "samsung.com",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
     }
   ]
 }
