@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "issue": 413,
+  "base_sha": "1dbc5182068da0ab5da3e73749c3b990eb47601d",
+  "agent": "star-digest",
+  "accepted_count": 7,
+  "results": [
+    {
+      "record": 0,
+      "name": "Open Radio Access Network",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-06f5812e58c9ed63",
+        "tech-ran"
+      ],
+      "decision": "held_semantic",
+      "reason": "review every similar canonical entity and explain the distinction"
+    },
+    {
+      "record": 1,
+      "name": "1Finity",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-06387a0996f7413e",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 2,
+      "name": "OpenID Connect",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "standard-ce76d9e1101319a1",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 3,
+      "name": "Office of the Superintendent of Financial Institutions",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-c3e62fd0f3621be2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 4,
+      "name": "Canadian Centre for Cyber Security",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-872ade829dee6663",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 5,
+      "name": "Timetable",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "project-f09390ae1c6aed06",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 6,
+      "name": "Tree Speculative Decoding",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-56c8eadc6f5a820f",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    },
+    {
+      "record": 7,
+      "name": "ZaiNar",
+      "matched_ids": [],
+      "near_ids": [],
+      "decision": "accepted_candidate",
+      "entity_id": "org-ddd75f18029f200d",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Open Radio Access Network",
+        "type": "technology",
+        "aliases": [
+          "Open RAN",
+          "开放式无线接入网"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+            "mention": "Open RAN",
+            "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "AT&T 官方稿以 Open RAN 指开放接口、多供应商无线接入架构，70% 流量走开放平台为其部署口径；与一般 RAN 及 AI-RAN 概念边界不同。",
+        "distinct_from": {
+          "tech-ran": "Radio Access Network 是无线接入网通称，Open RAN 特指开放接口与多供应商解耦架构",
+          "tech-airan": "AI-RAN 指 RAN 与 AI 计算融合，Open RAN 指开放接口架构，两者维度不同"
+        }
+      },
+      {
+        "name": "1Finity",
+        "type": "organization",
+        "aliases": [
+          "1Finity"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+            "mention": "1Finity",
+            "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "AT&T 官方稿列 1Finity 为其 Open RAN 供应商之一，身份为通信设备厂商组织。",
+        "distinct_from": {}
+      },
+      {
+        "name": "OpenID Connect",
+        "type": "standard",
+        "aliases": [
+          "OIDC",
+          "OpenID Connect"
+        ],
+        "supports": [
+          {
+            "node_id": "e-4d2d95472fcbd01efeba45ac",
+            "mention": "OpenID Connect",
+            "source_url": "https://arxiv.org/html/2612.40065"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "论文以 OpenID Connect 为身份层协议对象，测量其令牌与授权码流程的后量子开销，类型为标准协议。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Office of the Superintendent of Financial Institutions",
+        "type": "organization",
+        "aliases": [
+          "OSFI",
+          "加拿大金融机构监管局"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a86d17d0e9b741d130c46772",
+            "mention": "OSFI",
+            "source_url": "https://osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "OSFI 官网监管指引页发布主体即该局，为加拿大联邦金融机构监管机构，信中要求加速 PQC 迁移。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Canadian Centre for Cyber Security",
+        "type": "organization",
+        "aliases": [
+          "CCCS",
+          "加拿大网络安全中心"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a86d17d0e9b741d130c46772",
+            "mention": "CCCS",
+            "source_url": "https://osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "OSFI 指引引用 CCCS 的后量子迁移指导，CCCS 为加拿大国家网络安全机构。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Timetable",
+        "type": "project",
+        "aliases": [
+          "Timetable"
+        ],
+        "supports": [
+          {
+            "node_id": "e-a3469812b82d9157b7fefb9e",
+            "mention": "Timetable",
+            "source_url": "https://arxiv.org/abs/2612.49771"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "arXiv 摘要将 Timetable 定义为预测智能体会话暂停的推理调度系统项目，在 vLLM 上评估。",
+        "distinct_from": {}
+      },
+      {
+        "name": "Tree Speculative Decoding",
+        "type": "technology",
+        "aliases": [
+          "树状投机解码",
+          "Tree Speculative Decoding"
+        ],
+        "supports": [
+          {
+            "node_id": "e-54b4e3a22fb130cb10393376",
+            "mention": "树状投机解码",
+            "source_url": "https://github.com/vllm-project/vllm/commit/d31d8c2f648a02a90bc8da8be385dc414a5713d4"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "vLLM 提交新增树状投机解码钩子，草稿以树结构生成并树形验证，属解码技术而非一般解码概念。",
+        "distinct_from": {
+          "tech-decode": "Decode 是推理生成阶段通称，树状投机解码是其下以草稿树并行验证的具体技术"
+        }
+      },
+      {
+        "name": "ZaiNar",
+        "type": "organization",
+        "aliases": [
+          "ZaiNar"
+        ],
+        "supports": [
+          {
+            "node_id": "e-1372474ed70dde01550ec365",
+            "mention": "ZaiNar",
+            "source_url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "PR Newswire 公司稿主体 ZaiNar 为以 5G 与 Wi-Fi 信号做三维空间感知的公司，宣布 Series A2 融资。",
+        "distinct_from": {}
+      }
+    ]
+  }
+}
