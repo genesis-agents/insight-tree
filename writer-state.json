@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "lease": null,
+  "lease": {
+    "owner": "claude-maint-yearly",
+    "branch": "maint/yearly-anchor",
+    "base_sha": "d47db55d83ade1b8930d57d36e235e51fb131f0b",
+    "acquired_at": "2027-01-02T02:21:09.976795+00:00"
+  },
   "last_release": {
     "owner": "star-digest-evening-2027-01-01",
     "branch": "ontology/relations-2027-01-01-evening",
