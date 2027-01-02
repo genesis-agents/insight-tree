@@ -9,6 +9,9 @@ from datetime import date, timedelta
 import calendar
 
 CADENCES = ("weekly", "monthly", "quarterly", "yearly")
+# A cadence added after the campaign started begins at its own introduction date, so its
+# first report is the period closed then (yearly: 2026), not one reaching back before it.
+CADENCE_SINCE = {"yearly": date(2027, 1, 1)}
 
 
 @dataclass(frozen=True, order=True)
@@ -176,8 +179,10 @@ def plan(today,base,reports,reg,read_registry,state=None):
     if anchor>today:raise ValueError("campaign anchor is in the future")
     for c in CADENCES:
         last=last_closed(today,c)
+        if c in CADENCE_SINCE and today<CADENCE_SINCE[c]:continue
+        cad_anchor=max(anchor,CADENCE_SINCE.get(c,anchor))
         observed=sorted(e for k,e in latest if k==c and e<today)
-        start=min(last_closed(anchor,c).start, containing(observed[0],c).start) if observed else last_closed(anchor,c).start
+        start=min(last_closed(cad_anchor,c).start, containing(observed[0],c).start) if observed else last_closed(cad_anchor,c).start
         while start<=last.start:
             p=containing(start,c)
             if (c,p.end) not in latest:

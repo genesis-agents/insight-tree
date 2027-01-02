@@ -87,5 +87,13 @@ class FreshestFirst(unittest.TestCase):
         self.assertIn(("quarterly","2026-09-30"),firsts)
         self.assertLess(firsts.index(("monthly","2026-12-31")),firsts.index(("quarterly","2026-09-30")))
 
+class YearlyStartsAtIntroduction(unittest.TestCase):
+    def test_first_yearly_report_is_2026_not_earlier(self):
+        from synthesis_cycle import plan
+        units=plan(date(2027,1,2),"a"*40,{},{"nodes":[]},lambda sha:{"nodes":[]},{"as_of":"2026-09-01"})
+        years=[u["period_end"] for u in units if u["cadence"]=="yearly"]
+        self.assertEqual(years,["2026-12-31"])
+        self.assertIn(("quarterly","2026-06-30"),[(u["cadence"],u["period_end"]) for u in units])
+
 if __name__=="__main__":
     unittest.main(verbosity=2)
