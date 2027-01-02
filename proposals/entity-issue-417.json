@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "issue": 417,
+  "base_sha": "b65c189ced23aaf586a1a8761842a59d6f88972d",
+  "agent": "star-digest",
+  "accepted_count": 1,
+  "results": [
+    {
+      "record": 0,
+      "name": "Open Radio Access Network",
+      "matched_ids": [],
+      "near_ids": [
+        "tech-06f5812e58c9ed63",
+        "tech-ran"
+      ],
+      "decision": "accepted_candidate",
+      "entity_id": "tech-04cc017bb40fcfc2",
+      "reason": "source-anchored new canonical entity; requires independent Agent review and protected quality gate"
+    }
+  ],
+  "submission": {
+    "version": 1,
+    "agent": "star-digest",
+    "kind": "entity_review",
+    "records": [
+      {
+        "name": "Open Radio Access Network",
+        "type": "technology",
+        "aliases": [
+          "Open RAN",
+          "开放式无线接入网"
+        ],
+        "supports": [
+          {
+            "node_id": "e-7ee1c3deb7b09ffbf16028bf",
+            "mention": "Open RAN",
+            "source_url": "https://about.att.com/story/2026/att-achieves-open-ran-goal.html"
+          }
+        ],
+        "checked_date": "2027-01-01",
+        "verification": "AT&T 官方稿以 Open RAN 指开放接口、多供应商无线接入架构，70% 流量走开放平台为其部署口径；与一般 RAN 及 AI-RAN 概念边界不同。",
+        "distinct_from": {
+          "tech-ran": "Radio Access Network 是无线接入网通称，Open RAN 特指开放接口与多供应商解耦架构",
+          "tech-airan": "AI-RAN 指 RAN 与 AI 计算融合，Open RAN 指开放接口架构，两者维度不同",
+          "tech-06f5812e58c9ed63": "Virtualized RAN 指 RAN 功能虚拟化运行于通用算力，Open RAN 指开放接口与多供应商解耦，维度不同可组合"
+        }
+      }
+    ]
+  }
+}
