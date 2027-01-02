@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 31,
+    "requests": 41,
     "cap": 171,
-    "cursor": "crowdstrike.com"
+    "cursor": "sec.gov"
   },
   "day": {
     "date": "2027-01-01",
@@ -473,6 +473,33 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "princeton.edu": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "tierpoint.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "opennetworking.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "cyber.gc.ca": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sec.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -9258,12 +9285,12 @@
       "last_attempt_day": "2027-01-01"
     },
     "opennetworking.org": {
-      "route_url": "https://opennetworking.org/",
+      "route_url": "https://opennetworking.org/comments/feed/",
       "preferred_url": "https://opennetworking.org/comments/feed/",
-      "route_kind": "page",
-      "digest": "4f7482bd35c7b8b273e62301f37ae0f28f93a7c2d2f94571e4ecf798a8b37a8d",
-      "etag": null,
-      "modified": "Sun, 27 Dec 2026 01:04:44 GMT",
+      "route_kind": "feed",
+      "digest": "cdb3f06dd2a4f57f08e417d59bf5be742b2a6a2ff982a5ab6e15f5ee154ba470",
+      "etag": "\"59868918242a39aa8794a7d8ecf75dcd\"",
+      "modified": "Thu, 12 Dec 2024 16:57:56 GMT",
       "seen": [
         "490aa6ff8d055c41927c6a7548dd3cd7577e3225b9635d7469bf4fcbbba2b609",
         "71d5be317c0f1450ed5951e034ce984721ab67cdf1b54843ef2eed8337428aac",
@@ -9312,7 +9339,8 @@
         "779c688ae0210d10ceab4f0c2020c883b5e81941ffc3ffe065c52c623dd303a5",
         "02683bff93a300ac34bf1ceead82241a64b0fa391404b34a442dfc64cc5b92d2",
         "0768288265e82d4ba6bbb62daf70fce1218aa24df3a996d844857c899f3828f2"
-      ]
+      ],
+      "last_attempt_day": "2027-01-01"
     },
     "openrouter.ai": {
       "route_url": "https://openrouter.ai/",
@@ -9959,15 +9987,15 @@
       "last_attempt_day": "2027-01-01"
     },
     "princeton.edu": {
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "sec.gov": {
       "route_url": "https://www.sec.gov/",
-      "preferred_url": "https://www.sec.gov/",
+      "preferred_url": "https://www.sec.gov/newsroom",
       "route_kind": "page",
-      "digest": "7704b4b15ed259709ba5e1513aa523746ca0ebfb6a48a96f56dd3c8c7f3af322",
-      "etag": "\"1798670059-gzip\"",
-      "modified": "Wed, 30 Dec 2026 22:34:19 GMT",
+      "digest": "245591557bb651985b59c205fc7c1e2c99258613b9576d3d6978d5ee5f9e451e",
+      "etag": "\"1798754905-gzip\"",
+      "modified": "Thu, 31 Dec 2026 22:08:25 GMT",
       "seen": [
         "32c1557642eaac7ed15a2558b3a8a673d56a0bb92f9f7ee3f6972cc44c1873f1",
         "2181c944a3a5f983f0c16682e898c6dd6ee1fad69f0d1a958a5413fd2c1a2dd8",
@@ -10050,7 +10078,7 @@
         "edbd22f9356b8a66257d2df6e07ce31894579ae5e1c71d1da5b341a4c9e45fe1",
         "a1365eb256beb3adcfeee7e627129df9e91a6e140abec54c436c7e141e4cf4e8"
       ],
-      "last_attempt_day": "2026-12-30"
+      "last_attempt_day": "2027-01-01"
     },
     "sigcomm.org": {
       "last_attempt_day": "2026-12-30"
@@ -11255,6 +11283,12 @@
     },
     "crowdstrike.com": {
       "last_attempt_day": "2027-01-01"
+    },
+    "tierpoint.com": {
+      "last_attempt_day": "2027-01-01"
+    },
+    "cyber.gc.ca": {
+      "last_attempt_day": "2027-01-01"
     }
   },
   "rounds": [
@@ -11464,5 +11498,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:50:51.705272Z"
+  "updated_at": "2027-01-02T01:51:44.959620Z"
 }

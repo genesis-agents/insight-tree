@@ -201,6 +201,38 @@
       "status": "partial",
       "reason": "domain budget used by robots",
       "requests": 2
+    },
+    {
+      "domain": "princeton.edu",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "tierpoint.com",
+      "status": "partial",
+      "reason": "crawl delay exceeds slot policy",
+      "requests": 2
+    },
+    {
+      "domain": "opennetworking.org",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "feed"
+    },
+    {
+      "domain": "cyber.gc.ca",
+      "status": "partial",
+      "reason": "domain budget used by robots",
+      "requests": 2
+    },
+    {
+      "domain": "sec.gov",
+      "status": "accessed",
+      "reason": "metadata sample",
+      "requests": 2,
+      "route": "page"
     }
   ]
 }

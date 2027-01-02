@@ -93,9 +93,9 @@
       "equinix.com",
       "artificialanalysis.ai"
     ],
-    "requests": 31,
+    "requests": 41,
     "cap": 171,
-    "cursor": "crowdstrike.com"
+    "cursor": "sec.gov"
   },
   "day": {
     "date": "2027-01-01",
@@ -473,6 +473,33 @@
         "status": "partial",
         "reason": "domain budget used by robots",
         "requests": 2
+      },
+      "princeton.edu": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "tierpoint.com": {
+        "status": "partial",
+        "reason": "crawl delay exceeds slot policy",
+        "requests": 2
+      },
+      "opennetworking.org": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "feed"
+      },
+      "cyber.gc.ca": {
+        "status": "partial",
+        "reason": "domain budget used by robots",
+        "requests": 2
+      },
+      "sec.gov": {
+        "status": "accessed",
+        "reason": "metadata sample",
+        "requests": 2,
+        "route": "page"
       }
     },
     "slots": [
@@ -977,5 +1004,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T01:50:51.705272Z"
+  "updated_at": "2027-01-02T01:51:44.959620Z"
 }
