@@ -21800,6 +21800,140 @@
       "entity_issues": []
     },
     {
+      "event_key": "uniti-nokia-800ge-single-fiber-pair-trial-20261112",
+      "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+      "parent": "o-dci",
+      "summary": "Uniti Wholesale 于 2026-11-12 宣布，在 Chicago 与 Kentucky 州 Lexington 之间完成 800 Gigabit Ethernet（800GE）业务试验：使用 Nokia 1830 Global Express（GX）方案，以 IEEE 802.3dj 800GBASE-LR4 接口在单一光纤对上完成 800G 客户交付；公司预计 2027 年一季度向客户提供该 800G 业务。Nokia 在新闻稿中称，AI 与云正推动数据中心、云与网络之间对更快、更可扩展连接的需求（数据中心互联）。",
+      "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+      "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+      "checked_date": "2027-01-02",
+      "event_date": "2026-11-12",
+      "source_key": "url:https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+      "id": "e-c5544fb13dfde68c3669e9fb",
+      "kind": "evidence",
+      "status": "已核实",
+      "tags": [
+        "Uniti",
+        "Nokia",
+        "800GE",
+        "批发光网络",
+        "800GBASE-LR4"
+      ],
+      "related": [
+        "o-coherent"
+      ],
+      "entities": [
+        "org-2ab6d53e717a0e0d",
+        "tech-dci"
+      ],
+      "updated_at": "2027-01-02",
+      "additional_sources": [],
+      "metrics": [],
+      "proposition_review": [
+        {
+          "id": "o-dci-100t",
+          "stance": "无关",
+          "rationale": "原文只披露 800GE 客户侧接口，未披露线路侧波段与单波速率，无法对照 C+L 与 1.2T 单波基线的判据。"
+        },
+        {
+          "id": "o-dci-lean",
+          "stance": "无关",
+          "rationale": "简化的是客户侧交付接口（单光纤对 800GE），不是线路侧 CDA/TDA 或 IP 与光层融合，与该命题判据无关。"
+        },
+        {
+          "id": "o-dci-longhaul",
+          "stance": "无关",
+          "rationale": "试验在 Chicago 与 Lexington 之间的既有网络上进行，未宣布或开通新建长途光纤路由，与新建路由里程判据无关。"
+        },
+        {
+          "id": "o-dci-mofn",
+          "stance": "无关",
+          "rationale": "这是以太网批发业务的客户接口试验，不是为客户交付托管专用光网络，与 MOFN 产品或签约判据无关。"
+        }
+      ],
+      "ontology_review": {
+        "entities": [
+          {
+            "key": "uniti",
+            "mention": "Uniti Wholesale",
+            "verification": "新闻稿电头与正文称 Uniti Wholesale 宣布完成该试验，是美国光纤批发运营商 Uniti 的批发业务品牌。",
+            "candidate": {
+              "name": "Uniti",
+              "type": "organization",
+              "aliases": [
+                "Uniti Wholesale",
+                "Uniti Group"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "nokia",
+            "mention": "Nokia",
+            "verification": "新闻稿明确试验使用 Nokia 方案，并引用 Nokia 北美区负责人 Scott Cohen 的表态，为既有 Nokia 实体。",
+            "canonical_id": "org-2ab6d53e717a0e0d"
+          },
+          {
+            "key": "gx",
+            "mention": "Nokia 1830 Global Express",
+            "verification": "新闻稿称试验 \"using the Nokia 1830 Global Express (GX) solution\"，为 Nokia 的光传输平台产品。",
+            "candidate": {
+              "name": "Nokia 1830 Global Express",
+              "type": "product",
+              "aliases": [
+                "Nokia 1830 GX",
+                "1830 GX"
+              ],
+              "distinct_from": {}
+            }
+          },
+          {
+            "key": "dci",
+            "mention": "数据中心互联",
+            "verification": "Nokia 在原文中把该业务的需求归因于数据中心、云与网络之间的连接；本条归入跨数据中心光互联分支，即既有 DCI 概念，原文未点名具体数据中心客户。",
+            "canonical_id": "tech-dci"
+          }
+        ],
+        "relations": [],
+        "trend_candidates": [],
+        "no_relation_reason": "原文写明 Uniti 试验使用 Nokia 1830 GX，但 Uniti 与 1830 GX 均为待审候选实体，关系须在实体合入后以独立关系批次提交，本条证据不内嵌关系。"
+      },
+      "dedup_review": {
+        "decision": "new_event",
+        "matched_ids": [
+          "e-42ad5697a6e501960ecf7d7a",
+          "e-c596ea01893fe07357c99198"
+        ],
+        "rationale": "两个近邻都以 Nokia 为主体：一是 Nokia 出售企业园区边缘业务，一是 Nokia 发布 AI 光传输架构产品；本条主体是 Uniti Wholesale，事件是 2026-11-12 公布的 Chicago–Lexington 单光纤对 800GE 业务试验，主体、事件与日期都不同，是独立事件。"
+      },
+      "ingestion": {
+        "agent": "claude-live-verify",
+        "issue": 388,
+        "base_sha": "ff6d59b2938f0ffc0948c5d31ca31011dcc116ec"
+      },
+      "path": "nodes/e-c5544fb13dfde68c3669e9fb.md",
+      "resolved_entities": [
+        {
+          "id": "org-2ab6d53e717a0e0d",
+          "name": "Nokia",
+          "type": "organization",
+          "matched_aliases": [
+            "Nokia"
+          ]
+        },
+        {
+          "id": "tech-dci",
+          "name": "Data Center Interconnect (DCI)",
+          "type": "concept",
+          "matched_aliases": [
+            "数据中心互联",
+            "DCI"
+          ]
+        }
+      ],
+      "entity_issues": []
+    },
+    {
       "parent": "w-arch",
       "title": "Nokia 拟将企业园区边缘（专网）业务出售给 AURELIUS，约 900 家客户，预计 2027 年上半年完成",
       "event_key": "nokia-enterprise-campus-edge-sale-aurelius-20261013",
@@ -36407,9 +36541,9 @@
     "enrichment": {
       "counts": {
         "legacy_unreviewed": 23,
-        "pending": 69,
+        "pending": 70,
         "closed": 99,
-        "entity_candidates": 50,
+        "entity_candidates": 52,
         "relation_candidates": 58,
         "trend_candidates": 4
       },
@@ -38833,6 +38967,45 @@
           "no_relation_reason": ""
         },
         {
+          "id": "e-c5544fb13dfde68c3669e9fb",
+          "state": "pending",
+          "entities": [
+            {
+              "key": "uniti",
+              "mention": "Uniti Wholesale",
+              "verification": "新闻稿电头与正文称 Uniti Wholesale 宣布完成该试验，是美国光纤批发运营商 Uniti 的批发业务品牌。",
+              "candidate": {
+                "name": "Uniti",
+                "type": "organization",
+                "aliases": [
+                  "Uniti Wholesale",
+                  "Uniti Group"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            },
+            {
+              "key": "gx",
+              "mention": "Nokia 1830 Global Express",
+              "verification": "新闻稿称试验 \"using the Nokia 1830 Global Express (GX) solution\"，为 Nokia 的光传输平台产品。",
+              "candidate": {
+                "name": "Nokia 1830 Global Express",
+                "type": "product",
+                "aliases": [
+                  "Nokia 1830 GX",
+                  "1830 GX"
+                ],
+                "distinct_from": {}
+              },
+              "state": "entity_review"
+            }
+          ],
+          "relations": [],
+          "trend_candidates": [],
+          "no_relation_reason": "原文写明 Uniti 试验使用 Nokia 1830 GX，但 Uniti 与 1830 GX 均为待审候选实体，关系须在实体合入后以独立关系批次提交，本条证据不内嵌关系。"
+        },
+        {
           "id": "e-c596ea01893fe07357c99198",
           "state": "pending",
           "entities": [
@@ -39759,7 +39932,7 @@
       "unresolved_entity_nodes": []
     },
     "health": {
-      "verified_evidence": 191,
+      "verified_evidence": 192,
       "evidence_with_relations": 91,
       "entities_with_relations": 174,
       "trends_with_related_evidence_pending_review": 35,
@@ -40279,6 +40452,114 @@
         "state": "review_existing"
       },
       {
+        "id": "o-dci",
+        "title": "跨数据中心光互联",
+        "related_verified_events": 10,
+        "candidate_evidence": [
+          {
+            "id": "e-88e6d2430e56e5470bc9bb2a",
+            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
+            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-12-15",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-e32808120d4db0d372a5feaa",
+            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+            "source_type": "SEC 8-K 附件（财报新闻稿）",
+            "event_date": "2026-12-10",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-9435a4fd45d1b8afd6a14acf",
+            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
+            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
+            "source_type": "标准组织官方标准页",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-362826c558e046ae7a7c5388",
+            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
+            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
+            "source_type": "公司新闻稿（GlobeNewswire 分发）",
+            "event_date": "2026-12-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-d6081968ec32a02da152d860",
+            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
+            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
+            "source_type": "机构官方发布（GÉANT CONNECT）",
+            "event_date": "2026-12-03",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-c5544fb13dfde68c3669e9fb",
+            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+            "event_date": "2026-11-12",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-cc1ee7c9d1b6c261d4229015",
+            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
+            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
+            "source_type": "厂商官方新闻稿（Lightpath）",
+            "event_date": "2026-05-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-42ad5697a6e501960ecf7d7a",
+            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
+            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-03-16",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-ai-ran",
         "title": "AI-RAN 与 RAN 计算融合",
         "related_verified_events": 10,
@@ -40477,104 +40758,6 @@
             "source_url": "https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving",
             "source_type": "企业官方技术文档",
             "event_date": null,
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-dci",
-        "title": "跨数据中心光互联",
-        "related_verified_events": 9,
-        "candidate_evidence": [
-          {
-            "id": "e-88e6d2430e56e5470bc9bb2a",
-            "title": "Microsoft 披露 Azure 空芯光纤累计完成15000公里建设，生产路由承载业务流量",
-            "source_url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/hollow-core-fiber-in-azure%E2%80%99s-network-delivering-in-2026-and-scaling-what%E2%80%99s-next/4582365",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-12-15",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-e32808120d4db0d372a5feaa",
-            "title": "Ciena 2026 财年第四季度：营收 18.0 亿美元同比增长 33%，订单与积压创纪录，上调 2027 财年营收指引至 86 亿美元",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
-            "source_type": "SEC 8-K 附件（财报新闻稿）",
-            "event_date": "2026-12-10",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-9435a4fd45d1b8afd6a14acf",
-            "title": "IEEE SA 标准委员会批准 IEEE 802.3dj-2026：1.6 Tb/s 以太网 MAC 与 200G/400G/800G/1.6T 物理层",
-            "source_url": "https://standards.ieee.org/ieee/802.3dj/11115/",
-            "source_type": "标准组织官方标准页",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-362826c558e046ae7a7c5388",
-            "title": "iPronics 硅光光路交换机 iPronics ONE 在葡萄牙 Oasis Networks 暗光纤网络部署",
-            "source_url": "https://via.ritzau.dk/pressemeddelelse/15339638/ipronics?publisherId=90446",
-            "source_type": "公司新闻稿（GlobeNewswire 分发）",
-            "event_date": "2026-12-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-d6081968ec32a02da152d860",
-            "title": "GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载",
-            "source_url": "https://connect.geant.org/2026/12/03/geant-upgrades-re-connectivity-between-europe-and-north-america-to-terabit-scale-for-the-next-15-years",
-            "source_type": "机构官方发布（GÉANT CONNECT）",
-            "event_date": "2026-12-03",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-cc1ee7c9d1b6c261d4229015",
-            "title": "Lightpath 拿下 Columbus–Chicago 长途光纤锚定订单：约 392 路由英里多管道系统，2028 年底全线完工",
-            "source_url": "https://lightpathfiber.com/news/lightpath-announces-new-long-haul-route-connecting-columbus-and-chicago-392-mile-multi-conduit/",
-            "source_type": "厂商官方新闻稿（Lightpath）",
-            "event_date": "2026-05-12",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-42ad5697a6e501960ecf7d7a",
-            "title": "Nokia 发布面向 AI 的双面可插拔、全频带转发及多轨光放大架构",
-            "source_url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-03-16",
             "reasons": [
               "related"
             ]
@@ -41157,6 +41340,64 @@
         "state": "review_existing"
       },
       {
+        "id": "o-coherent",
+        "title": "相干光与 oDSP 演进",
+        "related_verified_events": 5,
+        "candidate_evidence": [
+          {
+            "id": "e-o-dci-tejas-20261221",
+            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
+            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
+            "source_type": "厂商官方新闻稿",
+            "event_date": "2026-12-21",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-3fca8079600546da742aff41",
+            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
+            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-11-17",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-c5544fb13dfde68c3669e9fb",
+            "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+            "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+            "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+            "event_date": "2026-11-12",
+            "reasons": [
+              "related"
+            ]
+          },
+          {
+            "id": "e-abcb0b2df097f7d13c7d4444",
+            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
+            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-09-09",
+            "reasons": [
+              "parent"
+            ]
+          },
+          {
+            "id": "e-71636bdf3605352a4ea33ebc",
+            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
+            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+            "source_type": "企业或机构官方发布",
+            "event_date": "2026-04-22",
+            "reasons": [
+              "related"
+            ]
+          }
+        ],
+        "state": "review_existing"
+      },
+      {
         "id": "w-ai-ran-cpu",
         "title": "AI-RAN 规模商用由 CPU 原生路线先实现",
         "related_verified_events": 5,
@@ -41303,54 +41544,6 @@
             "source_url": "https://www.akamai.com/newsroom/press-release/akamai-launches-ai-grid-intelligent-orchestration-for-distributed-inference-across-4400-edge-locations",
             "source_type": "企业或机构官方发布",
             "event_date": "2026-03-16",
-            "reasons": [
-              "related"
-            ]
-          }
-        ],
-        "state": "review_existing"
-      },
-      {
-        "id": "o-coherent",
-        "title": "相干光与 oDSP 演进",
-        "related_verified_events": 4,
-        "candidate_evidence": [
-          {
-            "id": "e-o-dci-tejas-20261221",
-            "title": "Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路",
-            "source_url": "https://www.tejasnetworks.com/press-and-news/tejas-networks-successfully-delivers-a-multi-terabit-long-haul-dwdm-link-to-powertel-for-data-center-interconnectivity-dci/",
-            "source_type": "厂商官方新闻稿",
-            "event_date": "2026-12-21",
-            "reasons": [
-              "related"
-            ]
-          },
-          {
-            "id": "e-3fca8079600546da742aff41",
-            "title": "Ciena 与 Internet2 在生产光网完成2104公里 800G 相干可插拔试验",
-            "source_url": "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-11-17",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-abcb0b2df097f7d13c7d4444",
-            "title": "OIF 正式发布 1600ZR 相干接口实施协议：单波1.6T、120公里",
-            "source_url": "https://www.oiforum.com/oif-releases-critical-1600zr-coherent-interface-ia-doubling-capacity-per-wavelength-for-data-center-interconnects/",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-09-09",
-            "reasons": [
-              "parent"
-            ]
-          },
-          {
-            "id": "e-71636bdf3605352a4ea33ebc",
-            "title": "Marvell 收购 Polariton：将等离激元调制引入下一代相干光器件",
-            "source_url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
-            "source_type": "企业或机构官方发布",
-            "event_date": "2026-04-22",
             "reasons": [
               "related"
             ]
@@ -43876,6 +44069,18 @@
           "source_type": "厂商官方技术博客",
           "checked_date": "2026-12-23",
           "parent": "n-intel"
+        },
+        {
+          "id": "evt-e4303f0e5906f8e0e21148e571f3aee0",
+          "event_key": "uniti-nokia-800ge-single-fiber-pair-trial-20261112",
+          "evidence_id": "e-c5544fb13dfde68c3669e9fb",
+          "title": "Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用",
+          "event_date": "2026-11-12",
+          "date_precision": "day",
+          "source_url": "https://investor.uniti.com/news-releases/news-release-details/uniti-demonstrates-industrys-first-single-fiber-800g-service",
+          "source_type": "公司新闻稿（GlobeNewswire，Uniti 投资者关系页）",
+          "checked_date": "2027-01-02",
+          "parent": "o-dci"
         },
         {
           "id": "evt-e4ca13e71678f2219b607369156d14d5",
@@ -47162,6 +47367,14 @@
           "referenced_ids": []
         },
         {
+          "id": "task-2e6453febbf1fceda3e79680ab59f499",
+          "kind": "semantic_enrichment",
+          "target_id": "e-c5544fb13dfde68c3669e9fb",
+          "priority": 15,
+          "reason": "按实体、关系、研究判断顺序完成语义清单；歧义继续待审。",
+          "referenced_ids": []
+        },
+        {
           "id": "task-30aef6b5977359cb9a03647854d4ab26",
           "kind": "semantic_enrichment",
           "target_id": "e-57e1be1d2632667eb37ac04b",
@@ -47922,6 +48135,7 @@
             "e-362826c558e046ae7a7c5388",
             "e-d6081968ec32a02da152d860",
             "e-3fca8079600546da742aff41",
+            "e-c5544fb13dfde68c3669e9fb",
             "e-abcb0b2df097f7d13c7d4444",
             "e-cc1ee7c9d1b6c261d4229015",
             "e-42ad5697a6e501960ecf7d7a"
@@ -48155,6 +48369,7 @@
           "referenced_ids": [
             "e-o-dci-tejas-20261221",
             "e-3fca8079600546da742aff41",
+            "e-c5544fb13dfde68c3669e9fb",
             "e-abcb0b2df097f7d13c7d4444",
             "e-71636bdf3605352a4ea33ebc"
           ]
@@ -48371,15 +48586,15 @@
       ],
       "feedback": [],
       "metrics": {
-        "events": 191,
+        "events": 192,
         "active_assertion_anchors": 128,
         "superseded_assertion_anchors": 9,
         "structured_active_anchors": 118,
-        "tasks": 147,
+        "tasks": 148,
         "feedback_receipts": 0,
         "feedback_closed": 0
       },
-      "snapshot": "4235ae531b30f4097a6805addd877505264356423b02c310685247cff441f44e"
+      "snapshot": "0fc26e399e33b9f756e44b360f4edeea2e77c452b60704868e27f0ceb569a414"
     }
   },
   "trends": {
@@ -48526,7 +48741,7 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 8,
+        "not_relevant": 9,
         "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
@@ -48582,7 +48797,7 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 7,
+        "not_relevant": 8,
         "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
@@ -48638,7 +48853,7 @@
             "path": "trends/bindings/2027-01-02-dci-cpo.json"
           }
         ],
-        "not_relevant": 8,
+        "not_relevant": 9,
         "pending_bindings": 0,
         "days_to_horizon": 365,
         "verdict": null,
@@ -48748,7 +48963,7 @@
             "path": "nodes/e-82f3fd35504808ae8be1d23c.md"
           }
         ],
-        "not_relevant": 8,
+        "not_relevant": 9,
         "pending_bindings": 0,
         "days_to_horizon": 731,
         "verdict": null,
@@ -51184,7 +51399,7 @@
       {
         "id": "o-dci",
         "title": "跨数据中心光互联",
-        "signals": 9
+        "signals": 10
       },
       {
         "id": "o-dmb",

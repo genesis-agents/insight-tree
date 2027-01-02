@@ -129,6 +129,7 @@
             - [Nokia、t3 Broadband 与 Aureon 披露北达科他至芝加哥 100 Tb/s 光网络部署](nodes/e-2b2fb65a6d9c0ccc5f14a416.md) · 已核实
             - [Tejas 为 PowerTel 开通超过 7 Tbps 长途 DCI 链路](nodes/e-o-dci-tejas-20261221.md) · 已核实
           - [GÉANT 两条跨大西洋路由投运：15 年 IRU 专用频谱可扩至约 10 Tbps，Nokia 相干光平台承载](nodes/e-d6081968ec32a02da152d860.md) · 已核实
+          - [Uniti Wholesale 与 Nokia 完成单光纤对 800GE 业务试验：Chicago–Lexington，预计 2027 年一季度商用](nodes/e-c5544fb13dfde68c3669e9fb.md) · 已核实
       - [光通信 AI4S 与自动化实验](nodes/o-discovery.md) · 结构
         - [光子结构逆向设计](nodes/o-inverse.md) · 待核实
           - [建立物理约束与制造约束的验证集](nodes/q-o-inverse.md) · 待研究
