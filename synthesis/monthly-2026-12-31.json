@@ -1,0 +1,1666 @@
+{
+  "version": 5,
+  "agent": "periodic-synthesis",
+  "cadence": "monthly",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "review_date": "2027-01-02",
+  "base_sha": "8ecfdee5991d4d9ffe3b859dd22ee17465af1feb",
+  "title": "2026 年 12 月月报：后量子期限、AI-RAN 商用与电力约束",
+  "coverage": "覆盖 2026-12-01 至 2026-12-31 事件日期的 135 条已核实证据，以及本月新入库的 161 条证据（含历史补录）；三大主题全部审视，37 个待命题化信号簇逐一处置。",
+  "comparison": "与 11 月月报相比，本月证据量大幅增加，北美无线（AI-RAN）、后量子密码与数据中心电力三条线首次同时出现多方独立事件；11 月月报未形成关键趋势，本月形成 5 项关键趋势与 3 项深度研判。",
+  "summary": "本月三件事最值得关注：一是后量子迁移由标准转入期限驱动，NIST 给出 P-256/Ed25519 2027 年底后禁用；二是 AI-RAN 在 T-Mobile、Verizon、Orange 等商用网络承载流量，GPU、CPU 与自研芯片三条路线并存；三是 PJM、ERCOT 公布的容量缺口使数据中心以可中断负荷换取并网速度。KV 缓存独立成层与空芯光纤进入生产路由是另外两条增强中的技术趋势。",
+  "stats": {
+    "nodes": 278,
+    "verified_evidence": 200,
+    "entities": 328,
+    "themes": 3,
+    "domains": 7,
+    "branches": 18,
+    "period_events": 135,
+    "imprecise_event_dates": 3
+  },
+  "key_trends": [
+    {
+      "title": "后量子迁移由标准发布转入期限驱动：美国与加拿大监管机构同月给出弃用时间表",
+      "headline": "后量子迁移进入期限驱动阶段",
+      "short": "PQC 期限驱动",
+      "priority": "高",
+      "change": "增强",
+      "assessment": "12 月内监管侧连续给出时间约束：NSA 12-02 要求国家安全系统立即加速迁移；NIST 12-03 声明将发布更激进的量子脆弱算法弃用时间表，12-30 公布 P-256 与 Ed25519 即刻弃用、2027 年底后禁用；加拿大 OSFI 12-11 要求联邦金融机构加速迁移并纳入持续监管评估。部署侧同步出现默认开启：Google 公布 Android 2027 年 1 月以 X25519MLKEM768 为 TLS 1.3 首选密钥交换，Aviatrix 10.2 默认开启混合 ML-KEM-1024，BT 与 Ciena 在 510 公里城际光纤上部署 ML-KEM。变化在于驱动力从“标准可用”变成“期限倒逼”。",
+      "boundary": "期限针对美国联邦与国家安全系统、加拿大联邦金融机构；其他行业与地区没有同等强制。默认开启的是密钥交换（ML-KEM 混合），证书与签名链迁移仍滞后。本条不判断量子计算机何时具备破解能力。",
+      "implication": "通信与网络设备的 TLS/IPsec/SSH 栈需要在 2027 年内给出混合密钥交换默认配置和签名迁移路线；受限链路（卫星、V2X、IoT）的握手开销是下一阶段的工程瓶颈。",
+      "signals": "确认信号：更多行业或地区监管发布带日期的弃用表；主流浏览器与云厂商把后量子签名证书纳入默认。否定信号：NIST 推迟 2027 年底禁用期限，或大规模回退默认混合密钥交换。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "试点项目",
+          "basis": "Android 与 Aviatrix 默认开启混合 ML-KEM，BT/Ciena 在商用城际光纤部署。",
+          "evidence_ids": [
+            "e-cba27177366aa86fae2a0368",
+            "e-bc0c70d58eaaf4d898fe71c9",
+            "e-2dd96597548fa88142766054"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "",
+          "basis": "多家监管同月发布带日期的迁移要求，采购与合规需求被时间表拉动。",
+          "evidence_ids": [
+            "e-6fde99dd770f789ebfe185e1",
+            "e-abe21b8ee24a3908ce7a5e67",
+            "e-a86d17d0e9b741d130c46772"
+          ]
+        }
+      ],
+      "next_check": "2027 年 1 月核对 Android 默认切换是否如期发生；跟踪 NIST 正式弃用文件的发布，以及其他行业与地区监管是否跟进。",
+      "evidence_ids": [
+        "e-6fde99dd770f789ebfe185e1",
+        "e-1dfa569964c0647af3779200",
+        "e-a86d17d0e9b741d130c46772",
+        "e-abe21b8ee24a3908ce7a5e67",
+        "e-cba27177366aa86fae2a0368",
+        "e-bc0c70d58eaaf4d898fe71c9",
+        "e-2dd96597548fa88142766054"
+      ],
+      "counter_evidence_ids": [
+        "e-5ccd64236276a6b86dfb6baf"
+      ],
+      "related_ids": [
+        "sec-pqc"
+      ]
+    },
+    {
+      "title": "AI-RAN 从外场试验进入商用站点，RAN 计算平台出现 GPU、通用 CPU 与自研芯片三条路线",
+      "headline": "AI-RAN 进入商用站点，计算平台路线分化",
+      "short": "AI-RAN 商用化",
+      "priority": "高",
+      "change": "增强",
+      "assessment": "12 月内多家运营商在商用网络承载 AI-RAN：T-Mobile 12-03 在少数商用站点以 Nokia 构建、NVIDIA Aerial RAN Compute 承载真实用户流量；Ericsson 12-11 称其 AI RAN 已在商用客户网络超过 6 万个站点运行，基于自研 Ericsson Silicon；Verizon 与 Samsung 12-10 上线基于 Intel Xeon 6 SoC 的 vRAN 商用站点，Samsung 12-22 称 CPU 原生 AI 现场试验下行吞吐平均提升约 20%；Ericsson 与 Orange Spain 马德里现网 AI 链路自适应频谱效率提升 10%。同一功能出现 GPU、通用 CPU、自研基带芯片三种承载方式。",
+      "boundary": "增益数字均为厂商自报，Orange 的 10% 未给出对比基线；T-Mobile 为“少数站点”。Ericsson 的 6 万站点口径可能包含早期软件功能，不等同于 GPU 化 RAN。本条不判断哪条路线胜出。",
+      "implication": "RAN 算力选型成为运营商与设备商的核心决策：GPU 路线押注 AI 与 RAN 共享算力，CPU/自研芯片路线强调单站功耗与成本。我们的 RAN 智能研究应以“单位站点功耗与成本下的增益”而非绝对增益作为评价口径。",
+      "signals": "确认信号：运营商公布 AI-RAN 站点规模与单站功耗数据；第二家北美运营商在 GPU 路线上扩大部署。否定信号：已部署运营商回退或冻结 AI-RAN 功能，或第三方测试否定 10%–20% 增益。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "现场试验",
+          "basis": "多家运营商商用网络承载真实流量。",
+          "evidence_ids": [
+            "e-dbaf909ea5fcbad7450a9d72",
+            "e-a4de66cea520476845100b4b",
+            "e-592ec3119273aa43b72c1122"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "",
+          "basis": "设备商与芯片商同月发布商用数据，并以增益百分比作宣传口径。",
+          "evidence_ids": [
+            "e-a9a6713cd732cce12f852ab2",
+            "e-2067040fec9cdb50683e0733"
+          ]
+        }
+      ],
+      "next_check": "跟踪 T-Mobile 是否公布站点规模；核对 Ericsson 6 万站点的功能口径；关注 SoftBank 2027 年现场试验。",
+      "evidence_ids": [
+        "e-dbaf909ea5fcbad7450a9d72",
+        "e-a4de66cea520476845100b4b",
+        "e-592ec3119273aa43b72c1122",
+        "e-2067040fec9cdb50683e0733",
+        "e-a9a6713cd732cce12f852ab2",
+        "e-479d73e703b9091a41da3823"
+      ],
+      "related_ids": [
+        "w-arch"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "推理 KV 缓存成为独立的网络与存储层：远端内存、分层 I/O 与准入控制同月密集出现",
+      "headline": "KV 缓存成为独立的网络与存储层",
+      "short": "KV 独立成层",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "12 月下旬多项工作把 KV 缓存从 GPU 显存中拆出来单独调度：Rivus 经 RDMA 从远端 CPU 内存提供 KV，达到本地 GPU 性能的 95.4%–99.7%；Atrium 把解码副本做成唯一 KV 主副本；SluiceKV 协调分层 KV I/O 与 GPU 准入，TTFT 目标达成率升至 94.38%；RampMeter 处理智能体推理的 KV 容量亚稳崩溃；vLLM 为 Mooncake Store 增加 SSD 层；llm-d 在 TPU 上引入三层 KV 缓存；Cloudflare 多模态推理分离架构上线生产。KV 的位置、迁移与准入成为系统设计的一等问题。",
+      "boundary": "多数为论文与开源项目，生产证据仅 Cloudflare 一例；各工作的基线与负载不同，数值不可横向比较。",
+      "implication": "推理集群网络的流量结构在变：KV 搬运成为东西向主流量之一，RDMA/CXL 与存储网络的时延和带宽直接影响 TTFT。KVDN 研究应把“KV 命中率—搬运带宽—准入”联合建模。",
+      "signals": "确认信号：云厂商公布独立 KV 存储服务或计费项；主流推理框架默认启用远端 KV 层。否定信号：长上下文压缩（如 3 bit KV）使远端 KV 需求下降。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "现场试验",
+          "previous": "",
+          "basis": "论文原型密集，开源框架已集成分层 KV，Cloudflare 有生产部署。",
+          "evidence_ids": [
+            "e-fcba3834e3508050619769a9",
+            "e-b873343eed9733be921f40ca",
+            "e-9a5685a750a3733ac422f1a5"
+          ]
+        },
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "",
+          "basis": "开源框架与生产系统开始内置远端/分层 KV。",
+          "evidence_ids": [
+            "e-n-kv-llmd-tpu-20261222",
+            "e-9a5685a750a3733ac422f1a5"
+          ]
+        }
+      ],
+      "hype_gap": "缺少 KV 存储产品的出货量、收入或采购披露，无法定位市场预期阶段。",
+      "next_check": "跟踪 AWS、Google 是否推出独立 KV 缓存服务；核对 Mooncake/llm-d 在生产中的采用披露。",
+      "evidence_ids": [
+        "e-fcba3834e3508050619769a9",
+        "e-962bd363a12fcfc2238487d9",
+        "e-e40d5f24784852c4c2cc85d4",
+        "e-e18fd34e3b49d769b93a2363",
+        "e-b873343eed9733be921f40ca",
+        "e-n-kv-llmd-tpu-20261222",
+        "e-9a5685a750a3733ac422f1a5"
+      ],
+      "counter_evidence_ids": [
+        "e-43bdf34ff0831eb9939a2fe1"
+      ],
+      "related_ids": [
+        "n-kvdn"
+      ]
+    },
+    {
+      "title": "数据中心并网从“排队等容量”转向“以可中断负荷换接入速度”",
+      "headline": "数据中心以可中断负荷换取更快并网",
+      "short": "柔性并网",
+      "priority": "中",
+      "change": "新兴",
+      "assessment": "ERCOT 12-10 数据中心影响报告显示 252 个大负荷中 234 个（155,555 MW）通过 Batch Zero 核查；PJM 12-22 将 2029/2030 容量拍卖缺口扩至 16,313 MW，数据中心负荷为首要驱动，并拟对未带自有电源的大负荷实行非 firm 供电。应对方式同月出现两类：Camus 与 PPL 扩大 FlexConnect，以电网状态运行限额换更快接入；Vistra/Helix 以 486 MW 模块化燃气先行供电，NRG 为约 1 GW 负荷在厂址共建 1.2 GW 燃气机组。",
+      "boundary": "PJM 的非 firm 供电仍为拟议；ERCOT 核查合格不等于实际建成。自建燃气与柔性并网是并行路线，本条不判断比例。",
+      "implication": "推理负载若能按电网信号降载或跨站点迁移，就能换取更快接入；这使负载编排与功率遥测（单请求能耗归因）成为基础设施能力。",
+      "signals": "确认信号：PJM 正式通过非 firm 大负荷规则；更多公用事业推出柔性接入合同。否定信号：监管否决非 firm 方案，或数据中心普遍选择自建电源而不接受限额。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "试点项目",
+          "previous": "",
+          "basis": "FlexConnect 等柔性并网合同与共址燃气项目同月出现。",
+          "evidence_ids": [
+            "e-34317325746f602708d10d78",
+            "e-ac93d383b606cb804ac35eae",
+            "e-235db6fabbc7e4b729e00de7"
+          ]
+        }
+      ],
+      "hype_gap": "缺少柔性并网合同的规模与价格披露，无法定位市场预期阶段。",
+      "next_check": "跟踪 PJM 大负荷规则的 FERC 申报；核对 Camus/PPL 接入项目的实际容量。",
+      "evidence_ids": [
+        "e-44a3a7587444562d448ac4a7",
+        "e-cb4d733a437856bacd360b5f",
+        "e-34317325746f602708d10d78",
+        "e-ac93d383b606cb804ac35eae",
+        "e-235db6fabbc7e4b729e00de7"
+      ],
+      "related_ids": [
+        "ai-grid-workload-orchestration"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "空芯光纤从试验进入生产路由：Azure 累计 1.5 万公里，商用设备完成 C+L 波段长距传输",
+      "headline": "空芯光纤进入生产路由",
+      "short": "空芯光纤生产化",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "Microsoft 12-15 披露 Azure 空芯光纤累计完成 15,000 公里建设，生产路由承载业务流量；香港理工大学与阿里云等 12-28 用全商用设备在 C+L 波段完成 249 公里单向 77.6 Tb/s 现场传输；10 月 Colt 与 Relativity 在伦敦现网完成验证部署。空芯光纤的低时延优势从单链路试验走向云厂商生产网络。",
+      "boundary": "生产规模证据主要来自 Microsoft 一家；其余为现场试验。成本、熔接与运维数据未公开。",
+      "implication": "数据中心互联的时延预算可能被重写：同等时延下可拉远站点间距，影响区域算力集群选址与 DCI 设计。",
+      "signals": "确认信号：第二家云厂商公布空芯光纤生产部署；光缆厂商公布量产产能。否定信号：Microsoft 停止扩建或公布可靠性问题。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "商用导入",
+          "previous": "现场试验",
+          "basis": "Azure 生产路由承载业务流量，商用设备完成长距传输。",
+          "evidence_ids": [
+            "e-88e6d2430e56e5470bc9bb2a",
+            "e-82f3fd35504808ae8be1d23c"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "",
+          "basis": "云厂商公开累计建设里程，学研与运营商同步发布现场结果。",
+          "evidence_ids": [
+            "e-88e6d2430e56e5470bc9bb2a",
+            "e-af43e8228c6da80a0b475c0e"
+          ]
+        }
+      ],
+      "next_check": "跟踪 Relativity 之外的空芯光纤供应商，以及其他云厂商的部署披露。",
+      "evidence_ids": [
+        "e-88e6d2430e56e5470bc9bb2a",
+        "e-82f3fd35504808ae8be1d23c",
+        "e-af43e8228c6da80a0b475c0e"
+      ],
+      "related_ids": [
+        "o-transport"
+      ],
+      "counter_evidence_ids": []
+    }
+  ],
+  "clues": [
+    {
+      "title": "投机解码开始直接读取目标模型的远端 KV 状态，草稿模型与推理状态网络耦合",
+      "headline": "投机解码读取远端 KV 状态",
+      "short": "草稿读远端 KV",
+      "priority": "低",
+      "change": "新兴",
+      "assessment": "BIFOCAL 直接读取目标模型远端 KV 做长上下文投机解码，128K 下草稿 KV 减少超过 99.6%；LEND 用目标模型一组注意力头为草稿模型读远端 KV，4K 训练处理 1M token；TorchSpec 把草稿训练拆到独立 GPU 池。",
+      "boundary": "均为 12 月下旬论文，未见生产部署。",
+      "implication": "投机解码可能成为 KV 网络的新消费者，增加跨节点 KV 读取。",
+      "signals": "确认信号：推理框架把远端 KV 草稿纳入默认实现。否定信号：本地小草稿模型在长上下文下已足够。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "论文原型。",
+          "evidence_ids": [
+            "e-8fa23614d18ed76e48b6b7e0",
+            "e-2d74ef904bedc3214d6a55be"
+          ]
+        }
+      ],
+      "next_check": "跟踪 vLLM/SGLang 是否合入相关实现。",
+      "evidence_ids": [
+        "e-8fa23614d18ed76e48b6b7e0",
+        "e-2d74ef904bedc3214d6a55be",
+        "e-295b63f4e4db8e3dbd464b19"
+      ],
+      "related_ids": [
+        "n-kvdn"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "光路交换进入运营商暗光纤网络，GPU 放置开始考虑光重构等待",
+      "headline": "光路交换进入运营商暗光纤",
+      "short": "OCS 入运营商网",
+      "priority": "低",
+      "change": "新兴",
+      "assessment": "iPronics 硅光光路交换机在葡萄牙 Oasis Networks 暗光纤网络部署；TempoRank 用 GPU 放置最小化可重构光网络集合通信的重构等待。",
+      "boundary": "运营商部署仅一例，规模未披露。",
+      "implication": "光路交换从数据中心内部扩展到城域暗光纤，可重构光层需要与上层调度联动。",
+      "signals": "确认信号：北美运营商部署光路交换。否定信号：该部署停留在试点。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "试点项目",
+          "previous": "",
+          "basis": "单一运营商部署。",
+          "evidence_ids": [
+            "e-362826c558e046ae7a7c5388"
+          ]
+        }
+      ],
+      "next_check": "跟踪 iPronics 与其他运营商的后续订单。",
+      "evidence_ids": [
+        "e-362826c558e046ae7a7c5388",
+        "e-2ffd0169fd31880bc931f62a"
+      ],
+      "related_ids": [
+        "o-switch"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "托管专用光网络（MOFN）产品化：Zayo 推出可选建设—运营—移交模式",
+      "headline": "托管专用光网络走向产品化",
+      "short": "MOFN 产品化",
+      "priority": "低",
+      "change": "延续",
+      "assessment": "Zayo 12-04 发布 Flexible MOFN，提供专用 L1 光网络托管与可选建设—运营—移交；12-17 公布 15,000 路由英里扩建；GÉANT 两条跨大西洋路由以 15 年 IRU 专用频谱投运。",
+      "boundary": "为运营商产品发布，客户与规模未披露。",
+      "implication": "大客户获取专用光层的方式从自建暗光纤转向托管频谱与 MOFN。",
+      "signals": "确认信号：云厂商公开采用 MOFN 扩建区域网络。否定信号：产品无客户披露。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "",
+          "basis": "产品发布并有扩建计划。",
+          "evidence_ids": [
+            "e-21aa1cbcea3487ebf8063488",
+            "e-eb369291255846a7f4ca1681"
+          ]
+        }
+      ],
+      "next_check": "跟踪 Zayo、Lumen 的 MOFN 客户公告。",
+      "evidence_ids": [
+        "e-21aa1cbcea3487ebf8063488",
+        "e-eb369291255846a7f4ca1681",
+        "e-d6081968ec32a02da152d860"
+      ],
+      "related_ids": [
+        "o-switch"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "海外 5G-A 整网替换与宽带 Massive MIMO 交付持续，北美之外的无线资本开支仍在扩张",
+      "headline": "海外 5G-A 整网替换持续推进",
+      "short": "海外 5G-A 替换",
+      "priority": "低",
+      "change": "延续",
+      "assessment": "华为与 Zain Bahrain 签署五年整网替换升级 5G-A 框架；华为与 Zong 交付巴基斯坦首个大规模 5G 室内网络；Ericsson 向 KDDI 交付 600 MHz 瞬时带宽 Massive MIMO 射频。",
+      "boundary": "作为北美之外的对比样本，不计入北美判断。",
+      "implication": "宽带多载波射频成为中频段扩容的主流形态。",
+      "signals": "确认信号：北美运营商采购 600 MHz 瞬时带宽射频。否定信号：无。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "规模复制",
+          "previous": "",
+          "basis": "多地商用交付。",
+          "evidence_ids": [
+            "e-6900552ab1e1bb3e5d9df263",
+            "e-85f3e7bc5ced21cf21b4c4b3"
+          ]
+        }
+      ],
+      "next_check": "核对北美运营商中频段扩容的射频规格。",
+      "evidence_ids": [
+        "e-6900552ab1e1bb3e5d9df263",
+        "e-5a6e57f50f0a04b7f813da1d",
+        "e-85f3e7bc5ced21cf21b4c4b3"
+      ],
+      "related_ids": [
+        "w-arch"
+      ],
+      "counter_evidence_ids": []
+    }
+  ],
+  "major_topics": [
+    {
+      "title": "机架内互连：以太网纵向扩展与短距光 I/O 同时推进",
+      "headline": "机架内互连走向以太网与短距光 I/O",
+      "short": "机架互连演进",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "电侧：Marvell 12-01 称专用 UALink 交换芯片已无市场，头部客户转向以太网纵向扩展；IEEE 12-09 批准 802.3dj（1.6 Tb/s 以太网）；Credo 营收同比增长 101.5%。光侧：Avicena 与 Ennostar 合作量产 LightBundle microLED 光互联；Kopin 与 Fabric.AI 将在 CES 2027 首展 microLED 光互联；MetaOptics 与 UT Austin 研究玻璃基金属透镜 CPO；星钥光子 8 英寸硅光量产线通线。",
+      "boundary": "以太网化的明确证据只有 Marvell 一家的表态；microLED 光互联仍在量产准备阶段，未见规模出货。",
+      "implication": "超节点互联研究应同时覆盖“以太网承载纵向扩展语义”和“短距低功耗光 I/O 替代铜缆”两条线，并评估二者的组合。",
+      "signals": "确认信号：以太网 scale-up 交换首批出货；microLED 光互联公布量产客户。否定信号：UALink 交换芯片量产点名客户。",
+      "stages": [
+        {
+          "curve": "技术成熟",
+          "phase": "原型验证",
+          "previous": "",
+          "basis": "microLED 与金属透镜 CPO 处于量产准备与研究阶段。",
+          "evidence_ids": [
+            "e-2e34535db642df76aaf9111f",
+            "e-1b8ea66d21f27412401f023c"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "",
+          "basis": "以太网互连相关厂商营收高增长，专用协议厂商退出。",
+          "evidence_ids": [
+            "e-623b39b71cc769727be98a3b",
+            "e-1c1705d32c94bf85bdbec373"
+          ]
+        }
+      ],
+      "next_check": "CES 2027 核对 Kopin/Fabric.AI 公布的带宽与能效数据；跟踪 UALink 联盟对 Marvell 退出的回应。",
+      "evidence_ids": [
+        "e-1c1705d32c94bf85bdbec373",
+        "e-9435a4fd45d1b8afd6a14acf",
+        "e-623b39b71cc769727be98a3b",
+        "e-2e34535db642df76aaf9111f",
+        "e-6792573a9675bbcabbb97805",
+        "e-1b8ea66d21f27412401f023c",
+        "e-d9fd6d8f5ac14dd2851fe5d2"
+      ],
+      "related_ids": [
+        "n-fabric",
+        "o-device"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "推理软件栈跨硬件移植加速：同一模型同月覆盖 NVIDIA、AMD、Intel 与国产加速器",
+      "headline": "推理软件栈快速跨硬件移植",
+      "short": "推理栈跨硬件",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "Qwen4-35B-A3B 12-07 发布后，vLLM 0.36.0（12-25）即支持其 MoE 跨 NVIDIA、AMD ROCm 与 Intel XPU；Intel 12-23 公布 D270 上该模型的推理实测；vLLM 新增 ROCm MXFP6 线性内核；lmdeploy 为昇腾增加 GLM-5.3-Flash 量化推理；Moonshot 开源 MoonEP-PPU，BFPS 在 256 张昇腾 950DT 上加速注意力；NumericBridge 开源框架自动诊断 GPU 与 NPU 栈间数值差异。",
+      "boundary": "移植速度以开源发布日期衡量，不代表各硬件上的性能对等；数值一致性问题本身说明移植并非无成本。",
+      "implication": "加速器竞争的门槛从“能否运行”转向“低精度格式与 MoE 通信的性能”；数值一致性工具成为多硬件部署的必要环节。",
+      "signals": "确认信号：主流框架对新模型实现首日多硬件支持。否定信号：新模型仅在单一硬件上提供优化内核。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "规模复制",
+          "previous": "",
+          "basis": "主流开源框架同月覆盖多家硬件。",
+          "evidence_ids": [
+            "e-0a52ba949465d704a45a60b0",
+            "e-c4b638a9f3dc90e28b7e6281"
+          ]
+        }
+      ],
+      "hype_gap": "缺少各硬件推理市场份额或采购数据，无法定位市场预期阶段。",
+      "next_check": "跟踪 Qwen4 等新模型在各硬件上的首日支持与性能披露。",
+      "evidence_ids": [
+        "e-21547162b31307a3991e1f4c",
+        "e-0a52ba949465d704a45a60b0",
+        "e-d541cd30592eaed7e483cabd",
+        "e-c4b638a9f3dc90e28b7e6281",
+        "e-23e371bbda7ab66114b3cd42",
+        "e-7f2eaa2d09fdca1ee19d15fe",
+        "e-76e1f084b8cf28f2552b5e68",
+        "e-d90644965dde0f44e3f77d25"
+      ],
+      "related_ids": [
+        "ai-operator-compiler",
+        "n-fabric"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "智能体安全控制面进入并购整合期：网络与数据安全厂商同月收购智能体安全公司",
+      "headline": "智能体安全进入并购整合期",
+      "short": "智能体安全并购",
+      "priority": "中",
+      "change": "增强",
+      "assessment": "F5 12-03 宣布收购 Zenity（智能体可观测与授权）；Arctic Wolf 12-21 签署收购 RAD Security；Palo Alto Networks 12-23 拟收购 Terra Security；Proofpoint 12-28 完成约 63 亿美元收购 Varonis。技术侧：Airia 把智能体身份与委托控制装进 AI 控制面；ATLAS-Scope 分离智能体记忆与工具权限，未授权调用成功率压至 0.84%；ProtoGuard 以形式化协议治理多智能体协作。",
+      "boundary": "并购金额多数未披露；技术工作多为论文。本条不判断智能体攻击的实际发生率。",
+      "implication": "智能体身份、授权与工具调用审计正在被并入现有网络与数据安全平台；网络侧需要能识别与约束智能体流量的策略点。",
+      "signals": "确认信号：被收购产品在 2027 年上半年并入主平台正式发布。否定信号：并购后产品线被关停。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "早期商用",
+          "previous": "",
+          "basis": "多家安全厂商通过并购获得智能体安全产品。",
+          "evidence_ids": [
+            "e-2a83a69dd980f1033c0dc40d",
+            "e-158405ae5c7b65e1a5a7f1ca"
+          ]
+        },
+        {
+          "curve": "市场预期",
+          "phase": "期望升温",
+          "previous": "",
+          "basis": "一个月内四起相关并购。",
+          "evidence_ids": [
+            "e-2a83a69dd980f1033c0dc40d",
+            "e-5969d90718702c7df9754d4a",
+            "e-c2da9254bbb6a1798e163c7c"
+          ]
+        }
+      ],
+      "next_check": "跟踪 F5/Zenity 与 Palo Alto/Terra 的交割与产品整合公告。",
+      "evidence_ids": [
+        "e-2a83a69dd980f1033c0dc40d",
+        "e-5969d90718702c7df9754d4a",
+        "e-158405ae5c7b65e1a5a7f1ca",
+        "e-c2da9254bbb6a1798e163c7c",
+        "e-8bae84526f50f2966cf79e6d",
+        "e-6a72acb5c44da8692e9cf625",
+        "e-e87fe329bb27286222f26868"
+      ],
+      "related_ids": [
+        "sec-runtime-defense",
+        "sec-ai-native"
+      ],
+      "counter_evidence_ids": []
+    },
+    {
+      "title": "卫星直连手机：监管扩频、运营商合资与终端芯片同月推进",
+      "headline": "卫星直连手机在监管与产业两侧推进",
+      "short": "卫星直连推进",
+      "priority": "低",
+      "change": "增强",
+      "assessment": "FCC 12-21 发布卫星直连 NPRM，SCS 频段拟由 5 个扩至 11 个；AT&T、T-Mobile 与 Verizon 合资企业选定 AST SpaceMobile 为首个战略伙伴；Rocket Lab 完成收购 Iridium；三星 Exynos Modem 2700 量产，支持 NR-NTN。",
+      "boundary": "NPRM 为拟议规则；AST 仍无商用服务（见 11 月财报）。",
+      "implication": "卫星直连从单一运营商合作转向三大运营商共同参与，频谱规则是下一步关键。",
+      "signals": "确认信号：FCC 通过扩频规则；AST 开始商用服务。否定信号：NPRM 被大幅收窄。",
+      "stages": [
+        {
+          "curve": "产业落地",
+          "phase": "生态组建",
+          "previous": "",
+          "basis": "监管、运营商合资、终端芯片同时推进。",
+          "evidence_ids": [
+            "e-682e0dff5289361110fcb557",
+            "e-8978553a8ccbe4bd38c91713"
+          ]
+        }
+      ],
+      "next_check": "跟踪 NPRM 评论期与 AST 首批商用时间。",
+      "evidence_ids": [
+        "e-682e0dff5289361110fcb557",
+        "e-8978553a8ccbe4bd38c91713",
+        "e-dc29a268c7324ee8939eabde",
+        "e-cbc79a76e59a7b23b78caae3"
+      ],
+      "counter_evidence_ids": [
+        "e-a8efab6ffd25211bf6079aee"
+      ],
+      "related_ids": [
+        "w-air",
+        "w-arch"
+      ]
+    }
+  ],
+  "intake_triage": [
+    {
+      "id": "e-04b5d45af1e6fe6028b6ee13",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-03 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-053c0d469e99d571747ac2fc",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-0647524e5e0bb6d4cc3dc817",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-071a7ad4a0538da550b9400c",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-05-14 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-09dca9f505e9507929cb97cd",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-06-08 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-0affe8e898e5eb3f0360513b",
+      "decision": "暂不纳入",
+      "reason": "属网络原生智能的单一研究或产品，本月未形成跨事件判断。"
+    },
+    {
+      "id": "e-0f1b24afbbae4bd95e5fc1a3",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-1053391891b0c06b8e1a6b5a",
+      "decision": "暂不纳入",
+      "reason": "属加速器与存储架构的单项技术报告，本月未与其他事件形成跨事件判断，保留观察。"
+    },
+    {
+      "id": "e-1173d7fe8c68146d7c3ddcad",
+      "decision": "并入既有判断",
+      "reason": "与本期“后量子迁移进入期限驱动”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-1372474ed70dde01550ec365",
+      "decision": "并入既有判断",
+      "reason": "属无线网络架构，与本期 AI-RAN 或卫星直连判断同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-1516d443c91f71bd523216dc",
+      "decision": "并入既有判断",
+      "reason": "与本期“后量子迁移进入期限驱动”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-157741701ab0bf5f9200b144",
+      "decision": "并入既有判断",
+      "reason": "属光器件，与本期“机架内互连走向短距光 I/O”主题相关，不单列。"
+    },
+    {
+      "id": "e-175f8ca8a40ec601746d2909",
+      "decision": "并入既有判断",
+      "reason": "属模块化供电，与本期“柔性并网/自建电源”趋势相关，作为背景，不单列。"
+    },
+    {
+      "id": "e-1b1f35eb141e39157d9a7a5a",
+      "decision": "暂不纳入",
+      "reason": "属无线实验平台的单项研究成果，本月未形成跨事件判断。"
+    },
+    {
+      "id": "e-2701672d804aadf91a348dae",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-19 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-279ee1d8ae8417a8466bf4b9",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-2b2fb65a6d9c0ccc5f14a416",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-06-18 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-33e145d5b538ea9f109a1d33",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-343aa5d0d7e98e8c64c0837a",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-3e7143729d056ff82d59ec47",
+      "decision": "并入既有判断",
+      "reason": "属 KV 与推理状态网络，与本期“KV 缓存成为独立的网络与存储层”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-3fca8079600546da742aff41",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-42ad5697a6e501960ecf7d7a",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-16 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-44805219d7be23ed2ea9c046",
+      "decision": "并入既有判断",
+      "reason": "属 KV 与推理状态网络，与本期“KV 缓存成为独立的网络与存储层”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-448afa0de3b15b69129e8bbe",
+      "decision": "暂不纳入",
+      "reason": "属 6G 空口与物理层的单项研究，本月未形成跨事件判断，保留观察。"
+    },
+    {
+      "id": "e-45fcabdece018f7a55138d9f",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-4ada081877438011cdbc4ee5",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-04 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-4f483ac1f20633d8ac54019e",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-54b4e3a22fb130cb10393376",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2027-01-01 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-55934ff14da77a54ed60e8c2",
+      "decision": "并入既有判断",
+      "reason": "属 KV 与推理状态网络，与本期“KV 缓存成为独立的网络与存储层”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-57e1be1d2632667eb37ac04b",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-16 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-592b203ed43f7f2011bb1f6f",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-03 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-5a5396b544689ba3370a0018",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-16 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-5abba90b18557cab50ea147f",
+      "decision": "并入既有判断",
+      "reason": "属无线网络架构，与本期 AI-RAN 或卫星直连判断同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-5de76b1afcfe65ea80e8d49a",
+      "decision": "暂不纳入",
+      "reason": "属加速器与存储架构的单项技术报告，本月未与其他事件形成跨事件判断，保留观察。"
+    },
+    {
+      "id": "e-5de8a6bf156e00477e08eb74",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-02-23 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-5ece3dca2c07a868cea673db",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-6176437a8a88cee9e75d3e05",
+      "decision": "暂不纳入",
+      "reason": "属无线实验平台的单项研究成果，本月未形成跨事件判断。"
+    },
+    {
+      "id": "e-641b369ac302c83f8bdb2d91",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-24 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-67257e4a91868503f4bf3e45",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-08-26 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-6da6d9419225b73afb83dc1f",
+      "decision": "暂不纳入",
+      "reason": "属 6G 空口与物理层的单项研究，本月未形成跨事件判断，保留观察。"
+    },
+    {
+      "id": "e-71636bdf3605352a4ea33ebc",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-04-22 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-753f1ee74534d379bb6bdd31",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2024-02-15 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-768f98b74c822dfe5f205aa9",
+      "decision": "暂不纳入",
+      "reason": "属加速器与存储架构的单项技术报告，本月未与其他事件形成跨事件判断，保留观察。"
+    },
+    {
+      "id": "e-783ae33a25c4813369710336",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-7855168a55f1f21911d4e73f",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-7c64d7d26390da4bff724495",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-03 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-7ee1c3deb7b09ffbf16028bf",
+      "decision": "并入既有判断",
+      "reason": "属无线网络架构，与本期 AI-RAN 或卫星直连判断同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-82c1c76b43e420446caa5a47",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-30 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-867f5644580328d0235f47a8",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-8b343e94deb09ffab4bc23eb",
+      "decision": "并入既有判断",
+      "reason": "与本期“后量子迁移进入期限驱动”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-8b508ad6297b88319f6ee614",
+      "decision": "并入既有判断",
+      "reason": "与本期“智能体安全进入并购整合期”主题同一主线，不单列。"
+    },
+    {
+      "id": "e-8e929fb0823619ca1bee0030",
+      "decision": "并入既有判断",
+      "reason": "属高速光传输，与本期空芯光纤趋势或光网扩容线索同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-8ef1c5df8e7e20313cb874c4",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-07-22 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-8f518bb6e4183958096d6c86",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-23 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-915c151227d89adedf0d9a9b",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-02 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-91ad05a9298763223a9f9333",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-92a6ddbcc22c931af906b426",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2022-08-16 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-962cbf119bca6d05f82e5942",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-02 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-96850bdc38071f0593c165dd",
+      "decision": "并入既有判断",
+      "reason": "与本期“数据中心以可中断负荷换取更快并网”趋势相关，作为背景证据，不单列。"
+    },
+    {
+      "id": "e-a3469812b82d9157b7fefb9e",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-a90d9817edae6eaaad1e1eb3",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-a98e5b510cb88f397b3170cb",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2025-10-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-abcb0b2df097f7d13c7d4444",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-09-09 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-afca875542e299df4d52457a",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-15 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-b222d3526ec64ed779892850",
+      "decision": "并入既有判断",
+      "reason": "属 KV 与推理状态网络，与本期“KV 缓存成为独立的网络与存储层”趋势同一主线，不单列。"
+    },
+    {
+      "id": "e-bb4d7efd13eaab2b6cf6b50d",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-bb82a00a82ccf8aaf475c05a",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-04-07 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c1af66c1f7bd0b4860e67fb8",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-09-15 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c1d60d9d061cf2ba20a538cb",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-24 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c2eabddef42b1a401de8bc44",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c44bd06533fb5bacb728c4f1",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-05 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c5544fb13dfde68c3669e9fb",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c596ea01893fe07357c99198",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-13 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-c8d2fc34491dcebd846ab9d4",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-26 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-cc1ee7c9d1b6c261d4229015",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-05-12 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-cce08ead73a5c8ed2839002b",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-06 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-d5b9e54d3c9425e663c0f9de",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-d7ffd49f5b17128dce3445b5",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-03-11 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-d843efc125f297447c3db377",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-09-15 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-d90f5911df21972f6d227c6d",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-29 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-dc2e85f6943fe0b1bef81082",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-e003b9a288f787604407e710",
+      "decision": "并入既有判断",
+      "reason": "属 AI 集群网络与互联，与本期“机架内互连”主题相关，不单列。"
+    },
+    {
+      "id": "e-e32808120d4db0d372a5feaa",
+      "decision": "并入既有判断",
+      "reason": "属高速光传输，与本期空芯光纤趋势或光网扩容线索同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-e34a024b62da502854260ed6",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-e3a22073a1d53e95f6a75e13",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-11-19 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-e5e4051f4cf8cb7d940ca194",
+      "decision": "并入既有判断",
+      "reason": "与本期“智能体安全进入并购整合期”主题同一主线，不单列。"
+    },
+    {
+      "id": "e-e69b0cf5471056e2980f6b7c",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-e9064eba74468bcc57e123d3",
+      "decision": "并入既有判断",
+      "reason": "属高速光传输，与本期空芯光纤趋势或光网扩容线索同一领域，作为背景，不单列。"
+    },
+    {
+      "id": "e-e9236de18ed25c5e5b7946b1",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-27 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-e98bbc6bcaca0a4fa4a8595b",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-ed61fdcef326ebb848f4f3a0",
+      "decision": "暂不纳入",
+      "reason": "光纤业务并购为单一事件，本月未形成跨事件判断。"
+    },
+    {
+      "id": "e-f591b623e05518973ff86495",
+      "decision": "暂不纳入",
+      "reason": "属无线实验平台的单项研究成果，本月未形成跨事件判断。"
+    },
+    {
+      "id": "e-f78c7784cc5d8bcff6ffb950",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-fbbb5d399a2eb00eed14edc8",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-06-17 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    },
+    {
+      "id": "e-fc8b2fc28c1b22ed593247f1",
+      "decision": "并入既有判断",
+      "reason": "属推理算子与编译优化，与本期“推理软件栈跨硬件移植”主题同一主线；本条是单项优化结果，不单列。"
+    },
+    {
+      "id": "e-fff172352e9764356a52954a",
+      "decision": "暂不纳入",
+      "reason": "事件日期 2026-10-20 不在本月内，属历史补录，作为背景保留，不计入 12 月变化。"
+    }
+  ],
+  "cluster_review": [
+    {
+      "cluster_id": "ai-operator-compiler",
+      "decision": "暂不命题",
+      "reason": "簇内 23 条信号已由本月主题“推理软件栈跨硬件移植”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "w-arch",
+      "decision": "暂不命题",
+      "reason": "簇内 13 条信号已由本月关键趋势“AI-RAN 进入商用站点”与主题“卫星直连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "sec-pqc",
+      "decision": "暂不命题",
+      "reason": "簇内 14 条信号已由本月关键趋势“后量子迁移进入期限驱动”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-786b8dee6cdbe805",
+      "decision": "暂不命题",
+      "reason": "簇内 11 条信号已由本月关键趋势“后量子迁移进入期限驱动”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-airan",
+      "decision": "暂不命题",
+      "reason": "簇内 11 条信号已由本月关键趋势“AI-RAN 进入商用站点”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-prefill",
+      "decision": "暂不命题",
+      "reason": "簇内 9 条信号已由本月关键趋势“KV 缓存成为独立层”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "sec-runtime-defense",
+      "decision": "暂不命题",
+      "reason": "簇内 8 条信号已由本月主题“智能体安全进入并购整合期”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-cpo",
+      "decision": "暂不命题",
+      "reason": "簇内 8 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "n-kv2",
+      "decision": "暂不命题",
+      "reason": "簇内 7 条信号已由本月关键趋势“KV 缓存成为独立层”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-silicon-photonics",
+      "decision": "暂不命题",
+      "reason": "簇内 8 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-kvdn",
+      "decision": "暂不命题",
+      "reason": "簇内 8 条信号已由本月关键趋势“KV 缓存成为独立层”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "n-kvdn",
+      "decision": "暂不命题",
+      "reason": "簇内 7 条信号已由本月关键趋势“KV 缓存成为独立层”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-6ae6315ef818c054",
+      "decision": "暂不命题",
+      "reason": "簇内 5 条信号本月未形成跨事件判断（Massive MIMO），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "tech-16e7fcb5f951c374",
+      "decision": "暂不命题",
+      "reason": "簇内 6 条信号已由本月关键趋势“后量子迁移进入期限驱动”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-523964194daadaf3",
+      "decision": "暂不命题",
+      "reason": "簇内 5 条信号已由本月主题“卫星直连手机”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "o-device",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "w-test",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号本月未形成跨事件判断（无线自主测试床与数字孪生），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "ai-grid-workload-orchestration",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月关键趋势“柔性并网”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "n-fabric",
+      "decision": "暂不命题",
+      "reason": "簇内 5 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "n-scaleout",
+      "decision": "暂不命题",
+      "reason": "簇内 5 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-prefix",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月关键趋势“KV 缓存成为独立层”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "w-spectrum",
+      "decision": "暂不命题",
+      "reason": "簇内 5 条信号本月未形成跨事件判断（频谱与新频段），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "o-microled",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-isac",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号本月未形成跨事件判断（Integrated Sensing and Communication），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "tech-microled",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-96dffd307f7b4bcc",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月深度研判“后量子迁移的瓶颈”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "o-hcf",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月关键趋势“空芯光纤进入生产路由”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-51deb08e9dcc846f",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月关键趋势“空芯光纤进入生产路由”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "w-ai-ran",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月关键趋势“AI-RAN 进入商用站点”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "o-sip",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "ai-modular-power-cooling",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月关键趋势“柔性并网”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-ualink",
+      "decision": "暂不命题",
+      "reason": "簇内 4 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "w-air",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号本月未形成跨事件判断（6G 空口与物理层），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "o-coherent",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号本月未形成跨事件判断（相干光与 oDSP 演进），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "o-cpo",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月主题“机架内互连”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    },
+    {
+      "cluster_id": "tech-dwdm",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号本月未形成跨事件判断（Dense Wavelength Division Multiplexing），证据主体仍以单一厂商或研究为主，继续积累。"
+    },
+    {
+      "cluster_id": "o-transport",
+      "decision": "暂不命题",
+      "reason": "簇内 3 条信号已由本月关键趋势“空芯光纤进入生产路由”研判为研究假设；命题需独立 Agent 复核，本报告不自行提出候选命题。"
+    }
+  ],
+  "deep_insights": [
+    {
+      "headline": "AI-RAN 规模化的控制点是单站算力的功耗与成本，而非算法增益",
+      "signals": [
+        {
+          "evidence_id": "e-a9a6713cd732cce12f852ab2",
+          "observation": "Orange Spain 马德里现网 AI 链路自适应频谱效率提升 10%，原文未给基线。"
+        },
+        {
+          "evidence_id": "e-2067040fec9cdb50683e0733",
+          "observation": "Samsung 在 Intel Xeon 6 SoC 上的 CPU 原生 AI 现场试验下行吞吐平均提升约 20%。"
+        },
+        {
+          "evidence_id": "e-dbaf909ea5fcbad7450a9d72",
+          "observation": "T-Mobile 以 NVIDIA Aerial RAN Compute 在少数商用站点承载真实用户流量。"
+        },
+        {
+          "evidence_id": "e-a4de66cea520476845100b4b",
+          "observation": "Ericsson 称 AI RAN 在超过 6 万个商用站点运行，基于自研 Ericsson Silicon。"
+        },
+        {
+          "evidence_id": "e-479d73e703b9091a41da3823",
+          "observation": "ARISE 在私有 5G 测试床让 GPU 同时服务 RAN 与推理，功耗降 28%–44%。"
+        },
+        {
+          "evidence_id": "e-acde3a753a27125fd5da21cc",
+          "observation": "Northeastern Open6G 展示 GPU 承载 L1 的开源 Massive MIMO AI-RAN 原型。"
+        }
+      ],
+      "contradiction": {
+        "driver": "AI 调度与链路自适应在商用站点给出 10%–20% 的频谱效率或吞吐增益，运营商有动力部署。",
+        "constraint": "增益需要额外 RAN 算力，GPU 路线单站功耗与成本高，只能靠与推理共享算力摊薄。",
+        "driver_evidence_ids": [
+          "e-a9a6713cd732cce12f852ab2",
+          "e-2067040fec9cdb50683e0733"
+        ],
+        "constraint_evidence_ids": [
+          "e-dbaf909ea5fcbad7450a9d72",
+          "e-479d73e703b9091a41da3823"
+        ]
+      },
+      "mechanism": {
+        "steps": [
+          {
+            "from": "AI 调度与链路自适应",
+            "to": "商用站点 10%–20% 增益",
+            "explanation": "两家运营商现网试验公布的增益。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-a9a6713cd732cce12f852ab2",
+              "e-2067040fec9cdb50683e0733"
+            ]
+          },
+          {
+            "from": "商用站点 10%–20% 增益",
+            "to": "RAN 算力平台选型分化",
+            "explanation": "同一功能分别跑在 GPU、通用 CPU 与自研基带芯片上。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-dbaf909ea5fcbad7450a9d72",
+              "e-a4de66cea520476845100b4b"
+            ]
+          },
+          {
+            "from": "RAN 算力平台选型分化",
+            "to": "规模部署取决于单站功耗与成本",
+            "explanation": "增益相近时，决定能否铺满全网的是每站额外功耗与设备成本；GPU 路线需靠与推理共享才能摊薄。",
+            "claim_type": "解释性假设",
+            "evidence_ids": [
+              "e-479d73e703b9091a41da3823",
+              "e-acde3a753a27125fd5da21cc"
+            ]
+          }
+        ],
+        "alternative": "另一种解释是运营商选型由既有设备商绑定决定（Ericsson 客户用自研芯片、Nokia 客户用 GPU），与功耗成本关系不大。",
+        "boundary": "增益为厂商自报且口径不一；功耗数据仅来自一个测试床，商用站点的功耗未公开。"
+      },
+      "strategic_judgment": {
+        "claim": "AI-RAN 在 2027 年的扩张速度将由“每站额外功耗与成本能否低于增益带来的容量价值”决定，CPU/自研芯片路线更可能先铺量，GPU 路线依赖边缘推理共享。",
+        "why_now": "12 月首次同时出现三条路线的商用站点，选型窗口正在打开。",
+        "decision": "把“单位增益的单站功耗与成本”作为 RAN 智能研究的主评价口径，优先研究低功耗平台上可运行的算法。",
+        "decision_boundary": "若运营商公布 GPU 路线的站点规模超过自研芯片路线，或 GPU 与推理共享在商用网络落地，则调整口径。",
+        "falsifier": "一年内 GPU 路线在单一运营商部署超过 1 万站点且未依赖推理共享。",
+        "status": "研究假设"
+      },
+      "research_layout": [
+        {
+          "priority": "P0",
+          "control_point": "单站算力功耗",
+          "question": "同等链路自适应增益下，GPU、通用 CPU、专用基带三种平台的单站额外功耗差多少？",
+          "method": "在开源 AI-RAN 测试床上用同一模型分别部署到三类平台，测量满载与低负载功耗。",
+          "baseline": "无 AI 的传统调度器在同一站点的功耗与吞吐。",
+          "metrics": [
+            {
+              "name": "单站额外功耗",
+              "unit": "W",
+              "direction": "降低"
+            },
+            {
+              "name": "频谱效率增益",
+              "unit": "%",
+              "direction": "提高"
+            },
+            {
+              "name": "单位增益功耗",
+              "unit": "W/%",
+              "direction": "降低"
+            }
+          ],
+          "success_criterion": "得到三种平台单位增益功耗的可重复测量，差异超过 2 倍时形成选型结论。",
+          "stop_criterion": "若三种平台单位增益功耗差异在 20% 以内，停止此方向，转向算法本身。",
+          "evidence_ids": [
+            "e-479d73e703b9091a41da3823",
+            "e-2067040fec9cdb50683e0733"
+          ]
+        }
+      ],
+      "counter_evidence_ids": [],
+      "counter_case": "若 Ericsson 的 6 万站点主要是早期软件功能而非真正的 AI 推理，则“已规模化”的前提不成立，本判断需推迟。",
+      "related_items": [
+        {
+          "section": "key_trends",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "headline": "后量子迁移的瓶颈从算法可用转向资产盘点与链路开销",
+      "signals": [
+        {
+          "evidence_id": "e-abe21b8ee24a3908ce7a5e67",
+          "observation": "NIST 公布 P-256 与 Ed25519 即刻弃用、2027 年底后禁用。"
+        },
+        {
+          "evidence_id": "e-6fde99dd770f789ebfe185e1",
+          "observation": "NSA 要求国家安全系统立即加速迁移。"
+        },
+        {
+          "evidence_id": "e-cba27177366aa86fae2a0368",
+          "observation": "Android 2027 年 1 月以 X25519MLKEM768 为 TLS 1.3 首选密钥交换。"
+        },
+        {
+          "evidence_id": "e-8404fc9e9c942bd9d79bc14d",
+          "observation": "后量子 TLS 认证在受限链路上每千字节多等 7.65 ms，CPU 基准会漏报路径串行化成本。"
+        },
+        {
+          "evidence_id": "e-5ccd64236276a6b86dfb6baf",
+          "observation": "16 个服务中 13 个支持后量子密钥交换，合并 CBOM 清单却识别出零个后量子算法。"
+        },
+        {
+          "evidence_id": "e-4d2d95472fcbd01efeba45ac",
+          "observation": "后量子 OpenID Connect 混合密钥协商每握手加 2.3 KB，ML-DSA-65 证书链多一个往返。"
+        },
+        {
+          "evidence_id": "e-01b1c0fbc69f68fb5e90d0d5",
+          "observation": "Ericsson 与 Telefónica Germany 完成 SEPP 混合后量子 TLS 的 5G 漫游 PoC。"
+        }
+      ],
+      "contradiction": {
+        "driver": "监管给出带日期的弃用时间表，要求立即加速迁移。",
+        "constraint": "资产盘点工具识别不出已部署的后量子算法，受限链路与身份协议的握手开销显著增加。",
+        "driver_evidence_ids": [
+          "e-abe21b8ee24a3908ce7a5e67",
+          "e-6fde99dd770f789ebfe185e1"
+        ],
+        "constraint_evidence_ids": [
+          "e-8404fc9e9c942bd9d79bc14d",
+          "e-5ccd64236276a6b86dfb6baf"
+        ]
+      },
+      "mechanism": {
+        "steps": [
+          {
+            "from": "监管弃用时间表",
+            "to": "平台默认启用混合密钥交换",
+            "explanation": "NIST 给出禁用日期后，Android 把混合 ML-KEM 设为首选。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-abe21b8ee24a3908ce7a5e67",
+              "e-cba27177366aa86fae2a0368"
+            ]
+          },
+          {
+            "from": "平台默认启用混合密钥交换",
+            "to": "握手字节与往返增加",
+            "explanation": "受限链路与 OIDC 的实测显示额外时延和往返。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-8404fc9e9c942bd9d79bc14d",
+              "e-4d2d95472fcbd01efeba45ac"
+            ]
+          },
+          {
+            "from": "握手字节与往返增加",
+            "to": "迁移进度由盘点能力与链路预算决定",
+            "explanation": "算法已可用，但组织无法确认哪些系统已迁移、哪些链路承受不了开销，期限内能完成的范围受此限制。",
+            "claim_type": "解释性假设",
+            "evidence_ids": [
+              "e-5ccd64236276a6b86dfb6baf",
+              "e-01b1c0fbc69f68fb5e90d0d5"
+            ]
+          }
+        ],
+        "alternative": "另一种解释是迁移受制于供应商产品更新周期，与盘点和链路开销无关。",
+        "boundary": "盘点工具实测来自一项研究的 16 个服务；开销数据来自实验环境。"
+      },
+      "strategic_judgment": {
+        "claim": "2027 年后量子迁移能否按期完成，取决于密码资产盘点（CBOM）能否可靠识别混合算法，以及受限链路能否承受签名链开销，而不是算法标准本身。",
+        "why_now": "监管已给出 2027 年底的禁用日期，留给盘点与链路改造的时间不足一年。",
+        "decision": "研究重点放在通信设备侧的密码资产自动盘点与受限链路的签名压缩/缓存方案。",
+        "decision_boundary": "若主流 CBOM 工具在 2027 年上半年修复混合算法识别，则盘点问题降级。",
+        "falsifier": "NIST 推迟禁用日期，或大规模部署报告显示签名链开销在受限链路可忽略。",
+        "status": "研究假设"
+      },
+      "research_layout": [
+        {
+          "priority": "P0",
+          "control_point": "混合算法资产识别",
+          "question": "现有 CBOM 工具为何识别不出已协商的混合 ML-KEM，需要从哪一层采集？",
+          "method": "在通信设备的 TLS/IPsec/SSH 实现上对比静态扫描、配置解析与握手抓包三种采集方式的识别率。",
+          "baseline": "真值台中合并 CBOM 清单识别出零个后量子算法的结果。",
+          "metrics": [
+            {
+              "name": "后量子算法识别率",
+              "unit": "%",
+              "direction": "提高"
+            },
+            {
+              "name": "误报率",
+              "unit": "%",
+              "direction": "降低"
+            }
+          ],
+          "success_criterion": "握手层采集识别率超过 95%，误报低于 5%。",
+          "stop_criterion": "若主流 CBOM 工具已修复识别问题，转向链路开销研究。",
+          "evidence_ids": [
+            "e-5ccd64236276a6b86dfb6baf"
+          ]
+        },
+        {
+          "priority": "P1",
+          "control_point": "受限链路签名开销",
+          "question": "ML-DSA 证书链在卫星、V2X 等受限链路上的时延代价能否通过缓存或压缩降到可接受？",
+          "method": "在受限带宽仿真链路上测量 ML-DSA-44/65 证书链握手，对比证书压缩与会话恢复。",
+          "baseline": "ECDSA P-256 证书链握手时延。",
+          "metrics": [
+            {
+              "name": "握手时延增量",
+              "unit": "ms",
+              "direction": "降低"
+            },
+            {
+              "name": "握手字节",
+              "unit": "KB",
+              "direction": "降低"
+            },
+            {
+              "name": "安全等级",
+              "unit": "NIST 等级",
+              "direction": "不恶化"
+            }
+          ],
+          "success_criterion": "握手时延增量降到 ECDSA 基线的 1.5 倍以内。",
+          "stop_criterion": "若压缩后仍超过 3 倍，记录为链路级约束，不再优化。",
+          "evidence_ids": [
+            "e-8404fc9e9c942bd9d79bc14d",
+            "e-4d2d95472fcbd01efeba45ac"
+          ]
+        }
+      ],
+      "counter_evidence_ids": [],
+      "counter_case": "若供应商在 2027 年上半年普遍发布带正确 CBOM 的产品更新，盘点瓶颈会自然消失。",
+      "related_items": [
+        {
+          "section": "key_trends",
+          "index": 0
+        }
+      ]
+    },
+    {
+      "headline": "数据中心以可中断负荷换取并网速度，推理负载须具备按电网信号降载能力",
+      "signals": [
+        {
+          "evidence_id": "e-44a3a7587444562d448ac4a7",
+          "observation": "ERCOT 252 个大负荷中 234 个（155,555 MW）通过 Batch Zero 核查。"
+        },
+        {
+          "evidence_id": "e-cb4d733a437856bacd360b5f",
+          "observation": "PJM 2029/2030 容量缺口扩至 16,313 MW，拟对未带自有电源的大负荷实行非 firm 供电。"
+        },
+        {
+          "evidence_id": "e-34317325746f602708d10d78",
+          "observation": "Camus 与 PPL 扩大 FlexConnect，以电网状态运行限额换数据中心更快接入。"
+        },
+        {
+          "evidence_id": "e-ac93d383b606cb804ac35eae",
+          "observation": "Vistra/Helix 以 486 MW 模块化燃气先行供电 AI 园区，800 MW 并网最早 2029 年。"
+        },
+        {
+          "evidence_id": "e-235db6fabbc7e4b729e00de7",
+          "observation": "NRG 为约 1 GW 数据中心负荷在 Donie 共址新建 1.2 GW 燃气机组。"
+        },
+        {
+          "evidence_id": "e-834785e0db04aa299dc339f8",
+          "observation": "由 1 Hz NVML 遥测重建 20 Hz GPU 功率，单请求能耗归因误差从 14.3% 降至 1.55%。"
+        }
+      ],
+      "contradiction": {
+        "driver": "大负荷并网申请激增，ERCOT 仅 Batch Zero 就有 155 GW 合格申请。",
+        "constraint": "电网 firm 容量不足，接入只能以运行限额或自建电源为条件。",
+        "driver_evidence_ids": [
+          "e-44a3a7587444562d448ac4a7",
+          "e-cb4d733a437856bacd360b5f"
+        ],
+        "constraint_evidence_ids": [
+          "e-34317325746f602708d10d78",
+          "e-ac93d383b606cb804ac35eae"
+        ]
+      },
+      "mechanism": {
+        "steps": [
+          {
+            "from": "大负荷并网申请激增",
+            "to": "容量缺口与 firm 供电不足",
+            "explanation": "ERCOT 与 PJM 同月公布的数据。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-44a3a7587444562d448ac4a7",
+              "e-cb4d733a437856bacd360b5f"
+            ]
+          },
+          {
+            "from": "容量缺口与 firm 供电不足",
+            "to": "以运行限额或自建电源换取接入",
+            "explanation": "柔性并网合同与共址燃气项目同月出现。",
+            "claim_type": "直接证据",
+            "evidence_ids": [
+              "e-34317325746f602708d10d78",
+              "e-ac93d383b606cb804ac35eae",
+              "e-235db6fabbc7e4b729e00de7"
+            ]
+          },
+          {
+            "from": "以运行限额或自建电源换取接入",
+            "to": "推理负载需按电网信号降载并精确计量",
+            "explanation": "接受限额的数据中心必须能在限额时段降载，而降载决策需要请求级的功率归因。",
+            "claim_type": "解释性假设",
+            "evidence_ids": [
+              "e-834785e0db04aa299dc339f8"
+            ]
+          }
+        ],
+        "alternative": "另一种解释是数据中心普遍选择自建燃气电源，柔性并网只是过渡，负载编排需求不会普及。",
+        "boundary": "PJM 规则仍为拟议；功率归因证据来自一篇论文。"
+      },
+      "strategic_judgment": {
+        "claim": "2027–2029 年北美新建推理数据中心中，接受运行限额换取更快接入的比例将上升，使“按电网信号降载与跨站点迁移推理负载”成为算力基础设施的必备能力。",
+        "why_now": "PJM 与 ERCOT 同月公布缺口数据，柔性并网合同开始扩大。",
+        "decision": "研究推理负载的可中断分级与跨站点迁移代价，并把请求级功率计量纳入推理系统设计。",
+        "decision_boundary": "若 PJM 否决非 firm 供电方案，且新建项目普遍自建电源，则降低优先级。",
+        "falsifier": "2027 年内主要 ISO 均未采纳柔性大负荷接入规则。",
+        "status": "研究假设"
+      },
+      "research_layout": [
+        {
+          "priority": "P1",
+          "control_point": "推理负载可中断分级",
+          "question": "在不违反 SLO 的前提下，推理集群能在分钟级降载多少功率？",
+          "method": "用生产推理轨迹模拟电网限额信号，测量分级降载（批量任务延后、跨站点迁移）下的功率下降与 SLO 违约率。",
+          "baseline": "不降载的满负荷运行。",
+          "metrics": [
+            {
+              "name": "可降载功率占比",
+              "unit": "%",
+              "direction": "提高"
+            },
+            {
+              "name": "SLO 违约率",
+              "unit": "%",
+              "direction": "不恶化"
+            },
+            {
+              "name": "迁移时延",
+              "unit": "s",
+              "direction": "降低"
+            }
+          ],
+          "success_criterion": "在 SLO 违约率不上升的条件下可降载 20% 以上功率。",
+          "stop_criterion": "若可降载功率低于 5%，记录为不可行。",
+          "evidence_ids": [
+            "e-834785e0db04aa299dc339f8",
+            "e-34317325746f602708d10d78"
+          ]
+        }
+      ],
+      "counter_evidence_ids": [],
+      "counter_case": "若自建燃气电源成本持续低于等待并网的机会成本，数据中心会绕开柔性并网，本判断不成立。",
+      "related_items": [
+        {
+          "section": "key_trends",
+          "index": 3
+        }
+      ]
+    }
+  ],
+  "depth_gap": null,
+  "theme_review": [
+    {
+      "theme": "communication",
+      "status": "研究判断",
+      "insights": [
+        0
+      ],
+      "reason": "本月通信主题的主线是 AI-RAN 进入商用站点与机架内互连的以太网化、光 I/O 化；AI-RAN 形成深度研判，互连与空芯光纤作为趋势与大颗粒主题跟踪。",
+      "next_research": "RAN 单站算力功耗对比；以太网承载纵向扩展语义的时延；空芯光纤第二家云厂商部署。"
+    },
+    {
+      "theme": "security",
+      "status": "研究判断",
+      "insights": [
+        1
+      ],
+      "reason": "后量子迁移进入期限驱动，形成深度研判；智能体安全并购作为大颗粒主题跟踪。",
+      "next_research": "CBOM 混合算法识别；受限链路签名开销；智能体流量的网络侧策略点。"
+    },
+    {
+      "theme": "ai-infrastructure",
+      "status": "研究判断",
+      "insights": [
+        2
+      ],
+      "reason": "电力接入成为数据中心扩张的约束，柔性并网形成深度研判；推理软件栈跨硬件移植作为大颗粒主题跟踪。",
+      "next_research": "推理负载可中断分级；新模型首日多硬件支持与性能对比。"
+    }
+  ]
+}
