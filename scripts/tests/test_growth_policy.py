@@ -55,13 +55,12 @@ class FairGrowth(unittest.TestCase):
             if p["theme"]=="security":selected.append(p["domain"])
             s=finish(s,receipt(p))
         self.assertEqual(set(selected),{"sec-pqc","sec-agent"})
-    def test_non_discovery_cap_preserves_two_slots(self):
+    def test_all_four_turns_may_serve_research_within_daily_budget(self):
         s=initial(D)
-        for h,role in [(7,"structure"),(10,"synthesis")]:s=finish(turn(s,D,h,role))
-        with self.assertRaises(Hold):turn(s,D,13,"structure")
-        for h in (13,16):
-            s=turn(s,D,h);s=finish(s,receipt(s["lease"]["growth_plan"]))
+        for h,role in [(7,"structure"),(10,"synthesis"),(13,"structure")]:s=finish(turn(s,D,h,role))
+        s=turn(s,D,16);s=finish(s,receipt(s["lease"]["growth_plan"]))
         self.assertEqual(s["days"][D]["reserved"],80)
+        with self.assertRaises(Hold):turn(s,D,17,"structure")
     def test_safety_no_context_no_receipt_and_wrong_theme(self):
         with self.assertRaises(Hold):reserve(initial(D),slot=D+"T07:00",owner="test-owner",role="discovery",now=D+"T12:00:00Z")
         s=turn(initial(D),D,7);p=s["lease"]["growth_plan"]

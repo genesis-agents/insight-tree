@@ -72,11 +72,9 @@ def reserve(s, *, slot, owner, role, now, growth_context=None, synthesis_context
         transfer={**x,"authorization":trial["authorization"],"slot":slot,"owner":owner,"role":role,"theme":"security"}
     if slot in b["slots"] or (transfer is None and b["reserved"]+LIMIT>MAX_DAILY): raise Hold("slot or daily limit exhausted")
     if any(x["owner"]==owner for x in s["rounds"]): raise Hold("duplicate owner")
-    # Reserve at least two of the four ordinary turns for fresh discovery
-    # if all slots run; non-discovery roles share the remaining two.
-    if transfer is None and role!="discovery" and sum(r.get("slot","")[:10]==day and r.get("role")!="discovery"
-                                for r in s["rounds"])>=2:
-        raise Hold("two non-discovery turns already used; preserve fresh discovery")
+    # Since 2027-01-02 (operator decision) fresh discovery runs in the morning/evening
+    # star-digest engine; this scheduler's four turns serve research layers first and
+    # fall back to discovery only when no layer has work (layer_growth.choose).
     plan=None
     if role in ("discovery","maintenance"):
         if not isinstance(growth_context,dict): raise Hold("exact main growth context required")

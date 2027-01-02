@@ -111,8 +111,9 @@ Exactly the existing scheduler CAS transport. The cloud entrance runs the latest
 main `scheduler_state.reserve` with role discovery and
 `growth_context={registry,radar,base_sha}` taken from ONE exact main SHA. It must
 use the returned `lease.growth_plan` theme, domain, lane, audit_group, window_days, approved_sources
-and excluded_work_ids. No separate schedule or quota. Two of four daily turns
-are reserved for discovery (at most two non-discovery turns). If slots are
+and excluded_work_ids. No separate schedule or quota. Since 2027-01-02 (operator decision) fresh discovery
+runs twice daily in the morning/evening star-digest engine; all four turns here go to
+the research layers first and discovery is the fallback when no layer has work. If slots are
 missed or there is no actual discovery attempt, the system does not claim SLA
 compliance or new evidence. In each completed discovery rotation every actual
 theme is served once, independent of the number of existing leaves; newly added
@@ -165,7 +166,7 @@ page reads this state without extra external polls.
 
 ## 四层独立生长（2026-12-31 起候选版本）
 
-正式部署后，唯一自动入口调用最新 main 的 `scheduler_state.dispatch(..., registry, radar, base_sha, synthesis_units)`（CLI action dispatch）。以同一个 exact SHA 派生周期计划与层级任务，不再由 Agent 随意决定 role。沿用原子 reserve/CAS、write lease、原有20/80上限、5秒间隔、429即时停止；调度不额外创建任务或增加槽。普通四槽尽量交替：两个 L1 discovery，另两个在 L2 structure、L3 trend、L4 synthesis 间按最久未服务轮转；到期缺报与待命题化优先进入各自独立队列。维护仍须满足既有三次真实发现、前置条件新证明及预算，不能挤占发现或到期层级槽。未尝试不算增长；不因层级轮转而声称完成。
+正式部署后，唯一自动入口调用最新 main 的 `scheduler_state.dispatch(..., registry, radar, base_sha, synthesis_units)`（CLI action dispatch）。以同一个 exact SHA 派生周期计划与层级任务，不再由 Agent 随意决定 role。沿用原子 reserve/CAS、write lease、原有20/80上限、5秒间隔、429即时停止；调度不额外创建任务或增加槽。普通四槽（2027-01-02 用户决定）全部在 L2 structure、L3 trend、L4 synthesis 间按最久未服务轮转，三层均无待做工作时才回落到 L1 discovery；到期缺报与待命题化优先进入各自独立队列。维护仍须满足既有三次真实发现、前置条件新证明及预算，不能挤占发现或到期层级槽。未尝试不算增长；不因层级轮转而声称完成。
 - L2、L3 使用 `layer_plan` 的 exact stable key、theme、evidence_ids、fingerprint；结构优先各主干独立审视；趋势覆盖真实 cluster（候选与复核分别作为任务）。不得把旧已批准候选继续标待审。同一 fingerprint 的实质核验结案不因日期/main变化重跑。
 - `layer_receipt` 支持 status: published（path, merge_commit，均需真实回读）、covered（existing_ids，明确现有覆盖）、gap（unblock_condition，明确依赖）、not_attempted；前三者包含精确 reviewed_ids 和 reason；not_attempted 仅 status/reason，不推进结案水位。实质新证据/结构打开下一次审视。429/uncertain 不写推进回执、不自动接管。
 - L1 按实际已有候选与来源缺口，优先证据核查、入库及其 Agent 自主语义核验，不把所有例行层级职责堆到一个槽。已有待确认任务分配给真实责任：semantic_enrichment/source_review/relation_precision/research_gap 由 Agent 在合法槽有证据地核实；trend_review 进入 L3/L4；既有命题改写、迁移、删除、正式批准/结案等不可逆治理仍需要明确维护者授权，不把正常证据与纯新增结构审核等同人工审批。所有跨槽工作持久化稳定身份与具体阻塞理由。
@@ -174,7 +175,7 @@ page reads this state without extra external polls.
 
 ## 隔离的三条线与服务端发布（2027-01-02 起，节省每槽调用）
 
-三条线各有写锁、互不阻塞：证据线（早晚两班 star-digest：证据入库与实体）、发现线（早晚两班兼做：发现审计、信源准入）、研判线（本调度器：周期报告、趋势对照、结构）。本调度器不再承担证据入库与发现审计；dispatch 分到 L1 时仅在早晚两班当日未运行时兜底。
+三条线各有写锁、互不阻塞：证据线（早晚两班 star-digest：证据入库与实体）、发现线（早晚两班兼做：发现审计、信源准入）、研判线（本调度器：周期报告、趋势对照、结构）。本调度器不再承担证据入库与发现审计；四个时段都给研判三层，只有三层都没有待做工作时才分到 L1。
 
 registry.json 不在 main 中：读 `control/derived` 分支的 `registry.json`（`derived-state.json` 给出对应 main_sha，作为 exact base），无需克隆或重建。
 
