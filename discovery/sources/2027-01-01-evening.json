@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "kind": "incremental",
+ "agent": "star-digest",
+ "date": "2027-01-01",
+ "base_sha": "784bc3ce49a20f75d3c9fc5dce56ae5f0909e266",
+ "limitations": "2027-01-01 晚间班新域 osfi-bsif.gc.ca 1 个，实际打开 OSFI 官方监管指引核实身份后准入；该域此前不在 radar seeds。准入不算访问覆盖。",
+ "candidates": [
+  {
+   "domain": "osfi-bsif.gc.ca",
+   "group": "security",
+   "role": "加拿大联邦金融机构监管机构官方指引",
+   "source_url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+   "title": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration",
+   "verification": "2027-01-01 实际打开 OSFI 官网监管指引页，发布主体为加拿大金融机构监管局 OSFI，内容为联邦金融机构后量子密码迁移期望并纳入持续监管评估，与 security 责任域直接相关；该域此前不在 radar seeds。",
+   "checked_date": "2027-01-01",
+   "query": "site:osfi-bsif.gc.ca post-quantum cryptography December 2026 federally regulated financial institutions",
+   "status": "admitted"
+  }
+ ]
+}
