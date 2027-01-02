@@ -154,9 +154,9 @@
   },
   "cooldown_until": null,
   "consecutive_429": 0,
-  "halted": true,
-  "halt_reason": "trial_complete",
-  "updated_at": "2027-01-02T00:28:45.294530Z",
+  "halted": false,
+  "halt_reason": null,
+  "updated_at": "2027-01-02T00:29:45.483123+00:00",
   "rounds": [
     {
       "slot": "2026-12-24T19:59",
@@ -970,6 +970,18 @@
       "outcome": "budget",
       "closed_at": "2026-12-30T22:09:55.040305Z",
       "requests": 20
+    },
+    {
+      "kind": "manual",
+      "status": "closed",
+      "allowed_slot": "2027-01-01T19:25",
+      "auto_retry": false,
+      "authorization": "manual-cycle-structure-b8f3bfaedb3f",
+      "owner": "cycle-structure-4f33dd8deb5e",
+      "outcome": "completed",
+      "closed_at": "2027-01-02T00:29:45.483123+00:00",
+      "requests": 20,
+      "operator_verified_receipt": "structure:node|sec-pqc:12 originals reviewed; exact CAS readback"
     }
   ],
   "resume_after_manual": {
@@ -1087,11 +1099,9 @@
   },
   "trial": {
     "kind": "manual",
-    "status": "awaiting_review",
-    "allowed_slot": "2027-01-01T19:25",
+    "status": "armed",
+    "allowed_slot": "2027-01-01T19:29",
     "auto_retry": false,
-    "authorization": "manual-cycle-structure-b8f3bfaedb3f",
-    "owner": "cycle-structure-4f33dd8deb5e",
-    "outcome": "completed"
+    "authorization": "manual-cycle-synthesis-6bca3f13fe6f"
   }
 }
