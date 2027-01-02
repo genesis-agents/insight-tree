@@ -18,15 +18,15 @@ class PeriodTests(unittest.TestCase):
         self.assertEqual(containing(date(2028,2,5),"monthly").end,date(2028,2,29))
     def test_all_independently_due(self):
         due=missing_initial_periods(date(2027,1,1),{
-            "weekly":date(2026,12,20),"monthly":date(2026,11,30),"quarterly":date(2026,9,30)})
-        self.assertEqual({p.key for p in due},{"weekly-2026-12-27","monthly-2026-12-31","quarterly-2026-12-31"})
+            "weekly":date(2026,12,20),"monthly":date(2026,11,30),"quarterly":date(2026,9,30),"yearly":date(2025,12,31)})
+        self.assertEqual({p.key for p in due},{"weekly-2026-12-27","monthly-2026-12-31","quarterly-2026-12-31","yearly-2026-12-31"})
     def test_missed_weeks_catch_up(self):
         due=missing_initial_periods(date(2027,1,11),{
-            "weekly":date(2026,12,20),"monthly":date(2026,12,31),"quarterly":date(2026,12,31)})
+            "weekly":date(2026,12,20),"monthly":date(2026,12,31),"quarterly":date(2026,12,31),"yearly":date(2026,12,31)})
         self.assertEqual([p.key for p in due],["weekly-2026-12-27","weekly-2027-01-03","weekly-2027-01-10"])
     def test_no_duplicate_when_published(self):
         self.assertEqual(missing_initial_periods(date(2027,1,1),{
-            "weekly":date(2026,12,27),"monthly":date(2026,12,31),"quarterly":date(2026,12,31)}),[])
+            "weekly":date(2026,12,27),"monthly":date(2026,12,31),"quarterly":date(2026,12,31),"yearly":date(2026,12,31)}),[])
     def test_invalid_watermark_rejected(self):
         with self.assertRaises(ValueError):
             missing_initial_periods(date(2027,1,1),{"weekly":date(2026,12,25)})
@@ -59,6 +59,23 @@ class RevisionTests(unittest.TestCase):
         day=date(2026,12,23)
         for cadence in ("weekly","monthly","quarterly"):
             self.assertEqual(review_delta(containing(day,cadence),{"late":day},set()),{"late"})
+
+
+class EveryCadenceOverAYear(unittest.TestCase):
+    def test_each_closed_period_falls_due_once_the_next_day(self):
+        from datetime import timedelta
+        from synthesis_cycle import CADENCES
+        self.assertIn("yearly",CADENCES)
+        self.assertEqual(containing(date(2027,6,15),"yearly").end,date(2027,12,31))
+        pub={c:date(2026,12,31) for c in CADENCES};pub["weekly"]=date(2026,12,27)
+        got={c:[] for c in CADENCES};d=date(2027,1,1)
+        while d<=date(2028,1,10):
+            for per in missing_initial_periods(d,pub):
+                self.assertEqual(d,per.end+timedelta(days=1))
+                got[per.cadence].append(per.end);pub[per.cadence]=per.end
+            d+=timedelta(days=1)
+        self.assertEqual({c:len(v) for c,v in got.items()},{"weekly":54,"monthly":12,"quarterly":4,"yearly":1})
+        self.assertEqual(got["yearly"],[date(2027,12,31)])
 
 
 class FreshestFirst(unittest.TestCase):

@@ -722,7 +722,7 @@ function reviewsPage(p){
   const judgments=el('section',undefined,'panel ops-card review-judgments');
   const head=el('div',undefined,'insight-toolbar');head.append(el('h3','关键趋势研判'),el('span',approved.length+' 项正式核实趋势 · '+(latest?.key_trends.length||0)+' 项周期研究判断','insight-meta'));judgments.append(head);
   if(latest){
-    judgments.append(el('p','来源：'+latest.period_start+' — '+latest.period_end+' 的'+({baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报'}[latest.cadence]||latest.cadence)+' · 研究判断，非已核实趋势。','tiny'));
+    judgments.append(el('p','来源：'+latest.period_start+' — '+latest.period_end+' 的'+({baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报',yearly:'年报'}[latest.cadence]||latest.cadence)+' · 研究判断，非已核实趋势。','tiny'));
     judgments.append(periodEvidenceChart(latest,latest.key_trends,'关键趋势 · 证据时间分布'));
     const body=el('div');judgments.append(body);const rows=pagedList(body,latest.key_trends,synthesisItem,{size:6});rows.className='review-judgment-grid';
     const links=el('div',undefined,'ops-actions');links.append(opsLink('查看对应报告 ↗',repoUrl+'/blob/main/'+latest.path),opsLink('浏览周期洞察','#synthesis'));judgments.append(links)
@@ -912,7 +912,7 @@ function renderDeepInsights(r){
  }return card
 }
 function synthesisPage(p){
-  const reports=pages.syntheses||[],labels={baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报'};
+  const reports=pages.syntheses||[],labels={baseline:'初始基线',weekly:'周报',monthly:'月报',quarterly:'季报',yearly:'年报'};
   const toolbar=opsHeading('周期洞察','已发布的周期研究报告，包含研究判断、机会与证据溯源。');p.append(toolbar);
   if(!reports.length){const c=opsCard('尚无已发布的周期洞察');c.append(opsLink('查看周期洞察规则 ↗',repoUrl+'/blob/main/SYNTHESIS.md'));p.append(c);return}
   let selectedReport=reports[0];
